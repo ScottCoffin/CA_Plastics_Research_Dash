@@ -9,7 +9,7 @@ pager: false
 
 <!-- AMB-1 slice 1: the public ambassadors landing page (no sign-in yet). Markup is static here; components/ambassadors.js
      fills the world map, the place search, the region panel, the table and the "Can I join?" checker from real data
-     (site/data/global/ambassador_regions.json and each region's ambassador_institutions.json). Styles: components/ambassadors.css.
+     (site/data/global/ambassador_regions.json and site/data/global/ambassador_eligibility.json). Styles: components/ambassadors.css.
      The badge is components/ambassador_badge.js. The ORCID-first sign-up (#amb-signup) is components/ambassador_signup.js. -->
 
 <link rel="stylesheet" href="./components/ambassadors.css">

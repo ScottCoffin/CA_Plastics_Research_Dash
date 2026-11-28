@@ -3,7 +3,7 @@
 Per region: build_region_export, build_region_pages, build_topics_json, build_network and
 build_ambassador_data (offline; domains come from the cache). Then build_region_routes and
 build_region_profiles once, build_search_index per region (it reads the generated region pages),
-and build_groups. Each region
+build_groups and build_ambassador_regions (offered regions and their eligibility file). Each region
 prints its works, total bytes, largest file and KB per work (``--report`` writes them as JSON).
 Needs the ignored global partition and raw pages (MEMORY GP-5).
 
@@ -107,9 +107,11 @@ def main(argv: list[str] | None = None) -> int:
             f"{slug}: {row['works']} works, {row['total_bytes']} bytes total, "
             f"{row['largest_file_bytes']} bytes largest, {kb_per_work} KB/work"
         )
-    # 3. Global files that list regions.
-    if not _run(["scripts/build_groups.py"], args.check):
-        return 1
+    # 3. Global files that list regions (the ambassador eligibility file reads each region's
+    #    ambassador_institutions.json, so it follows build_ambassador_data).
+    for step in (["scripts/build_groups.py"], ["scripts/build_ambassador_regions.py"]):
+        if not _run(step, args.check):
+            return 1
 
     if args.report:
         args.report.parent.mkdir(parents=True, exist_ok=True)

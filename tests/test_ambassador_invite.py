@@ -80,7 +80,7 @@ def test_index_json_is_fetched_only_inside_mount_flow() -> None:
     assert invite.index('"index.json"') > mount_at
     # The author file and the eligible lists are also read only from the mount flow.
     assert invite.index("authors/${authorId}.json") > mount_at
-    assert invite.index('"ambassador_institutions.json"') > mount_at
+    assert invite.index('"ambassador_eligibility.json"') > mount_at
 
 
 def test_user_visible_text_is_plain_language() -> None:

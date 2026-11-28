@@ -62,21 +62,22 @@ def test_single_api_constant_and_every_fetch_is_credentialed() -> None:
     assert text.count(f"https://{API_HOST}") == 1, "the API base is one constant"
     assert re.search(r'export const API_BASE = "https://api\.plastiverse\.live";', text)
     fetches = re.findall(r"\bfetch\(([A-Za-z]+)\(", text)
-    # Worker calls go through api(); the only other fetches are same-origin site files (a region
-    # allowlist and the offered-regions index, GP-SCALE-4), without credentials.
-    assert fetches and set(fetches) <= {"apiUrl", "regionFileUrl", "globalDataUrl"}, fetches
-    assert text.count("fetch(globalDataUrl(") == 1
+    # Worker calls go through api(); the only other fetches are two same-origin site files (the
+    # offered-regions index, GP-SCALE-4, and the combined eligibility file, GP-SCALE-5), without
+    # credentials. No per-region allowlist fetch remains.
+    assert fetches and set(fetches) <= {"apiUrl", "globalDataUrl"}, fetches
+    assert text.count("fetch(globalDataUrl(") == 2
+    assert 'fetch(globalDataUrl("ambassador_eligibility.json")' in text
     regions_block = text.split("async function loadOfferedRegions")[1].split("async function")[0]
     assert "credentials" not in regions_block
     api_block = re.search(r"async function api\(.*?\n\}\n", text, re.S)
     assert api_block is not None
     assert 'credentials: "include"' in api_block.group(0)
     assert "fetch(apiUrl(path)" in api_block.group(0)
-    assert "fetch(regionFileUrl(" in text
-    assert text.count("fetch(regionFileUrl(") == 1
+    assert "fetch(regionFileUrl(" not in text
     assert (
         "credentials"
-        not in text.split("async function loadDomains")[1].split("function loadTurnstile")[0]
+        not in text.split("async function loadRegionFiles")[1].split("function loadTurnstile")[0]
     )
 
 

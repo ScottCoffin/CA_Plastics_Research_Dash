@@ -530,6 +530,10 @@ works in the region corpus, `domains` registrable domains, `needs_domain`, `acro
 `caps`, `available` (candidates before the cap), `counts` and `cases` (`case_id`, `kind`, `question`, `evidence`,
 `current_value`, `options`). No people, emails or abstracts. Owner overrides: `regions/<slug>/ambassador_domains.csv`. Domains come from the ignored cache `data/interim/ambassador_domains/`, which only `--fetch-domains` fills (OpenAlex and ROR records; capped at 20 OpenAlex credits per run).
 
+### `site/data/global/ambassador_eligibility.json`
+
+Purpose: one combined eligibility file the sign-up, invite and ambassadors pages read instead of one request per region (GP-SCALE-5, schema `amb-eligibility-v1`). Written by `py -3.14 scripts/build_ambassador_regions.py` together with `ambassador_regions.json` (`--check` fails when either is stale; `scripts/build_region_batch.py` runs it last). Keys: `schema`, `source`, `regions` (object keyed by the slugs in `ambassador_regions.json`, which are the regions the deployed Worker accepts): each value has `trusted_email_suffixes` and `institutions` (`id`, `name`, `type`, and `domains`, `acronyms`, `aliases` only when non-empty), copied from that region's `ambassador_institutions.json`. The per-region files stay because the Worker bundle imports them. No people or emails.
+
 ### `site/data/california/bundle/`
 
 AT-4 serving bundle (bit-set facets, title search, institution tiers, abstract-free

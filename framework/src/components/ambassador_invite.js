@@ -129,8 +129,8 @@ async function loadJson(url) {
   }
 }
 
-function institutionIdsOf(result) {
-  const list = Array.isArray(result?.data?.institutions) ? result.data.institutions : [];
+function institutionIdsOf(region) {
+  const list = Array.isArray(region?.institutions) ? region.institutions : [];
   return list.map((item) => item?.id).filter(Boolean);
 }
 
@@ -274,14 +274,14 @@ export function mountInvite(host, ctx) {
     if (!file.ok && file.status === 404) return renderGeneral(NOT_IN_ATLAS);
     if (!file.ok || !file.data) return renderGeneral(COULD_NOT_LOAD);
     const people = coAuthors(file.data, authorId);
-    const [index, ...eligible] = await Promise.all([
+    const [index, eligibility] = await Promise.all([
       loadJson(regionFileUrl("california", "index.json")),
-      ...offeredRegions.map((slug) => loadJson(regionFileUrl(slug, "ambassador_institutions.json"))),
+      loadJson(globalDataUrl("ambassador_eligibility.json")),
     ]);
     if (!root.isConnected) return;
     const eligibleBySlug = {};
-    offeredRegions.forEach((slug, i) => {
-      eligibleBySlug[slug] = new Set(institutionIdsOf(eligible[i]));
+    offeredRegions.forEach((slug) => {
+      eligibleBySlug[slug] = new Set(institutionIdsOf(eligibility.data?.regions?.[slug]));
     });
     const rows = coAuthorRows(people, index.data?.authors, eligibleBySlug, REGION_NAMES, offeredRegions);
     if (!rows.length) return renderGeneral(NO_CO_AUTHORS);

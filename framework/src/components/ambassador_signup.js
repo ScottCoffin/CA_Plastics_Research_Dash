@@ -3,7 +3,7 @@
 // draws the steps. Pure helpers are exported for tests/framework_ambassador_signup_runtime.mjs and stay free of DOM
 // access at import time. Nothing personal is stored: no email in localStorage, and the query string is removed
 // from the URL after it is read.
-import {globalDataUrl, regionFileUrl} from "./atlas.js";
+import {globalDataUrl} from "./atlas.js";
 import {ATLAS_REGIONS} from "./region_registry.js";
 import {activeRegions, mountWorkspace} from "./ambassador_workspace.js";
 
@@ -507,13 +507,17 @@ function stepRegions() {
     </form>`);
 }
 
-/** The allowlist file of each region (same-origin, no credentials). A missing file maps to null. */
+let eligibilityFilePromise;
+
+/** The combined eligibility file (same-origin, no credentials). A missing region maps to null. */
 async function loadRegionFiles(slugs) {
+  eligibilityFilePromise ||= fetch(globalDataUrl("ambassador_eligibility.json"), {cache: "no-cache"})
+    .then(async (response) => response?.ok ? await response.json().catch(() => null) : null)
+    .catch(() => null);
+  const eligibility = await eligibilityFilePromise;
+  if (!eligibility) eligibilityFilePromise = undefined; // a failed load is retried on the next call
   const files = {};
-  await Promise.all([...slugs].map(async (slug) => {
-    const response = await fetch(regionFileUrl(slug, "ambassador_institutions.json"), {cache: "no-cache"}).catch(() => null);
-    files[slug] = response?.ok ? await response.json().catch(() => null) : null;
-  }));
+  for (const slug of slugs) files[slug] = eligibility?.regions?.[slug] || null;
   return files;
 }
 

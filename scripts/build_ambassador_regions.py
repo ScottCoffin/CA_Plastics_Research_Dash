@@ -5,12 +5,17 @@ planned and it has a page at framework/src/<slug>/index.md. Owner rule (2026-11-
 so no proposed regions appear here. The eligible institution count comes from
 site/data/<slug>/ambassador_institutions.json.
 
+It also writes site/data/global/ambassador_eligibility.json (amb-eligibility-v1): one slim entry per
+listed region with its trusted email suffixes and institutions (id, name, type, domains, acronyms,
+aliases). The front end reads this one file instead of one request per region. The per-region files
+stay unchanged because the Worker bundle imports them.
+
 Every listed region is "open_to_ambassadors" for now. "ambassadors_active" is reserved for the time
 the Worker reports a verified ambassador for that region; nothing reports one yet.
 
 Usage:
-    py -3.14 scripts/build_ambassador_regions.py          # write the file
-    py -3.14 scripts/build_ambassador_regions.py --check  # exit 1 if the committed file is stale
+    py -3.14 scripts/build_ambassador_regions.py          # write both files
+    py -3.14 scripts/build_ambassador_regions.py --check  # exit 1 if either committed file is stale
 """
 
 from __future__ import annotations
@@ -34,8 +39,13 @@ FRAMEWORK_SRC = ROOT / "framework" / "src"
 # but no deployed Worker support is not listed, so the page never invites sign-ups it refuses.
 DEPLOYED_REGIONS = ROOT / "worker" / "deployed_regions.json"
 OUT = SITE_DATA / "global" / "ambassador_regions.json"
+ELIGIBILITY_OUT = SITE_DATA / "global" / "ambassador_eligibility.json"
 
 SCHEMA = "amb-regions-v1"
+ELIGIBILITY_SCHEMA = "amb-eligibility-v1"
+# Keys kept per institution, in output order. Empty lists are omitted (front end reads them as []).
+INSTITUTION_KEYS = ("id", "name", "type", "domains", "acronyms", "aliases")
+ALWAYS_KEYS = ("id", "name", "type")
 STATUS_OPEN = "open_to_ambassadors"
 LISTED_STATUSES = ("active", "planned")
 SLUG_PATTERN = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
@@ -99,28 +109,74 @@ def render(payload: dict[str, Any]) -> str:
     return json.dumps(payload, indent=2, ensure_ascii=False, sort_keys=True) + "\n"
 
 
+def _slim_institution(inst: dict[str, Any]) -> dict[str, Any]:
+    slim: dict[str, Any] = {}
+    for key in INSTITUTION_KEYS:
+        if key in ALWAYS_KEYS:
+            slim[key] = inst.get(key)
+        elif inst.get(key):
+            slim[key] = inst[key]
+    return slim
+
+
+def build_eligibility(payload: dict[str, Any], site_data: Path = SITE_DATA) -> dict[str, Any]:
+    """Slim per-region eligibility for the regions listed in the ambassador_regions payload."""
+    regions: dict[str, Any] = {}
+    for region in payload.get("regions", []):
+        slug = region["slug"]
+        path = site_data / slug / "ambassador_institutions.json"
+        source = json.loads(path.read_text(encoding="utf-8")) if path.is_file() else {}
+        regions[slug] = {
+            "trusted_email_suffixes": list(source.get("trusted_email_suffixes") or []),
+            "institutions": [_slim_institution(inst) for inst in source.get("institutions") or []],
+        }
+    return {
+        "schema": ELIGIBILITY_SCHEMA,
+        "source": (
+            "site/data/<slug>/ambassador_institutions.json "
+            "for each region in ambassador_regions.json"
+        ),
+        "regions": regions,
+    }
+
+
+def render_eligibility(payload: dict[str, Any]) -> str:
+    # Insertion order is kept so each institution's keys stay in the documented order.
+    return json.dumps(payload, indent=2, ensure_ascii=False) + "\n"
+
+
+def _stale(path: Path, text: str) -> bool:
+    current = path.read_text(encoding="utf-8") if path.is_file() else ""
+    return current != text
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
-    parser.add_argument(
-        "--check", action="store_true", help="fail when the committed file is stale"
-    )
+    parser.add_argument("--check", action="store_true", help="fail when a committed file is stale")
     args = parser.parse_args(argv)
     registry = yaml.safe_load(REGISTRY.read_text(encoding="utf-8"))
-    text = render(build(registry))
+    payload = build(registry)
+    outputs = {
+        OUT: render(payload),
+        ELIGIBILITY_OUT: render_eligibility(build_eligibility(payload)),
+    }
     if args.check:
-        current = OUT.read_text(encoding="utf-8") if OUT.is_file() else ""
-        if current != text:
-            print(
-                f"{OUT.relative_to(ROOT).as_posix()} is stale; "
-                "run scripts/build_ambassador_regions.py",
-                file=sys.stderr,
-            )
+        stale = [path for path, text in outputs.items() if _stale(path, text)]
+        if stale:
+            for path in stale:
+                print(
+                    f"{path.relative_to(ROOT).as_posix()} is stale; "
+                    "run scripts/build_ambassador_regions.py",
+                    file=sys.stderr,
+                )
             return 1
-        print(f"{OUT.relative_to(ROOT).as_posix()} is up to date")
+        for path in outputs:
+            print(f"{path.relative_to(ROOT).as_posix()} is up to date")
         return 0
-    OUT.parent.mkdir(parents=True, exist_ok=True)
-    OUT.write_text(text, encoding="utf-8", newline="\n")
-    print(f"wrote {OUT.relative_to(ROOT).as_posix()}")
+    for path, text in outputs.items():
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(text, encoding="utf-8", newline="\n")
+        print(f"wrote {path.relative_to(ROOT).as_posix()}")
     return 0
 
 

@@ -49,12 +49,24 @@ const km = ([w, s, e, n]) => {
 
 // ---- data: the real region index and institution lists -----------------------------------------
 const index = read("site/data/global/ambassador_regions.json");
+const eligibility = read("site/data/global/ambassador_eligibility.json");
 const regions = index.regions.map((r) => ({
   ...r,
-  institutions: read(`site/data/${r.slug}/ambassador_institutions.json`).institutions,
+  institutions: eligibility.regions?.[r.slug]?.institutions || [],
 }));
 const bySlug = Object.fromEntries(regions.map((r) => [r.slug, r]));
 assert.equal(index.schema, "amb-regions-v1");
+assert.equal(eligibility.schema, "amb-eligibility-v1");
+assert.deepEqual(Object.keys(eligibility.regions).sort(), index.regions.map((r) => r.slug).sort(), "combined eligibility covers exactly the offered regions");
+for (const region of index.regions) {
+  const combined = eligibility.regions[region.slug];
+  const perRegion = read(`site/data/${region.slug}/ambassador_institutions.json`);
+  assert.deepEqual(combined.institutions.map(({id, name, type, domains}) => ({id, name, type, domains: domains || []})),
+    perRegion.institutions.map(({id, name, type, domains}) => ({id, name, type, domains: domains || []})),
+    `${region.slug} combined institutions match the region file`);
+  assert.deepEqual(combined.trusted_email_suffixes, perRegion.trusted_email_suffixes,
+    `${region.slug} combined email suffixes match the region file`);
+}
 const deployed = read("worker/deployed_regions.json").regions;
 assert.deepEqual(regions.map((r) => r.slug).sort(), [...deployed].sort(), "only regions the live Worker accepts");
 assert.ok(regions.every((r) => r.status === "open_to_ambassadors"), "no proposed or fake regions");

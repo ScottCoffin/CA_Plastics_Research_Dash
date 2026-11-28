@@ -1,9 +1,9 @@
 // The public ambassadors landing page (AMB-1 slice 1, no sign-in yet). The markup is static in ambassadors.md;
 // this module fills the world map, the place search, the region panel and table, and the "Can I join?" checker
-// from real data only: site/data/global/ambassador_regions.json (scripts/build_ambassador_regions.py), each region's
-// site/data/<slug>/ambassador_institutions.json, places.json and assets/world/world.json. The pure helpers are
+// from real data only: site/data/global/ambassador_regions.json and ambassador_eligibility.json (both from
+// scripts/build_ambassador_regions.py), places.json and assets/world/world.json. The pure helpers are
 // exported for the node runtime test (tests/framework_ambassadors_runtime.mjs).
-import {globalDataUrl, regionFileUrl, siteRoot} from "./atlas.js";
+import {globalDataUrl, siteRoot} from "./atlas.js";
 import {
   KIND_LABEL, attachMapGestures, boundaryPaths, clampView, foldName, mountPlaceSearch, placeExtent, placeRows,
 } from "./world_map.js";
@@ -245,17 +245,18 @@ export async function mountAmbassadors(root) {
     signupRegions = event.detail || null;
     if (mapReady) paintSignupRegions(signupRegions);
   });
-  const [regionsResponse, placesResponse, worldResponse] = await Promise.all([
+  const [regionsResponse, eligibilityResponse, placesResponse, worldResponse] = await Promise.all([
     fetch(globalDataUrl("ambassador_regions.json"), {cache: "no-cache"}),
+    fetch(globalDataUrl("ambassador_eligibility.json"), {cache: "no-cache"}).catch(() => null),
     fetch(globalDataUrl("places.json"), {cache: "no-cache"}).catch(() => null),
     fetch(new URL("assets/world/world.json", siteRoot()), {cache: "no-cache"}).catch(() => null),
   ]);
   if (!regionsResponse.ok) throw new Error(`ambassador_regions.json returned HTTP ${regionsResponse.status}`);
   const index = await regionsResponse.json();
-  const REGIONS = await Promise.all((index.regions || []).map(async (region) => {
-    const response = await fetch(regionFileUrl(region.slug, "ambassador_institutions.json"), {cache: "no-cache"}).catch(() => null);
-    const file = response?.ok ? await response.json().catch(() => null) : null;
-    return {...region, institutions: file?.institutions || []};
+  const eligibility = eligibilityResponse?.ok ? await eligibilityResponse.json().catch(() => null) : null;
+  const REGIONS = (index.regions || []).map((region) => ({
+    ...region,
+    institutions: eligibility?.regions?.[region.slug]?.institutions || [],
   }));
   const PLACE_ROWS = placeRows(placesResponse?.ok ? await placesResponse.json().catch(() => null) : null);
   const WORLD = worldResponse?.ok ? await worldResponse.json().catch(() => null) : null;
