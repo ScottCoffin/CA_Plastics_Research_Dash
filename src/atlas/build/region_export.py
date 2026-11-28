@@ -15,6 +15,8 @@ Differences, all recorded in the ``method`` note:
   Every work carries ``screening_status: "unscreened_query_hit"``; ``plastic_related`` is null
   because no relevance review exists outside the reference region.
 - Reference-only fields (labels, paid author metrics, reference connection) are null.
+  ``journal``, ``is_oa`` and ``oa_url`` come from the latest raw page, with the rules of
+  ``atlas.ingest.normalize`` (GP-SCALE-6); no other OpenAlex field is copied beyond the reference.
   ``domain_tags`` and ``facet_tags`` come from the reference rule labeller (``atlas.nlp.labels``)
   run on title and abstract, with the OpenAlex topic names, as the reference pipeline does. The
   abstract comes from the latest raw page and is used in memory only: it is never written here.
@@ -277,11 +279,14 @@ AUTHORSHIP_COLUMNS = [
 
 @dataclass(frozen=True)
 class RawWorkFields:
-    """Labeller inputs from a work's latest raw page: abstract (in memory only), topic names."""
+    """Inputs from a work's latest raw page: abstract (in memory only), topic names, OA fields."""
 
     abstract: str | None = None
     topic_names: tuple[str, ...] = ()
     primary_topic_name: str = ""
+    journal: str | None = None
+    is_oa: bool = False
+    oa_url: str | None = None
 
 
 @dataclass(frozen=True)
@@ -342,12 +347,28 @@ def atlas_type_for(openalex_type: object) -> str:
     return ATLAS_TYPE_BY_OPENALEX_TYPE.get(key, OTHER_ATLAS_TYPE)
 
 
+def _mapping(value: object) -> Mapping[str, Any]:
+    return value if isinstance(value, Mapping) else {}
+
+
 def _raw_fields(record: Mapping[str, Any]) -> RawWorkFields:
     topic_names, primary = _raw_topic_info(record)
+    # Same rules as atlas.ingest.normalize: primary location for the journal, best OA location
+    # (else primary) for the landing page, and open_access before the work-level flag.
+    source = _mapping(_mapping(record.get("primary_location")).get("source"))
+    location = _mapping(record.get("best_oa_location") or record.get("primary_location"))
+    open_access = _mapping(record.get("open_access"))
     return RawWorkFields(
         abstract=_text(_abstract_text(record.get("abstract_inverted_index"))),
         topic_names=tuple(topic_names.values()),
         primary_topic_name=primary,
+        journal=_text(source.get("display_name")),
+        is_oa=bool(open_access.get("is_oa", record.get("is_oa", False))),
+        oa_url=(
+            _text(open_access.get("oa_url"))
+            or _text(location.get("landing_page_url"))
+            or _text(location.get("pdf_url"))
+        ),
     )
 
 
@@ -523,6 +544,7 @@ def build_region_export(
         domain_tags, facet_tags = _work_tags(
             title, abstract, inputs.raw.get(wid), inputs.query_config, inputs.taxonomy
         )
+        raw = inputs.raw.get(wid)
         full = {
             "abstract": None,
             "author_ids": [a for a, _ in ordered_authors if a],
@@ -534,13 +556,13 @@ def build_region_export(
             "domain_tags": domain_tags,
             "facet_tags": facet_tags,
             "institution_ids": sorted(insts),
-            "is_oa": None,
-            "journal": None,
+            "is_oa": raw.is_oa if raw else None,
+            "journal": raw.journal if raw else None,
             "last_updated": None,
             "license": None,
             "needs_review": None,
             "oa_status": None,
-            "oa_url": None,
+            "oa_url": raw.oa_url if raw else None,
             "openalex_topics": None,
             "plastic_related": None,
             "plastic_tier": None,
@@ -665,8 +687,8 @@ def _detail_row(work: Mapping[str, Any]) -> dict[str, Any]:
         "journal": work.get("journal") or "",
         "type": work.get("type") or "",
         "cited_by_count": work.get("cited_by_count") or 0,
-        "is_oa": False,
-        "oa_url": "",
+        "is_oa": bool(work.get("is_oa")),
+        "oa_url": work.get("oa_url") or "",
         "plastic_related": None,
         "ca_led": False,
         "domain_tags": list(work.get("domain_tags", [])),

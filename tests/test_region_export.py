@@ -642,3 +642,53 @@ def test_write_bundle_and_detail_validation(tmp_path):
     assert manifest["n_works"] == len(export.index["works"])
     assert (out / "bundle" / "works_index.json").is_file()
     assert (out / "bundle" / "facets.bin").is_file()
+
+
+def test_raw_fields_take_journal_and_oa_url_with_the_normalize_rules(tmp_path):
+    raw_dir = tmp_path / "raw"
+    _write_raw_pages(
+        raw_dir,
+        [
+            {  # journal from the primary location; OA link from open_access
+                "id": "https://openalex.org/W1",
+                "primary_location": {"source": {"display_name": "Journal A"}},
+                "open_access": {"is_oa": True, "oa_url": "https://oa.example/a"},
+            },
+            {  # no open_access: the best OA location's landing page, work-level is_oa
+                "id": "https://openalex.org/W2",
+                "is_oa": True,
+                "primary_location": {"source": {"display_name": "Journal B"}},
+                "best_oa_location": {"landing_page_url": "https://land.example/b"},
+            },
+            {"id": "https://openalex.org/W3"},  # nothing: journal, OA link and flag absent
+        ],
+    )
+    found = rx.read_raw_fields(raw_dir, {"W1", "W2", "W3"})
+    assert (found["W1"].journal, found["W1"].is_oa, found["W1"].oa_url) == (
+        "Journal A",
+        True,
+        "https://oa.example/a",
+    )
+    assert (found["W2"].journal, found["W2"].is_oa, found["W2"].oa_url) == (
+        "Journal B",
+        True,
+        "https://land.example/b",
+    )
+    assert (found["W3"].journal, found["W3"].is_oa, found["W3"].oa_url) == (None, False, None)
+
+
+def test_journal_and_oa_url_reach_author_files_and_detail_but_not_the_index():
+    raw = {
+        "W1": rx.RawWorkFields(journal="Journal A", is_oa=True, oa_url="https://oa.example/a"),
+        "W2": rx.RawWorkFields(),
+    }
+    export = rx.build_region_export("norway", "NO", _tag_inputs(raw), "2026-11-26T00:00:00+00:00")
+    works = {w["work_id"]: w for w in export.author_files["A1"]["works"]}
+    assert works["W1"]["journal"] == "Journal A" and works["W1"]["oa_url"] == "https://oa.example/a"
+    assert "journal" not in works["W2"] and "oa_url" not in works["W2"]
+    assert all("journal" not in w and "is_oa" not in w for w in export.index["works"])
+    full = {w["work_id"]: w for w in export.institution_works["I1"]["works"]}
+    assert full["W1"]["is_oa"] is True and full["W2"]["is_oa"] is False
+    detail = {r["work_id"]: r for r in export.works_detail["works"]}
+    assert detail["W1"]["journal"] == "Journal A" and detail["W1"]["is_oa"] is True
+    assert detail["W1"]["oa_url"] == "https://oa.example/a" and detail["W2"]["oa_url"] == ""
