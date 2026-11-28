@@ -490,6 +490,13 @@ export async function mountAmbassadors(root) {
     if (o) { e.preventDefault(); pickOption(+o.dataset.i); }
   });
   function runCheck() {
+    // Without the eligibility file every list is empty; say so instead of answering "not eligible".
+    if (!eligibility && q.value.trim()) {
+      result.innerHTML = `<b>The institution lists could not load</b>Reload the page to check, or email <span class="addr">${EMAIL_ADDRESS}</span>.`;
+      result.dataset.state = "no";
+      result.hidden = false;
+      return;
+    }
     if (checkPlace && !checkRegion()) {
       result.innerHTML = `<b>No ambassador region is open for ${esc(checkPlace.name)} yet</b>Email <span class="addr">${EMAIL_ADDRESS}</span> and tell us about this place.`;
       result.dataset.state = "no";
