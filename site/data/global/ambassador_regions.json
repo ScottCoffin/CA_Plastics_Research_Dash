@@ -2,12 +2,34 @@
   "regions": [
     {
       "country_codes": [
+        "BB"
+      ],
+      "eligible_institutions": 1,
+      "name": "Barbados",
+      "page": "./barbados/",
+      "slug": "barbados",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
         "BE"
       ],
       "eligible_institutions": 31,
       "name": "Belgium",
       "page": "./belgium/",
       "slug": "belgium",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "BT"
+      ],
+      "eligible_institutions": 1,
+      "name": "Bhutan",
+      "page": "./bhutan/",
+      "slug": "bhutan",
       "status": "open_to_ambassadors",
       "subdivision_names": []
     },
@@ -26,12 +48,100 @@
     },
     {
       "country_codes": [
+        "FJ"
+      ],
+      "eligible_institutions": 2,
+      "name": "Fiji",
+      "page": "./fiji/",
+      "slug": "fiji",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "IS"
+      ],
+      "eligible_institutions": 6,
+      "name": "Iceland",
+      "page": "./iceland/",
+      "slug": "iceland",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "KE"
+      ],
+      "eligible_institutions": 25,
+      "name": "Kenya",
+      "page": "./kenya/",
+      "slug": "kenya",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "LA"
+      ],
+      "eligible_institutions": 3,
+      "name": "Laos",
+      "page": "./laos/",
+      "slug": "laos",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
         "NO"
       ],
       "eligible_institutions": 43,
       "name": "Norway",
       "page": "./norway/",
       "slug": "norway",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "PW"
+      ],
+      "eligible_institutions": 0,
+      "name": "Palau",
+      "page": "./palau/",
+      "slug": "palau",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "SC"
+      ],
+      "eligible_institutions": 2,
+      "name": "Seychelles",
+      "page": "./seychelles/",
+      "slug": "seychelles",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "SS"
+      ],
+      "eligible_institutions": 0,
+      "name": "South Sudan",
+      "page": "./south-sudan/",
+      "slug": "south-sudan",
+      "status": "open_to_ambassadors",
+      "subdivision_names": []
+    },
+    {
+      "country_codes": [
+        "TH"
+      ],
+      "eligible_institutions": 83,
+      "name": "Thailand",
+      "page": "./thailand/",
+      "slug": "thailand",
       "status": "open_to_ambassadors",
       "subdivision_names": []
     }

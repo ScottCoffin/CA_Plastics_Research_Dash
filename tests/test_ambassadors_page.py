@@ -83,7 +83,8 @@ def test_region_index_is_current_and_lists_only_real_regions() -> None:
     assert result.returncode == 0, result.stderr or result.stdout
     data = json.loads(REGIONS_JSON.read_text(encoding="utf-8"))
     assert data["schema"] == "amb-regions-v1"
-    assert [r["slug"] for r in data["regions"]] == ["belgium", "california", "norway"]
+    deployed = json.loads((ROOT / "worker" / "deployed_regions.json").read_text(encoding="utf-8"))
+    assert [r["slug"] for r in data["regions"]] == sorted(deployed["regions"])
     assert all(r["status"] == "open_to_ambassadors" for r in data["regions"])
 
 

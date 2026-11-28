@@ -55,7 +55,8 @@ const regions = index.regions.map((r) => ({
 }));
 const bySlug = Object.fromEntries(regions.map((r) => [r.slug, r]));
 assert.equal(index.schema, "amb-regions-v1");
-assert.deepEqual(regions.map((r) => r.slug).sort(), ["belgium", "california", "norway"]);
+const deployed = read("worker/deployed_regions.json").regions;
+assert.deepEqual(regions.map((r) => r.slug).sort(), [...deployed].sort(), "only regions the live Worker accepts");
 assert.ok(regions.every((r) => r.status === "open_to_ambassadors"), "no proposed or fake regions");
 
 // ---- email domains and free mail -----------------------------------------------------------
@@ -154,7 +155,11 @@ assert.equal(regionForPlace(oakland, regions)?.slug, "california", "a city takes
 assert.equal(regionForPlace(bergen, regions)?.slug, "norway");
 assert.equal(regionForPlace(texas, regions), null, "another state is not California");
 assert.equal(regionForPlace(us, regions), null, "the whole country is not the state region");
-assert.equal(regionForPlace(palau, regions), null, "Palau is not open");
+assert.equal(regionForPlace(palau, regions)?.slug, "palau", "a zero-institution country is still open");
+const openCodes = new Set(regions.flatMap((r) => r.country_codes));
+const closed = rows.find((r) => r.kind === "country" && !openCodes.has(r.iso));
+assert.ok(closed, "some country has no region page yet");
+assert.equal(regionForPlace(closed, regions), null, "a country without a region page is not open");
 assert.equal(regionForPlace(null, regions), null);
 assert.equal(countryRegion("NO", regions)?.slug, "norway");
 assert.equal(countryRegion("US", regions), null, "the US is open only through California");
