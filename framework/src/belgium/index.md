@@ -33,8 +33,8 @@ head: |
         <li><a href="../belgium/" aria-current="page">Belgium</a></li>
       </ul>
     </details>
-    <a href="../california/about#how-works-are-screened">Methods</a>
-    <a href="../california/about">About</a>
+    <a href="./about#how-works-are-found">Methods</a>
+    <a href="./about">About</a>
     <a class="rg-btn" href="#rg-updates">Get updates</a>
   </nav>
 </header>

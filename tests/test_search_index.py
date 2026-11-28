@@ -10,6 +10,7 @@ from pathlib import Path
 from atlas.build.search_index import (
     TYPES,
     build_search_index,
+    load_sources,
     parse_glossary,
     parse_institution_types,
     parse_matrix_labels,
@@ -317,3 +318,74 @@ def test_postbuild_restores_site_search_assets_on_pages_with_their_own_head() ->
     assert data["same"] is True
     assert data["once"].count("site_search.js") == 1
     assert data["once"].count("site_search.css") == 1
+
+
+def test_regional_terms_link_under_the_region_prefix() -> None:
+    index = build(region_prefix="norway/", glossary=[("gl-1", "Microplastic", "Small particles.")])
+
+    assert [item[1:] for item in by_type(index, "term")] == [
+        ["Microplastic", "Small particles.", "norway/glossary#gl-1"]
+    ]
+    assert not any(item[3].startswith("california/") for item in by_type(index, "term"))
+
+
+def test_california_term_hrefs_are_unchanged() -> None:
+    index = build(glossary=[("access tiers", "Access tiers", "Tiers.")])
+
+    assert [item[3] for item in by_type(index, "term")] == ["california/glossary#access%20tiers"]
+
+
+def test_regional_pages_include_about_and_glossary() -> None:
+    index = build(
+        region_prefix="belgium/",
+        pages=[
+            ("Topics", "Regional data", "belgium/topics"),
+            ("About", "Regional data", "belgium/about"),
+            ("Glossary", "Regional data", "belgium/glossary"),
+        ],
+    )
+    hrefs = [item[3] for item in by_type(index, "page")]
+
+    assert "belgium/about" in hrefs
+    assert "belgium/glossary" in hrefs
+
+
+def test_load_sources_reads_a_regional_glossary_when_present(tmp_path: Path) -> None:
+    data = tmp_path / "site" / "data" / "norway"
+    data.mkdir(parents=True)
+    (data / "index.json").write_text(
+        json.dumps({"generated_at": "2026-11-28T00:00:00+00:00", "works": [], "authors": []}),
+        encoding="utf-8",
+    )
+    (data / "institutions.json").write_text("[]", encoding="utf-8")
+    labels = tmp_path / "framework" / "src" / "components" / "shared"
+    labels.mkdir(parents=True)
+    (labels / "labels.js").write_text("", encoding="utf-8")
+    (tmp_path / "framework" / "src" / "norway").mkdir(parents=True)
+    (tmp_path / "framework" / "src" / "norway" / "glossary.md").write_text(
+        GLOSSARY_MD, encoding="utf-8"
+    )
+
+    sources = load_sources(tmp_path, "norway")
+    index = build_search_index(**sources)
+
+    assert sources["glossary"] == [
+        ("access-tiers", "Access tiers A–D", "Each monitoring source is placed in one tier.")
+    ]
+    assert [item[3] for item in by_type(index, "term")] == ["norway/glossary#access-tiers"]
+    assert {"norway/about", "norway/glossary"} <= {item[3] for item in by_type(index, "page")}
+
+
+def test_load_sources_regional_glossary_defaults_to_empty(tmp_path: Path) -> None:
+    data = tmp_path / "site" / "data" / "belgium"
+    data.mkdir(parents=True)
+    (data / "index.json").write_text(
+        json.dumps({"generated_at": "2026-11-28T00:00:00+00:00", "works": [], "authors": []}),
+        encoding="utf-8",
+    )
+    (data / "institutions.json").write_text("[]", encoding="utf-8")
+    labels = tmp_path / "framework" / "src" / "components" / "shared"
+    labels.mkdir(parents=True)
+    (labels / "labels.js").write_text("", encoding="utf-8")
+
+    assert load_sources(tmp_path, "belgium")["glossary"] == []

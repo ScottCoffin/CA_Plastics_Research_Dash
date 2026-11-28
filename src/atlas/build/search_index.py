@@ -241,7 +241,7 @@ def build_search_index(
         else _topic_items(topic_labels or {}, matrix_labels or {}),
         "funder": _funder_items(grants or {}),
         "term": [
-            (term, excerpt, f"{REGION_PREFIX}glossary#{quote(term_id, safe='')}")
+            (term, excerpt, f"{region_prefix}glossary#{quote(term_id, safe='')}")
             for term_id, term, excerpt in glossary
         ],
         "resource": _resource_items(resources),
@@ -290,8 +290,16 @@ def load_sources(root: Path, region: str = DEFAULT_REGION_SLUG) -> dict[str, Any
                 ("Institutions", "institutions"),
                 ("Works and evidence map", "evidence"),
                 ("Collaboration network", "network"),
+                ("About", "about"),
+                ("Glossary", "glossary"),
             )
         ]
+        glossary_path = framework / "src" / region / "glossary.md"
+        glossary = (
+            parse_glossary(glossary_path.read_text(encoding="utf-8"))
+            if glossary_path.exists()
+            else []
+        )
         topic_labels = load_topic_labels(root / "site" / "assets" / "topics.js")
         tags = {tag for work in site_index.get("works", []) for tag in work.get("domain_tags", [])}
         topic_labels = {
@@ -310,7 +318,7 @@ def load_sources(root: Path, region: str = DEFAULT_REGION_SLUG) -> dict[str, Any
             "topic_labels": topic_labels,
             "matrix_labels": {},
             "grants": {},
-            "glossary": [],
+            "glossary": glossary,
             "resources": [],
             "region_prefix": prefix,
             "overview": (region.title(), "Home", f"{region}/"),

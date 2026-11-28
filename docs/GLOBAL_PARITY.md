@@ -99,6 +99,11 @@ affiliations. Regional owner and model labels and analytic lenses are unavailabl
 regional pages, published author profiles, institutions, and topics. Topic results open the
 regional author list with the tag selected. California retains its own published search index.
 
+GP-10b adds `/norway|belgium/about` and `/norway|belgium/glossary` (hand-written; Belgium mirrors Norway with the region name changed).
+The region search index lists both pages and the region glossary terms. After assembling a site, run
+`scripts/check_region_links.py --site <dir>` next to GP-1: GP-1 covers only California routes, and this check
+fails on any static region link or anchor that does not resolve.
+
 ## 4. Slice plan (proposed GP-2..GP-10, owner's order)
 
 Each slice must pass the GP-1 California contract unchanged: route list, DOM smoke for each page, link-graph check

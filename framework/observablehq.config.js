@@ -124,10 +124,12 @@ const REGION_SHELLS = {
   norway: {label: "Norway", path: "norway", routes: [
     ["Authors", "authors"], ["Institutions", "institutions"], ["Network", "network"],
     ["Topics", "topics"], ["Evidence", "evidence"], ["Search", "search"],
+    ["About", "about"], ["Glossary", "glossary"],
   ]},
   belgium: {label: "Belgium", path: "belgium", routes: [
     ["Authors", "authors"], ["Institutions", "institutions"], ["Network", "network"],
     ["Topics", "topics"], ["Evidence", "evidence"], ["Search", "search"],
+    ["About", "about"], ["Glossary", "glossary"],
   ]},
 };
 

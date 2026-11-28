@@ -1,34 +1,31 @@
-# Handoff — 2026-11-28 — VD-SM
+# Handoff — 2026-11-28 — GP-10b
 
 ## Done
 
-- The owner lifted California's design freeze and made the global `--pv-*` colors, Schibsted Grotesk and Martian Mono canonical (ADR-ATLAS-PLATFORM-DESIGN-2026-11-27). The shared regional shell now covers California's research routes and styleguide, keeps its local route menu and region-aware search, and uses the black global-logo footer. Classic and SEO profile surfaces adopt the approved shared appearance.
-- California route, data, feature, link and interaction contracts remain intact. The adopted regional pages retain metadata and favicon; postbuild uses one idempotent Schibsted preload and copies the canonical regional CSS and its self-hosted fonts into `framework/dist/assets/` for AT-5 package validation. Site assembly overlays the same canonical `site/assets/` sources.
-- Funding Sankey names include the visible SVG label first and full title details; heatmap names include visible counts; `#grants-basis` is a named keyboard-focusable scroll region. The runtime fixture checks that each displayed Sankey label begins its accessible name.
-- Integrated GP-1 passed all 17 routes and checked 257,655 links with zero broken. AT-5 package/build checks passed; production-style SEO generation and checks passed for 2,688 author pages and 209 institutions. Selected global pages and 7,934 California/Norway/Belgium data files matched baseline. Whole-repository Ruff and Markdown link checks passed. VD-SM is complete.
+- Norway and Belgium now have About and Glossary pages (`framework/src/<region>/about.md`, `glossary.md`). The glossary has 28 region terms led by "unscreened query hit" and leaves out California-only terms (CA-led, CA-sampled, m-quotient, rising percentile, monitoring tiers). The About page covers how works are found, topic tags, what is not shown yet, data sources, citation (Zenodo title "CA Plastics Research Atlas") and corrections.
+- Region menus and footers list About and Glossary (`REGION_SHELLS` in `framework/observablehq.config.js`). The region index header, the author term help and the region profile footer (`scripts/build_region_profiles.py`) point to the region pages instead of California's. The author term help no longer explains the hidden California-only filters.
+- The region search index adds both pages and the region glossary terms. Term links use the region prefix; California's index is unchanged (`--check` current).
+- New `scripts/check_region_links.py --site <assembled>` (with tests) checks static same-site links and anchors on region pages. Before the fix it found the profile footer's broken `../about#how-to-cite`; now 22 pages, 1,374 links, 0 problems.
 
 ## State of the repo
 
-- Build and assemble with `cd framework && npm run build && cd ..` and `py -3.14 scripts/assemble_site.py --site site --dist framework/dist --out scratch/vd_sm_site`.
-- Check the Observable package with `py -3.14 scripts/check_at5.py --dist dist`.
-- Run `py -3.14 scripts/check_gp1_contract.py --site scratch/vd_sm_site`; it passed for 17 routes and 257,655 links with zero broken. Keep California route, content, link, data-path, interaction, runtime and overflow checks active. The appearance exception is specific to VD-SM; later GP slices retain the historical California-preservation requirement. `--screenshots <dir>` is optional for side-by-side review; no GP-1 re-record is needed.
-- Chromium review covered California research routes, both evidence selection modes, classic/SEO profiles, and representative global pages at 1440 px and 390 px. AT-5 and SEO page generation/checks passed as above.
-- Focused Node checks and runtime fixture passed. Focused shell/Funding pytest passed with the built-page check enabled; Ruff lint/format and documentation links passed. Before pushing, run the strict clean-worktree full-suite gate and confirm the worktree is clean. After pushing, check hosted CI and the Pages deployment, then confirm the deployed site.
-- On this Windows checkout, if `py` is inaccessible, use `C:/Users/scoff/AppData/Local/Python/pythoncore-3.14-64/python.exe`; set pytest `--basetemp` outside the workspace. A local Observable build may fail when esbuild cannot traverse `../..` under the sandbox; the lead's assembled build is the integrated verification path.
+- Build: `cd framework && npm run build && cd ..`, then `py -3.14 scripts/assemble_site.py --site site --dist framework/dist --out scratch/gp10b_site`.
+- GP-1 passed (17 routes). Region link check passed. Chromium (1440 and 390 px): the four new pages and Norway authors have no page errors and no overflow, and the menus list About and Glossary. AT-5, Ruff, doc links, all scaffolds, the public-text check on built region pages and the full pytest suite passed; the strict clean-worktree gate ran before the push.
+- California's compiled pages were not byte-compared this slice. The only shared change is the Norway/Belgium route arrays in the config, and GP-1 passed.
 
 ## Next task (suggested)
 
-- Re-read TODO, owner direction and dependencies to choose the next checkpoint. Do not restart GP-10a or choose an arbitrary task.
+- The GP slices still open (GP-6 policy, GP-7 funding, GP-9 monitoring) need region sources from local collaborators or the owner. Agent-only follow-ups: carry author IDs in the region `works_detail` so table links match by ID (GP-8b follow-up); per-region feed or SEO pages (rest of GP-10). Re-read TODO and owner priorities before choosing.
 
 ## Gotchas the next agent must know
 
-- GP-1's appearance exception is deliberate and applies only to VD-SM. Preserve the functional/data contract; keep historical California preservation for all other GP slices.
-- Preserve the global token values and self-hosted font files. California header search relies on `data-atlas-site-search` and its route pathname to select the California search index.
+- `check_public_text.py` flags the `import {mountExperts}` code line when it is pointed at region Markdown sources; run it on built HTML, as CI does.
+- Python `write_text` on this Windows checkout writes CRLF; write bytes or strip `` before staging.
 
 ## Needs owner input
 
-- Optional visual review H25 remains in the existing VD-12 workflow; it does not gate VD-SM. Other owner items remain in [HUMAN_TASKS.md](HUMAN_TASKS.md), including H39. H64 remains deferred until a budget exists.
+- No new items. The existing items in [HUMAN_TASKS.md](HUMAN_TASKS.md) still stand (H39, H28, optional H58; H64 deferred).
 
 ## Files that are large or unsafe to read whole
 
-- `site/data/` — use the specific region payload or builder/check command; do not bulk-read.
+- `site/data/`: use the specific region payload or builder `--check`.

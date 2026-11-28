@@ -23,18 +23,8 @@ PROFILE_CSS = ROOT / "site" / "assets" / "pv-profile.css"
 REGIONS = ("norway", "belgium")
 
 # (old, new, expected count). "{slug}" is replaced by the region slug.
+# Footer About, Glossary and How to cite stay relative: each region has its own pages.
 SUBSTITUTIONS: tuple[tuple[str, str, int], ...] = (
-    ('<li><a href="./about">About</a></li>', '<li><a href="../california/about">About</a></li>', 1),
-    (
-        '<li><a href="./glossary">Glossary</a></li>',
-        '<li><a href="../california/glossary">Glossary</a></li>',
-        1,
-    ),
-    (
-        '<li><a href="./about#how-to-cite">How to cite</a></li>',
-        '<li><a href="../about#how-to-cite">How to cite</a></li>',
-        1,
-    ),
     (
         'S.badgesPromise = fetchJson("../data/california/expert_badges.json").catch(() => null);',
         "S.badgesPromise = Promise.resolve(null);",

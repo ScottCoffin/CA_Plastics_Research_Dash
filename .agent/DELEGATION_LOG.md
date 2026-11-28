@@ -284,3 +284,5 @@ sessions and $0 incremental paid API/model or external-service spend.
 | 2026-11-26 | GRP-NAME-FIX | Codex Luna | Optional tagging field and runtime coverage | Implemented UI; lead added export guard and ran full gates | 1 session |
 | 2026-11-26 | BFFP-REFRESH roster | Codex Luna | Additive ingestion, stable IDs and fixtures | Lead reviewed and tested 202 focused roster/admission/build cases | 1 session |
 | 2026-11-26 | BFFP-REFRESH Actions | Codex Luna | Scheduled guarded publication and operator documentation | Lead checked YAML, Bash and live browser extraction | 1 session |
+| 2026-11-28 | GP-10b pages | haiku-developer | Norway/Belgium About and Glossary pages | Lead restored "California atlas" wording and the Zenodo title in the citation | 1 dispatch |
+| 2026-11-28 | GP-10b code | haiku-developer | Region search terms/pages and `check_region_links.py` with tests | Lead reviewed diff, normalised line endings, rebuilt indexes | 1 dispatch |
