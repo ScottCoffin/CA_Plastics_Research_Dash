@@ -17,7 +17,7 @@
 
 ## Gotchas the next agent must know
 
-- Codex `workspace-write` (config `[windows] sandbox = "elevated"`) runs as a separate sandbox user: it cannot launch `py.exe` (Python lives in the owner's `AppData\Local\Python`) and vitest/wrangler fail with "Access is denied". The lead runs Python checks and `cd worker && npm test`.
+- Codex `workspace-write` runs as sandbox user `CodexSandboxOffline`: the `py` launcher fails there, but the full interpreter path runs pytest, and `npx vitest run <file>` works (probed 2026-11-28). The full Worker suite failed once inside Codex with "Access is denied"; the lead ran it (246 passed). Put the interpreter path in Codex briefs.
 - Two local-only pytest failures (`test_ambassador_data` and `test_bq24_denominators` `--check`) come from ignored local data; they pass in a clean worktree and in CI.
 - Python `write_text` writes CRLF on this checkout; write bytes.
 
