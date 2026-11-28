@@ -213,17 +213,44 @@ def test_author_files_follow_the_california_layout():
         assert payload["author"]["h_index"] is None and payload["author"]["m_quotient"] is None
         assert len(payload["works"]) >= rx.MIN_AUTHOR_WORKS
         for work in payload["works"]:
-            assert set(work) == rx.AUTHOR_FILE_WORK_KEYS
+            assert rx.AUTHOR_FILE_WORK_REQUIRED_KEYS <= set(work) <= rx.AUTHOR_FILE_WORK_KEYS
             assert author_id in [a["id"] for a in work["authors"]]
 
 
 def test_author_file_key_sets_match_california_fixture():
     assert set(CA_KEYS["author_file_top"]) == rx.AUTHOR_FILE_TOP_KEYS
     assert set(CA_KEYS["author_file_author"]) == rx.AUTHOR_FILE_KEYS
-    # Region works add only the screening key and the author names; the rest is California's.
-    assert set(CA_KEYS["author_file_work"]) | {"author_names", "screening_status"} == (
-        rx.AUTHOR_FILE_WORK_KEYS
-    )
+    # Region author-file works carry a subset of California's work keys (GP-SCALE-2 slimming).
+    assert rx.AUTHOR_FILE_WORK_KEYS <= set(CA_KEYS["author_file_work"])
+    assert rx.AUTHOR_FILE_WORK_REQUIRED_KEYS <= rx.AUTHOR_FILE_WORK_KEYS
+
+
+def test_author_file_works_omit_null_keys_and_unread_keys():
+    export = _export()
+    unread = {"author_names", "screening_status", "pub_date", "type", "primary_topic", "license"}
+    works = [w for payload in export.author_files.values() for w in payload["works"]]
+    assert works
+    for work in works:
+        assert not unread & set(work)
+        for key, value in work.items():
+            assert value is not None or key in rx.AUTHOR_FILE_WORK_REQUIRED_KEYS
+        assert "ca_led" not in work and "plastic_related" not in work
+        assert isinstance(work["author_ids"], list)
+
+
+def test_validate_structure_accepts_slim_author_rows_and_rejects_unknown_key(tmp_path):
+    out = tmp_path / "norway"
+    rx.write_export(out, _export())
+    assert rx.validate_structure(out) == []
+    path = sorted((out / "authors").glob("*.json"))[0]
+    payload = json.loads(path.read_text(encoding="utf-8"))
+    original = payload["works"][0].copy()
+    payload["works"][0]["screening_status"] = "screened"
+    path.write_bytes(rx.encode(payload))
+    assert any(f"authors/{path.name} work keys" in p for p in rx.validate_structure(out))
+    payload["works"][0] = {k: v for k, v in original.items() if k != "title"}
+    path.write_bytes(rx.encode(payload))
+    assert any(f"authors/{path.name} work keys" in p for p in rx.validate_structure(out))
 
 
 def test_null_california_only_fields_and_region_values():

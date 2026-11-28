@@ -229,7 +229,31 @@ MIN_AUTHOR_WORKS = 2
 AUTHOR_FILES_FOLDER = "authors"
 AUTHOR_FILE_TOP_KEYS = frozenset({"author", "schema_version", "works"})
 AUTHOR_FILE_KEYS = INDEX_AUTHOR_KEYS | {"affiliation_history", "citations_by_year"}
-AUTHOR_FILE_WORK_KEYS = FULL_WORK_KEYS | {"author_count", "authors", "author_institution_ids"}
+# Author-file works carry only the keys the profile drawer and the expert pages read (GP-SCALE-2).
+# A key whose value is None is omitted, except the always-kept keys below.
+AUTHOR_FILE_WORK_KEYS = frozenset(
+    {
+        "abstract",
+        "author_count",
+        "author_ids",
+        "author_institution_ids",
+        "authors",
+        "ca_any_author",
+        "ca_led",
+        "cited_by_count",
+        "doi",
+        "domain_tags",
+        "facet_tags",
+        "institution_ids",
+        "journal",
+        "oa_url",
+        "plastic_related",
+        "title",
+        "work_id",
+        "year",
+    }
+)
+AUTHOR_FILE_WORK_REQUIRED_KEYS = frozenset({"authors", "author_ids", "title", "work_id", "year"})
 
 WORK_COLUMNS = [
     "work_id",
@@ -743,7 +767,12 @@ def _author_files(
         )
         works = []
         for wid in ordered_works:
-            work = dict(full_work[wid])
+            work = {
+                k: v
+                for k, v in full_work[wid].items()
+                if k in AUTHOR_FILE_WORK_KEYS
+                and (v is not None or k in AUTHOR_FILE_WORK_REQUIRED_KEYS)
+            }
             work["author_count"] = len(work_authors[wid])
             work["authors"] = [{"id": a, "name": n} for a, n in work_authors[wid] if a]
             work["author_institution_ids"] = sorted(
@@ -754,7 +783,9 @@ def _author_files(
                 }
                 - {None}
             )
-            assert set(work) == AUTHOR_FILE_WORK_KEYS, "author work keys drifted"
+            assert AUTHOR_FILE_WORK_REQUIRED_KEYS <= set(work) <= AUTHOR_FILE_WORK_KEYS, (
+                "author work keys drifted"
+            )
             works.append(work)
         history = [
             {"id": inst, "name": inst_name[inst], "years": sorted(inst_years[inst])}
@@ -942,7 +973,10 @@ def validate_structure(out_dir: str | Path) -> list[str]:
         if set(payload) != AUTHOR_FILE_TOP_KEYS or set(payload["author"]) != AUTHOR_FILE_KEYS:
             problems.append(f"authors/{path.name} keys differ from the reference layout")
             continue
-        if any(set(w) != AUTHOR_FILE_WORK_KEYS for w in payload["works"]):
+        if any(
+            not AUTHOR_FILE_WORK_REQUIRED_KEYS <= set(w) <= AUTHOR_FILE_WORK_KEYS
+            for w in payload["works"]
+        ):
             problems.append(f"authors/{path.name} work keys differ from the reference layout")
     for path in files:
         payload = json.loads(path.read_text(encoding="utf-8"))

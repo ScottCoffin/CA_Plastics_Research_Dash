@@ -133,6 +133,8 @@ no `regions/<slug>/region.yml` gets six empty local sections that invite a local
 | Norway (for comparison) | 1,402 | | 17.5 MB | 1.8 MB | 12.8 |
 | Belgium (for comparison) | 1,260 | | 13.8 MB | 1.5 MB | 11.2 |
 
+After slice 2 (GP-SCALE-2, 2026-11-28): author files drop the keys no page reads (for example `author_names`, `pub_date`, `type`, `license`, `screening_status`) and omit null-valued work keys, keeping `work_id`, `title`, `year`, `authors` and `author_ids` always. What the pages show does not change; `validate_structure` enforces the new key sets. Author files, bytes on disk (decimal MB): Thailand 6.05 MB to 4.09 MB (about 32% less), Norway 11.73 to 8.12, Belgium 8.80 to 5.99, Kenya 1.34 to 0.93, Iceland 0.47 to 0.33, Fiji 0.20 to 0.14, Laos 69 KB to 45 KB, Bhutan 14 KB to 10 KB; all 12 regions 28.7 MB to 19.7 MB. Region totals in the table's units (MiB): Thailand 12.5 to 10.7 MiB (8.3 to 7.0 KiB per work), Norway 17.5 to 14.0 MiB. Only `authors/` files changed in content.
+
 What this shows:
 
 - A region costs about 11 KB with no works and then **8 to 13 KB per work**; author files (`authors/`) are the
