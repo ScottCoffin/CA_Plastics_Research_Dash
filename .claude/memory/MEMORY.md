@@ -4,7 +4,7 @@
 - [OpenAlex daily budget](openalex-daily-budget.md): owner allows up to the free $1/day OpenAlex limit every day
 - [Review apps for >10 cases](review-apps-over-10-cases.md) — any human review over 10 cases ships with a Streamlit app, not a CSV to edit
 - [Owner standing reminders](owner-standing-reminders.md) — remind every session of the "Do now" items in .agent/HUMAN_TASKS.md; keep that file current
-- [Route workers by runtime](route-workers-by-runtime.md) — Python to Haiku, JS/front end to Codex Luna, discovery to a scout; Codex cannot run py.exe here
+- [Route workers by runtime](route-workers-by-runtime.md) — Python to Haiku, JS to Codex Luna (maximise it; review its diffs), Terra/Sol only to escalate; Codex sandbox recipe
 - [Delegate to Haiku first](delegate-to-haiku-first.md) — cost efficiency: every spawned agent gets model haiku (Impeccable agents too); lead only integrates/gates/commits
 - [Plastiverse Live logo and palette](plastiverse-logo-brand.md) — main logo file, palette, and the prompt file for variants
 - [OpenAlex: verified facts over spec](openalex-verified-facts-over-spec.md) — for OpenAlex limits/costs follow repo-verified facts, not spec claims (A3-C1)
