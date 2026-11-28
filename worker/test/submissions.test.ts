@@ -247,6 +247,50 @@ describe("export feed", () => {
     }
   });
 
+  it("keeps multi-region answer exports equal to the former per-region queries", async () => {
+    (env as unknown as Record<string, string>).EXPORT_TOKEN = EXPORT_TOKEN;
+    try {
+      const [ca1, ca2, no1, no2] = await Promise.all([
+        seedAmbassador({ region: "california" }), seedAmbassador({ region: "california" }),
+        seedAmbassador({ region: "norway" }), seedAmbassador({ region: "norway" }),
+      ]);
+      const data = [
+        [ca1.id, "california", CASE, "agree", null, 101], [ca2.id, "california", CASE, "agree", null, 102],
+        [no1.id, "norway", OTHER_CASE, "disagree", "different", 201], [no2.id, "norway", OTHER_CASE, "disagree", "different", 202],
+      ];
+      for (const [id, region, caseId, value, correct, at] of data) {
+        await env.DB.prepare(
+          "INSERT INTO case_answers (ambassador_id, region, case_id, answer, correct_value, answered_at) VALUES (?1, ?2, ?3, ?4, ?5, ?6)",
+        ).bind(id, region, caseId, value, correct, at).run();
+      }
+
+      const oldBehavior: { region: string; case_id: string; answer: string; correct_value: string | null; answered_at: number }[] = [];
+      for (const region of ["california", "norway"]) {
+        const latest = await env.DB.prepare(
+          "SELECT ca.case_id, MAX(ca.answered_at) AS at FROM case_answers ca JOIN ambassadors a ON a.id = ca.ambassador_id " +
+            "WHERE ca.region = ?1 AND ca.answer <> 'unsure' AND a.status = 'active' GROUP BY ca.case_id",
+        ).bind(region).all<{ case_id: string; at: number }>();
+        const byCase = await env.DB.prepare(
+          "SELECT ca.case_id, ca.answer, ca.correct_value, COUNT(*) AS n FROM case_answers ca JOIN ambassadors a ON a.id = ca.ambassador_id " +
+            "WHERE ca.region = ?1 AND ca.answer <> 'unsure' AND a.status = 'active' " +
+            "GROUP BY ca.case_id, ca.answer, ca.correct_value HAVING COUNT(*) >= 2",
+        ).bind(region).all<{ case_id: string; answer: string; correct_value: string | null }>();
+        const grouped = new Map<string, typeof byCase.results>();
+        for (const row of byCase.results) grouped.set(row.case_id, [...(grouped.get(row.case_id) || []), row]);
+        for (const row of latest.results) {
+          const matches = grouped.get(row.case_id) || [];
+          if (row.at >= 0 && matches.length === 1) oldBehavior.push({region, case_id: row.case_id, answer: matches[0].answer, correct_value: matches[0].correct_value, answered_at: row.at});
+        }
+      }
+      const response = await req("GET", "/export/approved?since=0", undefined, undefined, { Authorization: `Bearer ${EXPORT_TOKEN}` });
+      expect(response.status).toBe(200);
+      const body = await response.json() as { case_answers: typeof oldBehavior };
+      expect(body.case_answers).toEqual(oldBehavior);
+    } finally {
+      delete (env as unknown as Record<string, string>).EXPORT_TOKEN;
+    }
+  });
+
   it("validates since", async () => {
     (env as unknown as Record<string, string>).EXPORT_TOKEN = EXPORT_TOKEN;
     try {

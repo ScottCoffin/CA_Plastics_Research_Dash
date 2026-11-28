@@ -4,13 +4,16 @@
 // invitation link per screen visit (POST /invitations); the Atlas never shows, asks for or stores co-authors'
 // email addresses: the ambassador adds the address in their own email program. Pure helpers are exported for
 // tests/framework_ambassador_invite_runtime.mjs and touch no DOM at import time. No browser storage is used.
-import {escapeHtml, regionFileUrl} from "./atlas.js";
+import {escapeHtml, globalDataUrl, regionFileUrl} from "./atlas.js";
+import {ATLAS_REGIONS} from "./region_registry.js";
 
 export const MAX_ROWS = 50;
-/** Order in which regions are named in eligibility sentences; each has an ambassador_institutions.json file. */
-const REGION_SLUGS = ["california", "norway", "belgium"];
-/** Display names of the regions (same as REGION_NAMES in ambassador_signup.js; kept here so this module does not load the workspace). */
-const REGION_NAMES = {belgium: "Belgium", california: "California", norway: "Norway"};
+/** Display names come from the generated registry; this module deliberately does not import the workspace. */
+const REGION_NAMES = Object.freeze(Object.fromEntries(ATLAS_REGIONS.map(({slug, name}) => [slug, name])));
+export function offeredRegionSlugs(index) {
+  const offered = new Set((Array.isArray(index?.regions) ? index.regions : []).map((region) => region?.slug));
+  return ATLAS_REGIONS.map(({slug}) => slug).filter((slug) => offered.has(slug));
+}
 const AUTHOR_ID = /^[A-Za-z0-9_-]+$/;
 const NOT_IN_ATLAS = "Your co-authors are not in the Atlas yet, so there is no list to show. You can still invite them with one general invitation.";
 const COULD_NOT_LOAD = "Your co-authors could not be loaded just now. Try again in a few minutes. You can still invite them with one general invitation.";
@@ -39,24 +42,28 @@ export function coAuthors(authorFile, selfId) {
 }
 
 /** Region slugs whose eligible institution set contains any of the given institution ids. */
-export function eligibleRegions(institutionIds, eligibleBySlug) {
+export function eligibleRegions(institutionIds, eligibleBySlug, offeredRegions) {
   const ids = Array.isArray(institutionIds) ? institutionIds : [];
-  return Object.keys(eligibleBySlug || {}).filter((slug) => ids.some((id) => eligibleBySlug[slug].has(id)));
+  const offered = new Set(offeredRegions || []);
+  return ATLAS_REGIONS.map(({slug}) => slug).filter((slug) =>
+    offered.has(slug) && eligibleBySlug?.[slug] instanceof Set && ids.some((id) => eligibleBySlug[slug].has(id)),
+  );
 }
 
 /** Rows for the first `limit` co-authors: {id, name, shared, institution, regions}. */
-export function coAuthorRows(list, indexAuthors, eligibleBySlug, regionNames, limit = MAX_ROWS) {
+export function coAuthorRows(list, indexAuthors, eligibleBySlug, regionNames, offeredRegions, limit = MAX_ROWS) {
   const byId = new Map((Array.isArray(indexAuthors) ? indexAuthors : []).filter((a) => a?.author_id).map((a) => [a.author_id, a]));
   return (Array.isArray(list) ? list : []).slice(0, limit).map((person) => {
     const known = byId.get(person.id);
     const first = known?.primary_affiliations?.[0];
-    const regions = eligibleRegions(known?.institution_ids, eligibleBySlug).map((slug) => regionNames[slug] || slug);
+    const regions = eligibleRegions(known?.institution_ids, eligibleBySlug, offeredRegions).map((slug) => regionNames[slug] || slug);
     return {id: person.id, name: person.name, shared: person.shared, institution: first ? String(first) : null, regions};
   });
 }
 
 /** Rows from the Worker's GET /me/coauthors answer: {id, name, shared, institution, regions (region names)}. */
-export function rowsFromCoauthors(response, regionNames) {
+export function rowsFromCoauthors(response, regionNames, offeredRegions) {
+  const offered = new Set(offeredRegions || []);
   const list = Array.isArray(response?.coauthors) ? response.coauthors : [];
   return list.slice(0, MAX_ROWS).map((person) => {
     const regions = Array.isArray(person?.regions) ? person.regions : [];
@@ -65,7 +72,7 @@ export function rowsFromCoauthors(response, regionNames) {
       name: String(person?.name || person?.id || ""),
       shared: Number(person?.shared) || 0,
       institution: person?.institution ? String(person.institution) : null,
-      regions: regions.map((slug) => regionNames[slug] || slug),
+      regions: ATLAS_REGIONS.map(({slug}) => slug).filter((slug) => offered.has(slug) && regions.includes(slug)).map((slug) => regionNames[slug] || slug),
     };
   });
 }
@@ -169,6 +176,7 @@ export function mountInvite(host, ctx) {
   const root = host.querySelector("[data-iv-root]");
   const status = host.querySelector("[data-iv-status]");
   const fallback = host.querySelector("[data-iv-fallback]");
+  let offeredRegions = [];
   // One personal link per screen visit: the first Draft or Copy click asks the Worker, later clicks reuse it.
   let link = null;
   let linkRequest = null;
@@ -252,7 +260,7 @@ export function mountInvite(host, ctx) {
       renderGeneral(NOT_IN_ATLAS);
       return true;
     }
-    const rows = rowsFromCoauthors(data, REGION_NAMES);
+    const rows = rowsFromCoauthors(data, REGION_NAMES, offeredRegions);
     if (!rows.length) renderGeneral(NO_CO_AUTHORS);
     else renderList(rows, Number(data.total) || rows.length);
     return true;
@@ -268,19 +276,22 @@ export function mountInvite(host, ctx) {
     const people = coAuthors(file.data, authorId);
     const [index, ...eligible] = await Promise.all([
       loadJson(regionFileUrl("california", "index.json")),
-      ...REGION_SLUGS.map((slug) => loadJson(regionFileUrl(slug, "ambassador_institutions.json"))),
+      ...offeredRegions.map((slug) => loadJson(regionFileUrl(slug, "ambassador_institutions.json"))),
     ]);
     if (!root.isConnected) return;
     const eligibleBySlug = {};
-    REGION_SLUGS.forEach((slug, i) => {
+    offeredRegions.forEach((slug, i) => {
       eligibleBySlug[slug] = new Set(institutionIdsOf(eligible[i]));
     });
-    const rows = coAuthorRows(people, index.data?.authors, eligibleBySlug, REGION_NAMES);
+    const rows = coAuthorRows(people, index.data?.authors, eligibleBySlug, REGION_NAMES, offeredRegions);
     if (!rows.length) return renderGeneral(NO_CO_AUTHORS);
     return renderList(rows, people.length);
   }
 
   async function load() {
+    const regionIndex = await loadJson(globalDataUrl("ambassador_regions.json"));
+    if (!regionIndex.ok || !regionIndex.data) return renderGeneral(COULD_NOT_LOAD);
+    offeredRegions = offeredRegionSlugs(regionIndex.data);
     if (typeof ctx?.api === "function" && (await loadFromWorker())) return;
     return loadFromStatic();
   }

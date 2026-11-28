@@ -185,8 +185,8 @@ def test_region_index_lists_only_regions_the_worker_accepts(tmp_path: Path) -> N
     assert spec.loader is not None
     spec.loader.exec_module(module)
     assert module.worker_regions() >= {"california", "norway", "belgium"}
-    fake = tmp_path / "eligibility.ts"
-    fake.write_text('export const REGIONS = ["norway"] as const;\n', encoding="utf-8")
+    fake = tmp_path / "deployed_regions.json"
+    fake.write_text(json.dumps({"regions": ["norway"]}), encoding="utf-8")
     assert module.worker_regions(fake) == frozenset({"norway"})
     registry = {
         "regions": [
@@ -197,3 +197,23 @@ def test_region_index_lists_only_regions_the_worker_accepts(tmp_path: Path) -> N
     # Bhutan has a generated page but no Worker support yet (GP-SCALE-2), so it is not listed.
     slugs = [r["slug"] for r in module.build(registry, frozenset({"norway"}))["regions"]]
     assert slugs == ["norway"]
+
+
+@pytest.mark.parametrize(
+    "content",
+    [None, "not json", '{"regions": "norway"}', '{"regions": ["Norway"]}', '{"other": []}'],
+)
+def test_worker_regions_rejects_missing_or_invalid_deployed_file(
+    tmp_path: Path, content: str | None
+) -> None:
+    import importlib.util
+
+    spec = importlib.util.spec_from_file_location("build_ambassador_regions", BUILD)
+    module = importlib.util.module_from_spec(spec)
+    assert spec.loader is not None
+    spec.loader.exec_module(module)
+    fake = tmp_path / "deployed_regions.json"
+    if content is not None:
+        fake.write_text(content, encoding="utf-8")
+    with pytest.raises(ValueError):
+        module.worker_regions(fake)

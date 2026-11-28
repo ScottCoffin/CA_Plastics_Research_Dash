@@ -4,7 +4,7 @@ import { REGIONS, type Region } from "./eligibility";
 import { keyedHash, sha256Hex } from "./crypto";
 import { exportPairs, exportReviews } from "./group_qa";
 import { json } from "./http";
-import { consensusByCase } from "./submissions";
+import { consensusByRegionCase } from "./submissions";
 
 /**
  * Constant-time comparison. Both values are hashed first, so the compare is over fixed-length digests and the
@@ -93,21 +93,20 @@ export async function handleExport(request: Request, env: Env, ctx: Ctx): Promis
     .all<{ id: number; region: string; domain: string; institution_type: string; payload: string; decided_at: number }>();
 
   // Consensus per case (not 'unsure'). Only cases whose latest agreeing answer is at or after `since` are exported.
+  const latestAnswers = await env.DB.prepare(
+    "SELECT ca.region, ca.case_id, MAX(ca.answered_at) AS at FROM case_answers ca JOIN ambassadors a ON a.id = ca.ambassador_id " +
+      "WHERE ca.answer <> 'unsure' AND a.status = 'active' GROUP BY ca.region, ca.case_id",
+  ).all<{ region: string; case_id: string; at: number }>();
+  const consensus = await consensusByRegionCase(env.DB);
+  const regionOrder = new Map((REGIONS as readonly Region[]).map((region, index) => [region, index]));
   const caseRows: { region: string; case_id: string; answer: string; correct_value: string | null; answered_at: number }[] = [];
-  for (const region of REGIONS as readonly Region[]) {
-    const latest = await env.DB.prepare(
-      "SELECT ca.case_id, MAX(ca.answered_at) AS at FROM case_answers ca JOIN ambassadors a ON a.id = ca.ambassador_id " +
-        "WHERE ca.region = ?1 AND ca.answer <> 'unsure' AND a.status = 'active' GROUP BY ca.case_id",
-    )
-      .bind(region)
-      .all<{ case_id: string; at: number }>();
-    const changed = new Map(latest.results.filter((r) => r.at >= since).map((r) => [r.case_id, r.at]));
-    if (changed.size === 0) continue;
-    const consensus = await consensusByCase(env.DB, region);
-    for (const [caseId, at] of changed) {
-      const agreed = consensus.get(caseId);
-      if (agreed) caseRows.push({ region, case_id: caseId, answer: agreed.answer, correct_value: agreed.correct_value, answered_at: at });
-    }
+  const changed = latestAnswers.results.filter((row) => row.at >= since && regionOrder.has(row.region as Region)).sort((a, b) =>
+    (regionOrder.get(a.region as Region) ?? Number.MAX_SAFE_INTEGER) - (regionOrder.get(b.region as Region) ?? Number.MAX_SAFE_INTEGER) ||
+    a.case_id.localeCompare(b.case_id),
+  );
+  for (const row of changed) {
+    const agreed = consensus.get(row.region)?.get(row.case_id);
+    if (agreed) caseRows.push({ region: row.region, case_id: row.case_id, answer: agreed.answer, correct_value: agreed.correct_value, answered_at: row.at });
   }
 
   return json({

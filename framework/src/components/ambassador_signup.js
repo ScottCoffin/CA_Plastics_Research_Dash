@@ -3,7 +3,8 @@
 // draws the steps. Pure helpers are exported for tests/framework_ambassador_signup_runtime.mjs and stay free of DOM
 // access at import time. Nothing personal is stored: no email in localStorage, and the query string is removed
 // from the URL after it is read.
-import {regionFileUrl} from "./atlas.js";
+import {globalDataUrl, regionFileUrl} from "./atlas.js";
+import {ATLAS_REGIONS} from "./region_registry.js";
 import {activeRegions, mountWorkspace} from "./ambassador_workspace.js";
 
 /** The one API base. Every Worker call goes through apiUrl() and api() below. */
@@ -16,7 +17,12 @@ export const TERMS_VERSION = "v1";
 export const STEP_COUNT = 4;
 export const MAX_PROPOSALS = 10;
 export const PROPOSE_REGION_HREF = "mailto:theplastiverse@gmail.com?subject=Propose%20a%20region";
-export const REGION_NAMES = {belgium: "Belgium", california: "California", norway: "Norway"};
+export const REGION_NAMES = Object.freeze(Object.fromEntries(ATLAS_REGIONS.map(({slug, name}) => [slug, name])));
+export function offeredRegionSlugs(index, atlasRegions = ATLAS_REGIONS) {
+  const known = new Set((Array.isArray(atlasRegions) ? atlasRegions : []).map((region) => region?.slug));
+  return (Array.isArray(index?.regions) ? index.regions : []).map((region) => region?.slug)
+    .filter((slug) => typeof slug === "string" && known.has(slug));
+}
 
 const PENDING = "PENDING-OWNER";
 const EMAIL_RE = /^[^\s@]{1,64}@[^\s@]{1,253}\.[^\s@]{2,}$/;
@@ -86,10 +92,10 @@ export function eligibleTicked(checklist, ticked) {
 }
 
 /** Regions tied to the ticked eligible institutions, in alphabetical order. Nothing is preselected. */
-export function regionsFor(checklist, ticked) {
+export function regionsFor(checklist, ticked, offeredRegions) {
   const set = new Set();
   for (const item of eligibleTicked(checklist, ticked)) for (const region of item.regions || []) set.add(region);
-  return [...set].sort();
+  return [...set].filter((region) => (offeredRegions || []).includes(region)).sort();
 }
 
 /** Keeps only the selected regions that are still offered (going back and changing institutions). */
@@ -103,8 +109,8 @@ export const REGIONS_EVENT = "amb:regions";
  * The regions the map shows during sign-up. suggested: the regions of the ticked eligible institutions plus the region
  * of an unlisted institution proposal. chosen: the ticked regions that are suggested (never more than suggested).
  */
-export function signupRegionState({checklist, ticked, regions, unlisted = null}) {
-  const suggested = [...new Set([...regionsFor(checklist, ticked), ...(unlisted?.region ? [unlisted.region] : [])])].sort();
+export function signupRegionState({checklist, ticked, regions, unlisted = null, offeredRegions}) {
+  const suggested = [...new Set([...regionsFor(checklist, ticked, offeredRegions), ...(unlisted?.region && offeredRegions?.includes(unlisted.region) ? [unlisted.region] : [])])].sort();
   return {suggested, chosen: keepSelected(regions, suggested).sort()};
 }
 
@@ -143,8 +149,9 @@ export function checkInstitutions({ticked, proposals, checklist, unlisted = null
   return [];
 }
 
-export function checkRegions({regions, eligibleCount}) {
-  if (eligibleCount > 0 && (regions || []).length === 0) {
+export function checkRegions({regions, eligibleCount, offeredRegions}) {
+  const choices = (regions || []).filter((region) => (offeredRegions || []).includes(region));
+  if (eligibleCount > 0 && (offeredRegions || []).length > 0 && choices.length === 0) {
     return [{field: "signup-regions", message: "Choose at least one region."}];
   }
   return [];
@@ -206,7 +213,7 @@ export function unlistedPayload({name, url, domain}) {
 }
 
 /** Checks the unlisted-institution form. `suffixes` are the trusted suffixes of the chosen region. */
-export function checkUnlisted({name, url, region, domain}, suffixes) {
+export function checkUnlisted({name, url, region, domain}, suffixes, offeredRegions) {
   const errors = [];
   const trimmedName = String(name || "").trim();
   const web = String(url || "").trim();
@@ -215,7 +222,7 @@ export function checkUnlisted({name, url, region, domain}, suffixes) {
   if (web && (web.length > 300 || !HTTPS_URL_RE.test(web))) {
     errors.push({field: "unl-url", message: "Enter a web address starting with https://, or leave it empty."});
   }
-  if (!Object.prototype.hasOwnProperty.call(REGION_NAMES, region)) errors.push({field: "unl-region", message: "Choose a region."});
+  if (!(offeredRegions || []).includes(region)) errors.push({field: "unl-region", message: "Choose a region."});
   const host = String(domain || "").trim().toLowerCase();
   if (!host) {
     errors.push({field: "unl-domain", message: "Enter the email domain your institution uses, such as oehha.ca.gov."});
@@ -266,6 +273,7 @@ export function profileBody({name, creditPublic}) {
 // ---- DOM ----------------------------------------------------------------------------------------------------
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
 const regionLabel = (slug) => REGION_NAMES[slug] || slug;
+let offeredRegions = [];
 
 /** One API helper for the Worker. Always sends credentials; always parses the JSON body; never throws. */
 // Exported for ambassador_workspace.js, which calls the Worker through this same helper (credentials included).
@@ -334,7 +342,7 @@ function emitRegions(detail) {
 }
 function publishRegions() {
   emitRegions(flow.profile
-    ? signupRegionState({checklist: flow.profile.institutions, ticked: flow.ticked, regions: flow.regions, unlisted: flow.unlisted})
+    ? signupRegionState({checklist: flow.profile.institutions, ticked: flow.ticked, regions: flow.regions, unlisted: flow.unlisted, offeredRegions})
     : {suggested: [], chosen: []});
 }
 /** The sign-up has ended or was cancelled: the map drops its highlight. */
@@ -434,7 +442,7 @@ function unlistedHTML(noEligible) {
     : `<div class="field"><label for="unl-name">Institution name</label><input id="unl-name" type="text" maxlength="200" autocomplete="organization"></div>
         <div class="field"><label for="unl-url">Website (optional)</label><input id="unl-url" type="url" maxlength="300" placeholder="https://" autocomplete="url"></div>
         <div class="field"><label for="unl-region">Region</label><select id="unl-region" class="mod-select">
-          <option value="">Choose a region</option>${Object.keys(REGION_NAMES).map((slug) => `<option value="${esc(slug)}">${esc(regionLabel(slug))}</option>`).join("")}
+          <option value="">Choose a region</option>${offeredRegions.map((slug) => `<option value="${esc(slug)}">${esc(regionLabel(slug))}</option>`).join("")}
         </select></div>
         <div class="field"><label for="unl-domain">Work email domain</label><input id="unl-domain" type="text" maxlength="253" placeholder="oehha.ca.gov" autocomplete="off" spellcheck="false" aria-describedby="unl-domain-hint">
           <p class="hint" id="unl-domain-hint">Choose a region to see which email domains can confirm it.</p></div>
@@ -482,7 +490,7 @@ function stepInstitutions() {
 }
 
 function stepRegions() {
-  const available = regionsFor(flow.profile.institutions, flow.ticked);
+  const available = regionsFor(flow.profile.institutions, flow.ticked, offeredRegions);
   flow.regions = keepSelected(flow.regions, available);
   const hasEligible = eligibleTicked(flow.profile.institutions, flow.ticked).length > 0;
   const choice = available.length
@@ -507,6 +515,16 @@ async function loadRegionFiles(slugs) {
     files[slug] = response?.ok ? await response.json().catch(() => null) : null;
   }));
   return files;
+}
+
+async function loadOfferedRegions() {
+  try {
+    const response = await fetch(globalDataUrl("ambassador_regions.json"), {cache: "no-cache"});
+    if (!response.ok) return null;
+    return offeredRegionSlugs(await response.json());
+  } catch {
+    return null;
+  }
 }
 
 async function loadDomains(ticked, checklist) {
@@ -660,11 +678,18 @@ function showAccount(ambassador, focus = true) {
 }
 
 async function startSignup() {
-  const [response, files] = await Promise.all([api("/signup/profile"), loadRegionFiles(Object.keys(REGION_NAMES))]);
+  offeredRegions = [];
+  const [response, offered] = await Promise.all([
+    api("/signup/profile"),
+    loadOfferedRegions(),
+  ]);
   if (!response.ok) {
     const again = response.error === "not_signed_in" ? orcidLink("Sign up with ORCID") : retryButton;
     return showMessage("We could not start your sign-up", errorText(response.error), again);
   }
+  if (offered === null) return showMessage("We could not start your sign-up", "The region list could not be loaded. Try again in a few minutes.", retryButton);
+  offeredRegions = offered;
+  const files = await loadRegionFiles(offeredRegions);
   flow = freshFlow();
   for (const slug of Object.keys(REGION_NAMES)) flow.suffixes[slug] = trustedSuffixesFor(files[slug]);
   flow.profile = response.data;
@@ -698,7 +723,7 @@ function addProposal() {
 async function submitRegions(form) {
   captureStep();
   const eligibleCount = eligibleTicked(flow.profile.institutions, flow.ticked).length;
-  const errors = checkRegions({regions: flow.regions, eligibleCount});
+  const errors = checkRegions({regions: flow.regions, eligibleCount, offeredRegions});
   if (errors.length) return showErrors(errors);
   return sendClaims(form, "signup-regions");
 }
@@ -735,7 +760,7 @@ function addUnlisted() {
     region: $("#unl-region")?.value ?? "",
     domain: $("#unl-domain")?.value ?? "",
   };
-  const errors = checkUnlisted(values, flow.suffixes[values.region] || []);
+  const errors = checkUnlisted(values, flow.suffixes[values.region] || [], offeredRegions);
   if (errors.length) return showErrors(errors);
   flow.unlisted = {name: values.name.trim(), url: values.url.trim(), region: values.region, domain: values.domain.trim().toLowerCase()};
   renderStep(2);

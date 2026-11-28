@@ -1,12 +1,9 @@
-import california from "../../site/data/california/ambassador_institutions.json";
-import norway from "../../site/data/norway/ambassador_institutions.json";
-import belgium from "../../site/data/belgium/ambassador_institutions.json";
+import { REGIONS, REGION_FILES, type Region } from "./regions.generated";
+export { REGIONS, type Region } from "./regions.generated";
 
-// Bundled at build time (slice 1). The three amb-v1 files are the published allowlists; owner
-// overrides are already applied in them (regions/<slug>/ambassador_domains.csv).
-
-export const REGIONS = ["california", "norway", "belgium"] as const;
-export type Region = (typeof REGIONS)[number];
+// Bundled at build time: one amb-v1 allowlist per atlas region, listed in the generated
+// regions.generated.ts (scripts/build_region_routes.py, GP-SCALE-4). Owner overrides are already
+// applied in them (regions/<slug>/ambassador_domains.csv).
 
 interface AllowlistFile {
   schema: string;
@@ -47,27 +44,24 @@ export const DOMAIN_RE = /^(?=.{3,253}$)([a-z0-9-]+\.)+[a-z]{2,}$/;
 /** Suffixes are lowercase labels joined by dots; a bare top-level label such as "gov" or "edu" is allowed. */
 const SUFFIX_RE = /^[a-z0-9-]+(\.[a-z0-9-]+)*$/;
 
-const TRUSTED: Record<Region, string[]> = {
-  california: trustedList(california as AllowlistFile),
-  norway: trustedList(norway as AllowlistFile),
-  belgium: trustedList(belgium as AllowlistFile),
-};
+const TRUSTED = Object.fromEntries(REGIONS.map((region) => [
+  region,
+  trustedList(REGION_FILES[region] as AllowlistFile),
+])) as Record<Region, string[]>;
 
 function trustedList(file: AllowlistFile): string[] {
   return (file.trusted_email_suffixes ?? []).filter((s) => typeof s === "string" && s.length <= 253 && SUFFIX_RE.test(s));
 }
 
-const ALLOWLISTS: Record<Region, Map<string, { id: string; name: string }>> = {
-  california: buildAllowlist(california as AllowlistFile),
-  norway: buildAllowlist(norway as AllowlistFile),
-  belgium: buildAllowlist(belgium as AllowlistFile),
-};
+const ALLOWLISTS = Object.fromEntries(REGIONS.map((region) => [
+  region,
+  buildAllowlist(REGION_FILES[region] as AllowlistFile),
+])) as Record<Region, Map<string, { id: string; name: string }>>;
 
-const NAMES: Record<Region, Map<string, string>> = {
-  california: institutionNames(california as AllowlistFile),
-  norway: institutionNames(norway as AllowlistFile),
-  belgium: institutionNames(belgium as AllowlistFile),
-};
+const NAMES = Object.fromEntries(REGIONS.map((region) => [
+  region,
+  institutionNames(REGION_FILES[region] as AllowlistFile),
+])) as Record<Region, Map<string, string>>;
 
 function buildAllowlist(file: AllowlistFile): Map<string, { id: string; name: string }> {
   const map = new Map<string, { id: string; name: string }>();
@@ -85,11 +79,7 @@ function institutionNames(file: AllowlistFile): Map<string, string> {
   return new Map(file.institutions.map((inst) => [inst.id, inst.name]));
 }
 
-const ALL_FILES: [Region, AllowlistFile][] = [
-  ["california", california as AllowlistFile],
-  ["norway", norway as AllowlistFile],
-  ["belgium", belgium as AllowlistFile],
-];
+const ALL_FILES = REGIONS.map((region) => [region, REGION_FILES[region] as AllowlistFile] as [Region, AllowlistFile]);
 
 // Institution id -> the regions whose allowlist lists it (region membership). Eligible = at least one region.
 const MEMBERSHIP = new Map<string, Region[]>();

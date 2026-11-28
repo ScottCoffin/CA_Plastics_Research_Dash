@@ -126,24 +126,43 @@ export async function consensusByCase(
   db: D1Database,
   region: Region,
 ): Promise<Map<string, { answer: string; correct_value: string | null }>> {
-  const rows = await db
-    .prepare(
-      "SELECT ca.case_id, ca.answer, ca.correct_value, COUNT(*) AS n " +
-        "FROM case_answers ca JOIN ambassadors a ON a.id = ca.ambassador_id " +
-        "WHERE ca.region = ?1 AND ca.answer <> 'unsure' AND a.status = 'active' " +
-        "GROUP BY ca.case_id, ca.answer, ca.correct_value HAVING COUNT(*) >= 2",
-    )
-    .bind(region)
-    .all<ConsensusRow>();
-  const byCase = new Map<string, ConsensusRow[]>();
+  return (await consensusRows(db, region)).get(region) ?? new Map();
+}
+
+/** Consensus per case for every region, using one query independent of the number of regions. */
+export async function consensusByRegionCase(
+  db: D1Database,
+): Promise<Map<string, Map<string, { answer: string; correct_value: string | null }>>> {
+  return consensusRows(db);
+}
+
+async function consensusRows(
+  db: D1Database,
+  region?: Region,
+): Promise<Map<string, Map<string, { answer: string; correct_value: string | null }>>> {
+  const regionClause = region ? " AND ca.region = ?1" : "";
+  const statement = db.prepare(
+    "SELECT ca.region, ca.case_id, ca.answer, ca.correct_value, COUNT(*) AS n " +
+      "FROM case_answers ca JOIN ambassadors a ON a.id = ca.ambassador_id " +
+      `WHERE ca.answer <> 'unsure' AND a.status = 'active'${regionClause} ` +
+      "GROUP BY ca.region, ca.case_id, ca.answer, ca.correct_value HAVING COUNT(*) >= 2",
+  );
+  const rows = await (region ? statement.bind(region) : statement).all<ConsensusRow & { region: string }>();
+  const byRegion = new Map<string, Map<string, ConsensusRow[]>>();
   for (const row of rows.results) {
+    const byCase = byRegion.get(row.region) ?? new Map<string, ConsensusRow[]>();
     const list = byCase.get(row.case_id) ?? [];
     list.push(row);
     byCase.set(row.case_id, list);
+    byRegion.set(row.region, byCase);
   }
-  const out = new Map<string, { answer: string; correct_value: string | null }>();
-  for (const [caseId, list] of byCase) {
-    if (list.length === 1) out.set(caseId, { answer: list[0].answer, correct_value: list[0].correct_value });
+  const out = new Map<string, Map<string, { answer: string; correct_value: string | null }>>();
+  for (const [region, byCase] of byRegion) {
+    const consensus = new Map<string, { answer: string; correct_value: string | null }>();
+    for (const [caseId, list] of byCase) {
+      if (list.length === 1) consensus.set(caseId, { answer: list[0].answer, correct_value: list[0].correct_value });
+    }
+    out.set(region, consensus);
   }
   return out;
 }

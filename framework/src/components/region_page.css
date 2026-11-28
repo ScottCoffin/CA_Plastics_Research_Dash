@@ -55,6 +55,13 @@ body:has(.rg) #observablehq-footer { display: none; }
 .rg-regions li:last-child a { border-bottom: 0; }
 .rg-regions li a:hover { background: var(--pv-wash); }
 .rg-regions li a[aria-current="page"] { font-weight: 600; }
+.rg-regions ul:has(.rg-regions-find) { width: min(320px, calc(100vw - 2 * var(--pv-gut))); max-height: min(70vh, 480px); overflow-y: auto; }
+.rg-regions .rg-regions-find { padding: 12px 16px; }
+.rg-regions .rg-regions-find label { display: block; margin-bottom: 6px; font-size: 14px; color: var(--pv-ink-2); }
+.rg-regions .rg-regions-find input { display: block; width: 100%; min-height: 44px; padding: 8px 10px; border: 1px solid var(--pv-line); border-radius: 0; background: var(--pv-paper); color: var(--pv-ink); font: inherit; }
+.rg-regions .rg-regions-none { padding: 10px 16px; color: var(--pv-ink-2); }
+.rg-regions .rg-regions-all { border-top: 1px solid var(--pv-line); }
+.rg-regions .rg-regions-all a { color: var(--pv-ink-2); font-size: 14px; }
 
 /* Content root: reserved height so the loading state does not jump when the data arrives. */
 .rg-main { min-height: 70vh; }

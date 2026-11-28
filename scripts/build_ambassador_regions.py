@@ -28,24 +28,31 @@ ROOT = Path(__file__).resolve().parents[1]
 REGISTRY = ROOT / "regions" / "_registry.yml"
 SITE_DATA = ROOT / "site" / "data"
 FRAMEWORK_SRC = ROOT / "framework" / "src"
-# The Worker accepts sign-ups only for the regions named here (GP-SCALE-2, 2026-11-28). A region
-# with a page but no Worker support is not listed until GP-SCALE-4 makes the Worker read the
-# registry (QUESTIONS GP-SCALE-AMB), so the page never invites sign-ups the Worker would refuse.
-WORKER_ELIGIBILITY = ROOT / "worker" / "src" / "eligibility.ts"
-_WORKER_REGIONS = re.compile(r"export const REGIONS = \[([^\]]*)\]")
+# The ambassadors page lists only the regions the live Worker accepts (GP-SCALE-2, GP-SCALE-4).
+# worker/src/regions.generated.ts may list more regions ahead of the owner's Worker deploy, so the
+# deployed list is hand-kept in worker/deployed_regions.json (HUMAN_TASKS). A region with a page
+# but no deployed Worker support is not listed, so the page never invites sign-ups it refuses.
+DEPLOYED_REGIONS = ROOT / "worker" / "deployed_regions.json"
 OUT = SITE_DATA / "global" / "ambassador_regions.json"
 
 SCHEMA = "amb-regions-v1"
 STATUS_OPEN = "open_to_ambassadors"
 LISTED_STATUSES = ("active", "planned")
+SLUG_PATTERN = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
 
 
-def worker_regions(path: Path = WORKER_ELIGIBILITY) -> frozenset[str]:
-    """Region slugs in the Worker's ``REGIONS`` constant; raises ValueError when it is missing."""
-    match = _WORKER_REGIONS.search(path.read_text(encoding="utf-8"))
-    if match is None:
-        raise ValueError(f"{path}: no `export const REGIONS = [...]` found")
-    return frozenset(re.findall(r'"([a-z0-9-]+)"', match.group(1)))
+def worker_regions(path: Path = DEPLOYED_REGIONS) -> frozenset[str]:
+    """Region slugs in the deployed Worker's ``regions`` list; ValueError if missing or invalid."""
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as exc:
+        raise ValueError(f"{path}: cannot read deployed regions: {exc}") from exc
+    regions = data.get("regions") if isinstance(data, dict) else None
+    if not isinstance(regions, list) or not all(
+        isinstance(slug, str) and SLUG_PATTERN.fullmatch(slug) for slug in regions
+    ):
+        raise ValueError(f"{path}: expected a 'regions' list of region slugs")
+    return frozenset(regions)
 
 
 def build(registry: dict[str, Any], accepted: frozenset[str] | None = None) -> dict[str, Any]:

@@ -4,6 +4,7 @@ import assert from "node:assert/strict";
 import {
   pageMode,
   allowedDomains,
+  offeredRegionSlugs,
   apiUrl,
   checkEmail,
   checkInstitutions,
@@ -42,6 +43,7 @@ const CHECKLIST = [
   {id: "I2", name: "Lab B", source: "openalex_history", eligible: true, regions: ["california"], years: null},
   {id: "I3", name: "Firm C", source: "orcid_employment", eligible: false, regions: [], years: {from: 2020, to: 2021}},
 ];
+const OFFERED = ["california", "norway", "belgium"];
 
 check("query state router reads only the three known values", () => {
   assert.equal(routeFromSearch("?signup=orcid"), "signup");
@@ -63,6 +65,11 @@ check("one API base for every Worker call", () => {
   assert.equal(apiUrl("/orcid/start"), "https://api.plastiverse.live/orcid/start");
 });
 
+check("offered regions are read from the live region index in its display order", () => {
+  assert.deepEqual(offeredRegionSlugs({regions: [{slug: "belgium"}, {slug: "california"}, {slug: "unknown"}]}), ["belgium", "california"]);
+  assert.deepEqual(offeredRegionSlugs(null), []);
+});
+
 check("error map turns codes into plain sentences and never shows raw codes", () => {
   assert.match(errorText("not_signed_in"), /Sign up with ORCID again/);
   assert.match(errorText("rate_limited"), /too many attempts/);
@@ -81,10 +88,11 @@ check("eligible ticks only: ineligible ids are ignored", () => {
 });
 
 check("regions come only from ticked eligible institutions, sorted, none preselected", () => {
-  assert.deepEqual(regionsFor(CHECKLIST, []), []);
-  assert.deepEqual(regionsFor(CHECKLIST, ["I3"]), []);
-  assert.deepEqual(regionsFor(CHECKLIST, ["I1"]), ["belgium", "norway"]);
-  assert.deepEqual(regionsFor(CHECKLIST, ["I1", "I2"]), ["belgium", "california", "norway"]);
+  assert.deepEqual(regionsFor(CHECKLIST, [], OFFERED), []);
+  assert.deepEqual(regionsFor(CHECKLIST, ["I3"], OFFERED), []);
+  assert.deepEqual(regionsFor(CHECKLIST, ["I1"], OFFERED), ["belgium", "norway"]);
+  assert.deepEqual(regionsFor(CHECKLIST, ["I1", "I2"], OFFERED), ["belgium", "california", "norway"]);
+  assert.deepEqual(regionsFor(CHECKLIST, ["I1", "I2"], ["norway"]), ["norway"]);
 });
 
 check("a region choice is kept only while it is still offered", () => {
@@ -100,9 +108,10 @@ check("institution step: needs an eligible tick or a proposal", () => {
 });
 
 check("region step: required when an eligible institution is ticked, not otherwise", () => {
-  assert.equal(checkRegions({regions: [], eligibleCount: 1})[0].field, "signup-regions");
-  assert.equal(checkRegions({regions: [], eligibleCount: 0}).length, 0);
-  assert.equal(checkRegions({regions: ["norway"], eligibleCount: 1}).length, 0);
+  assert.equal(checkRegions({regions: [], eligibleCount: 1, offeredRegions: OFFERED})[0].field, "signup-regions");
+  assert.equal(checkRegions({regions: [], eligibleCount: 0, offeredRegions: OFFERED}).length, 0);
+  assert.equal(checkRegions({regions: ["norway"], eligibleCount: 1, offeredRegions: OFFERED}).length, 0);
+  assert.equal(checkRegions({regions: ["thailand"], eligibleCount: 1, offeredRegions: OFFERED})[0].field, "signup-regions");
 });
 
 check("proposal validation: name required, optional https URL", () => {
@@ -203,15 +212,16 @@ check("suffix hint is built from the region's suffixes", () => {
 
 check("unlisted check: name, https website, region and a domain under a trusted suffix", () => {
   const good = {name: "OEHHA", url: "https://oehha.ca.gov", region: "california", domain: "OEHHA.ca.gov"};
-  assert.deepEqual(checkUnlisted(good, CA_SUFFIXES), []);
-  const fields = (values, suffixes = CA_SUFFIXES) => checkUnlisted({...good, ...values}, suffixes).map((e) => e.field);
+  assert.deepEqual(checkUnlisted(good, CA_SUFFIXES, OFFERED), []);
+  const fields = (values, suffixes = CA_SUFFIXES, offered = OFFERED) => checkUnlisted({...good, ...values}, suffixes, offered).map((e) => e.field);
   assert.deepEqual(fields({name: " "}), ["unl-name"]);
   assert.deepEqual(fields({url: "http://oehha.ca.gov"}), ["unl-url"], "website must be https");
   assert.deepEqual(fields({region: "constructor"}, []), ["unl-region", "unl-domain"]);
+  assert.deepEqual(fields({region: "norway"}, CA_SUFFIXES, ["california"]), ["unl-region"]);
   assert.deepEqual(fields({domain: "evilca.gov"}, ["ca.gov"]), ["unl-domain"]);
   assert.deepEqual(fields({domain: ""}), ["unl-domain"]);
   assert.deepEqual(fields({domain: "oehha.ca.gov"}, []), ["unl-domain"], "a region with no suffixes refuses every domain");
-  assert.equal(checkUnlisted({...good, url: ""}, CA_SUFFIXES).length, 0, "website is optional");
+  assert.equal(checkUnlisted({...good, url: ""}, CA_SUFFIXES, OFFERED).length, 0, "website is optional");
 });
 
 check("unlisted proposal payload: name, optional url, lowercase domain; claims carry the region", () => {
@@ -257,22 +267,22 @@ check("map highlight: suggested from the ticked eligible institutions and the un
     {id: "x", eligible: false, regions: ["belgium"]},
   ];
   // Ticked: a Norway and a California institution. Only Norway is ticked on the Regions step.
-  assert.deepEqual(signupRegionState({checklist, ticked: ["n1", "c1", "x"], regions: ["norway"]}), {
+  assert.deepEqual(signupRegionState({checklist, ticked: ["n1", "c1", "x"], regions: ["norway"], offeredRegions: OFFERED}), {
     suggested: ["california", "norway"], chosen: ["norway"],
   });
   // An ineligible tick never suggests its region; an unticked institution suggests nothing.
-  assert.deepEqual(signupRegionState({checklist, ticked: ["x"], regions: ["belgium"]}), {suggested: [], chosen: []});
-  assert.deepEqual(signupRegionState({checklist, ticked: ["c1"], regions: ["norway"]}), {
+  assert.deepEqual(signupRegionState({checklist, ticked: ["x"], regions: ["belgium"], offeredRegions: OFFERED}), {suggested: [], chosen: []});
+  assert.deepEqual(signupRegionState({checklist, ticked: ["c1"], regions: ["norway"], offeredRegions: OFFERED}), {
     suggested: ["california"], chosen: [],
   }, "a chosen region that is not suggested is dropped");
   // The unlisted proposal's region is suggested even with no eligible institution; there is no regions step, so nothing is chosen.
   const unlisted = {name: "OEHHA", region: "california", domain: "oehha.ca.gov"};
-  assert.deepEqual(signupRegionState({checklist, ticked: [], regions: [], unlisted}), {suggested: ["california"], chosen: []});
-  assert.deepEqual(signupRegionState({checklist, ticked: ["n1"], regions: ["norway"], unlisted}), {
+  assert.deepEqual(signupRegionState({checklist, ticked: [], regions: [], unlisted, offeredRegions: OFFERED}), {suggested: ["california"], chosen: []});
+  assert.deepEqual(signupRegionState({checklist, ticked: ["n1"], regions: ["norway"], unlisted, offeredRegions: OFFERED}), {
     suggested: ["california", "norway"], chosen: ["norway"],
   });
   // Nothing ticked and no proposal: nothing is highlighted; a missing checklist is safe.
-  assert.deepEqual(signupRegionState({checklist: null, ticked: [], regions: null}), {suggested: [], chosen: []});
+  assert.deepEqual(signupRegionState({checklist: null, ticked: [], regions: null, offeredRegions: OFFERED}), {suggested: [], chosen: []});
 });
 
 console.log(`${passed} ambassador sign-up runtime checks passed`);

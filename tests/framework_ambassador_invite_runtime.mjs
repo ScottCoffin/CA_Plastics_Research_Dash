@@ -7,6 +7,7 @@ import {
   copyText,
   eligibilityText,
   eligibleRegions,
+  offeredRegionSlugs,
   parseMailto,
   rowsFromCoauthors,
 } from "../framework/src/components/ambassador_invite.js";
@@ -50,6 +51,11 @@ const eligibleBySlug = {
   belgium: new Set(["I-ugent"]),
 };
 const regionNames = {california: "California", norway: "Norway", belgium: "Belgium"};
+const OFFERED = ["california", "norway", "belgium"];
+
+check("invite regions use Atlas order filtered to the live offered set", () => {
+  assert.deepEqual(offeredRegionSlugs({regions: [{slug: "belgium"}, {slug: "norway"}]}), ["norway", "belgium"]);
+});
 
 check("coAuthors excludes self, skips missing ids, counts each co-author once per work", () => {
   const list = coAuthors(authorFile, SELF);
@@ -82,14 +88,15 @@ check("coAuthors handles empty or missing works", () => {
 });
 
 check("eligibleRegions lists every region whose set shares an institution", () => {
-  assert.deepEqual(eligibleRegions(["I-zzz", "I-ntnu"], eligibleBySlug), ["norway"]);
-  assert.deepEqual(eligibleRegions(["I-ucd", "I-ugent"], eligibleBySlug), ["california", "belgium"]);
+  assert.deepEqual(eligibleRegions(["I-zzz", "I-ntnu"], eligibleBySlug, OFFERED), ["norway"]);
+  assert.deepEqual(eligibleRegions(["I-ucd", "I-ugent"], eligibleBySlug, OFFERED), ["california", "belgium"]);
+  assert.deepEqual(eligibleRegions(["I-ucd", "I-ugent"], eligibleBySlug, ["belgium"]), ["belgium"]);
 });
 
 check("eligibleRegions returns none for no match or no ids", () => {
-  assert.deepEqual(eligibleRegions(["I-zzz"], eligibleBySlug), []);
-  assert.deepEqual(eligibleRegions(undefined, eligibleBySlug), []);
-  assert.deepEqual(eligibleRegions(["I-ucd"], {}), []);
+  assert.deepEqual(eligibleRegions(["I-zzz"], eligibleBySlug, OFFERED), []);
+  assert.deepEqual(eligibleRegions(undefined, eligibleBySlug, OFFERED), []);
+  assert.deepEqual(eligibleRegions(["I-ucd"], {}, OFFERED), []);
 });
 
 const indexAuthors = [
@@ -99,7 +106,7 @@ const indexAuthors = [
 ];
 
 check("coAuthorRows builds rows with institution and region names", () => {
-  const rows = coAuthorRows(coAuthors(authorFile, SELF), indexAuthors, eligibleBySlug, regionNames);
+  const rows = coAuthorRows(coAuthors(authorFile, SELF), indexAuthors, eligibleBySlug, regionNames, OFFERED);
   assert.deepEqual(rows, [
     {id: "A-amy", name: "Amy Ash", shared: 2, institution: null, regions: ["California", "Belgium"]},
     {id: "A-bo", name: "Bo Berg", shared: 2, institution: "University of Oslo", regions: ["Norway"]},
@@ -108,14 +115,14 @@ check("coAuthorRows builds rows with institution and region names", () => {
 });
 
 check("coAuthorRows gives unknown people null institution and no regions", () => {
-  const rows = coAuthorRows([{id: "A-new", name: "New Person", shared: 1}], [], eligibleBySlug, regionNames);
+  const rows = coAuthorRows([{id: "A-new", name: "New Person", shared: 1}], [], eligibleBySlug, regionNames, OFFERED);
   assert.deepEqual(rows, [{id: "A-new", name: "New Person", shared: 1, institution: null, regions: []}]);
 });
 
 check("coAuthorRows caps the list at 50 by default and honours a limit", () => {
   const list = Array.from({length: 60}, (_, i) => ({id: `A${i}`, name: `P${i}`, shared: 1}));
-  assert.equal(coAuthorRows(list, [], eligibleBySlug, regionNames).length, 50);
-  assert.equal(coAuthorRows(list, [], eligibleBySlug, regionNames, 3).length, 3);
+  assert.equal(coAuthorRows(list, [], eligibleBySlug, regionNames, OFFERED).length, 50);
+  assert.equal(coAuthorRows(list, [], eligibleBySlug, regionNames, OFFERED, 3).length, 3);
 });
 
 check("eligibilityText covers one, two and no regions, and unknown institutions", () => {
@@ -157,18 +164,18 @@ check("rowsFromCoauthors maps the Worker answer to rows with region names", () =
       {id: "A2", name: "", shared: 1, institution_ids: [], institution: null, regions: []},
     ],
   };
-  assert.deepEqual(rowsFromCoauthors(response, regionNames), [
+  assert.deepEqual(rowsFromCoauthors(response, regionNames, OFFERED), [
     {id: "A1", name: "Bo Berg", shared: 2, institution: "University of Oslo", regions: ["Norway", "Belgium"]},
     {id: "A2", name: "A2", shared: 1, institution: null, regions: []},
   ]);
 });
 
 check("rowsFromCoauthors gives no rows for a missing or empty answer and caps at 50", () => {
-  assert.deepEqual(rowsFromCoauthors({ok: true, coauthors: []}, regionNames), []);
-  assert.deepEqual(rowsFromCoauthors(null, regionNames), []);
-  assert.deepEqual(rowsFromCoauthors({}, regionNames), []);
+  assert.deepEqual(rowsFromCoauthors({ok: true, coauthors: []}, regionNames, OFFERED), []);
+  assert.deepEqual(rowsFromCoauthors(null, regionNames, OFFERED), []);
+  assert.deepEqual(rowsFromCoauthors({}, regionNames, OFFERED), []);
   const many = {coauthors: Array.from({length: 60}, (_, i) => ({id: `A${i}`, name: `P${i}`, shared: 1, regions: []}))};
-  assert.equal(rowsFromCoauthors(many, regionNames).length, 50);
+  assert.equal(rowsFromCoauthors(many, regionNames, OFFERED).length, 50);
 });
 
 check("copyText puts the subject, a blank line, then the body", () => {

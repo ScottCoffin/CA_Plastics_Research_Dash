@@ -3,6 +3,7 @@
 // markup is static in framework/src/<slug>/index.md (header and root div); this module fills the
 // root. Pure helpers are exported for the Node runtime test (tests/test_region_page.py).
 import {escapeHtml, formatCount, pageUrl, regionFileUrl, regionSlug, siteRoot} from "./atlas.js";
+import {mountRegionMenu} from "./region_menu.js";
 
 export const REGION_SCHEMA = "region-v1";
 // Contract order of the six local sections (docs/REGION_PAGES.md).
@@ -270,6 +271,7 @@ async function regionInstitutionIds(slug) {
 }
 
 export async function mountRegion(root, slug) {
+  if (typeof document !== "undefined") mountRegionMenu(document.querySelector(".rg-regions"));
   root.innerHTML = LOADING;
   root.onclick = onToggle;
   let model = null;

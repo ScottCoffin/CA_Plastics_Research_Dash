@@ -1,0 +1,8 @@
+{
+  "note": "Regions the live (deployed) ambassador Worker accepts. Update after each owner Worker deploy (HUMAN_TASKS).",
+  "regions": [
+    "california",
+    "norway",
+    "belgium"
+  ]
+}
