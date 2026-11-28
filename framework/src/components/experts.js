@@ -7,6 +7,7 @@ import "./shared/expert_page.js";
 import {icon} from "./shared/icons.js";
 import {institutionTypeLabel} from "./shared/labels.js";
 import {regionDataUrl, regionSlug, escapeHtml} from "./atlas.js";
+import {abstractHtml, createRegionAbstractLoader} from "./region_abstracts.js";
 import {
   EMPTY_MATCH_TEXT,
   buildAuthorSearchIndex,
@@ -234,6 +235,13 @@ function fitExpertTopics(root) {
   });
 }
 
+// One abstracts loader per page (region), so every drawer shares a single request for the file.
+let sharedAbstractLoader = null;
+function regionAbstractLoader() {
+  if (!sharedAbstractLoader) sharedAbstractLoader = createRegionAbstractLoader(fetch, {regionSlug: regionSlug(), url: regionDataUrl});
+  return sharedAbstractLoader;
+}
+
 async function openDrawer(authorId) {
   state.drawerPrevious = document.activeElement;
   $("researcher-drawer").hidden = false;
@@ -252,13 +260,38 @@ async function openDrawer(authorId) {
     const expertsById = new Map(all.map((item) => [item.author_id, item]));
     $("drawer-title").textContent = author.name || "Researcher";
     $("drawer-issue-link").href = profileCorrectionUrl(author.name, author.author_id || authorId);
-    $("drawer-content").innerHTML = drawerContentHtml({author, works, authorId, profile: detail.profile, expertsById, institutionsById: state.lookups.institutionsById, histogramSvg: histogramSvg()});
+    $("drawer-content").innerHTML = drawerContentHtml({author, works, authorId, profile: detail.profile, expertsById, institutionsById: state.lookups.institutionsById, histogramSvg: histogramSvg(), regionSlug: regionSlug()});
     applyDrawerComponents($("drawer-content"));
     const setAbstracts = (open) => $("drawer-content").querySelectorAll("details.work-abstract").forEach((node) => { node.open = open; });
     const expandButton = $("abstracts-expand");
     const collapseButton = $("abstracts-collapse");
     if (expandButton) expandButton.addEventListener("click", () => setAbstracts(true));
     if (collapseButton) collapseButton.addEventListener("click", () => setAbstracts(false));
+    if (regionSlug() !== "california") {
+      const loadRegionAbstract = regionAbstractLoader();
+      $("drawer-content").querySelectorAll("details.work-abstract").forEach((section) => {
+        section.addEventListener("toggle", async () => {
+          if (!section.open || !section.hasAttribute("data-abstract-missing") || section.dataset.abstractLoading) return;
+          section.dataset.abstractLoading = "true";
+          const paragraph = section.querySelector(":scope > p");
+          if (paragraph) paragraph.textContent = "Loading abstract…";
+          try {
+            const abstract = await loadRegionAbstract(section.dataset.workId);
+            if (abstract === null) {
+              if (paragraph) paragraph.textContent = "No abstract available";
+              section.removeAttribute("data-abstract-missing");
+            } else if (paragraph) {
+              paragraph.outerHTML = abstractHtml(abstract);
+              section.removeAttribute("data-abstract-missing");
+            }
+          } catch {
+            if (paragraph) paragraph.textContent = "The abstract could not load.";
+          } finally {
+            delete section.dataset.abstractLoading;
+          }
+        });
+      });
+    }
     $("drawer-content").querySelectorAll(".coauthor-link").forEach((button) => button.addEventListener("click", () => openDrawer(button.dataset.authorId)));
   } catch (error) {
     $("drawer-content").innerHTML = `<p class="empty">${escapeHtml(error.message)}</p>`;

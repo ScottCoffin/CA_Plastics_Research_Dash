@@ -692,3 +692,90 @@ def test_journal_and_oa_url_reach_author_files_and_detail_but_not_the_index():
     detail = {r["work_id"]: r for r in export.works_detail["works"]}
     assert detail["W1"]["journal"] == "Journal A" and detail["W1"]["is_oa"] is True
     assert detail["W1"]["oa_url"] == "https://oa.example/a" and detail["W2"]["oa_url"] == ""
+
+
+def _abstract_inputs(raw):
+    ids = ("W1", "W2", "W3")
+    works = [_work(w, 2021, f"Paper {w}") for w in ids]
+    work_regions = [
+        {
+            "work_id": w,
+            "region_kind": "country",
+            "region_code": "NO",
+            "basis": "institution_country",
+        }
+        for w in ids
+    ]
+    authorships = [_auth(w, 1, "A1", "Ada One", "I1") for w in ids]
+    institutions = [_inst("I1", "Norwegian Uni", "NO", "education")]
+    return rx.RegionInputs(
+        works,
+        work_regions,
+        authorships,
+        institutions,
+        raw=raw,
+        query_config={},
+        taxonomy=TAG_TAXONOMY,
+    )
+
+
+def _abstract_export(monkeypatch, shared=("W1",)):
+    raw = {
+        "W1": rx.RawWorkFields(abstract="Shared text that belongs to another paper."),
+        "W2": rx.RawWorkFields(abstract="   "),
+        "W3": rx.RawWorkFields(abstract="  Write to ada.one@example.org for the data.  "),
+    }
+    monkeypatch.setattr(rx, "misattached_abstract_ids", lambda rows: set(shared))
+    return rx.build_region_export(
+        "norway", "NO", _abstract_inputs(raw), "2026-11-26T00:00:00+00:00"
+    )
+
+
+def test_abstracts_file_excludes_shared_and_empty_and_redacts_contacts(monkeypatch):
+    export = _abstract_export(monkeypatch)
+    assert export.abstracts == {
+        "schema_version": CA_SCHEMA_VERSION,
+        "abstracts": {"W3": "Write to [email removed] for the data."},
+    }
+    assert export.files()["work_text/abstracts.json"] is export.abstracts
+    detail = {r["work_id"]: r["has_abstract"] for r in export.works_detail["works"]}
+    assert detail == {"W1": False, "W2": False, "W3": True}
+
+
+def test_abstracts_file_is_written_with_the_california_encoding(tmp_path, monkeypatch):
+    export = _abstract_export(monkeypatch)
+    out = tmp_path / "norway"
+    rx.write_export(out, export)
+    data = (out / "work_text" / "abstracts.json").read_bytes()
+    assert data == rx.encode(export.abstracts)
+    assert data.endswith(b"\n") and b"\r" not in data and data.isascii()
+    assert json.loads(data) == {
+        "schema_version": CA_SCHEMA_VERSION,
+        "abstracts": {"W3": "Write to [email removed] for the data."},
+    }
+    assert rx.compare_export(out, export) == []
+    assert rx.validate_structure(out) == []
+
+
+def test_no_top_level_file_gains_an_abstract_key(monkeypatch):
+    export = _abstract_export(monkeypatch)
+    for rel in ("institutions.json", "index.json", "works_detail.json"):
+        payload = export.files()[rel]
+        assert "abstract" not in payload, rel
+        rows = payload.get("works", [])
+        assert all("abstract" not in row for row in rows), rel
+    assert "abstract" not in export.index["works"][0]
+
+
+def test_abstracts_file_is_checked_for_missing_and_stale(tmp_path, monkeypatch):
+    export = _abstract_export(monkeypatch)
+    out = tmp_path / "norway"
+    rx.write_export(out, export)
+    path = out / "work_text" / "abstracts.json"
+    path.write_bytes(b'{"abstracts":{}}\n')
+    assert rx.compare_export(out, export) == ["stale work_text/abstracts.json"]
+    path.unlink()
+    assert rx.compare_export(out, export) == ["missing work_text/abstracts.json"]
+    assert rx.validate_structure(out) == ["missing work_text/abstracts.json"]
+    rx.write_export(out, export)
+    assert rx.compare_export(out, export) == []

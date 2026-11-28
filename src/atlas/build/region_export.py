@@ -6,6 +6,7 @@ country code, the files the reference institution pages read:
 - ``institutions.json`` (list of institutions, same keys as the reference builder),
 - ``index.json`` (only the works and authors those institutions reference),
 - ``institution_works/<inst_id>.json`` (one file per institution: experts and works).
+- ``work_text/abstracts.json`` (work id to abstract text; the drawer loads it on first use).
 
 Rules follow ``scripts/build_export_site.py`` (``_institution_experts``,
 ``_write_institution_works``) and ``docs/GLOBAL_PARITY.md`` section 3b.
@@ -19,7 +20,8 @@ Differences, all recorded in the ``method`` note:
   ``atlas.ingest.normalize`` (GP-SCALE-6); no other OpenAlex field is copied beyond the reference.
   ``domain_tags`` and ``facet_tags`` come from the reference rule labeller (``atlas.nlp.labels``)
   run on title and abstract, with the OpenAlex topic names, as the reference pipeline does. The
-  abstract comes from the latest raw page and is used in memory only: it is never written here.
+  abstract comes from the latest raw page: labelling uses it in memory, and
+  ``work_text/abstracts.json`` holds the clean text (shared abstracts left out, contacts redacted).
   Authors take the union of their region works' domain tags; institutions take the union of
   their works' domain and facet tags. Expert topics use the OpenAlex primary topic name instead.
 - ``atlas_type`` maps the OpenAlex institution type to the reference vocabulary. Education and
@@ -43,6 +45,7 @@ from typing import Any
 
 import pyarrow.parquet as pq
 
+from atlas.build.export_site import _redact_contacts
 from atlas.build.global_graphs import (
     _abstract_text,
     _iter_works,
@@ -84,9 +87,11 @@ ATLAS_TYPE_BY_OPENALEX_TYPE = {
 }
 
 # Evidence page (GP-8): the publication table's rows, one compact row per region work. Same shape as
-# the reference works_detail.json rows (export_site._write_evidence_works), but no abstracts: the
-# region export never writes abstract text. Authors per work match the reference limit.
+# the reference works_detail.json rows (export_site._write_evidence_works). Abstract text lives in
+# ABSTRACTS_FILE; ``has_abstract`` says whether a work has an entry there. Authors per work
+# match the reference limit.
 WORKS_DETAIL_FILE = "works_detail.json"
+ABSTRACTS_FILE = "work_text/abstracts.json"
 DETAIL_AUTHORS_PER_WORK = 20
 WORKS_DETAIL_ROW_KEYS = frozenset(
     {
@@ -312,6 +317,7 @@ class RegionExport:
     institution_works: dict[str, dict[str, Any]] = field(default_factory=dict)
     author_files: dict[str, dict[str, Any]] = field(default_factory=dict)
     works_detail: dict[str, Any] | None = None
+    abstracts: dict[str, Any] | None = None
 
     def files(self) -> dict[str, dict[str, Any]]:
         out: dict[str, dict[str, Any]] = {
@@ -320,6 +326,8 @@ class RegionExport:
         }
         if self.works_detail is not None:
             out[WORKS_DETAIL_FILE] = self.works_detail
+        if self.abstracts is not None:
+            out[ABSTRACTS_FILE] = self.abstracts
         for inst_id, payload in self.institution_works.items():
             out[f"institution_works/{inst_id}.json"] = payload
         for author_id, payload in self.author_files.items():
@@ -641,8 +649,15 @@ def build_region_export(
             "works": [full_work[w] for w in here],
         }
 
+    # Clean abstract text for the drawers. Abstracts OpenAlex attached to unrelated works stay out,
+    # as they do for labelling; contacts are redacted as in export_site.
+    abstracts: dict[str, str] = {}
+    for w in included:
+        text = None if w in shared else _text(abstract_of[w])
+        if text:
+            abstracts[w] = _redact_contacts(text)
     index_works = [{k: full_work[w][k] for k in sorted(INDEX_WORK_KEYS)} for w in sorted(full_work)]
-    detail_works = [_detail_row(full_work[w]) for w in sorted(full_work)]
+    detail_works = [_detail_row(full_work[w], w in abstracts) for w in sorted(full_work)]
     works_detail = {"schema_version": SCHEMA_VERSION, "works": detail_works}
     institutions_payload = {
         "generated_at": generated_at,
@@ -671,10 +686,11 @@ def build_region_export(
         institution_works=institution_works,
         author_files=author_files,
         works_detail=works_detail,
+        abstracts={"abstracts": abstracts, "schema_version": SCHEMA_VERSION},
     )
 
 
-def _detail_row(work: Mapping[str, Any]) -> dict[str, Any]:
+def _detail_row(work: Mapping[str, Any], has_abstract: bool) -> dict[str, Any]:
     """One evidence-table row. Region works are unscreened, so plastic_related is null."""
     names = [n for n in work.get("author_names", []) if n]
     return {
@@ -695,7 +711,7 @@ def _detail_row(work: Mapping[str, Any]) -> dict[str, Any]:
         "facet_tags": list(work.get("facet_tags", [])),
         "authors": names[:DETAIL_AUTHORS_PER_WORK],
         "author_count": len(names),
-        "has_abstract": False,
+        "has_abstract": has_abstract,
     }
 
 
@@ -972,6 +988,18 @@ def validate_structure(out_dir: str | Path) -> list[str]:
     else:
         problems.append(f"missing {WORKS_DETAIL_FILE}")
     work_ids = {w.get("work_id") for w in index_payload.get("works", [])}
+    abstracts_path = folder / ABSTRACTS_FILE
+    if abstracts_path.is_file():
+        abstracts = json.loads(abstracts_path.read_text(encoding="utf-8"))
+        if (
+            set(abstracts) != {"schema_version", "abstracts"}
+            or abstracts.get("schema_version") != SCHEMA_VERSION
+        ):
+            problems.append(f"{ABSTRACTS_FILE} top-level keys or schema_version differ")
+        elif not set(abstracts["abstracts"]) <= work_ids:
+            problems.append(f"{ABSTRACTS_FILE} names works that index.json does not list")
+    else:
+        problems.append(f"missing {ABSTRACTS_FILE}")
     for row in index_payload.get("works", []):
         if set(row) != INDEX_WORK_KEYS or row.get("screening_status") != SCREENING_STATUS:
             problems.append(f"index work {row.get('work_id')} keys or screening_status differ")
