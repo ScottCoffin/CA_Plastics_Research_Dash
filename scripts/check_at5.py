@@ -30,6 +30,10 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "src"))
+
+from atlas.regions.atlas import atlas_regions, templated_slugs  # noqa: E402
+
 FW = ROOT / "framework"
 SRC = FW / "src"
 SITE = ROOT / "site"
@@ -46,9 +50,9 @@ EXTERNAL_HOSTS = (
 
 
 # Region folders under framework/src (docs/REGION_PAGES.md).
-REGIONS = ("california", "norway", "belgium")
+REGIONS = tuple(region.slug for region in atlas_regions())
 # Region pages sharing components/region_page.js (REG-1); not in the nav groups.
-REGION_PAGES = ("norway/index", "belgium/index")
+REGION_PAGES = tuple(f"{slug}/index" for slug in templated_slugs())
 # Data helpers in framework/src/components/atlas.js -> folder under site/data/ ("" is site/data/).
 # loadJson(path) defaults to the California folder; its {url: helper} option picks another one.
 DATA_HELPER_FOLDERS = {"regionDataUrl": "california", "globalDataUrl": "global", "rootDataUrl": ""}

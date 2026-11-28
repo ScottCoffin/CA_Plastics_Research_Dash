@@ -18,12 +18,17 @@ Exit status: 0 when there are no problems, 1 when there are, 2 for bad arguments
 from __future__ import annotations
 
 import argparse
+import sys
 from html.parser import HTMLParser
 from pathlib import Path
 from typing import Any
 from urllib.parse import unquote, urljoin, urlsplit
 
-DEFAULT_REGIONS = ("norway", "belgium")
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
+
+from atlas.regions.atlas import templated_slugs  # noqa: E402
+
+DEFAULT_REGIONS = templated_slugs()
 LINK_ATTRIBUTES = {"a": "href", "link": "href", "script": "src", "img": "src"}
 
 
@@ -119,7 +124,7 @@ def main(argv: list[str] | None = None) -> int:
         "--region",
         action="append",
         dest="regions",
-        help="region folder to scan (repeatable; default: norway and belgium)",
+        help="region folder to scan (repeatable; default: every templated region)",
     )
     args = parser.parse_args(argv)
     if not args.site.is_dir():

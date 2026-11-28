@@ -1,4 +1,5 @@
 import {readFileSync} from "node:fs";
+import {ATLAS_REGIONS, REGION_ROUTES} from "./src/components/region_registry.js";
 // AT-5 Observable Framework shell (ADR-EM5-FRAMEWORK-2026-11-12, ADR-AT5-SHELL-2026-11-12).
 // Since the owner's H16 switch (2026-11-13) the deploy puts this build at the site root over
 // the classic site/ (scripts/assemble_site.py; /app/, grants.html, sem.html and expert.html
@@ -119,18 +120,12 @@ function atlasHeader({title, path}) {
     '<script>document.addEventListener("DOMContentLoaded",()=>{const t=document.getElementById("observablehq-sidebar-toggle"),b=document.getElementById("atlas-menu-button");if(t&&b)b.setAttribute("aria-expanded",String(t.checked||t.indeterminate))});document.addEventListener("click",e=>{const m=e.target.closest("#atlas-menu-button"),s=e.target.closest("#atlas-search-toggle"),t=document.getElementById("observablehq-sidebar-toggle");if(m&&t){t.click();m.setAttribute("aria-expanded",String(t.checked||t.indeterminate))}if(s){const h=document.getElementById("observablehq-header"),i=document.getElementById("atlas-header-search-input"),x=s.getAttribute("aria-expanded")!=="true";h.classList.toggle("atlas-search-open",x);s.setAttribute("aria-expanded",String(x));s.setAttribute("aria-label",x?"Hide search":"Show search");if(x)i.focus()}if(t&&e.target===t){const b=document.getElementById("atlas-menu-button");if(b)b.setAttribute("aria-expanded",String(t.checked||t.indeterminate))}});' + TOP_NAV_JS + '</script>';
 }
 
+// California keeps its own page groups; every other templated region (region_registry.js) gets REGION_ROUTES.
 const REGION_SHELLS = {
   california: {label: "California", path: "california", routes: PAGE_GROUPS.flatMap(({pages}) => pages.map(({name, path}) => [name, path.slice("/california/".length)]))},
-  norway: {label: "Norway", path: "norway", routes: [
-    ["Authors", "authors"], ["Institutions", "institutions"], ["Network", "network"],
-    ["Topics", "topics"], ["Evidence", "evidence"], ["Search", "search"],
-    ["About", "about"], ["Glossary", "glossary"],
-  ]},
-  belgium: {label: "Belgium", path: "belgium", routes: [
-    ["Authors", "authors"], ["Institutions", "institutions"], ["Network", "network"],
-    ["Topics", "topics"], ["Evidence", "evidence"], ["Search", "search"],
-    ["About", "about"], ["Glossary", "glossary"],
-  ]},
+  ...Object.fromEntries(ATLAS_REGIONS.filter(({templated}) => templated).map(({slug, name}) => [slug, {
+    label: name, path: slug, routes: REGION_ROUTES.map(([label, route]) => [label, route]),
+  }])),
 };
 
 function regionShell(path) {

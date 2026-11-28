@@ -218,7 +218,10 @@ def test_stylesheet_is_scoped_and_uses_tokens_only() -> None:
 def test_explore_links_norway_to_its_region_page_and_postbuild_describes_it() -> None:
     assert 'href: "./norway/"' in EXPLORE.read_text(encoding="utf-8")
     text = POSTBUILD.read_text(encoding="utf-8")
-    assert '"norway/index":' in text and '"belgium/index":' in text
+    # GP-SCALE-1: every templated region's index description comes from region_registry.js.
+    assert 'from "../src/components/region_registry.js"' in text
+    assert "ATLAS_REGIONS.filter(({templated}) => templated)" in text
+    assert "plastics research from the global OpenAlex corpus" in text
 
 
 def test_atlas_region_file_helper_is_the_only_region_data_path() -> None:

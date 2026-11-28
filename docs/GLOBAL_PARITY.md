@@ -104,6 +104,11 @@ The region search index lists both pages and the region glossary terms. After as
 `scripts/check_region_links.py --site <dir>` next to GP-1: GP-1 covers only California routes, and this check
 fails on any static region link or anchor that does not resolve.
 
+GP-SCALE (ADR-GP-SCALE-2026-11-28): region pages are rendered from `framework/region_templates/` for every
+registry region with an export (docs/REGION_PAGES.md, "Adding a region"). Every country gets every feature, ultra-small
+countries included; hosting tiers (Pages or R2, GP-SCALE-3) decide only where large files live. Next: GP-SCALE-2
+(all countries in the registry), GP-SCALE-3 (R2 at $0), GP-SCALE-4 (checks and navigation at 200 regions).
+
 ## 4. Slice plan (proposed GP-2..GP-10, owner's order)
 
 Each slice must pass the GP-1 California contract unchanged: route list, DOM smoke for each page, link-graph check

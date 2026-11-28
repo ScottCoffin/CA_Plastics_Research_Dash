@@ -1,8 +1,9 @@
 """GP-5 step 1: region-aware data URLs in framework/src/components/atlas.js.
 
 The Node runtime checks live in tests/framework_region_data_url_runtime.mjs. This runner finds node
-with shutil.which (skips when it is absent) and checks that REGION_SLUGS matches the tier A slugs
-in regions/_registry.yml, the single source of truth for region slugs.
+with shutil.which (skips when it is absent) and checks that the generated ATLAS_REGIONS in
+region_registry.js (which atlas.js derives REGION_SLUGS from) matches the tier A slugs in
+regions/_registry.yml, the single source of truth for region slugs.
 """
 
 from __future__ import annotations
@@ -19,6 +20,7 @@ from atlas.regions.registry import regions
 
 ROOT = Path(__file__).resolve().parents[1]
 ATLAS = ROOT / "framework" / "src" / "components" / "atlas.js"
+REGISTRY_JS = ROOT / "framework" / "src" / "components" / "region_registry.js"
 RUNTIME = ROOT / "tests" / "framework_region_data_url_runtime.mjs"
 
 
@@ -30,9 +32,14 @@ def _registry_region_slugs() -> list[str]:
 
 def test_region_slugs_match_registry() -> None:
     source = ATLAS.read_text(encoding="utf-8")
-    match = re.search(r"export const REGION_SLUGS = Object\.freeze\(\[([^\]]*)\]\)", source)
-    assert match, "atlas.js must export REGION_SLUGS as Object.freeze([...])"
-    slugs = sorted(re.findall(r'"([a-z0-9_-]+)"', match.group(1)))
+    assert 'from "./region_registry.js"' in source, (
+        "atlas.js must derive REGION_SLUGS from region_registry.js"
+    )
+    assert "export const REGION_SLUGS = Object.freeze(ATLAS_REGIONS.map(" in source
+    registry = REGISTRY_JS.read_text(encoding="utf-8")
+    block = re.search(r"export const ATLAS_REGIONS = Object\.freeze\(\[(.*?)\]\);", registry, re.S)
+    assert block, "region_registry.js must export ATLAS_REGIONS as Object.freeze([...])"
+    slugs = sorted(re.findall(r'slug: "([a-z0-9_-]+)"', block.group(1)))
     assert slugs == _registry_region_slugs()
     assert 'DEFAULT_REGION_SLUG = "california"' in source
 

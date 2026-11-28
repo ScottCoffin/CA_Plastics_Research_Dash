@@ -5,7 +5,7 @@ title: Topics
 <header class="atlas-page-head">
 <p class="atlas-page-head__eyebrow"><svg class="icon" viewBox="0 0 24 24" focusable="false" aria-hidden="true"><use href="#i-info"></use></svg> Data</p>
 <h1>Topic evolution in Belgium</h1>
-<p class="atlas-page-head__lead">Yearly counts and shares for provisional topic tags on unscreened Belgium works. These are OpenAlex query hits, not a screened or ranked set of Belgian research.</p>
+<p class="atlas-page-head__lead">Yearly counts and shares for provisional topic tags on unscreened Belgium works. These are OpenAlex query hits, not a screened or ranked set of research from Belgium.</p>
 </header>
 
 <link rel="stylesheet" href="../components/topics_page.css">

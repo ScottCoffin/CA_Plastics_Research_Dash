@@ -43,3 +43,18 @@ Section ids, in page order: `funding`, `monitoring`, `policy`, `research_network
 Every candidate source starts as `status: to_confirm` and renders with a visible "To be confirmed by a local
 expert" badge and a link to the ambassadors page. Nothing local is presented as verified until a collaborator
 changes its status in `region.yml` (AMB-1 designs how confirmations flow back).
+
+## Adding a region (GP-SCALE-1, 2026-11-28)
+
+Region Atlas pages are not written by hand. `framework/region_templates/*.md` holds one page set with the
+placeholders `{{name}}`, `{{slug}}`, `{{name_url}}` and `{{regions_menu}}`; `routes.json` there is the menu order.
+To add a country:
+
+1. Add its entry to `regions/_registry.yml` (with `site_data_dir: site/data/<slug>` and a `country_codes` predicate).
+2. Build its exports (`scripts/build_region_export.py --region <slug>`, then topics, search, network and profiles).
+3. Run `py -3.14 scripts/build_region_routes.py`. It writes `framework/src/<slug>/*.md` and
+   `framework/src/components/region_registry.js` (the region list for atlas.js, the Framework config and postbuild).
+   CI runs it with `--check`. Python code reads the same list through `atlas.regions.atlas.atlas_regions()`.
+
+A region joins the Atlas only once `<site_data_dir>/index.json` exists. Names may hold letters, spaces, hyphens,
+apostrophes, periods and parentheses (write "and", not "&"). Edit a template, never a generated page.

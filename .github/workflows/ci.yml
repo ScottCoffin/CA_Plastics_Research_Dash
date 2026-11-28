@@ -54,6 +54,10 @@ jobs:
       - name: Install development dependencies
         run: python -m pip install -c requirements/lock.txt -e ".[dev]"
 
+      # GP-SCALE-1: region pages and components/region_registry.js must match the templates and registry.
+      - name: Check generated region routes
+        run: python scripts/build_region_routes.py --check
+
       # AMB-ROSTER-QC: the committed roster_qc.json must match the committed roster and curation.
       - name: Check roster QC candidates
         run: python scripts/build_roster_qc.py --check

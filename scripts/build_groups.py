@@ -286,11 +286,13 @@ def build_outputs(roster: dict[str, Any], curation_dir: Path) -> dict[str, bytes
         )
     # Regional views come from the existing registry; Norway and Belgium are country-only
     # evidence, while the California adapter additionally requires its explicit subnational place.
+    from atlas.regions.atlas import atlas_regions
     from atlas.regions.registry import load_registry
 
     registry = load_registry()
+    atlas_slugs = {region.slug for region in atlas_regions()}
     for region in registry.regions:
-        if region.slug not in {"california", "norway", "belgium"}:
+        if region.slug not in atlas_slugs:
             continue
         if region.slug == "california":
             selected = scoped_records(records, countries={"US"}, explicit_place="US-CA")

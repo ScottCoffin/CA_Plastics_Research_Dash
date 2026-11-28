@@ -55,6 +55,10 @@ assert.equal(
 assert.equal(siteRoot(at("/norway/institutions")).href, `${HOST}/`);
 assert.equal(siteRoot(at("/app/norway/x")).href, `${HOST}/`);
 assert.equal(siteRoot(at("/app/california/x")).href, `${HOST}/`);
+// Generated-registry regions (depth is computed from REGION_SLUGS, not a literal list).
+assert.equal(siteRoot(at("/belgium/x")).href, `${HOST}/`);
+assert.equal(siteRoot(at("/app/belgium/x")).href, `${HOST}/`);
+assert.equal(siteRoot(at("/explore")).href, `${HOST}/`);
 
 // With no base argument, the helper reads document.baseURI or the Node fallback (/app/ -> California).
 assert.equal(regionDataUrl("x.json"), "http://localhost/data/california/x.json");

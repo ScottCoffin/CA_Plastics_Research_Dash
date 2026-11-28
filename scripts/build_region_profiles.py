@@ -17,10 +17,14 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "src"))
+
+from atlas.regions.atlas import templated_slugs  # noqa: E402
+
 SOURCE = ROOT / "site" / "california" / "expert.html"
 TOKENS = ROOT / "framework" / "src" / "design" / "tokens.css"
 PROFILE_CSS = ROOT / "site" / "assets" / "pv-profile.css"
-REGIONS = ("norway", "belgium")
+REGIONS = templated_slugs(ROOT)
 
 # (old, new, expected count). "{slug}" is replaced by the region slug.
 # Footer About, Glossary and How to cite stay relative: each region has its own pages.

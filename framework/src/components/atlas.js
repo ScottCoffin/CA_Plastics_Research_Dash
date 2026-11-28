@@ -1,3 +1,5 @@
+import {ATLAS_REGIONS} from "./region_registry.js";
+
 // Shared runtime helpers for the Framework pages (AT-5).
 // Data: pages fetch the site's committed payloads (site/data) at runtime. Since PLAT-1
 // (2026-11-17) the California pages live in src/california/ and deploy to /california/, while
@@ -10,12 +12,12 @@ function pageBase() {
   return typeof document !== "undefined" ? document.baseURI : "http://localhost/app/";
 }
 
-// Region slugs with a data folder under data/<slug>/ (regions/_registry.yml, tier A). Must match
-// the registry; tests/test_region_data_url.py checks it. California is the default region.
-export const REGION_SLUGS = Object.freeze(["california", "norway", "belgium"]);
+// Region slugs with a data folder under data/<slug>/, from the generated region_registry.js (which
+// reproduces regions/_registry.yml, tier A). California is the default region.
+export const REGION_SLUGS = Object.freeze(ATLAS_REGIONS.map((r) => r.slug));
 export const DEFAULT_REGION_SLUG = "california";
-// Display names for the region slugs (wording on region pages). Keys must match REGION_SLUGS.
-export const REGION_NAMES = Object.freeze({california: "California", norway: "Norway", belgium: "Belgium"});
+// Display names for the region slugs (wording on region pages). Keys are REGION_SLUGS.
+export const REGION_NAMES = Object.freeze(Object.fromEntries(ATLAS_REGIONS.map((r) => [r.slug, r.name])));
 
 // The display name of a region slug, or the slug itself when it is not in the registry.
 export function regionName(slug = regionSlug()) {
@@ -25,9 +27,10 @@ export function regionName(slug = regionSlug()) {
 // The folder that holds data/, assets/, status.html and feed.xml, as an absolute URL.
 export function siteRoot(base = pageBase()) {
   const url = new URL(base);
-  // Region pages (California, Norway, Belgium; docs/REGION_PAGES.md) sit one folder deep.
-  const depth = (/\/(?:california|norway|belgium)\/[^/]*$/.test(url.pathname) ? 1 : 0) +
-    (/\/app\/(?:(?:california|norway|belgium)\/)?[^/]*$/.test(url.pathname) ? 1 : 0);
+  // Region pages (every registry region; docs/REGION_PAGES.md) sit one folder deep.
+  const slugs = REGION_SLUGS.join("|");
+  const depth = (new RegExp(`\\/(?:${slugs})\\/[^/]*$`).test(url.pathname) ? 1 : 0) +
+    (new RegExp(`\\/app\\/(?:(?:${slugs})\\/)?[^/]*$`).test(url.pathname) ? 1 : 0);
   return new URL(depth ? "../".repeat(depth) : "./", url);
 }
 

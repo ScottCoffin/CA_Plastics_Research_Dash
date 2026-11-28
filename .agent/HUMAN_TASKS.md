@@ -242,6 +242,10 @@ leak-check works wait for S5.7.
 - **H1. CORE API key (renew only when asked).** No pipeline code calls CORE (checked
   2026-11-15), so daily renewal stopped. The agent will ask you to renew the key in `.env`
   when a task actually needs CORE (S6 full text by DOI, or a theses search).
+- **H65. Cloudflare R2 billing alert and write token (before GP-SCALE-3, about 10 minutes).** R2 has no hard spending cap, so
+  the $0 promise needs a tripwire. 1) In the Cloudflare dashboard open Notifications, choose Add, and pick the usage-based billing type (if the menu differs, search the dashboard for "billing notification"); set the threshold to $1.
+  2) When the agent says GP-SCALE-3 is ready, create an R2 API token with Object Read & Write
+  on the bucket behind `data.plastiverse.live` only, and add it as GitHub secrets (the agent will give the exact names).
 - **H25.** Done 2026-11-25: owner keeps the current California design for now; a redesign later is flagged (VD-SM).
 ---
 

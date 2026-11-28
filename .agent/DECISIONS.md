@@ -975,3 +975,11 @@ The optional public name correction uses the stable group ID and goes through th
 ## ADR-ATLAS-PLATFORM-DESIGN-2026-11-27
 
 - The owner lifted the California design freeze and confirmed the main global site's typography and colors are the source for Atlas styling. Preserve the `--pv-*` visual definitions, Schibsted Grotesk and Martian Mono. Apply them to the Atlas through the regional shell and VD-SM while keeping route, dataset and interaction contracts intact.
+
+## ADR-GP-SCALE-2026-11-28
+
+- Owner 2026-11-28: build regions so that every country on the world map can get an Atlas, ultra-small countries included ("They're important!"), and keep hosting at $0; template after GP-10b.
+- Decision (lead): one region page set in `framework/region_templates/`, rendered per registry region by `scripts/build_region_routes.py [--check]` into `framework/src/<slug>/` (committed, CI-checked). The generator also writes `framework/src/components/region_registry.js`, the single region list for the front end, Framework config and postbuild. Python reads the same list through `atlas.regions.atlas.atlas_regions()`. A region is in the Atlas when its registry entry has `site_data_dir` and an exported `index.json`.
+- Rejected: Framework parameterized routes (`[region]/page.md`). Framework 1.13.4 substitutes `observable.params` only into JavaScript cells, so region names would render client-side and be missing from the static HTML that search engines, the link check and `check_public_text.py` read.
+- Hosting tiers decide WHERE files live, never WHICH features a country gets: every country gets the full page set. Small countries are cheapest (77 countries with < 20 works need a few hundred KB each). Measured 2026-11-28: about 15 KB of region data per work (Norway 1,402 works = 22 MB), about 2.2 GB for the whole world, which exceeds the 1 GB Pages budget, so the largest countries' profile and search files move to R2 (GX-3).
+- R2 stays $0 only if writes are sharded and incremental (1 M Class A per month), reads stay within 10 M per month (serve through the Cloudflare cache on the custom domain), and storage stays under 10 GB. R2 has no hard spend cap: the build must count its own R2 writes against a ceiling (like the OpenAlex budget guard), and the owner sets a Cloudflare billing alert (HUMAN_TASKS).

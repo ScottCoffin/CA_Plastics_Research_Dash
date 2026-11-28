@@ -1,31 +1,33 @@
-# Handoff — 2026-11-28 — GP-10b
+# Handoff — 2026-11-28 — GP-SCALE-1
 
 ## Done
 
-- Norway and Belgium now have About and Glossary pages (`framework/src/<region>/about.md`, `glossary.md`). The glossary has 28 region terms led by "unscreened query hit" and leaves out California-only terms (CA-led, CA-sampled, m-quotient, rising percentile, monitoring tiers). The About page covers how works are found, topic tags, what is not shown yet, data sources, citation (Zenodo title "CA Plastics Research Atlas") and corrections.
-- Region menus and footers list About and Glossary (`REGION_SHELLS` in `framework/observablehq.config.js`). The region index header, the author term help and the region profile footer (`scripts/build_region_profiles.py`) point to the region pages instead of California's. The author term help no longer explains the hidden California-only filters.
-- The region search index adds both pages and the region glossary terms. Term links use the region prefix; California's index is unchanged (`--check` current).
-- New `scripts/check_region_links.py --site <assembled>` (with tests) checks static same-site links and anchors on region pages. Before the fix it found the profile footer's broken `../about#how-to-cite`; now 22 pages, 1,374 links, 0 problems.
+- GP-10b (commit 99328157, CI and Pages green): Norway and Belgium About and Glossary pages, region links and search pointed to them, `scripts/check_region_links.py`.
+- GP-SCALE-1: non-California region pages are rendered from one template set. `framework/region_templates/*.md` (placeholders `{{name}}`, `{{slug}}`, `{{name_url}}`, `{{regions_menu}}`; menu order in `routes.json`) -> `scripts/build_region_routes.py [--check]` -> `framework/src/<slug>/*.md` plus `framework/src/components/region_registry.js`. atlas.js, `observablehq.config.js` and postbuild read that module; Python checks (`build_region_profiles`, `check_region_links`, `check_at5`, `build_groups`) read `atlas.regions.atlas.atlas_regions()`. CI runs `--check`. How to add a region: docs/REGION_PAGES.md "Adding a region".
+- Owner direction 2026-11-28 (ADR-GP-SCALE-2026-11-28): every country on the map gets the Atlas with every feature, ultra-small countries included; hosting must stay $0; tiers decide only Pages vs R2. TODO GP-SCALE-2..4 and QUESTIONS GP-SCALE-TIER and GP-SCALE-GIT hold the plan and defaults.
 
 ## State of the repo
 
-- Build: `cd framework && npm run build && cd ..`, then `py -3.14 scripts/assemble_site.py --site site --dist framework/dist --out scratch/gp10b_site`.
-- GP-1 passed (17 routes). Region link check passed. Chromium (1440 and 390 px): the four new pages and Norway authors have no page errors and no overflow, and the menus list About and Glossary. AT-5, Ruff, doc links, all scaffolds, the public-text check on built region pages and the full pytest suite passed; the strict clean-worktree gate ran before the push.
-- California's compiled pages were not byte-compared this slice. The only shared change is the Norway/Belgium route arrays in the config, and GP-1 passed.
+- Verified: generator `--check`; Framework build; assembled site; region link check (22 pages, 1,388 links, 0 problems); GP-1 passed; 43 of 45 built pages identical to the GP-10b build after hash normalisation (the other two are the intended "research from <name>" topics wording); Chromium at 1440 and 390 px with no page errors or overflow; full gate and clean-worktree gate before push.
+- Build and check: `cd framework && npm run build && cd ..`; `py -3.14 scripts/assemble_site.py --site site --dist framework/dist --out scratch/<dir>`; `py -3.14 scripts/check_gp1_contract.py --site scratch/<dir>`; `py -3.14 scripts/check_region_links.py --site scratch/<dir>`.
 
 ## Next task (suggested)
 
-- The GP slices still open (GP-6 policy, GP-7 funding, GP-9 monitoring) need region sources from local collaborators or the owner. Agent-only follow-ups: carry author IDs in the region `works_detail` so table links match by ID (GP-8b follow-up); per-region feed or SEO pages (rest of GP-10). Re-read TODO and owner priorities before choosing.
+- GP-SCALE-2 slice 1: a measured pilot of about 10 more countries (see the TODO line for the mix and the git size limit), with honest small-number and zero-work notes in the templates.
 
 ## Gotchas the next agent must know
 
-- `check_public_text.py` flags the `import {mountExperts}` code line when it is pointed at region Markdown sources; run it on built HTML, as CI does.
-- Python `write_text` on this Windows checkout writes CRLF; write bytes or strip `` before staging.
+- Edit templates, never `framework/src/<slug>/*.md` or `region_registry.js`; rerun the generator.
+- Data limit: about 15.5 KB of region data per work. Every Pages-tier country together is about 640 MB, more than git should carry, so mass exports wait for R2 (GP-SCALE-3).
+- R2 has no hard spending cap; count writes against a ceiling and wait for the owner's billing alert (H65) before any R2 publishing.
+- Ambassador region lists (`ambassador_signup.js`, `ambassador_invite.js`) and the Worker's allowed regions are still hard-coded (GP-SCALE-4).
+- Two local-only pytest failures (`test_ambassador_data` and `test_bq24_denominators` `--check`) come from ignored local data; they pass in a clean worktree and in CI.
+- Python `write_text` writes CRLF on this checkout; write bytes.
 
 ## Needs owner input
 
-- No new items. The existing items in [HUMAN_TASKS.md](HUMAN_TASKS.md) still stand (H39, H28, optional H58; H64 deferred).
+- H65 (new, needed before GP-SCALE-3): a $1 Cloudflare billing alert, later an R2 write token. Existing: H39, H28, optional H58; H64 deferred.
 
 ## Files that are large or unsafe to read whole
 
-- `site/data/`: use the specific region payload or builder `--check`.
+- `site/data/`: use the specific region payload or a builder's `--check`.

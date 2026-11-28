@@ -11,11 +11,13 @@ import {copyFileSync, mkdirSync, readdirSync, readFileSync, statSync, writeFileS
 import {dirname, join, relative, sep} from "node:path";
 import {fileURLToPath} from "node:url";
 import frameworkConfig from "../observablehq.config.js";
+import {ATLAS_REGIONS} from "../src/components/region_registry.js";
 
 const here = dirname(fileURLToPath(import.meta.url));
 const dist = join(here, "..", process.env.ATLAS_FW_OUT || "dist");
 const siteAssets = join(here, "..", "..", "site", "assets");
 const REGION_SHELL_ASSETS = ["fonts/SchibstedGrotesk-Variable-latin.woff2", "fonts/MartianMono-Regular-latin.woff2"];
+const REGION_SLUG_ALTERNATION = ATLAS_REGIONS.map(({slug}) => slug).join("|");
 const FONT_PRELOAD =
   '<link rel="preload" href="./assets/fonts/Archivo-Variable-latin.woff2" ' +
   'as="font" type="font/woff2" crossorigin>';
@@ -55,7 +57,7 @@ if (!GLOBAL_FONT_STYLE || !FAVICON_LINK.test(GLOBAL_FAVICON) || !GLOBAL_SEARCH_S
 export function fixHtml(html, page) {
   // Add stable page metadata first; fixTemplate then owns the final head ordering.
   let fixed = fixShell(fixTemplate(addGlobalHead(addDescription(html, page))), page);
-  const regionalPage = /^(california|norway|belgium)\/(index|authors|institutions|institution|network|topics|evidence|search|monitoring|funding|policy|resources|about|glossary|quality|styleguide)$/.test(page);
+  const regionalPage = new RegExp(`^(${REGION_SLUG_ALTERNATION})\\/(index|authors|institutions|institution|network|topics|evidence|search|monitoring|funding|policy|resources|about|glossary|quality|styleguide)$`).test(page);
   if (regionalPage && !fixed.includes("region_shell.css")) {
     fixed = fixed.replace("</head>", '<link rel="stylesheet" href="./assets/region_shell.css">\n</head>');
   }
@@ -157,8 +159,10 @@ export const PAGE_DESCRIPTIONS = {
   "california/quality": "How accurate the California atlas labels are, how the labelled sample is built, and the current status of the checks.",
   "california/topics": "How California plastics research topics change by year, which appear together, and which show a rising share, with each label's accuracy.",
   "california/glossary": "Plain-language definitions of terms used in the California Plastics Research Atlas.",
-  "norway/index": "Norway: plastics research from the global OpenAlex corpus, with a regional atlas being built by local collaborators.",
-  "belgium/index": "Belgium: plastics research from the global OpenAlex corpus, with a regional atlas being built by local collaborators.",
+  ...Object.fromEntries(ATLAS_REGIONS.filter(({templated}) => templated).map(({slug, name}) => [
+    `${slug}/index`,
+    `${name}: plastics research from the global OpenAlex corpus, with a regional atlas being built by local collaborators.`,
+  ])),
   ambassadors: "Become a local ambassador: check whether your institution can join Plastiverse Live, and see which regions are open.",
   ambassador_terms: "The contribution terms for Plastiverse Live ambassadors: what you agree to, how your name is shown and what happens to your information.",
   "california/styleguide": "Reference for the shared styles, icons, filters, tables, charts and accessible components used throughout the California Plastics Research Atlas.",
