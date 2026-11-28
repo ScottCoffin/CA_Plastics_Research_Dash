@@ -1,6 +1,18 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-settings.json",
   "model": "opus",
+  "extraKnownMarketplaces": {
+    "openai-codex": {
+      "source": { "source": "github", "repo": "openai/codex-plugin-cc" }
+    },
+    "akramsystems-plugins": {
+      "source": { "source": "github", "repo": "akramsystems/caveman" }
+    }
+  },
+  "enabledPlugins": {
+    "codex@openai-codex": true,
+    "caveman@akramsystems-plugins": true
+  },
   "env": {
     "CLAUDE_CODE_SUBAGENT_MODEL": "haiku",
     "CLAUDE_CODE_MAX_CONCURRENT_SUBAGENTS": "3",
