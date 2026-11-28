@@ -12,8 +12,13 @@ describe("POST /auth/start eligibility", () => {
     expect(res.status).toBe(200);
     expect(res.headers.get("Cache-Control")).toBe("no-store");
     expect(await outboxCount()).toBe(1);
-    const sent = await env.DB.prepare("SELECT to_address, subject FROM outbox").first<{ to_address: string }>();
+    const sent = await env.DB.prepare("SELECT to_address, subject, body FROM outbox").first<{ to_address: string; subject: string; body: string }>();
     expect(sent?.to_address).toBe("first.last@niva.no");
+    expect(sent?.subject).toBe("Your Plastiverse ambassador sign-in link");
+    expect(sent?.body).toBe(
+      `Sign in to the Plastiverse ambassador workspace (valid 30 minutes, one use):\n\nhttps://api.plastiverse.live/auth/verify?token=${await latestToken()}\n\n` +
+        "If you did not ask for this, ignore this message.",
+    );
     expect(network.turnstileTokens).toEqual(["good-token"]);
   });
 

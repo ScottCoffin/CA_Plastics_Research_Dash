@@ -15,6 +15,7 @@ import {
   sessionCookie,
 } from "./http";
 import { chooseSender } from "./mail";
+import { transactionalMailHtml } from "./templates";
 import { fetchAuthorByOrcid } from "./openalex";
 import { type Employment, exchangeOrcidCode, fetchEmployments, orcidAuthorizeUrl } from "./orcid";
 import { EMAIL_LIMIT, IP_LIMIT, withinRateLimit } from "./rate_limit";
@@ -399,16 +400,24 @@ export async function handleSignupEmail(request: Request, env: Env, ctx: Ctx): P
       .bind(await sha256Hex(token), emailHash, email, region, institutionId, ctx.now, ctx.now + LINK_TTL_MS, s.id, proposalId)
       .run();
     const link = `${env.PUBLIC_API_URL}/auth/verify?token=${token}`;
+    const text =
+      "Confirm your institutional email for the Plastiverse ambassador sign-up (valid 30 minutes, one use):\n\n" +
+      `${link}\n\n` +
+      (proposalId === null
+        ? ""
+        : "Your institution proposal is then reviewed by a moderator. You get a sign-in link only after approval.\n\n") +
+      "If you did not ask for this, ignore this message.";
     await chooseSender(env).send({
       to: email,
       subject: "Confirm your Plastiverse ambassador sign-up",
-      text:
-        "Confirm your institutional email for the Plastiverse ambassador sign-up (valid 30 minutes, one use):\n\n" +
-        `${link}\n\n` +
-        (proposalId === null
-          ? ""
-          : "Your institution proposal is then reviewed by a moderator. You get a sign-in link only after approval.\n\n") +
-        "If you did not ask for this, ignore this message.",
+      text,
+      html: transactionalMailHtml({
+        text,
+        heading: "Confirm your email",
+        preheader: "Confirm your institutional email for the Plastiverse ambassador sign-up:",
+        buttonLabel: "Confirm your email",
+        mainUrl: link,
+      }),
     });
   } catch (e) {
     console.error("signup email failed", e instanceof Error ? e.name : "unknown");

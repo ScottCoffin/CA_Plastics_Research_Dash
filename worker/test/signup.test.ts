@@ -337,6 +337,12 @@ describe("email proof, activation and profile", () => {
     expect(await (await claim(signup, [NIVA, NTNU], ["norway"])).json()).toMatchObject({ ok: true, status: "pending_email", eligible: 2 });
     expect((await emailProof(signup, "Ana.Test@niva.no ")).status).toBe(200);
     expect(await outboxCount()).toBe(1);
+    const sent = await env.DB.prepare("SELECT subject, body FROM outbox").first<{ subject: string; body: string }>();
+    expect(sent?.subject).toBe("Confirm your Plastiverse ambassador sign-up");
+    expect(sent?.body).toBe(
+      `Confirm your institutional email for the Plastiverse ambassador sign-up (valid 30 minutes, one use):\n\n${API}/auth/verify?token=${await latestToken()}\n\n` +
+        "If you did not ask for this, ignore this message.",
+    );
 
     const verified = await verifyLatestLink();
     expect(verified.status).toBe(302);

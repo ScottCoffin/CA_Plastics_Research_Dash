@@ -1,8 +1,4 @@
-/**
- * Mail templates (AMB-1 slice 2c). One module for every message the Worker writes except the sign-in link (auth.ts).
- * Each template returns plain text and a minimal HTML body: no tracking pixels, no external images, no scripts.
- * Every non-essential mail carries a link to notification settings and a one-click unsubscribe link (RFC 8058 headers).
- */
+/** Shared branded, email-safe templates for every HTML email the Worker sends. */
 
 export interface MailLinks {
   /** Notification settings in the workspace (signed in). */
@@ -41,7 +37,7 @@ export function listUnsubscribeHeaders(unsubscribeUrl: string): Record<string, s
   };
 }
 
-/** Footer lines shared by every non-essential mail. */
+/** Plain-text footer lines shared by every non-essential mail. */
 function footer(links: MailLinks): string {
   return (
     `Notification settings: ${links.settingsUrl}\n` +
@@ -49,18 +45,50 @@ function footer(links: MailLinks): string {
   );
 }
 
-/** Minimal HTML from the plain text: paragraphs split on blank lines, URLs become links, everything escaped. */
-function toHtml(text: string): string {
-  const paragraphs = text.split("\n\n").map((paragraph) => {
-    const escaped = escapeHtml(paragraph).replace(/https:\/\/[^\s<]+/g, (url) => `<a href="${url}">${url}</a>`);
-    return `<p>${escaped.replace(/\n/g, "<br>")}</p>`;
-  });
-  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Plastiverse</title></head><body>${paragraphs.join("")}</body></html>`;
+export interface BrandedHtmlOptions {
+  preheader: string;
+  heading: string;
+  bodyHtml: string;
+  button?: { label: string; href: string };
+  nextSteps?: string;
+  links?: MailLinks;
 }
 
-function render(subject: string, bodyText: string, links: MailLinks): RenderedMail {
+/** Shared table-based shell. Callers must escape any dynamic text included in bodyHtml. */
+export function brandedHtml({ preheader, heading, bodyHtml, button, nextSteps, links }: BrandedHtmlOptions): string {
+  const safeButton = button
+    ? `<table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin:24px 0 8px"><tr><td bgcolor="#C53E39" style="border-radius:6px"><a href="${escapeHtml(button.href)}" style="display:inline-block;padding:13px 20px;color:#FFFFFF;background-color:#C53E39;border-radius:6px;font-family:'Helvetica Neue',Arial,sans-serif;font-size:16px;font-weight:bold;text-decoration:none">${escapeHtml(button.label)}</a></td></tr></table>`
+    : "";
+  const safeNextSteps = nextSteps
+    ? `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:24px 0 0;background-color:#C5EADF;border-radius:6px"><tr><td style="padding:16px 18px;color:#17263D;font-family:'Helvetica Neue',Arial,sans-serif;font-size:15px;line-height:1.5"><strong style="font-size:16px">What's next</strong><br>${escapeHtml(nextSteps)}</td></tr></table>`
+    : "";
+  const safeFooter = links
+    ? `<tr><td style="padding:20px 28px 24px;color:#436487;font-family:'Helvetica Neue',Arial,sans-serif;font-size:13px;line-height:1.6"><a href="${escapeHtml(links.settingsUrl)}" style="color:#436487;text-decoration:underline">Notification settings</a><br><a href="${escapeHtml(links.unsubscribeUrl)}" style="color:#436487;text-decoration:underline">Unsubscribe from reminders</a></td></tr>`
+    : "";
+  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${escapeHtml(heading)}</title></head><body style="margin:0;padding:0;background-color:#FFF8DF;color:#17263D;font-family:'Helvetica Neue',Arial,sans-serif"><span style="display:none;max-height:0;overflow:hidden;opacity:0;color:transparent">${escapeHtml(preheader)}</span><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#FFF8DF"><tr><td align="center" style="padding:28px 12px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="max-width:600px"><tr><td bgcolor="#17263D" style="padding:18px 24px;background-color:#17263D;color:#FFFFFF"><table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td valign="middle" style="padding-right:12px"><img src="https://plastiverse.live/assets/apple-touch-icon.png" width="48" height="48" alt="Plastiverse Live" style="display:block;width:48px;height:48px;border:0"></td><td valign="middle" style="color:#FFFFFF;font-family:'Helvetica Neue',Arial,sans-serif;font-size:20px;font-weight:bold">Plastiverse Live</td></tr></table></td></tr><tr><td style="padding:28px;background-color:#FFFFFF;color:#17263D"><h1 style="margin:0 0 20px;color:#17263D;font-family:'Helvetica Neue',Arial,sans-serif;font-size:25px;line-height:1.25">${escapeHtml(heading)}</h1>${bodyHtml}${safeButton}${safeNextSteps}</td></tr>${safeFooter}</table></td></tr></table></body></html>`;
+}
+
+/** Escaped paragraphs from unchanged plain text; URLs remain clickable and use the same destination. */
+export function toHtml(bodyText: string, options: Omit<BrandedHtmlOptions, "bodyHtml">): string {
+  const paragraphs = bodyText.split("\n\n").filter(Boolean).map((paragraph) => {
+    const linked = paragraph.split(/(https?:\/\/[^\s]+)/g).map((part) =>
+      /^https?:\/\//.test(part)
+        ? `<a href="${escapeHtml(part)}" style="color:#436487;text-decoration:underline">${escapeHtml(part)}</a>`
+        : escapeHtml(part),
+    ).join("");
+    return `<p style="margin:0 0 16px;color:#17263D;font-family:'Helvetica Neue',Arial,sans-serif;font-size:16px;line-height:1.6">${linked.replace(/\n/g, "<br>")}</p>`;
+  });
+  return brandedHtml({ ...options, bodyHtml: paragraphs.join("") });
+}
+
+function render(
+  subject: string,
+  bodyText: string,
+  links: MailLinks,
+  htmlOptions: Omit<BrandedHtmlOptions, "bodyHtml" | "links">,
+): RenderedMail {
   const text = `${bodyText}\n\n${footer(links)}\n`;
-  return { subject, text, html: toHtml(text) };
+  return { subject, text, html: toHtml(bodyText, { ...htmlOptions, links }) };
 }
 
 function plural(count: number, word: string): string {
@@ -76,7 +104,12 @@ export function welcomeMail(input: { regionName: string; workspaceUrl: string; l
     `Workspace: ${input.workspaceUrl}\n\n` +
     "Bring colleagues: the workspace lists your co-authors. Each invitation opens in your own email program, " +
     "and the Atlas never stores their addresses.";
-  return render("Welcome to the Plastiverse ambassador workspace", body, input.links);
+  return render("Welcome to the Plastiverse ambassador workspace", body, input.links, {
+    preheader: body.split("\n")[0],
+    heading: "Welcome to the workspace",
+    // No separate "What's next" block: the body's own "What happens next" paragraph says it.
+    button: { label: "Open your workspace", href: input.workspaceUrl },
+  });
 }
 
 /** 3. Fortnightly reminder: only when tasks are open and reminders are on. */
@@ -96,7 +129,27 @@ export function reminderMail(input: {
     `Next task: ${input.nextUrl}\n\n` +
     "You get one reminder every two weeks while tasks are open. After three reminders without an answer, " +
     "reminders pause until you sign in again.";
-  return render(subject, body, input.links);
+  return render(subject, body, input.links, {
+    preheader: body.split("\n")[0],
+    heading: `Your ${input.regionName} tasks are ready`,
+    button: { label: "Open your next task", href: input.nextUrl },
+    nextSteps: `Review the open tasks in your ${input.regionName} workspace when you have a few minutes.`,
+  });
+}
+
+/** HTML companion for essential one-time sign-in and confirmation emails. */
+export function transactionalMailHtml(input: {
+  text: string;
+  heading: string;
+  preheader: string;
+  buttonLabel: string;
+  mainUrl: string;
+}): string {
+  return toHtml(input.text, {
+    heading: input.heading,
+    preheader: input.preheader,
+    button: { label: input.buttonLabel, href: input.mainUrl },
+  });
 }
 
 /**

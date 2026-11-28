@@ -4,6 +4,7 @@ import { REGIONS, type Region, institutionDisplayName, institutionName, isRegion
 import type { Fetch } from "./outbound";
 import { SESSION_COOKIE, SESSION_MAX_AGE_S, clearSessionCookie, json, readCookie, redirect, sessionCookie } from "./http";
 import { chooseSender } from "./mail";
+import { transactionalMailHtml } from "./templates";
 import { countInvitationSignup, inviteHashOf } from "./invitations";
 import { markSignedIn, queueWelcome } from "./notifications";
 import { EMAIL_LIMIT, IP_LIMIT, withinRateLimit } from "./rate_limit";
@@ -120,12 +121,20 @@ export async function handleStart(request: Request, env: Env, ctx: Ctx): Promise
         )
         .run();
       const link = `${env.PUBLIC_API_URL}/auth/verify?token=${token}`;
+      const text =
+        `Sign in to the Plastiverse ambassador workspace (valid 30 minutes, one use):\n\n${link}\n\n` +
+        "If you did not ask for this, ignore this message.";
       await chooseSender(env).send({
         to: email,
         subject: "Your Plastiverse ambassador sign-in link",
-        text:
-          `Sign in to the Plastiverse ambassador workspace (valid 30 minutes, one use):\n\n${link}\n\n` +
-          "If you did not ask for this, ignore this message.",
+        text,
+        html: transactionalMailHtml({
+          text,
+          heading: "Sign in to your workspace",
+          preheader: "Sign in to the Plastiverse ambassador workspace (valid 30 minutes, one use):",
+          buttonLabel: "Sign in",
+          mainUrl: link,
+        }),
       });
       outcome = "sent";
     } catch (err) {

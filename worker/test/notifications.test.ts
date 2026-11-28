@@ -48,10 +48,14 @@ describe("welcome mail", () => {
     expect(signInMail?.headers).toBeNull();
   });
 
-  it("templates: HTML escapes text and uses no images, scripts or tracking", () => {
+  it("templates: HTML escapes text and uses only the hosted brand logo", () => {
     const links = { settingsUrl: "https://plastiverse.live/ambassadors#notifications", unsubscribeUrl: "https://api.plastiverse.live/unsubscribe?t=x" };
     const mail = welcomeMail({ regionName: "Norway", workspaceUrl: "https://plastiverse.live/ambassadors", links });
-    expect(mail.html).not.toMatch(/<img|<script|<iframe|src=/i);
+    expect(mail.html).toContain('src="https://plastiverse.live/assets/apple-touch-icon.png"');
+    expect(mail.html).not.toMatch(/<script|<iframe|<style|<link\b/i);
+    const images = mail.html.match(/<img\b[^>]*>/gi) ?? [];
+    expect(images).toHaveLength(1);
+    expect(images[0]).toContain('src="https://plastiverse.live/assets/apple-touch-icon.png"');
     expect(escapeHtml(`<a href="x">&'`)).toBe("&lt;a href=&quot;x&quot;&gt;&amp;&#39;");
     expect(listUnsubscribeHeaders(links.unsubscribeUrl)["List-Unsubscribe"]).toBe(`<${links.unsubscribeUrl}>`);
   });

@@ -41,6 +41,24 @@
         ],
         "createdAt": "2026-11-25T02:00:05.569Z",
         "reason": "lead (agent): false positives - the detector flags rows that already set padding-block 10-16px and wrappers whose cells are padded; screenshots in scratch/amb_design show the inset; real gaps (.queue li, .proto) were fixed"
+      },
+      {
+        "rule": "overused-font",
+        "value": "helvetica",
+        "createdAt": "2026-11-28T22:30:34.416Z",
+        "reason": "lead: email clients cannot load the site web fonts; AMB-MAIL-STYLE requires an email-safe system stack (worker/src/templates.ts only)"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "helvetica neue",
+        "createdAt": "2026-11-28T22:30:34.596Z",
+        "reason": "lead: email clients cannot load the site web fonts; AMB-MAIL-STYLE requires an email-safe system stack (worker/src/templates.ts only)"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "arial",
+        "createdAt": "2026-11-28T22:30:34.792Z",
+        "reason": "lead: email clients cannot load the site web fonts; AMB-MAIL-STYLE requires an email-safe system stack (worker/src/templates.ts only)"
       }
     ]
   }
