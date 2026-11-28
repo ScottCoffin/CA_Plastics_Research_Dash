@@ -1,0 +1,331 @@
+{
+  "accuracy_rule": "Validated requires human-labelled gold data; no regional gold labels are available. Small counts are marked insufficient data; other tags are experimental.",
+  "as_of": "2026-11-26T01:15:33Z",
+  "cooccurrence": {
+    "min_pair_n": 5,
+    "pairs": [
+      {
+        "N": 5,
+        "a": "analytical_methods",
+        "b": "ecotoxicology_and_trophic_transfer",
+        "jaccard": 0.0,
+        "label_a": "Analytical methods",
+        "label_b": "Ecotoxicology & food webs",
+        "lift": 0.0,
+        "n_a": 1,
+        "n_ab": 0,
+        "n_b": 2,
+        "phi": -0.4082,
+        "status": "insufficient_data"
+      },
+      {
+        "N": 5,
+        "a": "analytical_methods",
+        "b": "human_exposure_and_health_risk",
+        "jaccard": 0.0,
+        "label_a": "Analytical methods",
+        "label_b": "Human exposure & health",
+        "lift": 0.0,
+        "n_a": 1,
+        "n_ab": 0,
+        "n_b": 1,
+        "phi": -0.25,
+        "status": "insufficient_data"
+      },
+      {
+        "N": 5,
+        "a": "analytical_methods",
+        "b": "occurrence_and_monitoring",
+        "jaccard": 0.3333,
+        "label_a": "Analytical methods",
+        "label_b": "Occurrence & monitoring",
+        "lift": 1.6667,
+        "n_a": 1,
+        "n_ab": 1,
+        "n_b": 3,
+        "phi": 0.4082,
+        "status": "insufficient_data"
+      },
+      {
+        "N": 5,
+        "a": "ecotoxicology_and_trophic_transfer",
+        "b": "human_exposure_and_health_risk",
+        "jaccard": 0.5,
+        "label_a": "Ecotoxicology & food webs",
+        "label_b": "Human exposure & health",
+        "lift": 2.5,
+        "n_a": 2,
+        "n_ab": 1,
+        "n_b": 1,
+        "phi": 0.6124,
+        "status": "insufficient_data"
+      },
+      {
+        "N": 5,
+        "a": "ecotoxicology_and_trophic_transfer",
+        "b": "occurrence_and_monitoring",
+        "jaccard": 0.25,
+        "label_a": "Ecotoxicology & food webs",
+        "label_b": "Occurrence & monitoring",
+        "lift": 0.8333,
+        "n_a": 2,
+        "n_ab": 1,
+        "n_b": 3,
+        "phi": -0.1667,
+        "status": "insufficient_data"
+      },
+      {
+        "N": 5,
+        "a": "human_exposure_and_health_risk",
+        "b": "occurrence_and_monitoring",
+        "jaccard": 0.3333,
+        "label_a": "Human exposure & health",
+        "label_b": "Occurrence & monitoring",
+        "lift": 1.6667,
+        "n_a": 1,
+        "n_ab": 1,
+        "n_b": 3,
+        "phi": 0.4082,
+        "status": "insufficient_data"
+      }
+    ],
+    "variant": "unscreened_domain_tags",
+    "window": "complete_years",
+    "window_years": {
+      "from": 2015,
+      "to": 2025
+    }
+  },
+  "generated_at": "2026-11-28T16:35:04+00:00",
+  "last_complete_year": 2025,
+  "lens": {
+    "caption": "Lens counts are not available for this regional export.",
+    "framing_rule": "not computed",
+    "message": "No regional analytic lens is computed.",
+    "series": [],
+    "status": "not_available"
+  },
+  "notice": "These are unscreened OpenAlex query hits. Topic tags are provisional domain labels; no regional relevance screening has been applied.",
+  "page_scope": "Counts and shares of unscreened Seychelles works by publication year. This is not a measure of importance.",
+  "plastic_related_by_year": [
+    {
+      "count": 1,
+      "partial": false,
+      "year": 2015
+    },
+    {
+      "count": 1,
+      "partial": false,
+      "year": 2022
+    },
+    {
+      "count": 2,
+      "partial": false,
+      "year": 2023
+    },
+    {
+      "count": 1,
+      "partial": false,
+      "year": 2025
+    },
+    {
+      "count": 1,
+      "partial": true,
+      "year": 2026
+    }
+  ],
+  "region_name": "Seychelles",
+  "schema": "bq4-v1",
+  "scope": "seychelles",
+  "tags": [
+    {
+      "accuracy_state": "insufficient data",
+      "approval": "unscreened",
+      "by_year": [
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2015
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2022
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2023
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 1.0,
+          "year": 2025
+        },
+        {
+          "count": 0,
+          "partial": true,
+          "share": 0.0,
+          "year": 2026
+        }
+      ],
+      "complete_works": 1,
+      "label": "Analytical methods",
+      "label_source_totals": {
+        "all_sources": null,
+        "owner_model_only": null,
+        "rule_only": null
+      },
+      "status": "unscreened_query_hit",
+      "tag": "analytical_methods"
+    },
+    {
+      "accuracy_state": "insufficient data",
+      "approval": "unscreened",
+      "by_year": [
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2015
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 1.0,
+          "year": 2022
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 0.5,
+          "year": 2023
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2025
+        },
+        {
+          "count": 1,
+          "partial": true,
+          "share": 1.0,
+          "year": 2026
+        }
+      ],
+      "complete_works": 2,
+      "label": "Ecotoxicology & food webs",
+      "label_source_totals": {
+        "all_sources": null,
+        "owner_model_only": null,
+        "rule_only": null
+      },
+      "status": "unscreened_query_hit",
+      "tag": "ecotoxicology_and_trophic_transfer"
+    },
+    {
+      "accuracy_state": "insufficient data",
+      "approval": "unscreened",
+      "by_year": [
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2015
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2022
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 0.5,
+          "year": 2023
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2025
+        },
+        {
+          "count": 0,
+          "partial": true,
+          "share": 0.0,
+          "year": 2026
+        }
+      ],
+      "complete_works": 1,
+      "label": "Human exposure & health",
+      "label_source_totals": {
+        "all_sources": null,
+        "owner_model_only": null,
+        "rule_only": null
+      },
+      "status": "unscreened_query_hit",
+      "tag": "human_exposure_and_health_risk"
+    },
+    {
+      "accuracy_state": "insufficient data",
+      "approval": "unscreened",
+      "by_year": [
+        {
+          "count": 1,
+          "partial": false,
+          "share": 1.0,
+          "year": 2015
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2022
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 0.5,
+          "year": 2023
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 1.0,
+          "year": 2025
+        },
+        {
+          "count": 0,
+          "partial": true,
+          "share": 0.0,
+          "year": 2026
+        }
+      ],
+      "complete_works": 3,
+      "label": "Occurrence & monitoring",
+      "label_source_totals": {
+        "all_sources": null,
+        "owner_model_only": null,
+        "rule_only": null
+      },
+      "status": "unscreened_query_hit",
+      "tag": "occurrence_and_monitoring"
+    }
+  ],
+  "tags_excluded": [],
+  "unit": "unscreened Seychelles work",
+  "version": {
+    "builder": "scripts/build_topics_json.py",
+    "file": "topics_timeseries.json",
+    "region": "seychelles",
+    "schema": "bq4-v1",
+    "source": "region index domain_tags"
+  }
+}

@@ -8,6 +8,7 @@ head: '<meta name="robots" content="noindex, nofollow">'
   <h1>Search the Atlas</h1>
   <p class="atlas-page-head__lead">Search Norway authors, institutions, and topic tags in the regional research export.</p>
 </header>
+<div class="rg-note-slot" data-region-note="search"></div>
 
 <form class="site-search-page__form" action="./search" method="get" role="search" aria-label="Search Norway research" data-atlas-search-page>
   <label for="site-search-page-input">Search for a name, place, topic or term</label>
@@ -26,3 +27,8 @@ head: '<meta name="robots" content="noindex, nofollow">'
 Search results need JavaScript. Browse [Authors](./authors) and [Institutions](./institutions) without search.
 
 </noscript>
+
+```js
+import {mountRegionNote} from "../components/region_notes.js";
+mountRegionNote(document.querySelector('[data-region-note="search"]'));
+```

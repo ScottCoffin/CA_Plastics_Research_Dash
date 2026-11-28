@@ -1,0 +1,128 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-11-28T16:32:35Z",
+  "region": "laos",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 4,
+    "institution_type": 0,
+    "local_language_relevance": 1,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 4,
+    "institution_type": 0,
+    "local_language_relevance": 1,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-cd6fe17de649",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Laos?",
+      "evidence": {
+        "institution_id": "I113306721",
+        "institution_name": "Hiroshima University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Laos\"",
+          "author country LA"
+        ],
+        "affiliation_examples": [
+          "Graduate School of Advanced Science and Engineering, Hiroshima University, 1-5-1 Kagamiyama, Higashi-Hiroshima, 739-8529, Japan",
+          "Ministry of Natural Resources and Environment, Dongnasok-Nong Beuk Road, P.O.Box 7864, Vientiane, 0117, Laos"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1af2031af487",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Laos?",
+      "evidence": {
+        "institution_id": "I48076826",
+        "institution_name": "Chiang Mai University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Laos\"",
+          "author country LA"
+        ],
+        "affiliation_examples": [
+          "Department of Biology, Faculty of Science, Champasack University, Pakse, 16010, Laos",
+          "Department of Biology, Faculty of Science, Chiang Mai University, Chiang Mai, 50200, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2fcf6be785ce",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Laos?",
+      "evidence": {
+        "institution_id": "I4880106",
+        "institution_name": "Feng Chia University",
+        "works": 2,
+        "signals": [
+          "author country LA"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c9a3521f94dc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Laos?",
+      "evidence": {
+        "institution_id": "I1293719834",
+        "institution_name": "Ministry of Natural Resources and Environment",
+        "works": 1,
+        "signals": [
+          "author country LA"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c445025ea8e0",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4382698543",
+        "title": "Xây dựng bản đồ vị trí bãi rác, bãi chôn lấp, đánh giá nguy cơ thất thoát rác thải nhựa thông qua dữ liệu ảnh vệ tinh có độ phân giải cao từ chương trình Copernicus",
+        "language": "vi"
+      },
+      "current_value": "language vi",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

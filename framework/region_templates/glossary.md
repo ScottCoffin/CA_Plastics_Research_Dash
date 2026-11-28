@@ -7,6 +7,7 @@ title: Glossary
 <h1>Glossary</h1>
 <p class="atlas-page-head__lead">Plain-language meanings of the terms used on the {{name}} Authors, Institutions, Topics and Evidence pages. Each entry names where its wording comes from.</p>
 </header>
+<div class="rg-note-slot" data-region-note="index"></div>
 
 <link rel="stylesheet" href="../components/glossary.css">
 
@@ -185,5 +186,7 @@ title: Glossary
 
 ```js
 import {injectIconSprite} from "../components/shared/icons.js";
+import {mountRegionNote} from "../components/region_notes.js";
+mountRegionNote(document.querySelector('[data-region-note="index"]'));
 injectIconSprite();
 ```

@@ -89,6 +89,61 @@ class RegionConfigError(ValueError):
     """A region.yml file is missing a required field or has a bad value."""
 
 
+def default_config(slug: str, name: str, iso: str) -> dict[str, Any]:
+    """The region-v1 config for a registry country without a region.yml (GP-SCALE-2).
+
+    Every section starts empty: no funder, programme, policy or URL is invented. Each section
+    invites a local collaborator to name the items, as the curated regions do.
+    """
+    sections = (
+        ("funding", "Funding", f"Who pays for plastics research and monitoring in {name}."),
+        (
+            "monitoring",
+            "Monitoring",
+            f"Programmes that measure litter and microplastics in {name}.",
+        ),
+        (
+            "policy",
+            "Policy",
+            f"National and international rules that shape plastics work in {name}.",
+        ),
+        (
+            "research_networks",
+            "Research networks",
+            f"Institutes and networks that work on plastics in {name}.",
+        ),
+        (
+            "local_terms",
+            "Local search terms",
+            f"Local-language words that could find plastics research from {name} "
+            "beyond the English query.",
+        ),
+        ("geography", "Geography", f"The places this page covers in {name}."),
+    )
+    return {
+        "schema_version": 1,
+        "slug": slug,
+        "name": name,
+        "iso": iso,
+        "tier": "C",
+        "languages": ["en"],
+        "local_search_terms": [],
+        "sections": [
+            {
+                "id": section_id,
+                "title": title,
+                "summary": summary,
+                "needs": (
+                    f"Nothing is listed yet. A local collaborator who knows {name} "
+                    "can name the items for this section."
+                ),
+                "items": [],
+            }
+            for section_id, title, summary in sections
+        ],
+    }
+
+
 def _short(value: object) -> str | None:
     if not isinstance(value, str) or not value.strip():
         return None
@@ -396,10 +451,16 @@ def build_region_payload(
     authorships: Mapping[str, list[dict[str, Any]]],
     names: Mapping[str, str] | None = None,
 ) -> dict[str, Any]:
-    """The region-v1 payload. Raises KeyError when countries.json has no entry for ``iso``."""
+    """Build a region-v1 payload, including an empty payload for an unlisted zero-work country."""
     entry = next((c for c in countries_payload.get("countries") or [] if c.get("iso") == iso), None)
     if entry is None:
-        raise KeyError(f"countries.json has no entry for {iso}")
+        entry = {
+            "works_total": 0,
+            "first_year": None,
+            "works_by_year": [],
+            "works_with_pmid": 0,
+            "top_primary_topics": [],
+        }
     work_ids = {w for w, codes in work_countries.items() if iso in codes}
     names = names or {}
     last_complete = int(countries_payload["years"]["last_complete"])
@@ -506,7 +567,11 @@ def validate_payload(
             None,
         )
         if entry is None:
-            problems.append("no countries.json entry for this ISO code")
+            if (
+                payload.get("stats", {}).get("works_total") != 0
+                or payload.get("works_by_year") != []
+            ):
+                problems.append("missing countries.json entry is only valid for zero works")
         else:
             expected_series = series_block(entry)
             if payload.get("works_by_year") != expected_series:

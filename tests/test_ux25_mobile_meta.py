@@ -9,13 +9,13 @@ from pathlib import Path
 
 import pytest
 
+from atlas.regions.atlas import templated_slugs
+
 ROOT = Path(__file__).resolve().parents[1]
 FW = ROOT / "framework"
 # PLAT-1: California pages are keyed "california/<page>"; "index" is the global page.
 PAGES = {
     "index",
-    "norway/index",
-    "belgium/index",
     "ambassadors",
     "ambassador_terms",
     "quality",
@@ -34,6 +34,8 @@ PAGES = {
     "california/about",
     "california/glossary",
 }
+# Every templated region index page (GP-SCALE-2: one per registry country with an export).
+PAGES |= {f"{slug}/index" for slug in templated_slugs()}
 SAMPLE = (
     '<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">'
     '<meta name="viewport" content="width=device-width, initial-scale=1">'

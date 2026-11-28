@@ -146,10 +146,9 @@ def _check(regions: list[Region]) -> int:
         folder = region_data_dir(region)
         label = region.slug
         override_file = _override_path(region)
-        if not override_file.is_file():
-            print(f"FAIL: {label}: missing {_rel(override_file)}")
-            failed = True
-        else:
+        # A missing override file means no owner overrides (load_overrides reads it the same way),
+        # so a new registry country needs no hand-made file (GP-SCALE-2).
+        if override_file.is_file():
             for problem in overrides_problems(override_file):
                 print(f"FAIL: {label}: {problem}")
                 failed = True

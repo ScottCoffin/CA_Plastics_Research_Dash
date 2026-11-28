@@ -7,6 +7,16 @@ export const ATLAS_REGIONS = Object.freeze([
   Object.freeze({slug: "california", name: "California", templated: false}),
   Object.freeze({slug: "norway", name: "Norway", templated: true}),
   Object.freeze({slug: "belgium", name: "Belgium", templated: true}),
+  Object.freeze({slug: "thailand", name: "Thailand", templated: true}),
+  Object.freeze({slug: "kenya", name: "Kenya", templated: true}),
+  Object.freeze({slug: "iceland", name: "Iceland", templated: true}),
+  Object.freeze({slug: "fiji", name: "Fiji", templated: true}),
+  Object.freeze({slug: "laos", name: "Laos", templated: true}),
+  Object.freeze({slug: "bhutan", name: "Bhutan", templated: true}),
+  Object.freeze({slug: "seychelles", name: "Seychelles", templated: true}),
+  Object.freeze({slug: "barbados", name: "Barbados", templated: true}),
+  Object.freeze({slug: "palau", name: "Palau", templated: true}),
+  Object.freeze({slug: "south-sudan", name: "South Sudan", templated: true}),
 ]);
 export const REGION_ROUTES = Object.freeze([
   Object.freeze(["Authors", "authors"]),

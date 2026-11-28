@@ -1,0 +1,5784 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-11-28T16:24:59Z",
+  "region": "thailand",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 157,
+    "institution_type": 1,
+    "local_language_relevance": 122,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 157,
+    "institution_type": 1,
+    "local_language_relevance": 122,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-29a5701b4421",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I135598925",
+        "institution_name": "Kyushu University",
+        "works": 22,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Center for Ocean Plastic Studies, Kyushu University, CU Research Building 14th Floor, 254 Phaya Thai Rd, Wang Mai, Pathum Wan, Bangkok 10330, Thailand",
+          "Center for Ocean Plastic Studies, Kyushu University, CU Research Building, Bangkok 10330, Thailand",
+          "Center for Ocean Plastic Studies, Kyushu University, CU Research Building, Bangkok, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7e13fe6e90e9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I165932596",
+        "institution_name": "National University of Singapore",
+        "works": 22,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Asia Research Institute, National University of Singapore, Singapore",
+          "Centre for Blue Governance, Department of Economics and Finance, University of Portsmouth, Portsmouth, Hampshire PO1 3DE, United Kingdom",
+          "Centre for Blue Governance, Department of Economics and Finance, University of Portsmouth, Portsmouth, Hampshire PO1 3DE, United Kingdom; The Nature Conservancy"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e9b3dcf6736c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I19820366",
+        "institution_name": "Chinese Academy of Sciences",
+        "works": 20,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Center of Excellence in Fungal Research, Mae Fah Luang University, Chiang Rai, Thailand",
+          "Department of Environmental Engineering, Faculty of Engineering, Chulalongkorn University, Bangkok, 10330, Thailand",
+          "Key Laboratory of Aquatic Botany and Watershed Ecology, Wuhan Botanical Garden, Chinese Academy of Sciences, Lumo Road No.1, Wuchang District, Wuhan, 430074, Ch"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-929f6adb5628",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I130343225",
+        "institution_name": "Universiti Putra Malaysia",
+        "works": 18,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Centre for Advance Composite Materials (CACM), Faculty of Engineering, Universiti Teknologi Malaysia, Johor Bahru, 81310, Malaysia",
+          "Department of Food Science, Faculty of Food Science and Technology, Universiti Putra Malaysia, Serdang, Selangor, Malaysia",
+          "Department of Materials Science, Faculty of Science, Chulalongkorn University, 254, Phaya Thai Road, Wang Mai, Pathum Wan, Bangkok, 10330, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-58113b270c24",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I4405285738",
+        "institution_name": "Research Institute for Applied Mechanics, Kyushu University",
+        "works": 18,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Center for Ocean Plastic Studies, Kyushu University, CU Research Building 14th Floor, 254 Phaya Thai Rd, Wang Mai, Pathum Wan, Bangkok 10330, Thailand",
+          "Center for Ocean Plastic Studies, Kyushu University, CU Research Building, Bangkok 10330, Thailand",
+          "Center for Ocean Plastic Studies, Kyushu University, CU Research Buildings, Bangkok, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-28770247402f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I22299242",
+        "institution_name": "Kyoto University",
+        "works": 16,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Department of Civil and Environmental Engineering, Faculty of Engineering, Mahidol University, 25/25 Phutthamonthon 4 Rd. Salaya, Phutthamonthon, Nakhon Pathom",
+          "Department of Civil and Environmental Engineering, Faculty of Engineering, Mahidol University, Nakhon Pathom, 73170, Thailand",
+          "Department of Civil and Environmental Engineering, Faculty of Engineering, Mahidol University, Nakhon Pathom, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-48cd52ac05f1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I139322472",
+        "institution_name": "Universiti Sains Malaysia",
+        "works": 15,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Agro-Biotechnology Institute, National Institute of Biotechnology Malaysia (NIBM), 43400 Serdang, Selangor, Malaysia",
+          "Department of Chemical Engineering, Faculty of Engineering, Chulalongkorn University, Bangkok 10330, Thailand",
+          "Department of Microbiology, Faculty of Science, Chulalongkorn University, Bangkok 10330, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-935cb0bd29c7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I1294671590",
+        "institution_name": "Centre National de la Recherche Scientifique",
+        "works": 13,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Carbon Institute for Sustainability (CBiS), Chulalongkorn University, Bangkok 10330, Thailand",
+          "Carbon Institute for Sustainability, Bangkok, 10330, Thailand",
+          "Carbon Institute for Sustainability, Chulalongkorn University, Bangkok, 10330, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-82af12a56336",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I66867065",
+        "institution_name": "East China Normal University",
+        "works": 13,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Aquatic Resources Research Institute, Bangkok, Thailand",
+          "Chulalongkorn University, Bangkok, Thailand",
+          "Chulalongkorn University, Bangkok, Thailand, 10330"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-aae11fc2972c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I155028946",
+        "institution_name": "Tribhuvan University",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Science, Tri-Chandra Multiple Campus, Tribhuvan University, Ghantaghar, Kathmandu, Nepal",
+          "Department of Environmental Science, Tri-Chandra Multiple Campus, Tribhuvan University, Kathmandu, Nepal",
+          "Department of Environmental Science, Tri-Chandra Multiple Campus, Tribhuvan University, Nepal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c0370bb43503",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I205349734",
+        "institution_name": "Hokkaido University",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Department of Mining and Petroleum Engineering, Faculty of Engineering, Chulalongkorn University, Bangkok 10330, Thailand",
+          "Department of Mining and Petroleum Engineering, Faculty of Engineering, Chulalongkorn University, Bangkok, 10330, Thailand",
+          "Division of Applied Chemistry, Faculty of Engineering, Hokkaido University, N13W8, Kitaku, Sapporo 060-8628, Japan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-833cc984d230",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I157696592",
+        "institution_name": "Universiti Malaysia Terengganu",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "ALÖKI Kft. , Budapest , Hungary",
+          "Coastal Oceanography and Climate Change Research Center Prince of Songkla University Songkhla 90110 Thailand",
+          "Coastal Oceanography and Climate Change Research Center, Faculty of Environmental Management, Prince of Songkla University, Songkhla 90110, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c1db57f54d8f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I16733864",
+        "institution_name": "National Taiwan University",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Center of Atomic Initiative for New Materials (AI-MAT)/Department of Chemical Engineering, National Taiwan University, Taiwan, ROC, Taipei",
+          "Department of Chemical Engineering and Materials Science, Yuan Ze University, Taoyuan, Taiwan, ROC",
+          "Department of Environmental and Sustainable Engineering, Faculty of Engineering, Chulalongkorn University, Bangkok, 10330, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c9cd487a2cbf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I4210086468",
+        "institution_name": "The Ocean Cleanup",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Sustainable Environment Research Institute, Chulalongkorn University, Bangkok, Thailand",
+          "The Ocean Cleanup, Rotterdam, The Netherlands"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-230654a1d445",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I4391768061",
+        "institution_name": "State Key Laboratory of Estuarine and Coastal Research",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Aquatic Resources Research Institute, Bangkok, Thailand",
+          "Chulalongkorn University, Bangkok, Thailand",
+          "East China Normal University, Shanghai, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-532af6dc4e05",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I172675005",
+        "institution_name": "Nanyang Technological University",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Asian School of the Environment, Nanyang Technological University, 50 Nanyang Avenue, 639798, Singapore",
+          "Omics Center for Agriculture, Bioresources, Food and Health, Kasetsart University (OmiKU), Bangkok 10900, Thailand",
+          "Singapore Centre for Environmental Life Sciences Engineering, Nanyang Technological University, 637551, Singapore"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ec7c894ed9a0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I187494767",
+        "institution_name": "Universitas Syiah Kuala",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Coastal Oceanography and Climate Change Research Center (COCC), Prince of Songkla University, Hat Yai, Songkhla, Thailand",
+          "Coastal Oceanography and Climate Change Research Center, Faculty of Environmental Management, Prince of Songkla University,Songkhla 90110 Thailand",
+          "Department Marine and Coastal Resources Management Faculty of Environmental Management Prince of Songkla University Hat Yai Songkhla Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c8892c57bc2e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I74801974",
+        "institution_name": "The University of Tokyo",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Center for Spatial Information Science, The University of Tokyo, Chiba 277-8568, Japan",
+          "Department of Information and Communication Technologies, School of Engineering and Technology, Asian Institute of Technology, Pathum Thani 12120, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-83d55f15da94",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I885383172",
+        "institution_name": "National University of Malaysia",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-29e877147644",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I137479271",
+        "institution_name": "Helmholtz Centre for Environmental Research",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Department of Biomedical Sciences and Biomedical Engineering, Faculty of Medicine, Prince of Songkla University, Songkhla, Thailand",
+          "UFZ-Helmholtz Centre for Environmental Research, Department of Soil Ecology, Halle (Saale), Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-584cb02f9651",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I4405259864",
+        "institution_name": "Tri-Chandra Multiple Campus",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Science, Tri-Chandra Multiple Campus, Tribhuvan University, Ghantaghar, Kathmandu, Nepal",
+          "Department of Environmental Science, Tri-Chandra Multiple Campus, Tribhuvan University, Kathmandu, Nepal",
+          "Department of Environmental Science, Tri-Chandra Multiple Campus, Tribhuvan University, Nepal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-27bb0593a1d8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I5268612",
+        "institution_name": "Nepal Academy of Science and Technology",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Science, Tri-Chandra Multiple Campus, Tribhuvan University, Ghantaghar, Kathmandu, Nepal",
+          "Environment Research Laboratory, Faculty of Science, Nepal Academy of Science and Technology, Lalitpur, Nepal",
+          "Environment and Climate Study Laboratory, Faculty of Science, Nepal Academy of Science and Technology, Lalitpur, Nepal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-efe60625a934",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I85461943",
+        "institution_name": "Saveetha University",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Academy of Science The Royal Society of Thailand Bangkok Thailand",
+          "Centre for Transdisciplinary Research, Department of Pharmacology Saveetha Dental College and Hospitals, Saveetha University Chennai India",
+          "Department of Chemical Engineering, Faculty of Engineering, Mahidol University, Nakhon Pathom 73170, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-aaf8538c85c2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I35928602",
+        "institution_name": "Kyung Hee University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "BioNanocomposite Research Center, Department of Food and Nutrition, Kyung Hee University, 26 Kyungheedae-ro, Dongdaemun-gu, Seoul 02447, Republic of Korea",
+          "BioNanocomposite Research Center, Department of Food and Nutrition, Kyung Hee University, 26 Kyungheedae-ro, Dongdaemun-gu, Seoul, 02447, Republic of Korea",
+          "Department of Food and Nutrition, Kyung Hee University, Seoul 02447, Republic of Korea"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e87a0127bbfd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I4576418",
+        "institution_name": "University of Technology Malaysia",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Centre for Advance Composite Materials (CACM), Faculty of Engineering, Universiti Teknologi Malaysia, Johor Bahru, 81310, Malaysia",
+          "Centre for River and Coastal Engineering (CRCE), Universiti Teknologi Malaysia (UTM), 81310 Johor Bahru, Malaysia",
+          "Department of Materials Science, Faculty of Science, Chulalongkorn University, 254, Phaya Thai Road, Wang Mai, Pathum Wan, Bangkok, 10330, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1d7edd4e64b2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I118292597",
+        "institution_name": "National Taipei University of Technology",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Department of Industrial Design, Faculty of Architecture, Chulalongkorn University, Bangkok 10330, Thailand",
+          "Institute of Environmental Engineering and Management, National Taipei University of Technology, Taipei City 10608, Taiwan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c5166ec224f4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I16076960",
+        "institution_name": "COMSATS University Islamabad",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Center of Excellence in Innovative Construction Materials, Department of Civil Engineering, Faculty of Engineering, Chulalongkorn University, Bangkok, 10330, Th",
+          "Department of Civil Engineering, COMSATS University Islamabad, Wah Campus, 47040, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8097885c560d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I189442560",
+        "institution_name": "Gyeongsang National University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Core-Facility Center for Photochemistry & Nanomaterials, Department of Chemistry (BK21 FOUR), Research Institute of Advanced Chemistry, Gyeongsang National Univ",
+          "Department of Chemical Engineering, Faculty of Engineering, Chulalongkorn University, Bangkok 10330, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-208815957a60",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I197347611",
+        "institution_name": "Korea University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Faculty of Management, Shinawatra University, Pathum Thani 12160, Thailand",
+          "Graduate School of Energy and Environment, Korea University, Seoul 02481, Republic of Korea",
+          "LL Liminal Lab Research Group, Architecture Department, Faculty of Architecture and Urbanism, UTE University, Quito 170527, Ecuador"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-700e202f2d19",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I4210088668",
+        "institution_name": "Institut National de Recherche pour l'Agriculture, l'Alimentation et l'Environnement",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Carbon Institute for Sustainability (CBiS), Chulalongkorn University, Bangkok 10330, Thailand",
+          "Carbon Institute for Sustainability, Bangkok, 10330, Thailand",
+          "Carbon Institute for Sustainability, Chulalongkorn University, Bangkok, 10330, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d4fb9ffab465",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I51622183",
+        "institution_name": "Shaanxi University of Science and Technology",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental and Sustainable Engineering Faculty of Engineering Chulalongkorn University Bangkok Thailand",
+          "Department of Environmental and Sustainable Engineering, Faculty of Engineering, Chulalongkorn University 254 Phayathai Road, Pathumwan Bangkok 10330 Thailand",
+          "Department of Environmental and Sustainable Engineering, Faculty of Engineering, Chulalongkorn University, Bangkok 10330, Thailand; School of Environmental Scie"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4ab661dd22b9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I79223203",
+        "institution_name": "Guangdong Ocean University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Chiang Mai University, Chiang Mai, Thailand",
+          "Guangdong Ocean University, Zhanjiang, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0761ef9fe1a0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I10091056",
+        "institution_name": "Kanazawa University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Chiang Mai University , , Muang, Chiang Mai, Thailand, 50200",
+          "Department of Agricultural and Fishery Science, Faculty of Science and Technology, Prince of Songkla University, Pattani, 94000, Thailand",
+          "Department of Geography, Faculty of Social Sciences, Chiang Mai University, Muang, Chiang Mai, 50200, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b3cd78890b5e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I11855966",
+        "institution_name": "Diponegoro University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Center of Excellence on Energy Technology and Environment (CEE), Ministry of Higher Education, Science, Research and Innovation, Bangkok, Thailand",
+          "Department of Environmental Sciences and Engineering, Gillings School of Global Public Health, University of North Carolina, Chapel Hill, North Carolina, USA",
+          "School of Postgraduate Studies, Diponegoro University, Semarang, Indonesia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c064503bc327",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I123565023",
+        "institution_name": "Vietnam National University Ho Chi Minh City",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Coastal Oceanography and Climate Change Research Center, Prince of Songkla University, Hat Yai, Songkhla 90110, Thailand",
+          "Faculty of Environmental Management, Prince of Songkla University, Songkhla 90110, Thailand",
+          "University of Nature and Science, Vietnam National University, Ho Chi Minh, Vietnam"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-96742ea62283",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I157413458",
+        "institution_name": "Coburg University of Applied Sciences",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Department of Biology, Faculty of Science, Chiang Mai University, Chiang Mai, 50200, Thailand",
+          "Institute of Bioanalysis, Coburg University of Applied Sciences and Arts, Coburg, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-16602f783aab",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I177233841",
+        "institution_name": "Vietnam National University, Hanoi",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Central Institute for Natural Resources and Environmental Studies (CRES), Vietnam National University (VNU), Ha Noi, Vietnam",
+          "Central Institute for Natural Resources and Environmental Studies, Vietnam National University, Ha Noi, Vietnam",
+          "Coastal Oceanography and Climate Change Research Center (COCC), Prince of Songkla University (PSU), Hat Yai, Songkhla 90110, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2ad18b34702e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I194348271",
+        "institution_name": "Government College University, Faisalabad",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Science, Government College University, Faisalabad, Punjab, Pakistan",
+          "School of Agricultural Technology and Food Industry, Walailak University, Nakhon Si Thammarat, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9e35ffa9ee1f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I205783295",
+        "institution_name": "Cornell University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Department of Materials Science and Engineering, Cornell University, Ithaca, New York 14853, United States",
+          "Nanoscience and Technology Program, Graduate School, Chulalongkorn University, Bangkok 10330, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-548010ea3761",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I23923803",
+        "institution_name": "University of Exeter",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Biosciences, Faculty of Health and Life Sciences, University of Exeter, Exeter, Devon, United Kingdom",
+          "Centre for Ecology and Conservation, University of Exeter, Penryn Campus, Penryn, Cornwall TR10 9EZ, United Kingdom",
+          "Centre for One Health, Akkhraratchakumari Veterinary College, Walailak University, Thai Buri, Tha Sala, Nakhon Si Thammarat 80160, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6de474377b91",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I37490319",
+        "institution_name": "Ajayi Crowther University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Biochemical Toxicology Laboratory, Department of Environmental Health Sciences, Faculty of Basic Medical Sciences, Ajayi Crowther University, Oyo, Nigeria",
+          "Biochemical/EnTox Lab, Department of Environmental Health Science, Faculty of Basic Medical Sciences, Ajayi Crowther University, Oyo, 211001, Oyo State, Nigeria",
+          "Biomedical Technology Research Group for Vulnerable Populations and School of Health Science, Mae Fah Luang University, Chiang Rai, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f51619bc3df1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I4210114742",
+        "institution_name": "National Institutes of Biotechnology Malaysia",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Agro-Biotechnology Institute, National Institute of Biotechnology Malaysia (NIBM), 43400 Serdang, Selangor, Malaysia",
+          "Department of Microbiology, Faculty of Science, Chulalongkorn University, Bangkok 10330, Thailand",
+          "Department of Microbiology, Faculty of Science, Chulalongkorn University, Phayathai Road, Patumwan, Bangkok 10330, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a61a3ed41458",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I4405258862",
+        "institution_name": "Université de Toulouse",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Carbon Institute for Sustainability (CBiS), Chulalongkorn University, Bangkok 10330, Thailand",
+          "Carbon Institute for Sustainability, Bangkok, 10330, Thailand",
+          "Carbon Institute for Sustainability, Chulalongkorn University, Bangkok, 10330, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ead1ac8ae9c3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I98285908",
+        "institution_name": "The University of Osaka",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Department of Biotechnology, Faculty of Science, Mahidol University, Bangkok, Thailand",
+          "Department of Microbiology, Faculty of Science, Chulalongkorn University, Phayathai Road, Patumwan, Bangkok 10330, Thailand",
+          "Department of Microbiology, Faculty of Science, Chulalongkorn University, Phayathai Road, Patumwan, Bangkok, 10330, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2a80b8068625",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I113741061",
+        "institution_name": "Southeast Asian Fisheries Development Center",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Thailand\""
+        ],
+        "affiliation_examples": [
+          "Interdisciplinary Graduate School of Engineering Sciences, Kyushu University, 6-1 Kasuga-Koen, Kasuga 816-8580, Japan",
+          "Southeast Asian Fisheries Development Center (SEAFDEC), Phrasamutchedi, Samutprakan 10290, Thailand",
+          "Southeast Asian Fisheries Development Center, Phrasamutchedi, Samutprakan 10290, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-73f046c8eb11",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I126231945",
+        "institution_name": "Queen's University Belfast",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Center of Excellence in Global Food Security, Thammasat University, PathumThani, Thailand",
+          "Institute for Global Food Security, School of Biological Sciences, Queen's University Belfast, Belfast, United Kingdom; School of Food Science and Technology, F",
+          "School of Biological Sciences and Institute for Global Food Security, Queen’s University Belfast, Belfast, NI, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fd62b13b389e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I161371597",
+        "institution_name": "Universiti of Malaysia Sabah",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Chulalongkorn Centre of Excellence for Parkinson’s Disease & Related Disorders, Department of Medicine, Faculty of Medicine, Chulalongkorn University and King C",
+          "Department of Medicine, Faculty of Medicine and Health Sciences, Universiti Malaysia Sabah (UMS), Jalan UMS, Kota Kinabalu, Sabah, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a74501ca8324",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I168889406",
+        "institution_name": "Begum Rokeya University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Begum Rokeya University, Rangpur, Bangladesh",
+          "Thammasat University, Pathum Thani, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e8eb0e84090d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I191208505",
+        "institution_name": "Xiamen University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "State Key Laboratory of Marine Environmental Science, Xiamen University, Xiamen 361102, China; Department of Marine Sciences, Chulalongkorn University, Bangkok"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9c48e09544a2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I196454796",
+        "institution_name": "Institut National des Sciences Appliquées de Toulouse",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Carbon Institute for Sustainability (CBiS), Chulalongkorn University, Bangkok 10330, Thailand",
+          "Carbon Institute for Sustainability, Bangkok, 10330, Thailand",
+          "Carbon Institute for Sustainability, Chulalongkorn University, Bangkok, 10330, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7b4a7274d2e8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I304343950",
+        "institution_name": "Tamil Nadu Dr. J Jayalalitha Fisheries University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Department of Fish Processing Technology, Tamil Nadu Dr. J Jayalalithaa Fisheries University, Dr. M.G.R Fisheries College and Research Institute, Ponneri campus",
+          "International Center of Excellence in Seafood Science and Innovation, Faculty of Agro-Industry, Prince of Songkla University, Hat Yai, Songkhla, 90110, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-adc5ca87e855",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I305407034",
+        "institution_name": "Patuakhali Science and Technology University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Centre for River and Coastal Engineering (CRCE), Universiti Teknologi Malaysia (UTM), 81310 Johor Bahru, Malaysia",
+          "Department of Soil Science, Patuakhali Science and Technology University, Dumki, Patuakhali 8602, Bangladesh",
+          "Environmental Assessment and Technology for Hazardous Waste Management Research Center, Faculty of Environmental Management, Prince of Songkla University, Songk"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c2cca7910365",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I4210089966",
+        "institution_name": "London School of Hygiene & Tropical Medicine",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Department of Global Health and Development, London School of Hygiene and Tropical Medicine, London, UK",
+          "Faculty of Management and Development Studies University of the Philippines Open University Los Baños Laguna Philippines",
+          "Faculty of Public Health Mahidol University Bangkok Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1f3f6e50f93c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I4210164065",
+        "institution_name": "Université Hassan II Mohammedia",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Faculty of Science and Technology, Thammasat University, Pathumtani 12120, Thailand",
+          "Department of Chemistry, Faculty of Science and Technology, Thammasat University, Pathumtani, 12120, Thailand",
+          "Laboratory of Biotechnology, Agrifood, Materials, and Environment, Faculty of Science and Technology, Hassan II University of Casablanca, BP 146, Mohammedia 206"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-29093fa60291",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I4405269916",
+        "institution_name": "Asia Research Institute",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Asia Research Institute, National University of Singapore, Singapore",
+          "Omics Center for Agriculture, Bioresources, Food and Health, Kasetsart University (OmiKU), Bangkok 10900, Thailand",
+          "School of Law and Government, Dublin City University, Dublin"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7255b85854aa",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I99297268",
+        "institution_name": "University of Hassan II Casablanca",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Faculty of Science and Technology, Thammasat University, Pathumtani 12120, Thailand",
+          "Department of Chemistry, Faculty of Science and Technology, Thammasat University, Pathumtani, 12120, Thailand",
+          "Laboratory of Biotechnology, Agrifood, Materials, and Environment, Faculty of Science and Technology, Hassan II University of Casablanca, BP 146, Mohammedia 206"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3c97d81c6765",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I114027177",
+        "institution_name": "University of North Carolina at Chapel Hill",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Center of Excellence on Energy Technology and Environment (CEE), Ministry of Higher Education, Science, Research and Innovation, Bangkok, Thailand",
+          "Department of Environmental Sciences and Engineering, Gillings School of Global Public Health, University of North Carolina, Chapel Hill, North Carolina, USA",
+          "School of Postgraduate Studies, Diponegoro University, Semarang, Indonesia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0af418a622ad",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I126826664",
+        "institution_name": "Udayana University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Biosciences, Faculty of Health and Life Sciences, University of Exeter, Exeter, Devon, United Kingdom",
+          "Centre for Ecology and Conservation, University of Exeter, Penryn Campus, Penryn, Cornwall TR10 9EZ, United Kingdom",
+          "Centre for One Health, Akkhraratchakumari Veterinary College, Walailak University, Thai Buri, Tha Sala, Nakhon Si Thammarat 80160, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-92e70230a4a5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I144614875",
+        "institution_name": "Alliance University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "AU-Sophisticated Testing and Instrumentation center, Alliance University, Chandapura- Anekal Main Road, Bengaluru 562106, Karnataka, India",
+          "Center of Excellence in Polymeric Materials for Medical Practice Devices, Department of Chemical Engineering, Faculty of Engineering, Chulalongkorn University,",
+          "Department of Science and AU – Sophisticated Testing and Instrumentation Center, Alliance University, Chandapura-Anekal Main Road, Bengaluru 562106, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-46612dbf0f53",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I168719708",
+        "institution_name": "City University of Hong Kong",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Department of Architecture and Civil Engineering, City University of Hong Kong, China",
+          "GreenTech Nexus: Research Center for Sustainable Construction Innovation, Faculty of Engineering, Chulalongkorn University, Bangkok, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3c02b8f9df6b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I177738480",
+        "institution_name": "Japan Advanced Institute of Science and Technology",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Japan Advanced Institute of Science and Technology (JAIST), Nomi-shi, Ishikawa, Japan, 923-1292",
+          "School of Integrated Science and Innovation, Sirindhorn International Institute of Technology (SIIT), Thammasat University, Pathum Thani 12120, Thailand",
+          "School of Materials Science, Japan Advanced Institute of Science and Technology (JAIST), Nomi-shi, Ishikawa 923-1292, Japan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7a29d60f2603",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I177877127",
+        "institution_name": "The University of Western Australia",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Center of Excellence in Precision Medicine and Digital Health, Faculty of Dentistry, Chulalongkorn University , 34 Henri Dunant Rd., Wang mai, Pathumwan, Bangko",
+          "Faculty of Dentistry, University of Western Australia , 35 Stirling Highway, Perth 6009 ,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9b3405d86d91",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I28407311",
+        "institution_name": "University of Manchester",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Alliance Manchester Business School, Sustainable Consumption Institute, Manchester, M15 6PB, UK",
+          "Alliance Manchester Business School, Sustainable Consumption Institute, Manchester, UK",
+          "Environmental Engineering and Management, School of Environment, Resources and Development, Asian Institute of Technology, Pathum Thani, 12120, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-169c3e0c3f49",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I4210105365",
+        "institution_name": "Qujing Normal University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Center for Yunnan Plateau Biological Resources Protection and Utilization, College of Biological Resource and Food Engineering, Qujing Normal University, Qujing",
+          "Center of Excellence in Fungal Research, Mae Fah Luang University, Chiang Rai, Thailand",
+          "Chiang Mai University, Chiang Mai, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a1151b438866",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I4210119841",
+        "institution_name": "VNU Central Institute for Natural Resources and Environmental Studies",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Central Institute for Natural Resources and Environmental Studies (CRES), Vietnam National University (VNU), Ha Noi, Vietnam",
+          "Central Institute for Natural Resources and Environmental Studies, Vietnam National University, Ha Noi, Vietnam",
+          "Coastal Oceanography and Climate Change Research Center (COCC), Prince of Songkla University (PSU), Hat Yai, Songkhla 90110, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3b4bb4679a1f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I42934936",
+        "institution_name": "Dublin City University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Asia Research Institute, National University of Singapore, Singapore",
+          "Omics Center for Agriculture, Bioresources, Food and Health, Kasetsart University (OmiKU), Bangkok 10900, Thailand",
+          "School of Law and Government, Dublin City University, Dublin"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d5a3209bc1c6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I4387154394",
+        "institution_name": "National Kaohsiung University of Science and Technology",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, Khon Kaen University, Khon Kaen 40002, Thailand",
+          "Department of Chemical and Materials Engineering, National Kaohsiung University of Science and Technology, Kaohsiung City 807, Taiwan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c8b37eb2992e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I4405277226",
+        "institution_name": "Champasack University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Department of Biology, Faculty of Science, Champasack University, Pakse, 16010, Laos",
+          "Department of Biology, Faculty of Science, Chiang Mai University, Chiang Mai, 50200, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-72119408bb72",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I4405286155",
+        "institution_name": "International Center for Biotechnology, The University of Osaka",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Department of Microbiology, Faculty of Science, Chulalongkorn University, Phayathai Road, Patumwan, Bangkok 10330, Thailand",
+          "Department of Microbiology, Faculty of Science, Chulalongkorn University, Phayathai Road, Patumwan, Bangkok, 10330, Thailand",
+          "International Center for Biotechnology, The University of Osaka, 2-1 Yamada-oka, Suita, Osaka, 565-0871, Japan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0a2e6062d41b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I57092466",
+        "institution_name": "Bahir Dar University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Center of Excellence in Innovative Waste Treatment and Water Reuse, Faculty of Engineering, Chulalongkorn University, Bangkok, Thailand",
+          "Centre for Energy Technology and Environment (CEE), Ministry of Higher Education, Science, Research and Innovation, Bangkok 10400, Thailand",
+          "Centre for Energy Technology and Environment (CEE), Ministry of Higher Education, Science, Research and Innovation, Bangkok, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8a7e1abdc46f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I8204097",
+        "institution_name": "Ludwig-Maximilians-Universität München",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Chair for Fish Diseases and Fisheries Biology, Faculty of Veterinary Medicine, Ludwig-Maximilians-University Munich, 80539 München, Germany",
+          "Chair for Fish Diseases and Fisheries Biology, Faculty of Veterinary Medicine, Ludwig-Maximilians-Universität München, Munich, Germany",
+          "Department of Veterinary Public Health, Faculty of Veterinary Science, Chulalongkorn University, Bangkok 10330, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c9d35b954e4a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I84339108",
+        "institution_name": "Sunway University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Experimental Marine Ecology Laboratory, Department of Biological Sciences, National University of Singapore, 16 Science Drive 4, 117558, Singapore",
+          "Jeffrey Sachs Centre on Sustainable Development, Sunway University, Selangor Darul Ehsan 47500, Malaysia",
+          "Omics Center for Agriculture, Bioresources, Food and Health, Kasetsart University (OmiKU), Bangkok 10900, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-be52f12670f5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I96576516",
+        "institution_name": "Rivers State University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Faculty of Environmental Management, Prince of Songkla University, Hat Yai, 90110, Songkhla, Thailand",
+          "Faculty of Environmental Management, Prince of Songkla University, Hat Yai, Songkhla, Thailand",
+          "Institute of Geoscience and Environmental Management, Rivers State University, Nkpolu-Oroworukwo, Port Harcourt, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3b8c0b30f4c2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I102208913",
+        "institution_name": "Shihezi University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9c313a5d9ca6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I11923345",
+        "institution_name": "Wrocław University of Science and Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Department of Energy, Environment, and Climate Change, School of Environment, Resources, and Development, Asian Institute of Technology, PO Box 4, Klong Luang,",
+          "Department of Geodesy and Geoinformatics, Faculty of Geoengineering, Mining and Geology, Wroclaw University of Science and Technology, wybrzeże Stanisława Wyspi"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4864675cccf0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I12213908",
+        "institution_name": "Ming Chi University of Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Department of Electronic Engineering, Mingchi University of Technology, New Taipei, Taiwan",
+          "Research Unit in Polymeric Materials for Medical Practice Devices, Chulalongkorn University, Bangkok, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-37423c40305c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I123387679",
+        "institution_name": "Uppsala University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Department of Public Health and Caring Sciences, Uppsala University, Uppsala, Sweden",
+          "Faculty of Public Health, Thammasat University, Pathum Thani, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-277d7b2e3502",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I1283339181",
+        "institution_name": "Japan International Cooperation Agency",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Thailand\""
+        ],
+        "affiliation_examples": [
+          "Japan International Cooperation Agency, Bangkok, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-00808c2d207f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I133190216",
+        "institution_name": "Shahjalal University of Science and Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Department of Marine Science, Faculty of Science, Chulalongkorn University, Bangkok, 10330, Thailand; Department of Oceanography, School of Physical Sciences, S",
+          "Department of Marine Sciences, Chulalongkorn University, Bangkok, 10330, Thailand; Department of Oceanography, Shahjalal University of Science & Technology, Syl"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-40fff1adcba4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I13850615",
+        "institution_name": "Kunming Institute of Botany",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Center of Excellence in Fungal Research, Mae Fah Luang University, Chiang Rai, Thailand",
+          "Key Laboratory of Economic Plants and Biotechnology, Kunming Institute of Botany, Chinese Academy of Sciences, Kunming, China",
+          "School of Science, Mae Fah Luang University, Chiang Rai, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-843a998a7b47",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I170979836",
+        "institution_name": "Jadavpur University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Global Change Programme, Jadavpur University, Kolkata, India",
+          "SMARTS, Asian Institute of Technology (AIT), Pathumthani, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3e7d40a4a39b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I200641316",
+        "institution_name": "Musashino University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "AAII, Faculty of Data Science, Musashino University, Tokyo, Japan",
+          "Faculty of Engineering, Thammasat University, Pathumthani, Thailand",
+          "Musashino University,AAII, Faculty of Data Science,Tokyo,Japan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a56946cd54d0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I202262619",
+        "institution_name": "United Nations Environment Programme",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Thailand\""
+        ],
+        "affiliation_examples": [
+          "Coordinating Body on the Seas of East Asia, United Nations Environment Programme, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-03bf8c38ac6e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I4210122269",
+        "institution_name": "Wuhan Botanical Garden",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Engineering, Faculty of Engineering, Chulalongkorn University, Bangkok, 10330, Thailand",
+          "Key Laboratory of Aquatic Botany and Watershed Ecology, Wuhan Botanical Garden, Chinese Academy of Sciences, Lumo Road No.1, Wuchang District, Wuhan, 430074, Ch"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-494ce8676ff4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I4210157719",
+        "institution_name": "Yancheng Institute of Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Jiangsu Key Laboratory of Biochemistry and Biotechnology of Marine Wetland, Yancheng Institute of Technology, Yancheng, Jiangsu Province, China",
+          "Laboratory of Fish Immunology and Nutrigenomics, Applied Animal and Aquatic Sciences Research Unit, Division of Fisheries, Faculty of Technology, Mahasarakham U"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0d9ba0c62c77",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I42766147",
+        "institution_name": "University of Toyama",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Department of Applied Chemistry, School of Engineering, University of Toyama, Gofuku 3190, Toyama, 930-8555, Japan",
+          "Department of Chemical Technology, Faculty of Science, Chulalongkorn University, Pathumwan, Bangkok, 10330, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-070fc6a7235d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I4387154156",
+        "institution_name": "NHL Stenden University of Applied Sciences",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Faculty of Environmental Science, Udayana University, Indonesia",
+          "Westerlaken Foundation, Yayasan Bali Bersih, Indonesia; Hotel Management School, NHL Stenden University, Leeuwarden, the Netherlands; Faculty of Environmental S",
+          "ao Marine Animal Research and Rescue Centre, Akkhraratchakumari Veterinary College, Walailak University, Thai Buri, Tha Sala, Nakhon Si Thammarat 80160, Thailan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ed91540ee7de",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I4391767883",
+        "institution_name": "State Key Laboratory of Marine Environmental Science",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "State Key Laboratory of Marine Environmental Science, Xiamen University, Xiamen 361102, China; Department of Marine Sciences, Chulalongkorn University, Bangkok"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1f7e9b8ad951",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I4405277725",
+        "institution_name": "Myeik University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Department of Marine Science, Myeik University, Myeik 14051, Myanmar",
+          "Department of Marine Science, Myeik University, Myeik, 14051, Myanmar",
+          "Faculty of Environmental, Prince of Songkla University, Songkhla 90110, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1355ea0f0621",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I45372603",
+        "institution_name": "Ganpat University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Faculty of Pharmacy Silpakorn University Nakhon Pathom Thailand",
+          "Shree. S. K. Patel College of Pharmaceutical Education and Research Ganpat University Kherva India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e75bb4df14f1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I52004705",
+        "institution_name": "Uva Wellassa University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Aquaculture and Aquatic Resources Management, School of Environment, Resources and Development, Asian Institute of Technology, P.O. Box 4, Klongluang, Pathumtha",
+          "Department of Animal Science, Faculty of Animal Science and Export Agriculture, Uva Wellassa University, Passara Road, Badulla, Sri Lanka",
+          "Department of Animal Science, Faculty of Animal Science and Export Agriculture, Uva Wellassa University, Passara Road, Badulla, Sri Lanka; Aquaculture and Aquat"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c1a63380e096",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I57093077",
+        "institution_name": "Swinburne University of Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Department of Civil and Construction Engineering, Swinburne University of Technology, Hawthorn VIC3122, Australia",
+          "School of Civil Engineering and Center of Excellence in Innovation for Sustainable Infrastructure Development, Suranaree University of Technology, Nakhon Ratcha",
+          "School of Civil Engineering, and Center of Excellence in Innovation for Sustainable Infrastructure Development, Suranaree University of Technology, Nakhon Ratch"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bcd0b8ca5593",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I81556334",
+        "institution_name": "Amrita Vishwa Vidyapeetham",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Biorefinery and Process Automation Engineering Center, Department of Chemical and Process Engineering, The Sirindhorn International Thai-German Graduate School",
+          "Department of Mechanical Engineering, Amrita School of Engineering, Amrita Vishwa Vidyapeetham, Coimbatore, 641112, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8f91eb62e7c0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I82951845",
+        "institution_name": "RMIT University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Thailand\""
+        ],
+        "affiliation_examples": [
+          "Canada Argentina Brazil Chile Colombia Peru Atlantic Ocean USA South Africa Japan Italy Australia Spain Portugal Croatia Slovenia",
+          "Global Artificial Mussel Pollution Watch Program, Australia",
+          "Nigeria Moorea Hawaii Rapa Nui Ecuador Galapagos Ethiopia Tanzania Tunisia Iran Antarctic Ocean France Belgium Poland Saudi Arabia Sweden Thailand Fiji Vanuatu"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4093b33c380a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I84218800",
+        "institution_name": "University of California, Davis",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Authors Janjarasskul and Krochta are with Dept. of Food Science and Technology, Univ. of California, Davis, CA 95616, U.S.A. Authors Janjarasskul and Tananuwong",
+          "University of California, Davis, Davis, United States"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-acc3a542271e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I87216513",
+        "institution_name": "Michigan State University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "School of Bio-Chemical Engineering and Technology, Sirindhorn International Institute of Technology (SIIT), Thammasat University, Pathum Thani 12121, Thailand",
+          "School of Packaging, Michigan State University, East Lansing, Michigan, 48823, USA",
+          "Thammasat University , Pathum Thani 12121 , Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e960d883235f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I874055015",
+        "institution_name": "Teesside University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Science, Faculty of Science, Chulalongkorn University, Bangkok, 10330, Thailand",
+          "Department of Environmental Science, Faculty of Science, Chulalongkorn University, Bangkok, Thailand",
+          "School of Health and Life Sciences, Teesside University, Middlesbrough, TS1 3BX, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4cc3c392a745",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I98499257",
+        "institution_name": "Kalasalingam Academy of Research and Education",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Department of Mechanical Engineering, Kalasalingam Academy of Research and Education, Krishnankoil, 626126, Tamil Nadu India",
+          "Department of Mechanical and Process Engineering, The Sirindhorn International Thai German Graduate School of Engineering(TGGS), King Mongkut's University of Te"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-77b7237b6357",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I99908691",
+        "institution_name": "Yuan Ze University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Center of Atomic Initiative for New Materials (AI-MAT)/Department of Chemical Engineering, National Taiwan University, Taiwan, ROC, Taipei",
+          "Department of Chemical Engineering and Materials Science, Yuan Ze University, Taoyuan, Taiwan, ROC",
+          "Faculty of Engineering, Chulalongkorn University, Bangkok, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-979c764578d0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I100532134",
+        "institution_name": "Lyon 1 Université",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "School of Integrated Science and Innovation, Sirindhorn International Institute of Technology (SIIT), Thammasat University, Pathum Thani 12121, Thailand",
+          "School of Integrated Science and Innovation, Sirindhorn International Institute of Technology (SIIT), Thammasat University, Pathum Thani 12121, Thailand; Univer",
+          "Universite Claude Bernard Lyon1, ISA, UMR5280, CNRS, 5 rue de la Doua, 69100 Villeurbanne, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9953b52e8c63",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I107470533",
+        "institution_name": "Tamkang University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Engineering, Faculty of Engineering, Kasetsart University, Bangkok 10900, Thailand",
+          "Department of Water Resources and Environmental Engineering, Tamkang University, 151 Yingzhuan Road, Tamsui District, New Taipei City 25137, Taiwan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ec70629bffe6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I127859547",
+        "institution_name": "Yogyakarta State University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry Education, Yogyakarta State University, Colombo Road No. 1, Yogyakarta, 55281, Indonesia",
+          "NANOCAST Laboratory, Center for Catalysis Science and Technology, Department of Chemistry and Center of Excellence for Innovation in Chemistry, Faculty of Scien"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3823387d6342",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I1281160679",
+        "institution_name": "Graphic Era Hill University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Department of Mechanical Engineering, Graphic Era Hill University, Dehradun, Uttarakhand, India",
+          "International Graduate Program of Nanoscience and Technology, Chulalongkorn University, Bangkok, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4cdef931f9e9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I1288051870",
+        "institution_name": "Organisation de Coopération et de Développement Economiques",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Thailand\""
+        ],
+        "affiliation_examples": [
+          "Myanmar",
+          "OECD countries , Japan , Korea , Singapore Yes No Indonesia , Malaysia , Philippines , Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2913a3e73548",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I129604602",
+        "institution_name": "The University of Sydney",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Aquatic Resources Research Institute Chulalongkorn University, Bangkok 10330, Thailand",
+          "Department of Anthropology, School of Social and Political Sciences, The University of Sydney, Social Sciences Building, NSW 2006, Australia",
+          "Department of Marine Science, Faculty of Science, Chulalongkorn University, Bangkok 10330, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b82dd3e59918",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I130474213",
+        "institution_name": "Pontificia Universidad Católica de Valparaíso",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Pontificia Universidad Católica de Valparaíso , Chile",
+          "Prince of Songkla University , Faculty of Science , Department of Microbiology , Hat-Yai , Songkhla , Thailand",
+          "Prince of Songkla University, Hat-Yai, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6d9b1cfab83d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I1313142568",
+        "institution_name": "Florida Museum of Natural History",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Florida Museum of Natural History, University of Florida, Gainesville, Florida 32611 USA",
+          "Visiting Professor Program, Division of Conservation Biology, Mahidol University, Kanchanaburi Campus, Kanchanaburi 71150 Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-331d9cc02c95",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I1333540553",
+        "institution_name": "Nitte University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Center of Excellence on Natural Products for Neuroprotection and Anti-ageing (Neur-Age NatChula), Chulalongkorn University, Bangkok, Thailand",
+          "Division of Molecular Genetics and Cancer, NITTE University Centre for Science Education and Research (NUCSER), Mangaluru, Karnataka, India",
+          "Faculty of Allied Health Sciences, Department of Clinical Chemistry, Chulalongkorn University, Bangkok, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9a13aa05ce75",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I143895431",
+        "institution_name": "Mariano Marcos State University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Department of Food, Agriculture and Bioresource, Asian Institute of Technology, 12120, PathumThani, Thailand",
+          "Mariano Marcos State University, Ilocos Norte, City of Batac, 2906, Philippines"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-595ed9dfca18",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I148158369",
+        "institution_name": "State University of Semarang",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Department of Integrated Sciences, Universitas Negeri Semarang, Kampus Sekaran, Gunungpati, Semarang, Central Java, 50229, Indonesia",
+          "Laboratory of Molecular Biotechnology, Faculty of Agro-Industry, Prince of Songkla University, Hatyai Campus, Hatyai, Songkhla, 90110, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b9a8ca57f14f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I152269853",
+        "institution_name": "Qilu University of Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "NANOCAST Laboratory, Center for Catalysis Science and Technology (CAST), Department of Chemistry and Center of Excellence for Innovation in Chemistry, Faculty o",
+          "Qilu University of Technology (Shandong Academy of Sciences), Jinan, China",
+          "School of Chemistry and Chemical Engineering, Jinan, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0867055e9a35",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I160968435",
+        "institution_name": "University of Sargodha",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Department of Food Science, Faculty of Food Science and Technology, Universiti Putra Malaysia, Serdang, Selangor, Malaysia",
+          "Faculty of Health Sciences, Shinawatra University, Pathum Thani, Thailand",
+          "Institute of Chemistry, University of Sargodha, Sargodha, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6678221b7ee5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I161548249",
+        "institution_name": "Bangor University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Omics Center for Agriculture, Bioresources, Food and Health, Kasetsart University (OmiKU), Bangkok 10900, Thailand",
+          "School of Ocean Sciences, Bangor University, Menai Bridge, Anglesey LL59 5AB, United Kingdom"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-101b1d8119fc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I163753206",
+        "institution_name": "Chungbuk National University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, Chungbuk National University, Cheongju, Chungbuk 28644, the Republic of Korea; Organic Agriculture and Smart Farm Management"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a80a52309c58",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I166843116",
+        "institution_name": "Institut Teknologi Sepuluh Nopember",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Biology Department, Faculty of Science and Analytical Data, ITS, Surabaya, Indonesia",
+          "Program in Biotechnology, Faculty of Science, Chulalongkorn University, Bangkok, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8a9aa4695451",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I174101054",
+        "institution_name": "Changwon National University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Thailand\""
+        ],
+        "affiliation_examples": [
+          "Changwon National University (Changwon - Thailand)",
+          "Global Institute for Advanced Nanoscience & Technology, Changwon National University, 20 Changwondaehak-ro, Uichang-gu, Changwon 51140, Republic of Korea",
+          "Gyeongnam Bio and Anti-aging Core Facility Center, Changwon National University, 20 Changwondaehak-ro, Uichang-gu, Changwon 51140, Republic of Korea"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c6d95daa3ddf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I17477748",
+        "institution_name": "Rajshahi University of Engineering and Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Department of Mechanical Engineering, Rajshahi University of Engineering & Technology, Rajshahi 6204, Bangladesh",
+          "Department of Mechanical Engineering, Rajshahi University of Engineering and Technology, Rajshahi 6204, Bangladesh",
+          "Energy Field of Study, School of Environment, Resources and Development, Asian Institute of Technology, Pathumthani 12120, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b18c09567665",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I177064439",
+        "institution_name": "Université de Bourgogne",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Department of Packaging and Materials Technology, Faculty of Agro-Industry, Kasetsart University, 50 Ngam Wong Wan Rd., Ladyao, Jatujak, Bangkok 10900, Thailand",
+          "ENSBANA-IMSAPS, Université de Bourgogne, 1 esplanade Erasme, F-21000 Dijon, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f10c2b12e6d9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I200769079",
+        "institution_name": "Hong Kong University of Science and Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d9e34bf4856f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I207547235",
+        "institution_name": "Benha University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Department of Food Technology, Faculty of Agriculture, Benha University, 13736 Moshtohor, Egypt",
+          "International Center of Excellence in Seafood Science and Innovation, Faculty of Agro-Industry, Prince of Songkla University, Hat Yai, Songkhla 90110, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-040f2c8be63d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I3132131080",
+        "institution_name": "Ndejje University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, Ndejje University, Kampala, P.O Box 7080, Kampala, Uganda",
+          "School of Civil Engineering and Technology, Sirindhorn International Institute of Technology, Thammasat University, Pathum Thani, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6b362be8ccff",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I31575130",
+        "institution_name": "SOAS University of London",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Thailand\""
+        ],
+        "affiliation_examples": [
+          "SOAS University London, 10 Thornhaugh Street, Russell Square, London WC1H0XG, United Kingdom; NatureMind-ED, 414, Soi Chong Pli 6, Aonang, Krabi 81180, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f0b3897ecb04",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I33213144",
+        "institution_name": "University of Florida",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Florida Museum of Natural History, University of Florida, Gainesville, Florida 32611 USA",
+          "Visiting Professor Program, Division of Conservation Biology, Mahidol University, Kanchanaburi Campus, Kanchanaburi 71150 Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-15aa2a459aa5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I34949971",
+        "institution_name": "University of Jinan",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "NANOCAST Laboratory, Center for Catalysis Science and Technology (CAST), Department of Chemistry and Center of Excellence for Innovation in Chemistry, Faculty o",
+          "Qilu University of Technology (Shandong Academy of Sciences), Jinan, China",
+          "School of Chemistry and Chemical Engineering, Jinan, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-487fc3027aa4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I36523846",
+        "institution_name": "Stenden University of Applied Sciences",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Faculty of Environmental Science, Udayana University, Indonesia",
+          "Westerlaken Foundation, Yayasan Bali Bersih, Indonesia; Hotel Management School, NHL Stenden University, Leeuwarden, the Netherlands; Faculty of Environmental S",
+          "ao Marine Animal Research and Rescue Centre, Akkhraratchakumari Veterinary College, Walailak University, Thai Buri, Tha Sala, Nakhon Si Thammarat 80160, Thailan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e4b44e8a8426",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I4210091861",
+        "institution_name": "Universidad UTE",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Faculty of Management, Shinawatra University, Pathum Thani 12160, Thailand",
+          "Graduate School of Energy and Environment, Korea University, Seoul 02481, Republic of Korea",
+          "LL Liminal Lab Research Group, Architecture Department, Faculty of Architecture and Urbanism, UTE University, Quito 170527, Ecuador"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7e269fd49e1a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I4210098176",
+        "institution_name": "Intergovernmental Oceanographic Commission of UNESCO",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Thailand\""
+        ],
+        "affiliation_examples": [
+          "Intergovernmental Oceanographic Commission Sub-Commission for the Western Pacific, IOC-UNESCO, 120 Chaengwattana Road, Bangkok 10210, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8fe885d1e38b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I4210130737",
+        "institution_name": "Institut des Sciences Analytiques",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "School of Integrated Science and Innovation, Sirindhorn International Institute of Technology (SIIT), Thammasat University, Pathum Thani 12121, Thailand",
+          "School of Integrated Science and Innovation, Sirindhorn International Institute of Technology (SIIT), Thammasat University, Pathum Thani 12121, Thailand; Univer",
+          "Universite Claude Bernard Lyon1, ISA, UMR5280, CNRS, 5 rue de la Doua, 69100 Villeurbanne, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3ddb70c1ad29",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I4210131867",
+        "institution_name": "Muhammadiyah University Purwokerto",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Faculty of Education , Khon Kaen University , Thailand",
+          "Faculty of Teacher Training and Education , Universitas Muhammadiyah Purwokerto , Indonesia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6002149b9dd5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I4210134348",
+        "institution_name": "National Cancer Institute",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Research Division , National Cancer Institute , Bangkok , Thailand",
+          "Suleeporn Sangrajrang Research Division , National Cancer Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b7b54f7bff63",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I4210140884",
+        "institution_name": "National Cancer Institute",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Research Division , National Cancer Institute , Bangkok , Thailand",
+          "Suleeporn Sangrajrang Research Division , National Cancer Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-278d04547ea1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I4210142708",
+        "institution_name": "Singapore Centre for Environmental Life Sciences Engineering",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Asian School of the Environment, Nanyang Technological University, 50 Nanyang Avenue, 639798, Singapore",
+          "Omics Center for Agriculture, Bioresources, Food and Health, Kasetsart University (OmiKU), Bangkok 10900, Thailand",
+          "Singapore Centre for Environmental Life Sciences Engineering, Nanyang Technological University, 637551, Singapore"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1d0f427b00dd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I4210142748",
+        "institution_name": "Shandong Academy of Sciences",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "NANOCAST Laboratory, Center for Catalysis Science and Technology (CAST), Department of Chemistry and Center of Excellence for Innovation in Chemistry, Faculty o",
+          "Qilu University of Technology (Shandong Academy of Sciences), Jinan, China",
+          "School of Chemistry and Chemical Engineering, Jinan, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-75de9ab8b1a1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I4210142777",
+        "institution_name": "Helmholtz Institute for Pharmaceutical Research Saarland",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Helmholtz Institute for Pharmaceutical Research Saarland , Saarbrücken 66123, Germany",
+          "School of Biomolecular Science and Engineering, Vidyasirimedhi Institute of Science and Technology (VISTEC), Wangchan Valley , Rayong 21210, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-26740bfca33f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I4210148559",
+        "institution_name": "École nationale supérieure de techniques avancées Bretagne",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "ENSTA Bretagne - École Nationale Supérieure de Techniques Avancées Bretagne (2 rue François Verny, 29806 Brest cedex 9 - France)",
+          "Prince of Songkla University International College, Hatyai Campus, Songkhla 90110, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5a18425baf56",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I4210164766",
+        "institution_name": "Department of Science and Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Department of Food, Agriculture and Bioresource, Asian Institute of Technology, 12120, PathumThani, Thailand",
+          "Department of Science and Technology, MIMAROPA, DOST Compound, Taguig City, 1631, Metro Manila, Philippines"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e8ea49ee4b18",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I43879129",
+        "institution_name": "Government College University, Lahore",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Faculty of Management, Shinawatra University, Pathum Thani 12160, Thailand",
+          "Graduate School of Energy and Environment, Korea University, Seoul 02481, Republic of Korea",
+          "LL Liminal Lab Research Group, Architecture Department, Faculty of Architecture and Urbanism, UTE University, Quito 170527, Ecuador"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-18e61fabff6d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I4405286939",
+        "institution_name": "Center for Spatial Information Science, The University of Tokyo",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Center for Spatial Information Science, The University of Tokyo, Chiba 277-8568, Japan",
+          "Department of Information and Communication Technologies, School of Engineering and Technology, Asian Institute of Technology, Pathum Thani 12120, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b80f7aa85850",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I47689905",
+        "institution_name": "Mulawarman University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Faculty of Environmental Science, Udayana University, Indonesia",
+          "Yayasan Konservasi RASI/Laboratory of Hydro-Oceanography, Faculty of Fisheries, Mulawarman University, Samarinda, Indonesia",
+          "ao Marine Animal Research and Rescue Centre, Akkhraratchakumari Veterinary College, Walailak University, Thai Buri, Tha Sala, Nakhon Si Thammarat 80160, Thailan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ad1cabb77eec",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I55021457",
+        "institution_name": "World Agroforestry Centre",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Center of Excellence in Fungal Research, Mae Fah Luang University, Chiang Rai, Thailand",
+          "Key Laboratory of Economic Plants and Biotechnology, Kunming Institute of Botany, Chinese Academy of Sciences, Kunming, China",
+          "School of Science, Mae Fah Luang University, Chiang Rai, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5a94bcd6487f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I617233",
+        "institution_name": "University of San Carlos",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "BioProcess Engineering and Research Centre, Department of Chemical Engineering, School of Engineering, University of San Carlos, Cebu City 6000, Philippines",
+          "Omics Center for Agriculture, Bioresources, Food and Health, Kasetsart University (OmiKU), Bangkok 10900, Thailand",
+          "School of Biological Sciences, University of Portsmouth, Portsmouth, Hampshire PO1 2DY, United Kingdom"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1c6f4dcd754b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I63072094",
+        "institution_name": "University of Portsmouth",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "BioProcess Engineering and Research Centre, Department of Chemical Engineering, School of Engineering, University of San Carlos, Cebu City 6000, Philippines",
+          "Centre for Blue Governance, Department of Economics and Finance, University of Portsmouth, Portsmouth, Hampshire PO1 3DE, United Kingdom",
+          "Centre for Blue Governance, Department of Economics and Finance, University of Portsmouth, Portsmouth, Hampshire PO1 3DE, United Kingdom; The Nature Conservancy"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7405e5460d80",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I7882870",
+        "institution_name": "University of Glasgow",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-40fa533f6f4b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I79741504",
+        "institution_name": "Tata Institute of Social Sciences",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Centre for Geoinformatics, Jamsetji Tata School of Disaster Studies, Tata Institute of Social Sciences, Deonar, Mumbai 400088, India",
+          "Department of Development and Sustainability, School of Environment, Resources and Development, Asian Institute of Technology (AIT), P O. Box 4, Klong Luang, Pa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d491a0a96528",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I80947539",
+        "institution_name": "Fuzhou University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Chulalongkorn University, Bangkok, Thailand",
+          "Department of Chemical Technology, Faculty of Science, Bangkok, Thailand",
+          "Fuzhou University, Fuzhou, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f86ae04db7f7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I932239252",
+        "institution_name": "SASTRA University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Thailand\""
+        ],
+        "affiliation_examples": [
+          "Changwon National University (Changwon - Thailand)",
+          "Global Institute for Advanced Nanoscience & Technology, Changwon National University, 20 Changwondaehak-ro, Uichang-gu, Changwon 51140, Republic of Korea",
+          "School of Chemical and Biotechnology, SASTRA Deemed to be University, Thanjavur 613401, Tamil Nadu, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f2267df6261a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I97002122",
+        "institution_name": "University of the Philippines Open University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Thailand\"",
+          "author country TH"
+        ],
+        "affiliation_examples": [
+          "Department of Global Health and Development, London School of Hygiene and Tropical Medicine, London, UK",
+          "Faculty of Management and Development Studies University of the Philippines Open University Los Baños Laguna Philippines",
+          "Faculty of Public Health Mahidol University Bangkok Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-773ae6559355",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I82952536",
+        "institution_name": "King Khalid University",
+        "works": 4,
+        "signals": [
+          "author country TH"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e76419144228",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I4880106",
+        "institution_name": "Feng Chia University",
+        "works": 3,
+        "signals": [
+          "author country TH"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d10982171546",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I102913810",
+        "institution_name": "Universiti Malaysia Pahang Al-Sultan Abdullah",
+        "works": 1,
+        "signals": [
+          "author country TH"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8e918d906623",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I106938459",
+        "institution_name": "University of New Brunswick",
+        "works": 1,
+        "signals": [
+          "author country TH"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-de581aae09aa",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I1286959531",
+        "institution_name": "United Nations",
+        "works": 1,
+        "signals": [
+          "author country TH"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c6f32faedd81",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I181647926",
+        "institution_name": "University of Strathclyde",
+        "works": 1,
+        "signals": [
+          "author country TH"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-68098354a244",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I2800289911",
+        "institution_name": "Swedish International Development Cooperation Agency",
+        "works": 1,
+        "signals": [
+          "author country TH"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1c9cd5705e17",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I3202621857",
+        "institution_name": "Agence française de développement",
+        "works": 1,
+        "signals": [
+          "author country TH"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b1ea710c4c69",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I4210101889",
+        "institution_name": "Laboratoire Population Environnement Développement",
+        "works": 1,
+        "signals": [
+          "author country TH"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-39b8f9227c54",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Thailand?",
+      "evidence": {
+        "institution_id": "I96636082",
+        "institution_name": "Meijo University",
+        "works": 1,
+        "signals": [
+          "author country TH"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5aa352d22f44",
+      "kind": "institution_type",
+      "question": "Is this institution's type right?",
+      "evidence": {
+        "institution_id": "I1297332423",
+        "institution_name": "Thai Red Cross Society",
+        "works": 5
+      },
+      "current_value": "other",
+      "options": [
+        "education",
+        "government",
+        "nonprofit",
+        "facility",
+        "company",
+        "healthcare",
+        "archive",
+        "other",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-786b50440e4a",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2787936048",
+        "title": "Bacterial Lactic Acid Production for Bioplastic Industry",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2f555de3ffbc",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3038860009",
+        "title": "รายละเอียดโครงการวิจัยเรื่อง การประเมินผลกระทบสิ่งแวดล้อมและคาร์บอนฟุตพริ้นท์การผลิตน้ำมันจากขยะพลาสติก : กรณีศึกษาโรงงานขนาดเล็กของมหาวิทยาลัยขอนแก่น (An Assessment of Environment Impact and Carbon Footprint of Oil Production from Plastic Waste : A Case Study of Small-Scale Factory)",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7570b0d24d74",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3163289433",
+        "title": "Effect of Environmentally Degradable Packaging on Physical and Microbiological Quality of Flatbread Roti",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-759073189042",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4405826829",
+        "title": "การศึกษาการเปลี่ยนแปลงพฤติกรรมการเลือกใช้บรรจุภัณฑ์พลาสติกครั้งเดียวทิ้งของร้านจำหน่ายอาหารและเครื่องดื่มในกิจกรรมถนนคนเดิน โดยการใช้เกมจับฉลาก",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ed6a6940af44",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7215136776",
+        "title": "พลาสติกชีวภาพจากกลูเตนข้าวสาลี",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-deb229c89414",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7215168277",
+        "title": "รูปแบบการยกระดับขนาดธุรกิจขนาดย่อมเพื่อพัฒนากลไกการตลาดเม็ดพลาสติก ด้วยภาคีเครือข่ายในพื้นที่ปริมณฑล",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-95b75de7d9bc",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7215179801",
+        "title": "นวัตกรรมการมีส่วนร่วมของผู้สูงวัย ผ่านศิลปะชุมชนบนฐานทุนวัฒนธรรมในพื้นที่คุ้งบางกะเจ้า อำเภอพระประแดง จังหวัดสมุทรปราการ",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7e17f91d5bca",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7215185149",
+        "title": "การประเมินคาร์บอนฟุตพริ้นท์ผลิตภัณฑ์หมูยอแบบห่อใบตองเทียบกับแบบห่อพลาสติก: CARBON FOOTPRINT EVALUATION OF PRESSED VIETNAMESE PORK SAUSAGE IN BANANA LEAVES COMPARED TO PLASTIC WRAPPING",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0ce920718958",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7215219909",
+        "title": "มาตรการทางกฎหมายในการควบคุมมลพิษไมโครพลาสติกจากการระบายน้ำทิ้งของผลิตภัณฑ์อุตสาหกรรมเครื่องซักผ้า",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-42b993cf5006",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7215233775",
+        "title": "ไมโครพลาสติก: จากเครื่องสำอางสู่สารปนเปื้อนในอาหาร",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dd0b6b9bd9ce",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7215238045",
+        "title": "นวจันทร์: การสร้างสรรค์ผลิตภัณฑ์จากการบูรณาการศิลปะแนวโพสต์อิมเพรสชันนิสม์ กับมรดกวัฒนธรรมชุมชนท่าพระจันทร์",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1365d2c52618",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7215244122",
+        "title": "การมีส่วนร่วมในการกำจัดขยะทะเลของประชาชนในเขตพื้นที่ชายฝั่งทะเลจังหวัดชลบุรี",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4dda37fc45da",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7215250002",
+        "title": "การปรับตัวของผู้ประกอบการโรงงาน 105 และ 106 ในประเทศไทย ด้านการบริหารจัดการขยะ ในสถานการณ์การแพร่ระบาดไวรัส Covid - 19",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2b2b1cc11f42",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7215251100",
+        "title": "สภาพปัญหาและแนวทางการจัดการมูลฝอยภายในมหาวิทยาลัยราชภัฏสุรินทร์",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-38b0f56fd6a0",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7215270053",
+        "title": "วิกฤตขยะพลาสติกทะเลไทย: การวิเคราะห์เชิงวิพากษ์ว่าด้วยช่องว่างในการบูรณาการเชิงโครงสร้าง",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6ca898272639",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7215288175",
+        "title": "อาชญากรรมสิ่งแวดล้อม: การศึกษาการลักลอบนำเข้าขยะพลาสติกในประเทศไทย",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-425256aac455",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7215288658",
+        "title": "การใช้เศษพลาสติกประเภทพอลิไวนิลคลอไรด์จากฉลากหุ้มขวดนํ้าในคอนกรีตระบบอัด",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8a750b4c9de7",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7215299743",
+        "title": "การปนเปื้อนไมโครพลาสติกในหอยแครงบริเวณตำบลปากน้ำประแสร์อำเภอแกลง จังหวัดระยอง ประเทศไทย",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-904d5be0ba19",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7215319260",
+        "title": "มาตรการทางกฎหมายเกี่ยวกับการจัดการขยะทะเล พื้นที่หาดเจ้าหลาวและแหลมเสด็จ ตำบลคลองขุด อำเภอท่าใหม่ จังหวัดจันทบุรี",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-60c4565643e7",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7215357026",
+        "title": "การแปรผันตามฤดูกาลของลักษณะและปริมาณไมโครพลาสติกในดิน ณ ศูนย์จัดการขยะมูลฝอยรวมแบบครบวงจร",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-391f0f0a1d8d",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7215397059",
+        "title": "การออกแบบชุดออกกำลังกายจากวัสดุผ้ารีไซเคิล ภายใต้แบรนด์ UNAPAS",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8f0edcbefb86",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7215418789",
+        "title": "การพัฒนากำลังดึงของของคอนกรีตโดยใช้เส้นใยพลาสติกรีไซเคิล",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d2de2a5f4397",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7215445399",
+        "title": "การศึกษาหาสภาวะที่เหมาะสมต่อการขึ้นรูปแผ่นลามิเนตจากเศษขี้เลื่อยไม้ไผ่ผสมพลาสติกโดยใช้โพลีสไตรีนเรซินเป็นเมทริกซ์",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-de9cb7caad12",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7215447377",
+        "title": "การเปลี่ยนแปลงตามฤดูกาลของการปนเปื้อนไมโครพลาสติกในแหล่งน้ำผิวดิน จังหวัดภูเก็ต",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dec56e4a7b4c",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7215449045",
+        "title": "จากความตายของมาเรียม..สู่การเลิกใช้พลาสติกในประเทศไทย",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-817a29b1f2ee",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7215463357",
+        "title": "การออกแบบผลิตภัณฑ์ Upcycling จากผักตบชวา ด้วยกระบวนการคิดเชิงสร้างสรรค์",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2d59a0c28ab7",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7215478398",
+        "title": "การเคลื่อนย้ายไมโครพลาสติก 1-5,000 ไมโครเมตร ในน้ำทิ้งชุมชน ที่ไหลลงแหล่งเพาะเลี้ยงหอยสองฝา จังหวัดชลบุรี",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0ce40a92ee6f",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7215485862",
+        "title": "การออกแบบกิจกรรมการเรียนรู้เพื่อสร้างความตระหนักเรื่องสิ่งแวดล้อมของนักเรียนระดับชั้น มัธยมศึกษาตอนต้นโดยใช้ทักษะกระบวนการทางวิทยาศาสตร์ขั้นสูง ผ่านการศึกษาเสื้อผ้าที่เป็นมิตรต่อสิ่งแวดล้อม",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c909b8931141",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7215508847",
+        "title": "คุณสมบัติทางกายภาพ คุณสมบัติทางกล และคุณสมบัติในการต้านเชื้อราของฟิล์มพลาสติกชีวภาพ PLA ผสมน้ำมันหอมระเหยจากจำปีบนข้าวกล้อง",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6583860bd677",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7215538697",
+        "title": "ทางเลือกใหม่ในการออกแบบ วัสดุแปรรูปจากผ้าใบไวนิลที่เหลือใช้ เพื่อสร้างสรรค์สภาพแวดล้อมของพื้นที่จำกัด",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7f8b6f9050a5",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7215558510",
+        "title": "การศึกษาสารประกอบอินทรีย์ระเหยของวัสดุคอมโพสิตขึ้นรูปจากกล่องบรรจุภัณฑ์ที่มีส่วนประกอบจากอะลูมิเนียมเติมด้วยพลาสติก",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9bf782c467c2",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7215558516",
+        "title": "ปัจจัยการสื่อสารที่มีอิทธิพลต่อการงดรับถุงพลาสติกของเยาวชนจังหวัดเชียงราย",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-21af9512eabe",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7215562311",
+        "title": "ชนิด และจำนวนชิ้นขยะ ในบริเวณหาดโละดาลัม เกาะพีพีดอน",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dfc1e16fd11b",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7215563935",
+        "title": "การผลิตตัวเรือนชิ้นทดสอบด้วยพลาสติกจากเศษขวดนมเปรี้ยว",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3dc7bd288950",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7215599412",
+        "title": "การพัฒนาราวกันอันตรายจากพลาสติกรีไซเคิล",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9a349556d8b1",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7215617614",
+        "title": "มาตรการทางกฎหมายเกี่ยวกับบรรจุภัณฑ์พลาสติกสำหรับอาหารทะเล",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ecd77d39c753",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7215641970",
+        "title": "การลดปริมาณผลิตภัณฑ์ที่ไม่เป็นตามข้อกำหนดในอุตสาหกรรมบรรจุภัณฑ์พลาสติกโดยใช้การออกแบบการทดลองแฟกทอเรียล 2k",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-421317fc67b3",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7215653945",
+        "title": "การเพิ่มมูลค่าผลิตภัณฑ์ทางการท่องเที่ยวผ้าขาวม้าอาร์เพท จากพลาสติกรีไซเคิลของชุมชน เพื่อส่งเสริมการท่องเที่ยวคาร์บอนสุทธิเป็นศูนย์ของ ตำบลหนองขาว จังหวัดกาญจนบุรี",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b5a4c4aec295",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7215671527",
+        "title": "การพัฒนาเครื่องอัดรีดเพื่อการผลิตเส้นพลาสติก สำหรับการพิมพ์ 3 มิติ จากวัสดุรีไซเคิล",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0097c88758a7",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7216609460",
+        "title": "ณสมบัติทางวิศวกรรมของเสากรวดซีเมนต์เถ้ายูคาลิปตัสเสริมแรงด้วยเส้นใยจากขวดพลาสติก",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a5ebf6bcad06",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7216613428",
+        "title": "การแพร่กระจายของไมโครพลาสติกขนาดใหญ่และมีโซพลาสติก ในทรายหาดบางแสนและหาดวอนนภา จังหวัดชลบุรี",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a8b539c908f1",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7216691717",
+        "title": "ความรู้ ทัศนคติ และความเต็มใจจ่ายของผู้บริโภคต่อบรรจุภัณฑ์จากพลาสติกชีวภาพ",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8aad5ee0b47c",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7216732994",
+        "title": "การเพิ่มประสิทธิภาพการจัดการคลังสินค้าแบบลีน กรณีศึกษาโรงงานผลิตเม็ดพลาสติก",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9a8bf54b5e98",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7216789753",
+        "title": "มาตรการห้ามส่งออกขยะพลาสติกไปยังประเทศที่ยากจน (ประเทศนอกกลุ่มโออีซีดี) ของสหภาพยุโรป",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c5f47ed2ebde",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7216816475",
+        "title": "กระบะทรายแมวย่อยสลายได้จากวัสดุกากชานอ้อยเคลือบผงถ่านกัมมันต์",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4f07040957ce",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7216841332",
+        "title": "การพัฒนาแผนผังโรงงานเพื่อปรับปรุงเส้นทางการขนย้าย โดยใช้หลักการออกแบบผังโรงงานอย่างเป็นระบบ",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-802d4292556b",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7216990121",
+        "title": "การพัฒนาตัวแบบทางคณิตศาสตร์สำหรับการจัดการโลจิสติกส์ย้อนกลับ: กรณีศึกษาการรีไซเคิลพลาสติก: DOI: 10.14416/j.ind.tech.2024.04.007",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cbdd8a8fdbdd",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7217212949",
+        "title": "ความสัมพันธ์ระหว่างขนาดของขยะพลาสติกบนหาดทราย 3 หาดในจังหวัดระยอง",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1bcb41d4b78f",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7217355474",
+        "title": "การวางแผนการผลิตด้วยการประยุกต์โปรแกรมเชิงเส้น กรณีศึกษาโรงงานผลิตโฟมบรรจุอาหาร",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-eb83cf9e976e",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7217442740",
+        "title": "การปรับปรุงสมบัติของแอสฟัลต์คอนกรีตด้วยขยะพลาสติกชนิด HDPE, PP และ PET โดยวิธีการของมาร์แชลล์บนพื้นฐานการออกแบบงานทางประเทศไทย",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d9a34c0c211f",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7217608584",
+        "title": "การพัฒนากระบวนการผลิตวัสดุไม้เทียมแบบขึ้นรูปอิสระจากหญ้าแฝก ร่วมกับขยะพลาสติก เพื่อประยุกต์ใช้ในการออกแบบผลิตภัณฑ์",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-62aa184b1b17",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7217629489",
+        "title": "การลดของเสียในกระบวนการผลิตขวดน้ำพอลิเอทิลีนความหนาแน่นสูงโดยการนำเศษพลาสติก HDPE กลับมาใช้ใหม่",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-94fcb363f605",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7217716201",
+        "title": "การศึกษาและวิเคราะห์สาเหตุและแนวทางการป้องกันอัคคีภัยในโรงงานผลิตเม็ดพลาสติกรีไซเคิลด้วยการวิเคราะห์ว้อทอิฟ",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c34b0fe7b7d8",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7217797098",
+        "title": "(บรรจุภัณฑ์อาหารต้านจุลินทรีย์จากพลาสติกย่อยสลายได้ทางชีวภาพ ผสมน้ำมันหอมระเหย)(Antimicrobial Packaging from Biodegradable Plastics and Essential Oils Blends)",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-901527152ee2",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7217847696",
+        "title": "การศึกษาและเปรียบเทียบการแปรรูปขยะพลาสติกชนิดต่างๆ สำหรับทำกระถางต้นไม้ด้วยตู้อบรมร้อน",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f78ca82f94fa",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7217907959",
+        "title": "ผลกระทบของการปรับตั้งจังหวะการฉีดน้ำมันไพโรไลซิสจากพลาสติกผสมน้ำมันดีเซลที่มีต่อสมรรถนะและการปลดปล่อยมลพิษขอเครื่องยนต์ดีเซล: DOI: 10.14416/j.ind.tech.2022.12.007",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-95792a1fdbbf",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7218194000",
+        "title": "คันกั้นล้อรถยนต์สำหรับลานจอดรถจากเศษขุยพลาสติกวัสดุเหลือทิ้ง จากการผลิตพลาสติกรีไซเคิล",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-55331929e434",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7218252046",
+        "title": "อิทธิพลของขยะพลาสติกต่อคุณสมบัติทางวิศวกรรมของผิวทางแอสฟัลต์คอนกรีต",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-153fadac2be6",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7218254305",
+        "title": "การประยุกต์โหมดความล้มเหลวและการวิเคราะห์ผลกระทบของอุตสาหกรรมพลาสติกด้วยวิธีการตัดสินใจหลายเกณฑ์แบบฟัซซีกรณีศึกษา: ผู้ผลิตเม็ดพลาสติกในประเทศไทย: DOI: 10.14416/j.ind.tech.2023.08.002",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d243ec96e726",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7218286863",
+        "title": "สมบัติทางกลสมบัติทางความร้อนและสมบัติต้านการซึมผ่านของฟิล์มคอมโพสิตชีวภาพพอลิบิวทิลีนอะดิเพต-โค-เทเรฟทาเลตด้วยการเติมนาโนแคลเซียมคาร์บอเนตและกลีเซอรอล",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-32af26825b18",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7218307927",
+        "title": "เทคโนโลยีการฉีดชิ้นงานพลาสติกขนาดไมโคร",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a141a2a1be11",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7219158031",
+        "title": "การสะกิดเพื่อส่งเสริมใช้ถุงพลาสติกชีวภาพด้วยเศรษฐศาสตร์เชิงพฤติกรรม กับครัวเรือนในกรุงเทพมหานคร",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-05de8866a61c",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7219174412",
+        "title": "การพัฒนารูปแบบการจัดการมลพิษและสิ่งแวดล้อมทางทะเลแบบครบวงจร ในจังหวัดสมุทรปราการ",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-eb67c804c1b3",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7219203263",
+        "title": "การพัฒนาคอนกรีตมวลเบาเซลลูล่าร์จากพลาสติกเหลือใช้ในชุมชน",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ffec82e1c27d",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7219211252",
+        "title": "การปนเปื้อนไมโครพลาสติกในถุงชาที่วางจำหน่ายในประเทศไทย",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e105a4f9ef46",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7219255364",
+        "title": "การยอมรับและพฤติกรรมการบริโภคสินค้าที่เป็นมิตรต่อสิ่งแวดล้อมของนักศึกษา มหาวิทยาลัยราชภัฏจันทรเกษม",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d8ce1bd6135a",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7219258240",
+        "title": "การมีส่วนร่วมในการจัดการปัญหาขยะทะเลของประชาชน ในเขตเทศบาลเมืองชลบุรี จังหวัดชลบุรี",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-16e38333a668",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7219277879",
+        "title": "การปรับปรุงประสิทธิภาพในกระบวนการผลิตเม็ดพลาสติกรีไซเคิล",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4fc4cbb63df9",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7219279585",
+        "title": "การพัฒนาแนวปฏิบัติด้านการปรับปรุงอย่างต่อเนื่องสำหรับการจัดการคลังสินค้า แบบหมุนเวียน: กรณีศึกษากระบวนการบรรจุเม็ดพลาสติกในประเทศไทย",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fc12ddebce1d",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7219280787",
+        "title": "โรงขวด: คุณภาพชีวิตของพนักงานกรณีศึกษา ร้านนาป่าพลาสติก หมู่ที่ 5 ตำบลไชยมนตรี อำเภอเมือง จังหวัดนครศรีธรรมราช",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-50b385b59820",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7219308042",
+        "title": "กรอบแนวคิดการพัฒนาบรรจุภัณฑ์ชีวภาพฮาลาลจากของ เสียโรงเชือดสัตว์ปีกภายใต้แนวคิดเศรษฐกิจหมุนเวียน",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4d47f0a3511d",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7219332157",
+        "title": "การศึกษาสภาพการณ์และปัญหาขยะของธุรกิจที่พักแรมในแหล่งท่องเที่ยว กรณีศึกษาหาดริ้น อำเภอเกาะพะงัน จังหวัดสุราษฎร์ธานี",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-88fe4142354d",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7219337328",
+        "title": "หลาดโบราณ: แนวทางการพัฒนาตลาดย้อนยุคเพื่อการท่องเที่ยวชุมชนบ้านบางฉนาก ตำบลปากพนัง อำเภอปากพนัง จังหวัดนครศรีธรรมราช",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c65560ce975f",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7219344730",
+        "title": "การจัดการตามแนวคิดเศรษฐกิจหมุนเวียนของตลาดอมยิ้ม",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b09c67e1c55d",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7219345804",
+        "title": "แนวทางการเสริมพลังให้กับคนคุ้ยขยะที่หลุมฝังกลบเพื่อขับเคลื่อนแนวคิดเศรษฐกิจหมุนเวียน กรณีศึกษา: ศูนย์กำจัดมูลฝอย องค์การบริหารส่วนจังหวัดนนทบุรี",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0277bb371f62",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7219366965",
+        "title": "พลาสติกชีวภาพจากพืชทางการเกษตรต่อสุขภาพและสิ่งแวดล้อม",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-56dd77b79c1b",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7219376547",
+        "title": "การปนเปื้อนของไมโครพลาสติกในระบบบำบัดน้ำเสียแบบสระเติมอากาศและระบบบำบัดน้ำเสียแบบบ่อปรับเสถียร",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e60d6a12eadc",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7219382524",
+        "title": "การจัดการเรียนรู้โดยใช้โครงการเป็นฐานเพื่อสร้างพลเมืองรู้รักษ์สิ่งแวดล้อมผ่านรายวิชาประชากรกับสิ่งแวดล้อม",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1a286544fa89",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7219391415",
+        "title": "มาตรการทางกฎหมายของออสเตรเลียในการจัดการปัญหาขยะพลาสติกที่ไม่จำเป็น",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8ea1938740fd",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7219399859",
+        "title": "การจัดเส้นทางด้วยโปรแกรมแบบจำลองการจัดเส้นทางการขนส่ง กรณีศึกษาอุตสาหกรรมพลาสติก",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c97f3c85b576",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7219417097",
+        "title": "การประเมินการรับสัมผัสไมโครพลาสติกจากการบริโภคหอยของประชาชนที่อาศัยอยู่บริเวณรอบห้วยตองแวด อำเภอวารินชำราบ จังหวัดอุบลราชธานี",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b6a040f7539a",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7219458860",
+        "title": "การเลือกใช้บรรจุภัณฑ์อาหาร ความรู้เกี่ยวกับผลกระทบต่อสิ่งแวดล้อม และทัศนคติต่อการเลือกใช้บรรจุภัณฑ์ที่เป็นมิตรต่อสิ่งแวดล้อมของผู้ค้าแผงลอยรอบโรงเรียนประถมศึกษาในเขตเมือง",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f45f063e339d",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7219485733",
+        "title": "หาดดอนทราย : การฟื้นฟูสภาพแวดล้อมอย่างมีส่วนร่วม กรณีศึกษา : ชุมชนบ้านดอนทราย หมู่ที่ 4 ตำบลดอนทราย อำเภอไม้แก่น จังหวัดปัตตานี",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c8543c921b99",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7219511228",
+        "title": "แนวทางการเพิ่มมูลค่าขยะฝาขวดพลาสติกด้วยการรีไซเคิลสู่ผลิตภัณฑ์ ตามแนวคิดเศรษฐกิจหมุนเวียน",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1c64a166f5c3",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7219537777",
+        "title": "มาตรการทางกฎหมายในการคุ้มครองพื้นที่วางไข่ของเต่ามะเฟืองในประเทศไทย",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-425c6a3276e1",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7219547342",
+        "title": "การใช้ประโยชน์จากวัสดุเหลือทิ้งลิกโนเซลลูโลสสำหรับผลิตพอลิไฮดรอกซีอัลคาโนเอต",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-340928cedb82",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7219552144",
+        "title": "ขยะมูลฝอย: ในช่วงสถานการณ์ COVID-19 เป็นอย่างไร",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-70c563389172",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7219831031",
+        "title": "วิถีชีวิต ความปกติอย่างใหม่ : ธรรมชาติที่ฟื้นฟูในงานออกแบบเครื่องประดับ",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e499f2945092",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7219934550",
+        "title": "การจัดการขยะพลาสติกของประชาชนตำบลนาขยาด อำเภอควนขนุน จังหวัดพัทลุง",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d7b284ebab04",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7219935431",
+        "title": "การเพิ่มมูลค่าผลิตภัณฑ์ชุมชนจากขยะเหลือใช้สู่การจดสิทธิบัตรการประดิษฐ์โดยการมีส่วนร่วมของกลุ่มผู้สูงอายุและชุมชน กรณีศึกษา ตำบลคลองโยง อำเภอพุทธมณฑล จังหวัดนครปฐม",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-819563854659",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7219957429",
+        "title": "พอลิไฮดรอกซีบิวทิเรตและการประยุกต์ใช้สาหรับการตรึงเอนไซม์ไลเพส",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b50c6c0d9aa2",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7219961516",
+        "title": "การศึกษาประสิทธิภาพการกำจัดไมโครพลาสติกในน้ำเสีย",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-78677cef9027",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7220021677",
+        "title": "การปนเปื้อนไมโครพลาสติกในกุ้งก้ามกราม (Macrobrachium rosenbergii) จากระบบเพาะเลี้ยง: ผลกระทบต่อสิ่งแวดล้อมและความปลอดภัยทางอาหาร",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2afec43416af",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7220049528",
+        "title": "ผลของการประยุกต์ใช้แนวคิดความรอบรู้ด้านสุขภาพต่อพฤติกรรมการปฏิบัติงาน ของพนักงานบริษัทผลิตเม็ดพลาสติกจากเสนใย",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a36ac995b586",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7220061201",
+        "title": "การส่งเสริมศักยภาพชุมชนในการจัดการขยะต้นทางอย่างมีประสิทธิภาพผ่านการมีส่วนร่วมของเครือข่ายผู้มีส่วนได้ส่วนเสียบนพื้นฐานอริยสัจ 4",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-50f16bae2f6f",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7220077735",
+        "title": "แนวทางการบริหารจัดการเพื่อป้องกัน และแก้ไขปัญหาไมโครพลาสติกปนเปื้อน : การวิเคราะห์นโยบาย",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e8488114106b",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7220104375",
+        "title": "แอนิเมชัน 3 มิติ เพื่อส่งเสริมการรับรู้ของนักท่องเที่ยว เรื่อง ปัญหาขยะทะเล: 3D Animation on Marine Debris Issue for Enhancing Tourist Awareness",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-09ecc6317899",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7220111429",
+        "title": "การวางแผนกลยุทธ์การตลาดเพื่อเพิ่มยอดขายเม็ดพลาสติกของบริษัท พลาสติกพลัส จำกัด",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e191f6a08ac5",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7220125445",
+        "title": "แนวทางการจัดการขยะชุมชนเพื่อป้องกันการเกิดขยะทะเลโดยการมีส่วนร่วมของประชาชนและองค์กรปกครองส่วนท้องถิ่น กรณีศึกษา ชุมชนริมคลองในเขตเทศบาลเมืองลัดหลวงและองค์การบริหารส่วนตำบลทรงคนอง อำเภอพระประแดง จังหวัดสมุทรปราการ",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-69db7c4ae451",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7220148057",
+        "title": "The ไมโครพลาสติก : ปัญหาในระบบนิเวศแหล่งน้ำ",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f831c4897b39",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7220152192",
+        "title": "การเพิ่มประสิทธิภาพการจัดเก็บสินค้าเม็ดพลาสติกบนชั้นวางของคลังสินค้าบริษัทกรณีศึกษา",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b67d9abf8edb",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7220171040",
+        "title": "การเพิ่มมูลค่ากากดินขาวเป็นชั้นตกแต่งผนังคล้ายหินสำหรับงานตกแต่งภายใน",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1dfd95fe1a09",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7220225998",
+        "title": "การออกแบบและพัฒนาระบบการควบคุมคุณภาพ กรณีศึกษาโรงงานผลิตเม็ดพลาสติกรีไซเคิล",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-592d1aa92d66",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7220233288",
+        "title": "การเสริมกำลังวัสดุหมุนเวียนที่ปรับปรุงคุณภาพโดยจีโอโพลิเมอร์จากเถ้าชานอ้อยด้วยแถบพลาสติกหมุนเวียน สำหรับชั้นพื้นทาง และรองพื้นทางถนน",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-69bcf831600b",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7220275084",
+        "title": "ปัจจัยสิ่งแวดล้อมสำคัญบางประการที่ขับเคลื่อนการเกิดโรคหัวใจและหลอด เลือด: การทบทวนเชิงบรรยายด้านกลไกและนัยสำคัญต่อสุขภาพประชากรและสาธารณสุข",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-859e5e35a738",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7220297667",
+        "title": "รูปแบบการจัดการบำรุงรักษาเพื่ออนุรักษ์พลังงานไฟฟ้าในกระบวนการผลิตของโรงงานอุตสาหกรรมผลิตฟิล์มพลาสติก",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-df4f60d7934f",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7220299387",
+        "title": "แนวทางการจัดการขยะในจังหวัดสมุทรปราการโดยใช้หลักเศรษฐกิจหมุนเวียน",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4e37a8031d1f",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7220310044",
+        "title": "ศักยภาพในการดำเนินธุรกิจที่เป็นมิตร กับสิ่งแวดล้อมของผู้ประกอบการ ร้านกาแฟในประเทศไทย",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7846069116bf",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7220326283",
+        "title": "ลิกนิน: โครงสร้าง คุณสมบัติ และการประยุกต์ใช้เพื่อสิ่งแวดล้อม",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f5ad1637a334",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7220330079",
+        "title": "การบริหารจัดการการนำเข้าเศษพลาสติกเพื่อแปรสภาพเป็นวัสดุใหม่ ของกรมศุลกากรภายใต้กรอบยุทธศาสตร์ชาติ 20 ปี",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-62b58eb6ef67",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7220497775",
+        "title": "การติดตามประเมินโครงการ “เปลี่ยนพลาสติกเป็นบุญ (เมื่อคุณหมุนเวียน)”",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b794bab004a3",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7220503639",
+        "title": "ประสิทธิภาพการกำจัดไมโครพลาสติกของระบบผลิตน้ำประปาขององค์กรปกครองส่วนท้องถิ่น ที่ใช้น้ำในแม่น้ำพองเป็นแหล่งน้ำดิบ",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-167b79f495ce",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7220518792",
+        "title": "การสร้างสรรค์ละครหุ่นสำหรับเด็กเพื่อสร้างจิตสำนึกถึง ปัญหาขยะในทะเลบางแสน",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-598ae1f606fe",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7220530028",
+        "title": "ประเทศไทยกับมาตรการทางกฎหมายในฐานะภาคีสมาชิกของอนุสัญญาบาเซล : ศึกษากรณีข้อแก้ไขภาคผนวกที่เกี่ยวข้องกับขยะพลาสติก",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1d40ca5f1493",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7220575326",
+        "title": "ศึกษาและพัฒนาตราสัญลักษณ์ บ้านสวนนกกวัก เพื่อใช้ในการออกแบบบรรจุภัณฑ์ สำหรับผลิตภัณฑ์ กระท้อนทรงเครื่อง จังหวัดปราจีนบุรี",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4a7008f1fe18",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7220594737",
+        "title": "การมีส่วนร่วมของชุมชนต่อการจัดการขยะทะเล กรณีศึกษาชุมชนชายฝั่ง จังหวัดชลบุรี",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8e5530846927",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7220611484",
+        "title": "ปัญหากฎหมายในการจัดการขยะพลาสติกในอาซียน",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a21feda9f932",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7220622309",
+        "title": "การประยุกต์ใช้ขยะถุงพลาสติกแบบใช้ครั้งเดียวทิ้งประเภทแอลดีพีอีในบล็อกปูถนน",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e4cc37e20975",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7220634136",
+        "title": "การจัดการขยะแบบมีส่วนร่วมของชุมชนเกาะพิทักษ์ อำเภอหลังสวน จังหวัดชุมพร",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cd48177ade2e",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7220637177",
+        "title": "การปนเปื้อนไมโครพลาสติกในแหล่งน้ำดิบจากแม่น้ำพองที่ใช้ในการผลิตน้ำประปาขององค์กรปกครองส่วนท้องถิ่น",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cf9ab5bd2d66",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7220644095",
+        "title": "ผลกระทบการเปลี่ยนแปลงโครงสร้างระบบนิเวศชุมชน ในเขตพื้นที่อ่าวอุดม จังหวัดชลบุรี",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b30f2b1aca8e",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7223165614",
+        "title": "การสำรวจเบื้องต้นการปนเปื้อนไมโครพลาสติกในผักสลัดที่ปลูกในระบบไฮโดรโปนิกส์ที่จำหน่ายในซูเปอร์มาร์เก็ต",
+        "language": "th"
+      },
+      "current_value": "language th",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

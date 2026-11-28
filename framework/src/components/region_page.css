@@ -59,6 +59,10 @@ body:has(.rg) #observablehq-footer { display: none; }
 /* Content root: reserved height so the loading state does not jump when the data arrives. */
 .rg-main { min-height: 70vh; }
 .rg-root { max-width: 1120px; margin: 0 auto; padding: 36px var(--pv-gut) 72px; min-height: 60vh; }
+.rg-note-slot:empty { display: none; }
+/* Index page: the small-number or no-works note sits in the content column, above the hero. */
+.rg-main > .rg-note-slot { max-width: 1120px; margin: 24px auto 0; padding: 0 var(--pv-gut); }
+.rg-main > .rg-note-slot:not(:empty) + .rg-root { padding-top: 20px; }
 
 /* Hero */
 .rg-eyebrow { font: 400 12px/1.4 var(--pv-mono); letter-spacing: .08em; text-transform: uppercase; color: var(--pv-ink-2); margin: 0 0 10px; }

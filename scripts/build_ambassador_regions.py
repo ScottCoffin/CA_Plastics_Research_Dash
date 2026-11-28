@@ -17,6 +17,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import sys
 from pathlib import Path
 from typing import Any
@@ -27,6 +28,11 @@ ROOT = Path(__file__).resolve().parents[1]
 REGISTRY = ROOT / "regions" / "_registry.yml"
 SITE_DATA = ROOT / "site" / "data"
 FRAMEWORK_SRC = ROOT / "framework" / "src"
+# The Worker accepts sign-ups only for the regions named here (GP-SCALE-2, 2026-11-28). A region
+# with a page but no Worker support is not listed until GP-SCALE-4 makes the Worker read the
+# registry (QUESTIONS GP-SCALE-AMB), so the page never invites sign-ups the Worker would refuse.
+WORKER_ELIGIBILITY = ROOT / "worker" / "src" / "eligibility.ts"
+_WORKER_REGIONS = re.compile(r"export const REGIONS = \[([^\]]*)\]")
 OUT = SITE_DATA / "global" / "ambassador_regions.json"
 
 SCHEMA = "amb-regions-v1"
@@ -34,11 +40,22 @@ STATUS_OPEN = "open_to_ambassadors"
 LISTED_STATUSES = ("active", "planned")
 
 
-def build(registry: dict[str, Any]) -> dict[str, Any]:
+def worker_regions(path: Path = WORKER_ELIGIBILITY) -> frozenset[str]:
+    """Region slugs in the Worker's ``REGIONS`` constant; raises ValueError when it is missing."""
+    match = _WORKER_REGIONS.search(path.read_text(encoding="utf-8"))
+    if match is None:
+        raise ValueError(f"{path}: no `export const REGIONS = [...]` found")
+    return frozenset(re.findall(r'"([a-z0-9-]+)"', match.group(1)))
+
+
+def build(registry: dict[str, Any], accepted: frozenset[str] | None = None) -> dict[str, Any]:
+    accepted = worker_regions() if accepted is None else accepted
     regions: list[dict[str, Any]] = []
     for entry in registry.get("regions", []):
         slug = entry.get("slug")
         if entry.get("status") not in LISTED_STATUSES or entry.get("tier") == "root":
+            continue
+        if slug not in accepted:
             continue
         if not (FRAMEWORK_SRC / slug / "index.md").is_file():
             continue

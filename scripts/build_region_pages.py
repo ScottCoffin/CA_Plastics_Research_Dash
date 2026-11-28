@@ -42,6 +42,7 @@ from atlas.build.region_pages import (  # noqa: E402
     WHAT_THIS_IS_NOT,
     build_region_payload,
     build_sections,
+    default_config,
     encode,
     institutions_block,
     partners_block,
@@ -120,7 +121,9 @@ CONFIG_KEYS = (
 )
 
 
-def _load_config(path: Path) -> dict[str, Any]:
+def _load_config(path: Path, region: Region | None = None) -> dict[str, Any]:
+    if not path.is_file() and region is not None:
+        return default_config(region.slug, region.name, _iso(region))
     raw = yaml.safe_load(path.read_text(encoding="utf-8"))
     if not isinstance(raw, dict):
         return validate_config(raw)  # raises RegionConfigError with the usual message
@@ -254,7 +257,7 @@ def build_california_payload(
 
 
 def _render(region: Region, countries: dict, inputs: _Inputs) -> str:
-    config = _load_config(_config_path(region))
+    config = _load_config(_config_path(region), region)
     if _is_default(region):
         payload = build_california_payload(
             region=region,
@@ -356,7 +359,7 @@ def _check(regions: list[Region], countries: dict) -> int:
             failed = True
             continue
         try:
-            _load_config(_config_path(region))
+            _load_config(_config_path(region), region)
         except (ValueError, OSError) as exc:
             print(f"FAIL: {label}: region.yml: {exc}")
             failed = True

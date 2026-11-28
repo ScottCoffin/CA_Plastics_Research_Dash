@@ -1,0 +1,1770 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-11-28T16:26:59Z",
+  "region": "kenya",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 76,
+    "institution_type": 1,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 76,
+    "institution_type": 1,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-b5dc329f5431",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I19820366",
+        "institution_name": "Chinese Academy of Sciences",
+        "works": 34,
+        "signals": [
+          "affiliation mentions \"Kenya\"",
+          "author country KE"
+        ],
+        "affiliation_examples": [
+          "Center for Biosafety Megascience, Wuhan Institute of Virology, CAS, Wuhan, China",
+          "Department of Applied Biology Technical University of Kenya Nairobi Kenya",
+          "Department of Applied Biology, Technical University of Kenya , Nairobi 52428-00200 ,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-193da42dded2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I11892038",
+        "institution_name": "University of Nigeria",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"Kenya\""
+        ],
+        "affiliation_examples": [
+          "Biofuels Institute, School of Environment & Safety Engineering, Jiangsu University, Zhenjiang 212013, China",
+          "Biofuels Institute, School of Environment and Safety Engineering Jiangsu University 212013, Zhenjiang, China",
+          "Biofuels Institute, School of Environment and Safety Engineering, Jiangsu University Zhenjiang, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4fc9b232aeeb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I115592961",
+        "institution_name": "Jiangsu University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Kenya\""
+        ],
+        "affiliation_examples": [
+          "Biofuels Institute, School of Environment & Safety Engineering, Jiangsu University, Zhenjiang 212013, China",
+          "Biofuels Institute, School of Environment and Safety Engineering Jiangsu University 212013, Zhenjiang, China",
+          "Biofuels Institute, School of Environment and Safety Engineering, Jiangsu University Zhenjiang, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1c4fc52cfe39",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I4391768087",
+        "institution_name": "State Key Laboratory of Herbage Improvement and Grassland Agro-ecosystems",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Kenya\"",
+          "author country KE"
+        ],
+        "affiliation_examples": [
+          "College of Agriculture and Natural Resources, Department of Horticulture, Jomo Kenyatta University of Agriculture and Technology, P.O. Box 62000, Nairobi, 00200",
+          "College of Agriculture and Veterinary Sciences, University of Nairobi, P.O. Box 29053, 00625, Nairobi, Kenya",
+          "College of Biological and Physical Sciences, University of Nairobi, P.O. Box 30197, 00100, Nairobi, Kenya"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1feff858b23e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I76214153",
+        "institution_name": "Lanzhou University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Kenya\"",
+          "author country KE"
+        ],
+        "affiliation_examples": [
+          "College of Agriculture and Natural Resources, Department of Horticulture, Jomo Kenyatta University of Agriculture and Technology, P.O. Box 62000, Nairobi, 00200",
+          "College of Agriculture and Veterinary Sciences, University of Nairobi, P.O. Box 29053, 00625, Nairobi, Kenya",
+          "College of Biological and Physical Sciences, University of Nairobi, P.O. Box 30197, 00100, Nairobi, Kenya"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-613eb81c3007",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I181631907",
+        "institution_name": "University of Ibadan",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Kenya\""
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, University of Ibadan, Ibadan, Nigeria",
+          "Department of Microbiology, University of Ibadan, Ibadan, Oyo, Nigeria",
+          "Ocean College, Zhejiang University, Zhoushan, Zhejiang, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6614c2ecb53c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I182078086",
+        "institution_name": "University of Dar es Salaam",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Kenya\"",
+          "author country KE"
+        ],
+        "affiliation_examples": [
+          "School of Aquatic Sciences and Fisheries Technology, University of Dar es Salaam, Dar es Salaam, Tanzania"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b0356c73158a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I69552723",
+        "institution_name": "University of Pretoria",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Kenya\"",
+          "author country KE"
+        ],
+        "affiliation_examples": [
+          "Department of Zoology and Entomology University of Pretoria Hatfield South Africa",
+          "International Centre of Insect Physiology and Ecology (icipe) Nairobi Kenya"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8176dc8bebe8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I191208505",
+        "institution_name": "Xiamen University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Kenya\""
+        ],
+        "affiliation_examples": [
+          "College of Ocean and Earth Sciences, Xiamen University, China",
+          "College of Ocean and Earth Sciences, Xiamen University, Xiamen, China",
+          "Department of Oceanography, University of Hawaiʻi at Mānoa, Honolulu, HI, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c504f697c0b5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I28285804",
+        "institution_name": "The University of Dodoma",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Kenya\"",
+          "author country KE"
+        ],
+        "affiliation_examples": [
+          "School of Aquatic Sciences and Fisheries Technology, University of Dar es Salaam, Dar es Salaam, Tanzania"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-32abee3fa146",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I4287427",
+        "institution_name": "University of Lomé",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Kenya\"",
+          "author country KE"
+        ],
+        "affiliation_examples": [
+          "International Centre of Insect Physiology and Ecology (icipe) Nairobi Kenya",
+          "Laboratoire de Recherche en Science et Technologie (LARSI), Département de Génie Informatique (GI), École Polytechnique de Lomé (EPL) Université de Lomé Lomé To"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d40ad8f5bebd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I45711476",
+        "institution_name": "Obafemi Awolowo University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Kenya\""
+        ],
+        "affiliation_examples": [
+          "Department of Physical & Environmental Sciences, Texas A&M University-Corpus Christi, 6300 Ocean Drive, Unit 5892, Corpus Christi, TX 78412, USA",
+          "Department of Physical & Environmental Sciences, Texas A&M University-Corpus Christi, 6300 Ocean Drive, Unit 5892, Corpus Christi, TX 78412, USA; Microplastics",
+          "Microplastics Research Group (MRG), Division of Environmental and Earth Sciences, Center for Energy Research and Development, Obafemi Awolowo University, Ile-If"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-82aa5cfd308b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I76569877",
+        "institution_name": "Southeast University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Kenya\""
+        ],
+        "affiliation_examples": [
+          "Organization of African Academic Doctor (OAAD), Off Kamiti Road, P. O. Box 25305000100, Nairobi, Kenya",
+          "Organization of African Academic Doctors (OAAD), Off Kamiti Road P.O Box 25305-00100, Nairobi, Kenya",
+          "Organization of African Academic Doctors (OAAD), Off Kamiti Road, P. O. Box 25305000100, Nairobi, Kenya"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e7d6cdb52a8a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I170658231",
+        "institution_name": "Osnabrück University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Kenya\"",
+          "author country KE"
+        ],
+        "affiliation_examples": [
+          "Department of Oceanography and Hydrography, Kenya Marine and Fisheries Research Institute, P.O. Box 81651, Mombasa, Kenya"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-682462ee2ea5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I3125347698",
+        "institution_name": "Babeș-Bolyai University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Kenya\"",
+          "author country KE"
+        ],
+        "affiliation_examples": [
+          "\" Babeş-Bolyai\" University of Cluj-Napoca - Faculty of Environmental Science and Engineering , Cluj-Napoca , Roumania",
+          "Faculty of Environmental Science and Engineering - 30 Fantanele Street, Babeş-Bolyai University of Cluj-Napoca, Cluj-Napoca-Napoca, Romania",
+          "School of Computer Science and Information Technology, The East African University (TEAU), P. O. Box 18583, Nairobi, 00100, Kenya"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4104e01a1ce7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I76130692",
+        "institution_name": "Zhejiang University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Kenya\""
+        ],
+        "affiliation_examples": [
+          "Department of Animal & Environmental Biology, University of Uyo, Akwa Ibom State, 1017, Nigeria",
+          "Department of Microbiology, University of Ibadan, Ibadan, Oyo, Nigeria",
+          "Institute of Marine Biology & Pharmacology, Ocean College, Zhejiang University, Zhoushan, 316021, Zhejiang, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ad0b5313db8e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I109935558",
+        "institution_name": "Ningbo University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Kenya\""
+        ],
+        "affiliation_examples": [
+          "Global Organization of African Academic Doctors (OAAD), Langata, Nairobi P.O. Box 14833-00100, Kenya",
+          "Global Organization of African Academic Doctors (OAAD), P.O. Box 14833-00100, Langata, Nairobi, Kenya",
+          "School of Marine Sciences, Ningbo University, Ningbo, 315211, Zhejiang Province, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5eb3a82fc93d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I117965899",
+        "institution_name": "University of Hawaiʻi at Mānoa",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Kenya\""
+        ],
+        "affiliation_examples": [
+          "College of Ocean and Earth Sciences, Xiamen University, Xiamen, China",
+          "Department of Oceanography, University of Hawaiʻi at Mānoa, Honolulu, HI, USA",
+          "Organization of African Academic Doctors (OAAD), Off Kamiti Road P.O Box 25305-00100, Nairobi, Kenya"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2e1ce12cbf8f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I1286959531",
+        "institution_name": "United Nations",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Kenya\"",
+          "author country KE"
+        ],
+        "affiliation_examples": [
+          "United Nations Environment, Ecosystems Division, P.O. Box 30552, Nairobi 00100, Kenya"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7fd427b7e8d1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I141576021",
+        "institution_name": "Université Le Havre Normandie",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Kenya\"",
+          "author country KE"
+        ],
+        "affiliation_examples": [
+          "Department of Economics, EDEHN—Equipe d’Economie Le Havre Normandie, Le Havre University, 25 rue Philippe Lebon, 76600 Le Havre, France",
+          "Equipe D’Economie Le Havre Normandie (EDEHN), Université Le Havre Normandie, Le Havre, France",
+          "Equipe d'Economie Le Havre Normandie"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-50b67d131acf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I163340411",
+        "institution_name": "Hohai University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Kenya\""
+        ],
+        "affiliation_examples": [
+          "Key Laboratory of Integrated Regulation and Resource Development on Shallow Lake of Ministry of Education, College of Environment, Hohai University 210098, Nanj",
+          "Key Laboratory of Integrated Regulation and Resource Development on Shallow Lake of Ministry of Education, College of Environment, Hohai University, Nanjing 210",
+          "Organization of African Academic Doctor (OAAD), Off Kamiti Road, P. O. Box 25305000100, Nairobi, Kenya"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f9600fb09c4e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I165390105",
+        "institution_name": "University of South Africa",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Kenya\"",
+          "author country KE"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, University of South Africa, Florida Campus, Johannesburg, South Africa",
+          "Technical University of Kenya, Geoscience and the Environment, Nairobi, Kenya"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3a571ffb0d75",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I3129425364",
+        "institution_name": "Western Delta University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Kenya\""
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Management and Toxicology, Western Delta University, Ogara, Nigeria",
+          "Department of Environmental Management and Toxicology, Western Delta University, Ogara, Nigeria & Key Laboratory of Regional Climate-Environment for Temperate E",
+          "Key Laboratory of Regional Climate-Environmental for Temperate East Asia, Institute of Atmospheric Physics, Chinese Academy of Sciences, Beijing, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-70afd63dc1bb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I37797678",
+        "institution_name": "University of Uyo",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Kenya\""
+        ],
+        "affiliation_examples": [
+          "Department of Animal & Environmental Biology, University of Uyo, Akwa Ibom State, 1017, Nigeria",
+          "Institute of Marine Biology & Pharmacology, Ocean College, Zhejiang University, Zhoushan, 316021, Zhejiang, China",
+          "Ocean College, Zhejiang University, Zhoushan, 316021, Zhejiang, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6219ccfe1af1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I4210101301",
+        "institution_name": "Northeast Institute of Geography and Agroecology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Kenya\"",
+          "author country KE"
+        ],
+        "affiliation_examples": [
+          "Department of Applied Biology Technical University of Kenya Nairobi Kenya",
+          "Department of Applied Biology, Technical University of Kenya , Nairobi 52428-00200 ,",
+          "Department of Applied Biology, Technical University of Kenya, P.O Box 52428-00200, Nairobi, Kenya"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2d47a412315b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I4210152758",
+        "institution_name": "Institute of Atmospheric Physics",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Kenya\""
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Management and Toxicology, Western Delta University, Ogara, Nigeria",
+          "Department of Environmental Management and Toxicology, Western Delta University, Ogara, Nigeria & Key Laboratory of Regional Climate-Environment for Temperate E",
+          "Key Laboratory of Regional Climate-Environmental for Temperate East Asia, Institute of Atmospheric Physics, Chinese Academy of Sciences, Beijing, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4d4b20f00920",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I4210163834",
+        "institution_name": "Tianshui Normal University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Kenya\""
+        ],
+        "affiliation_examples": [
+          "Gansu Provincial Key Laboratory of Resource Utilization of Agricultural Solid Waste, College of Bioengineering and Technology, Tianshui Normal University, Tians",
+          "Organization of African Academic Doctors (OAAD), Off Kamiti Road, P. O. Box 25305000100, Nairobi, Kenya"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c3870693c55c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I4210167311",
+        "institution_name": "Institute of Zoology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Kenya\""
+        ],
+        "affiliation_examples": [
+          "Department of Biology, Case Western Reserve University, Cleveland, OH 44106, USA",
+          "Key Laboratory of Animal Ecology and Conservation Biology, Institute of Zoology, Chinese Academy of Sciences 100101, Beijing, China",
+          "Key Laboratory of Animal Ecology and Conservation Biology, Institute of Zoology, Chinese Academy of Sciences, Beijing 100101, PR China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-da402a88a222",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I4392021245",
+        "institution_name": "Equipe d’Economie Le Havre Normandie",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Kenya\"",
+          "author country KE"
+        ],
+        "affiliation_examples": [
+          "Department of Economics, EDEHN—Equipe d’Economie Le Havre Normandie, Le Havre University, 25 rue Philippe Lebon, 76600 Le Havre, France",
+          "Equipe D’Economie Le Havre Normandie (EDEHN), Université Le Havre Normandie, Le Havre, France",
+          "Equipe d'Economie Le Havre Normandie"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b9822cf97f56",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I101479585",
+        "institution_name": "South China Agricultural University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Kenya\""
+        ],
+        "affiliation_examples": [
+          "Department of Animal Genetics, Breeding and Reproduction, College of Animal Science, South China Agricultural University, Guangzhou 510642, China",
+          "Organization of African Academic Doctor (OAAD), Off Kamiti Road, P. O. Box 25305000100, Nairobi, Kenya"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3379e1bbb061",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I119273862",
+        "institution_name": "Central South University of Forestry and Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Kenya\""
+        ],
+        "affiliation_examples": [
+          "College of Food Science and Engineering, Central South University of Forestry and Technology, Hunan, China",
+          "Department of Microbiology, Akwa-Ibom State University, Akwa-Ibom, Nigeria",
+          "Organization of African Academic Doctor (OAAD), off Kamiti Road, Nairobi, Kenya"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-be9ef56a9c16",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I126533617",
+        "institution_name": "Alliant University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Kenya\""
+        ],
+        "affiliation_examples": [
+          "School of Pharmacy and Health Science, United States International University, Kenya"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f006a9acd6c5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I127206278",
+        "institution_name": "Akwa Ibom State University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Kenya\""
+        ],
+        "affiliation_examples": [
+          "College of Food Science and Engineering, Central South University of Forestry and Technology, Hunan, China",
+          "Department of Microbiology, Akwa-Ibom State University, Akwa-Ibom, Nigeria",
+          "Organization of African Academic Doctor (OAAD), off Kamiti Road, Nairobi, Kenya"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-621afc8ba85a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I151013683",
+        "institution_name": "Shandong University of Aeronautics",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Kenya\"",
+          "author country KE"
+        ],
+        "affiliation_examples": [
+          "Department of Applied Biology, Technical University of Kenya , Nairobi 52428-00200 ,",
+          "Shandong Key Laboratory of Eco-Environmental Science for Yellow River Delta, Shandong University of Aeronautics , Binzhou 256603, China",
+          "State Key Laboratory of Black Soils Conservation and Utilization, Northeast Institute of Geography and Agroecology, Chinese Academy of Sciences , Changchun 1301"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e97da4d225dd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I156144747",
+        "institution_name": "Harbin Medical University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Kenya\""
+        ],
+        "affiliation_examples": [
+          "Organization of African Academic Doctor (OAAD), Off Kamiti Road, P. O. Box 25305000100, Nairobi, Kenya",
+          "TOF-MR, PET/CT, Molecular Imaging Research Center, Harbin Medical University & Biological Trace Element Laboratory, Department of Physics and Engineering Physic"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c9870d20b458",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I189158943",
+        "institution_name": "University of Milan",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Kenya\"",
+          "author country KE"
+        ],
+        "affiliation_examples": [
+          "University of Milan, Department of Environmental Science and Policy, Via Celoria 26, I-20133, Milan, Italy; National Museums of Kenya, Earth Science Department,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ab753faeb083",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I190632392",
+        "institution_name": "Luleå University of Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Kenya\"",
+          "author country KE"
+        ],
+        "affiliation_examples": [
+          "Department of Engineering Sciences and Mathematics, Lulea University of Technology, Sweden",
+          "Department of Mechanical and Manufacturing Engineering, Machakos University, Kenya"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8b60aa968aa8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I199936661",
+        "institution_name": "Uganda Martyrs University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Kenya\"",
+          "author country KE"
+        ],
+        "affiliation_examples": [
+          "Department of Mechanical Engineering, Faculty of Engineering and Applied Sciences, Uganda Martyrs University, Fort Portal, Uganda",
+          "Department of Mechanical, Production and Energy Engineering, Moi University, P.O. Box 3900 -30100, Eldoret, Kenya"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1cc456763e5e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I32284924",
+        "institution_name": "Copperbelt University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Kenya\"",
+          "author country KE"
+        ],
+        "affiliation_examples": [
+          "Chair-Environment and Development, Oliver R. Tambo Africa Research Chairs Initiative (ORTARChI), Copperbelt University, Kitwe 10101, Zambia",
+          "Department of Biological Sciences, Egerton University, Egerton 20115, Kenya"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c24866525ca0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I32574673",
+        "institution_name": "Shantou University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Kenya\""
+        ],
+        "affiliation_examples": [
+          "Guangdong Provincial Laboratory of Marine Biotechnology, Institute of Marine Science, Shantou University, Shantou, Guangdong 515063, China",
+          "Guangdong Provincial Laboratory of Marine Biotechnology, Institute of Marine Science, Shantou University, Shantou, Guangdong 515063, China; Organization of Afri",
+          "Organization of African Academic Doctor (OAAD), Off Kamiti Road, P. O. Box 25305000100, Nairobi, Kenya"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7b6a69426725",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I4210093792",
+        "institution_name": "Johann Heinrich von Thünen-Institut",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Kenya\"",
+          "author country KE"
+        ],
+        "affiliation_examples": [
+          "Department of Economics, EDEHN—Equipe d’Economie Le Havre Normandie, Le Havre University, 25 rue Philippe Lebon, 76600 Le Havre, France",
+          "Partnership for Economic Policy (PEP), Nairobi, Kenya",
+          "Thuenen Institute of Rural Studies, Bundesallee 64, 38116 Braunschweig, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b1f14e6ab910",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I4210106882",
+        "institution_name": "Wuhan Institute of Virology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Kenya\""
+        ],
+        "affiliation_examples": [
+          "Center for Biosafety Megascience, Wuhan Institute of Virology, CAS, Wuhan, China",
+          "Organization of African Academic Doctor (OAAD), off Kamiti Road, Nairobi, Kenya"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d7e813732ed1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I4210117675",
+        "institution_name": "Max Planck Institute for Chemical Ecology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Kenya\"",
+          "author country KE"
+        ],
+        "affiliation_examples": [
+          "Department of Biological Sciences , School of Natural and Applied Sciences , Masinde Muliro University of Science and Technology , P.O BOX 190 , 50100 . Kakameg",
+          "Max Planck Institute for Chemical Ecology , Hans-Knöll-Straße 8 , 07745 , Jena , Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8feae7ec1c78",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I4210161060",
+        "institution_name": "Max Planck Institute of Geoanthropology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Kenya\"",
+          "author country KE"
+        ],
+        "affiliation_examples": [
+          "National Museums of Kenya, Earth Science Department, Palynology & Paleobotany Section, P.O. Box 40568, 00100, Nairobi, Kenya; Max Planck Institute for Geoanthro"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c91eefabe139",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I4210162937",
+        "institution_name": "IBM Research - Africa",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Kenya\"",
+          "author country KE"
+        ],
+        "affiliation_examples": [
+          "IBM Research, Africa, Catholic University of Eastern Africa, Bogani East Road, Nairobi, Kenya"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3d131179d121",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I4391767883",
+        "institution_name": "State Key Laboratory of Marine Environmental Science",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Kenya\""
+        ],
+        "affiliation_examples": [
+          "Organization of African Academic Doctors (OAAD), Off Kamiti Road, P. O. Box 25305000100, Nairobi, Kenya",
+          "State Key Laboratory of Marine Environmental Science, College of Ocean and Earth Sciences, Xiamen University, Xiamen, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4d258d8966b2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I4405273381",
+        "institution_name": "Shandong Provincial Key Laboratory of Eco-environmental Science for Yellow River Delta",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Kenya\"",
+          "author country KE"
+        ],
+        "affiliation_examples": [
+          "Department of Applied Biology, Technical University of Kenya , Nairobi 52428-00200 ,",
+          "Shandong Key Laboratory of Eco-Environmental Science for Yellow River Delta, Shandong University of Aeronautics , Binzhou 256603, China",
+          "State Key Laboratory of Black Soils Conservation and Utilization, Northeast Institute of Geography and Agroecology, Chinese Academy of Sciences , Changchun 1301"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6965a500f72b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I47996466",
+        "institution_name": "University of Warmia and Mazury in Olsztyn",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Kenya\"",
+          "author country KE"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Jomo Kenyatta University of Agriculture and Technology, Nairobi, Kenya",
+          "Department of Physics and Biophysics, University of Warmia and Mazury in Olsztyn, Olsztyn, Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a9a1af2b6dbf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I58956616",
+        "institution_name": "Case Western Reserve University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Kenya\""
+        ],
+        "affiliation_examples": [
+          "Department of Biology, Case Western Reserve University, Cleveland, OH 44106, USA",
+          "Key Laboratory of Animal Ecology and Conservation Biology, Institute of Zoology, Chinese Academy of Sciences 100101, Beijing, China",
+          "Organization of African Academic Doctors (OAAD), Off Kamiti Road P.O Box 25305-00100, Nairobi, Kenya"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6c4c27092a1d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I77072003",
+        "institution_name": "University of Kordofan",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Kenya\"",
+          "author country KE"
+        ],
+        "affiliation_examples": [
+          "Department of Medical Entomology, Faculty of Public & Environmental Health University of Kordofan El Obeid Sudan",
+          "International Centre of Insect Physiology and Ecology (icipe) Nairobi Kenya"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-26a79f1d2e26",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I84884186",
+        "institution_name": "Newcastle University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Kenya\""
+        ],
+        "affiliation_examples": [
+          "Newcastle University (School of Engineering, Newcastle upon Tyne, UK)",
+          "The FlipFlopi Project Foundation, Kenya",
+          "The FlipFlopi Project Foundation, Kenya; Newcastle University (School of Engineering, Newcastle upon Tyne, UK)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f3a877813d35",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I96749437",
+        "institution_name": "Texas A&M University – Corpus Christi",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Kenya\""
+        ],
+        "affiliation_examples": [
+          "Department of Physical & Environmental Sciences, Texas A&M University-Corpus Christi, 6300 Ocean Drive, Unit 5892, Corpus Christi, TX 78412, USA",
+          "Department of Physical & Environmental Sciences, Texas A&M University-Corpus Christi, 6300 Ocean Drive, Unit 5892, Corpus Christi, TX 78412, USA; Microplastics",
+          "Microplastics Research Group (MRG), Division of Environmental and Earth Sciences, Center for Energy Research and Development, Obafemi Awolowo University, Ile-If"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-142788b9a81d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I4210165038",
+        "institution_name": "University of Chinese Academy of Sciences",
+        "works": 21,
+        "signals": [
+          "author country KE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5e9b5b59eb1a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I4210122269",
+        "institution_name": "Wuhan Botanical Garden",
+        "works": 16,
+        "signals": [
+          "author country KE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3a99cbae7599",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I13850615",
+        "institution_name": "Kunming Institute of Botany",
+        "works": 7,
+        "signals": [
+          "author country KE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ee275f6d6cf8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I4210154218",
+        "institution_name": "University of Science and Technology Bannu",
+        "works": 6,
+        "signals": [
+          "author country KE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7fe8ee519935",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I45129253",
+        "institution_name": "University College London",
+        "works": 6,
+        "signals": [
+          "author country KE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-53e810852d55",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I194348271",
+        "institution_name": "Government College University, Faisalabad",
+        "works": 4,
+        "signals": [
+          "author country KE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8c5fba8dbfad",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I4210138501",
+        "institution_name": "Chinese Academy of Agricultural Sciences",
+        "works": 3,
+        "signals": [
+          "author country KE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e1007ac2a8d7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I4210145639",
+        "institution_name": "BirdLife international",
+        "works": 3,
+        "signals": [
+          "author country KE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2451b677413d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I49595703",
+        "institution_name": "Ethiopian Institute of Agricultural Research",
+        "works": 3,
+        "signals": [
+          "author country KE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-72477290b854",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I205783295",
+        "institution_name": "Cornell University",
+        "works": 2,
+        "signals": [
+          "author country KE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-eb4fd5072a9e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I28022161",
+        "institution_name": "King Saud University",
+        "works": 2,
+        "signals": [
+          "author country KE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-80bb4412420b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I34002243",
+        "institution_name": "Mae Fah Luang University",
+        "works": 2,
+        "signals": [
+          "author country KE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d306bdfa7492",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I4210149494",
+        "institution_name": "Institute of Animal Sciences",
+        "works": 2,
+        "signals": [
+          "author country KE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a0e805891d8d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I4210160793",
+        "institution_name": "Institute of Geographic Sciences and Natural Resources Research",
+        "works": 2,
+        "signals": [
+          "author country KE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e59776c249b0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I4391767711",
+        "institution_name": "State Key Laboratory of Animal Nutrition",
+        "works": 2,
+        "signals": [
+          "author country KE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-56dbc2e41920",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I48025715",
+        "institution_name": "International Crops Research Institute for the Semi-Arid Tropics",
+        "works": 2,
+        "signals": [
+          "author country KE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b48d2aaacfde",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I130769515",
+        "institution_name": "Pennsylvania State University",
+        "works": 1,
+        "signals": [
+          "author country KE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-01b61cb5c33c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I16076960",
+        "institution_name": "COMSATS University Islamabad",
+        "works": 1,
+        "signals": [
+          "author country KE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2b33741e1903",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I4210121263",
+        "institution_name": "International Maize and Wheat Improvement Center",
+        "works": 1,
+        "signals": [
+          "author country KE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3b146fdd2149",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I4210133028",
+        "institution_name": "Amref Health Africa",
+        "works": 1,
+        "signals": [
+          "author country KE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-08766a2a1ae8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I4210158324",
+        "institution_name": "International Maize and Wheat Improvement Center",
+        "works": 1,
+        "signals": [
+          "author country KE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c403aca9f26b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I4210161396",
+        "institution_name": "Ethiopian Biodiversity Institute",
+        "works": 1,
+        "signals": [
+          "author country KE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e4f60ce88350",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I4210163774",
+        "institution_name": "International Crops Research Institute for the Semi-Arid Tropics",
+        "works": 1,
+        "signals": [
+          "author country KE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-09f8928bb453",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kenya?",
+      "evidence": {
+        "institution_id": "I898868023",
+        "institution_name": "Amref Health Africa",
+        "works": 1,
+        "signals": [
+          "author country KE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7d05b03d2097",
+      "kind": "institution_type",
+      "question": "Is this institution's type right?",
+      "evidence": {
+        "institution_id": "I202262619",
+        "institution_name": "United Nations Environment Programme",
+        "works": 55
+      },
+      "current_value": "other",
+      "options": [
+        "education",
+        "government",
+        "nonprofit",
+        "facility",
+        "company",
+        "healthcare",
+        "archive",
+        "other",
+        "unsure"
+      ]
+    }
+  ]
+}

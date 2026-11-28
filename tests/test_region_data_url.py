@@ -16,8 +16,6 @@ from pathlib import Path
 
 import pytest
 
-from atlas.regions.registry import regions
-
 ROOT = Path(__file__).resolve().parents[1]
 ATLAS = ROOT / "framework" / "src" / "components" / "atlas.js"
 REGISTRY_JS = ROOT / "framework" / "src" / "components" / "region_registry.js"
@@ -25,9 +23,11 @@ RUNTIME = ROOT / "tests" / "framework_region_data_url_runtime.mjs"
 
 
 def _registry_region_slugs() -> list[str]:
-    # Tier A regions are the curated regions with a data folder (California, Norway, Belgium).
-    # The root tier (global) has no data folder of its own and is not a region slug.
-    return sorted(region.slug for region in regions(tier="A"))
+    # Atlas regions: registry regions with a data folder holding index.json (GP-SCALE-2 adds
+    # tier B and C countries). The root tier (global) has no data folder and is not a region slug.
+    from atlas.regions.atlas import atlas_regions
+
+    return sorted(region.slug for region in atlas_regions())
 
 
 def test_region_slugs_match_registry() -> None:

@@ -3,6 +3,11 @@ title: {{name}} institutions
 ---
 
 <link rel="stylesheet" href="../components/institutions.css">
+<style>
+  /* Region names can be one long word (e.g. Mahachulalongkornrajavidyalaya, Thailand): let the
+     card title wrap so the card never widens the page on phones (GP-SCALE-2). Region pages only. */
+  #institutions-root .card-header > :first-child { min-width: 0; overflow-wrap: anywhere; }
+</style>
 
 <div id="institutions-root">
 <header class="atlas-page-head institutions-page-head">
@@ -12,6 +17,7 @@ title: {{name}} institutions
 <p class="atlas-page-head__lead">{{name}} institutions on works found by the Atlas search: work counts, topic mix and recent activity.</p>
 <div class="atlas-page-head__meta"><span class="atlas-pill atlas-pill--brand">Works found by the Atlas search</span><a class="atlas-pill" href="./glossary#fractional-works">Fractional works in the glossary</a><a class="atlas-pill" href="./glossary#plastic-related">Plastic-related works</a></div>
 </header>
+<div class="rg-note-slot" data-region-note="institutions"></div>
 <div class="atlas-callout atlas-callout--caution">
 <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-alert"></use></svg>
 <p class="panel-intro">Work counts describe the works found by the Atlas search for {{name}}. They are not a quality ranking and have not yet been reviewed for relevance to plastics.</p>
@@ -50,6 +56,8 @@ import {injectIconSprite} from "../components/shared/icons.js";
 import "../components/shared/topics.js";
 import {mountInstitutions} from "../components/institutions.js";
 import {initTooltips} from "../components/shared/tooltip.js";
+import {mountRegionNote} from "../components/region_notes.js";
+mountRegionNote(document.querySelector('[data-region-note="institutions"]'));
 injectIconSprite();
 initTooltips(document);
 mountInstitutions();

@@ -19,6 +19,7 @@ from atlas.build.region_pages import (
     SECTION_IDS,
     RegionConfigError,
     build_region_payload,
+    default_config,
     encode,
     read_work_countries,
     scan_authorships,
@@ -362,30 +363,69 @@ def test_validator_flags_expert_wording_and_missing_schema_keys(synthetic) -> No
     assert any("top-level keys differ" in p for p in validate_payload(broken))
 
 
-def test_unknown_country_fails_loudly() -> None:
-    with pytest.raises(KeyError, match="no entry"):
-        build_region_payload(
-            slug="x",
-            name="X",
-            iso="FR",
-            config=_config("FR"),
-            countries_payload=_countries_payload(),
-            work_countries={},
-            authorships={},
-        )
+def test_unlisted_zero_work_country_has_empty_valid_payload() -> None:
+    config = default_config("south-sudan", "South Sudan", "SS")
+    payload = build_region_payload(
+        slug="south-sudan",
+        name="South Sudan",
+        iso="SS",
+        config=config,
+        countries_payload=_countries_payload(),
+        work_countries={},
+        authorships={},
+    )
+    assert payload["stats"]["works_total"] == 0
+    assert payload["stats"]["first_year"] is None
+    assert payload["stats"]["works_with_pmid"] == 0
+    assert payload["works_by_year"] == []
+    assert payload["top_topics"] == []
+    assert all(section["items"] == [] for section in payload["sections"])
+    assert all(section["status"] == "placeholder" for section in payload["sections"])
+    assert validate_payload(payload, _countries_payload()) == []
+
+    payload["stats"]["works_total"] = 1
+    assert any(
+        "only valid for zero works" in problem
+        for problem in validate_payload(payload, _countries_payload())
+    )
+
+
+def test_default_config_has_neutral_placeholders_and_is_not_yml_validated() -> None:
+    config = default_config("fiji", "Fiji", "FJ")
+    assert config["languages"] == ["en"]
+    assert config["local_search_terms"] == []
+    assert tuple(section["id"] for section in config["sections"]) == SECTION_IDS
+    assert all(section["items"] == [] for section in config["sections"])
+    assert all(
+        "Fiji" in section["summary"] and "Fiji" in section["needs"]
+        for section in config["sections"]
+    )
+    assert "expert" not in json.dumps(config).lower()
+    with pytest.raises(RegionConfigError, match="items must be a non-empty list"):
+        validate_config(config)
 
 
 def test_real_region_configs_validate_and_match_the_registry() -> None:
     script = _script()
     slugs = sorted(region.slug for region in script.eligible_regions())
-    assert slugs == ["belgium", "california", "norway"]
-    for slug in slugs:
+    assert {"belgium", "california", "norway", "south-sudan"}.issubset(slugs)
+    for region in script.eligible_regions():
+        slug = region.slug
         # The builder's loader drops California's site wiring keys before region-v1 validation.
-        config = script._load_config(REPO_ROOT / "regions" / slug / "region.yml")
+        config = script._load_config(script._config_path(region), region)
         assert config["slug"] == slug
         assert [s["id"] for s in config["sections"]] == list(SECTION_IDS)
         for section in config["sections"]:
             assert section["needs"].strip()
+
+
+def test_region_without_region_yml_uses_registry_default() -> None:
+    script = _script()
+    region = next(r for r in script.eligible_regions() if r.slug == "south-sudan")
+    config = script._load_config(script._config_path(region), region)
+    assert config["slug"] == "south-sudan"
+    assert config["iso"] == "SS"
+    assert all(not section["items"] for section in config["sections"])
 
 
 def test_real_region_json_files_pass_the_schema_when_present() -> None:

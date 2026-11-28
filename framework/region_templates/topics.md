@@ -7,6 +7,7 @@ title: Topics
 <h1>Topic evolution in {{name}}</h1>
 <p class="atlas-page-head__lead">Yearly counts and shares for provisional topic tags on unscreened {{name}} works. These are OpenAlex query hits, not a screened or ranked set of research from {{name}}.</p>
 </header>
+<div class="rg-note-slot" data-region-note="topics"></div>
 
 <link rel="stylesheet" href="../components/topics_page.css">
 
@@ -28,6 +29,8 @@ Accuracy states are indicative only: no {{name}} gold labels are available. Fewe
 ```js
 import {loadJson} from "../components/atlas.js";
 import {mountRegionTopics} from "../components/region_topics_page.js";
+import {mountRegionNote} from "../components/region_notes.js";
+mountRegionNote(document.querySelector('[data-region-note="topics"]'));
 const root = document.getElementById("topics-root");
 await mountRegionTopics(root, {
   series: () => loadJson("topics_timeseries.json"),

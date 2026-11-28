@@ -10,6 +10,10 @@ them here.
 - Delegation: use the `codex` skill (`/codex`) by default for bounded work,
   workers, second opinions and reviews in this repo. Do not wait for the owner
   to name it.
+- Worker routing (owner standing rule, 2026-11-28; memory `route-workers-by-runtime`): Python
+  work and anything checked with `py` goes to `haiku-developer`; JS/Framework/CSS checked with
+  node goes to Codex `gpt-6-luna` (its Windows sandbox cannot launch `py.exe`, so tell it not to
+  run pytest); discovery before a brief goes to an Explore/Haiku scout, not the lead.
 - Voice: caveman mode is on by default for every reply. Stop only when the owner
   says "stop caveman", "normal mode", "talk normal" or "drop caveman".
 - Code, commits, `.agent/*` and tool calls stay normal. Caveman applies to prose.

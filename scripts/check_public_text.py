@@ -21,6 +21,9 @@ from html.parser import HTMLParser
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "src"))
+
+from atlas.regions.atlas import atlas_regions  # noqa: E402
 
 # Internal project vocabulary that must not appear in visible public text.
 FORBIDDEN_PATTERNS: list[re.Pattern[str]] = [
@@ -61,14 +64,8 @@ DEFAULT_JSON = [
     "site/data/global/denominators.json",
     "site/data/global/countries.json",
     "site/data/global/pubmed_coverage.json",
-    "site/data/norway/region.json",
-    "site/data/belgium/region.json",
     "site/data/california/ambassador_institutions.json",
     "site/data/california/ambassador_cases.json",
-    "site/data/norway/ambassador_institutions.json",
-    "site/data/norway/ambassador_cases.json",
-    "site/data/belgium/ambassador_institutions.json",
-    "site/data/belgium/ambassador_cases.json",
 ]
 SKIP_TAGS = {"script", "style"}
 
@@ -195,6 +192,17 @@ def _default_paths() -> list[Path]:
     if dist.is_dir():
         paths.append(dist)
     paths.extend(ROOT / rel for rel in DEFAULT_HTML + DEFAULT_JSON)
+    for region in atlas_regions(ROOT):
+        data_dir = ROOT / "site" / "data" / region.slug
+        paths.extend(
+            path
+            for path in (
+                data_dir / "region.json",
+                data_dir / "ambassador_institutions.json",
+                data_dir / "ambassador_cases.json",
+            )
+            if path.is_file()
+        )
     return [p for p in paths if p.exists()]
 
 

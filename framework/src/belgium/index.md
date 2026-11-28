@@ -31,6 +31,16 @@ head: |
         <li><a href="../california/">California</a></li>
         <li><a href="../norway/">Norway</a></li>
         <li><a href="../belgium/" aria-current="page">Belgium</a></li>
+        <li><a href="../thailand/">Thailand</a></li>
+        <li><a href="../kenya/">Kenya</a></li>
+        <li><a href="../iceland/">Iceland</a></li>
+        <li><a href="../fiji/">Fiji</a></li>
+        <li><a href="../laos/">Laos</a></li>
+        <li><a href="../bhutan/">Bhutan</a></li>
+        <li><a href="../seychelles/">Seychelles</a></li>
+        <li><a href="../barbados/">Barbados</a></li>
+        <li><a href="../palau/">Palau</a></li>
+        <li><a href="../south-sudan/">South Sudan</a></li>
       </ul>
     </details>
     <a href="./about#how-works-are-found">Methods</a>
@@ -38,7 +48,7 @@ head: |
     <a class="rg-btn" href="#rg-updates">Get updates</a>
   </nav>
 </header>
-<main id="rg-main" class="rg-main"><div class="rg-root" id="rg-root"></div></main>
+<main id="rg-main" class="rg-main"><div class="rg-note-slot" data-region-note="index"></div><div class="rg-root" id="rg-root"></div></main>
 <footer class="rg-foot" id="rg-updates">
   <div><b>Get updates</b><br>Weekly email, <a href="../feed.xml">RSS feed</a>, <a href="https://ntfy.sh/plastiverse-california" rel="noreferrer">ntfy alerts</a>.</div>
   <div><b>Plastiverse Live</b><br>Created by <a href="https://scottcoff.in" rel="noreferrer">Scott Coffin</a>. Not a State product.</div>
@@ -48,5 +58,7 @@ head: |
 
 ```js
 import {mountRegion} from "../components/region_page.js";
+import {mountRegionNote} from "../components/region_notes.js";
+mountRegionNote(document.querySelector('[data-region-note="index"]'));
 mountRegion(document.querySelector("#rg-root"), "belgium").catch((error) => console.error("region:", error));
 ```

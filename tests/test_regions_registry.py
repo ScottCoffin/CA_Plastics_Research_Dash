@@ -58,7 +58,11 @@ def test_real_registry_has_global_and_california() -> None:
     registry = load_registry(DEFAULT_REGISTRY_PATH)
     assert registry.schema_version == 1
     slugs = [region.slug for region in registry.regions]
-    assert slugs == ["global", "california", "norway", "belgium"]
+    assert slugs[:4] == ["global", "california", "norway", "belgium"]
+    # GP-SCALE-2 countries follow: one country code each, never a second root or Tier A region.
+    for region in registry.regions[4:]:
+        assert region.tier in ("B", "C") and region.parent is None
+        assert region.predicate is not None and len(region.predicate.country_codes) == 1
 
     california = get_region("california")
     assert california.tier == "A"
@@ -112,7 +116,9 @@ def test_global_is_root_without_predicate() -> None:
 def test_regions_filters_by_tier() -> None:
     assert [r.slug for r in regions(tier="A")] == ["california", "norway", "belgium"]
     assert [r.slug for r in regions(tier="root")] == ["global"]
-    assert [r.slug for r in regions(tier="C")] == []
+    # Tier C = registry countries with fewer than 50 works (countries.json tier_rule), e.g. Palau.
+    assert "palau" in [r.slug for r in regions(tier="C")]
+    assert "thailand" in [r.slug for r in regions(tier="B")]
     with pytest.raises(ValueError, match="unknown tier"):
         regions(tier="Z")
 

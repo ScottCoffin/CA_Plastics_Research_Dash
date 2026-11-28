@@ -1,0 +1,67 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-11-28T16:38:02Z",
+  "region": "barbados",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 2,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 2,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-feda124d87f7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Barbados?",
+      "evidence": {
+        "institution_id": "I4210129319",
+        "institution_name": "University of the West Indies",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Barbados\"",
+          "author country BB"
+        ],
+        "affiliation_examples": [
+          "Centre for Resource Management and Environmental Studies, University of the West Indies, Cave Hill Campus, Barbados"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-84db23db98a5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Barbados?",
+      "evidence": {
+        "institution_id": "I4210088717",
+        "institution_name": "University of the West Indies",
+        "works": 2,
+        "signals": [
+          "author country BB"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

@@ -109,6 +109,47 @@ registry region with an export (docs/REGION_PAGES.md, "Adding a region"). Every 
 countries included; hosting tiers (Pages or R2, GP-SCALE-3) decide only where large files live. Next: GP-SCALE-2
 (all countries in the registry), GP-SCALE-3 (R2 at $0), GP-SCALE-4 (checks and navigation at 200 regions).
 
+### 3c. GP-SCALE-2 pilot: measured payload sizes (lead, 2026-11-28)
+
+Ten countries across the size range were added to the registry and built with one command,
+`py -3.14 scripts/build_region_batch.py --region <slug> ... [--report <file>] [--check]` (export, region page,
+topics, search, network and ambassador data per region; then profiles, routes and groups once). A country with
+no `regions/<slug>/region.yml` gets six empty local sections that invite a local collaborator
+(`atlas.build.region_pages.default_config`; nothing is invented). A country with no works (not in
+`countries.json`) gets a zero payload. Sizes are bytes on disk under `site/data/<slug>/`, all files.
+
+| Country | Works | Authors with 2+ works | Total | Largest file | KB per work |
+|---|---:|---:|---:|---:|---:|
+| Thailand (largest pilot; fits the 25 MB rule) | 1,556 | 1,064 | 12.5 MB | 1.6 MB | 8.3 |
+| Kenya | 266 | 217 | 2.6 MB | 297 KB | 9.9 |
+| Iceland | 76 | 95 | 951 KB | 110 KB | 12.5 |
+| Fiji (median country by works) | 34 | 31 | 426 KB | 48 KB | 12.5 |
+| Laos | 19 | 10 | 194 KB | 20 KB | 10.2 |
+| Bhutan | 11 | 3 | 114 KB | 17 KB | 10.3 |
+| Seychelles | 6 | 0 | 91 KB | 13 KB | 15.1 |
+| Barbados | 5 | 0 | 69 KB | 12 KB | 13.8 |
+| Palau | 1 | 0 | 36 KB | 8 KB | 35.6 |
+| South Sudan (no works) | 0 | 0 | 11 KB | 3 KB | n/a |
+| Norway (for comparison) | 1,402 | | 17.5 MB | 1.8 MB | 12.8 |
+| Belgium (for comparison) | 1,260 | | 13.8 MB | 1.5 MB | 11.2 |
+
+What this shows:
+
+- A region costs about 11 KB with no works and then **8 to 13 KB per work**; author files (`authors/`) are the
+  largest share (Thailand 5.8 MB of 12.5 MB), then `institution_works/` and `index.json`. The earlier 15.5 KB per work
+  estimate counted disk blocks (`du`), not bytes.
+- With 8.3 to 12.8 KB per work, every country fits the 25 MB rule up to about 1,800 to 2,500 works: 191 to 193
+  of the 207 map countries. Those total about **410 to 570 MB**; the 14 to 16 larger countries add about 0.8 to
+  1.3 GB. All countries together: about 1.2 to 1.8 GB. That is still too much for git (QUESTIONS GP-SCALE-GIT),
+  so only the pilot is committed; bulk exports wait for R2 (GP-SCALE-3).
+- Small countries show every page. Each page carries an honest note (`components/region_notes.js`): under 50
+  works, "Small numbers: N works from X. Read trends and shares as rough; one new paper can change them."; a
+  network under 20 authors says so and still shows every link; with no author holding two works, the authors and
+  network pages say why they are empty and point to the Evidence page; a country with no works says so and invites
+  a collaborator.
+- The ambassadors page lists only regions the Worker accepts (`worker/src/eligibility.ts` REGIONS; California,
+  Norway, Belgium). Pilot countries join it when GP-SCALE-4 makes the Worker read the registry.
+
 ## 4. Slice plan (proposed GP-2..GP-10, owner's order)
 
 Each slice must pass the GP-1 California contract unchanged: route list, DOM smoke for each page, link-graph check

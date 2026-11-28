@@ -9,6 +9,7 @@ title: {{name}} collaboration network
 <p class="atlas-page-head__lead">Each dot represents an Atlas author with at least one work in {{name}} in the Atlas index, and each line connects two authors who co-authored such a work. The network shows relationships in the current data snapshot; it is not a geographic map or a measure of research quality.</p>
 </header>
 </div>
+<div class="rg-note-slot" data-region-note="network"></div>
 <p class="atlas-callout atlas-callout--info"><svg class="icon" viewBox="0 0 24 24" focusable="false" aria-hidden="true"><use href="#i-info"></use></svg> <span><strong>Volume note.</strong> The network shows up to 400 {{name}} authors with the most works. Counts show volume, not quality: a well-connected author is not necessarily a better researcher. Works are unscreened index hits, not yet checked for plastic relevance.</span></p>
 
 <link rel="stylesheet" href="../components/network.css">
@@ -106,6 +107,8 @@ title: {{name}} collaboration network
 ```js
 import {mountNetwork} from "../components/network.js";
 import {initTooltips} from "../components/shared/tooltip.js";
+import {mountRegionNote} from "../components/region_notes.js";
+mountRegionNote(document.querySelector('[data-region-note="network"]'));
 initTooltips(document);
 mountNetwork();
 ```

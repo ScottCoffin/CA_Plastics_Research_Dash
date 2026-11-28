@@ -1,0 +1,350 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-11-28T16:30:47Z",
+  "region": "fiji",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 14,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 14,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-d23c8e51a76c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Fiji?",
+      "evidence": {
+        "institution_id": "I134820265",
+        "institution_name": "Consejo Superior de Investigaciones Científicas",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Fiji\"",
+          "author country FJ"
+        ],
+        "affiliation_examples": [
+          "Instituto de Ciencias Marinas de Andalucía (ICMAN), Consejo Superior de Investigaciones Científicas, Campus Universitario Río San Pedro, 11510 Puerto Real, Cádi",
+          "School of Marine Studies, Faculty of Science, Technology and Environment, The University of the South Pacific, Laucala Bay Road, Suva, Fiji",
+          "School of Marine Studies, Faculty of Science, Technology and Environment, The University of the South Pacific, Laucala Bay Road, Suva, Fiji; Instituto de Cienci"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-21f95721a057",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Fiji?",
+      "evidence": {
+        "institution_id": "I135598925",
+        "institution_name": "Kyushu University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Fiji\"",
+          "author country FJ"
+        ],
+        "affiliation_examples": [
+          "Graduate School of Bioresource and Bioenvironmental Science, Kyushu University, Fukuoka, Japan",
+          "School of Agriculture, Geography, Environment, Oceans and Natural Sciences, The University of the South Pacific, Laucala Bay Road, Suva, Fiji"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-991aef4a1d34",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Fiji?",
+      "evidence": {
+        "institution_id": "I2799719156",
+        "institution_name": "BirdLife International",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Fiji\""
+        ],
+        "affiliation_examples": [
+          "BirdLife International, Fiji",
+          "BirdLife International, Pacific Secretariat 7 , Suva, Fiji",
+          "Birdlife International, Pacific Secretariat, 10 MacGregor Road, Suva, Fiji"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-47c4ae72f1b3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Fiji?",
+      "evidence": {
+        "institution_id": "I31746571",
+        "institution_name": "UNSW Sydney",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Fiji\""
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-785238b43de6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Fiji?",
+      "evidence": {
+        "institution_id": "I4210145912",
+        "institution_name": "Instituto de Ciencias Marinas de Andalucía",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Fiji\"",
+          "author country FJ"
+        ],
+        "affiliation_examples": [
+          "Instituto de Ciencias Marinas de Andalucía (ICMAN), Consejo Superior de Investigaciones Científicas, Campus Universitario Río San Pedro, 11510 Puerto Real, Cádi",
+          "School of Marine Studies, Faculty of Science, Technology and Environment, The University of the South Pacific, Laucala Bay Road, Suva, Fiji",
+          "School of Marine Studies, Faculty of Science, Technology and Environment, The University of the South Pacific, Laucala Bay Road, Suva, Fiji; Instituto de Cienci"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f4efc3db66e7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Fiji?",
+      "evidence": {
+        "institution_id": "I82951845",
+        "institution_name": "RMIT University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Fiji\""
+        ],
+        "affiliation_examples": [
+          "Canada Argentina Brazil Chile Colombia Peru Atlantic Ocean USA South Africa Japan Italy Australia Spain Portugal Croatia Slovenia",
+          "Global Artificial Mussel Pollution Watch Program, Australia",
+          "Nigeria Moorea Hawaii Rapa Nui Ecuador Galapagos Ethiopia Tanzania Tunisia Iran Antarctic Ocean France Belgium Poland Saudi Arabia Sweden Thailand Fiji Vanuatu"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ae0e6018f9d2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Fiji?",
+      "evidence": {
+        "institution_id": "I107145371",
+        "institution_name": "United Nations Development Programme",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Fiji\""
+        ],
+        "affiliation_examples": [
+          "Accelerator Lab, UNDP Pacific Office in Fiji, Suva, Fiji"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7dcff8459cfa",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Fiji?",
+      "evidence": {
+        "institution_id": "I1280640908",
+        "institution_name": "The Nature Conservancy",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Fiji\""
+        ],
+        "affiliation_examples": [
+          "IUCN Oceania Regional Office, 5 Ma'afu Street, Suva, Fiji",
+          "The Nature Conservancy, Indonesia Marine Program, Jl. Moh. Yamin V No.7, Desa Sumerta Kelod, Denpasar Timur 80235, Indonesia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-307c06161533",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Fiji?",
+      "evidence": {
+        "institution_id": "I1319399744",
+        "institution_name": "Pacific Community",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Fiji\""
+        ],
+        "affiliation_examples": [
+          "Fisheries Aquaculture and Marine Ecosystems (FAME) Division/Division Pêche, Aquaculture et Ecosystèmes Marins, Pacific Community (SPC), Communauté du Pacifique,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7869fd413ac0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Fiji?",
+      "evidence": {
+        "institution_id": "I182534213",
+        "institution_name": "Universidade do Porto",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Fiji\"",
+          "author country FJ"
+        ],
+        "affiliation_examples": [
+          "CIIMAR - Centro Interdisciplinar de Investigação Marinha e Ambiental, Universidade do Porto, Terminal de Cruzeiros do Porto de Leixões, Av. General Norton de Ma",
+          "School of Marine Studies, Faculty of Science, Technology and Environment, The University of the South Pacific, Laucala Bay Road, Suva, Fiji"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-60d2a04a6c6c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Fiji?",
+      "evidence": {
+        "institution_id": "I186771145",
+        "institution_name": "Covenant University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Fiji\"",
+          "author country FJ"
+        ],
+        "affiliation_examples": [
+          "Covenant University Department of Civil Engineering, , Ota, and Department of Civil Engineering, The University of the South Pacific, Suva, Nigeria Fiji",
+          "Department of Civil Engineering, Covenant University, Ota, Nigeria and Department of Civil Engineering, The University of the South Pacific, Suva, Fiji"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ab9954912d8b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Fiji?",
+      "evidence": {
+        "institution_id": "I307262595",
+        "institution_name": "University of Belize",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Fiji\"",
+          "author country FJ"
+        ],
+        "affiliation_examples": [
+          "ASchool of Agriculture, Geography, Environment, Oceans and Natural Sciences, The University of the South Pacific, Laucala Bay, Suva, Fiji",
+          "BScience Department, Faculty of Science & Technology, University of Belize, Central Campus, Belmopan, Belize",
+          "School of Agriculture, Geography, Environment, Oceans and Natural Sciences, The University of the South Pacific, Laucala Bay, Suva, Fiji"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d3c8959fb6e2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Fiji?",
+      "evidence": {
+        "institution_id": "I4387153601",
+        "institution_name": "Centro Interdisciplinar de Investigação Marinha e Ambiental",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Fiji\"",
+          "author country FJ"
+        ],
+        "affiliation_examples": [
+          "CIIMAR - Centro Interdisciplinar de Investigação Marinha e Ambiental, Universidade do Porto, Terminal de Cruzeiros do Porto de Leixões, Av. General Norton de Ma",
+          "School of Marine Studies, Faculty of Science, Technology and Environment, The University of the South Pacific, Laucala Bay Road, Suva, Fiji"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b796028b643c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Fiji?",
+      "evidence": {
+        "institution_id": "I2799883060",
+        "institution_name": "Leibniz Centre for Tropical Marine Research",
+        "works": 2,
+        "signals": [
+          "author country FJ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

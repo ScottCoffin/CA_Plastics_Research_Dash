@@ -51,8 +51,13 @@ placeholders `{{name}}`, `{{slug}}`, `{{name_url}}` and `{{regions_menu}}`; `rou
 To add a country:
 
 1. Add its entry to `regions/_registry.yml` (with `site_data_dir: site/data/<slug>` and a `country_codes` predicate).
-2. Build its exports (`scripts/build_region_export.py --region <slug>`, then topics, search, network and profiles).
-3. Run `py -3.14 scripts/build_region_routes.py`. It writes `framework/src/<slug>/*.md` and
+2. Build everything with one command: `py -3.14 scripts/build_region_batch.py --region <slug>` (repeat `--region`
+   for several; `--report <file>` writes sizes; `--check` validates). It runs the export, `region.json`, topics,
+   search, network and ambassador data per region, then profiles, routes and groups once. A country needs no
+   `regions/<slug>/region.yml`: without one its six local sections start empty and invite a local collaborator, and
+   a country with no works gets a zero page (GP-SCALE-2). Pages show small-number and no-works notes from
+   `components/region_notes.js`.
+3. The batch already ran `py -3.14 scripts/build_region_routes.py`. It writes `framework/src/<slug>/*.md` and
    `framework/src/components/region_registry.js` (the region list for atlas.js, the Framework config and postbuild).
    CI runs it with `--check`. Python code reads the same list through `atlas.regions.atlas.atlas_regions()`.
 

@@ -1,0 +1,228 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-11-28T16:36:14Z",
+  "region": "seychelles",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 9,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 9,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-96ab412666c3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Seychelles?",
+      "evidence": {
+        "institution_id": "I40120149",
+        "institution_name": "University of Oxford",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Seychelles\""
+        ],
+        "affiliation_examples": [
+          "Department of Plant Sciences, Oxford University, South Parks Road, Oxford, OX1 3RB, UK",
+          "Seychelles Islands Foundation, La Ciotat Building, Mont Fleuri, Victoria, Mahé, Seychelles"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-085fa98b1756",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Seychelles?",
+      "evidence": {
+        "institution_id": "I23923803",
+        "institution_name": "University of Exeter",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Seychelles\""
+        ],
+        "affiliation_examples": [
+          "Centre for Ecology and Conservation, University of Exeter, Cornwall TR10 9FE, UK; Seychelles Islands Foundation, La Ciotat Building, Mahe, Seychelles"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ebbc2d259971",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Seychelles?",
+      "evidence": {
+        "institution_id": "I86467917",
+        "institution_name": "James Cook University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Seychelles\""
+        ],
+        "affiliation_examples": [
+          "Save Our Seas Foundation D'Arros Research Centre (SOSF-DRC), Amirantes, Seychelles; Centre for Sustainable Tropical Fisheries and Aquaculture, James Cook Univer"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0e1b38f26544",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Seychelles?",
+      "evidence": {
+        "institution_id": "I203238179",
+        "institution_name": "Rhodes University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Seychelles\"",
+          "author country SC"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-798a600c36de",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Seychelles?",
+      "evidence": {
+        "institution_id": "I33213144",
+        "institution_name": "University of Florida",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Seychelles\""
+        ],
+        "affiliation_examples": [
+          "Turtle Action Group of Seychelles, Mahé, Seychelles; Department of Biology, University of Florida, Gainesville, Florida, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ccace4a9e50d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Seychelles?",
+      "evidence": {
+        "institution_id": "I4210104241",
+        "institution_name": "Save Our Seas Foundation",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Seychelles\""
+        ],
+        "affiliation_examples": [
+          "Save Our Seas Foundation D'Arros Research Centre (SOSF-DRC), Amirantes, Seychelles",
+          "Save Our Seas Foundation D'Arros Research Centre (SOSF-DRC), Amirantes, Seychelles; Centre for Sustainable Tropical Fisheries and Aquaculture, James Cook Univer"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b566497c6b43",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Seychelles?",
+      "evidence": {
+        "institution_id": "I4210142216",
+        "institution_name": "Department of Conservation",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Seychelles\"",
+          "author country SC"
+        ],
+        "affiliation_examples": [
+          "Aquatic Unit, Department of Conservation, Wellington, New Zealand",
+          "Island Conservation Society, Mahé, Seychelles"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0faecae54360",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Seychelles?",
+      "evidence": {
+        "institution_id": "I4405264447",
+        "institution_name": "Université Pierre-et-Marie-Curie",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Seychelles\"",
+          "author country SC"
+        ],
+        "affiliation_examples": [
+          "Island Biodiversity and Conservation Centre, University of Seychelles, Anse Royale, Seychelles",
+          "Island Conservation Society, Mahé, Seychelles",
+          "Université Pierre et Marie Curie, Paris, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1eb5189c59d7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Seychelles?",
+      "evidence": {
+        "institution_id": "I4405288811",
+        "institution_name": "Centre for Sustainable Tropical Fisheries and Aquaculture",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Seychelles\""
+        ],
+        "affiliation_examples": [
+          "Save Our Seas Foundation D'Arros Research Centre (SOSF-DRC), Amirantes, Seychelles; Centre for Sustainable Tropical Fisheries and Aquaculture, James Cook Univer"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

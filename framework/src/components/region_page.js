@@ -183,7 +183,9 @@ export function renderRegion(model, ambassadorsHref, knownIds = null) {
     yearRows.map((d) => [String(d.year), formatCount(d.count), d.partial ? "Partial year" : ""]));
   const topicTable = tableHtml(`Top topics, ${model.name}`, ["Topic", "Works"],
     topics.map((t) => [publicText(t.name || t.id || ""), formatCount(t.count)]));
-  const emptyNote = model.worksTotal === 0
+  // California's established empty-state output stays byte-for-byte unchanged; generated region
+  // pages get the richer fetch-backed invitation from region_notes.js.
+  const emptyNote = model.worksTotal === 0 && regionSlug() === "california"
     ? `<p class="rg-state" role="status">No works for this region in the current search yet.</p>` : "";
   const instList = (institutions.length ? `<ol class="rg-list">` + institutions.map((i) => {
     const ror = safeUrl(i.ror);

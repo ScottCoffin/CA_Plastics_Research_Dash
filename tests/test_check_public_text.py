@@ -91,3 +91,29 @@ def test_real_public_sources_pass() -> None:
         "site/data/california/linkouts.json",
     ]
     assert main(paths) == 0
+
+
+def test_default_paths_include_region_json_and_ambassador_files(
+    monkeypatch, tmp_path: Path
+) -> None:
+    from types import SimpleNamespace
+
+    monkeypatch.setattr(check_public_text, "ROOT", tmp_path)
+    monkeypatch.setattr(
+        check_public_text,
+        "atlas_regions",
+        lambda root: (SimpleNamespace(slug="sample"), SimpleNamespace(slug="california")),
+    )
+    data_dir = tmp_path / "site" / "data" / "sample"
+    data_dir.mkdir(parents=True)
+    (data_dir / "region.json").write_text("{}", encoding="utf-8")
+    (data_dir / "ambassador_cases.json").write_text("{}", encoding="utf-8")
+    california = tmp_path / "site" / "data" / "california"
+    california.mkdir(parents=True)
+    (california / "ambassador_institutions.json").write_text("{}", encoding="utf-8")
+
+    paths = set(check_public_text._default_paths())
+
+    assert data_dir / "region.json" in paths
+    assert data_dir / "ambassador_cases.json" in paths
+    assert california / "ambassador_institutions.json" in paths

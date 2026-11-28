@@ -1,0 +1,573 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "laos",
+  "name": "Laos",
+  "iso": "LA",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 19,
+    "first_year": 2009,
+    "last_complete_year": 2025,
+    "works_with_pmid": 4
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1971,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1972,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1973,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1974,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1975,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1976,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1977,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1978,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1979,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1980,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1981,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1982,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1983,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1984,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1985,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1986,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1987,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1988,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1989,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1990,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1991,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1992,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1993,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1994,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1995,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1996,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1997,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1998,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1999,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2000,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2001,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2002,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2003,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2004,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2005,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2006,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2007,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2008,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2009,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2010,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2011,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2012,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2013,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2014,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2015,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2016,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2017,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2018,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2019,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2020,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2021,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2022,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2023,
+      "count": 5,
+      "partial": false
+    },
+    {
+      "year": 2024,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2025,
+      "count": 4,
+      "partial": false
+    },
+    {
+      "year": 2026,
+      "count": 7,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 5
+    },
+    {
+      "id": "T11108",
+      "name": "Municipal Solid Waste Management",
+      "count": 4
+    },
+    {
+      "id": "T10661",
+      "name": "biodegradable polymer synthesis and properties",
+      "count": 3
+    },
+    {
+      "id": "T14179",
+      "name": "Waste Management and Recycling",
+      "count": 2
+    },
+    {
+      "id": "T10166",
+      "name": "Mosquito-borne diseases and control",
+      "count": 1
+    },
+    {
+      "id": "T10513",
+      "name": "Natural Fiber Reinforced Composites",
+      "count": 1
+    },
+    {
+      "id": "T10898",
+      "name": "Pro-Environmental Behavior and Attitudes",
+      "count": 1
+    },
+    {
+      "id": "T12165",
+      "name": "Environmental Education in Latin America",
+      "count": 1
+    },
+    {
+      "id": "T13136",
+      "name": "Community-based Tourism Development and Sustainability",
+      "count": 1
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I43895496",
+      "name": "National University of Laos",
+      "ror": "https://ror.org/031xne895",
+      "type": "education",
+      "works": 11
+    },
+    {
+      "id": "I4405277226",
+      "name": "Champasack University",
+      "ror": "https://ror.org/01xxqpk06",
+      "type": "education",
+      "works": 4
+    },
+    {
+      "id": "I4210158014",
+      "name": "Ministry of Natural Resources and Environment",
+      "ror": "https://ror.org/05jxn6e66",
+      "type": "government",
+      "works": 3
+    },
+    {
+      "id": "I4210120185",
+      "name": "National Institute of Public Health",
+      "ror": "https://ror.org/03kh2bz92",
+      "type": "facility",
+      "works": 1
+    },
+    {
+      "id": "I4405276774",
+      "name": "Lao Academy of Social and Economic Sciences",
+      "ror": "https://ror.org/008tvq693",
+      "type": "government",
+      "works": 1
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5006579001",
+      "name": "Vannasinh Souvannasouk",
+      "works": 2
+    },
+    {
+      "id": "A5092668600",
+      "name": "Chansomphou Vathanamixay",
+      "works": 2
+    },
+    {
+      "id": "A5012895425",
+      "name": "Ming-Yan Shen",
+      "works": 1
+    },
+    {
+      "id": "A5013725983",
+      "name": "Kongsap Akkhavong",
+      "works": 1
+    },
+    {
+      "id": "A5018380439",
+      "name": "Vũ Đình Hiếu",
+      "works": 1
+    },
+    {
+      "id": "A5021110900",
+      "name": "Vongdala Noudeng",
+      "works": 1
+    },
+    {
+      "id": "A5034924204",
+      "name": "Caleb Kruse",
+      "works": 1
+    },
+    {
+      "id": "A5038312365",
+      "name": "Phạm Văn Hiếu",
+      "works": 1
+    },
+    {
+      "id": "A5044269266",
+      "name": "Keophousone Phonhalath",
+      "works": 1
+    },
+    {
+      "id": "A5071902848",
+      "name": "Phetphoumin Paphaphanh",
+      "works": 1
+    },
+    {
+      "id": "A5092884091",
+      "name": "Phetdalaphone Bouttavong",
+      "works": 1
+    },
+    {
+      "id": "A5096671721",
+      "name": "Saenthavisouk Vanhnasack",
+      "works": 1
+    },
+    {
+      "id": "A5099176957",
+      "name": "Vilay Vannaladsaysy",
+      "works": 1
+    },
+    {
+      "id": "A5104332359",
+      "name": "Nguyễn Thị Diệu Thúy",
+      "works": 1
+    },
+    {
+      "id": "A5116311157",
+      "name": "Orlavanh Xayyavong",
+      "works": 1
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "TH",
+      "name": "Thailand",
+      "works": 8
+    },
+    {
+      "iso": "US",
+      "name": "United States",
+      "works": 7
+    },
+    {
+      "iso": "VN",
+      "name": "Vietnam",
+      "works": 7
+    },
+    {
+      "iso": "GB",
+      "name": "United Kingdom",
+      "works": 4
+    },
+    {
+      "iso": "IN",
+      "name": "India",
+      "works": 4
+    },
+    {
+      "iso": "KE",
+      "name": "Kenya",
+      "works": 4
+    },
+    {
+      "iso": "MY",
+      "name": "Malaysia",
+      "works": 4
+    },
+    {
+      "iso": "AU",
+      "name": "Australia",
+      "works": 3
+    },
+    {
+      "iso": "BJ",
+      "name": "Benin",
+      "works": 3
+    },
+    {
+      "iso": "BW",
+      "name": "Botswana",
+      "works": 3
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in Laos.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Laos can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in Laos.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Laos can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in Laos.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Laos can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in Laos.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Laos can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from Laos beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Laos can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in Laos.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Laos can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}

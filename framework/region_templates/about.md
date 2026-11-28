@@ -7,6 +7,7 @@ title: About
 <h1>About the {{name}} atlas</h1>
 <p class="atlas-page-head__lead">What the {{name}} atlas shows, where its works come from, what is not shown yet, and how to cite, reuse or correct it.</p>
 </header>
+<div class="rg-note-slot" data-region-note="index"></div>
 
 <link rel="stylesheet" href="../components/about.css">
 
@@ -69,3 +70,8 @@ title: About
 </section>
 
 [Authors](./authors) · [Institutions](./institutions) · [Topics](./topics) · [Evidence](./evidence) · [Glossary](./glossary)
+
+```js
+import {mountRegionNote} from "../components/region_notes.js";
+mountRegionNote(document.querySelector('[data-region-note="index"]'));
+```

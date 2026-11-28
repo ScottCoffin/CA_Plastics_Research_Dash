@@ -1,0 +1,570 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-11-28T16:28:58Z",
+  "region": "iceland",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 23,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 23,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-fe139fb10ae4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iceland?",
+      "evidence": {
+        "institution_id": "I204337017",
+        "institution_name": "Aarhus University",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Iceland\"",
+          "author country IS"
+        ],
+        "affiliation_examples": [
+          "Aarhus University",
+          "Matis, Iceland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-89cc371418f1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iceland?",
+      "evidence": {
+        "institution_id": "I155660961",
+        "institution_name": "University of Turku",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Iceland\"",
+          "author country IS"
+        ],
+        "affiliation_examples": [
+          "Department of Geography and Geology, University of Turku, 20014, Turku, Finland",
+          "Department of Geography and Geology, University of Turku, 20014, Turku, Finland; Nordic Volcanological Center, Institute of Earth Sciences, University of Icelan",
+          "Department of Geography and Geology, University of Turku, Turku, Finland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8d67f666b198",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iceland?",
+      "evidence": {
+        "institution_id": "I2802939387",
+        "institution_name": "Norwegian Institute for Water Research",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Iceland\"",
+          "author country IS"
+        ],
+        "affiliation_examples": [
+          "Norwegian Institute for Water Research (NIVA), Fram Centre, Hjalmar Johansens gate 14, 9007 Tromsø, Norway",
+          "Norwegian Institute for Water Research (NIVA), Framsenteret, Hjalmar Johansens gate 14, 9007 Tromsø, Norway",
+          "Norwegian Institute for Water Research (NIVA), Framsenteret, Hjalmar Johansens gate 14, 9007 Tromsø, Norway; University Centre of the Westfjords, Suðurgata 12,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-296dda314861",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iceland?",
+      "evidence": {
+        "institution_id": "I1320745970",
+        "institution_name": "Food and Agriculture Organization of the United Nations",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Iceland\"",
+          "author country IS"
+        ],
+        "affiliation_examples": [
+          "Fisheries Operations and Compliance Team Food and Agriculture Organization of the United Nations (FAO) Rome Italy",
+          "Fisheries Operations and Compliance Team, Fisheries and Aquaculture Division Food and Agriculture Organization of the United Nations (FAO) Rome Italy",
+          "Fishing Technology and Operations Team (NFIFO), Fisheries Division (NFI), Food and Agriculture Organization of the United Nations (FAO), Viale delle Terme di Ca"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2f15fb3aba05",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iceland?",
+      "evidence": {
+        "institution_id": "I95220073",
+        "institution_name": "University of Lapland",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Iceland\"",
+          "author country IS"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-202d652da62b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iceland?",
+      "evidence": {
+        "institution_id": "I4210163231",
+        "institution_name": "The FRAM Centre",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Iceland\"",
+          "author country IS"
+        ],
+        "affiliation_examples": [
+          "Norwegian Institute for Water Research (NIVA), Fram Centre, Hjalmar Johansens gate 14, 9007 Tromsø, Norway",
+          "Norwegian Institute for Water Research (NIVA), Framsenteret, Hjalmar Johansens gate 14, 9007 Tromsø, Norway",
+          "Norwegian Institute for Water Research (NIVA), Framsenteret, Hjalmar Johansens gate 14, 9007 Tromsø, Norway; University Centre of the Westfjords, Suðurgata 12,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d36f87f2b97d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iceland?",
+      "evidence": {
+        "institution_id": "I121883995",
+        "institution_name": "Johannes Kepler University of Linz",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Iceland\"",
+          "author country IS"
+        ],
+        "affiliation_examples": [
+          "Department of Energy Technology, Energieinstitut an der Johannes Kepler Universität Linz, Linz, Austria",
+          "Department of Engineering, School of Technology, Reykjavik University, Reykjavik, Iceland",
+          "Energy Institute at Johannes Kepler University Linz, Altenberger Straße 69, 4040 Linz, Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e32ab1b3b321",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iceland?",
+      "evidence": {
+        "institution_id": "I134820265",
+        "institution_name": "Consejo Superior de Investigaciones Científicas",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Iceland\"",
+          "author country IS"
+        ],
+        "affiliation_examples": [
+          "Current address: Instituto de Investigaciones Marinas, Centro Superior de Investigaciones Científicas (IIM‐CSIC), Vigo Spain",
+          "The University of Iceland's Research Center in Húsavík Húsavík Iceland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b46b14045798",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iceland?",
+      "evidence": {
+        "institution_id": "I205984670",
+        "institution_name": "Czech University of Life Sciences Prague",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Iceland\"",
+          "author country IS"
+        ],
+        "affiliation_examples": [
+          "Agricultural University of Iceland, Hvanneyri, Iceland",
+          "Czech University of Life Sciences, Prague, Czech Republic",
+          "Faculty of Environmental Sciences, Czech University of Life Sciences, Prague, Czech Republic"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-74eac02a5854",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iceland?",
+      "evidence": {
+        "institution_id": "I4399657969",
+        "institution_name": "Energieinstitut an der Johannes Kepler Universität Linz",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Iceland\"",
+          "author country IS"
+        ],
+        "affiliation_examples": [
+          "Department of Energy Technology, Energieinstitut an der Johannes Kepler Universität Linz, Linz, Austria",
+          "Department of Engineering, School of Technology, Reykjavik University, Reykjavik, Iceland",
+          "Energy Institute at Johannes Kepler University Linz, Altenberger Straße 69, 4040 Linz, Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-81474ab72faf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iceland?",
+      "evidence": {
+        "institution_id": "I63966007",
+        "institution_name": "Massachusetts Institute of Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Iceland\"",
+          "author country IS"
+        ],
+        "affiliation_examples": [
+          "Department of Engineering, Reykjavík University, Menntavegur 1, Reykjavík, 102, Iceland",
+          "Department of Mechanical Engineering, Massachusetts Institute of Technology, 77 Massachusetts Avenue, Cambridge, MA, 02139, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3d3be3c2fe6b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iceland?",
+      "evidence": {
+        "institution_id": "I98677209",
+        "institution_name": "University of Edinburgh",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Iceland\"",
+          "author country IS"
+        ],
+        "affiliation_examples": [
+          "School of GeoSciences, University of Edinburgh, Edinburgh, United Kingdom",
+          "The University of Iceland's Research Center in Húsavík Húsavík Iceland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a3e0897d5564",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iceland?",
+      "evidence": {
+        "institution_id": "I161929037",
+        "institution_name": "Université de Bretagne Occidentale",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Iceland\"",
+          "author country IS"
+        ],
+        "affiliation_examples": [
+          "Institut Universitaire Européen de la Mer Université de Bretagne Occidentale Brest France",
+          "The University of Iceland's Research Center in Húsavík Húsavík Iceland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-55ae39dbefac",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iceland?",
+      "evidence": {
+        "institution_id": "I4210101760",
+        "institution_name": "Instituto de Investigacións Mariñas",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Iceland\"",
+          "author country IS"
+        ],
+        "affiliation_examples": [
+          "Current address: Instituto de Investigaciones Marinas, Centro Superior de Investigaciones Científicas (IIM‐CSIC), Vigo Spain",
+          "The University of Iceland's Research Center in Húsavík Húsavík Iceland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3410f56c9c23",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iceland?",
+      "evidence": {
+        "institution_id": "I4210129022",
+        "institution_name": "Centro de Astrobiología",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Iceland\"",
+          "author country IS"
+        ],
+        "affiliation_examples": [
+          "Centro de Astrobiología (CAB), CSIC-INTA, Madrid, Spain",
+          "Faculty of Natural Resource Sciences, School of Business and Science, University of Akureyri, Akureyri, Iceland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f3b9dc83d631",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iceland?",
+      "evidence": {
+        "institution_id": "I4210157108",
+        "institution_name": "Institut Universitaire Européen de la Mer",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Iceland\"",
+          "author country IS"
+        ],
+        "affiliation_examples": [
+          "Institut Universitaire Européen de la Mer Université de Bretagne Occidentale Brest France",
+          "The University of Iceland's Research Center in Húsavík Húsavík Iceland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c5c657e8dcab",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iceland?",
+      "evidence": {
+        "institution_id": "I4210161337",
+        "institution_name": "Swedish National Road and Transport Research Institute",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Iceland\"",
+          "author country IS"
+        ],
+        "affiliation_examples": [
+          "Department of Building Materials KTH Royal Institute of Technology SE-10044, Stockholm Sweden",
+          "Faculty of Civil and Environmental Engineering University of Iceland IS-107, Reykjavik Iceland",
+          "Swedish National Road and Transport Research Institute (VTI) Olaus Magnus vaeg, 35 Linkoeping, SE-58195"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-07ba75254ec2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iceland?",
+      "evidence": {
+        "institution_id": "I4405255258",
+        "institution_name": "The Sasakawa Peace Foundation",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Iceland\""
+        ],
+        "affiliation_examples": [
+          "Ocean Policy Research Institute, Sasakawa Peace Foundation",
+          "Ocean Policy Research Institute, Sasakawa Peace Foundation (1 -15 -16 Toranomon, Minato-ku, Tokyo 105 -8524 Japan",
+          "Westfjords, Iceland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9650628b5349",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iceland?",
+      "evidence": {
+        "institution_id": "I4405260085",
+        "institution_name": "Université de Bretagne Occidentale",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Iceland\"",
+          "author country IS"
+        ],
+        "affiliation_examples": [
+          "Institut Universitaire Européen de la Mer Université de Bretagne Occidentale Brest France",
+          "The University of Iceland's Research Center in Húsavík Húsavík Iceland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-558afc95ffa8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iceland?",
+      "evidence": {
+        "institution_id": "I86987016",
+        "institution_name": "KTH Royal Institute of Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Iceland\"",
+          "author country IS"
+        ],
+        "affiliation_examples": [
+          "Department of Building Materials KTH Royal Institute of Technology SE-10044, Stockholm Sweden",
+          "Faculty of Civil and Environmental Engineering University of Iceland IS-107, Reykjavik Iceland",
+          "Swedish National Road and Transport Research Institute (VTI) Olaus Magnus vaeg, 35 Linkoeping, SE-58195"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5127f50e14a5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iceland?",
+      "evidence": {
+        "institution_id": "I184903800",
+        "institution_name": "Environment Agency",
+        "works": 1,
+        "signals": [
+          "author country IS"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6547d89927e5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iceland?",
+      "evidence": {
+        "institution_id": "I2800020546",
+        "institution_name": "Norwegian Environment Agency",
+        "works": 1,
+        "signals": [
+          "author country IS"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8fae3a82cf9e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iceland?",
+      "evidence": {
+        "institution_id": "I2800646544",
+        "institution_name": "Danish Maritime Authority",
+        "works": 1,
+        "signals": [
+          "author country IS"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

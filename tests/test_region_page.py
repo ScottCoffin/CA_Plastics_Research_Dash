@@ -186,7 +186,11 @@ def test_region_folders_and_pages_are_registered_for_check_at5() -> None:
     assert spec.loader is not None
     spec.loader.exec_module(module)
     assert {"california", "norway", "belgium"} <= set(module.REGIONS)
-    assert set(module.REGION_PAGES) == {"norway/index", "belgium/index"}
+    from atlas.regions.atlas import templated_slugs
+
+    # Every templated registry region (GP-SCALE-2) gets its index page registered.
+    assert {"norway/index", "belgium/index"} <= set(module.REGION_PAGES)
+    assert set(module.REGION_PAGES) == {f"{slug}/index" for slug in templated_slugs()}
     assert "explore.md" in module.GLOBAL_PAGES  # the explore page keeps its global registration
 
 

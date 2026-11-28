@@ -1,0 +1,648 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "kenya",
+  "name": "Kenya",
+  "iso": "KE",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 266,
+    "first_year": 1990,
+    "last_complete_year": 2025,
+    "works_with_pmid": 71
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1971,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1972,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1973,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1974,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1975,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1976,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1977,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1978,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1979,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1980,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1981,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1982,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1983,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1984,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1985,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1986,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1987,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1988,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1989,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1990,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1991,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1992,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1993,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1994,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1995,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1996,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1997,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1998,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1999,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2000,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2001,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2002,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2003,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2004,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2005,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2006,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2007,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2008,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2009,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2010,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2011,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2012,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2013,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2014,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2015,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2016,
+      "count": 5,
+      "partial": false
+    },
+    {
+      "year": 2017,
+      "count": 8,
+      "partial": false
+    },
+    {
+      "year": 2018,
+      "count": 6,
+      "partial": false
+    },
+    {
+      "year": 2019,
+      "count": 8,
+      "partial": false
+    },
+    {
+      "year": 2020,
+      "count": 16,
+      "partial": false
+    },
+    {
+      "year": 2021,
+      "count": 32,
+      "partial": false
+    },
+    {
+      "year": 2022,
+      "count": 19,
+      "partial": false
+    },
+    {
+      "year": 2023,
+      "count": 34,
+      "partial": false
+    },
+    {
+      "year": 2024,
+      "count": 42,
+      "partial": false
+    },
+    {
+      "year": 2025,
+      "count": 46,
+      "partial": false
+    },
+    {
+      "year": 2026,
+      "count": 46,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 153
+    },
+    {
+      "id": "T14179",
+      "name": "Waste Management and Recycling",
+      "count": 13
+    },
+    {
+      "id": "T11108",
+      "name": "Municipal Solid Waste Management",
+      "count": 10
+    },
+    {
+      "id": "T10419",
+      "name": "Pharmaceutical and Antibiotic Environmental Impacts",
+      "count": 6
+    },
+    {
+      "id": "T10661",
+      "name": "biodegradable polymer synthesis and properties",
+      "count": 6
+    },
+    {
+      "id": "T10610",
+      "name": "Advanced Cellulose Research Studies",
+      "count": 5
+    },
+    {
+      "id": "T10016",
+      "name": "Adsorption and biosorption for pollutant removal",
+      "count": 4
+    },
+    {
+      "id": "T11847",
+      "name": "Recycled Aggregate Concrete Performance",
+      "count": 4
+    },
+    {
+      "id": "T12414",
+      "name": "Coastal and Marine Management",
+      "count": 4
+    },
+    {
+      "id": "T10513",
+      "name": "Natural Fiber Reinforced Composites",
+      "count": 3
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I202262619",
+      "name": "United Nations Environment Programme",
+      "ror": "https://ror.org/015z29x25",
+      "type": "other",
+      "works": 55
+    },
+    {
+      "id": "I12859529",
+      "name": "University of Nairobi",
+      "ror": "https://ror.org/02y9nww90",
+      "type": "education",
+      "works": 30
+    },
+    {
+      "id": "I26805570",
+      "name": "Jomo Kenyatta University of Agriculture and Technology",
+      "ror": "https://ror.org/015h5sy57",
+      "type": "education",
+      "works": 27
+    },
+    {
+      "id": "I4210165525",
+      "name": "Kenya Marine and Fisheries Research Institute",
+      "ror": "https://ror.org/05t3vnt47",
+      "type": "facility",
+      "works": 26
+    },
+    {
+      "id": "I4387155549",
+      "name": "Sino-Africa Joint Research Center",
+      "ror": "https://ror.org/02t7c3b83",
+      "type": "facility",
+      "works": 17
+    },
+    {
+      "id": "I279922783",
+      "name": "Pwani University",
+      "ror": "https://ror.org/02952pd71",
+      "type": "education",
+      "works": 14
+    },
+    {
+      "id": "I294845491",
+      "name": "Technical University of Mombasa",
+      "ror": "https://ror.org/01grm2d66",
+      "type": "education",
+      "works": 12
+    },
+    {
+      "id": "I195931504",
+      "name": "Egerton University",
+      "ror": "https://ror.org/01jk2zc89",
+      "type": "education",
+      "works": 11
+    },
+    {
+      "id": "I161372803",
+      "name": "Strathmore University",
+      "ror": "https://ror.org/047dnqw48",
+      "type": "education",
+      "works": 9
+    },
+    {
+      "id": "I22607950",
+      "name": "University of Eldoret",
+      "ror": "https://ror.org/010crp378",
+      "type": "education",
+      "works": 9
+    },
+    {
+      "id": "I315205436",
+      "name": "Jaramogi Oginga Odinga University of Science and Technology",
+      "ror": "https://ror.org/03ffvb852",
+      "type": "education",
+      "works": 9
+    },
+    {
+      "id": "I55021457",
+      "name": "World Agroforestry Centre",
+      "ror": "https://ror.org/01kmz4383",
+      "type": "nonprofit",
+      "works": 9
+    },
+    {
+      "id": "I2799719156",
+      "name": "BirdLife International",
+      "ror": "https://ror.org/025ejqq45",
+      "type": "nonprofit",
+      "works": 8
+    },
+    {
+      "id": "I153975220",
+      "name": "Kenyatta University",
+      "ror": "https://ror.org/05p2z3x69",
+      "type": "education",
+      "works": 7
+    },
+    {
+      "id": "I4387152863",
+      "name": "Pan African University Institute for Basic Sciences, Technology and Innovation",
+      "ror": "https://ror.org/042tph174",
+      "type": "education",
+      "works": 7
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5100369613",
+      "name": "Jun Wang",
+      "works": 10
+    },
+    {
+      "id": "A5053247473",
+      "name": "Gilbert Omondi Owato",
+      "works": 9
+    },
+    {
+      "id": "A5075986005",
+      "name": "Eric Ochieng Okuku",
+      "works": 9
+    },
+    {
+      "id": "A5077282484",
+      "name": "Mary Mbuche",
+      "works": 9
+    },
+    {
+      "id": "A5001146374",
+      "name": "Catherine Mwalugha",
+      "works": 8
+    },
+    {
+      "id": "A5045819234",
+      "name": "Kenneth Otieno",
+      "works": 8
+    },
+    {
+      "id": "A5046394502",
+      "name": "Purity Chepkemboi",
+      "works": 8
+    },
+    {
+      "id": "A5062033268",
+      "name": "Linet Imbayi Kiteresi",
+      "works": 8
+    },
+    {
+      "id": "A5065590694",
+      "name": "Christos Ioakeimidis",
+      "works": 7
+    },
+    {
+      "id": "A5007776503",
+      "name": "Annette Nelson",
+      "works": 6
+    },
+    {
+      "id": "A5038570908",
+      "name": "Brenda Gwada",
+      "works": 6
+    },
+    {
+      "id": "A5065965680",
+      "name": "Veronica Wanjeri",
+      "works": 6
+    },
+    {
+      "id": "A5100698173",
+      "name": "Jianchu Xu",
+      "works": 6
+    },
+    {
+      "id": "A5000359546",
+      "name": "Agnes W. N. Muthumbi",
+      "works": 5
+    },
+    {
+      "id": "A5011905343",
+      "name": "Stephanie B. Borrelle",
+      "works": 5
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "CN",
+      "name": "China",
+      "works": 38
+    },
+    {
+      "iso": "US",
+      "name": "United States",
+      "works": 34
+    },
+    {
+      "iso": "GB",
+      "name": "United Kingdom",
+      "works": 28
+    },
+    {
+      "iso": "ZA",
+      "name": "South Africa",
+      "works": 25
+    },
+    {
+      "iso": "AU",
+      "name": "Australia",
+      "works": 16
+    },
+    {
+      "iso": "DE",
+      "name": "Germany",
+      "works": 15
+    },
+    {
+      "iso": "NG",
+      "name": "Nigeria",
+      "works": 11
+    },
+    {
+      "iso": "NL",
+      "name": "Netherlands",
+      "works": 11
+    },
+    {
+      "iso": "PK",
+      "name": "Pakistan",
+      "works": 11
+    },
+    {
+      "iso": "FR",
+      "name": "France",
+      "works": 10
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in Kenya.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Kenya can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in Kenya.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Kenya can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in Kenya.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Kenya can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in Kenya.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Kenya can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from Kenya beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Kenya can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in Kenya.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Kenya can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}

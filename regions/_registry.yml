@@ -93,3 +93,96 @@ regions:
     site_data_dir: site/data/belgium
     predicate:
       country_codes: ["BE"]
+
+  # GP-SCALE-2 slice 1 (2026-11-28): measured pilot countries; tier B = 50 or more works, else C
+  # (countries.json tier_rule). Generic local sections until a local collaborator adds region.yml.
+
+  - slug: thailand
+    name: Thailand
+    tier: B
+    parent: null
+    status: planned
+    site_data_dir: site/data/thailand
+    predicate:
+      country_codes: ["TH"]
+
+  - slug: kenya
+    name: Kenya
+    tier: B
+    parent: null
+    status: planned
+    site_data_dir: site/data/kenya
+    predicate:
+      country_codes: ["KE"]
+
+  - slug: iceland
+    name: Iceland
+    tier: B
+    parent: null
+    status: planned
+    site_data_dir: site/data/iceland
+    predicate:
+      country_codes: ["IS"]
+
+  - slug: fiji
+    name: Fiji
+    tier: C
+    parent: null
+    status: planned
+    site_data_dir: site/data/fiji
+    predicate:
+      country_codes: ["FJ"]
+
+  - slug: laos
+    name: Laos
+    tier: C
+    parent: null
+    status: planned
+    site_data_dir: site/data/laos
+    predicate:
+      country_codes: ["LA"]
+
+  - slug: bhutan
+    name: Bhutan
+    tier: C
+    parent: null
+    status: planned
+    site_data_dir: site/data/bhutan
+    predicate:
+      country_codes: ["BT"]
+
+  - slug: seychelles
+    name: Seychelles
+    tier: C
+    parent: null
+    status: planned
+    site_data_dir: site/data/seychelles
+    predicate:
+      country_codes: ["SC"]
+
+  - slug: barbados
+    name: Barbados
+    tier: C
+    parent: null
+    status: planned
+    site_data_dir: site/data/barbados
+    predicate:
+      country_codes: ["BB"]
+
+  - slug: palau
+    name: Palau
+    tier: C
+    parent: null
+    status: planned
+    site_data_dir: site/data/palau
+    predicate:
+      country_codes: ["PW"]
+
+  - slug: south-sudan
+    name: South Sudan
+    tier: C
+    parent: null
+    status: planned
+    site_data_dir: site/data/south-sudan
+    predicate:
+      country_codes: ["SS"]

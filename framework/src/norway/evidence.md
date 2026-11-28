@@ -13,6 +13,7 @@ title: Evidence map
   <h1 id="evidence-map">Evidence map</h1>
   <p class="atlas-page-head__lead">Explore Norway-linked works with filters and a heatmap. Selections show matching publications below. Works found by the Atlas search; not yet reviewed for relevance.</p>
 </header>
+<div class="rg-note-slot" data-region-note="evidence"></div>
 
 <details class="atlas-disclosure ev-how-to">
   <summary>How to use this page</summary>
@@ -57,6 +58,8 @@ title: Evidence map
 import {mountEvidence} from "../components/evidence.js";
 import {injectIconSprite} from "../components/shared/icons.js";
 import {initTooltips} from "../components/shared/tooltip.js";
+import {mountRegionNote} from "../components/region_notes.js";
+mountRegionNote(document.querySelector('[data-region-note="evidence"]'));
 injectIconSprite();
 initTooltips(document);
 requestAnimationFrame(() => {

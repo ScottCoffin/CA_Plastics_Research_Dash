@@ -175,3 +175,25 @@ def test_signed_in_mode_switch_hides_the_recruiting_sections() -> None:
     assert "export function pageMode(me)" in signup
     assert "pageMode(me)" in signup and "setPageMode(mode)" in signup
     assert "only-checking" in page and "ws-skel" in page
+
+
+def test_region_index_lists_only_regions_the_worker_accepts(tmp_path: Path) -> None:
+    import importlib.util
+
+    spec = importlib.util.spec_from_file_location("build_ambassador_regions", BUILD)
+    module = importlib.util.module_from_spec(spec)
+    assert spec.loader is not None
+    spec.loader.exec_module(module)
+    assert module.worker_regions() >= {"california", "norway", "belgium"}
+    fake = tmp_path / "eligibility.ts"
+    fake.write_text('export const REGIONS = ["norway"] as const;\n', encoding="utf-8")
+    assert module.worker_regions(fake) == frozenset({"norway"})
+    registry = {
+        "regions": [
+            {"slug": "norway", "name": "Norway", "tier": "A", "status": "planned"},
+            {"slug": "bhutan", "name": "Bhutan", "tier": "C", "status": "planned"},
+        ]
+    }
+    # Bhutan has a generated page but no Worker support yet (GP-SCALE-2), so it is not listed.
+    slugs = [r["slug"] for r in module.build(registry, frozenset({"norway"}))["regions"]]
+    assert slugs == ["norway"]

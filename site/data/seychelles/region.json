@@ -1,0 +1,518 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "seychelles",
+  "name": "Seychelles",
+  "iso": "SC",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 6,
+    "first_year": 2015,
+    "last_complete_year": 2025,
+    "works_with_pmid": 4
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1971,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1972,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1973,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1974,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1975,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1976,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1977,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1978,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1979,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1980,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1981,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1982,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1983,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1984,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1985,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1986,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1987,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1988,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1989,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1990,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1991,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1992,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1993,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1994,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1995,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1996,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1997,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1998,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1999,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2000,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2001,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2002,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2003,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2004,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2005,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2006,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2007,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2008,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2009,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2010,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2011,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2012,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2013,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2014,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2015,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2016,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2017,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2018,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2019,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2020,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2021,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2022,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2023,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2024,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2025,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2026,
+      "count": 1,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 5
+    },
+    {
+      "id": "T10435",
+      "name": "Environmental Impact and Sustainability",
+      "count": 1
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I4210157386",
+      "name": "University of Seychelles",
+      "ror": "https://ror.org/0461r7q95",
+      "type": "education",
+      "works": 3
+    },
+    {
+      "id": "I73261627",
+      "name": "Island Conservation Society",
+      "ror": "https://ror.org/028xvc953",
+      "type": "nonprofit",
+      "works": 3
+    },
+    {
+      "id": "I4210145900",
+      "name": "Seychelles Fishing Authority",
+      "ror": "https://ror.org/04p9htb70",
+      "type": "government",
+      "works": 1
+    },
+    {
+      "id": "I4405261447",
+      "name": "Indian Ocean Tuna Commission",
+      "ror": "https://ror.org/05akb0e23",
+      "type": "other",
+      "works": 1
+    },
+    {
+      "id": "I4405270290",
+      "name": "Seychelles Government",
+      "ror": "https://ror.org/00e03p740",
+      "type": "government",
+      "works": 1
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5005639881",
+      "name": "Murray I. Duncan",
+      "works": 1
+    },
+    {
+      "id": "A5009050785",
+      "name": "Johannes H. Fischer",
+      "works": 1
+    },
+    {
+      "id": "A5032301424",
+      "name": "Licia Calabrese",
+      "works": 1
+    },
+    {
+      "id": "A5039627803",
+      "name": "Josep Nogués Vera",
+      "works": 1
+    },
+    {
+      "id": "A5059162657",
+      "name": "Aurélie Duhec",
+      "works": 1
+    },
+    {
+      "id": "A5059729126",
+      "name": "Richard F. Jeanne",
+      "works": 1
+    },
+    {
+      "id": "A5060555629",
+      "name": "Emmanuel Chassot",
+      "works": 1
+    },
+    {
+      "id": "A5091401922",
+      "name": "Sharif Antoine",
+      "works": 1
+    },
+    {
+      "id": "A5092439720",
+      "name": "Fatime Kante",
+      "works": 1
+    },
+    {
+      "id": "A5134579124",
+      "name": "Nuette Gordon",
+      "works": 1
+    },
+    {
+      "id": "A5134602641",
+      "name": "Monik T. Choppy",
+      "works": 1
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "US",
+      "name": "United States",
+      "works": 4
+    },
+    {
+      "iso": "AU",
+      "name": "Australia",
+      "works": 3
+    },
+    {
+      "iso": "FR",
+      "name": "France",
+      "works": 3
+    },
+    {
+      "iso": "GB",
+      "name": "United Kingdom",
+      "works": 3
+    },
+    {
+      "iso": "ZA",
+      "name": "South Africa",
+      "works": 3
+    },
+    {
+      "iso": "ES",
+      "name": "Spain",
+      "works": 2
+    },
+    {
+      "iso": "IT",
+      "name": "Italy",
+      "works": 2
+    },
+    {
+      "iso": "MX",
+      "name": "Mexico",
+      "works": 2
+    },
+    {
+      "iso": "NO",
+      "name": "Norway",
+      "works": 2
+    },
+    {
+      "iso": "PT",
+      "name": "Portugal",
+      "works": 2
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in Seychelles.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Seychelles can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in Seychelles.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Seychelles can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in Seychelles.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Seychelles can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in Seychelles.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Seychelles can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from Seychelles beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Seychelles can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in Seychelles.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Seychelles can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}

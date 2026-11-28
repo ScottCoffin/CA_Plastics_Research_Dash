@@ -36,7 +36,7 @@ head: |
     <a class="rg-btn" href="#rg-updates">Get updates</a>
   </nav>
 </header>
-<main id="rg-main" class="rg-main"><div class="rg-root" id="rg-root"></div></main>
+<main id="rg-main" class="rg-main"><div class="rg-note-slot" data-region-note="index"></div><div class="rg-root" id="rg-root"></div></main>
 <footer class="rg-foot" id="rg-updates">
   <div><b>Get updates</b><br>Weekly email, <a href="../feed.xml">RSS feed</a>, <a href="https://ntfy.sh/plastiverse-california" rel="noreferrer">ntfy alerts</a>.</div>
   <div><b>Plastiverse Live</b><br>Created by <a href="https://scottcoff.in" rel="noreferrer">Scott Coffin</a>. Not a State product.</div>
@@ -46,5 +46,7 @@ head: |
 
 ```js
 import {mountRegion} from "../components/region_page.js";
+import {mountRegionNote} from "../components/region_notes.js";
+mountRegionNote(document.querySelector('[data-region-note="index"]'));
 mountRegion(document.querySelector("#rg-root"), "{{slug}}").catch((error) => console.error("region:", error));
 ```

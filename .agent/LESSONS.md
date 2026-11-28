@@ -1,5 +1,9 @@
 # Lessons (newest first; append-only)
 
+## 2026-11-28 -- Codex workers on this Windows machine
+- `codex exec --sandbox workspace-write` (gpt-6-luna) edits files fine but cannot launch `py.exe` ("file cannot be accessed by the system"), so a worker's "tests not run" is expected: the lead runs every Python check. A sandboxed pytest run left `.pytest-tmp-*` folders that even takeown/icacls cannot delete; they are excluded in `.git/info/exclude`. Brief workers to skip pytest and report, not to retry.
+- One long single-word name (Thai institution "Mahachulalongkornrajavidyalaya University") overflowed a 390 px card; every new country brings such names, so region smoke tests must cover phone width for the largest country.
+
 ## 2026-11-26 — Windows test and browser gates
 - If the WindowsApps `py` launcher is inaccessible on this checkout, call `C:/Users/scoff/AppData/Local/Python/pythoncore-3.14-64/python.exe` directly. Use an explicit pytest `--basetemp` outside the worktree.
 - Axe and overflow checks passed while the phone checkbox labels wrapped a letter at a time. Check the active form screenshot and label layout as well as the empty and submitted states.

@@ -1,0 +1,648 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "thailand",
+  "name": "Thailand",
+  "iso": "TH",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 1556,
+    "first_year": 1991,
+    "last_complete_year": 2025,
+    "works_with_pmid": 418
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1971,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1972,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1973,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1974,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1975,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1976,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1977,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1978,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1979,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1980,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1981,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1982,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1983,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1984,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1985,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1986,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1987,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1988,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1989,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1990,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1991,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1992,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1993,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1994,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1995,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1996,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 1997,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1998,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1999,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2000,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2001,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2002,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2003,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2004,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2005,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2006,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2007,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2008,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2009,
+      "count": 4,
+      "partial": false
+    },
+    {
+      "year": 2010,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2011,
+      "count": 9,
+      "partial": false
+    },
+    {
+      "year": 2012,
+      "count": 10,
+      "partial": false
+    },
+    {
+      "year": 2013,
+      "count": 11,
+      "partial": false
+    },
+    {
+      "year": 2014,
+      "count": 25,
+      "partial": false
+    },
+    {
+      "year": 2015,
+      "count": 10,
+      "partial": false
+    },
+    {
+      "year": 2016,
+      "count": 18,
+      "partial": false
+    },
+    {
+      "year": 2017,
+      "count": 25,
+      "partial": false
+    },
+    {
+      "year": 2018,
+      "count": 32,
+      "partial": false
+    },
+    {
+      "year": 2019,
+      "count": 40,
+      "partial": false
+    },
+    {
+      "year": 2020,
+      "count": 63,
+      "partial": false
+    },
+    {
+      "year": 2021,
+      "count": 109,
+      "partial": false
+    },
+    {
+      "year": 2022,
+      "count": 160,
+      "partial": false
+    },
+    {
+      "year": 2023,
+      "count": 196,
+      "partial": false
+    },
+    {
+      "year": 2024,
+      "count": 234,
+      "partial": false
+    },
+    {
+      "year": 2025,
+      "count": 280,
+      "partial": false
+    },
+    {
+      "year": 2026,
+      "count": 320,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 588
+    },
+    {
+      "id": "T10661",
+      "name": "biodegradable polymer synthesis and properties",
+      "count": 202
+    },
+    {
+      "id": "T10488",
+      "name": "Nanocomposite Films for Food Packaging",
+      "count": 77
+    },
+    {
+      "id": "T10513",
+      "name": "Natural Fiber Reinforced Composites",
+      "count": 56
+    },
+    {
+      "id": "T14179",
+      "name": "Waste Management and Recycling",
+      "count": 52
+    },
+    {
+      "id": "T10435",
+      "name": "Environmental Impact and Sustainability",
+      "count": 36
+    },
+    {
+      "id": "T11108",
+      "name": "Municipal Solid Waste Management",
+      "count": 31
+    },
+    {
+      "id": "T10389",
+      "name": "Polymer crystallization and properties",
+      "count": 27
+    },
+    {
+      "id": "T10088",
+      "name": "Thermochemical Biomass Conversion Processes",
+      "count": 21
+    },
+    {
+      "id": "T11847",
+      "name": "Recycled Aggregate Concrete Performance",
+      "count": 17
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I158708052",
+      "name": "Chulalongkorn University",
+      "ror": "https://ror.org/028wp3y58",
+      "type": "education",
+      "works": 388
+    },
+    {
+      "id": "I198105771",
+      "name": "Kasetsart University",
+      "ror": "https://ror.org/05gzceg21",
+      "type": "education",
+      "works": 199
+    },
+    {
+      "id": "I131868736",
+      "name": "Prince of Songkla University",
+      "ror": "https://ror.org/0575ycz84",
+      "type": "education",
+      "works": 155
+    },
+    {
+      "id": "I25399158",
+      "name": "Mahidol University",
+      "ror": "https://ror.org/01znkr924",
+      "type": "education",
+      "works": 129
+    },
+    {
+      "id": "I108108428",
+      "name": "Thammasat University",
+      "ror": "https://ror.org/002yp7f20",
+      "type": "education",
+      "works": 115
+    },
+    {
+      "id": "I48076826",
+      "name": "Chiang Mai University",
+      "ror": "https://ror.org/05m2fqn25",
+      "type": "education",
+      "works": 72
+    },
+    {
+      "id": "I82828225",
+      "name": "King Mongkut's University of Technology North Bangkok",
+      "ror": "https://ror.org/04fy6jb97",
+      "type": "education",
+      "works": 68
+    },
+    {
+      "id": "I123096312",
+      "name": "Mahasarakham University",
+      "ror": "https://ror.org/0453j3c58",
+      "type": "education",
+      "works": 60
+    },
+    {
+      "id": "I38538140",
+      "name": "Asian Institute of Technology",
+      "ror": "https://ror.org/0403qcr87",
+      "type": "education",
+      "works": 58
+    },
+    {
+      "id": "I179193067",
+      "name": "Khon Kaen University",
+      "ror": "https://ror.org/03cq4gr50",
+      "type": "education",
+      "works": 57
+    },
+    {
+      "id": "I1332092204",
+      "name": "National Science and Technology Development Agency",
+      "ror": "https://ror.org/04vy95b61",
+      "type": "government",
+      "works": 53
+    },
+    {
+      "id": "I60837268",
+      "name": "King Mongkut's University of Technology Thonburi",
+      "ror": "https://ror.org/0057ax056",
+      "type": "education",
+      "works": 48
+    },
+    {
+      "id": "I10245363",
+      "name": "Rajamangala University of Technology",
+      "ror": "https://ror.org/051qqcg15",
+      "type": "education",
+      "works": 46
+    },
+    {
+      "id": "I96916377",
+      "name": "Walailak University",
+      "ror": "https://ror.org/04b69g067",
+      "type": "education",
+      "works": 43
+    },
+    {
+      "id": "I129488602",
+      "name": "Burapha University",
+      "ror": "https://ror.org/01ff74m36",
+      "type": "education",
+      "works": 41
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5065323250",
+      "name": "Sandhya Babel",
+      "works": 37
+    },
+    {
+      "id": "A5016674337",
+      "name": "Siriporn Pradit",
+      "works": 34
+    },
+    {
+      "id": "A5029266858",
+      "name": "Pakorn Opaprakasit",
+      "works": 24
+    },
+    {
+      "id": "A5030079384",
+      "name": "Yodthong Baimark",
+      "works": 23
+    },
+    {
+      "id": "A5044232525",
+      "name": "Suchana Apple Chavanich",
+      "works": 22
+    },
+    {
+      "id": "A5089412056",
+      "name": "Prakrit Noppradit",
+      "works": 21
+    },
+    {
+      "id": "A5066525233",
+      "name": "Chawalit Charoenpong",
+      "works": 18
+    },
+    {
+      "id": "A5008414961",
+      "name": "Theerayut Phengsaart",
+      "works": 17
+    },
+    {
+      "id": "A5011791421",
+      "name": "Anh Tuan Ta",
+      "works": 17
+    },
+    {
+      "id": "A5069133941",
+      "name": "Voranop Viyakarn",
+      "works": 17
+    },
+    {
+      "id": "A5069209563",
+      "name": "Thongchai Nitiratsuwan",
+      "works": 17
+    },
+    {
+      "id": "A5069349482",
+      "name": "Penjai Sompongchaiyakul",
+      "works": 17
+    },
+    {
+      "id": "A5072655854",
+      "name": "Makamas Sutthacheep",
+      "works": 17
+    },
+    {
+      "id": "A5034145581",
+      "name": "Taeng On Prommi",
+      "works": 16
+    },
+    {
+      "id": "A5089826393",
+      "name": "Thamasak Yeemin",
+      "works": 15
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "JP",
+      "name": "Japan",
+      "works": 108
+    },
+    {
+      "iso": "CN",
+      "name": "China",
+      "works": 106
+    },
+    {
+      "iso": "MY",
+      "name": "Malaysia",
+      "works": 82
+    },
+    {
+      "iso": "IN",
+      "name": "India",
+      "works": 75
+    },
+    {
+      "iso": "US",
+      "name": "United States",
+      "works": 71
+    },
+    {
+      "iso": "ID",
+      "name": "Indonesia",
+      "works": 56
+    },
+    {
+      "iso": "GB",
+      "name": "United Kingdom",
+      "works": 46
+    },
+    {
+      "iso": "AU",
+      "name": "Australia",
+      "works": 45
+    },
+    {
+      "iso": "TW",
+      "name": "Taiwan",
+      "works": 38
+    },
+    {
+      "iso": "DE",
+      "name": "Germany",
+      "works": 32
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in Thailand.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Thailand can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in Thailand.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Thailand can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in Thailand.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Thailand can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in Thailand.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Thailand can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from Thailand beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Thailand can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in Thailand.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Thailand can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}

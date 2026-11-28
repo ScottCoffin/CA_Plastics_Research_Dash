@@ -15,6 +15,7 @@ title: Authors
 <a class="atlas-pill" href="./glossary#plastic-related">Author terms in the glossary</a>
 </div>
 </header>
+<div class="rg-note-slot" data-region-note="authors"></div>
 
 <section id="panel-experts" aria-label="Authors">
 <section class="atlas-filters" aria-labelledby="expert-filters-heading">
@@ -122,5 +123,7 @@ title: Authors
 ```js
 import {icon} from "../components/shared/icons.js";
 import {mountExperts} from "../components/experts.js";
+import {mountRegionNote} from "../components/region_notes.js";
+mountRegionNote(document.querySelector('[data-region-note="authors"]'));
 mountExperts();
 ```
