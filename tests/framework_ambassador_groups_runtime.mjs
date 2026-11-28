@@ -382,7 +382,7 @@ check("a suspect name left unchanged is not sent, even when it is too short to c
   const HOSTILE_GROUP = {...GROUP, group_id: "cg_3333333333333333"};
   check("IRS lookup returns a normalised entry with labels, and nothing for unknown or malformed ones", () => {
     assert.deepEqual(registerSuggestionFor(GROUP.group_id, IRS_DATA), {
-      ein: "840730811", einFormatted: "84-0730811", registeredName: "ECO-CYCLE INC", city: "BOULDER", state: "CO", rulingYear: 1978,
+      register: "irs_eo_bmf", ein: "840730811", einFormatted: "84-0730811", registeredName: "ECO-CYCLE INC", city: "BOULDER", state: "CO", rulingYear: 1978,
       sectorLabel: "NGO or civil society", activityLabels: ["Waste management and recycling", "Clean-ups and litter removal"],
     });
     assert.equal(registerSuggestionFor("cg_0000000000000000", IRS_DATA), null);
@@ -425,6 +425,48 @@ check("a suspect name left unchanged is not sent, even when it is too short to c
     const html = suggestionHTML(HOSTILE_GROUP, null, IRS_DATA);
     assert.ok(html.includes("<li>Registered as &lt;img src=x onerror=alert(1)&gt;</li>"));
     assert.equal(html.includes("<img"), false);
+  });
+  const NEW_REGISTERS = {schema: "cg-register-suggestions-v1", attributions: {
+    ccew: "CCEW source <credit>",
+    acnc: "ACNC source & credit",
+  }, groups: {
+    [GROUP.group_id]: {register: "ccew", registered_name: "River Care", charity_number: "123456", organisation_number: "87654321", registered_year: 2004, town: "Bath"},
+    cg_5555555555555555: {register: "acnc", registered_name: "Ocean Care", abn: "12345678901", registered_year: 2012, town: "Sydney", state: "NSW"},
+    cg_6666666666666666: {register: "acnc", registered_name: "Short ABN", abn: "1234567890", registered_year: 2012},
+    cg_7777777777777777: {register: "ccew", registered_name: "Missing Org Number", charity_number: "123456", registered_year: 2004},
+    cg_8888888888888888: {register: "ccew", registered_name: "<script>& Group", charity_number: "654321", organisation_number: "12345678", registered_year: 2005},
+  }};
+  check("CCEW and ACNC register suggestions show facts, exact links, attribution, and escaped names", () => {
+    assert.deepEqual(registerSuggestionFor(GROUP.group_id, NEW_REGISTERS), {
+      register: "ccew", registeredName: "River Care", charityNumber: "123456", organisationNumber: "87654321", registeredYear: 2004, town: "Bath",
+    });
+    const ccew = suggestionHTML(GROUP, null, NEW_REGISTERS);
+    assert.ok(ccew.includes("<strong>Charity Commission register</strong>"));
+    assert.ok(ccew.includes("Registered as River Care, Bath"));
+    assert.ok(ccew.includes("Registered charity since 2004"));
+    assert.ok(ccew.includes('href="https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/87654321" target="_blank" rel="noopener noreferrer">Charity number 123456<span class="sr"> (opens in a new tab)</span>'));
+    assert.ok(ccew.includes('<p class="g-hints-source">CCEW source &lt;credit&gt;</p>'));
+    const acncGroup = {...GROUP, group_id: "cg_5555555555555555"};
+    assert.deepEqual(registerSuggestionFor(acncGroup.group_id, NEW_REGISTERS), {
+      register: "acnc", registeredName: "Ocean Care", abn: "12345678901", registeredYear: 2012, town: "Sydney", state: "NSW",
+    });
+    const acnc = suggestionHTML(acncGroup, null, NEW_REGISTERS);
+    assert.ok(acnc.includes("<strong>ACNC register</strong>"));
+    assert.ok(acnc.includes("Registered as Ocean Care, Sydney, NSW"));
+    assert.ok(acnc.includes("Registered charity since 2012"));
+    assert.ok(acnc.includes('href="https://abr.business.gov.au/ABN/View?abn=12345678901" target="_blank" rel="noopener noreferrer">Australian Business Number 12 345 678 901<span class="sr"> (opens in a new tab)</span>'));
+    assert.ok(acnc.includes('<p class="g-hints-source">ACNC source &amp; credit</p>'));
+    const hostile = suggestionHTML({...GROUP, group_id: "cg_8888888888888888"}, null, NEW_REGISTERS);
+    assert.ok(hostile.includes("Registered as &lt;script&gt;&amp; Group"));
+    assert.equal(hostile.includes("<script>"), false);
+  });
+  check("malformed CCEW and ACNC records render no register suggestion", () => {
+    const shortAbn = {...GROUP, group_id: "cg_6666666666666666", country: "FR"};
+    const missingOrganisation = {...GROUP, group_id: "cg_7777777777777777", country: "FR"};
+    assert.equal(registerSuggestionFor(shortAbn.group_id, NEW_REGISTERS), null);
+    assert.equal(registerSuggestionFor(missingOrganisation.group_id, NEW_REGISTERS), null);
+    assert.equal(suggestionHTML(shortAbn, null, NEW_REGISTERS), "");
+    assert.equal(suggestionHTML(missingOrganisation, null, NEW_REGISTERS), "");
   });
   check("the two sources combine in one box with the Wikidata part first", () => {
     const html = suggestionHTML(GROUP, SUGGESTIONS, IRS_DATA);

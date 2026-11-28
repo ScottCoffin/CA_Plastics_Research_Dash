@@ -187,44 +187,76 @@ export function formatEin(ein) {
   return /^\d{9}$/.test(digits) ? `${digits.slice(0, 2)}-${digits.slice(2)}` : digits;
 }
 
-/** The IRS register entry for one group (normalised), or null. Needs a nine-digit EIN and a registered name. */
+/** A supported register entry for one group (normalised), or null when its identifying fields are invalid. */
 export function registerSuggestionFor(groupId, data) {
   const groups = data?.groups;
   if (!groups || typeof groups !== "object" || !Object.hasOwn(groups, groupId)) return null;
   const entry = groups[groupId];
   if (!entry || typeof entry !== "object") return null;
-  const ein = String(entry.ein ?? "");
   const name = typeof entry.registered_name === "string" ? entry.registered_name.trim() : "";
-  if (!/^\d{9}$/.test(ein) || !name) return null;
   const text = (value) => (typeof value === "string" ? value.trim() : "");
-  const year = Number(entry.ruling_year);
-  const hints = Array.isArray(entry.activity_hints) ? entry.activity_hints.filter((hint) => typeof hint === "string" && hint.trim()).slice(0, 10) : [];
-  const sector = text(entry.sector_hint);
-  return {
-    ein,
-    einFormatted: formatEin(ein),
-    registeredName: name,
-    city: text(entry.city),
-    state: text(entry.state),
-    rulingYear: Number.isInteger(year) && year > 0 ? year : null,
-    sectorLabel: sector ? groupLabel("sector", sector) : "",
-    activityLabels: hints.map((hint) => groupLabel("primary_activities", hint.trim())),
-  };
+  if (!name) return null;
+  if (entry.register === "irs_eo_bmf") {
+    const ein = String(entry.ein ?? "");
+    if (!/^\d{9}$/.test(ein)) return null;
+    const year = Number(entry.ruling_year);
+    const hints = Array.isArray(entry.activity_hints) ? entry.activity_hints.filter((hint) => typeof hint === "string" && hint.trim()).slice(0, 10) : [];
+    const sector = text(entry.sector_hint);
+    return {
+      register: entry.register,
+      ein,
+      einFormatted: formatEin(ein),
+      registeredName: name,
+      city: text(entry.city),
+      state: text(entry.state),
+      rulingYear: Number.isInteger(year) && year > 0 ? year : null,
+      sectorLabel: sector ? groupLabel("sector", sector) : "",
+      activityLabels: hints.map((hint) => groupLabel("primary_activities", hint.trim())),
+    };
+  }
+  if (entry.register === "ccew") {
+    const charityNumber = text(entry.charity_number);
+    const organisationNumber = text(entry.organisation_number);
+    if (!/^\d+$/.test(charityNumber) || !/^\d+$/.test(organisationNumber)) return null;
+    const year = Number(entry.registered_year);
+    return {
+      register: entry.register,
+      registeredName: name,
+      charityNumber,
+      organisationNumber,
+      registeredYear: Number.isInteger(year) && year > 0 ? year : null,
+      town: text(entry.town),
+    };
+  }
+  if (entry.register === "acnc") {
+    const abn = text(entry.abn);
+    if (!/^\d{11}$/.test(abn)) return null;
+    const year = Number(entry.registered_year);
+    return {
+      register: entry.register,
+      registeredName: name,
+      abn,
+      registeredYear: Number.isInteger(year) && year > 0 ? year : null,
+      town: text(entry.town),
+      state: text(entry.state),
+    };
+  }
+  return null;
 }
 
 /**
- * Suggestions box for the tag form: a closed <details> when Wikidata or the IRS register has a suggestion, plus the
+ * Suggestions box for the tag form: a closed <details> when Wikidata or a charity register has a suggestion, plus the
  * register row by country. Returns "" when there is none of these. Nothing here fills in a field; the ambassador confirms
  * each value by hand.
  */
 export function suggestionHTML(group, suggestions, registerData) {
   const hit = suggestionFor(group?.group_id, suggestions);
-  const irs = registerSuggestionFor(group?.group_id, registerData);
+  const registerEntry = registerSuggestionFor(group?.group_id, registerData);
   const registers = registerLinks(group?.country);
   const register = registers.length
     ? `<p class="g-register">Look it up in an official register: ${registers.map((r) => `<a href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(r.label)}<span class="sr"> (opens in a new tab)</span></a>`).join("")}</p>`
     : "";
-  if (!hit && !irs) return register;
+  if (!hit && !registerEntry) return register;
   const newTab = '<span class="sr"> (opens in a new tab)</span>';
   const parts = [];
   if (hit) {
@@ -237,16 +269,35 @@ export function suggestionHTML(group, suggestions, registerData) {
     const warning = hit.match === "label" ? `<p class="g-hints-warn">Matched by name only. Check that this is the same organisation.</p>` : "";
     parts.push(`<div class="g-hints-part"><p><strong>From Wikidata</strong></p>${warning}<ul>${items.join("")}</ul></div>`);
   }
-  if (irs) {
-    const place = [irs.city, irs.state].filter(Boolean).join(", ");
-    const hintParts = [irs.sectorLabel, irs.activityLabels.join(", ")].filter(Boolean).join(" · ");
+  const attribution = (registerName) => {
+    const value = registerData?.attributions?.[registerName];
+    return typeof value === "string" && value.trim() ? `<p class="g-hints-source">${esc(value.trim())}</p>` : "";
+  };
+  if (registerEntry?.register === "irs_eo_bmf") {
+    const place = [registerEntry.city, registerEntry.state].filter(Boolean).join(", ");
+    const hintParts = [registerEntry.sectorLabel, registerEntry.activityLabels.join(", ")].filter(Boolean).join(" · ");
     const items = [
-      `<li>Registered as ${esc(irs.registeredName)}${place ? `, ${esc(place)}` : ""}</li>`,
-      irs.rulingYear ? `<li>Tax-exempt since ${esc(irs.rulingYear)}</li>` : "",
-      `<li>Employer Identification Number <a href="${esc(`https://apps.irs.gov/app/eos/details/?ein=${irs.ein}`)}" target="_blank" rel="noopener noreferrer">${esc(irs.einFormatted)}${newTab}</a></li>`,
+      `<li>Registered as ${esc(registerEntry.registeredName)}${place ? `, ${esc(place)}` : ""}</li>`,
+      registerEntry.rulingYear ? `<li>Tax-exempt since ${esc(registerEntry.rulingYear)}</li>` : "",
+      `<li>Employer Identification Number <a href="${esc(`https://apps.irs.gov/app/eos/details/?ein=${registerEntry.ein}`)}" target="_blank" rel="noopener noreferrer">${esc(registerEntry.einFormatted)}${newTab}</a></li>`,
       hintParts ? `<li>The register's activity code suggests: ${esc(hintParts)}</li>` : "",
     ];
-    parts.push(`<div class="g-hints-part"><p><strong>IRS register</strong></p><ul>${items.join("")}</ul><p class="g-hints-warn">Matched by registered name. Check that this is the same organisation.</p></div>`);
+    parts.push(`<div class="g-hints-part"><p><strong>IRS register</strong></p><ul>${items.join("")}</ul><p class="g-hints-warn">Matched by registered name. Check that this is the same organisation.</p>${attribution(registerEntry.register)}</div>`);
+  } else if (registerEntry?.register === "ccew" || registerEntry?.register === "acnc") {
+    const isCcew = registerEntry.register === "ccew";
+    const place = [registerEntry.town, ...(isCcew ? [] : [registerEntry.state])].filter(Boolean).join(", ");
+    const abnFormatted = isCcew ? "" : `${registerEntry.abn.slice(0, 2)} ${registerEntry.abn.slice(2, 5)} ${registerEntry.abn.slice(5, 8)} ${registerEntry.abn.slice(8)}`;
+    const detailsUrl = isCcew
+      ? `https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/${registerEntry.organisationNumber}`
+      : `https://abr.business.gov.au/ABN/View?abn=${registerEntry.abn}`;
+    const linkLabel = isCcew ? `Charity number ${registerEntry.charityNumber}` : `Australian Business Number ${abnFormatted}`;
+    const items = [
+      `<li>Registered as ${esc(registerEntry.registeredName)}${place ? `, ${esc(place)}` : ""}</li>`,
+      registerEntry.registeredYear ? `<li>Registered charity since ${esc(registerEntry.registeredYear)}</li>` : "",
+      `<li><a href="${esc(detailsUrl)}" target="_blank" rel="noopener noreferrer">${esc(linkLabel)}${newTab}</a></li>`,
+    ];
+    const heading = isCcew ? "Charity Commission register" : "ACNC register";
+    parts.push(`<div class="g-hints-part"><p><strong>${heading}</strong></p><ul>${items.join("")}</ul><p class="g-hints-warn">Matched by registered name. Check that this is the same organisation.</p>${attribution(registerEntry.register)}</div>`);
   }
   return `<details class="g-hints"><summary>Suggestions to check</summary>
     <div class="g-hints-body"><p class="hint">These are hints, not tags. Confirm each value on the group's own pages before you use it.</p>

@@ -1,4 +1,9 @@
 {
+ "attributions": {
+  "acnc": "Source: Australian Charities and Not-for-profits Commission (ACNC) Register, licensed under Creative Commons Attribution 3.0 Australia (https://creativecommons.org/licenses/by/3.0/au/).",
+  "ccew": "Contains public sector information licensed under the Open Government Licence v3.0. Source: Charity Commission for England and Wales, Register of Charities.",
+  "irs_eo_bmf": "Source: IRS Exempt Organizations Business Master File (US government data)."
+ },
  "groups": {
   "cg_0344575e71811d45": {
    "activity_hints": [
@@ -196,6 +201,13 @@
    "sector_hint": "ngo_civil_society",
    "state": "IL"
   },
+  "cg_1dccd133175e290e": {
+   "charity_number": "1057668",
+   "organisation_number": "1057668",
+   "register": "ccew",
+   "registered_name": "GLOBAL MUSIC EXCHANGE",
+   "registered_year": 1996
+  },
   "cg_1e10871e2fb3a158": {
    "activity_hints": [
     "education_awareness"
@@ -259,6 +271,13 @@
    "ruling_year": 1988,
    "sector_hint": null,
    "state": "OH"
+  },
+  "cg_20f142b664b4a2e4": {
+   "charity_number": "1192613",
+   "organisation_number": "5171716",
+   "register": "ccew",
+   "registered_name": "FATHOMS FREE",
+   "registered_year": 2020
   },
   "cg_2132d5fa4f3b716f": {
    "activity_hints": [],
@@ -485,6 +504,13 @@
    "ruling_year": 2012,
    "sector_hint": "ngo_civil_society",
    "state": "HI"
+  },
+  "cg_33fd572cf507e672": {
+   "charity_number": "1180303",
+   "organisation_number": "5119424",
+   "register": "ccew",
+   "registered_name": "Projects Against Plastic",
+   "registered_year": 2018
   },
   "cg_342f937d2b58b29a": {
    "activity_hints": [],
@@ -738,6 +764,13 @@
    "sector_hint": null,
    "state": "KY"
   },
+  "cg_4d1a94e67be71369": {
+   "charity_number": "1118182",
+   "organisation_number": "4028146",
+   "register": "ccew",
+   "registered_name": "CHEM TRUST",
+   "registered_year": 2007
+  },
   "cg_4d38e434dfb2ea51": {
    "activity_hints": [],
    "city": "MOUNT CLEMENS",
@@ -922,6 +955,14 @@
    "sector_hint": null,
    "state": "CA"
   },
+  "cg_5ff3dc2b2da4058c": {
+   "abn": "48641916903",
+   "register": "acnc",
+   "registered_name": "NO MORE BUTTS LTD",
+   "registered_year": 2020,
+   "state": "QLD",
+   "town": "Black Mountain"
+  },
   "cg_604808491a029b8a": {
    "activity_hints": [
     "advocacy_campaigning"
@@ -986,6 +1027,13 @@
    "sector_hint": "ngo_civil_society",
    "state": "WA"
   },
+  "cg_656fecdb9be4fb52": {
+   "charity_number": "1213963",
+   "organisation_number": "5252985",
+   "register": "ccew",
+   "registered_name": "EVERYDAY PLASTIC CIO",
+   "registered_year": 2025
+  },
   "cg_663cb5a51d561def": {
    "activity_hints": [],
    "city": "NEWARK",
@@ -997,6 +1045,13 @@
    "ruling_year": 1982,
    "sector_hint": null,
    "state": "NJ"
+  },
+  "cg_6641ce2af28fdbcc": {
+   "charity_number": "1022869",
+   "organisation_number": "1022869",
+   "register": "ccew",
+   "registered_name": "THE SCARAB TRUST",
+   "registered_year": 1993
   },
   "cg_672863e73ed1faab": {
    "activity_hints": [
@@ -1047,6 +1102,13 @@
    "ruling_year": 1990,
    "sector_hint": null,
    "state": "VA"
+  },
+  "cg_68edc59acbf1da77": {
+   "charity_number": "1191500",
+   "organisation_number": "5165360",
+   "register": "ccew",
+   "registered_name": "FINAL STRAW FOUNDATION",
+   "registered_year": 2020
   },
   "cg_692b3bb91673b679": {
    "activity_hints": [
@@ -1224,6 +1286,13 @@
    "sector_hint": "ngo_civil_society",
    "state": "OR"
   },
+  "cg_797402536b1d6f6a": {
+   "charity_number": "1139843",
+   "organisation_number": "5010970",
+   "register": "ccew",
+   "registered_name": "Ocean Generation",
+   "registered_year": 2011
+  },
   "cg_797e53196a4a4192": {
    "activity_hints": [
     "advocacy_campaigning"
@@ -1237,6 +1306,14 @@
    "ruling_year": 2020,
    "sector_hint": "ngo_civil_society",
    "state": "NC"
+  },
+  "cg_7bd6fd573cad79b9": {
+   "abn": "53409718351",
+   "register": "acnc",
+   "registered_name": "Australian Marine Conservation Society Inc",
+   "registered_year": 2012,
+   "state": "QLD",
+   "town": "West End"
   },
   "cg_7be22da0f565f26d": {
    "activity_hints": [],
@@ -1432,6 +1509,13 @@
    "sector_hint": "ngo_civil_society",
    "state": "ME"
   },
+  "cg_8acf254a85692814": {
+   "charity_number": "1053988",
+   "organisation_number": "1053988",
+   "register": "ccew",
+   "registered_name": "CLIENTEARTH",
+   "registered_year": 1996
+  },
   "cg_8e4c35b3fe46756a": {
    "activity_hints": [],
    "city": "PALM BCH GDNS",
@@ -1443,6 +1527,14 @@
    "ruling_year": 2015,
    "sector_hint": "ngo_civil_society",
    "state": "FL"
+  },
+  "cg_8fab99f3ae412f97": {
+   "abn": "67992500433",
+   "register": "acnc",
+   "registered_name": "Positive Change for Marine Life",
+   "registered_year": 2016,
+   "state": "QLD",
+   "town": "South Brisbane"
   },
   "cg_90d22feb8eb9d201": {
    "activity_hints": [],
@@ -1545,6 +1637,13 @@
    "ruling_year": 1995,
    "sector_hint": null,
    "state": "CA"
+  },
+  "cg_9658b99766719967": {
+   "charity_number": "1207470",
+   "organisation_number": "5233234",
+   "register": "ccew",
+   "registered_name": "MOLD PLASTIC REDUCTION",
+   "registered_year": 2024
   },
   "cg_9a51e4b07f740140": {
    "activity_hints": [],
@@ -1718,6 +1817,13 @@
    "sector_hint": null,
    "state": "CA"
   },
+  "cg_aad8c435f9c3d144": {
+   "charity_number": "1185099",
+   "organisation_number": "5142693",
+   "register": "ccew",
+   "registered_name": "WE ARE THE VOICE",
+   "registered_year": 2019
+  },
   "cg_abaa1533e8a54eae": {
    "activity_hints": [],
    "city": "WASHINGTON",
@@ -1767,6 +1873,14 @@
    "ruling_year": 2020,
    "sector_hint": "foundation",
    "state": "CA"
+  },
+  "cg_b0019bf2599cf243": {
+   "abn": "84002705224",
+   "register": "acnc",
+   "registered_name": "University Of Melbourne",
+   "registered_year": 2012,
+   "state": "VIC",
+   "town": "University of Melbourne"
   },
   "cg_b0c6e15ad90626e6": {
    "activity_hints": [],
@@ -1839,6 +1953,21 @@
    "ruling_year": 2020,
    "sector_hint": "ngo_civil_society",
    "state": "DE"
+  },
+  "cg_b6822c45a67768e8": {
+   "abn": "88138636521",
+   "register": "acnc",
+   "registered_name": "Tangaroa Blue Foundation Ltd",
+   "registered_year": 2012,
+   "state": "WA",
+   "town": "Dunsborough"
+  },
+  "cg_b6cf01c652f87f06": {
+   "charity_number": "1207368",
+   "organisation_number": "5229910",
+   "register": "ccew",
+   "registered_name": "TRASH HERO UK",
+   "registered_year": 2024
   },
   "cg_b6eb807d6e821b8a": {
    "activity_hints": [
@@ -2058,6 +2187,13 @@
    "sector_hint": "ngo_civil_society",
    "state": "CO"
   },
+  "cg_da75406ddb5f3794": {
+   "charity_number": "1004005",
+   "organisation_number": "1004005",
+   "register": "ccew",
+   "registered_name": "MARINE CONSERVATION SOCIETY",
+   "registered_year": 1991
+  },
   "cg_dd91a8de9ade5361": {
    "activity_hints": [],
    "city": "GREENE",
@@ -2169,6 +2305,13 @@
    "ruling_year": 1996,
    "sector_hint": null,
    "state": "CA"
+  },
+  "cg_ec1eb5a4bbe5407d": {
+   "charity_number": "1089685",
+   "organisation_number": "3987510",
+   "register": "ccew",
+   "registered_name": "CAMPAIGN TO PROTECT RURAL ENGLAND",
+   "registered_year": 2001
   },
   "cg_ec316aaad3d2d6ab": {
    "activity_hints": [],
@@ -2346,6 +2489,13 @@
    "sector_hint": null,
    "state": "CA"
   },
+  "cg_fddf99d3abfac1d7": {
+   "charity_number": "1145877",
+   "organisation_number": "5024128",
+   "register": "ccew",
+   "registered_name": "SURFERS AGAINST SEWAGE",
+   "registered_year": 2012
+  },
   "cg_fde09b7dd7e62362": {
    "activity_hints": [],
    "city": "COLUMBUS",
@@ -2371,7 +2521,7 @@
    "state": "IL"
   }
  },
- "retrieved_at": "2026-11-26",
+ "retrieved_at": "2026-11-28",
  "schema": "cg-register-suggestions-v1",
  "source": "IRS Exempt Organizations Business Master File (US government data)"
 }
