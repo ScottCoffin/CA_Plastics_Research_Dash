@@ -6,6 +6,27 @@ cheapest path to every fact. On conflict, Part B wins, except for the runtime
 mapping below. Durable project facts live in `.agent/MEMORY.md`; do not copy
 them here.
 
+## Default modes (owner standing request, 2026-11-28)
+- Delegation: use the `codex` skill (`/codex`) by default for bounded work,
+  workers, second opinions and reviews in this repo. Do not wait for the owner
+  to name it.
+- Voice: caveman mode is on by default for every reply. Stop only when the owner
+  says "stop caveman", "normal mode", "talk normal" or "drop caveman".
+- Code, commits, `.agent/*` and tool calls stay normal. Caveman applies to prose.
+
+## Machine bootstrap (do first, every new machine or fresh clone)
+1. Check the `codex` and `caveman` skills are listed (`codex:*` and
+   `caveman:caveman`). Both come from the project `.claude/settings.json`
+   (`extraKnownMarketplaces` + `enabledPlugins`).
+2. If missing: accept the project plugin prompt, or run
+   `/plugin marketplace add openai/codex-plugin-cc` then
+   `/plugin install codex@openai-codex`, and
+   `/plugin marketplace add akramsystems/caveman` then
+   `/plugin install caveman@akramsystems-plugins`. Restart the session.
+3. Run `/codex:setup` once to confirm the Codex CLI is ready (owner step if it
+   needs login or install).
+4. Only then continue Session entry below.
+
 ## Role
 Act as technical lead and integration manager. Complete one dependency-satisfied
 roadmap task per atomic checkpoint (see "Checkpoint seal"), then continue with
