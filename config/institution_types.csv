@@ -46,10 +46,10 @@ I135369504,"California State University, Monterey Bay",CSU,owner_override,,4,70,
 I138285227,Agilent Technologies (United States),company,owner_override,,6,52,false
 I142934699,"California State University, Fullerton",CSU,owner_reviewed,,8,42,false
 I149919469,California Polytechnic State University,CSU,owner_reviewed,,30,15,false
-I150209017,Scripps Institution of Oceanography,UC,owner_reviewed,I36258959,63,10,false
-I154570441,"University of California, Santa Barbara",UC,owner_reviewed,,108,5,false
+I150209017,Scripps Institution of Oceanography,UC,owner_reviewed,I36258959,64,10,false
+I154570441,"University of California, Santa Barbara",UC,owner_reviewed,,108,6,false
 I156087764,"University of California, Merced",UC,owner_reviewed,,14,26,false
-I157638225,"California State University, Northridge",CSU,owner_reviewed,,22,19,false
+I157638225,"California State University, Northridge",CSU,owner_reviewed,,22,20,false
 I158011677,Sonoma State University,CSU,owner_override,,2,100,false
 I160856358,University of San Diego,private,owner_reviewed,,9,39,false
 I161318765,"University of California, Los Angeles",UC,owner_reviewed,,102,7,false
@@ -85,7 +85,7 @@ I2802731940,Butte College,private,rule,,1,143,false
 I2803209242,University of California System,UC,owner_reviewed,,30,16,false
 I290598920,"California State University, Dominguez Hills",CSU,rule,,2,103,false
 I36053171,"California State University, Chico",CSU,owner_reviewed,,14,28,false
-I36258959,University of California San Diego,UC,owner_reviewed,,108,6,false
+I36258959,University of California San Diego,UC,owner_reviewed,,109,5,false
 I38257878,Energy Biosciences Institute,nonprofit/NGO,owner_override,,6,54,false
 I4210085935,IBM Research - Almaden,company,owner_override,I4210114115,15,25,false
 I4210086937,Oak Crest Institute of Science,nonprofit/NGO,rule,,2,104,false
@@ -188,7 +188,7 @@ I4405287357,Eric and Wendy Schmidt Center for Data Science & Environment,UC,rule
 I44829897,Golden Gate University,private,rule,,2,115,false
 I51504820,San Jose State University,CSU,owner_reviewed,,7,49,false
 I52710748,Charles R. Drew University of Medicine and Science,private,rule,,1,204,false
-I53012624,Joint BioEnergy Institute,federal,owner_override,I1330989302,22,20,false
+I53012624,Joint BioEnergy Institute,federal,owner_override,I1330989302,23,19,false
 I59897056,"California State University, Long Beach",CSU,owner_reviewed,,20,22,false
 I65137940,California Environmental Protection Agency,state-agency,owner_override,,6,59,false
 I67328108,"California State University, Fresno",CSU,owner_reviewed,,5,66,false

@@ -7,17 +7,17 @@ This is an owner-supplied candidate rule layer, not a validated classifier. `lab
 
 | Check | Count |
 |---|---:|
-| Normalized work rows | 2071 |
-| Label rows | 2071 |
-| Raw OpenAlex work rows | 2110 |
+| Normalized work rows | 2073 |
+| Label rows | 2073 |
+| Raw OpenAlex work rows | 2112 |
 | Missing raw work rows | 0 |
-| Normalized topic ID rows | 6210 |
-| Matched raw topic-name rows | 6210 |
+| Normalized topic ID rows | 6216 |
+| Matched raw topic-name rows | 6216 |
 | Missing raw topic-name rows | 0 |
 | Missing primary-topic names | 0 |
-| Plastic-related rows | 1782 |
+| Plastic-related rows | 1783 |
 | Excluded rows | 0 |
-| Rows with provisional domain tags | 1370 |
+| Rows with provisional domain tags | 1371 |
 | Mis-attached (ignored) abstracts | 0 |
 | Always-relevant rule rows | 2 |
 
