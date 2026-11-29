@@ -33,7 +33,9 @@ def test_resources_style_steward_and_reuse_as_badges() -> None:
     assert 'id="resources-root"' in page
     assert 'labelled("Steward", stewardNode(entry))' in runtime
     assert '"Reuse terms not recorded"' in runtime
-    assert ".rs-relation + .rs-field" in styles
+    field_rule = re.search(r"#resources-root \.rs-field \{([^}]*)\}", styles)
+    assert field_rule and "color: var(--pv-ink);" in field_rule.group(1)
+    assert "#resources-root .rs-relation + .rs-field" not in styles
     assert "#resources-root .rs-badge" in styles
 
 
