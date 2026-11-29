@@ -34,11 +34,11 @@ head: |
   </nav>
 </header>
 <div class="pop" id="regions-pop" hidden style="right:var(--pv-gut);top:64px;position:fixed;width:min(420px, calc(100vw - 32px))">
-  <div class="pop-h">Regional atlases <span>2 regions</span></div>
-  <a class="opt live" href="./california/"><i class="sw live"></i><span>California<small>live atlas, daily build</small></span><span class="go">Open atlas <svg class="i" viewBox="0 0 14 10" aria-hidden="true"><path d="M1 5h11M8 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span></a>
+  <div class="pop-h">Region pages <span>2 regions</span></div>
+  <a class="opt live" href="./california/"><i class="sw live"></i><span>California<small>live region page, daily build</small></span><span class="go">Open region page <svg class="i" viewBox="0 0 14 10" aria-hidden="true"><path d="M1 5h11M8 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span></a>
   <a class="opt" href="./ambassadors"><i class="sw prep"></i><span>Norway<small>in preparation</small></span><span class="go quiet">Help build it</span></a>
   <a class="opt" href="./ambassadors"><i class="sw ask"></i><span>Your region<small>opens on request</small></span><span class="go quiet">Request</span></a>
-  <p class="pop-note">Every country already has an automatic profile here. A regional atlas adds local researchers, monitoring, funding and policy.</p>
+  <p class="pop-note">Every country already has an automatic profile here. A region page adds local researchers, monitoring, funding and policy.</p>
 </div>
 <nav class="scope" aria-label="Scope">
   <div class="wrap">
@@ -58,7 +58,7 @@ head: |
 </div>
 <footer class="foot" id="updates">
   <div><img src="./assets/landing/logo_564.webp" width="282" height="247" alt="Plastiverse Live logo: scattered plastic fragments flow into a bright node and a network of research" loading="lazy"></div>
-  <div><b>Get updates</b><br>Weekly email, <a href="./feed.xml">RSS feed</a>, <a href="https://ntfy.sh/plastiverse-california" rel="noreferrer">ntfy alerts</a>.</div>
+  <div><b>Get updates</b><br>Weekly email (soon), <a href="./feed.xml">California RSS feed</a>, <a href="https://ntfy.sh/plastiverse-california" rel="noreferrer">California ntfy alerts</a>.</div>
   <div><b>Plastiverse Live</b><br><a href="./methods">Methods</a> · <a href="./about">About</a><br>Created by <a href="https://scottcoff.in" rel="noreferrer">Scott Coffin</a>. Not a State product.</div>
 </footer>
 <div class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-h">

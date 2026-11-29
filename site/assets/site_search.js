@@ -398,8 +398,8 @@
       results.textContent = "";
       if (!query) {
         status.textContent = REGION === "california"
-          ? "Type a name, institution, topic, funder or glossary term to search the Atlas."
-          : "Type a name, institution or topic to search the " + REGION.charAt(0).toUpperCase() + REGION.slice(1) + " atlas.";
+          ? "Type a name, institution, topic, funder or glossary term to search the evidence map."
+          : "Type a name, institution or topic to search the " + REGION.charAt(0).toUpperCase() + REGION.slice(1) + " evidence map.";
         return;
       }
       status.textContent = "Searching for " + query + ".";

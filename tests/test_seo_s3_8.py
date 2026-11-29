@@ -10,6 +10,7 @@ from pathlib import Path
 
 import pytest
 
+from atlas.build.assemble import home_head_extras
 from atlas.build.seo import (
     _doi_url,
     _orcid_url,
@@ -19,6 +20,23 @@ from atlas.build.seo import (
 )
 
 BASE = "https://plastiverse.live"
+
+
+def test_california_home_social_text_names_the_evidence_map(tmp_path: Path) -> None:
+    classic = tmp_path / "index.html"
+    classic.write_text(
+        '<html><head><title>Classic</title><link rel="canonical" href="https://plastiverse.live/">'
+        '<meta property="og:title" content="CA Plastics Research Atlas">'
+        '<meta property="og:description" content="A static atlas of plastic-related research.">'
+        "</head><body></body></html>",
+        encoding="utf-8",
+    )
+    head = home_head_extras(classic)
+    assert '<meta property="og:title" content="Plastiverse Live">' in head
+    assert "A static evidence map of plastic-related research." in head
+    assert "CA Plastics Research Atlas" not in head
+
+
 SITEMAP_NS = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
 NAME_WITH_MARKUP = "Ana <script>alert(1)</script> & Co"
 

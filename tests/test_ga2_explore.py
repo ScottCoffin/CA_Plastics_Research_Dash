@@ -227,7 +227,7 @@ def test_phone_menu_drawer_has_views_then_scope_then_atlases():
     assert 'aria-current="page"' in js
     assert "chooseView(b.dataset.view)" in js
     assert "panel.focus({preventScroll: true})" in js
-    assert js.index('row("world"') < js.index("Regional atlases")
+    assert js.index('row("world"') < js.index("Region pages")
 
 
 def test_tab_row_is_hidden_on_phones_and_kept_on_desktop():

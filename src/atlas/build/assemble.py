@@ -33,6 +33,12 @@ HEAD_KEEP = (
 # Retired addresses (relative to the output root) removed from the output.
 RETIRED = ("app", "grants.html", "sem.html", "expert.html", "experts", "institutions")
 MARKER = "<!-- atlas-head-metadata -->"
+# Owner 2026-11-29: the classic home's social text names the product; the region home keeps
+# its own scope.
+CLASSIC_SOCIAL_TEXT = (
+    ("CA Plastics Research Atlas", "Plastiverse Live"),
+    ("A static atlas of plastic-related", "A static evidence map of plastic-related"),
+)
 
 
 def _write(path: Path, text: str) -> None:
@@ -55,6 +61,8 @@ def home_head_extras(classic_index: Path, base_url: str = BASE_URL) -> str:
         found.extend(match.group(0) for match in pattern.finditer(head))
     base = base_url.rstrip("/")
     text = "\n".join(found)
+    for old, new in CLASSIC_SOCIAL_TEXT:
+        text = text.replace(old, new)
     text = text.replace(f'"{base}/"', f'"{base}/{REGION}/"')
     return text.replace('href="feed.xml"', 'href="../feed.xml"')
 

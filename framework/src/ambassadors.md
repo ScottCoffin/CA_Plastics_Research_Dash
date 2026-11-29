@@ -40,7 +40,7 @@ pager: false
 
 <section class="hero recruit">
   <h1>Become a local ambassador</h1>
-  <p class="lede">Plastiverse Live grows region by region. Researchers and community leaders who know a place check our data there and add what only locals know.</p>
+  <p class="lede">Plastiverse Live is one global evidence map of plastics research. Researchers and community leaders who know a place check our data there and add what only locals know.</p>
   <div class="actions">
     <a class="btn solid" href="https://api.plastiverse.live/orcid/start" data-orcid-start>Sign up with ORCID</a>
     <a class="btn" href="#can-i-join">Check if you can join</a>
@@ -131,8 +131,8 @@ pager: false
   <div class="sec-head"><h2 id="h-how">How it works</h2><span class="sec-note">Three steps. No passwords.</span></div>
   <ol class="steps">
     <li>Sign up with your ORCID iD. We check your author record and the institutions on it, and you tick the ones you can speak for.</li>
-    <li>Confirm one institutional email. We send a one-time link that works for 30 minutes. Then set your display name once and agree to the contribution terms (CC BY-NC 4.0, the same licence as the Atlas data).</li>
-    <li>Work on your region's three streams. Contributions to the data are reviewed before they reach the Atlas. A region you propose from inside your own institution goes live at once; other proposals wait for review.</li>
+    <li>Confirm one institutional email. We send a one-time link that works for 30 minutes. Then set your display name once and agree to the contribution terms (CC BY-NC 4.0, the same licence as the evidence map data).</li>
+    <li>Work on your region's three streams. Contributions to the data are reviewed before they reach the evidence map. A proposed region or institution is listed once an owner or region lead approves it.</li>
   </ol>
   <div class="actions">
     <a class="btn solid" href="https://api.plastiverse.live/orcid/start" data-orcid-start>Sign up with ORCID</a>

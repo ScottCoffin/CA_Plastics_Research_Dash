@@ -178,8 +178,8 @@ export async function mountExplore(root) {
     const at = scope.kind === "country" && ATLAS[scope.iso];
     if (at) {
       ol.insertAdjacentHTML("beforeend", at.status === "live"
-        ? `<li><a class="step atlas" href="${at.href}"><i class="sw live"></i>${at.name} <span class="n">${fmt(at.works)}</span><span class="go">Open live atlas ${ARROW}</span></a></li>`
-        : `<li><a class="step prep" href="${at.href}"><i class="sw prep"></i>${at.name} atlas, in preparation</a></li>`);
+        ? `<li><a class="step atlas" href="${at.href}"><i class="sw live"></i>${at.name} <span class="n">${fmt(at.works)}</span><span class="go">Open region page ${ARROW}</span></a></li>`
+        : `<li><a class="step prep" href="${at.href}"><i class="sw prep"></i>${at.name} region page, in preparation</a></li>`);
     }
     ol.querySelectorAll("button.step").forEach((b) => b.addEventListener("click", () => {
       if (openPop?.btn === b) return closePop();
@@ -229,8 +229,8 @@ export async function mountExplore(root) {
       h += row("cont:" + c.name, c.name, c.works, 1, scope.kind === "cont" && scope.name === c.name);
       if (c.name === cont) for (const k of c.list.slice(0, 40)) h += row(k.iso, k.name, k.works, 2, scope.kind === "country" && scope.iso === k.iso);
     }
-    h += `<li class="lab">Regional atlases</li>
-    <li><a class="opt live" href="${ATLAS.US.href}"><i class="sw live"></i><span>California<small>live atlas, daily build</small></span><span class="go">Open ${ARROW}</span></a></li>
+    h += `<li class="lab">Region pages</li>
+    <li><a class="opt live" href="${ATLAS.US.href}"><i class="sw live"></i><span>California<small>live region page, daily build</small></span><span class="go">Open ${ARROW}</span></a></li>
     <li><a class="opt" href="${ATLAS.NO.href}"><i class="sw prep"></i><span>Norway<small>in preparation</small></span><span class="go quiet">Help build it</span></a></li>`;
     $("#views").innerHTML = TABS.map(([id]) => `<li><button type="button" class="opt${id === tab ? " on" : ""}" data-view="${id}"${id === tab ? ' aria-current="page"' : ""}><span></span><span>${esc(viewLabel(id))}</span></button></li>`).join("");
     $("#vlad").innerHTML = h;
@@ -346,8 +346,8 @@ export async function mountExplore(root) {
     <svg class="map" id="map" tabindex="0" viewBox="${vb.join(" ")}" preserveAspectRatio="xMidYMid meet" role="group" aria-label="World map of plastics works by country. Every country is also listed in the table below. Small countries are buttons. Hold Ctrl and scroll, or click the map first, to zoom; drag to pan; with the map focused, plus and minus zoom, arrow keys pan and 0 resets.">${body}${markerSvg()}<rect class="extent" id="extent" x="0" y="0" width="0" height="0" style="display:none"/></svg>
     <div class="panes" id="panes">${PAIR.map(pane).join("")}</div>
     <svg class="leaders" id="leaders" aria-hidden="true"></svg>
-    <a class="callout live" id="co-ca" href="${ATLAS.US.href}"><b><i class="sw live"></i>California</b><small>live atlas · <span class="m">${fmt(D.california.works)}</span> works</small><span class="go">Open atlas ${ARROW}</span></a>
-    <a class="callout" id="co-no" href="${ATLAS.NO.href}"><b><i class="sw prep"></i>Norway</b><span class="go quiet">Atlas in preparation ${ARROW}</span></a>
+    <a class="callout live" id="co-ca" href="${ATLAS.US.href}"><b><i class="sw live"></i>California</b><small>live region page · <span class="m">${fmt(D.california.works)}</span> works</small><span class="go">Open region page ${ARROW}</span></a>
+    <a class="callout" id="co-no" href="${ATLAS.NO.href}"><b><i class="sw prep"></i>Norway</b><span class="go quiet">Region page in preparation ${ARROW}</span></a>
     <div class="maptip" id="tip" hidden></div>
     <div class="map-zoom" role="group" aria-label="Map zoom">
       <button type="button" class="btn" id="zoom-in" aria-label="Zoom in" title="Zoom in">+</button>
@@ -356,7 +356,7 @@ export async function mountExplore(root) {
     </div>
     <div class="map-hint" id="map-hint" aria-live="polite"></div>
   </div>
-  <div class="astrip"><a class="opt live" href="${ATLAS.US.href}"><i class="sw live"></i><span>California<small>live regional atlas</small></span><span class="go">Open ${ARROW}</span></a><a class="opt" href="${ATLAS.NO.href}"><i class="sw prep"></i><span>Norway<small>atlas in preparation</small></span><span class="go quiet">Help build it</span></a></div>
+  <div class="astrip"><a class="opt live" href="${ATLAS.US.href}"><i class="sw live"></i><span>California<small>live region page</small></span><span class="go">Open ${ARROW}</span></a><a class="opt" href="${ATLAS.NO.href}"><i class="sw prep"></i><span>Norway<small>region page in preparation</small></span><span class="go quiet">Help build it</span></a></div>
   <div class="legend"><div class="ramp">works per country <i style="background:var(--pv-wash)"></i><i style="background:var(--pv-mint)"></i><i style="background:var(--pv-slate-2)"></i><i style="background:var(--pv-slate)"></i> under 30 · 30–299 · 300–2,999 · 3,000+</div><p>Select a country to scope every view to it. Countries too small for this map are in the table.</p><p class="keys"><span><svg width="26" height="8" aria-hidden="true"><line x1="0" y1="4" x2="26" y2="4" stroke="var(--pv-ink-2)" stroke-width="1" stroke-dasharray="4 3"/></svg>Disputed boundary, as drawn by Natural Earth</span><span><svg width="26" height="8" aria-hidden="true"><line x1="0" y1="4" x2="26" y2="4" stroke="var(--pv-slate-2)" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="0 3.2"/></svg>Pacific grouping</span></p><p class="credit">Boundaries: Natural Earth, including its disputed-area lines. Hold Ctrl and scroll to zoom (or click the map first); two fingers pan and pinch on touch; double-click to zoom in; with the map focused, + and &minus; zoom, arrow keys pan, 0 resets.</p></div></div>`;
   }
   function wireMap() {
@@ -564,9 +564,9 @@ export async function mountExplore(root) {
     const shown = st.all ? rows : rows.slice(0, 25), max = COUNTRIES[0].works;
     const body = shown.map((c) => {
       const at = ATLAS[c.iso];
-      const badge = at?.status === "prep" ? `<span class="badge"><i class="sw prep"></i><span class="bt">atlas in preparation</span></span>` : at ? `<span class="badge"><i class="sw live"></i><span class="bt">live atlas below</span></span>` : "";
+      const badge = at?.status === "prep" ? `<span class="badge"><i class="sw prep"></i><span class="bt">region page in preparation</span></span>` : at ? `<span class="badge"><i class="sw live"></i><span class="bt">live region page below</span></span>` : "";
       let h = `<tr class="row" data-iso="${c.iso}"><td class="rk">${c.rank}</td><td><button type="button" class="namebtn">${esc(c.name)}</button>${badge}</td><td class="cont col-cont">${esc(c.continent)}</td><td class="n">${fmt(c.works)}</td><td class="barcell col-bar"><div class="bar" style="width:${Math.max((c.works / max) * 100, 0.6)}%"><i style="width:${(c.recent5 / c.works) * 100}%"></i></div></td><td class="n col-share">${pct(c.recent5, c.works)}</td><td class="n col-week">${fmt(c.week)}</td></tr>`;
-      if (at?.status === "live") h += `<tr class="atlas"><td></td><td colspan="6"><div class="atlas-cell"><i class="sw live"></i><b>California</b><small>live regional atlas · daily build · <span class="m">${fmt(at.works)}</span> works</small><a class="go" href="${at.href}">Open atlas ${ARROW}</a></div></td></tr>`;
+      if (at?.status === "live") h += `<tr class="atlas"><td></td><td colspan="6"><div class="atlas-cell"><i class="sw live"></i><b>California</b><small>live region page · daily build · <span class="m">${fmt(at.works)}</span> works</small><a class="go" href="${at.href}">Open region page ${ARROW}</a></div></td></tr>`;
       return h;
     }).join("");
     el.innerHTML = `<h2>${scope.kind === "cont" ? "Countries in " + esc(scope.name) : "Every country, ranked."}</h2>
@@ -616,8 +616,8 @@ export async function mountExplore(root) {
     const series = countryFile ? countrySeries(countryFile, scope.iso) : null;
     const c = C[scope.iso], s = S[scope.iso], partners = partnersOf(scope.iso), at = ATLAS[scope.iso];
     const atlas = at ? (at.status === "live"
-      ? `<a class="atlasbox" href="${at.href}"><i class="sw live"></i><span><b>California has a live regional atlas.</b><small>Authors, institutions, monitoring, funding and policy, rebuilt daily · <span class="m">${fmt(at.works)}</span> works</small></span><span class="go">Open atlas ${ARROW}</span></a>`
-      : `<a class="atlasbox prep" href="${at.href}"><i class="sw prep"></i><span><b>A Norway atlas is in preparation.</b><small>Local researchers check institutions, monitoring and policy before it goes live.</small></span><span class="go quiet">Help build it ${ARROW}</span></a>`) : "";
+      ? `<a class="atlasbox" href="${at.href}"><i class="sw live"></i><span><b>California has a live region page.</b><small>Authors, institutions, monitoring, funding and policy, rebuilt daily · <span class="m">${fmt(at.works)}</span> works</small></span><span class="go">Open region page ${ARROW}</span></a>`
+      : `<a class="atlasbox prep" href="${at.href}"><i class="sw prep"></i><span><b>A Norway region page is in preparation.</b><small>Local researchers check institutions, monitoring and policy before it goes live.</small></span><span class="go quiet">Help build it ${ARROW}</span></a>`) : "";
     // Yearly counts: the countries.json series when the country is in the file (the same series as the Trend
     // tab); otherwise the fixed-seed sample, labelled as a sample.
     const ovSeries = series ? [...series.rows, ...(series.partial ? [series.partial] : [])] : null;

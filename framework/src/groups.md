@@ -41,8 +41,8 @@ head: |
     <a href="./explore">Explore the data</a>
     <a href="./groups" aria-current="page">Community groups</a>
     <a href="./ambassadors">Ambassadors</a>
-    <a href="./california/">California atlas</a>
-    <a href="./norway/">Norway atlas</a>
+    <a href="./california/">California evidence map</a>
+    <a href="./norway/">Norway profile</a>
     <a href="./methods">Methods</a>
     <a href="./about">About</a>
     <a href="#updates">Get updates</a>
@@ -50,11 +50,11 @@ head: |
 </details>
 </header>
 <div class="pop" id="groups-regions-pop" hidden style="right:var(--pv-gut);top:64px;position:fixed;width:min(420px, calc(100vw - 32px))">
-  <div class="pop-h">Regional atlases <span>2 regions</span></div>
-  <a class="opt live" href="./california/"><i class="sw live"></i><span>California<small>live atlas, daily build</small></span><span class="go">Open atlas</span></a>
+  <div class="pop-h">Regional views <span>2 regions</span></div>
+  <a class="opt live" href="./california/"><i class="sw live"></i><span>California<small>live evidence map view, daily build</small></span><span class="go">Open view</span></a>
   <a class="opt" href="./ambassadors"><i class="sw prep"></i><span>Norway<small>in preparation</small></span><span class="go quiet">Help build it</span></a>
   <a class="opt" href="./ambassadors"><i class="sw ask"></i><span>Your region<small>opens on request</small></span><span class="go quiet">Request</span></a>
-  <p class="pop-note">Every country already has an automatic profile here. A regional atlas adds local researchers, monitoring, funding and policy.</p>
+  <p class="pop-note">Every country already has an automatic profile here. A regional view adds local researchers, monitoring, funding and policy.</p>
 </div>
 <div id="main" tabindex="-1">
 <div class="gv-intro">
@@ -66,7 +66,7 @@ head: |
 <section class="gv-panel gv-root" aria-labelledby="gv-methods-title" id="gv-methods">
 <h2 id="gv-methods-title">How this list is made</h2>
 <h3>Source</h3>
-<p>This list of organisations was informed by Break Free From Plastic (BFFP), with permission. The Atlas is independent of Break Free From Plastic.</p>
+<p>This list of organisations was informed by Break Free From Plastic (BFFP), with permission. The evidence map is independent of Break Free From Plastic.</p>
 <h3>Organisations only</h3>
 <p>Only collective organisations are listed. Individuals and single-person practices, such as a freelance consultant, a sole trader, or an artist trading under their own name, are left out when the list is read and are not kept.</p>
 <h3>Tags</h3>
@@ -81,8 +81,8 @@ head: |
 
 <footer class="foot" id="updates">
   <div><img src="./assets/landing/logo_564.webp" width="282" height="247" alt="Plastiverse Live logo: scattered plastic fragments flow into a bright node and a network of research" loading="lazy"></div>
-  <div><b>Get updates</b><br>Weekly email, <a href="./feed.xml">RSS feed</a>, <a href="https://ntfy.sh/plastiverse-california" rel="noreferrer">ntfy alerts</a>.</div>
-  <div><b>Plastiverse Live</b><br>Created by <a href="https://scottcoff.in" rel="noreferrer">Scott Coffin</a>. Not a State product.</div>
+  <div><b>Get California updates</b><br>Weekly email, California <a href="./feed.xml">RSS feed</a>, <a href="https://ntfy.sh/plastiverse-california" rel="noreferrer">California ntfy alerts</a>. For global works, <a href="./explore">explore the data</a>.</div>
+  <div><b>Plastiverse Live</b><br>Created by <a href="https://scottcoff.in" rel="noreferrer">Scott Coffin</a>. Not a State of California product.</div>
 </footer>
 </div>
 

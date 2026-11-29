@@ -107,15 +107,15 @@ const TOP_NAV_JS = `
 
 function atlasHeader({title, path}) {
   const current = PAGE_LABELS.get(path);
-  const pageTitle = title || (path === "/california/index" ? "Overview" : "CA Plastics Research Atlas");
+  const pageTitle = title || (path === "/california/index" ? "Overview" : "Plastiverse Live");
   const breadcrumb = current
     ? '<span class="atlas-header__group">' + current[1] + '</span><span aria-hidden="true">/</span><span class="atlas-header__page">' + pageTitle + '</span>'
     : '<span class="atlas-header__page">' + pageTitle + '</span>';
   return '<button id="atlas-menu-button" class="atlas-menu-button" type="button" aria-label="Toggle navigation menu" aria-controls="observablehq-sidebar" aria-expanded="false"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></button>' +
-    '<a class="atlas-header__brand" href="./california/"><img src="' + CA_MARK + '" alt=""><span>CA Plastics Research Atlas</span></a>' +
+    '<a class="atlas-header__brand" href="./california/"><img src="' + CA_MARK + '" alt=""><span>Plastiverse Live</span></a>' +
     topNav(path) +
     '<nav class="atlas-header__breadcrumb" aria-label="Page location">' + breadcrumb + '</nav>' +
-    '<form class="atlas-header__search" action="./search" method="get" role="search" data-atlas-site-search><label for="atlas-header-search-input">Search the Atlas</label><input id="atlas-header-search-input" name="q" type="search" placeholder="Search authors, institutions, topics, funders…" autocomplete="off"><button type="submit">Search</button></form>' +
+    '<form class="atlas-header__search" action="./search" method="get" role="search" data-atlas-site-search><label for="atlas-header-search-input">Search the evidence map</label><input id="atlas-header-search-input" name="q" type="search" placeholder="Search authors, institutions, topics, funders…" autocomplete="off"><button type="submit">Search</button></form>' +
     '<button id="atlas-search-toggle" class="atlas-search-toggle" type="button" aria-label="Show search" aria-controls="atlas-header-search-input" aria-expanded="false"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4.5 4.5"></path></svg></button>' +
     '<script>document.addEventListener("DOMContentLoaded",()=>{const t=document.getElementById("observablehq-sidebar-toggle"),b=document.getElementById("atlas-menu-button");if(t&&b)b.setAttribute("aria-expanded",String(t.checked||t.indeterminate))});document.addEventListener("click",e=>{const m=e.target.closest("#atlas-menu-button"),s=e.target.closest("#atlas-search-toggle"),t=document.getElementById("observablehq-sidebar-toggle");if(m&&t){t.click();m.setAttribute("aria-expanded",String(t.checked||t.indeterminate))}if(s){const h=document.getElementById("observablehq-header"),i=document.getElementById("atlas-header-search-input"),x=s.getAttribute("aria-expanded")!=="true";h.classList.toggle("atlas-search-open",x);s.setAttribute("aria-expanded",String(x));s.setAttribute("aria-label",x?"Hide search":"Show search");if(x)i.focus()}if(t&&e.target===t){const b=document.getElementById("atlas-menu-button");if(b)b.setAttribute("aria-expanded",String(t.checked||t.indeterminate))}});' + TOP_NAV_JS + '</script>';
 }
@@ -154,7 +154,7 @@ function regionHeader({title, path}) {
   <a class="pv-region-brand" href="./" aria-label="Plastiverse Live home"><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="5"/><g>${Array.from({length: 16}, (_, i) => { const a = i * Math.PI / 8; const x1 = (13 + Math.cos(a) * 7.6).toFixed(2); const y1 = (13 + Math.sin(a) * 7.6).toFixed(2); const x2 = (13 + Math.cos(a) * 10.4).toFixed(2); const y2 = (13 + Math.sin(a) * 10.4).toFixed(2); return `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}"/>`; }).join("")}</g></svg><span class="pv-region-wordmark">PLASTIVERSE <b>LIVE</b></span></a>
   <span class="pv-region-context"><a href="${home}">${context}</a><span aria-hidden="true">/</span><span aria-current="page">${current || title || "Overview"}</span></span>
   <details class="pv-region-menu"><summary>Menu</summary><nav aria-label="${search} header pages">${region ? `<ul><li><a href="${home}">${region.label} home</a></li>${routeLinks}</ul>` : ""}<ul${region ? ' class="pv-region-menu-main" aria-label="Main site"' : ""}><li><a href="./explore">Explore all regions</a></li><li><a href="./groups">Community groups</a></li><li><a href="./ambassadors">Ambassadors</a></li>${referenceLinks}</ul></nav></details>
-  <form class="pv-region-search" action="./search" method="get" role="search" aria-label="Search ${search}${region ? " atlas" : ""}" data-atlas-site-search><label for="pv-region-q">Search ${search}</label><input id="pv-region-q" name="q" type="search" placeholder="Search ${search}"/><button type="submit">Search</button></form>
+  <form class="pv-region-search" action="./search" method="get" role="search" aria-label="Search ${search}${region ? " evidence map" : ""}" data-atlas-site-search><label for="pv-region-q">Search ${search}</label><input id="pv-region-q" name="q" type="search" placeholder="Search ${search}"/><button type="submit">Search</button></form>
   <nav class="pv-region-main-links" aria-label="Plastiverse Live"><a href="./explore">Explore</a><a href="./groups">Community groups</a><a href="./ambassadors">Ambassadors</a></nav>
 </div>`;
 }
@@ -166,20 +166,20 @@ function regionFooter({path}) {
     '<li><a href="./about">About</a></li><li><a href="./methods">Methods</a></li><li><a href="./california/glossary">Glossary</a></li>' +
     '<li><a href="./california/quality">Quality</a></li><li><a href="./california/topics">Topics</a></li>' +
     '<li><a href="./about#how-to-cite">How to cite</a></li>' +
-    '<li><a href="./#updates">Get updates</a></li>' +
+    '<li><a href="./#updates">Get California updates</a></li>' +
     '<li><a href="mailto:theplastiverse@gmail.com?subject=Atlas%20data%20correction" rel="external">Report a correction</a></li></ul></nav>';
   const {region, routeLinks} = shell;
   const californiaLinks = region?.path === "california"
-    ? '<li><a href="./california/about#how-to-cite">How to cite</a></li><li><a href="./california/about#get-updates">Get updates</a></li><li><a href="mailto:theplastiverse@gmail.com?subject=Atlas%20data%20correction" rel="external">Report a correction</a></li>'
+    ? '<li><a href="./california/about#how-to-cite">How to cite</a></li><li><a href="./california/about#get-updates">Get California updates</a></li><li><a href="mailto:theplastiverse@gmail.com?subject=Atlas%20data%20correction" rel="external">Report a correction</a></li>'
     : "";
-  return `<div class="pv-region-footer"><div class="pv-region-footer-brand"><a href="./">Plastiverse Live</a><img src="./assets/landing/logo_564.webp" width="282" height="247" alt="Plastiverse Live logo: scattered plastic fragments flow into a bright node and a network of research" loading="lazy"><span>${region ? `${region.label} research atlas` : "Global research profiles"}</span></div>${region ? `
+  return `<div class="pv-region-footer"><div class="pv-region-footer-brand"><a href="./">Plastiverse Live</a><img src="./assets/landing/logo_564.webp" width="282" height="247" alt="Plastiverse Live logo: scattered plastic fragments flow into a bright node and a network of research" loading="lazy"><span>${region ? `${region.label} evidence map` : "Global research profiles"}</span></div>${region ? `
 <nav aria-label="${region.label} footer pages"><ul>${routeLinks}${californiaLinks}</ul></nav>` : ""}
 <nav aria-label="Main site footer"><ul><li><a href="./explore">Explore all regions</a></li><li><a href="./groups">Community groups</a></li><li><a href="./ambassadors">Become an ambassador</a></li>${region ? "" : '<li><a href="./methods">Methods</a></li><li><a href="./about">About</a></li>'}</ul></nav>
 <p>Created by <a href="https://scottcoff.in" rel="noreferrer">Scott Coffin</a>.</p></div>`;
 }
 
 export default {
-  title: "CA Plastics Research Atlas",
+  title: "Plastiverse Live",
   root: "src",
   // ATLAS_FW_OUT lets parallel local builds use separate folders (dist-*/ is gitignored).
   output: process.env.ATLAS_FW_OUT || "dist",

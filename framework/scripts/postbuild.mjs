@@ -151,31 +151,31 @@ function fixTemplate(html) {
 
 // Plain-language meta descriptions per built page (SEO audit). Keyed by page path without .html.
 export const PAGE_DESCRIPTIONS = {
-  index: "Explore plastics and microplastics research worldwide, from one global search to country profiles and regional atlases.",
+  index: "Plastiverse Live is a living evidence map of plastics research worldwide, from one global search to country and regional views.",
   about: "What Plastiverse Live covers, where its global plastics research data comes from, and how to cite, reuse or correct it.",
   methods: "How Plastiverse Live searches for plastics research, assigns works to regions, builds author profiles and evaluates coverage.",
-  "california/index": "Overview of the California Plastics Research Atlas, an independent guide to research on plastics in California.",
+  "california/index": "Overview of the California evidence map on Plastiverse Live, an independent guide to research on plastics in California.",
   "california/authors": "Researchers working on plastics in California, with their publications and affiliations.",
   "california/network": "Interactive map of who co-authors plastics research with whom among California authors.",
   "california/institutions": "Universities, agencies and other organisations active in California plastics research.",
   "california/institution": "One institution's plastics research: publications, lead authors, topics and collaborators.",
   "california/monitoring": "Monitoring programmes and observations of plastics in California, with sources, locations and licence details.",
   "california/funding": "Grants and funding programmes that support California plastics research, with totals by source and year.",
-  "california/evidence": "Evidence map of California plastics research: filter studies by topic, year and source.",
+  "california/evidence": "California evidence map of plastics research: filter studies by topic, year and source.",
   "california/policy": "Timeline of California and related policies on plastics, with dates and the sources behind each entry.",
   "california/resources": "Related resources on plastics in California, including data portals, reports and the organisations that maintain them.",
-  "california/about": "About the Atlas: what it covers, how the data is sourced, and how to cite it.",
+  "california/about": "About the California evidence map: what it covers, how the data is sourced, and how to cite it.",
   quality: "How accurate the global plastics search is: a labelled sample will show precision and recall, and no figure is published until it is complete.",
-  "california/quality": "How accurate the California atlas labels are, how the labelled sample is built, and the current status of the checks.",
+  "california/quality": "How accurate the California evidence map labels are, how the labelled sample is built, and the current status of the checks.",
   "california/topics": "How California plastics research topics change by year, which appear together, and which show a rising share, with each label's accuracy.",
-  "california/glossary": "Plain-language definitions of terms used in the California Plastics Research Atlas.",
+  "california/glossary": "Plain-language definitions of terms used in the California evidence map on Plastiverse Live.",
   ...Object.fromEntries(ATLAS_REGIONS.filter(({templated}) => templated).map(({slug, name}) => [
     `${slug}/index`,
-    `${name}: plastics research from the global OpenAlex corpus, with a regional atlas being built by local collaborators.`,
+    `${name}: plastics research from the global OpenAlex corpus, with a regional evidence view being built by local collaborators.`,
   ])),
   ambassadors: "Become a local ambassador: check whether your institution can join Plastiverse Live, and see which regions are open.",
   ambassador_terms: "The contribution terms for Plastiverse Live ambassadors: what you agree to, how your name is shown and what happens to your information.",
-  "california/styleguide": "Reference for the shared styles, icons, filters, tables, charts and accessible components used throughout the California Plastics Research Atlas.",
+  "california/styleguide": "Reference for the shared styles, icons, filters, tables, charts and accessible components used throughout Plastiverse Live.",
 };
 
 export function addDescription(html, page) {

@@ -20,8 +20,8 @@ from xml.sax.saxutils import escape as xml_escape
 from atlas.regions.scope import region_data_folder
 
 DEFAULT_BASE_URL = "https://plastiverse.live"
-ATLAS_NAME = "CA Plastics Research Atlas"
-DISCLAIMER = "Independent research atlas; profiles are generated from public bibliographic data."
+ATLAS_NAME = "Plastiverse Live"
+DISCLAIMER = "Independent evidence map; profiles are generated from public bibliographic data."
 MAX_URLS_PER_SITEMAP = 50_000
 DESCRIPTION_LIMIT = 160
 PROFILE_WORK_LIMIT = 10
@@ -238,7 +238,7 @@ def _chrome_top(base: str) -> list[str]:
 
 def _chrome_bottom(base: str) -> list[str]:
     return [
-        f'<p><a href="{esc(base)}{REGION_PATH}/">Back to the {esc(ATLAS_NAME)}</a></p>',
+        f'<p><a href="{esc(base)}{REGION_PATH}/">Back to the evidence map</a></p>',
         "</main>",
         '<footer class="page-footer"><div class="footer-inner">'
         f'<img class="footer-logo" src="{SEO_ASSETS}/landing/logo_282.webp" '
@@ -265,7 +265,7 @@ def _expert_page(
     summary = f"{name}, {primary}." if primary else f"{name}."
     summary += (
         f" {plastic_count} plastic-related works and {citations} plastic-related citations"
-        " in the Atlas."
+        " in this evidence map."
     )
     if topics:
         summary += f" Topics: {', '.join(topics[:3])}."
@@ -319,7 +319,7 @@ def _expert_page(
         f'<p><a class="cta" href="{esc(interactive)}">Open the interactive profile</a></p>'
     )
     stats = [
-        f"{_int(author.get('work_count'))} works in the Atlas snapshot",
+        f"{_int(author.get('work_count'))} works in this evidence map snapshot",
         f"{plastic_count} plastic-related works",
         f"{_int(author.get('ca_works_count'))} California-connected works",
         f"{citations} plastic-related citations",
@@ -414,7 +414,7 @@ def _institution_page(
     url = f"{base}{REGION_PATH}/institutions/{iid}/"
 
     place = f", {city}" if city else ""
-    description = _clip(f"{name}{place}. {count} works in the {ATLAS_NAME}.")
+    description = _clip(f"{name}{place}. {count} works in this evidence map.")
 
     linked: list[tuple[str, str]] = []
     seen: set[str] = set()
@@ -433,7 +433,7 @@ def _institution_page(
     parts = _chrome_top(base)
     parts.append(f"<h1>{esc(name)}</h1>")
     facts = [f"Type: {kind}" if kind else "", f"City: {city}" if city else ""]
-    facts.append(f"{count} works in the Atlas")
+    facts.append(f"{count} works in this evidence map")
     parts.append("<ul>" + "".join(f"<li>{esc(f)}</li>" for f in facts if f) + "</ul>")
     if hosted or member:
         items = [f"<li>{_network_link(n)} — hosted here</li>" for n in hosted]

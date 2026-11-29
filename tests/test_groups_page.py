@@ -115,7 +115,7 @@ def test_lede_states_who_is_listed_and_what_not_yet_tagged_means() -> None:
     assert "**Not yet tagged**" not in text
     assert "<b>Not yet tagged</b> means the group has not been tagged yet." in text
     assert "It never means the group has no plastics work." in text
-    assert "The Atlas is independent of Break Free From Plastic." in text
+    assert "The evidence map is independent of Break Free From Plastic." in text
 
 
 METHODS_OPEN = (
@@ -152,7 +152,7 @@ def test_methods_section_never_counts_exclusions() -> None:
 
 
 def test_independence_sentence_appears_once() -> None:
-    sentence = "The Atlas is independent of Break Free From Plastic."
+    sentence = "The evidence map is independent of Break Free From Plastic."
     assert _visible_source(PAGE).count(sentence) == 1
 
 
