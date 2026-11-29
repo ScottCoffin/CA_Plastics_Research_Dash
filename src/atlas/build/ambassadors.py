@@ -1162,7 +1162,7 @@ def _case_rows(region: Region, corpus: RegionCorpus) -> tuple[list[dict[str, Any
                 f"Is this institution in {region.name}?",
                 {
                     "institution_id": inst_id,
-                    "institution_name": item.name or None,
+                    "institution_name": public_text(item.name),  # drops names that hold "@"
                     "works": len(item.works),
                     "signals": sorted(item.signals),
                     "affiliation_examples": sorted(item.affiliations)[:3],
@@ -1192,7 +1192,7 @@ def _case_rows(region: Region, corpus: RegionCorpus) -> tuple[list[dict[str, Any
                 "Is this institution's type right?",
                 {
                     "institution_id": inst_id,
-                    "institution_name": item.name or None,
+                    "institution_name": public_text(item.name),  # drops names that hold "@"
                     "works": len(item.works),
                 },
                 item.type or "missing",
