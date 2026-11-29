@@ -6,8 +6,6 @@ title: Monitoring
 
 <div id="monitoring-root">
   <header class="atlas-page-head">
-    <span class="motif" aria-hidden="true"></span>
-    <p class="atlas-page-head__eyebrow"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-drop"></use></svg>Data</p>
     <h1 id="monitoring">Monitoring</h1>
     <p class="atlas-page-head__lead">Explore the source registry and available sample observations.</p>
     <div class="atlas-page-head__meta"><span id="monitoring-status" class="atlas-pill">Loading verified source catalogue…</span></div>

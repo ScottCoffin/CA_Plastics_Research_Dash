@@ -1,15 +1,40 @@
-/* Monitoring page styles. Shared Atlas components provide page and control chrome. */
+/* Monitoring keeps its shared component markup while mapping legacy component properties to PV tokens. */
 
 #monitoring-root {
-  --ink: var(--atlas-ink);
-  --muted: var(--atlas-muted);
-  --brand: var(--atlas-brand);
-  --brand-dark: var(--atlas-brand-strong);
-  --surface: var(--atlas-surface);
-  --line: var(--atlas-line);
-  --focus: var(--atlas-accent);
-  --atlas-task: var(--atlas-task-water);
-  color: var(--ink);
+  --ink: var(--pv-ink);
+  --muted: var(--pv-ink-2);
+  --brand: var(--pv-ink);
+  --brand-dark: var(--pv-ink);
+  --surface: var(--pv-paper);
+  --line: var(--pv-line);
+  --focus: var(--pv-coral-ink);
+  --atlas-ink: var(--pv-ink);
+  --atlas-text: var(--pv-ink);
+  --atlas-muted: var(--pv-ink-2);
+  --atlas-faint: var(--pv-ink-2);
+  --atlas-boundary: var(--pv-line);
+  --atlas-line: var(--pv-line);
+  --atlas-page: var(--pv-ground);
+  --atlas-surface: var(--pv-paper);
+  --atlas-sunken: var(--pv-wash);
+  --atlas-brand: var(--pv-slate);
+  --atlas-brand-strong: var(--pv-ink);
+  --atlas-brand-action: var(--pv-ink);
+  --atlas-brand-tint: var(--pv-wash);
+  --atlas-brand-wash: var(--pv-wash);
+  --atlas-on-brand: var(--pv-paper);
+  --atlas-accent: var(--pv-coral-ink);
+  --atlas-accent-strong: var(--pv-coral-ink);
+  --atlas-accent-wash: var(--pv-wash);
+  --atlas-caution-wash: var(--pv-paper);
+  --atlas-caution-ink: var(--pv-ink);
+  --atlas-task: var(--pv-slate);
+  --atlas-task-water: var(--pv-slate);
+  --atlas-map-water: var(--pv-wash);
+  color: var(--pv-ink);
+  font-family: var(--pv-sans);
+  accent-color: var(--pv-coral-ink);
+  caret-color: var(--pv-coral-ink);
 }
 
 #monitoring-root button {
@@ -19,18 +44,26 @@
 }
 
 #monitoring-root #monitoring-status { margin: 0; }
+#monitoring-root #monitoring-quality-note {
+  border-color: var(--pv-line);
+  border-radius: 0;
+  background: var(--pv-paper);
+  color: var(--pv-ink-2);
+}
+#monitoring-root #monitoring-quality-note::before { display: none; }
+#monitoring-root #monitoring-quality-note > .icon { color: var(--pv-slate); }
 #monitoring-root .data-note { margin: 0.75rem 0 0; color: var(--muted); font-size: 0.9rem; }
-#monitoring-root .result-count { margin: 0; color: var(--muted); font-size: 0.9rem; }
+#monitoring-root .result-count { margin: 0; color: var(--muted); font: 400 0.75rem/1.5 var(--pv-mono); }
 #monitoring-root .notice-lead { margin: 0; }
 #monitoring-root .atlas-callout > .notice-details { grid-column: 2; margin-top: 0.25rem; }
-#monitoring-root .notice-details summary { display: inline-flex; min-height: 2.75rem; align-items: center; padding: 0.5rem 0; font-weight: 700; cursor: pointer; }
+#monitoring-root .notice-details summary { display: inline-flex; min-height: 2.75rem; align-items: center; padding: 0.5rem 0; color: var(--pv-ink); font-weight: 500; cursor: pointer; }
 #monitoring-root .notice-details summary:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
 #monitoring-root .notice-details p { margin: 0.2rem 0 0; }
-#monitoring-root .empty { padding: 1.25rem; border: 1px dashed var(--atlas-boundary); border-radius: var(--atlas-radius-control); color: var(--muted); text-align: center; }
+#monitoring-root .empty { padding: 1.25rem; border: 1px dashed var(--pv-line); border-radius: 0; color: var(--muted); text-align: center; }
 
 #monitoring-root .atlas-filters.atlas-disclosure {
   margin: var(--atlas-space-5) 0;
-  border-radius: var(--atlas-radius-card);
+  border-radius: 0;
 }
 
 #monitoring-root .atlas-filters.atlas-disclosure > summary {
@@ -68,7 +101,7 @@
 #monitoring-root .atlas-disclosure[open] > summary::after { transform: rotate(-135deg); }
 #monitoring-root .atlas-disclosure > summary:focus-visible { outline-offset: 2px; }
 #monitoring-root .facet-title { flex: 1 1 auto; min-width: 0; overflow-wrap: anywhere; }
-#monitoring-root .facet-count { flex: 0 1 auto; max-width: 50%; color: var(--muted); font-size: 0.9rem; font-weight: 600; text-align: right; white-space: normal; overflow-wrap: anywhere; }
+#monitoring-root .facet-count { flex: 0 1 auto; max-width: 50%; color: var(--muted); font: 400 0.72rem/1.5 var(--pv-mono); text-align: right; white-space: normal; overflow-wrap: anywhere; }
 
 #monitoring-root .facet-controls { display: flex; flex-wrap: wrap; gap: var(--atlas-space-2); margin-top: var(--atlas-space-3); }
 
@@ -88,7 +121,7 @@
 #monitoring-root .institution-map-panel > .atlas-disclosure > .atlas-disclosure__body { padding: var(--atlas-space-3) 0 0; }
 
 #monitoring-root .monitoring-layout { display: grid; min-width: 0; gap: var(--atlas-space-4); }
-#monitoring-root .monitoring-map { box-sizing: border-box; max-width: 100%; min-width: 0; overflow: hidden; border: 1px solid var(--atlas-boundary); border-radius: var(--atlas-radius-control); background: var(--atlas-page); padding: 0.35rem; touch-action: none; cursor: grab; }
+#monitoring-root .monitoring-map { box-sizing: border-box; max-width: 100%; min-width: 0; overflow: hidden; border: 1px solid var(--pv-line); border-radius: 0; background: var(--pv-ground); padding: 0.35rem; touch-action: none; cursor: grab; }
 #monitoring-root .monitoring-map.is-panning { cursor: grabbing; }
 #monitoring-root .monitoring-map-svg { display: block; width: 100%; height: auto; }
 #monitoring-root .monitoring-map-svg .map-sea { fill: var(--atlas-page); }
@@ -128,7 +161,7 @@ body.monitoring-map-expanded #observablehq-header { visibility: hidden; }
 #monitoring-root .monitoring-map-tool { position: relative; display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; width: 2.5rem; height: 2.5rem; min-width: 2.5rem; min-height: 2.5rem; margin: 0; padding: 0; border: 1px solid var(--atlas-boundary); border-radius: var(--atlas-radius-control); background: var(--atlas-surface); color: var(--atlas-ink); }
 #monitoring-root .monitoring-map-tool:hover { border-color: var(--atlas-brand); background: var(--atlas-brand-wash); }
 #monitoring-root .monitoring-map-tool:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
-#monitoring-root .monitoring-map-tool[aria-pressed="true"] { border-color: var(--atlas-task); background: var(--atlas-task); color: var(--atlas-on-brand); }
+#monitoring-root .monitoring-map-tool[aria-pressed="true"] { border-color: var(--pv-ink); background: var(--pv-ink); color: var(--pv-paper); }
 #monitoring-root .monitoring-map-tool__icon { width: 1.25rem; height: 1.25rem; flex: 0 0 auto; pointer-events: none; }
 #monitoring-root .monitoring-map-tool__icon--exit { display: none; }
 #monitoring-root .monitoring-map-frame.is-fullscreen .monitoring-map-tool__icon--enter { display: none; }
@@ -136,22 +169,22 @@ body.monitoring-map-expanded #observablehq-header { visibility: hidden; }
 
 /* Map-tool tooltips use the shared .atlas-tip bubble in design/components.css (data-atlas-tip-pos="left"). */
 #monitoring-root .monitoring-map-legend ul { display: flex; flex-wrap: wrap; gap: 0.3rem 0.95rem; list-style: none; margin: 0.5rem 0 0; padding: 0; font-size: 0.85rem; }
-#monitoring-root .monitoring-legend-toggle { border: 1px solid var(--atlas-boundary); border-radius: var(--atlas-radius-pill); background: var(--surface); color: var(--ink); padding: 0.2rem 0.6rem; font: inherit; font-size: 0.85rem; cursor: pointer; }
+#monitoring-root .monitoring-legend-toggle { border: 1px solid var(--pv-line); border-radius: 0; background: var(--pv-paper); color: var(--ink); padding: 0.2rem 0.6rem; font: inherit; font-size: 0.85rem; cursor: pointer; }
 #monitoring-root .monitoring-legend-toggle[aria-pressed="false"] { background: var(--atlas-sunken); color: var(--muted); border-style: dashed; }
 #monitoring-root .monitoring-legend-toggle[aria-pressed="false"] .monitoring-swatch { opacity: 0.35; }
-#monitoring-root .monitoring-swatch { display: inline-block; width: 0.8rem; height: 0.8rem; margin-right: 0.3rem; border: 1px solid var(--atlas-boundary); border-radius: var(--atlas-radius-pill); vertical-align: -0.05rem; }
+#monitoring-root .monitoring-swatch { display: inline-block; width: 0.8rem; height: 0.8rem; margin-right: 0.3rem; border: 1px solid var(--pv-line); border-radius: 0; vertical-align: -0.05rem; }
 #monitoring-root .monitoring-swatch.mixed { background: var(--surface); border: 2px solid var(--atlas-text); }
 #monitoring-root .monitoring-map-details { margin-top: 0.6rem; }
-#monitoring-root .map-details-card { border: 1px solid var(--line); border-radius: var(--atlas-radius-control); padding: 0.6rem 0.75rem; background: var(--surface); }
+#monitoring-root .map-details-card { border: 1px solid var(--pv-line); border-radius: 0; padding: 0.6rem 0.75rem; background: var(--pv-paper); }
 #monitoring-root .map-details-head { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; justify-content: space-between; }
 #monitoring-root .map-details-head h2 { margin: 0; font-size: 1rem; }
 #monitoring-root .map-details-actions { display: flex; flex-wrap: wrap; gap: 0.4rem; }
-#monitoring-root .map-details-actions button { border: 1px solid var(--brand); border-radius: var(--atlas-radius-control); background: var(--surface); color: var(--brand); padding: 0.45rem 0.8rem; font: inherit; font-size: 0.9rem; font-weight: 700; cursor: pointer; }
+#monitoring-root .map-details-actions button { min-height: 2.5rem; border: 1px solid var(--pv-ink); border-radius: 0; background: var(--pv-paper); color: var(--pv-ink); padding: 0.45rem 0.8rem; font: inherit; font-size: 0.9rem; font-weight: 500; cursor: pointer; }
 
 #monitoring-root .monitoring-table-wrap { max-width: 100%; min-width: 0; overflow-x: auto; }
 #monitoring-root .monitoring-table, #monitoring-root .gaps-table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
 #monitoring-root .monitoring-table th, #monitoring-root .monitoring-table td, #monitoring-root .gaps-table th, #monitoring-root .gaps-table td { padding: 0.55rem; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
-#monitoring-root .monitoring-table th, #monitoring-root .gaps-table th { background: var(--atlas-brand-wash); }
+#monitoring-root .monitoring-table th, #monitoring-root .gaps-table th { background: var(--pv-ground); color: var(--pv-ink-2); font: 400 0.7rem/1.5 var(--pv-mono); }
 #monitoring-root .gaps-cell { text-align: center !important; font-variant-numeric: tabular-nums; }
 
 #monitoring-root .monitoring-download { display: flex; flex-wrap: wrap; gap: var(--atlas-space-2); align-items: center; margin: 0 0 0.6rem; }

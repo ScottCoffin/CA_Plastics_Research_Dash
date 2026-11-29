@@ -72,10 +72,9 @@ DISCLOSURE_TITLES = {
 def test_page_header_and_static_caveat_use_shared_components() -> None:
     page = PAGE.read_text(encoding="utf-8")
     assert '<header class="atlas-page-head">' in page
-    assert 'class="atlas-page-head__eyebrow"' in page
+    assert 'class="atlas-page-head__eyebrow"' not in page
     assert 'class="atlas-page-head__lead"' in page
     assert '<h1 id="monitoring">Monitoring</h1>' in page
-    assert 'href="#i-drop"' in page
     assert 'id="monitoring-status"' in page
 
     note = re.search(
