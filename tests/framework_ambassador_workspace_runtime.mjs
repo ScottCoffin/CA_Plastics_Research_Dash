@@ -45,6 +45,7 @@ const cases = [
 
 check("email links: settings hash and the reminder's region and case", () => {
   assert.deepEqual(deepLinkFrom("", "#notifications"), {region: null, caseId: null, screen: "settings"});
+  assert.deepEqual(deepLinkFrom("", "#settings"), {region: null, caseId: null, screen: "settings"});
   assert.deepEqual(deepLinkFrom("?region=norway&case=amb-0123456789ab", ""), {
     region: "norway",
     caseId: "amb-0123456789ab",

@@ -14,6 +14,7 @@ export interface RenderedMail {
 }
 
 const REGION_NAMES: Record<string, string> = { california: "California", norway: "Norway", belgium: "Belgium" };
+export const BRAND_LOGO_URL = "https://plastiverse.live/assets/apple-touch-icon.png";
 
 /** Display name of a region slug (falls back to the slug). */
 export function regionName(region: string): string {
@@ -27,6 +28,38 @@ export function escapeHtml(value: string): string {
     .replace(/>/g, "&gt;")
     .replace(/"/g, "&quot;")
     .replace(/'/g, "&#39;");
+}
+
+/** Confirmation page for the one-time links in sign-in and sign-up emails. */
+export function verifyLinkHtml(token: string): string {
+  // A no-referrer document policy makes browsers send Origin: null on form POSTs.
+  // Use the API origin alone for the form, and suppress the logo's referrer entirely.
+  return `<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="strict-origin">
+  <title>Continue to Plastiverse</title>
+  <style>
+    body { margin: 0; padding: 24px; background: #FFF8DF; color: #17263D; font: 16px/1.5 system-ui, sans-serif; }
+    main { max-width: 480px; margin: 8vh auto 0; background: #FFFFFF; }
+    header { display: flex; align-items: center; gap: 12px; padding: 16px 24px; background: #17263D; color: #FFFFFF; }
+    form { padding: 24px; }
+    button { padding: 12px 20px; border: 0; border-radius: 6px; background: #C53E39; color: #FFFFFF; font: inherit; font-weight: 700; cursor: pointer; }
+    button:focus-visible { outline: 2px solid #17263D; outline-offset: 3px; }
+  </style>
+</head>
+<body>
+  <main>
+    <header><img src="${BRAND_LOGO_URL}" referrerpolicy="no-referrer" width="48" height="48" alt=""><strong>Plastiverse Live</strong></header>
+    <form method="post" action="/auth/verify">
+      <input type="hidden" name="token" value="${escapeHtml(token)}">
+      <button type="submit">Continue to Plastiverse</button>
+    </form>
+  </main>
+</body>
+</html>`;
 }
 
 /** RFC 8058 one-click unsubscribe headers. Only for non-essential mail (never the sign-in link). */

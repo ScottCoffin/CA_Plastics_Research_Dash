@@ -4,7 +4,7 @@ import { REGIONS, type Region, institutionDisplayName, institutionName, isRegion
 import type { Fetch } from "./outbound";
 import { SESSION_COOKIE, SESSION_MAX_AGE_S, clearSessionCookie, json, readCookie, redirect, sessionCookie } from "./http";
 import { chooseSender } from "./mail";
-import { transactionalMailHtml } from "./templates";
+import { BRAND_LOGO_URL, transactionalMailHtml, verifyLinkHtml } from "./templates";
 import { countInvitationSignup, inviteHashOf } from "./invitations";
 import { markSignedIn, queueWelcome } from "./notifications";
 import { EMAIL_LIMIT, IP_LIMIT, withinRateLimit } from "./rate_limit";
@@ -232,15 +232,19 @@ async function confirmUnlistedEmail(
   return true;
 }
 
-/** GET /auth/verify?token= : single-use link, then a session cookie and a redirect to the workspace. */
-export async function handleVerify(url: URL, env: Env, ctx: Ctx): Promise<Response> {
+/** GET previews the emailed link; POST claims it and finishes sign-in or email confirmation. */
+export async function handleVerify(url: URL, request: Request, env: Env, ctx: Ctx): Promise<Response> {
+  const privacyHeaders = { "Referrer-Policy": "no-referrer" };
   const failure = (): Response => {
     const target = new URL(env.WORKSPACE_URL);
     target.searchParams.set("signin", "failed");
-    return redirect(target.toString());
+    return redirect(target.toString(), privacyHeaders);
   };
-  const token = url.searchParams.get("token") ?? "";
-  if (!/^[A-Za-z0-9_-]{43}$/.test(token)) return failure();
+  const preview = request.method === "GET";
+  const token = preview
+    ? url.searchParams.get("token")
+    : (await request.formData().catch(() => null))?.get("token");
+  if (typeof token !== "string" || !/^[A-Za-z0-9_-]{43}$/.test(token)) return failure();
 
   const tokenHash = await sha256Hex(token);
   const link = await env.DB.prepare(
@@ -250,6 +254,21 @@ export async function handleVerify(url: URL, env: Env, ctx: Ctx): Promise<Respon
     .bind(tokenHash, ctx.now)
     .first<MagicLinkRow>();
   if (!link || !link.email) return failure();
+
+  if (preview) {
+    const workspaceOrigin = new URL(env.WORKSPACE_URL).origin;
+    return new Response(verifyLinkHtml(token), {
+      headers: {
+        ...privacyHeaders,
+        "Content-Type": "text/html; charset=utf-8",
+        "Cache-Control": "no-store",
+        "Content-Security-Policy":
+          `default-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'self' ${workspaceOrigin}; ` +
+          `img-src ${BRAND_LOGO_URL}; style-src 'unsafe-inline'`,
+        "X-Content-Type-Options": "nosniff",
+      },
+    });
+  }
 
   // Claim atomically: only one request can change used_at from NULL.
   const claimed = await env.DB.prepare(
@@ -265,7 +284,7 @@ export async function handleVerify(url: URL, env: Env, ctx: Ctx): Promise<Respon
     if (!ok) return failure();
     const target = new URL(env.WORKSPACE_URL);
     target.searchParams.set("signup", "pending_review");
-    return redirect(target.toString());
+    return redirect(target.toString(), privacyHeaders);
   }
 
   let ambassadorId: string;
@@ -301,7 +320,7 @@ export async function handleVerify(url: URL, env: Env, ctx: Ctx): Promise<Respon
   if (firstJoin) await countInvitationSignup(env.DB, link.invite_hash, ambassadorId);
 
   const cookie = await createSession(env, ambassadorId, ctx.now);
-  return redirect(env.WORKSPACE_URL, { "Set-Cookie": sessionCookie(cookie) });
+  return redirect(env.WORKSPACE_URL, { ...privacyHeaders, "Set-Cookie": sessionCookie(cookie) });
 }
 
 /** Resolves the signed session cookie to an active ambassador, or null. */

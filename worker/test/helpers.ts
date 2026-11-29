@@ -129,8 +129,17 @@ export async function outboxCount(): Promise<number> {
   return row?.n ?? 0;
 }
 
-export function verify(token: string): Promise<Response> {
-  return SELF.fetch(`${SITE}/auth/verify?token=${token}`, { redirect: "manual" });
+export function previewVerify(token: string): Promise<Response> {
+  return SELF.fetch(`${env.PUBLIC_API_URL}/auth/verify?token=${token}`, { redirect: "manual" });
+}
+
+export function verify(token: string, origin?: string): Promise<Response> {
+  return SELF.fetch(`${env.PUBLIC_API_URL}/auth/verify`, {
+    method: "POST",
+    headers: origin === undefined ? {} : { Origin: origin },
+    body: new URLSearchParams({ token }),
+    redirect: "manual",
+  });
 }
 
 /** Cookie pair ("name=value") from a Set-Cookie header, for replaying in later requests. */

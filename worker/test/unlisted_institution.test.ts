@@ -2,7 +2,7 @@ import { SELF, env } from "cloudflare:test";
 import { describe, expect, it, vi } from "vitest";
 import { runCleanup } from "../src/cleanup";
 import { isTrustedDomain, trustedSuffixes } from "../src/eligibility";
-import { latestToken, seedAmbassador } from "./helpers";
+import { latestToken, seedAmbassador, verify } from "./helpers";
 
 // Unlisted institutions (AMB-1, owner decision 2026-11-26, QUESTIONS AMB-UNLISTED-EMAIL). A person whose ORCID and
 // OpenAlex records link no eligible institution proposes an institution with its email domain. A trusted public-sector
@@ -76,7 +76,7 @@ async function confirmEmail(email: string, domain = OEHHA): Promise<Response> {
   const signup = await signupCookieFor(domain);
   const res = await send("POST", "/signup/email", { email, turnstileToken: "good-token" }, signup);
   expect(res.status).toBe(200);
-  return SELF.fetch(`${API}/auth/verify?token=${await latestToken()}`, { redirect: "manual" });
+  return verify(await latestToken());
 }
 
 async function proposalRow(): Promise<Record<string, unknown>> {
@@ -190,7 +190,7 @@ describe("unlisted institution: verify, ORCID and queue", () => {
   it("the signup cookie stops working once the email is confirmed", async () => {
     const signup = await signupCookieFor(OEHHA);
     expect((await send("POST", "/signup/email", { email: "ana@oehha.ca.gov", turnstileToken: "good-token" }, signup)).status).toBe(200);
-    expect((await SELF.fetch(`${API}/auth/verify?token=${await latestToken()}`, { redirect: "manual" })).status).toBe(302);
+    expect((await verify(await latestToken())).status).toBe(302);
     const after = await send("POST", "/signup/email", { email: "ana@oehha.ca.gov", turnstileToken: "good-token" }, signup);
     expect(after.status).toBe(401);
   });
@@ -198,7 +198,7 @@ describe("unlisted institution: verify, ORCID and queue", () => {
   it("a reused confirmation link is refused", async () => {
     const link = await confirmEmail("ana@oehha.ca.gov");
     expect(link.status).toBe(302);
-    const again = await SELF.fetch(`${API}/auth/verify?token=${await latestToken()}`, { redirect: "manual" });
+    const again = await verify(await latestToken());
     expect(new URL(again.headers.get("Location") ?? "https://invalid.example/").searchParams.get("signin")).toBe("failed");
   });
 

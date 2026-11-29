@@ -6,6 +6,7 @@ import {
   allowedDomains,
   offeredRegionSlugs,
   apiUrl,
+  orcidStartUrl,
   checkEmail,
   checkInstitutions,
   checkProfile,
@@ -55,14 +56,31 @@ check("query state router reads only the three known values", () => {
   assert.equal(routeFromSearch(undefined), null);
 });
 
-check("the query is removed and the hash kept", () => {
+check("the auth query is removed and workspace navigation remains", () => {
   assert.equal(stripQuery("https://plastiverse.live/ambassadors/?signup=orcid#regions"), "https://plastiverse.live/ambassadors/#regions");
   assert.equal(stripQuery("https://plastiverse.live/ambassadors?signin=failed"), "https://plastiverse.live/ambassadors");
+  assert.equal(stripQuery("https://plastiverse.live/ambassadors?signin=orcid#notifications"), "https://plastiverse.live/ambassadors#notifications");
+  assert.equal(
+    stripQuery("https://plastiverse.live/ambassadors?region=norway&case=amb-0123456789ab&signin=orcid"),
+    "https://plastiverse.live/ambassadors?region=norway&case=amb-0123456789ab",
+  );
 });
 
 check("one API base for every Worker call", () => {
   assert.equal(apiUrl("/signup/profile"), "https://api.plastiverse.live/signup/profile");
   assert.equal(apiUrl("/orcid/start"), "https://api.plastiverse.live/orcid/start");
+});
+
+check("ORCID start sends the workspace destination explicitly", () => {
+  const workspace = "https://plastiverse.live/ambassadors";
+  const destination = (suffix) => new URL(orcidStartUrl(workspace + suffix)).searchParams.get("return_to");
+  assert.equal(destination("#notifications"), "/ambassadors#notifications");
+  assert.equal(destination("/#settings"), "/ambassadors/#settings");
+  assert.equal(
+    destination("?region=norway&case=amb-0123456789ab&signin=failed&next=https://evil.com#regions"),
+    "/ambassadors?region=norway&case=amb-0123456789ab",
+  );
+  assert.equal(orcidStartUrl(workspace + "?signin=failed#regions"), apiUrl("/orcid/start"));
 });
 
 check("offered regions are read from the live region index in its display order", () => {

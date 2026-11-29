@@ -45,8 +45,12 @@ export async function handle(
   now: number = Date.now(),
   fetchImpl: Fetch = liveFetch,
 ): Promise<Response> {
+  const url = new URL(request.url);
   const origin = request.headers.get("Origin");
-  if (origin !== null && origin !== env.ALLOWED_ORIGIN) return json({ ok: false, error: "origin_not_allowed" }, 403);
+  // The email confirmation form posts from the API itself. Other endpoints keep the site CORS policy.
+  const verifyPost = url.pathname === "/auth/verify" && request.method === "POST";
+  const allowedOrigin = verifyPost ? new URL(env.PUBLIC_API_URL).origin : env.ALLOWED_ORIGIN;
+  if (origin !== null && origin !== allowedOrigin) return json({ ok: false, error: "origin_not_allowed" }, 403);
   const withCors = (res: Response): Response => {
     if (origin !== null) for (const [k, v] of Object.entries(corsHeaders(origin))) res.headers.set(k, v);
     return res;
@@ -54,7 +58,6 @@ export async function handle(
 
   if (request.method === "OPTIONS") return withCors(new Response(null, { status: 204 }));
 
-  const url = new URL(request.url);
   const ctx: Ctx = { now, fetch: fetchImpl };
   const methodNotAllowed = (): Response => withCors(json({ ok: false, error: "method_not_allowed" }, 405));
   try {
@@ -63,13 +66,12 @@ export async function handle(
         if (request.method !== "POST") return methodNotAllowed();
         return withCors(await handleStart(request, env, ctx));
       case "/auth/verify":
-        // Opened from the email link: a top-level GET with no Origin header, so CORS does not apply.
-        if (request.method !== "GET") return json({ ok: false, error: "method_not_allowed" }, 405);
-        return handleVerify(url, env, ctx);
+        if (request.method !== "GET" && request.method !== "POST") return json({ ok: false, error: "method_not_allowed" }, 405);
+        return await handleVerify(url, request, env, ctx);
       case "/orcid/start":
         // Top-level navigation from the site; redirects to ORCID. No CORS.
         if (request.method !== "GET") return json({ ok: false, error: "method_not_allowed" }, 405);
-        return handleOrcidStart(env, ctx);
+        return handleOrcidStart(url, env, ctx);
       case "/orcid/callback":
         // Top-level redirect back from ORCID. No CORS.
         if (request.method !== "GET") return json({ ok: false, error: "method_not_allowed" }, 405);

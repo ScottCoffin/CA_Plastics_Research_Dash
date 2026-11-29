@@ -98,7 +98,7 @@ export function deepLinkFrom(search, hash) {
   return {
     region: region && /^[a-z0-9_-]{1,40}$/.test(region) ? region : null,
     caseId: caseId && /^amb-[0-9a-f]{12}$/.test(caseId) ? caseId : null,
-    screen: hash === "#notifications" ? "settings" : null,
+    screen: hash === "#notifications" || hash === "#settings" ? "settings" : null,
   };
 }
 

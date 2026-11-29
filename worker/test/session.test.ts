@@ -1,16 +1,40 @@
-import { env } from "cloudflare:test";
+import { SELF, env } from "cloudflare:test";
 import { describe, expect, it } from "vitest";
-import { api, latestToken, me, signIn, startSignIn, verify } from "./helpers";
+import { api, latestToken, me, previewVerify, signIn, startSignIn, verify } from "./helpers";
 
 const WORKSPACE = "https://plastiverse.live/ambassadors";
 
-describe("GET /auth/verify (single-use, expiring links)", () => {
-  it("signs in once, redirects to the workspace and sets the session cookie", async () => {
+describe("/auth/verify (single-use, expiring links)", () => {
+  it("previews the link on repeated GETs without using it or creating a session, then redeems by POST", async () => {
     await startSignIn("once@niva.no", "norway");
-    const res = await verify(await latestToken());
+    const token = await latestToken();
+    for (let i = 0; i < 2; i++) {
+      const page = await previewVerify(token);
+      expect(page.status).toBe(200);
+      expect(page.headers.get("Content-Type")).toBe("text/html; charset=utf-8");
+      expect(page.headers.get("Cache-Control")).toBe("no-store");
+      expect(page.headers.get("Referrer-Policy")).toBe("no-referrer");
+      expect(page.headers.get("Content-Security-Policy")).toContain("frame-ancestors 'none'");
+      expect(page.headers.get("Set-Cookie")).toBeNull();
+      const html = await page.text();
+      expect(html).toContain('<form method="post" action="/auth/verify">');
+      expect(html).toContain(`name="token" value="${token}"`);
+      expect(html).toContain('<button type="submit">Continue to Plastiverse</button>');
+      expect(html).not.toContain("<script");
+    }
+    expect(await env.DB.prepare("SELECT used_at, email FROM magic_links").first()).toEqual({
+      used_at: null, email: "once@niva.no",
+    });
+    expect(await env.DB.prepare("SELECT id_hash FROM sessions").first()).toBeNull();
+    expect(await env.DB.prepare("SELECT action FROM audit_log WHERE action = 'auth.verify'").first()).toBeNull();
+    const res = await verify(token, env.PUBLIC_API_URL);
     expect(res.status).toBe(302);
     expect(res.headers.get("Location")).toBe(WORKSPACE);
     expect(res.headers.get("Set-Cookie")).toContain("__Host-plastiverse_session=");
+    expect(await env.DB.prepare("SELECT used_at, email FROM magic_links").first()).toEqual({
+      used_at: expect.any(Number), email: null,
+    });
+    expect(await env.DB.prepare("SELECT action FROM audit_log WHERE action = 'auth.verify'").first()).not.toBeNull();
   });
 
   it("refuses a second use of the same link", async () => {
@@ -22,22 +46,44 @@ describe("GET /auth/verify (single-use, expiring links)", () => {
     expect(second.status).toBe(302);
     expect(second.headers.get("Location")).toBe(`${WORKSPACE}?signin=failed`);
     expect(second.headers.get("Set-Cookie")).toBeNull();
+    expect((await previewVerify(token)).headers.get("Location")).toBe(`${WORKSPACE}?signin=failed`);
   });
 
-  it("refuses an expired link", async () => {
+  it("refuses an expired link on GET and POST", async () => {
     await startSignIn("late@niva.no", "norway");
     const token = await latestToken();
     await env.DB.prepare("UPDATE magic_links SET expires_at = 0").run();
-    const res = await verify(token);
-    expect(res.headers.get("Location")).toBe(`${WORKSPACE}?signin=failed`);
-    expect(res.headers.get("Set-Cookie")).toBeNull();
+    for (const res of [await previewVerify(token), await verify(token)]) {
+      expect(res.status).toBe(302);
+      expect(res.headers.get("Location")).toBe(`${WORKSPACE}?signin=failed`);
+      expect(res.headers.get("Set-Cookie")).toBeNull();
+    }
   });
 
   it("refuses an unknown or malformed token without leaking which", async () => {
-    const res = await verify("x".repeat(43));
+    const res = await previewVerify("x".repeat(43));
     expect(res.headers.get("Location")).toBe(`${WORKSPACE}?signin=failed`);
-    const malformed = await verify("short");
+    const malformed = await previewVerify("short");
     expect(malformed.headers.get("Location")).toBe(`${WORKSPACE}?signin=failed`);
+  });
+
+  it.each(["https://evil.example", "https://plastiverse.live", "null"])("rejects a form POST with Origin %s before claiming", async (origin) => {
+    await startSignIn("origin@niva.no");
+    const token = await latestToken();
+    const res = await verify(token, origin);
+    expect(res.status).toBe(403);
+    expect(res.headers.get("Set-Cookie")).toBeNull();
+    expect((await previewVerify(token)).status).toBe(200);
+  });
+
+  it("takes the POST token from the form, never the query string", async () => {
+    await startSignIn("query@niva.no");
+    const token = await latestToken();
+    const res = await SELF.fetch(`${env.PUBLIC_API_URL}/auth/verify?token=${token}`, {
+      method: "POST", body: new URLSearchParams(), redirect: "manual",
+    });
+    expect(res.headers.get("Location")).toBe(`${WORKSPACE}?signin=failed`);
+    expect((await previewVerify(token)).status).toBe(200);
   });
 
   it("creates one ambassador per address, even across sign-ins", async () => {

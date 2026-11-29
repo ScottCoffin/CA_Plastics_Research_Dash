@@ -1,11 +1,11 @@
 // ORCID-first sign-up on /ambassadors (AMB-1 front end slice 2a; docs/AMBASSADORS_SPEC.md section 13).
 // The static markup is in ambassadors.md (#amb-signup). This module reads the query state, calls the Worker and
 // draws the steps. Pure helpers are exported for tests/framework_ambassador_signup_runtime.mjs and stay free of DOM
-// access at import time. Nothing personal is stored: no email in localStorage, and the query string is removed
+// access at import time. Nothing personal is stored: no email in localStorage, and auth status is removed
 // from the URL after it is read.
 import {globalDataUrl} from "./atlas.js";
 import {ATLAS_REGIONS} from "./region_registry.js";
-import {activeRegions, mountWorkspace} from "./ambassador_workspace.js";
+import {activeRegions, deepLinkFrom, mountWorkspace} from "./ambassador_workspace.js";
 
 /** The one API base. Every Worker call goes through apiUrl() and api() below. */
 export const API_BASE = "https://api.plastiverse.live";
@@ -66,6 +66,21 @@ export function apiUrl(path) {
   return `${API_BASE}${path}`;
 }
 
+/** Pass the requested workspace view explicitly, including a settings fragment. */
+export function orcidStartUrl(href) {
+  const page = new URL(href);
+  const {region, caseId, screen} = deepLinkFrom(page.search, page.hash);
+  const start = new URL(apiUrl("/orcid/start"));
+  if (region || caseId || screen) {
+    page.search = "";
+    if (region) page.searchParams.set("region", region);
+    if (caseId) page.searchParams.set("case", caseId);
+    if (!screen) page.hash = "";
+    start.searchParams.set("return_to", page.pathname + page.search + page.hash);
+  }
+  return start.href;
+}
+
 /** Query state on page load: "signup" (ORCID returned, step flow), "signin" (ORCID sign-in), "failed",
  *  "pending_review" (email confirmed, waiting for a moderator), or null. */
 export function routeFromSearch(search) {
@@ -78,10 +93,11 @@ export function routeFromSearch(search) {
   return null;
 }
 
-/** The same URL with the query string removed (the hash is kept). */
+/** Removes auth status while leaving the workspace's query and fragment available. */
 export function stripQuery(href) {
   const url = new URL(href);
-  url.search = "";
+  url.searchParams.delete("signin");
+  url.searchParams.delete("signup");
   return url.href;
 }
 
@@ -623,7 +639,7 @@ function showMessage(title, text, actions = "") {
   setStatus(title);
 }
 
-const orcidLink = (label) => `<a class="btn solid" href="${apiUrl("/orcid/start")}">${esc(label)}</a>`;
+const orcidLink = (label) => `<a class="btn solid" href="${esc(orcidStartUrl(location.href))}">${esc(label)}</a>`;
 const retryButton = '<button type="button" class="btn" data-action="retry">Try again</button>';
 
 function showFailed() {
@@ -884,7 +900,7 @@ async function mountSignupFlow(root, report) {
   statusEl = root.querySelector("#amb-signup-status");
   if (!panel || !body) return;
   root.querySelectorAll("[data-orcid-start]").forEach((link) => {
-    link.href = apiUrl("/orcid/start");
+    link.href = orcidStartUrl(location.href);
   });
 
   panel.addEventListener("submit", (event) => {

@@ -2,7 +2,7 @@ import { SELF, env } from "cloudflare:test";
 import { describe, expect, it } from "vitest";
 import { keyedHash, sha256Hex } from "../src/crypto";
 import norway from "../../site/data/norway/ambassador_institutions.json";
-import { latestToken, network, outboxCount } from "./helpers";
+import { latestToken, network, outboxCount, previewVerify, seedAmbassador, verify } from "./helpers";
 
 // ORCID-first sign-up (AMB-1 slice 2a). ORCID, OpenAlex and Turnstile are answered by the fake network in
 // helpers.ts; any other outbound request throws.
@@ -86,8 +86,10 @@ function location(res: Response): URL {
   return new URL(res.headers.get("Location") ?? "https://invalid.example/");
 }
 
-async function startOrcid(): Promise<{ state: string; nonce: string }> {
-  const res = await SELF.fetch(`${API}/orcid/start`, { redirect: "manual" });
+async function startOrcid(destination?: string): Promise<{ state: string; nonce: string }> {
+  const url = new URL(`${API}/orcid/start`);
+  if (destination !== undefined) url.searchParams.set("return_to", destination);
+  const res = await SELF.fetch(url, { redirect: "manual" });
   if (res.status !== 302) throw new Error(`orcid start ${res.status}`);
   return { state: location(res).searchParams.get("state") ?? "", nonce: pair(res, NONCE) };
 }
@@ -123,7 +125,7 @@ function emailProof(signup: string, email: string, turnstileToken = "good-token"
 }
 
 async function verifyLatestLink(): Promise<Response> {
-  return SELF.fetch(`${API}/auth/verify?token=${await latestToken()}`, { redirect: "manual" });
+  return verify(await latestToken());
 }
 
 /** The whole flow for one institutional address. Returns the session cookie pair. */
@@ -195,6 +197,52 @@ describe("ORCID start and callback", () => {
     const res = await callback(state, nonce);
     expect(location(res).searchParams.get("signin")).toBe("failed");
     expect(hasCookie(res, SIGNUP)).toBe(false);
+  });
+
+  it.each([
+    ["/ambassadors#notifications", "?signin=orcid#notifications"],
+    ["/ambassadors/#settings", "?signin=orcid#settings"],
+    ["/ambassadors?region=norway&case=amb-0123456789ab", "?region=norway&case=amb-0123456789ab&signin=orcid"],
+  ])("returns a signed-in ambassador to %s", async (destination, suffix) => {
+    await seedAmbassador({ orcid: ORCID });
+    const { state, nonce } = await startOrcid(destination);
+    const res = await callback(state, nonce);
+    expect(location(res).href).toBe(WORKSPACE + suffix);
+    expect((await send("GET", "/me", undefined, pair(res, SESSION))).status).toBe(200);
+    expect(res.headers.getSetCookie().find((cookie) => cookie.startsWith(`${NONCE}=`))).toContain("Max-Age=0");
+  });
+
+  it.each([
+    "//evil.com",
+    "https://evil.com",
+    "/ambassadors@evil",
+    "javascript:alert(1)",
+    "/ambassadors/../other",
+    "/ambassadors/%2f..%2f",
+    "/\\evil.com/ambassadors",
+    "/ambassadors?next=https://evil.com",
+    "/ambassadors?region=atlantis",
+    "/ambassadors?region=norway&region=belgium",
+    "/ambassadors?case=invalid",
+    "/ambassadors#other",
+  ])("falls back to the workspace home for %s", async (destination) => {
+    await seedAmbassador({ orcid: ORCID });
+    const { state, nonce } = await startOrcid(destination);
+    const res = await callback(state, nonce);
+    expect(location(res).href).toBe(`${WORKSPACE}?signin=orcid`);
+    expect(hasCookie(res, SESSION)).toBe(true);
+  });
+
+  it("binds the destination to the original state and the browser nonce", async () => {
+    await seedAmbassador({ orcid: ORCID });
+    const { state, nonce } = await startOrcid("/ambassadors#notifications");
+    const tampered = nonce.replace("notifications", "settings");
+    expect(tampered).not.toBe(nonce);
+    const rejected = await callback(state, tampered);
+    expect(location(rejected).href).toBe(`${WORKSPACE}?signin=failed`);
+    expect(hasCookie(rejected, SESSION)).toBe(false);
+    expect(network.orcidTokenForms).toHaveLength(0);
+    expect(location(await callback(state, nonce)).hash).toBe("#notifications");
   });
 });
 
@@ -344,6 +392,10 @@ describe("email proof, activation and profile", () => {
         "If you did not ask for this, ignore this message.",
     );
 
+    const preview = await previewVerify(await latestToken());
+    expect(preview.status).toBe(200);
+    expect(preview.headers.get("Set-Cookie")).toBeNull();
+    expect(await env.DB.prepare("SELECT status, email FROM ambassadors").first()).toEqual({ status: "pending", email: null });
     const verified = await verifyLatestLink();
     expect(verified.status).toBe(302);
     expect(location(verified).searchParams.get("signin")).toBeNull();

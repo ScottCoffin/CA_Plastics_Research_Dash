@@ -26,6 +26,7 @@ export const TERMS_VERSION = "v1";
 const ORCID_STATE_TTL_MS = 10 * 60 * 1000;
 const SIGNUP_TTL_MS = SIGNUP_MAX_AGE_S * 1000;
 const TOKEN_RE = /^[A-Za-z0-9_-]{43}$/;
+const CASE_ID_RE = /^amb-[0-9a-f]{12}$/;
 const MAX_PROPOSALS = 10;
 
 interface SignupRow {
@@ -43,8 +44,29 @@ export function orcidRedirectUri(env: Env): string {
   return `${env.PUBLIC_API_URL}/orcid/callback`;
 }
 
-function workspaceUrl(env: Env, params: Record<string, string>): string {
-  const target = new URL(env.WORKSPACE_URL);
+/** Accept only root-relative links to the workspace page and its supported views. */
+function workspaceDestination(home: URL, destination: string): URL | null {
+  if (destination.length > 512 || !destination.startsWith("/") || destination.startsWith("//")) return null;
+  const [path] = destination.split(/[?#]/, 1);
+  if (path.replace(/\/$/, "") !== home.pathname.replace(/\/$/, "")) return null;
+
+  const incoming = new URL(destination, home);
+  if (incoming.hash && incoming.hash !== "#notifications" && incoming.hash !== "#settings") return null;
+  const params = new URLSearchParams();
+  for (const [key, value] of incoming.searchParams) {
+    if (params.has(key)) return null;
+    if (!((key === "region" && isRegion(value)) || (key === "case" && CASE_ID_RE.test(value)))) return null;
+    params.set(key, value);
+  }
+  const target = new URL(home);
+  target.search = params.toString();
+  target.hash = incoming.hash;
+  return target;
+}
+
+function workspaceUrl(env: Env, params: Record<string, string>, destination = ""): string {
+  const home = new URL(env.WORKSPACE_URL);
+  const target = workspaceDestination(home, destination) ?? home;
   for (const [k, v] of Object.entries(params)) target.searchParams.set(k, v);
   return target.toString();
 }
@@ -72,17 +94,22 @@ async function currentSignup(request: Request, env: Env, now: number): Promise<S
     .first<SignupRow>();
 }
 
-/** GET /orcid/start: state and a browser-binding nonce, both stored only as hashes; then redirect to ORCID. */
-export async function handleOrcidStart(env: Env, ctx: Ctx): Promise<Response> {
+/** GET /orcid/start: store state and the browser-binding cookie as hashes, then redirect to ORCID. */
+export async function handleOrcidStart(url: URL, env: Env, ctx: Ctx): Promise<Response> {
   const clientId = requireSecret(env.ORCID_CLIENT_ID, "ORCID_CLIENT_ID");
   const state = randomToken(32);
   const nonce = randomToken(32);
+  const destination = workspaceDestination(new URL(env.WORKSPACE_URL), url.searchParams.get("return_to") ?? "");
+  // Hash the entire cookie in the existing nonce column to bind the destination to this OAuth state.
+  const nonceCookie = destination
+    ? `${nonce}.${encodeURIComponent(destination.pathname + destination.search + destination.hash)}`
+    : nonce;
   await env.DB.prepare("DELETE FROM orcid_states WHERE expires_at < ?1").bind(ctx.now).run();
   await env.DB.prepare("INSERT INTO orcid_states (state_hash, nonce_hash, created_at, expires_at) VALUES (?1, ?2, ?3, ?4)")
-    .bind(await sha256Hex(state), await sha256Hex(nonce), ctx.now, ctx.now + ORCID_STATE_TTL_MS)
+    .bind(await sha256Hex(state), await sha256Hex(nonceCookie), ctx.now, ctx.now + ORCID_STATE_TTL_MS)
     .run();
   return redirect(orcidAuthorizeUrl(clientId, orcidRedirectUri(env), state), {
-    "Set-Cookie": hostCookie(ORCID_NONCE_COOKIE, nonce, ORCID_NONCE_MAX_AGE_S),
+    "Set-Cookie": hostCookie(ORCID_NONCE_COOKIE, nonceCookie, ORCID_NONCE_MAX_AGE_S),
   });
 }
 
@@ -99,14 +126,15 @@ export async function handleOrcidCallback(url: URL, request: Request, env: Env, 
   };
   const state = url.searchParams.get("state") ?? "";
   const code = url.searchParams.get("code") ?? "";
-  const nonce = readCookie(request, ORCID_NONCE_COOKIE) ?? "";
+  const nonceCookie = readCookie(request, ORCID_NONCE_COOKIE) ?? "";
+  const [nonce] = nonceCookie.split(".", 1);
   if (url.searchParams.has("error") || !TOKEN_RE.test(state) || !TOKEN_RE.test(nonce) || !code || code.length > 512) {
     return fail();
   }
   const claimed = await env.DB.prepare(
     "DELETE FROM orcid_states WHERE state_hash = ?1 AND nonce_hash = ?2 AND expires_at > ?3",
   )
-    .bind(await sha256Hex(state), await sha256Hex(nonce), ctx.now)
+    .bind(await sha256Hex(state), await sha256Hex(nonceCookie), ctx.now)
     .run();
   if (claimed.meta.changes !== 1) return fail();
 
@@ -134,8 +162,10 @@ export async function handleOrcidCallback(url: URL, request: Request, env: Env, 
   await audit(env.DB, ctx.now, "signup.orcid", await sha256Hex(orcid), { status: row.status });
 
   if (row.status === "active") {
-    const res = redirect(workspaceUrl(env, { signin: "orcid" }));
+    const destination = decodeURIComponent(nonceCookie.slice(nonce.length + 1));
+    const res = redirect(workspaceUrl(env, { signin: "orcid" }, destination));
     res.headers.append("Set-Cookie", await sessionSetCookie(env, row.id, ctx.now));
+    res.headers.append("Set-Cookie", hostCookie(ORCID_NONCE_COOKIE, "", 0));
     return res;
   }
   if (row.review_state === "pending_review") {
