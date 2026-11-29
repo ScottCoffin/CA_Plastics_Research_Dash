@@ -283,8 +283,10 @@ export function sortNodes(nodes, key = "works", direction = "desc") {
 // A host page can prefix the keys (hashPrefix, e.g. "gv." gives #gv.g=...) so other keys in the same
 // hash (explore's scope= and view=) coexist with the viewer's.
 const NODE_ID = /^[A-Za-z0-9]{1,24}$/;
+export const MODES = Object.freeze(["focus", "whole"]);
 const HASH_PREFIX = /^[A-Za-z0-9_.-]{0,16}$/;
-export const GRAPH_HASH_KEYS = Object.freeze(["g", "n", "z", "x", "y"]);
+export const GRAPH_HASH_KEYS = Object.freeze(["g", "n", "z", "x", "y", "m", "f", "fx"]);
+export const MAX_EXPANDED_IN_HASH = 20;
 
 export function hashPrefixOk(prefix) {
   return typeof prefix === "string" && HASH_PREFIX.test(prefix);
@@ -304,6 +306,11 @@ export function parseGraphHash(hash, prefix = "") {
   const z = num("z", (v) => v > 0 && v <= 1000);
   const x = num("x", () => true);
   const y = num("y", () => true);
+  const mode = params.get(`${prefix}m`);
+  if (MODES.includes(mode)) out.mode = mode;
+  if (NODE_ID.test(params.get(`${prefix}f`) ?? "")) out.focus = params.get(`${prefix}f`);
+  const fx = (params.get(`${prefix}fx`) ?? "").split(",").filter((id) => NODE_ID.test(id)).slice(0, MAX_EXPANDED_IN_HASH);
+  if (fx.length) out.expanded = fx;
   if (z !== undefined) out.zoom = z;
   if (x !== undefined) out.x = x;
   if (y !== undefined) out.y = y;
@@ -319,6 +326,10 @@ export function formatGraphHash(state = {}, prefix = "", current = "") {
   for (const key of GRAPH_HASH_KEYS) params.delete(`${prefix}${key}`);
   if (GRAPHS.includes(state.graph)) params.set(`${prefix}g`, state.graph);
   if (state.node && NODE_ID.test(String(state.node))) params.set(`${prefix}n`, String(state.node));
+  if (MODES.includes(state.mode)) params.set(`${prefix}m`, state.mode);
+  if (state.focus && NODE_ID.test(String(state.focus))) params.set(`${prefix}f`, String(state.focus));
+  const fx = (state.expanded || []).map(String).filter((id) => NODE_ID.test(id)).slice(0, MAX_EXPANDED_IN_HASH);
+  if (fx.length) params.set(`${prefix}fx`, fx.join(","));
   if (Number.isFinite(state.zoom) && state.zoom > 0) params.set(`${prefix}z`, round(state.zoom, 4));
   if (Number.isFinite(state.x)) params.set(`${prefix}x`, round(state.x, 5));
   if (Number.isFinite(state.y)) params.set(`${prefix}y`, round(state.y, 5));
@@ -460,4 +471,101 @@ export function exportFiles(manifest, name) {
     .filter((f) => f && f.graph === name && /^[A-Za-z0-9_.-]+$/.test(String(f.file ?? "")) && FORMAT_LABEL[f.format])
     .map((f) => ({file: f.file, format: f.format, label: FORMAT_LABEL[f.format], bytes: Number(f.bytes) || 0}))
     .sort((a, b) => Object.keys(FORMAT_LABEL).indexOf(a.format) - Object.keys(FORMAT_LABEL).indexOf(b.format));
+}
+
+// Focus (ego) view for large author graphs (docs/EVIDENCE_MAP_IA.md section 10). Pure selection and
+// layout-start logic over the loaded graph: `adjacency` is buildAdjacency's output, `index` is node.index.
+export const FOCUS = Object.freeze({
+  autoAbove: 1500,   // graphs with more nodes open in Focus view
+  coAuthors: 30,     // strongest co-authors drawn around the focus author
+  cap: 150,          // most nodes a focus graph holds, expansions included
+  iterations: 200,   // forceAtlas2 passes in the browser
+  prompt: 10         // most connected authors offered when nothing is focused
+});
+
+export function defaultMode(name, nodeCount, phone) {
+  if (name !== "authors") return "whole";
+  return phone || Number(nodeCount) > FOCUS.autoAbove ? "focus" : "whole";
+}
+
+export function modeSupported(name) {
+  return name === "authors";
+}
+
+// The focus author first, then their strongest co-authors (ties: lower index).
+export function egoSelection(adjacency, index, limit = FOCUS.coAuthors) {
+  if (!adjacency?.[index]) return {indices: [], capped: false};
+  return {indices: [index, ...topNeighbours(adjacency, index, limit).map((n) => n.index)], capped: false};
+}
+
+// Adds the strongest co-authors of `index` that are not in `current` yet, never beyond `cap` nodes.
+// `capped` is true when the cap stopped candidates from being added.
+export function expandSelection(adjacency, current, index, {limit = FOCUS.coAuthors, cap = FOCUS.cap} = {}) {
+  const have = new Set(current);
+  const indices = [...current];
+  if (!adjacency?.[index]) return {indices, added: [], capped: false};
+  const candidates = topNeighbours(adjacency, index, Infinity).filter((n) => !have.has(n.index)).slice(0, limit);
+  const added = [];
+  let capped = false;
+  for (const {index: next} of candidates) {
+    if (indices.length >= cap) { capped = true; break; }
+    indices.push(next);
+    added.push(next);
+  }
+  return {indices, added, capped};
+}
+
+// Links among the chosen nodes: [source, target, weight] with source < target.
+export function focusEdges(adjacency, indices) {
+  const set = new Set(indices);
+  const edges = [];
+  for (const a of indices) {
+    for (const {index: b, weight} of adjacency[a] ?? []) {
+      if (a < b && set.has(b)) edges.push([a, b, weight]);
+    }
+  }
+  return edges.sort((x, y) => (x[0] - y[0]) || (x[1] - y[1]));
+}
+
+// Deterministic start for forceAtlas2: the first node (the focus author) at the centre, the rest on
+// rings of up to 30 nodes in the given order (strongest first). Same input, same output.
+export function startPositions(count) {
+  const out = [];
+  for (let i = 0; i < count; i += 1) {
+    if (i === 0) { out.push({x: 0, y: 0}); continue; }
+    const k = i - 1;
+    const ring = Math.floor(k / FOCUS.coAuthors);
+    const slot = k % FOCUS.coAuthors;
+    const inRing = Math.min(FOCUS.coAuthors, count - 1 - ring * FOCUS.coAuthors);
+    const angle = (2 * Math.PI * slot) / Math.max(1, inRing) + ring * 0.21;
+    const radius = 1 + ring * 0.8;
+    out.push({x: Math.cos(angle) * radius, y: Math.sin(angle) * radius});
+  }
+  return out;
+}
+
+// The most connected authors (links, then works, then index) for the empty Focus prompt.
+export function mostConnected(nodes, limit = FOCUS.prompt) {
+  return [...nodes]
+    .sort((a, b) => ((b.links ?? 0) - (a.links ?? 0)) || (b.works - a.works) || (a.index - b.index))
+    .slice(0, Math.max(0, limit));
+}
+
+// Stretches the shorter axis of the layout so its bounding box takes the stage's shape (width / height),
+// capped at maxStretch so clusters do not distort badly. Returns new {x, y} points about the same centre.
+export function stretchToAspect(points, aspect, maxStretch = 2.5) {
+  const list = (points || []).map((p) => ({x: p.x, y: p.y}));
+  if (list.length < 2 || !(aspect > 0)) return list;
+  const xs = list.map((p) => p.x);
+  const ys = list.map((p) => p.y);
+  const w = Math.max(...xs) - Math.min(...xs);
+  const h = Math.max(...ys) - Math.min(...ys);
+  if (!(w > 0) || !(h > 0)) return list;
+  const have = w / h;
+  const cx = (Math.max(...xs) + Math.min(...xs)) / 2;
+  const cy = (Math.max(...ys) + Math.min(...ys)) / 2;
+  const factor = Math.min(maxStretch, Math.max(1, have < aspect ? aspect / have : have / aspect));
+  const sx = have < aspect ? factor : 1;
+  const sy = have < aspect ? 1 : factor;
+  return list.map((p) => ({x: cx + (p.x - cx) * sx, y: cy + (p.y - cy) * sy}));
 }

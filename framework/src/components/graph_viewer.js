@@ -8,13 +8,22 @@
 // gv.x, gv.y), note (default true: the manifest's plain-language note; false when the host shows its own).
 import Graph from "npm:graphology@0.26.0";
 import Sigma from "npm:sigma@3.0.3";
+import forceAtlas2 from "npm:graphology-layout-forceatlas2@0.10.1";
 import {formatCount, globalDataUrl} from "./atlas.js";
 import {CHROME} from "./shared/palette.js";
 import {
   buildAdjacency,
   colourGroups,
   colourOf,
+  defaultMode,
   edgesFromRows,
+  egoSelection,
+  expandSelection,
+  FOCUS,
+  focusEdges,
+  modeSupported,
+  mostConnected,
+  startPositions,
   formatGraphHash,
   formatWorks,
   formatWorksFilter,
@@ -29,6 +38,7 @@ import {
   matchNodes,
   decodeLayout,
   fitCameraToPoints,
+  stretchToAspect,
   nodeSize,
   nodesFromRows,
   normaliseWorksFilter,
@@ -114,6 +124,10 @@ ${withNote ? `<div class="gv-head">
     <p class="gv-sr" id="${id}-search-status" role="status" aria-live="polite" data-gv="search-status"></p>
   </div>
   <div class="gv-controls">
+    ${modeSupported(name) ? `<div class="gv-mode" role="group" aria-label="View">
+      <button class="gv-button" type="button" data-gv="mode-focus" aria-pressed="false">Focus</button>
+      <button class="gv-button" type="button" data-gv="mode-whole" aria-pressed="false">Whole network</button>
+    </div>` : ""}
     <label class="gv-label" for="${id}-colour">Colour by</label>
     <select class="gv-select" id="${id}-colour" data-gv="colour">${colourOptions}</select>
     <button class="gv-button" type="button" data-gv="zoom-in">Zoom in</button>
@@ -129,6 +143,11 @@ ${name === "works" ? showMarkup(id) : ""}
     <div class="gv-stage" data-gv="stage" role="application" tabindex="0" aria-label="Network graph loading." aria-describedby="${id}-keys"></div>
     <p class="gv-sr" id="${id}-keys">Keys when the graph has focus: plus and minus zoom, arrow keys move the view, 0 resets the view, Escape clears the selection. Use the Show as table button to read every node as a list.</p>
     <p class="gv-hint" data-gv="hint" aria-hidden="true" hidden></p>
+    <div class="gv-focus-prompt" data-gv="focus-prompt" hidden>
+      <p class="gv-focus-prompt__text">Focus shows one author and their strongest co-authors. Search for an author above, or start from one of the most connected authors.</p>
+      <ul class="gv-focus-prompt__list" data-gv="focus-starts"></ul>
+    </div>
+    <p class="gv-focus-note" data-gv="focus-note" hidden></p>
     <div class="gv-legend" data-gv="legend"></div>
   </div>
   <aside class="gv-details" aria-labelledby="${id}-details-title" data-gv="details">
@@ -179,13 +198,23 @@ export function mountGraph(root, options = {}) {
     announce: q("announce"), detailsBody: q("details-body"), table: q("table"),
     filter: q("filter"), tableCount: q("table-count"), sortRow: q("sort-row"), rows: q("rows"),
     topRange: q("top-range"), topLabel: q("top-label"), yearFrom: q("year-from"), yearTo: q("year-to"),
-    showReset: q("show-reset"), showSummary: q("show-summary")
+    showReset: q("show-reset"), showSummary: q("show-summary"),
+    modeFocus: q("mode-focus"), modeWhole: q("mode-whole"), prompt: q("focus-prompt"),
+    starts: q("focus-starts"), focusNote: q("focus-note")
   };
   const initial = parseGraphHash(window.location.hash, prefix);
   // The hash belongs to a viewer whose graph matches it (or to a page with no graph named).
   const ownsHash = !initial.graph || initial.graph === name;
 
   let graph = null;
+  let view = null;  // the graph sigma draws: the whole graph, or the small Focus graph
+  let mode = "whole";
+  let focusId = null;
+  let focusIndices = [];
+  let focusFull = false;
+  let focusGraph = null;
+  let expandedIds = [];  // authors whose co-authors were added with Expand, in order
+  let focusStrong = new Set();  // the focus author's strongest co-authors: always labelled
   let renderer = null;
   let camera = null;
   let nodes = [];
@@ -260,7 +289,11 @@ export function mountGraph(root, options = {}) {
     if (disposed || !camera || !ownsHash) return;
     const state = camera.getState();
     // Other keys in the hash (the host page's own state) are kept.
-    let hash = formatGraphHash({graph: name, node: selectedId, zoom: state.ratio, x: state.x, y: state.y}, prefix, window.location.hash);
+    const shared = {graph: name, node: selectedId};
+    const stateOut = !modeSupported(name) ? {...shared, zoom: state.ratio, x: state.x, y: state.y}
+      : mode === "focus" ? {...shared, mode, focus: focusId, expanded: expandedIds}
+        : {...shared, mode, zoom: state.ratio, x: state.x, y: state.y};
+    let hash = formatGraphHash(stateOut, prefix, window.location.hash);
     if (worksState) hash = formatWorksFilter(worksState, prefix, hash, worksDefaults);
     if (hash === window.location.hash) return;
     window.history.replaceState(window.history.state, "", `${window.location.pathname}${window.location.search}${hash}`);
@@ -284,7 +317,7 @@ export function mountGraph(root, options = {}) {
   // focus: move focus to the details heading (keyboard and search selections); pointer clicks on the
   // canvas leave focus where it is. The live region announces each change of selection.
   function updateActiveNode(id) {
-    activeNeighbourIds = id === null || !graph?.hasNode(id) ? new Set() : new Set(graph.neighbors(id));
+    activeNeighbourIds = id === null || !view?.hasNode(id) ? new Set() : new Set(view.neighbors(id));
     activeMaxWeight = id === null
       ? 0
       : (adjacency[byId.get(id)?.index] || []).reduce((max, edge) => Math.max(max, edge.weight), 0);
@@ -296,7 +329,8 @@ export function mountGraph(root, options = {}) {
 
   function fitSelection(id) {
     if (!renderer || id === null || !graph.hasNode(id)) return;
-    const points = [id, ...graph.neighbors(id)]
+    if (!view.hasNode(id)) return;
+    const points = [id, ...view.neighbors(id)]
       .map((key) => renderer.getNodeDisplayData(key))
       .filter(Boolean);
     const fit = fitCameraToPoints(points, ui.stage.clientWidth, ui.stage.clientHeight);
@@ -311,6 +345,7 @@ export function mountGraph(root, options = {}) {
   function select(id, {focus = false, fit = true} = {}) {
     if (id !== null && !(graph && graph.hasNode(id))) return false;
     const changed = id !== selectedId;
+    if (mode === "focus" && id !== null && !view.hasNode(id)) setFocus(id);
     selectedId = id;
     hoveredId = null;
     updateActiveNode(selectedId);
@@ -320,7 +355,7 @@ export function mountGraph(root, options = {}) {
       const node = id === null ? null : byId.get(id);
       ui.announce.textContent = node ? `Selected ${node.name}${name === "works" ? "." : `, ${formatWorks(node.works)}.`}` : "Selection cleared.";
     }
-    if (id !== null && fit && renderer) fitSelection(id);
+    if (id !== null && fit && renderer && mode === "whole") fitSelection(id);
     if (focus && id !== null) ui.detailsTitle.focus();
     scheduleHash();
     return true;
@@ -336,7 +371,8 @@ export function mountGraph(root, options = {}) {
 
   function resetView() {
     select(null);
-    moveCamera({...HOME_VIEW}, 300);
+    if (mode === "focus") fitFocus();
+    else moveCamera({...HOME_VIEW}, 300);
   }
 
   function panBy(dx, dy) {
@@ -365,6 +401,11 @@ export function mountGraph(root, options = {}) {
   function nodeReducer(id, data) {
     if (hiddenIds.has(id)) return {...data, hidden: true};
     const activeId = hoveredId ?? selectedId;
+    if (mode === "focus") {
+      return id === activeId || id === focusId
+        ? selectionNodeStyle(data, "selected")
+        : {...data, label: data.name, forceLabel: expandedIds.includes(id) || focusStrong.has(id), zIndex: 1};
+    }
     if (activeId === null) return data;
     if (id === activeId) return selectionNodeStyle(data, "selected");
     if (activeNeighbourIds.has(id)) return selectionNodeStyle(data, "neighbour", {forceLabel: labelledNeighbourIds.has(id)});
@@ -372,8 +413,12 @@ export function mountGraph(root, options = {}) {
   }
 
   function edgeReducer(id, data) {
+    if (mode === "focus") {
+      const active = hoveredId ?? selectedId;
+      return active !== null && view.extremities(id).includes(active) ? {...data, color: CHROME.text, zIndex: 1} : data;
+    }
     if (!hiddenIds.size && selectedId === null && hoveredId === null) return data;
-    const [a, b] = graph.extremities(id);
+    const [a, b] = view.extremities(id);
     if (hiddenIds.has(a) || hiddenIds.has(b)) return {...data, hidden: true};
     const activeId = hoveredId ?? selectedId;
     if (activeId === null) return data;
@@ -474,6 +519,7 @@ export function mountGraph(root, options = {}) {
     const keys = nodes.map((node) => (colourMode === "country" ? node.country : node.community));
     colours = colourGroups(keys);
     for (const node of nodes) graph.setNodeAttribute(node.id, "color", nodeColour(node));
+    if (focusGraph) focusGraph.forEachNode((key) => focusGraph.setNodeAttribute(key, "color", nodeColour(byId.get(key))));
     renderLegend();
     renderer?.refresh();
   }
@@ -554,6 +600,7 @@ export function mountGraph(root, options = {}) {
     if (openalex) links.append(linkItem("OpenAlex record", openalex));
     if (links.children.length) body.append(links);
 
+    if (mode === "focus" && modeSupported(name) && view?.hasNode(node.id)) body.append(focusActions(node));
     const neighbours = shownNeighbours(node.index, 10);
     body.append(el("h3", {class: "gv-subhead"}, name === "works" ? "Most similar works" : "Strongest links (shared works)"));
     if (!neighbours.length) {
@@ -636,6 +683,7 @@ export function mountGraph(root, options = {}) {
     tableShown = show;
     ui.table.hidden = !show;
     ui.stage.hidden = show;
+    if (view) updatePrompt();
     ui.tableToggle.setAttribute("aria-expanded", String(show));
     ui.tableToggle.textContent = show ? "Show the graph" : "Show as table";
     if (show) renderTableRows();
@@ -661,7 +709,191 @@ export function mountGraph(root, options = {}) {
   function chooseFromSearch(id) {
     ui.results.hidden = true;
     returnFocus = ui.search;
+    if (mode === "focus") setFocus(id);
     select(id, {focus: true});
+  }
+
+  // Focus (ego) view, authors only (docs/EVIDENCE_MAP_IA.md section 10). The focus author, their
+  // strongest co-authors and the links among them are drawn as a small graph of their own, laid out
+  // in the browser from the already loaded edges. The whole graph is untouched underneath.
+  function applyView(next) {
+    view = next;
+    renderer?.setGraph(view);
+    // The focus graph is small, so sigma's label grid can be gentler than for the whole network.
+    if (renderer) {
+      renderer.setSetting("labelDensity", mode === "focus" ? 0.5 : 0.07);
+      renderer.setSetting("labelGridCellSize", mode === "focus" ? 85 : 70);
+      renderer.setSetting("labelRenderedSizeThreshold", mode === "focus" ? 0 : 6);
+    }
+  }
+
+  function buildFocusGraph(indices, prior = null, parentId = null) {
+    const g = new Graph({type: "undirected", multi: false, allowSelfLoops: false});
+    const top = maxWorks(nodes, name);
+    const starts = startPositions(indices.length);
+    const edges = focusEdges(adjacency, indices);
+    const heaviest = edges.reduce((max, edge) => Math.max(max, edge[2]), 0);
+    let fresh = 0;
+    indices.forEach((index, i) => {
+      const node = nodes[index];
+      let position = starts[i];
+      if (prior) {
+        position = prior.get(node.id);
+        if (!position) {
+          const parent = prior.get(parentId) ?? {x: 0, y: 0};
+          const angle = fresh * 2.399963;  // golden angle: a deterministic spread around the parent
+          fresh += 1;
+          position = {x: parent.x + Math.cos(angle) * 0.4, y: parent.y + Math.sin(angle) * 0.4};
+        }
+      }
+      g.addNode(node.id, {
+        x: position.x, y: position.y, size: nodeSize(sizeValue(node, name), top) + 3,
+        color: nodeColour(node), name: node.name, label: node.name
+      });
+    });
+    for (const [a, b, weight] of edges) {
+      g.addEdge(nodes[a].id, nodes[b].id, {size: selectedEdgeSize(weight, heaviest) * 0.7, color: CHROME.axis, weight});
+    }
+    if (g.order > 1) {
+      forceAtlas2.assign(g, {
+        iterations: prior ? Math.round(FOCUS.iterations * 0.6) : FOCUS.iterations,
+        settings: {...forceAtlas2.inferSettings(g), edgeWeightInfluence: 0.3, scalingRatio: 24, slowDown: 2}
+      });
+      if (!prior) {
+        // Fresh layouts take the stage's shape; expansions keep the positions the reader already knows.
+        const keys = g.nodes();
+        const shaped = stretchToAspect(keys.map((key) => g.getNodeAttributes(key)),
+          (ui.stage.clientWidth || 1) / (ui.stage.clientHeight || 1));
+        keys.forEach((key, i) => { g.setNodeAttribute(key, "x", shaped[i].x); g.setNodeAttribute(key, "y", shaped[i].y); });
+      }
+    }
+    return g;
+  }
+
+  function showFocusGraph(g) {
+    focusGraph = g;
+    if (mode === "focus") applyView(g);
+  }
+
+  function updatePrompt() {
+    ui.prompt.hidden = !(mode === "focus" && focusId === null && !tableShown);
+  }
+
+  function updateFocusNote() {
+    const show = mode === "focus" && focusId !== null && focusGraph !== null;
+    ui.focusNote.hidden = !show;
+    if (!show) return;
+    const count = focusGraph.order;
+    ui.focusNote.textContent = focusFull
+      ? `Showing ${formatCount(count)} authors. The focus view stops at ${FOCUS.cap} authors, so Expand adds no more. Choose Focus on this author to start again from someone else.`
+      : `Showing ${formatCount(count)} authors: ${byId.get(focusId)?.name ?? ""} and their strongest co-authors. Use Expand on a co-author to add theirs.`;
+  }
+
+  function fitFocus() {
+    if (!renderer || mode !== "focus" || !view?.order) return;
+    renderer.refresh();
+    const points = view.nodes().map((key) => renderer.getNodeDisplayData(key)).filter(Boolean);
+    const fit = fitCameraToPoints(points, ui.stage.clientWidth, ui.stage.clientHeight, 0.2);
+    if (fit) camera.setState({...fit, angle: 0});
+  }
+
+  function setFocus(id) {
+    const node = byId.get(id);
+    if (!node) return false;
+    focusId = id;
+    expandedIds = [];
+    focusStrong = strongestNeighbourIds((adjacency[node.index] || []).map((edge) => ({id: nodes[edge.index]?.id, weight: edge.weight})));
+    focusIndices = egoSelection(adjacency, node.index).indices;
+    focusFull = focusIndices.length >= FOCUS.cap;
+    showFocusGraph(buildFocusGraph(focusIndices));
+    updatePrompt();
+    updateFocusNote();
+    fitFocus();
+    return true;
+  }
+
+  function expandFocus(id) {
+    const node = byId.get(id);
+    if (!node || mode !== "focus" || !focusIndices.includes(node.index)) return;
+    const result = expandSelection(adjacency, focusIndices, node.index);
+    if (!result.added.length) {
+      focusFull = focusFull || result.capped;
+      ui.announce.textContent = result.capped
+        ? `The focus view is full at ${FOCUS.cap} authors.`
+        : `${node.name} has no more co-authors to add.`;
+    } else {
+      const prior = new Map();
+      view.forEachNode((key, attributes) => prior.set(key, {x: attributes.x, y: attributes.y}));
+      focusIndices = result.indices;
+      if (!expandedIds.includes(id)) expandedIds = [...expandedIds, id];
+      focusFull = result.capped || focusIndices.length >= FOCUS.cap;
+      showFocusGraph(buildFocusGraph(focusIndices, prior, id));
+      fitFocus();
+      ui.announce.textContent = `Added ${result.added.length} co-authors of ${node.name}. ${focusIndices.length} authors shown.${focusFull ? ` The focus view is full at ${FOCUS.cap} authors.` : ""}`;
+    }
+    updateFocusNote();
+    renderDetails();
+    scheduleHash();
+  }
+
+  function renderStarts() {
+    ui.starts.replaceChildren();
+    for (const node of mostConnected(nodes)) {
+      const li = el("li");
+      const button = el("button", {class: "gv-button gv-start", type: "button"}, node.name);
+      button.addEventListener("click", () => { returnFocus = button; select(node.id, {focus: true}); }, {signal});
+      li.append(button);
+      ui.starts.append(li);
+    }
+  }
+
+  function setMode(next) {
+    if (!modeSupported(name) || next === mode || !view) return;
+    mode = next;
+    ui.modeFocus.setAttribute("aria-pressed", String(mode === "focus"));
+    ui.modeWhole.setAttribute("aria-pressed", String(mode === "whole"));
+    if (mode === "focus") {
+      if (focusId === null && selectedId !== null) setFocus(selectedId);
+      else applyView(focusGraph ?? new Graph());
+      fitFocus();
+      ui.announce.textContent = focusId === null ? "Focus view. Search for an author to begin." : `Focus view: ${view.order} authors shown.`;
+    } else {
+      applyView(graph);
+      renderer.refresh();
+      if (selectedId !== null) fitSelection(selectedId);
+      else camera.setState({...HOME_VIEW});
+      ui.announce.textContent = "Whole network view.";
+    }
+    updatePrompt();
+    updateFocusNote();
+    updateActiveNode(selectedId);
+    renderDetails();
+    scheduleHash();
+  }
+
+  function focusActions(node) {
+    const box = el("div", {class: "gv-focus-actions"});
+    const have = new Set(focusIndices);
+    const remaining = (adjacency[node.index] ?? []).filter((edge) => !have.has(edge.index)).length;
+    const full = focusIndices.length >= FOCUS.cap;
+    const expand = el("button", {class: "gv-button", type: "button", "data-gv": "expand"},
+      remaining && !full ? `Expand (${Math.min(remaining, FOCUS.coAuthors)} more co-authors)` : "Expand");
+    expand.disabled = remaining === 0 || full;
+    expand.addEventListener("click", () => expandFocus(node.id), {signal});
+    box.append(expand);
+    if (node.id !== focusId) {
+      const recentre = el("button", {class: "gv-button", type: "button", "data-gv": "refocus"}, "Focus on this author");
+      recentre.addEventListener("click", () => {
+        setFocus(node.id);
+        ui.announce.textContent = `Focus on ${node.name}: ${view.order} authors shown.`;
+        renderDetails();
+        scheduleHash();
+      }, {signal});
+      box.append(recentre);
+    }
+    if (full) box.append(el("p", {class: "gv-muted"}, `The focus view is full at ${FOCUS.cap} authors.`));
+    else if (remaining === 0) box.append(el("p", {class: "gv-muted"}, "Every co-author is already shown."));
+    return box;
   }
 
   function bindControls() {
@@ -702,6 +934,8 @@ export function mountGraph(root, options = {}) {
     ui.zoomOut.addEventListener("click", () => zoomBy(1 / 1.5), {signal});
     ui.reset.addEventListener("click", resetView, {signal});
     ui.tableToggle.addEventListener("click", () => setTable(!tableShown), {signal});
+    ui.modeFocus?.addEventListener("click", () => setMode("focus"), {signal});
+    ui.modeWhole?.addEventListener("click", () => setMode("whole"), {signal});
     ui.filter.addEventListener("input", renderTableRows, {signal});
     document.addEventListener("pointerdown", (event) => {
       if (!root.contains(event.target)) {
@@ -728,7 +962,11 @@ export function mountGraph(root, options = {}) {
       }
       const node = next.node && !hiddenIds.has(next.node) ? next.node : null;
       if (node !== selectedId) select(node, {fit: node !== null && next.zoom === undefined && next.x === undefined && next.y === undefined});
-      if (camera && (next.zoom !== undefined || next.x !== undefined)) {
+      if (modeSupported(name) && view) {
+        if (next.mode && next.mode !== mode) setMode(next.mode);
+        if (mode === "focus" && next.focus && next.focus !== focusId && byId.has(next.focus)) setFocus(next.focus);
+      }
+      if (camera && mode === "whole" && (next.zoom !== undefined || next.x !== undefined)) {
         moveCamera({x: next.x ?? HOME_VIEW.x, y: next.y ?? HOME_VIEW.y, ratio: next.zoom ?? HOME_VIEW.ratio, angle: 0}, 0);
       }
     }, {signal});
@@ -792,7 +1030,7 @@ export function mountGraph(root, options = {}) {
   }
 
   function createRenderer() {
-    renderer = new Sigma(graph, ui.stage, {
+    renderer = new Sigma(view, ui.stage, {
       renderEdgeLabels: false,
       labelDensity: 0.07,
       labelGridCellSize: 70,
@@ -829,17 +1067,33 @@ export function mountGraph(root, options = {}) {
     buildGraph(json, layout);
     if (disposed) return;
     if (name === "works") initWorksFilter();
+    const at = parseGraphHash(window.location.hash, prefix);
+    if (modeSupported(name)) {
+      mode = ownsHash && at.mode ? at.mode : defaultMode(name, nodes.length, phone);
+      const seed = ownsHash ? (at.focus ?? at.node) : undefined;
+      if (mode === "focus" && seed !== undefined && byId.has(seed)) {
+        setFocus(seed);
+        if (ownsHash) for (const id of at.expanded ?? []) expandFocus(id);
+      }
+      ui.modeFocus.setAttribute("aria-pressed", String(mode === "focus"));
+      ui.modeWhole.setAttribute("aria-pressed", String(mode === "whole"));
+      renderStarts();
+    }
+    view = mode === "focus" ? (focusGraph ?? new Graph()) : graph;
     try {
       createRenderer();
     } catch {
       showFallback("The graphic could not start in this browser, so the table lists the same nodes.");
       return;
     }
-    const at = parseGraphHash(window.location.hash, prefix);
-    if (ownsHash && (at.zoom !== undefined || at.x !== undefined || at.y !== undefined)) {
+    updatePrompt();
+    updateFocusNote();
+    if (mode === "focus") fitFocus();
+    if (ownsHash && mode === "whole" && (at.zoom !== undefined || at.x !== undefined || at.y !== undefined)) {
       camera.setState({x: at.x ?? HOME_VIEW.x, y: at.y ?? HOME_VIEW.y, ratio: at.zoom ?? HOME_VIEW.ratio, angle: 0});
     }
-    if (ownsHash && at.node !== undefined && graph.hasNode(at.node) && !hiddenIds.has(at.node)) {
+    if (ownsHash && at.node !== undefined && graph.hasNode(at.node) && !hiddenIds.has(at.node) &&
+        (mode === "whole" || view.hasNode(at.node))) {
       select(at.node, {fit: at.zoom === undefined && at.x === undefined && at.y === undefined});
     }
     renderLegend();
@@ -854,6 +1108,7 @@ export function mountGraph(root, options = {}) {
       return;
     }
     const noun = {authors: "authors", works: "works", institutions: "institutions"}[name];
+    if (mode === "focus") ui.announce.textContent = focusId === null ? "Focus view. Search for an author to begin." : `Focus view: ${view.order} authors shown.`;
     setStatus(`${formatCount(nodes.length)} ${noun} and ${formatCount(graph.size)} links.`);
   }
 

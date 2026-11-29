@@ -371,3 +371,31 @@
 @media (prefers-reduced-motion: reduce) {
   .gv * { transition: none !important; animation: none !important; }
 }
+
+/* Focus view (authors): mode switch, start prompt and the cap note. */
+.gv-mode { display: inline-flex; gap: 4px; margin-right: 8px; }
+.gv-mode .gv-button[aria-pressed="true"] {
+  background: var(--pv-ink);
+  color: var(--pv-paper);
+}
+.gv-focus-prompt {
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  top: 12px;
+  padding: 12px;
+  background: var(--pv-paper);
+  border: 1px solid var(--pv-line);
+}
+.gv-focus-prompt__text { margin: 0 0 8px; }
+.gv-focus-prompt__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.gv-focus-note { margin: 8px 0 0; font-size: 14px; }
+.gv-focus-actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+.gv-focus-actions .gv-muted { flex-basis: 100%; margin: 0; }

@@ -31,7 +31,7 @@ def test_runtime_helpers_under_node() -> None:
         [node, str(RUNTIME_CHECK)], cwd=ROOT, capture_output=True, text=True, check=False
     )
     assert result.returncode == 0, result.stderr[-2000:]
-    assert "36 checks passed" in result.stdout
+    assert "43 checks passed" in result.stdout
 
 
 def test_component_uses_the_shared_contract() -> None:
@@ -78,7 +78,7 @@ def test_hash_prefix_and_note_options_are_wired() -> None:
     assert 'const prefix = options.hashPrefix ?? "";' in text
     assert "hashPrefixOk(prefix)" in text
     assert "parseGraphHash(window.location.hash, prefix)" in text
-    assert "x: state.x, y: state.y}, prefix, window.location.hash)" in text
+    assert "formatGraphHash(stateOut, prefix, window.location.hash)" in text
     assert "options.note !== false" in text
     assert "if (ui.note) ui.note.textContent = manifestNoteFor(name, manifest);" in text
     model = MODEL.read_text(encoding="utf-8")

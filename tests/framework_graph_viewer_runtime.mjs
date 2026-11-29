@@ -3,6 +3,15 @@
 import assert from "node:assert/strict";
 import {
   buildAdjacency,
+  defaultMode,
+  egoSelection,
+  expandSelection,
+  FOCUS,
+  focusEdges,
+  mostConnected,
+  startPositions,
+  stretchToAspect,
+  formatGraphHash as formatHashFocus,
   colourGroups,
   colourOf,
   decodeLayout,
@@ -421,6 +430,86 @@ check("visible works: null-year works are hidden once the year range is narrowed
   const narrowed = visibleWorks(gridNodes, {top: 1200, yearMin: 2000, yearMax: 2008});
   assert.ok(!narrowed.has(0));
   assert.ok([...narrowed].every((i) => gridNodes[i].year !== null));
+});
+
+// Focus (ego) view helpers. A hub (0) with 40 co-authors weighted 40..1, plus a ring of links among 1..5
+// and a second hub (1) with 60 further co-authors of its own.
+const focusCount = 110;
+const focusRows = [];
+for (let i = 1; i <= 40; i += 1) focusRows.push({source: 0, target: i, weight: 41 - i});
+for (let i = 1; i < 5; i += 1) focusRows.push({source: i, target: i + 1, weight: 3});
+for (let i = 41; i < 101; i += 1) focusRows.push({source: 1, target: i, weight: 101 - i});
+for (let i = 101; i < 110; i += 1) focusRows.push({source: 2, target: i, weight: 1});
+const focusAdj = buildAdjacency(focusRows, focusCount);
+
+check("focus: ego selection is the author plus the 30 strongest co-authors", () => {
+  const {indices} = egoSelection(focusAdj, 0);
+  assert.equal(indices.length, 1 + FOCUS.coAuthors);
+  assert.deepEqual(indices.slice(0, 4), [0, 1, 2, 3]);
+  assert.ok(!indices.includes(35));
+  assert.deepEqual(egoSelection(focusAdj, 999).indices, []);
+});
+
+check("focus: links among the chosen nodes only, each once", () => {
+  const edges = focusEdges(focusAdj, [0, 1, 2, 3, 100]);
+  assert.deepEqual(edges.map((e) => e.slice(0, 2).join("-")), ["0-1", "0-2", "0-3", "1-2", "1-100", "2-3"]);
+  assert.equal(edges.find((e) => e[0] === 1 && e[1] === 2)[2], 3);
+});
+
+check("focus: expansion adds the strongest unseen co-authors and respects the cap", () => {
+  const ego = egoSelection(focusAdj, 0).indices;
+  const grown = expandSelection(focusAdj, ego, 1);
+  assert.equal(grown.added.length, FOCUS.coAuthors);
+  assert.ok(grown.added.every((i) => i >= 41 || i === 0));
+  assert.equal(grown.added[0], 41);
+  assert.equal(new Set(grown.indices).size, grown.indices.length);
+  assert.equal(grown.capped, false);
+  const tight = expandSelection(focusAdj, ego, 1, {cap: 40});
+  assert.equal(tight.indices.length, 40);
+  assert.equal(tight.capped, true);
+  const none = expandSelection(focusAdj, ego, 2, {limit: 30});
+  assert.ok(none.added.length >= 9);
+});
+
+check("focus: start positions are deterministic, centred and distinct", () => {
+  const a = startPositions(45);
+  const b = startPositions(45);
+  assert.deepEqual(a, b);
+  assert.deepEqual(a[0], {x: 0, y: 0});
+  assert.equal(new Set(a.map((p) => `${p.x.toFixed(6)},${p.y.toFixed(6)}`)).size, 45);
+  assert.ok(a.slice(1, 31).every((p) => Math.abs(Math.hypot(p.x, p.y) - 1) < 1e-9));
+});
+
+check("focus: default mode, prompt list and hash keys", () => {
+  assert.equal(defaultMode("authors", 20000, false), "focus");
+  assert.equal(defaultMode("authors", 400, false), "whole");
+  assert.equal(defaultMode("authors", 400, true), "focus");
+  assert.equal(defaultMode("institutions", 20000, true), "whole");
+  const nodes = Array.from({length: 15}, (_, i) => ({index: i, links: i % 5, works: i}));
+  const top = mostConnected(nodes);
+  assert.equal(top.length, FOCUS.prompt);
+  assert.equal(top[0].links, 4);
+  const hash = formatHashFocus({graph: "authors", node: "A1", mode: "focus", focus: "A2"}, "gv.");
+  assert.deepEqual(parseGraphHash(hash, "gv."), {graph: "authors", node: "A1", mode: "focus", focus: "A2"});
+  assert.equal(parseGraphHash("#gv.m=bogus", "gv.").mode, undefined);
+});
+
+check("focus: layout stretches to the stage aspect, capped, deterministic", () => {
+  const square = [{x: 0, y: 0}, {x: 2, y: 2}, {x: 1, y: 1}];
+  const wide = stretchToAspect(square, 2);
+  assert.deepEqual(wide.map((p) => p.x), [-1, 3, 1]);
+  assert.deepEqual(wide.map((p) => p.y), [0, 2, 1]);
+  const capped = stretchToAspect(square, 10);
+  assert.equal(capped[1].x - capped[0].x, 5);
+  assert.deepEqual(stretchToAspect(square, 10), capped);
+  assert.deepEqual(stretchToAspect([{x: 1, y: 1}], 2), [{x: 1, y: 1}]);
+});
+
+check("focus: expanded authors round-trip through the hash, capped and validated", () => {
+  const hash = formatHashFocus({graph: "authors", mode: "focus", focus: "A2", expanded: ["A3", "bad id", "A4"]}, "gv.");
+  assert.equal(parseGraphHash(hash, "gv.").expanded.join(","), "A3,A4");
+  const many = Array.from({length: 40}, (_, i) => `A${i}`);
+  assert.equal(parseGraphHash(formatHashFocus({graph: "authors", expanded: many}), "").expanded.length, 20);
 });
 
 console.log(`framework graph viewer runtime: ${passed} checks passed`);
