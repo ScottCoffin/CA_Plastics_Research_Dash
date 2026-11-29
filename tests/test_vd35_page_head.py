@@ -1,8 +1,4 @@
-"""VD-35: compact page-head bands (owner request 2026-11-17).
-
-Source contracts only. The measured head heights (1440 and 390 px, no overflow, no overlap with the
-plane) were checked in a browser against the assembled preview; see scratch/vd35/ for the run.
-"""
+"""SITE-HARMONIZE slice 2: one shared, light page head across scopes."""
 
 from __future__ import annotations
 
@@ -12,8 +8,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 SRC = ROOT / "framework" / "src"
 COMPONENTS = SRC / "design" / "components.css"
-EXPERTS_CSS = SRC / "components" / "experts.css"
-FUNDING_CSS = SRC / "components" / "funding.css"
+REGION_SHELL = ROOT / "site" / "assets" / "region_shell.css"
 
 
 def _block(css: str, selector: str) -> str:
@@ -22,58 +17,56 @@ def _block(css: str, selector: str) -> str:
     return match.group(1)
 
 
-def test_band_padding_is_about_half_the_old_32_px_block() -> None:
+def test_shared_non_drawer_head_uses_the_light_pv_style() -> None:
     css = COMPONENTS.read_text(encoding="utf-8")
-    band = _block(css, ".atlas-page-head:not(.drawer-header)")
-    assert "padding-block: var(--atlas-space-4);" in band
-    mobile = re.search(
-        r"@media \(max-width: 42rem\) \{.*?\.atlas-page-head:not\(\.drawer-header\) \{([^}]*)\}",
-        css,
-        flags=re.DOTALL,
-    )
-    assert mobile is not None, "the 42rem breakpoint must reduce the band padding"
-    assert "padding-block: var(--atlas-space-3);" in mobile.group(1)
+    head = _block(css, "#observablehq-main .atlas-page-head:not(.drawer-header)")
+    assert "padding: 0 0 var(--atlas-space-5);" in head
+    assert "border-bottom: 1px solid var(--pv-line);" in head
+    assert "background: transparent;" in head
+    assert "box-shadow: none;" in head
 
+    title = _block(css, "#observablehq-main .atlas-page-head:not(.drawer-header) h1")
+    assert "color: var(--pv-ink);" in title
+    assert "font-family: var(--pv-sans);" in title
+    assert "font-weight: 400;" in title
+    assert "font-stretch" not in title
 
-def test_band_eyebrow_lead_and_meta_spacing_is_tight() -> None:
-    css = COMPONENTS.read_text(encoding="utf-8")
-    assert "margin: 0 0 var(--atlas-space-1);" in _block(css, ".atlas-page-head__eyebrow")
-    assert "margin: var(--atlas-space-2) 0 0;" in _block(css, ".atlas-page-head__lead")
-    assert "margin-top: var(--atlas-space-3);" in _block(css, ".atlas-page-head__meta")
+    eyebrow = _block(css, "#observablehq-main .atlas-page-head:not(.drawer-header) .atlas-page-head__eyebrow")
+    assert "display: none;" in eyebrow
 
-
-def test_lead_is_body_size_and_the_framework_measure_cap_is_overridden() -> None:
-    css = COMPONENTS.read_text(encoding="utf-8")
     lead = _block(css, ".atlas-page-head__lead")
+    assert "color: var(--pv-ink-2);" in lead
     assert "font-size: var(--atlas-type-body-size);" in lead
-    assert "1.05rem" not in lead
-    # The framework's `#observablehq-main p` caps paragraphs at 70ch; a prefixed rule outranks it.
-    assert "max-width: none;" in _block(css, "#observablehq-main .atlas-page-head__lead")
 
 
-def test_no_page_re_caps_the_head_lead() -> None:
-    for path in sorted(SRC.rglob("*.css")):
-        css = path.read_text(encoding="utf-8")
-        for selectors, body in re.findall(r"([^{}]*__lead[^{}]*)\{([^}]*)\}", css):
-            if "max-width" in body:
-                assert "max-width: none;" in body, f"{path.name}: {selectors.strip()} caps the lead"
-
-
-def test_experts_and_funding_heads_follow_the_shared_lead() -> None:
-    assert "80ch" not in EXPERTS_CSS.read_text(encoding="utf-8")
-    assert "80ch" not in FUNDING_CSS.read_text(encoding="utf-8")
-    experts = EXPERTS_CSS.read_text(encoding="utf-8")
-    assert "#experts-root .experts-page-head {" in experts
-    assert "padding-inline: clamp(1rem, 2.5vw, 1.75rem);" in experts
-    assert "padding: 0.65rem" not in experts
-
-
-def test_plane_is_absolutely_positioned_so_it_never_sets_the_band_height() -> None:
+def test_shared_page_head_has_no_plane_band_and_preserves_drawer_variant() -> None:
     css = COMPONENTS.read_text(encoding="utf-8")
-    pseudo = _block(
-        css,
-        ".atlas-page-head:not(.drawer-header)::before,\n.atlas-page-head:not(.drawer-header)::after",
+    assert "--atlas-plane-w" not in css
+    assert ".atlas-page-head:not(.drawer-header)::before" not in css
+    assert ".atlas-page-head:not(.drawer-header)::after" not in css
+    drawer = _block(css, ".atlas-page-head")
+    assert "background: var(--atlas-surface);" in drawer
+    assert "box-shadow: var(--atlas-shadow-raised);" in drawer
+
+
+def test_region_shell_does_not_duplicate_page_head_presentation() -> None:
+    css = REGION_SHELL.read_text(encoding="utf-8")
+    assert ".atlas-page-head" not in css
+
+
+def test_california_and_region_templates_keep_head_content_contract() -> None:
+    paths = (
+        SRC / "california" / "authors.md",
+        ROOT / "framework" / "region_templates" / "authors.md",
+        SRC / "california" / "institutions.md",
+        ROOT / "framework" / "region_templates" / "institutions.md",
     )
-    assert "position: absolute;" in pseudo
-    assert "bottom: 0;" in pseudo
-    assert "padding-right: calc(var(--atlas-plane-w) + var(--atlas-space-4));" in css
+    for path in paths:
+        source = path.read_text(encoding="utf-8")
+        assert source.count("<h1") == 1, f"{path}: expected one page heading"
+        assert 'class="atlas-page-head__lead"' in source, f"{path}: missing lead"
+        assert 'class="atlas-page-head__meta"' in source, f"{path}: missing scope or pills"
+    for path in paths[:2]:
+        source = path.read_text(encoding="utf-8")
+        assert "id=\"drawer-issue-link\"" in source
+        assert 'class="atlas-page-head drawer-header"' in source
