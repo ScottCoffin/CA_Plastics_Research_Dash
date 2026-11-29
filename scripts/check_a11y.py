@@ -1,0 +1,243 @@
+"""Run axe-core against the assembled public site at desktop and mobile widths.
+
+Usage:
+    python scripts/check_a11y.py --assembled scratch/a11y_site --record
+    python scripts/check_a11y.py --assembled scratch/a11y_site --out scratch/a11y.json
+
+The audit is local-only: Chromium requests to other hosts are blocked. Serious and critical
+violations are compared with config/a11y_baseline.json; minor and moderate findings are reported.
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import socket
+import sys
+import time
+from collections import Counter
+from datetime import UTC, datetime
+from pathlib import Path
+from urllib.parse import urlparse
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "src"))
+sys.path.insert(0, str(ROOT / "scripts"))
+
+from serve_framework_preview import PREFIX, serve_in_background  # noqa: E402
+from smoke_region_bands import pick_bands, work_counts  # noqa: E402
+
+from atlas.regions.atlas import atlas_regions  # noqa: E402
+
+BASELINE = ROOT / "config" / "a11y_baseline.json"
+AXE_JS = ROOT / "framework" / "node_modules" / "axe-core" / "axe.min.js"
+VIEWPORTS = {"desktop": {"width": 1440, "height": 900}, "mobile": {"width": 390, "height": 844}}
+REGION_VIEWS = (
+    "",
+    "authors",
+    "institutions",
+    "network",
+    "topics",
+    "evidence",
+    "search",
+    "about",
+    "glossary",
+)
+
+
+def discover_routes(repo: Path = ROOT) -> list[str]:
+    """Return global, GP-1 California, and region size-band routes in stable order."""
+    routes = ["/", "/explore", "/groups", "/ambassadors"]
+    contract = json.loads(
+        (repo / "config" / "gp1_california_contract.json").read_text(encoding="utf-8")
+    )
+    routes.extend(row["route"] for row in contract["routes"])
+    routes.extend(("/california/expert.html",))
+    counts = work_counts(repo)
+    regions = {row.slug for row in atlas_regions(repo) if row.templated}
+    picks = [slug for slug in pick_bands(counts) if slug in regions]
+    for slug in picks:
+        routes.extend(f"/{slug}/{view}" if view else f"/{slug}/" for view in REGION_VIEWS)
+    return list(dict.fromkeys(routes))
+
+
+def filter_routes(routes: list[str], filters: list[str] | None) -> list[str]:
+    """Filter by exact route or prefix; comma-separated filter values are accepted."""
+    if not filters:
+        return routes
+    wanted = [part.strip() for value in filters for part in value.split(",") if part.strip()]
+    selected = [
+        route
+        for route in routes
+        if any(route == item or route.startswith(item.rstrip("/") + "/") for item in wanted)
+    ]
+    unknown = [
+        item
+        for item in wanted
+        if not any(route == item or route.startswith(item.rstrip("/") + "/") for route in routes)
+    ]
+    if unknown:
+        raise ValueError("unknown route filter(s): " + ", ".join(unknown))
+    return selected
+
+
+def compare_violations(current: list[dict], baseline: list[dict]) -> list[dict]:
+    """Return new or grown serious/critical violations, keyed by route, viewport, and rule."""
+    old = {
+        (row["route"], row["viewport"], row["rule_id"]): row
+        for row in baseline
+        if row.get("impact") in {"serious", "critical"}
+    }
+    failures = []
+    for row in current:
+        if row.get("impact") not in {"serious", "critical"}:
+            continue
+        key = (row["route"], row["viewport"], row["rule_id"])
+        prior = old.get(key)
+        if prior is None or row["node_count"] > prior["node_count"]:
+            failures.append(row)
+    return failures
+
+
+def free_port() -> int:
+    with socket.socket() as sock:
+        sock.bind(("127.0.0.1", 0))
+        return int(sock.getsockname()[1])
+
+
+def audit(assembled: Path, routes: list[str]) -> tuple[list[dict], str]:
+    from playwright.sync_api import sync_playwright
+
+    if not AXE_JS.is_file():
+        raise FileNotFoundError(f"axe-core not found: {AXE_JS}")
+    axe_source = AXE_JS.read_text(encoding="utf-8")
+    server = serve_in_background(free_port(), assembled=str(assembled.resolve()))
+    base = f"http://127.0.0.1:{server.server_address[1]}{PREFIX}"
+    findings: list[dict] = []
+    started = time.perf_counter()
+    try:
+        with sync_playwright() as playwright:
+            browser = playwright.chromium.launch(headless=True)
+            try:
+                for viewport, dimensions in VIEWPORTS.items():
+                    context = browser.new_context(viewport=dimensions)
+
+                    def local_only(route, request) -> None:
+                        if (urlparse(request.url).hostname or "") in {"127.0.0.1", "localhost"}:
+                            route.continue_()
+                        else:
+                            route.abort()
+
+                    context.route("**/*", local_only)
+                    for route_path in routes:
+                        page = context.new_page()
+                        try:
+                            response = page.goto(
+                                base + route_path, wait_until="networkidle", timeout=60000
+                            )
+                            if response is None or response.status != 200:
+                                status = response.status if response else "no response"
+                                raise RuntimeError(f"{route_path} returned {status}")
+                            page.wait_for_timeout(500)
+                            page.add_script_tag(content=axe_source)
+                            result = page.evaluate(
+                                """async () => await axe.run(document, {
+                                  runOnly: {type: 'tag', values: [
+                                    'wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa'
+                                  ]}
+                                })"""
+                            )
+                            for violation in result["violations"]:
+                                findings.append(
+                                    {
+                                        "route": route_path,
+                                        "viewport": viewport,
+                                        "rule_id": violation["id"],
+                                        "impact": violation.get("impact") or "minor",
+                                        "node_count": len(violation["nodes"]),
+                                    }
+                                )
+                        finally:
+                            page.close()
+                    context.close()
+            finally:
+                browser.close()
+    finally:
+        server.shutdown()
+        server.server_close()
+    return findings, f"{time.perf_counter() - started:.1f}s"
+
+
+def read_baseline(path: Path) -> dict:
+    data = json.loads(path.read_text(encoding="utf-8"))
+    if data.get("schema") != "a11y-baseline-v1":
+        raise ValueError(f"unsupported baseline schema in {path}")
+    return data
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--assembled", required=True, type=Path, help="assembled deploy folder")
+    parser.add_argument("--baseline", type=Path, default=BASELINE)
+    parser.add_argument("--record", action="store_true", help="replace baseline with this audit")
+    parser.add_argument("--out", type=Path, default=Path("scratch/a11y.json"))
+    parser.add_argument(
+        "--routes", action="append", help="route or route prefix; repeat or comma-separate"
+    )
+    args = parser.parse_args(argv)
+    if not args.assembled.is_dir():
+        parser.error(f"assembled directory does not exist: {args.assembled}")
+    try:
+        routes = filter_routes(discover_routes(), args.routes)
+        findings, runtime = audit(args.assembled, routes)
+        baseline = read_baseline(args.baseline) if args.baseline.exists() else {"entries": []}
+    except (OSError, ValueError, RuntimeError) as error:
+        parser.error(str(error))
+
+    output = {
+        "schema": "a11y-audit-v1",
+        "axe_version": "4.14.0",
+        "generated_at": datetime.now(UTC).isoformat(timespec="seconds").replace("+00:00", "Z"),
+        "routes": routes,
+        "viewports": VIEWPORTS,
+        "runtime_seconds": runtime,
+        "violations": findings,
+    }
+    args.out.parent.mkdir(parents=True, exist_ok=True)
+    args.out.write_text(json.dumps(output, indent=2) + "\n", encoding="utf-8")
+    if args.record:
+        recorded = {
+            "schema": "a11y-baseline-v1",
+            "axe_version": output["axe_version"],
+            "generated_at": output["generated_at"],
+            "entries": findings,
+        }
+        args.baseline.parent.mkdir(parents=True, exist_ok=True)
+        args.baseline.write_text(json.dumps(recorded, indent=2) + "\n", encoding="utf-8")
+        baseline = recorded
+
+    baseline_counts = Counter(
+        row["route"] for row in baseline["entries"] if row.get("impact") in {"serious", "critical"}
+    )
+    failures = compare_violations(findings, baseline["entries"])
+    print(f"Axe 4.14.0 | {len(routes)} routes x {len(VIEWPORTS)} viewports | {runtime}")
+    print("route | viewport | rule | impact | nodes | baseline serious/critical")
+    for row in findings:
+        line = (
+            f"{row['route']} | {row['viewport']} | {row['rule_id']} | {row['impact']} | "
+            f"{row['node_count']} | {baseline_counts[row['route']]}"
+        )
+        print(line)
+    if failures:
+        print(f"FAIL: {len(failures)} new or grown serious/critical violation(s)")
+        for row in failures:
+            detail = (
+                f"{row['route']} {row['viewport']} {row['rule_id']} "
+                f"({row['impact']}): {row['node_count']} nodes"
+            )
+            print("  " + detail)
+    return 1 if failures else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

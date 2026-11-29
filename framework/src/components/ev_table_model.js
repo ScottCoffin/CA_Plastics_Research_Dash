@@ -14,7 +14,7 @@ export const DEFAULT_DIRS = {
 
 const DAY_MS = 86400000;
 const ISO_DAY = /^\d{4}-\d{2}-\d{2}$/;
-const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+const ISO_MONTH = /^(\d{4})-(\d{2})$/;
 const CSV_HEADER = [
   "work_id", "title", "authors", "journal", "publication_date", "year",
   "citations", "doi", "open_access", "open_access_url", "topics"
@@ -46,6 +46,12 @@ function parseIsoDay(value) {
   return Math.floor(ms / DAY_MS);
 }
 
+function isIsoMonth(value) {
+  if (typeof value !== "string") return false;
+  const match = ISO_MONTH.exec(value);
+  return match !== null && Number(match[2]) >= 1 && Number(match[2]) <= 12;
+}
+
 function dayNumberOf(date) {
   if (!(date instanceof Date) || Number.isNaN(date.getTime())) return null;
   return Math.floor(Date.UTC(date.getUTCFullYear(), date.getUTCMonth(), date.getUTCDate()) / DAY_MS);
@@ -69,7 +75,7 @@ export function normaliseRow(raw) {
   if (!raw || typeof raw !== "object") return null;
   const workId = textOf(raw.work_id);
   if (!workId) return null;
-  const pubDate = parseIsoDay(raw.pub_date) === null ? "" : raw.pub_date;
+  const pubDate = parseIsoDay(raw.pub_date) !== null || isIsoMonth(raw.pub_date) ? raw.pub_date : "";
   const yearNumber = Number(raw.year);
   const year = Number.isInteger(yearNumber) && yearNumber > 0 ? yearNumber : pubDate ? Number(pubDate.slice(0, 4)) : null;
   const authors = stringList(raw.authors);
@@ -284,12 +290,9 @@ export function noAbstractText(slug) {
   return slug === "california" ? "No abstract available" : "Abstract not shown for this region yet.";
 }
 
-// "12 Nov 2026" when the full date is known, otherwise the year, otherwise a plain note.
+// ISO precision in table cells: full date, year-month, or year, otherwise a plain note.
 export function dateLabel(row) {
-  if (parseIsoDay(row && row.pub_date) !== null) {
-    const [year, month, day] = row.pub_date.split("-").map(Number);
-    return `${day} ${MONTHS[month - 1]} ${year}`;
-  }
+  if (parseIsoDay(row && row.pub_date) !== null || isIsoMonth(row && row.pub_date)) return row.pub_date;
   return row && row.year ? String(row.year) : "Date not listed";
 }
 

@@ -1,0 +1,189 @@
+{
+  "schema": "a11y-baseline-v1",
+  "axe_version": "4.14.0",
+  "generated_at": "2026-11-29T01:21:17Z",
+  "entries": [
+    {
+      "route": "/thailand/institutions",
+      "viewport": "desktop",
+      "rule_id": "color-contrast",
+      "impact": "serious",
+      "node_count": 155
+    },
+    {
+      "route": "/laos/institutions",
+      "viewport": "desktop",
+      "rule_id": "color-contrast",
+      "impact": "serious",
+      "node_count": 5
+    },
+    {
+      "route": "/palau/authors",
+      "viewport": "desktop",
+      "rule_id": "color-contrast",
+      "impact": "serious",
+      "node_count": 1
+    },
+    {
+      "route": "/palau/institutions",
+      "viewport": "desktop",
+      "rule_id": "color-contrast",
+      "impact": "serious",
+      "node_count": 1
+    },
+    {
+      "route": "/palau/network",
+      "viewport": "desktop",
+      "rule_id": "color-contrast",
+      "impact": "serious",
+      "node_count": 1
+    },
+    {
+      "route": "/south-sudan/authors",
+      "viewport": "desktop",
+      "rule_id": "color-contrast",
+      "impact": "serious",
+      "node_count": 1
+    },
+    {
+      "route": "/south-sudan/institutions",
+      "viewport": "desktop",
+      "rule_id": "color-contrast",
+      "impact": "serious",
+      "node_count": 1
+    },
+    {
+      "route": "/south-sudan/network",
+      "viewport": "desktop",
+      "rule_id": "color-contrast",
+      "impact": "serious",
+      "node_count": 1
+    },
+    {
+      "route": "/south-sudan/topics",
+      "viewport": "desktop",
+      "rule_id": "color-contrast",
+      "impact": "serious",
+      "node_count": 1
+    },
+    {
+      "route": "/south-sudan/evidence",
+      "viewport": "desktop",
+      "rule_id": "color-contrast",
+      "impact": "serious",
+      "node_count": 1
+    },
+    {
+      "route": "/south-sudan/search",
+      "viewport": "desktop",
+      "rule_id": "color-contrast",
+      "impact": "serious",
+      "node_count": 1
+    },
+    {
+      "route": "/south-sudan/about",
+      "viewport": "desktop",
+      "rule_id": "color-contrast",
+      "impact": "serious",
+      "node_count": 1
+    },
+    {
+      "route": "/south-sudan/glossary",
+      "viewport": "desktop",
+      "rule_id": "color-contrast",
+      "impact": "serious",
+      "node_count": 1
+    },
+    {
+      "route": "/thailand/institutions",
+      "viewport": "mobile",
+      "rule_id": "color-contrast",
+      "impact": "serious",
+      "node_count": 155
+    },
+    {
+      "route": "/laos/institutions",
+      "viewport": "mobile",
+      "rule_id": "color-contrast",
+      "impact": "serious",
+      "node_count": 5
+    },
+    {
+      "route": "/palau/authors",
+      "viewport": "mobile",
+      "rule_id": "color-contrast",
+      "impact": "serious",
+      "node_count": 1
+    },
+    {
+      "route": "/palau/institutions",
+      "viewport": "mobile",
+      "rule_id": "color-contrast",
+      "impact": "serious",
+      "node_count": 1
+    },
+    {
+      "route": "/palau/network",
+      "viewport": "mobile",
+      "rule_id": "color-contrast",
+      "impact": "serious",
+      "node_count": 1
+    },
+    {
+      "route": "/south-sudan/authors",
+      "viewport": "mobile",
+      "rule_id": "color-contrast",
+      "impact": "serious",
+      "node_count": 1
+    },
+    {
+      "route": "/south-sudan/institutions",
+      "viewport": "mobile",
+      "rule_id": "color-contrast",
+      "impact": "serious",
+      "node_count": 1
+    },
+    {
+      "route": "/south-sudan/network",
+      "viewport": "mobile",
+      "rule_id": "color-contrast",
+      "impact": "serious",
+      "node_count": 1
+    },
+    {
+      "route": "/south-sudan/topics",
+      "viewport": "mobile",
+      "rule_id": "color-contrast",
+      "impact": "serious",
+      "node_count": 1
+    },
+    {
+      "route": "/south-sudan/evidence",
+      "viewport": "mobile",
+      "rule_id": "color-contrast",
+      "impact": "serious",
+      "node_count": 1
+    },
+    {
+      "route": "/south-sudan/search",
+      "viewport": "mobile",
+      "rule_id": "color-contrast",
+      "impact": "serious",
+      "node_count": 1
+    },
+    {
+      "route": "/south-sudan/about",
+      "viewport": "mobile",
+      "rule_id": "color-contrast",
+      "impact": "serious",
+      "node_count": 1
+    },
+    {
+      "route": "/south-sudan/glossary",
+      "viewport": "mobile",
+      "rule_id": "color-contrast",
+      "impact": "serious",
+      "node_count": 1
+    }
+  ]
+}

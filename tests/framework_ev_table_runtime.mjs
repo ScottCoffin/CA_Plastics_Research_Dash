@@ -179,10 +179,13 @@ assert.equal(normaliseRows({works: [work({year: undefined, pub_date: "2023-05-04
   assert.equal(authorLine(work({authors: []})), "");
 }
 
-// dateLabel: full date, year only, or a plain note.
-assert.equal(dateLabel({pub_date: "2026-11-02", year: 2026}), "2 Nov 2026");
+// dateLabel: show the known ISO date precision, or a plain note.
+assert.equal(dateLabel({pub_date: "2026-11-02", year: 2026}), "2026-11-02");
+assert.equal(dateLabel({pub_date: "2024-05", year: 2024}), "2024-05");
 assert.equal(dateLabel({pub_date: "", year: 2024}), "2024");
 assert.equal(dateLabel({pub_date: "", year: null}), "Date not listed");
+assert.equal(dateLabel(normaliseRows([work({pub_date: "2024-05", year: 2024})])[0]), "2024-05");
+assert.equal(normaliseRows([work({pub_date: "2024-13", year: 2024})])[0].pub_date, "");
 
 // toCsv: header, quoting of commas and quotes, line breaks, formula guard, no-data case.
 {

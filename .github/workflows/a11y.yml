@@ -1,0 +1,98 @@
+name: Accessibility audit
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "framework/**"
+      - "site/assets/**"
+      - "config/a11y_baseline.json"
+      - "scripts/check_a11y.py"
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    name: Axe audit and Lighthouse report
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: |
+            pyproject.toml
+            requirements/lock.txt
+
+      - name: Install Python dependencies
+        run: |
+          python -m pip install -c requirements/lock.txt -e ".[dev]" playwright
+          python -m playwright install --with-deps chromium
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: framework/package-lock.json
+
+      - name: Build Framework
+        working-directory: framework
+        run: |
+          npm ci --no-audit --no-fund
+          npm run build
+
+      - name: Assemble site
+        run: python scripts/assemble_site.py --site site --dist framework/dist --out scratch/a11y_site
+
+      - name: Check public text (UX-3)
+        run: python scripts/check_public_text.py scratch/a11y_site
+
+      - name: Run axe accessibility audit
+        run: python scripts/check_a11y.py --assembled scratch/a11y_site --out scratch/a11y.json
+
+      - name: Start local server for Lighthouse
+        run: |
+          python scripts/serve_framework_preview.py --assembled scratch/a11y_site --port 8765 > /tmp/a11y-http.log 2>&1 &
+          for attempt in $(seq 1 20); do
+            if curl --fail --silent http://127.0.0.1:8765/CA_Plastics_Research_Dash/ > /dev/null; then exit 0; fi
+            sleep 1
+          done
+          cat /tmp/a11y-http.log
+          exit 1
+
+      - name: Run Lighthouse reports
+        continue-on-error: true
+        run: |
+          mkdir -p scratch/lighthouse
+          for page in landing explore groups california; do
+            case "$page" in
+              landing) path="" ;;
+              explore) path="explore" ;;
+              groups) path="groups" ;;
+              california) path="california/" ;;
+            esac
+            npx --yes lighthouse@12.8.2 "http://127.0.0.1:8765/CA_Plastics_Research_Dash/$path" \
+              --output=json --output-path="scratch/lighthouse/$page.json" \
+              --chrome-flags="--headless=new --no-sandbox" \
+              --only-categories=accessibility,performance
+          done
+
+      - name: Upload audit reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: accessibility-audit
+          path: |
+            scratch/a11y.json
+            scratch/lighthouse/*.json
+          if-no-files-found: warn
