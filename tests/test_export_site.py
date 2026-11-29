@@ -120,3 +120,21 @@ def test_export_site_writes_bylines_and_evidence_table(tmp_path: Path) -> None:
     assert work["author_count"] == len({a["id"] or a["name"] for a in work["authors"]})
     assert all(set(a) == {"id", "name"} for a in work["authors"])
     assert detail["author"]["author_id"] in {a["id"] for a in work["authors"]}
+
+
+def test_added_by_day_counts_plastic_related_works_by_first_seen_day() -> None:
+    from atlas.build.export_site import _added_by_day
+
+    works = {
+        "W1": {"plastic_related": True},
+        "W2": {"plastic_related": True},
+        "W3": {"plastic_related": False},
+        "W4": {"plastic_related": True},
+    }
+    first_seen = {
+        "W1": "2026-11-28T18:16:01+00:00",
+        "W2": "2026-11-28T02:00:00+00:00",
+        "W3": "2026-11-28T02:00:00+00:00",
+        "W4": "",
+    }
+    assert _added_by_day(works, first_seen) == {"2026-11-28": 2}

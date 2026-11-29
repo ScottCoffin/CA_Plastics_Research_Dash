@@ -1,20 +1,21 @@
-// Publication table and "New in the last 2 weeks" callout for the Evidence map (EV-TABLE).
+// Publication table for the Evidence map (EV-TABLE). New works are flagged rows plus a filter chip (EM-SCOPE-2).
 // Plain DOM; the filtering, sorting and paging rules live in ev_table_model.js.
 import "./shared/topics.js";
 import {loadJson, pageUrl, regionSlug} from "./atlas.js";
 import {
   DEFAULT_DIRS,
   authorIdsByName,
+  addedLabel,
   authorLineHtml,
   citednessText,
   dateLabel,
   escapeHtml,
   filterRows,
+  isNewWork,
   noAbstractText,
   normaliseRows,
   pageInfo,
   pageRows,
-  recentRows,
   resolveWorksRows,
   sortRows,
   toCsv
@@ -22,6 +23,7 @@ import {
 
 const SORT_OPTIONS = [
   ["pub_date", "Published"],
+  ["added", "Recently added"],
   ["year", "Year"],
   ["cited_by_count", "Citations"],
   ["title", "Title"],
@@ -101,7 +103,11 @@ function authorIdsReady() {
 
 function rowHtml(row, isNew, metricsColumn = false, authorIds = null) {
   const title = row.title || "Untitled work";
-  const badge = isNew ? ` <span class="ev-badge">New</span>` : "";
+  const added = addedLabel(row);
+  const badge = isNew
+    ? ` <span class="ev-badge"${added ? ` title="Added ${escapeHtml(added)}"` : ""}>New`
+      + `${added ? `<span class="ev-sr-only"> added ${escapeHtml(added)}</span>` : ""}</span>`
+    : "";
   const journal = row.journal ? escapeHtml(row.journal) : "";
   return `<tr>`
     + `<td>${escapeHtml(dateLabel(row))}</td>`
@@ -137,7 +143,8 @@ function shellHtml(hint = DEFAULT_HINT, metricsColumn = false) {
     + `<label class="ev-field"><span>Minimum citations</span>`
     + `<input type="number" min="0" step="1" inputmode="numeric" data-role="min"></label>`
     + `<label class="ev-check"><input type="checkbox" data-role="oa"> Open access only</label>`
-    + `<label class="ev-check"><input type="checkbox" data-role="recent"> New (last 2 weeks) only</label>`
+    + `<button type="button" class="ev-chip" data-role="new" aria-pressed="false"`
+    + ` title="Works added to the map in the last 14 days">New (0)</button>`
     + `<label class="ev-field"><span>Sort by</span><select data-role="sort">${sortOptions}</select></label>`
     + `<button type="button" class="ev-btn" data-role="dir">Descending</button>`
     + `<button type="button" class="ev-btn" data-role="csv">Download CSV</button>`
@@ -162,7 +169,7 @@ function shellHtml(hint = DEFAULT_HINT, metricsColumn = false) {
 // metricsColumn: adds the 2-yr mean citedness column and sort (rows then need two_yr_mean_citedness).
 export function mountWorksTable(
   container,
-  {today = new Date(), hint = DEFAULT_HINT, initialRows, metricsColumn = false} = {}
+  {today = new Date(), hint = DEFAULT_HINT, initialRows, metricsColumn = false, newOnly = false, onNewChange = null} = {}
 ) {
   container.classList.add("ev-table-root");
   container.innerHTML = shellHtml(hint, metricsColumn);
@@ -173,7 +180,7 @@ export function mountWorksTable(
     q: q("q"),
     min: q("min"),
     oa: q("oa"),
-    recent: q("recent"),
+    newChip: q("new"),
     sort: q("sort"),
     dir: q("dir"),
     csv: q("csv"),
@@ -186,17 +193,25 @@ export function mountWorksTable(
   const state = {loaded: false, rows: [], ids: null, authorIds: new Map(), sortKey: "pub_date", sortDir: DEFAULT_DIRS.pub_date, page: 1};
   const openIds = new Set();
 
-  const filters = () => ({
+  state.newOnly = newOnly === true;
+
+  const filters = (withNew = true) => ({
     q: el.q.value,
     minCites: el.min.value,
     oaOnly: el.oa.checked,
-    recentOnly: el.recent.checked
+    newOnly: withNew && state.newOnly
   });
 
-  const visibleRows = () => {
-    const base = state.ids ? state.rows.filter((row) => state.ids.has(row.work_id)) : state.rows;
-    return sortRows(filterRows(base, filters(), today), state.sortKey, state.sortDir);
-  };
+  const baseRows = () => (state.ids ? state.rows.filter((row) => state.ids.has(row.work_id)) : state.rows);
+  const visibleRows = () => sortRows(filterRows(baseRows(), filters(), today), state.sortKey, state.sortDir);
+
+  // The chip counts new works under every other filter, so it says how many a click would show.
+  function syncNewChip() {
+    const count = filterRows(baseRows(), filters(false), today).filter((row) => isNewWork(row, today)).length;
+    el.newChip.textContent = `New (${count})`;
+    el.newChip.setAttribute("aria-pressed", String(state.newOnly));
+    el.newChip.classList.toggle("is-on", state.newOnly);
+  }
 
   function fillAbstract(details) {
     const target = details.querySelector(".ev-abstract-text");
@@ -228,9 +243,8 @@ export function mountWorksTable(
     const info = pageInfo(all.length, state.page);
     state.page = info.page;
     const items = pageRows(all, info.page);
-    const recentIds = new Set(recentRows(all, today).map((row) => row.work_id));
     el.rows.innerHTML = items.length
-      ? items.map((row) => rowHtml(row, recentIds.has(row.work_id), metricsColumn, state.authorIds)).join("")
+      ? items.map((row) => rowHtml(row, isNewWork(row, today), metricsColumn, state.authorIds)).join("")
       : `<tr><td class="ev-empty" colspan="${columnCount}">No works match these filters.</td></tr>`;
     el.rows.querySelectorAll("details.ev-abstract").forEach((details) => {
       details.addEventListener("toggle", () => {
@@ -250,6 +264,7 @@ export function mountWorksTable(
     el.prev.disabled = info.page <= 1;
     el.next.disabled = info.page >= info.pages;
     syncSortControls();
+    syncNewChip();
   }
 
   function resetAndRender() {
@@ -292,6 +307,11 @@ export function mountWorksTable(
     resetAndRender();
   });
   el.csv.addEventListener("click", downloadCsv);
+  el.newChip.addEventListener("click", () => {
+    state.newOnly = !state.newOnly;
+    resetAndRender();
+    if (onNewChange) onNewChange(state.newOnly);
+  });
   el.prev.addEventListener("click", () => {
     state.page -= 1;
     render();
@@ -322,33 +342,16 @@ export function mountWorksTable(
 
   return {
     ready,
+    // Sets the New chip from outside (URL hash). Does not call onNewChange.
+    setNewOnly(on) {
+      const next = on === true;
+      if (next === state.newOnly) return;
+      state.newOnly = next;
+      resetAndRender();
+    },
     update(workIds) {
       state.ids = workIds === null || workIds === undefined ? null : new Set(Array.from(workIds, String));
       resetAndRender();
     }
   };
 }
-
-// "New in the last 2 weeks" callout. rows are normalised works (see normaliseRows). The container is
-// hidden when no work is recent.
-export function renderRecentCallout(container, rows, today = new Date()) {
-  const recent = sortRows(recentRows(rows || [], today), "pub_date", "desc");
-  if (!recent.length) {
-    container.hidden = true;
-    container.innerHTML = "";
-    return;
-  }
-  const items = recent.map((row) => {
-    const title = escapeHtml(row.title || "Untitled work");
-    const link = row.doi ? `<a href="${escapeHtml(row.doi)}">${title}</a>` : `<strong>${title}</strong>`;
-    const meta = [dateLabel(row), row.journal].filter(Boolean).map((text) => escapeHtml(text)).join(" · ");
-    return `<li>${link} <span class="ev-recent-meta">${meta}</span></li>`;
-  });
-  const count = recent.length;
-  container.classList.add("ev-recent");
-  container.innerHTML = `<h2 class="ev-recent-title">New in the last 2 weeks</h2>`
-    + `<p class="ev-recent-note">${count} ${count === 1 ? "work was" : "works were"} published in the last 14 days.</p>`
-    + `<ul class="ev-recent-list">${items.join("")}</ul>`;
-  container.hidden = false;
-}
-

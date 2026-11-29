@@ -11,7 +11,7 @@ import {mountV3Flow} from "./v3_flow.js";
 import {mountV4Trend} from "./v4_trend.js";
 import {mountHeatmap} from "./ev_heatmap.js";
 import {labelSummary} from "./ev_heatmap_model.js";
-import {mountWorksTable, renderRecentCallout} from "./ev_table.js";
+import {mountWorksTable} from "./ev_table.js";
 import {attachJournalMetrics, normaliseRows} from "./ev_table_model.js";
 import {
   JOURNAL_FACET,
@@ -170,7 +170,9 @@ function readControls() {
     facets,
     yearFrom: Number($("evidence-year-from").value),
     yearTo: Number($("evidence-year-to").value),
-    q: $("evidence-search").value
+    q: $("evidence-search").value,
+    // The New chip lives in the table toolbar, so the form keeps whatever the hash says.
+    newOnly: app.state.newOnly === true
   };
 }
 
@@ -203,6 +205,7 @@ function filterJournalOptions() {
 function setState(next, {sync = false} = {}) {
   app.state = sanitizeState(next, app.known);
   if (sync) syncControls();
+  if (app.table) app.table.setNewOnly(app.state.newOnly === true);
   history.replaceState(null, "", `${location.pathname}${location.search}${formatHash(app.state)}`);
   render();
 }
@@ -256,7 +259,8 @@ function notifyViews() {
   const {sel, impossible, extra} = app.current;
   const ids = impossible ? [] : app.index.selectedIds(sel, extra);
   const rows = ids.map((id) => app.detail.get(id)).filter(Boolean);
-  const filtered = formatHash(app.state) !== "";
+  // The New chip narrows the table only, so it does not count as a page filter for the trend panel.
+  const filtered = formatHash({...app.state, newOnly: false}) !== "";
   app.lastIds = ids;
   for (const view of app.views) {
     try {
@@ -399,7 +403,7 @@ function mountSelectionBanner(heatmap) {
 }
 
 let viewsMounted = false;
-// Trend panel, heatmap, publication table and the "new in the last 2 weeks" callout.
+// Trend panel, heatmap and publication table (new works are flagged rows and the table's New chip).
 async function mountViews(index) {
   if (viewsMounted) return;
   viewsMounted = true;
@@ -419,7 +423,6 @@ async function mountViews(index) {
   // The trend's California share is not meaningful for a region, so a region page keeps the panel hidden.
   const trendPromise = isRegion() ? Promise.resolve(null) : mountV4Trend($("ev-v4"), index, plasticWorks);
   if (!isRegion()) settleSection($("ev-v4"), trendPromise);
-  renderRecentCallout($("ev-recent"), plasticWorks, new Date());
   app.heatmap = mountHeatmap($("ev-heatmap"), {
     onSelect: (ids) => {
       app.heatIds = ids ? new Set(ids) : null;
@@ -431,7 +434,16 @@ async function mountViews(index) {
   $("ev-heatmap").closest("section").hidden = false;
   app.table = mountWorksTable($("ev-table"), {
     initialRows: attachJournalMetrics(plasticWorks, journals),
-    metricsColumn: !isRegion()
+    metricsColumn: !isRegion(),
+    newOnly: app.state.newOnly === true,
+    // The chip is a table filter, so only the hash changes; nothing else needs a redraw.
+    onNewChange: (on) => {
+      const next = {...app.state};
+      if (on) next.newOnly = true;
+      else delete next.newOnly;
+      app.state = sanitizeState(next, app.known);
+      history.replaceState(null, "", `${location.pathname}${location.search}${formatHash(app.state)}`);
+    }
   });
   app.views.push(({rows}) => app.heatmap.update(rows), () => applyTable());
   notifyViews();

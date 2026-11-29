@@ -10,6 +10,8 @@
 .overview-hero__copy { min-width: 0; }
 #observablehq-main .overview-title { max-width: 18ch; margin: 0; color: var(--pv-ink); font: 400 clamp(36px, 4.4vw, 60px)/1.03 var(--pv-sans); letter-spacing: -.03em; text-wrap: balance; }
 #observablehq-main .overview-lead { max-width: 56ch; margin: 16px 0 0; color: var(--pv-ink-2); font-size: clamp(16px, 1.3vw, 19px); line-height: 1.5; }
+#observablehq-main .overview-added { margin: 10px 0 0; color: var(--pv-ink-2); font-size: 0.95rem; }
+#observablehq-main .overview-added a { color: var(--pv-coral-ink); display: inline-flex; min-height: 1.5rem; align-items: center; }
 .overview-caps { margin: 0; color: var(--pv-ink-2); font: 400 13px/1.45 var(--pv-sans); }
 .overview-doors { max-width: none; display: grid; margin: 28px 0 0; padding: 0; border-top: 1px solid var(--pv-ink); list-style: none; }
 #observablehq-main .overview-door, #observablehq-main .overview-door:hover, #observablehq-main .overview-door:focus-visible { display: grid; grid-template-columns: 12px minmax(0, 1fr) minmax(96px, max-content); align-items: center; gap: 14px; min-height: 52px; padding: 8px 0; border-bottom: 1px solid var(--pv-line); color: var(--pv-ink); text-decoration: none; }

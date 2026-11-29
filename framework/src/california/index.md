@@ -10,6 +10,7 @@ title: Overview
       <div class="overview-hero__copy">
         <h1 class="overview-title" id="overview-title">California plastics research, in four parts.</h1>
         <p class="overview-lead">Who studies plastics in California, what is monitored, what is funded, and what has been published. Rebuilt from open sources every day.</p>
+        <p class="overview-added" id="overview-added" role="status" hidden></p>
         <nav class="overview-doors" aria-label="Start with a California research topic">
           <a class="overview-door" data-plane="people" href="./authors"><span class="overview-door__swatch" aria-hidden="true"></span><span class="overview-door__task">Find authors</span><span class="overview-door__count" data-count-group><span data-count="authors" data-suffix=" authors"></span></span></a>
           <a class="overview-door" data-plane="water" href="./monitoring"><span class="overview-door__swatch" aria-hidden="true"></span><span class="overview-door__task">Check monitoring data</span><span class="overview-door__count" data-count-group><span data-count="monitoring_samples" data-suffix=" samples"></span></span></a>
@@ -82,6 +83,7 @@ title: Overview
 
 ```js
 import {loadJson, aboutViewModel, formatCount} from "../components/atlas.js";
+import {addedLine, countAddedByDay} from "../components/ev_table_model.js";
 const metadata = await loadJson("build_metadata.json");
 const snapshot = aboutViewModel(metadata, null);
 const statRows = new Map(snapshot.stats.map((row) => [row.label, row]));
@@ -104,6 +106,20 @@ function typeSummary(byType) {
   const parts = rows.map(([type, n]) => `${formatCount(n)} ${names[type]}`);
   if (other > 0) parts.push(`${formatCount(other)} ${other === 1 ? "work" : "works"} of other types`);
   return parts.length ? `Now, all published works: ${parts.join(" · ")}.` : null;
+}
+// Works added to the map in the last 14 days (aggregates.json added_by_day); the link opens the table with the New chip on.
+const addedByDay = (await loadJson("aggregates.json", {optional: true}).catch(() => null))?.added_by_day;
+if (addedByDay && typeof addedByDay === "object") {
+  const line = addedLine(countAddedByDay(addedByDay, new Date()));
+  const host = document.querySelector("#overview-added");
+  host.textContent = `${line.text} `;
+  if (line.linked) {
+    const link = document.createElement("a");
+    link.href = "./evidence#new=1";
+    link.textContent = "Show them";
+    host.append(link);
+  }
+  host.hidden = false;
 }
 for (const group of document.querySelectorAll("[data-count-group]")) {
   const pieces = [...group.querySelectorAll("[data-count]")];

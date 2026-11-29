@@ -75,11 +75,10 @@ def test_page_styles_load_before_markup_and_callouts_follow_filters() -> None:
     layout_start = page.index('<div class="ev-layout">')
     layout_end = page.index("\n  </div>", layout_start)
     info_start = page.index('<div class="atlas-callout atlas-callout--info ev-info-callout"')
-    recent_start = page.index('<section id="ev-recent"')
     publications_start = page.index(
         '<section class="ev-view atlas-chart" aria-labelledby="ev-table-heading"'
     )
-    assert layout_start < layout_end < info_start < recent_start < publications_start
+    assert layout_start < layout_end < info_start < publications_start
 
 
 def test_how_to_disclosure_preserves_filter_and_selection_guidance() -> None:
@@ -104,8 +103,7 @@ def test_development_information_and_recent_items_use_callouts() -> None:
     assert '<div class="atlas-callout atlas-callout--info ev-info-callout" role="note">' in page
     assert '<aside class="atlas-callout' not in page
     assert 'class="data-note ev-aux-note"' in page
-    assert 'id="ev-recent" class="ev-recent atlas-callout atlas-callout--new"' in page
-    assert 'aria-label="New in the last 2 weeks" hidden' in page
+    assert 'id="ev-recent"' not in page
     assert (
         '<div class="atlas-callout atlas-callout--caution ev-volume-callout" '
         'role="note"><p class="data-note volume-caption">Counts show how much has been published, '
@@ -113,7 +111,7 @@ def test_development_information_and_recent_items_use_callouts() -> None:
     ) in page
 
     css = EVIDENCE_CSS.read_text(encoding="utf-8")
-    no_icon_callouts = _rule(css, "#evidence-root .ev-recent, .ev-dev-callout, .ev-info-callout")
+    no_icon_callouts = _rule(css, "#evidence-root .ev-dev-callout, .ev-info-callout")
     assert "grid-template-columns: minmax(0, 1fr)" in no_icon_callouts
     info_link = _rule(css, ".ev-info-callout a")
     assert "display: inline-flex" in info_link
@@ -231,11 +229,10 @@ def test_table_disclosures_and_links_have_24px_targets_and_keep_scroll() -> None
     assert "<summary>Abstract" in table_js
     assert 'class="ev-links"' in table_js
     assert '<a href="${escapeHtml(row.doi)}"' in table_js
-    assert 'class="ev-recent-list"' in table_js
 
     css = TABLE_CSS.read_text(encoding="utf-8")
     summary = _rule(css, ".ev-table-root details.ev-abstract summary")
-    links = _rule(css, ".ev-table-root a, .ev-recent a")
+    links = _rule(css, ".ev-table-root a")
     assert "min-height: 1.5rem" in summary
     assert "padding-block: 0.1rem" in summary
     assert "display: inline-flex" in links

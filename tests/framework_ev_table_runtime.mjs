@@ -10,13 +10,18 @@ import {
   citednessText,
   dateLabel,
   escapeHtml,
+  NEW_WINDOW_DAYS,
+  addedDay,
+  addedLabel,
+  addedLine,
+  countAddedByDay,
   filterRows,
-  isRecent,
+  isNewWork,
+  newRows,
   noAbstractText,
   normaliseRows,
   pageInfo,
   pageRows,
-  recentRows,
   resolveWorksRows,
   safeHttpUrl,
   sortRows,
@@ -84,28 +89,58 @@ function daysBefore(days) {
 // Year is derived from pub_date when the year field is missing.
 assert.equal(normaliseRows({works: [work({year: undefined, pub_date: "2023-05-04"})]})[0].year, 2023);
 
-// isRecent: 14 days back is inclusive, 15 is not; future and undated rows are not recent.
+// isNewWork: new means added to the map (first_seen) in the last 14 days, not published in them.
+// 14 days back is inclusive, 15 is not; future, invalid and missing first_seen are not new.
 {
-  assert.equal(isRecent({pub_date: daysBefore(0)}, TODAY), true);
-  assert.equal(isRecent({pub_date: daysBefore(13)}, TODAY), true);
-  assert.equal(isRecent({pub_date: daysBefore(14)}, TODAY), true);
-  assert.equal(isRecent({pub_date: daysBefore(15)}, TODAY), false);
-  assert.equal(isRecent({pub_date: "2026-11-13"}, TODAY), false);
-  assert.equal(isRecent({pub_date: ""}, TODAY), false);
-  assert.equal(isRecent({year: 2026}, TODAY), false);
-  assert.equal(isRecent({pub_date: "2026-11-01"}, new Date("invalid")), false);
-  assert.equal(isRecent({pub_date: daysBefore(1)}, TODAY, 0), false);
+  const seen = (days) => `${daysBefore(days)}T08:30:00+00:00`;
+  assert.equal(NEW_WINDOW_DAYS, 14);
+  assert.equal(isNewWork({first_seen: seen(0)}, TODAY), true);
+  assert.equal(isNewWork({first_seen: seen(13)}, TODAY), true);
+  assert.equal(isNewWork({first_seen: seen(14)}, TODAY), true);
+  assert.equal(isNewWork({first_seen: seen(15)}, TODAY), false);
+  assert.equal(isNewWork({first_seen: "2026-11-13T00:00:00+00:00"}, TODAY), false);
+  assert.equal(isNewWork({first_seen: ""}, TODAY), false);
+  assert.equal(isNewWork({}, TODAY), false);
+  assert.equal(isNewWork({first_seen: "garbage"}, TODAY), false);
+  assert.equal(isNewWork({first_seen: seen(1)}, new Date("invalid")), false);
+  assert.equal(isNewWork({first_seen: seen(1)}, TODAY, 0), false);
+  // Publication date plays no part: an old paper added today is new, a fresh paper added long ago is not.
+  assert.equal(isNewWork({pub_date: "2001-01-01", first_seen: seen(1)}, TODAY), true);
+  assert.equal(isNewWork({pub_date: daysBefore(1), first_seen: seen(60)}, TODAY), false);
+  assert.equal(addedDay({first_seen: "2026-11-12T23:59:00+00:00"}), Math.floor(Date.UTC(2026, 10, 12) / 86400000));
+  assert.equal(addedLabel({first_seen: "2026-11-02T08:30:00+00:00"}), "2 Nov 2026");
+  assert.equal(addedLabel({first_seen: "2026-11-21T08:30:00+00:00"}), "21 Nov 2026");
+  assert.equal(addedLabel({first_seen: ""}), "");
 }
 
-// recentRows keeps only the recent window.
+// newRows keeps only works added in the window; countAddedByDay counts the same window from per-day counts.
 {
   const rows = [
-    work({work_id: "R13", pub_date: daysBefore(13)}),
-    work({work_id: "R14", pub_date: daysBefore(14)}),
-    work({work_id: "R15", pub_date: daysBefore(15)}),
-    work({work_id: "NONE", pub_date: ""})
+    work({work_id: "N13", first_seen: `${daysBefore(13)}T01:00:00+00:00`}),
+    work({work_id: "N14", first_seen: `${daysBefore(14)}T23:00:00+00:00`}),
+    work({work_id: "N15", first_seen: `${daysBefore(15)}T01:00:00+00:00`}),
+    work({work_id: "NONE", first_seen: ""})
   ];
-  assert.deepEqual(recentRows(rows, TODAY).map((row) => row.work_id), ["R13", "R14"]);
+  assert.deepEqual(newRows(rows, TODAY).map((row) => row.work_id), ["N13", "N14"]);
+  const byDay = {[daysBefore(0)]: 2, [daysBefore(14)]: 3, [daysBefore(15)]: 40, "2026-11-13": 9, bad: 5, [daysBefore(3)]: -1};
+  assert.equal(countAddedByDay(byDay, TODAY), 5);
+  assert.equal(countAddedByDay(null, TODAY), 0);
+  assert.equal(countAddedByDay({}, TODAY), 0);
+  assert.deepEqual(addedLine(12), {text: "12 works added in the last 14 days.", linked: true, count: 12});
+  assert.deepEqual(addedLine(1), {text: "1 work added in the last 14 days.", linked: true, count: 1});
+  assert.deepEqual(addedLine(0), {text: "No works added in the last 14 days.", linked: false, count: 0});
+}
+
+// "Recently added" sort: newest first_seen first, missing last in both directions; the key is a valid sort key.
+{
+  const rows = [
+    work({work_id: "OLDER", first_seen: "2026-11-01T10:00:00+00:00", title: "b"}),
+    work({work_id: "NONE", first_seen: "", title: "a"}),
+    work({work_id: "NEWER", first_seen: "2026-11-10T10:00:00+00:00", title: "c"})
+  ];
+  const ids = (list) => list.map((row) => row.work_id);
+  assert.deepEqual(ids(sortRows(rows, "added")), ["NEWER", "OLDER", "NONE"]);
+  assert.deepEqual(ids(sortRows(rows, "added", "asc")), ["OLDER", "NEWER", "NONE"]);
 }
 
 // sortRows: default newest first, undated rows last (ordered by year), other keys and directions.
@@ -137,7 +172,7 @@ assert.equal(normaliseRows({works: [work({year: undefined, pub_date: "2023-05-04
     work({work_id: "A", title: "Plastic in soil", authors: ["Grace Hopper"], journal: "Soil Sci", cited_by_count: 3, is_oa: true,
       domain_tags: ["soil_and_agriculture"], facet_tags: []}),
     work({work_id: "B", title: "Air samples", authors: ["Alan Turing"], journal: "Atmos Env", cited_by_count: 40,
-      domain_tags: ["air"], facet_tags: ["matrix:air"], pub_date: daysBefore(2)}),
+      domain_tags: ["air"], facet_tags: ["matrix:air"], first_seen: `${daysBefore(2)}T08:00:00+00:00`}),
     work({work_id: "C", title: "Fish gut", authors: [], journal: "Marine Pollution", cited_by_count: 12, domain_tags: [], facet_tags: ["matrix:marine"], pub_date: daysBefore(20)})
   ];
   const ids = (list) => list.map((row) => row.work_id).sort();
@@ -152,8 +187,8 @@ assert.equal(normaliseRows({works: [work({year: undefined, pub_date: "2023-05-04
   assert.deepEqual(ids(filterRows(rows, {minCites: ""}, TODAY)), ["A", "B", "C"]);
   assert.deepEqual(ids(filterRows(rows, {minCites: "abc"}, TODAY)), ["A", "B", "C"]);
   assert.deepEqual(ids(filterRows(rows, {oaOnly: true}, TODAY)), ["A"]);
-  assert.deepEqual(ids(filterRows(rows, {recentOnly: true}, TODAY)), ["B"]);
-  assert.deepEqual(ids(filterRows(rows, {oaOnly: true, minCites: 5, recentOnly: true}, TODAY)), []);
+  assert.deepEqual(ids(filterRows(rows, {newOnly: true}, TODAY)), ["B"]);
+  assert.deepEqual(ids(filterRows(rows, {oaOnly: true, minCites: 5, newOnly: true}, TODAY)), []);
 }
 
 // pageInfo and pageRows: 25 per page by default; page numbers are clamped.

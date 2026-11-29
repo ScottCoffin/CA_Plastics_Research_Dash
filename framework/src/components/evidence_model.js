@@ -37,12 +37,15 @@ export function normalizeState(state) {
     const unique = [...new Set(labels.map((label) => String(label)).filter((label) => label !== ""))];
     if (unique.length) facets[key] = unique;
   }
-  return {
+  const clean = {
     facets,
     yearFrom: yearValue(source.yearFrom),
     yearTo: yearValue(source.yearTo),
     q: typeof source.q === "string" ? source.q.trim() : ""
   };
+  // newOnly (the table's New chip) is present only when on, so an unfiltered state keeps its plain shape.
+  if (source.newOnly === true) clean.newOnly = true;
+  return clean;
 }
 
 // Reads "#topic=a,b&ca_led=yes&year_from=2015&year_to=2024&q=text". Labels are encoded
@@ -58,6 +61,7 @@ export function parseHash(hash) {
     if (key === "year_from") state.yearFrom = Number(safeDecode(raw));
     else if (key === "year_to") state.yearTo = Number(safeDecode(raw));
     else if (key === "q") state.q = safeDecode(raw);
+    else if (key === "new") state.newOnly = safeDecode(raw) === "1";
     else if (FACET_KEYS.includes(key)) state.facets[key] = raw.split(",").map(safeDecode);
   }
   return normalizeState(state);
@@ -73,6 +77,7 @@ export function formatHash(state) {
   if (clean.yearFrom !== null) parts.push(`year_from=${clean.yearFrom}`);
   if (clean.yearTo !== null) parts.push(`year_to=${clean.yearTo}`);
   if (clean.q) parts.push(`q=${encodeURIComponent(clean.q)}`);
+  if (clean.newOnly) parts.push("new=1");
   return parts.length ? `#${parts.join("&")}` : "";
 }
 

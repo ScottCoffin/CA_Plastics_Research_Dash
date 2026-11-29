@@ -29,6 +29,13 @@ const {BitmaskIndex} = require(fileURLToPath(new URL("../site/assets/facets.js",
   assert.deepEqual(parseHash(""), emptyState());
   assert.deepEqual(parseHash("#"), emptyState());
 
+  // The table's New chip (EM-SCOPE-2) persists as new=1 and combines with the other filters.
+  assert.equal(formatHash({...emptyState(), newOnly: true}), "#new=1");
+  assert.equal(formatHash({...emptyState(), yearFrom: 2020, newOnly: true}), "#year_from=2020&new=1");
+  assert.equal(parseHash("#new=1").newOnly, true);
+  assert.deepEqual(parseHash("#new=0"), emptyState());
+  assert.deepEqual(parseHash(formatHash({...emptyState(), q: "x", newOnly: true})), {...emptyState(), q: "x", newOnly: true});
+
   const full = {
     facets: {topic: ["air", "fate_transport_and_sorption"], ca_led: ["yes"], institution: ["I138285227"]},
     yearFrom: 2015, yearTo: 2024, q: "lead paint"

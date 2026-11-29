@@ -149,9 +149,10 @@ def test_impact_factor_is_always_qualified_as_the_open_analogue() -> None:
             assert "open analogue of the " in before, f"{name}: unqualified 'impact factor'"
 
 
-def test_recent_box_text_fills_the_box() -> None:
+def test_recent_breakout_box_is_gone() -> None:
+    # EM-SCOPE-2: new works are flagged rows and a table chip, not a second list.
     css = (FW_SRC / "components" / "evidence.css").read_text(encoding="utf-8")
-    assert "#evidence-root .ev-recent :is(h2, p, ul, ol, li) { max-width: none; }" in css
+    assert "ev-recent" not in css
 
 
 def test_zero_count_filter_labels_remain_opaque_and_readable() -> None:

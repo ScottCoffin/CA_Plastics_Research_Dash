@@ -1,4 +1,4 @@
-/* Evidence map publication table (EV-TABLE). Every rule is scoped to .ev-table-root or .ev-recent.
+/* Evidence map publication table (EV-TABLE). Every rule is scoped to .ev-table-root.
  * Chip colours come from
  * topics.js (.topic-chip) and are injected separately. */
 .ev-table-root { color: var(--pv-ink); font-size: 0.95rem; max-width: 100%; }
@@ -23,7 +23,7 @@
 .ev-table-root :focus-visible { outline: 2px solid var(--pv-coral-ink); outline-offset: 3px; }
 .ev-table-root .ev-status { margin: 0.25rem 0 0.5rem; color: var(--pv-ink-2); font-size: 0.9rem; }
 .ev-table-root .ev-hint { margin: 0 0 0.6rem; color: var(--pv-ink-2); font-size: 0.9rem; }
-.ev-table-root .ev-table-scroll { overflow-x: auto; border: 1px solid var(--pv-line); border-radius: 0; }
+.ev-table-root .ev-table-scroll { position: relative; overflow-x: auto; border: 1px solid var(--pv-line); border-radius: 0; }
 .ev-table-root table.ev-works { width: 100%; min-width: 52rem; border-collapse: collapse; background: var(--pv-paper); }
 .ev-table-root caption { caption-side: top; text-align: left; padding: 0.5rem 0.75rem; font-weight: 600; color: var(--pv-ink); }
 .ev-table-root th, .ev-table-root td { text-align: left; vertical-align: top; padding: 0.55rem 0.7rem; border-bottom: 1px solid var(--pv-line); }
@@ -40,7 +40,7 @@
   background: var(--pv-slate); color: var(--pv-paper); font-size: 0.75rem; font-weight: 600; vertical-align: middle;
 }
 .ev-table-root .ev-links { display: flex; flex-direction: column; gap: 0.25rem; }
-.ev-table-root a, .ev-recent a {
+.ev-table-root a {
   display: inline-flex; align-items: center; min-width: 1.5rem; min-height: 1.5rem;
 }
 .ev-table-root a { color: var(--pv-coral-ink); }
@@ -56,16 +56,12 @@
   clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
 }
 .ev-table-root .ev-pager { display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center; justify-content: space-between; margin-top: 0.75rem; font-size: 0.9rem; color: var(--pv-ink); }
-.ev-recent {
-  margin: 0 0 1rem;
+.ev-table-root .ev-chip {
+  font: inherit; font-size: 0.9rem; min-height: 2.75rem; padding: 0 0.9rem; border: 1px solid var(--pv-ink);
+  border-radius: 0; background: var(--pv-paper); color: var(--pv-ink); cursor: pointer; align-self: end;
 }
-.ev-recent[hidden] { display: none; }
-.ev-recent .ev-recent-title { margin: 0 0 0.3rem; font-size: 1.1rem; }
-.ev-recent .ev-recent-note { margin: 0; font-size: 0.9rem; color: var(--pv-ink-2); }
-.ev-recent .ev-recent-list { margin: 0.4rem 0 0; padding-left: 1.1rem; }
-.ev-recent .ev-recent-list li { margin: 0.2rem 0; }
-.ev-recent a { color: var(--pv-coral-ink); }
-.ev-recent .ev-recent-meta { font-size: 0.88rem; color: var(--pv-ink-2); }
+.ev-table-root .ev-chip:hover { background: var(--pv-wash); }
+.ev-table-root .ev-chip[aria-pressed="true"] { background: var(--pv-slate); border-color: var(--pv-slate); color: var(--pv-paper); }
 /* Full-width table: the title column gets room to read (owner 2026-11-12). */
 .ev-table-root td:has(> .ev-title) { min-width: 22rem; }
 /* Heatmap selection feedback stays a removable filter chip; selection and clear behavior live in

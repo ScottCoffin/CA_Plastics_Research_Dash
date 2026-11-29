@@ -2,9 +2,10 @@
 // so Node tests can run it directly. Dates are calendar days in UTC.
 
 export const PAGE_SIZE = 25;
-export const SORT_KEYS = ["pub_date", "year", "cited_by_count", "title", "journal", "two_yr_mean_citedness"];
+export const SORT_KEYS = ["pub_date", "added", "year", "cited_by_count", "title", "journal", "two_yr_mean_citedness"];
 export const DEFAULT_DIRS = {
   pub_date: "desc",
+  added: "desc",
   year: "desc",
   cited_by_count: "desc",
   title: "asc",
@@ -154,24 +155,64 @@ export async function resolveWorksRows(initialRows, loader) {
   return normaliseRows(payload).filter((row) => row.plastic_related === true);
 }
 
-// True when pub_date falls within the last `days` calendar days before `today`, inclusive.
-// Future dates and rows without a valid pub_date are not recent.
-export function isRecent(row, today = new Date(), days = 14) {
-  const pubDay = parseIsoDay(row && row.pub_date);
+// New works (owner 2026-11-29): a work is new when it was added to the map in the last `days` days.
+// "Added" is the day the pipeline first saw the work (first_seen, the raw snapshot fetch time), not its
+// publication date. Rows without a valid first_seen, and future dates, are not new.
+export const NEW_WINDOW_DAYS = 14;
+const MONTH_NAMES = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+
+// Day number of the day a work was added (UTC calendar day of first_seen), or null.
+export function addedDay(row) {
+  const text = textOf(row && row.first_seen);
+  return parseIsoDay(text.slice(0, 10));
+}
+
+export function isNewWork(row, today = new Date(), days = NEW_WINDOW_DAYS) {
+  const added = addedDay(row);
   const todayDay = dayNumberOf(today);
-  if (pubDay === null || todayDay === null) return false;
-  const age = todayDay - pubDay;
+  if (added === null || todayDay === null) return false;
+  const age = todayDay - added;
   return age >= 0 && age <= days;
 }
 
-export function recentRows(rows, today = new Date()) {
-  return (rows || []).filter((row) => isRecent(row, today));
+export function newRows(rows, today = new Date(), days = NEW_WINDOW_DAYS) {
+  return (rows || []).filter((row) => isNewWork(row, today, days));
 }
 
-// filters: {q, minCites, oaOnly, recentOnly}. q matches every whitespace-separated term
+// "21 Nov 2026" for the day a work was added; "" when unknown.
+export function addedLabel(row) {
+  const day = addedDay(row);
+  if (day === null) return "";
+  const date = new Date(day * DAY_MS);
+  return `${date.getUTCDate()} ${MONTH_NAMES[date.getUTCMonth()]} ${date.getUTCFullYear()}`;
+}
+
+// Count of works added in the last `days` days from an {"YYYY-MM-DD": count} map (aggregates.json added_by_day).
+export function countAddedByDay(byDay, today = new Date(), days = NEW_WINDOW_DAYS) {
+  const todayDay = dayNumberOf(today);
+  if (todayDay === null || !byDay || typeof byDay !== "object") return 0;
+  let total = 0;
+  for (const [day, count] of Object.entries(byDay)) {
+    const n = parseIsoDay(day);
+    const value = Number(count);
+    if (n === null || !Number.isFinite(value) || value < 0) continue;
+    const age = todayDay - n;
+    if (age >= 0 && age <= days) total += Math.floor(value);
+  }
+  return total;
+}
+
+// The overview line: {text, linked}. Zero works gives the plain sentence and no link.
+export function addedLine(count, days = NEW_WINDOW_DAYS) {
+  const n = Math.max(0, Math.floor(Number(count)) || 0);
+  if (n === 0) return {text: `No works added in the last ${days} days.`, linked: false, count: 0};
+  return {text: `${n.toLocaleString("en-US")} ${n === 1 ? "work" : "works"} added in the last ${days} days.`, linked: true, count: n};
+}
+
+// filters: {q, minCites, oaOnly, newOnly}. q matches every whitespace-separated term
 // against title, authors and journal. Blank or non-numeric minCites means no minimum.
 export function filterRows(rows, filters = {}, today = new Date()) {
-  const {q = "", minCites = null, oaOnly = false, recentOnly = false} = filters || {};
+  const {q = "", minCites = null, oaOnly = false, newOnly = false} = filters || {};
   const terms = String(q ?? "").trim().toLowerCase().split(/\s+/).filter(Boolean);
   const min = minCites === null || minCites === undefined || String(minCites).trim() === "" ? NaN : Number(minCites);
   const hasMin = Number.isFinite(min);
@@ -182,7 +223,7 @@ export function filterRows(rows, filters = {}, today = new Date()) {
     }
     if (hasMin && row.cited_by_count < min) return false;
     if (oaOnly && !row.is_oa) return false;
-    if (recentOnly && !isRecent(row, today)) return false;
+    if (newOnly && !isNewWork(row, today)) return false;
     return true;
   });
 }
@@ -197,6 +238,10 @@ function compareValues(a, b, key, sign) {
 }
 
 function sortValue(row, key) {
+  if (key === "added") {
+    const day = addedDay(row);
+    return day === null ? null : day;
+  }
   if (key === "year") return Number.isInteger(row.year) ? row.year : null;
   if (key === "cited_by_count") return Number.isFinite(row.cited_by_count) ? row.cited_by_count : null;
   if (key === "two_yr_mean_citedness") return Number.isFinite(row.two_yr_mean_citedness) ? row.two_yr_mean_citedness : null;

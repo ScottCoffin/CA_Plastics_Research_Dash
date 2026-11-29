@@ -526,6 +526,22 @@ def refresh_metadata_counts(metadata_path: str | Path, counts: Mapping[str, int]
     return True
 
 
+def _added_by_day(
+    works: Mapping[str, Mapping[str, Any]], first_seen: Mapping[str, str]
+) -> dict[str, int]:
+    """Plastic-related works per UTC day they were first seen (the day added to the map).
+
+    The overview reads this small map for its "N works added in the last 14 days" line, so it
+    does not have to load works_detail.json. ``first_seen`` is the raw snapshot fetch time.
+    """
+    days: dict[str, int] = {}
+    for work_id, work in works.items():
+        day = first_seen.get(work_id, "")[:10]
+        if work.get("plastic_related") is True and len(day) == 10:
+            days[day] = days.get(day, 0) + 1
+    return dict(sorted(days.items()))
+
+
 def _aggregate(works: Sequence[Mapping[str, Any]]) -> dict[str, list[dict[str, Any]]]:
     by_year: defaultdict[int, dict[str, int]] = defaultdict(
         lambda: {"count": 0, "plastic_related_count": 0}
@@ -1033,7 +1049,15 @@ def export_site(
     )
     _atomic_json(
         output / "aggregates.json",
-        {"schema_version": SCHEMA_VERSION, "generated_at": timestamp, **_aggregate(slim_works)},
+        {
+            "schema_version": SCHEMA_VERSION,
+            "generated_at": timestamp,
+            **_aggregate(slim_works),
+            "added_by_day": _added_by_day(
+                full_work_by_id,
+                {_text(r.get("work_id")): _text(r.get("first_seen")) for r in works_rows},
+            ),
+        },
     )
     _write_author_details(
         output,

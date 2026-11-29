@@ -39,11 +39,12 @@ def test_view_exports_mount_and_recent_callout() -> None:
     mount = (
         r"export\s+function\s+mountWorksTable\s*\(\s*container,"
         r"\s*\{\s*today\s*=\s*new Date\(\),\s*hint\s*=\s*DEFAULT_HINT,"
-        r"\s*initialRows,\s*metricsColumn\s*=\s*false\s*\}\s*=\s*\{\}\s*\)"
+        r"\s*initialRows,\s*metricsColumn\s*=\s*false,\s*newOnly\s*=\s*false,"
+        r"\s*onNewChange\s*=\s*null\s*\}\s*=\s*\{\}\s*\)"
     )
     assert re.search(mount, text)
-    callout = r"export\s+function\s+renderRecentCallout\s*\(\s*container,\s*rows,\s*today"
-    assert re.search(callout, text)
+    assert "renderRecentCallout" not in text
+    assert "setNewOnly(on)" in text
     assert "update(workIds)" in text
 
 
@@ -107,7 +108,7 @@ def test_css_is_scoped_to_ev_table() -> None:
         if selector.strip()
     ]
     assert selectors
-    assert all(selector.startswith((".ev-table-root", ".ev-recent")) for selector in selectors)
+    assert all(selector.startswith(".ev-table-root") for selector in selectors)
 
 
 def test_css_has_no_media_queries_or_external_urls() -> None:

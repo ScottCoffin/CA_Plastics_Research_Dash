@@ -4,6 +4,7 @@
 // root. Pure helpers are exported for the Node runtime test (tests/test_region_page.py).
 import {escapeHtml, formatCount, pageUrl, regionFileUrl, regionSlug, siteRoot} from "./atlas.js";
 import {mountRegionMenu} from "./region_menu.js";
+import {addedLine, countAddedByDay} from "./ev_table_model.js";
 
 export const REGION_SCHEMA = "region-v1";
 // Contract order of the six local sections (docs/REGION_PAGES.md).
@@ -71,6 +72,8 @@ export function normalizeRegion(payload) {
     is: publicText(textOf(scope.is)),
     isNot: publicText(textOf(scope.is_not)),
     worksTotal: Number(stats.works_total) || 0,
+    // Per-day counts of works added to the map ({"YYYY-MM-DD": n}); null when the export carries none.
+    addedByDay: payload.added_by_day && typeof payload.added_by_day === "object" ? payload.added_by_day : null,
     firstYear: stats.first_year ?? null,
     lastCompleteYear: stats.last_complete_year ?? null,
     worksWithPmid: Number(stats.works_with_pmid) || 0,
@@ -172,7 +175,16 @@ function sectionHtml(section, ambassadorsHref) {
 // The whole page body for one region (the static header and footer live in the Framework page).
 // knownIds: the inst_ids in the region's institutions.json (GP-5). A listed institution links to its
 // institution page when it is there; otherwise it keeps its ROR link. null means no institution pages.
-export function renderRegion(model, ambassadorsHref, knownIds = null) {
+// One line under the title: works added in the last 14 days, linking to the evidence table with the New chip on.
+// Empty when the region export has no added-date data, so the page never claims a count it does not have.
+export function addedLineHtml(model, today = new Date()) {
+  if (!model.addedByDay) return "";
+  const line = addedLine(countAddedByDay(model.addedByDay, today));
+  if (!line.linked) return `<p class="rg-added">${escapeHtml(line.text)}</p>`;
+  return `<p class="rg-added">${escapeHtml(line.text)} <a href="./evidence#new=1">Show them</a></p>`;
+}
+
+export function renderRegion(model, ambassadorsHref, knownIds = null, today = new Date()) {
   const years = model.years;
   const lastYear = years.partial ? years.partial.year : model.lastCompleteYear;
   const yearRows = [...years.rows, ...(years.partial ? [years.partial] : [])];
@@ -223,6 +235,7 @@ export function renderRegion(model, ambassadorsHref, knownIds = null) {
     `<h1 id="rg-title">${escapeHtml(model.name)}</h1>` +
     `<p class="rg-status"><span class="rg-pill">${STATUS_LINE}</span></p>` +
     (model.is ? `<p class="rg-lede">${escapeHtml(model.is)}</p>` : "") +
+    addedLineHtml(model, today) +
     `<p><a class="rg-cta" href="${ambassadorsHref}">Help build this page</a></p></section>` +
     emptyNote +
     `<section class="rg-stats" aria-label="Summary"><dl class="rg-stat-grid">` +
