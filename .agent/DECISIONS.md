@@ -992,3 +992,11 @@ The optional public name correction uses the stable group ID and goes through th
 - GP-1 keeps guarding California's routes, data, URLs, features and interactions; a new GP-1 baseline is recorded (`check_gp1_contract.py --record`) only for intended visual changes, with Chromium screenshots at 1440 and 390 px in the checkpoint evidence.
 - Same day the owner answered UXD-4..9 (QUESTIONS): "Authors" throughout the site, UXD-5/6/7 defaults, non-commercial open licence wording on About, CI accessibility audits approved (UX-17).
 - Supersedes the California design freeze in owner-priorities (2026-11-25) and VD-12/H25's "keep the current California design for now".
+
+## ADR-EVIDENCE-MAP-SCOPES-2026-11-29
+
+- Owner 2026-11-29: "our site really is a Living Systematic Evidence Map and Bibliometrics Dashboard - less of an Atlas really"; asked for a critical review of the region page design for every-country scale (UI/UX first, data/server/speed and the $0 goal second; keep every California feature, not married to the current design). Answer H72: "agree with defaults".
+- Decision: `docs/EVIDENCE_MAP_IA.md` D1-D7 defaults. One evidence base with scopes (world, continent, country, region) on one template; global Methods/About/Glossary/Search written once; data views carry only a one-line provenance link; new works are flagged rows with a "New" filter chip (14 days by date added), not a breakout box; per-view payload budgets (first data at most 500 KB on the wire, 2 MB parsed, about 5,000 DOM nodes) enforced in CI; shared work/author detail shards; scopes under 50 works render as one page; public "Atlas" wording becomes "evidence map"; Cloudflare cache rule on the data host (owner step); GP-SCALE-2 holds the five largest remaining countries until the data-diet slice lands.
+- Owner constraint (same day): "definitely DO NOT delete the storymap component on the landing page" (`framework/src/components/landing_story.js`).
+- Network (section 10, owner review same day): the global author graph is unusable at 20,000 nodes; adopt selection rules (fade non-neighbours, fit camera to the neighbourhood), Focus (ego) view above about 1,500 authors, and a community-map overview with drill-down.
+- Supersedes the per-region mini-atlas layout (REG-1 region pages with their own About, Glossary and Search).

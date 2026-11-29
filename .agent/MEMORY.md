@@ -79,6 +79,8 @@ The canonical product and implementation contract is `spec.md` v1.0 (2026-11-05)
 - GP-GROUPS (2026-11-27): `scripts/build_groups.py` also emits `site/data/global/groups/scopes.json` from published roster/curation and Explore country metadata. Scoped group IDs, coverage, tree, flows and graph use the existing builders. `/groups` keeps `scope` in its URL alongside roster/tree/network filters. California membership requires explicit `US-CA` place evidence. Precision is reported at world scope from the shared review sample.
 - GRP-NAME-FIX (2026-11-26): optional group_tag name_correction follows the existing review/export path. The form and export omit names for non-organisation removals; the export also clears that ID's earlier correction. Group IDs are stable.
 - BFFP-REFRESH (2026-11-26): Sunday 08:43 UTC in bffp_roster_weekly.yml. build_groups_roster.py --fetch --incremental preserves published IDs and record dates while adding admitted organisations. Approved corrections and removals take precedence. A no-change refresh leaves public bytes stable. GitHub commits only checked group JSON. Hosted run 45917107414 passed and found no changed data.
+- ADR-EVIDENCE-MAP-SCOPES-2026-11-29: the product is a living systematic evidence map and bibliometrics dashboard; regions are scopes on one template (`docs/EVIDENCE_MAP_IA.md`, D1-D7 accepted). Never remove the landing story map (`components/landing_story.js`). Hold the five largest remaining countries until EM-SCOPE-1 (data diet) lands.
+
 ## Verified API facts
 - OpenAlex (2026-11-11; limit updated 2026-11-25): boolean title_and_abstract searches cost 10 credits/call and,
   with >5 operators, are limited to 2 req/s per free key (429 "limited to 2 a second for this key", daily budget

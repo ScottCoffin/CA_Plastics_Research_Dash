@@ -30,10 +30,12 @@ Your 2026-11-29 feedback is applied by Codex Sol: whole-world places with a dril
 2. Read `docs/ALERTS_GLOBAL_DESIGN.md` section 10 (the new journal-screen and abstract decisions have recommended defaults).
 3. Reply **"H69 approved"**, or list what to change.
 
-### H72. Decide the site structure for a global evidence map (about 15 minutes)
-The lead measured the region pages against every-country scale (China's Authors page downloads 31 MB; Institutions renders a page about a million pixels tall; most countries have under 50 works but get ten pages) and recommends one evidence map with scopes (world, continent, country, region) instead of a mini-atlas per region. Every California feature is kept.
-1. Read `docs/EVIDENCE_MAP_IA.md` (sections 2, 4, 5 and 9 are enough).
-2. Reply in one line, for example **"H72: D1-D7 defaults"**, or change any decision (D1 scope model, D2 small-scope threshold, D3 filtering, D4 new-works window, D5 "evidence map" wording, D6 Cloudflare cache rule, D7 hold the five largest countries).
+### H73. Turn on edge caching for the data host (Cloudflare, about 5 minutes)
+Region data on `data.plastiverse.live` is read from R2 on every page view today (`cf-cache-status: DYNAMIC`). The free plan allows 10 million R2 reads a month; a cache rule serves repeat reads from Cloudflare's edge instead, for free (D6 in `docs/EVIDENCE_MAP_IA.md`).
+1. Cloudflare dashboard → the `plastiverse.live` zone → Caching → Cache Rules → Create rule.
+2. Name "Cache data host". When incoming requests match: Hostname equals `data.plastiverse.live`.
+3. Then: Cache eligibility **Eligible for cache**; Edge TTL **Override origin, 1 day**; Browser TTL **Respect origin**. Deploy.
+4. Tell the agent "H73 done"; it checks that `cf-cache-status` reads HIT on a second request. (Publishing already refreshes `index.json` and manifests with short cache times.)
 
 ### H71. Sign off the California before/after visuals (SITE-HARMONIZE slice 35, about 10 minutes)
 A side-by-side page shows every California route (17 pages, desktop and phone) before and after the shared design. Once you approve, it records these as the GP-1 visual baseline.
@@ -262,6 +264,8 @@ leak-check works wait for S5.7.
 ---
 
 ## Done
+
+- H72 (2026-11-29): owner accepted every default D1-D7 in `docs/EVIDENCE_MAP_IA.md` (scope model, 50-work one-page threshold, prebuilt shards plus facet bitsets, 14-day new-works window, "evidence map" wording, edge cache rule, hold the five largest countries). Also: keep the landing story map. Recorded as ADR-EVIDENCE-MAP-SCOPES-2026-11-29.
 
 - H68 + H70 (2026-11-29): owner approved; Worker tests 268 passed; the lead deployed Worker 4851cf94-5e97-4cb0-aa56-80ea4858fa7e (scanner-safe sign-in, deep links, stage 1-2 regions). The ambassadors page offers the new countries once stage 2 is live (deployed_regions.json update). Later rollout stages repeat the deploy under this approval.
 

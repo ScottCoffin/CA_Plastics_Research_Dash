@@ -11,3 +11,4 @@
 - [Owner priorities](owner-priorities-2026-11-25.md) — 2026-11-28: California unfrozen, one harmonized style across the whole site; UXD-4..9 answered
 - [Ambassador forms under a minute](ambassador-forms-under-a-minute.md) — no codes, pickers by name, prefill, one evidence quote, tooltips, auto-advance
 - [Every country at $0](every-country-at-zero-cost.md) — all countries incl. ultra-small get every feature; templates not hard-coded lists; hosting stays $0
+- [Evidence map framing](evidence-map-framing.md) — site is a living evidence map with scopes, not an atlas; never remove the landing story map
