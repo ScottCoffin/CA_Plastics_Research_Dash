@@ -224,7 +224,9 @@ def main(argv: list[str] | None = None) -> int:
     if REGIONS:
         # Standalone profiles also work when the Framework build is unavailable.
         for name in ("atlas.js", "region_registry.js"):
-            outputs[RUNTIME_DIR / name] = (COMPONENTS / name).read_bytes()
+            # LF on every machine: a Windows checkout may hold CRLF sources (no eol pin on .js).
+            raw = (COMPONENTS / name).read_bytes()
+            outputs[RUNTIME_DIR / name] = raw.replace(b"\r\n", b"\n")
     for target, body in outputs.items():
         if target.is_file() and target.read_bytes() == body:
             continue
