@@ -1,119 +1,348 @@
-/* Institution detail page (INST-PAGE, VD-6c). Every rule is scoped under #institution-root.
-   The page head, stat tiles (.atlas-kpis), badges, callouts and section cards come from design/components.css. */
-
+/* Institution detail view. California and regional routes share this renderer and layout. */
 #institution-root {
-  --ink: var(--atlas-ink);
-  --muted: var(--atlas-muted);
-  --brand: var(--atlas-brand);
-  --brand-dark: var(--atlas-brand-strong);
-  --line: var(--atlas-line);
-  --focus: var(--atlas-accent);
-  --atlas-task: var(--atlas-task-people);
-  color: var(--ink);
   min-height: calc(100vh - 6rem);
-  max-width: 72rem;
+  max-width: 84rem;
+  color: var(--pv-ink);
   overflow-wrap: anywhere;
 }
-#institution-root :focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
-#institution-root h1 { margin: 0; font: 650 var(--atlas-type-page-size) / 1.15 var(--atlas-font-display); }
-#institution-root h2 { margin: 0 0 0.5rem; font: 650 var(--atlas-type-section-size) / 1.2 var(--atlas-font-display); scroll-margin-top: 1rem; }
+
+#institution-root :focus-visible {
+  outline: 2px solid var(--pv-coral-ink);
+  outline-offset: 3px;
+}
+
+#institution-root h1,
+#institution-root h2,
+#institution-root h3 {
+  color: var(--pv-ink);
+  font-family: var(--pv-sans);
+  font-stretch: normal;
+}
+
+#institution-root h1 {
+  max-width: 22ch;
+  margin: 0;
+  font-size: clamp(2rem, 1.35rem + 2.1vw, 3.25rem);
+  font-weight: 400;
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+}
+
+#institution-root h2 {
+  margin: 0 0 0.75rem;
+  font-size: clamp(1.35rem, 1.1rem + 0.8vw, 1.75rem);
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  scroll-margin-top: 7.5rem;
+}
+
 #institution-root h2:focus { outline: none; }
-#institution-root h3 { margin: 0.75rem 0 0.4rem; font-size: 1rem; }
-#institution-root p { margin: 0.5rem 0; }
-#institution-root a { color: var(--brand-dark); }
-#institution-root th a { display: inline-flex; align-items: center; min-height: 24px; }
-#institution-root .data-note, #institution-root .result-count, #institution-root .detail-meta { color: var(--muted); font-size: 0.9rem; }
-#institution-root .empty { padding: 1rem; border: 1px dashed var(--atlas-boundary); border-radius: var(--atlas-radius-control); color: var(--muted); }
-#institution-root .inst-back { margin: 0 0 var(--atlas-space-2); }
-#institution-root .inst-back a { display: inline-block; min-height: 2.75rem; line-height: 2.75rem; }
+
+#institution-root h3 {
+  margin: 0.75rem 0 0.4rem;
+  font-size: 1.05rem;
+  font-weight: 500;
+  line-height: 1.3;
+}
+
+#institution-root p { margin: 0.55rem 0; }
+#institution-root a { color: var(--pv-coral-ink); text-underline-offset: 0.18em; }
+#institution-root a:hover { text-decoration-thickness: 2px; }
+#institution-root th a { display: inline-flex; min-height: 2rem; align-items: center; }
+
+#institution-root .data-note,
+#institution-root .result-count,
+#institution-root .detail-meta,
+#institution-root .inst-subhead {
+  color: var(--pv-ink-2);
+  font-size: 0.875rem;
+}
+
+#institution-root .empty,
+#institution-root .inst-state {
+  max-width: 48rem;
+  padding: 1rem 0;
+  border: 0;
+  border-top: 1px solid var(--pv-line);
+  border-radius: 0;
+  background: transparent;
+  color: var(--pv-ink-2);
+}
+
+#institution-root .inst-back { margin: 0 0 1.25rem; }
+#institution-root .inst-back a { display: inline-flex; min-height: 2.75rem; align-items: center; }
 #institution-root .atlas-page-head > p { margin: 0; }
-#institution-root .atlas-page-head > .atlas-page-head__eyebrow { margin-bottom: var(--atlas-space-2); }
-#institution-root .atlas-page-head > .atlas-page-head__lead { margin-top: var(--atlas-space-3); }
-#institution-root .atlas-page-head__meta a.atlas-pill { color: var(--brand-dark); }
+#institution-root .atlas-page-head > .atlas-page-head__eyebrow { display: none; }
+#institution-root .atlas-page-head > .atlas-page-head__lead {
+  max-width: 58ch;
+  margin-top: 0.8rem;
+  color: var(--pv-ink-2);
+  font-size: 1.05rem;
+  line-height: 1.5;
+}
+
+#institution-root .atlas-page-head__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+#institution-root .atlas-page-head__meta :is(.atlas-badge, .atlas-pill) {
+  display: inline-flex;
+  min-height: 2rem;
+  align-items: center;
+  padding: 0.15rem 0.55rem;
+  border: 1px solid var(--pv-line);
+  border-radius: 0;
+  background: var(--pv-paper);
+  color: var(--pv-ink);
+  font-size: 0.8rem;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+#institution-root .atlas-page-head__meta a.atlas-pill:hover {
+  border-color: var(--pv-ink);
+  background: var(--pv-wash);
+}
+
+/* The shared card hook remains in the markup for compatibility; detail sections use ruled panels. */
+#institution-root .inst-section.atlas-card {
+  max-width: none;
+  margin: 2rem 0 0;
+  padding: 1rem 0 0;
+  border: 0;
+  border-top: 1px solid var(--pv-line);
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+#institution-root .atlas-callout { margin: 0.75rem 0; }
 #institution-root .atlas-callout p { margin: 0; }
-#institution-root .inst-section { margin: var(--atlas-space-5) 0; }
-#institution-root .inst-chip {
-  display: inline-block; padding: 0.15rem 0.55rem; border-radius: var(--atlas-radius-pill); font-size: 0.85rem; font-weight: 600;
-  background: var(--atlas-brand-tint); color: var(--brand-dark); border: 1px solid var(--atlas-line);
-}
-#institution-root .inst-state { padding: 1rem; border: 1px solid var(--line); border-radius: var(--atlas-radius-card); }
 
-#institution-root .inst-button {
-  min-height: 2.5rem; padding: 0 var(--atlas-space-4); border: 1px solid var(--atlas-boundary); border-radius: var(--atlas-radius-control);
-  background: var(--atlas-surface); color: var(--brand-dark); font: inherit; font-weight: 600; cursor: pointer;
+/* Summary is a compact, ruled set of measures, with optional region fields omitted by the renderer. */
+#institution-root .inst-tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+  gap: 0;
+  margin: 1rem 0 0;
+  border-top: 1px solid var(--pv-ink);
 }
-#institution-root .inst-button:disabled { color: var(--atlas-faint); border-color: var(--line); cursor: default; }
-#institution-root .inst-field { display: flex; flex-direction: column; gap: 0.3rem; margin: 1rem 0 0.5rem; max-width: 28rem; }
-#institution-root .inst-field label { font-weight: 700; font-size: 0.9rem; }
-#institution-root .inst-field input { min-height: 2.75rem; padding: 0.5rem 0.65rem; border: 1px solid var(--atlas-boundary); border-radius: var(--atlas-radius-control); font: inherit; color: var(--ink); background: var(--atlas-surface); }
-#institution-root .inst-search-results li { margin: 0.35rem 0; }
-#institution-root .inst-search-results a { display: inline-block; min-height: 2.75rem; line-height: 2.75rem; }
 
-/* Summary stat tiles: .atlas-kpi reserves its minimum height, so filling in the values moves nothing. */
-#institution-root .inst-tiles { margin: var(--atlas-space-4) 0 0; }
-#institution-root .atlas-kpi dd { margin: 0; }
-#institution-root .atlas-kpi__label { margin: 0; }
-#institution-root .atlas-kpi__value { margin: 0; overflow-wrap: anywhere; }
-#institution-root .atlas-kpi__note { display: block; }
+#institution-root .atlas-kpi {
+  box-sizing: border-box;
+  min-height: 6.5rem;
+  padding: 0.8rem 1rem 0.9rem 0;
+  border: 0;
+  border-bottom: 1px solid var(--pv-line);
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+#institution-root .atlas-kpi__label {
+  margin: 0;
+  color: var(--pv-ink-2);
+  font: 500 0.68rem / 1.35 var(--pv-mono);
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+#institution-root .atlas-kpi__value {
+  margin: 0.35rem 0 0;
+  color: var(--pv-ink);
+  font: 500 clamp(1.35rem, 1rem + 1vw, 1.9rem) / 1.2 var(--pv-mono);
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+
+#institution-root .atlas-kpi__note {
+  display: block;
+  margin-top: 0.18rem;
+  color: var(--pv-ink-2);
+  font: 400 0.68rem / 1.4 var(--pv-mono);
+}
 
 /* Works per year */
-#institution-root .inst-chart { margin: 0; max-width: 40rem; }
+#institution-root .inst-chart { max-width: 48rem; margin: 0; }
 #institution-root .inst-bars { display: block; width: 100%; height: auto; }
-#institution-root .inst-bar { fill: var(--brand); }
-#institution-root .inst-axis { stroke: var(--atlas-boundary); stroke-width: 1; }
-#institution-root .inst-bars text { font-size: 13px; fill: var(--muted); }
+#institution-root .inst-bar { fill: var(--pv-slate); }
+#institution-root .inst-bar:hover { fill: var(--pv-ink); }
+#institution-root .inst-axis { stroke: var(--pv-line); stroke-width: 1; }
+#institution-root .inst-bars text { fill: var(--pv-ink-2); font: 10px var(--pv-mono); }
+
 #institution-root .inst-sr-only {
-  position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
 }
 
-/* Topic chips: font size is set inline, scaled by the work count */
-#institution-root .inst-topic-cloud { display: flex; flex-wrap: wrap; gap: 0.45rem 0.55rem; align-items: center; }
-#institution-root .inst-topic-chip {
-  display: inline-flex; align-items: center; gap: 0.4rem; min-height: 2.75rem; padding: 0.2rem 0.7rem; line-height: 1.25;
-  border: 1px solid var(--atlas-boundary); border-radius: var(--atlas-radius-pill); background: var(--atlas-surface); color: var(--ink); font-family: inherit; font-weight: 600; cursor: pointer;
+/* Topic tags remain the publication filter and keep the data colour supplied by topics.js. */
+#institution-root .inst-topic-cloud {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  align-items: center;
 }
-#institution-root .inst-topic-chip.matrix { border-style: dashed; font-weight: 500; color: var(--atlas-text); }
-#institution-root .inst-topic-chip[aria-pressed="true"] { background: var(--atlas-task); border-color: var(--atlas-task); color: var(--atlas-ink); }
-#institution-root .inst-topic-chip[aria-pressed="true"] .inst-topic-count { color: var(--atlas-ink); }
-#institution-root .inst-topic-chip .topic-dot { width: 0.6rem; height: 0.6rem; border-radius: var(--atlas-radius-pill); flex: none; }
-#institution-root .inst-topic-count { font-weight: 700; color: var(--muted); }
-#institution-root .inst-filter-row { display: flex; flex-wrap: wrap; gap: 0.5rem 0.9rem; align-items: center; margin-top: 0.75rem; }
-#institution-root .inst-filter-note { margin: 0.5rem 0; font-weight: 600; }
+
+#institution-root .inst-topic-chip {
+  display: inline-flex;
+  min-height: 2.5rem;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.25rem 0.65rem;
+  border: 1px solid var(--pv-line);
+  border-radius: 0;
+  background: var(--pv-paper);
+  color: var(--pv-ink);
+  font-family: var(--pv-sans);
+  font-weight: 500;
+  line-height: 1.25;
+  text-align: left;
+  cursor: pointer;
+}
+
+#institution-root .inst-topic-chip:hover { border-color: var(--pv-ink); background: var(--pv-wash); }
+#institution-root .inst-topic-chip.matrix { border-style: dashed; }
+#institution-root .inst-topic-chip[aria-pressed="true"] { border-color: var(--pv-ink); background: var(--pv-ink); color: var(--pv-paper); }
+#institution-root .inst-topic-chip[aria-pressed="true"] .inst-topic-count { color: var(--pv-paper); }
+#institution-root .inst-topic-chip .topic-dot { width: 0.55rem; height: 0.55rem; flex: none; }
+#institution-root .inst-topic-count { color: var(--pv-ink-2); font: 400 0.68rem var(--pv-mono); }
+#institution-root .inst-filter-row { display: flex; flex-wrap: wrap; gap: 0.5rem 0.9rem; align-items: center; margin-top: 0.8rem; }
+#institution-root .inst-filter-note { margin: 0.5rem 0; color: var(--pv-ink-2); font-size: 0.875rem; }
+
+/* Local actions follow the shared square outline-button shape until controls are centralized. */
+#institution-root .inst-button {
+  min-height: 2.5rem;
+  padding: 0.35rem 0.9rem;
+  border: 1px solid var(--pv-ink);
+  border-radius: 0;
+  background: var(--pv-paper);
+  color: var(--pv-ink);
+  font: 500 0.9rem / 1.2 var(--pv-sans);
+  cursor: pointer;
+}
+
+#institution-root .inst-button:hover:not(:disabled) { background: var(--pv-ink); color: var(--pv-paper); }
+#institution-root .inst-button:disabled { opacity: 0.55; cursor: not-allowed; }
+
+#institution-root .inst-field { display: flex; flex-direction: column; gap: 0.35rem; margin: 1rem 0 0.5rem; max-width: 28rem; }
+#institution-root .inst-field label { color: var(--pv-ink); font-size: 0.9rem; font-weight: 500; }
+#institution-root .inst-field input {
+  box-sizing: border-box;
+  min-height: 2.75rem;
+  padding: 0.5rem 0.65rem;
+  border: 1px solid var(--pv-line);
+  border-radius: 0;
+  background: var(--pv-paper);
+  color: var(--pv-ink);
+  font: inherit;
+}
+
+#institution-root .inst-field input:focus-visible { border-color: var(--pv-ink); }
+#institution-root .inst-search-results li { margin: 0.35rem 0; }
+#institution-root .inst-search-results a { display: inline-flex; min-height: 2.75rem; align-items: center; }
 
 /* Tables and lists */
-#institution-root .inst-table-scroll { overflow-x: auto; max-width: 100%; }
-#institution-root .inst-table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
-#institution-root .inst-table caption { text-align: left; color: var(--muted); padding: 0 0 0.4rem; }
-#institution-root .inst-table th, #institution-root .inst-table td { padding: 0.45rem 0.5rem; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
-#institution-root .inst-table .num { text-align: right; font-variant-numeric: tabular-nums; }
-#institution-root .inst-table .topic-chips { display: flex; flex-wrap: wrap; gap: 0.3rem; }
-#institution-root .inst-list { padding-left: 1.4rem; margin: 0.4rem 0; }
-#institution-root .inst-list li { margin: 0.35rem 0; }
-#institution-root .inst-subhead { color: var(--muted); }
+#institution-root .inst-table-scroll,
+#institution-root .ev-table-scroll { max-width: 100%; overflow-x: auto; }
 
-/* Research networks: consortium card (hosted) and one-line pointer (listed contributors) */
-#institution-root .inst-network {
-  max-width: 60rem; margin: 0.75rem 0; padding: 0.9rem 1rem; border: 1px solid var(--line); border-radius: var(--atlas-radius-card); background: var(--atlas-surface);
+#institution-root .ev-table-scroll {
+  display: block;
+  width: 100%;
+  overscroll-behavior-inline: contain;
 }
+
+#institution-root table.ev-works {
+  width: 100%;
+  max-width: none;
+  min-width: 68rem;
+  table-layout: fixed;
+}
+
+#institution-root .ev-works th:nth-child(1),
+#institution-root .ev-works td:nth-child(1) { width: 9%; }
+#institution-root .ev-works th:nth-child(2),
+#institution-root .ev-works td:nth-child(2) { width: 31%; }
+#institution-root .ev-works th:nth-child(3),
+#institution-root .ev-works td:nth-child(3) {
+  width: 18%;
+  min-width: 12ch;
+  overflow-wrap: normal;
+  word-break: normal;
+}
+#institution-root .ev-works th:nth-child(4),
+#institution-root .ev-works td:nth-child(4) { width: 17%; }
+#institution-root .ev-works th:nth-child(5),
+#institution-root .ev-works td:nth-child(5) { width: 9%; }
+#institution-root .ev-works th:nth-child(6),
+#institution-root .ev-works td:nth-child(6) { width: 16%; }
+#institution-root .ev-works .ev-links { display: grid; justify-items: start; gap: 0.25rem; }
+#institution-root .ev-works .ev-links a {
+  white-space: nowrap;
+  overflow-wrap: normal;
+  word-break: normal;
+}
+
+#institution-root .inst-table {
+  width: 100%;
+  min-width: 48rem;
+  border-collapse: collapse;
+  color: var(--pv-ink);
+  font-size: 0.875rem;
+}
+
+#institution-root .inst-table caption { padding: 0 0 0.6rem; color: var(--pv-ink-2); text-align: left; }
+#institution-root .inst-table thead { border-top: 1px solid var(--pv-ink); }
+#institution-root .inst-table th,
+#institution-root .inst-table td { padding: 0.55rem 0.6rem; border-bottom: 1px solid var(--pv-line); text-align: left; vertical-align: top; }
+#institution-root .inst-table thead th { color: var(--pv-ink-2); font: 400 0.65rem / 1.4 var(--pv-mono); text-transform: uppercase; }
+#institution-root .inst-table .num { color: var(--pv-ink); font: 400 0.72rem var(--pv-mono); text-align: right; }
+#institution-root .inst-table .topic-chips { display: flex; flex-wrap: wrap; gap: 0.3rem; }
+#institution-root .inst-list { margin: 0.4rem 0; padding-left: 1.35rem; }
+#institution-root .inst-list li { padding: 0.4rem 0; }
+#institution-root .inst-subhead { margin: 1rem 0 0.35rem; font-weight: 500; }
+
+/* Research networks use the same ruled treatment as other detail sections. */
+#institution-root .inst-network {
+  max-width: 60rem;
+  margin: 1rem 0 0;
+  padding: 0.8rem 0;
+  border: 0;
+  border-top: 1px solid var(--pv-line);
+  border-radius: 0;
+  background: transparent;
+}
+
 #institution-root .inst-network-head { display: flex; flex-wrap: wrap; gap: 0.75rem 1rem; align-items: flex-start; }
 #institution-root .inst-network-logo { flex: none; width: 4rem; height: 4rem; object-fit: contain; }
 #institution-root .inst-network-title { flex: 1 1 14rem; min-width: 0; }
 #institution-root .inst-network h3 { margin: 0.1rem 0 0.25rem; font-size: 1.15rem; }
-#institution-root .inst-network a { display: inline-block; min-height: 1.5rem; line-height: 1.5rem; }
-#institution-root .inst-network-steward, #institution-root .inst-network-description { margin: 0.25rem 0; }
-#institution-root .inst-network-label { margin: 0.75rem 0 0.25rem; font-weight: 600; }
-#institution-root .inst-network-focus, #institution-root .inst-network-people {
-  display: flex; flex-wrap: wrap; gap: 0.4rem 0.55rem; margin: 0; padding: 0; list-style: none;
-}
-#institution-root .inst-network-pointer { margin: 0.75rem 0 0.25rem; max-width: 70ch; }
-#institution-root .inst-network-disclosure { margin: 0.4rem 0 0; color: var(--muted); font-size: 0.9rem; }
+#institution-root .inst-network a { display: inline-flex; min-height: 1.75rem; align-items: center; }
+#institution-root .inst-network-steward,
+#institution-root .inst-network-description { margin: 0.25rem 0; }
+#institution-root .inst-network-label { margin: 0.75rem 0 0.25rem; font-weight: 500; }
+#institution-root .inst-network-focus,
+#institution-root .inst-network-people { display: flex; flex-wrap: wrap; gap: 0.4rem 0.55rem; margin: 0; padding: 0; list-style: none; }
+#institution-root .inst-network-pointer { max-width: 70ch; margin: 0.75rem 0 0.25rem; }
+#institution-root .inst-network-disclosure { margin: 0.4rem 0 0; color: var(--pv-ink-2); font-size: 0.875rem; }
 
-/* Publications table comes from ev_table.js; keep it inside the page width */
 #institution-root .ev-table-root { max-width: 100%; }
-#institution-root .ev-table-scroll { max-width: 100%; overflow-x: auto; }
 
 @media (max-width: 40rem) {
-  #institution-root h1 { font-size: 1.5rem; }
-  #institution-root .atlas-kpi__value { font-size: 1.4rem; }
-  #institution-root .inst-table th, #institution-root .inst-table td { padding: 0.4rem 0.3rem; }
+  #institution-root h1 { font-size: clamp(1.75rem, 1.4rem + 1.7vw, 2.2rem); }
+  #institution-root .atlas-kpi { min-height: 5.75rem; }
+  #institution-root .inst-table th,
+  #institution-root .inst-table td { padding: 0.45rem 0.4rem; }
 }
