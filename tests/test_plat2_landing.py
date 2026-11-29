@@ -68,8 +68,11 @@ def test_page_hides_the_framework_shell_and_loads_the_engine() -> None:
     front = page.split("---", 2)[1]
     for key in ("sidebar: false", "header: false", "footer: false"):
         assert key in front
-    assert "Schibsted Grotesk" in front and "Martian Mono" in front
-    assert "U+2192" in front  # the arrow glyph the subset adds (fonts PROVENANCE.md)
+    # SITE-HARMONIZE slice 1: the shared config head delivers the two faces for every page;
+    # the landing front matter no longer declares its own @font-face.
+    assert "@font-face" not in front
+    config = (ROOT / "framework" / "observablehq.config.js").read_text(encoding="utf-8")
+    assert "Schibsted Grotesk" in config and "Martian Mono" in config
     # The Plastiverse Live favicon comes from the config head via postbuild (FAVICON-MAIN).
     assert 'rel="icon"' not in front
     assert 'from "./components/landing_story.js"' in page

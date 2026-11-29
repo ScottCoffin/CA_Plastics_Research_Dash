@@ -31,7 +31,9 @@ def test_shared_non_drawer_head_uses_the_light_pv_style() -> None:
     assert "font-weight: 400;" in title
     assert "font-stretch" not in title
 
-    eyebrow = _block(css, "#observablehq-main .atlas-page-head:not(.drawer-header) .atlas-page-head__eyebrow")
+    eyebrow = _block(
+        css, "#observablehq-main .atlas-page-head:not(.drawer-header) .atlas-page-head__eyebrow"
+    )
     assert "display: none;" in eyebrow
 
     lead = _block(css, ".atlas-page-head__lead")
@@ -68,5 +70,5 @@ def test_california_and_region_templates_keep_head_content_contract() -> None:
         assert 'class="atlas-page-head__meta"' in source, f"{path}: missing scope or pills"
     for path in paths[:2]:
         source = path.read_text(encoding="utf-8")
-        assert "id=\"drawer-issue-link\"" in source
+        assert 'id="drawer-issue-link"' in source
         assert 'class="atlas-page-head drawer-header"' in source

@@ -50,18 +50,18 @@ def test_heading_scale_raises_h1_about_20_and_h2_h3_about_15_percent() -> None:
     assert re.search(r"h1 \{[^}]*line-height: 0\.98;", tokens, flags=re.DOTALL)
 
 
-def test_page_head_is_a_full_width_band_with_the_vd22_bleed() -> None:
+def test_page_head_is_a_full_width_ruled_head_without_a_band() -> None:
+    # SITE-HARMONIZE slice 2 (ADR-SITE-HARMONIZE-2026-11-28): the shared light page head replaces
+    # the VD-22 coloured band and its 100vmax bleed on every page.
     css = COMPONENTS.read_text(encoding="utf-8")
     base = _block(css, ".atlas-page-head")
     assert "width: 100%;" in base and "box-sizing: border-box;" in base
     assert "max-width" not in base
 
-    band = _block(css, ".atlas-page-head:not(.drawer-header)")
-    assert "background: var(--atlas-head-band);" in band
-    assert "box-shadow: 0 0 0 100vmax var(--atlas-head-band);" in band
-    assert "clip-path: inset(0 -100vmax);" in band
-    assert "100vw" not in band
-    assert "--atlas-head-band: #e0dacb;" in TOKENS.read_text(encoding="utf-8")
+    head = _block(css, ".atlas-page-head:not(.drawer-header)")
+    assert "background: transparent;" in head
+    assert "border-bottom: 1px solid var(--pv-line);" in head
+    assert "100vmax" not in head and "100vw" not in head
 
 
 def test_evidence_title_and_lead_sit_inside_the_page_head() -> None:
