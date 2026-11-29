@@ -264,10 +264,10 @@ def test_header_and_hero_forms_are_the_site_search() -> None:
     assert "./assets/site_search.css" in config
 
 
-def test_client_has_no_imports_and_implements_the_combobox_contract() -> None:
+def test_client_uses_region_routing_and_implements_the_combobox_contract() -> None:
     script = CLIENT.read_text(encoding="utf-8")
 
-    assert "import " not in script
+    assert 'import(new URL("assets/region-data/atlas.js", BASE).href)' in script
     assert 'setAttribute("role", "combobox")' in script
     for attribute in ("aria-expanded", "aria-controls", "aria-activedescendant", "aria-selected"):
         assert attribute in script
@@ -275,7 +275,8 @@ def test_client_has_no_imports_and_implements_the_combobox_contract() -> None:
     assert "search#" in script
     assert "authors#" in script
     assert "PER_GROUP = 5" in script
-    assert '"data/" + REGION + "/search_index.json"' in script
+    assert 'atlas.regionDataUrl("search_index.json", location.href)' in script
+    assert "REGION = atlas.regionSlug(location.href)" in script
     assert script.isascii()
 
 

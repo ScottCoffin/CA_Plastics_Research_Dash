@@ -1,7 +1,7 @@
 """Generate the region author-profile pages from the California page (GP-2, registry regions).
 
 `site/california/expert.html` is the one source. Each region copy (`site/<slug>/expert.html`) is the
-California page with a fixed list of substitutions: its data folder, root-relative footer links, and
+California page with a fixed list of substitutions: the shared region data helper and
 the California-only badge and research-network fetches switched off. Every substitution must match
 the expected number of times, so a change to the California page that breaks a region copy fails
 loudly here instead of drifting.
@@ -19,15 +19,18 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
-from atlas.regions.atlas import templated_slugs  # noqa: E402
+from atlas.regions.atlas import atlas_regions  # noqa: E402
+from atlas.regions.hosting import HostingTier  # noqa: E402
 
 SOURCE = ROOT / "site" / "california" / "expert.html"
 TOKENS = ROOT / "framework" / "src" / "design" / "tokens.css"
 PROFILE_CSS = ROOT / "site" / "assets" / "pv-profile.css"
 PROFILE_TOKENS_CSS = ROOT / "site" / "assets" / "pv-tokens.css"
-REGIONS = templated_slugs(ROOT)
+REGIONS = tuple(region for region in atlas_regions(ROOT) if region.templated)
+COMPONENTS = ROOT / "framework" / "src" / "components"
+RUNTIME_DIR = ROOT / "site" / "assets" / "region-data"
 
-# (old, new, expected count). "{slug}" is replaced by the region slug.
+# (old, new, expected count).
 # Footer About, Glossary and How to cite stay relative: each region has its own pages.
 SUBSTITUTIONS: tuple[tuple[str, str, int], ...] = (
     (
@@ -45,19 +48,64 @@ SUBSTITUTIONS: tuple[tuple[str, str, int], ...] = (
         '"Counted only over works in this region\'s Atlas corpus."',
         1,
     ),
-    ("../data/california/", "../data/{slug}/", 5),
+    ("../data/california/", "", 5),
+    (
+        '<script id="expert-app">',
+        '<script type="module" id="expert-app">\n'
+        '      import {regionDataUrl} from "../assets/region-data/atlas.js";',
+        1,
+    ),
+    ("function fetchJson(url) {", "async function fetchJson(path) {", 1),
+    (
+        'return fetch(url, { cache: "no-cache" })',
+        'return fetch(regionDataUrl(path), { cache: "no-cache" })',
+        1,
+    ),
+    (
+        '        if (location.search) history.replaceState(null, "", '
+        "`${location.pathname}#author=${encodeURIComponent(raw)}`);",
+        "        const url = new URL(location.href);\n"
+        '        url.searchParams.delete("id");\n'
+        '        url.searchParams.delete("author");\n'
+        "        url.hash = `author=${encodeURIComponent(raw)}`;\n"
+        '        if (url.href !== location.href) history.replaceState(null, "", url);',
+        1,
+    ),
+    (
+        "fetchJson(`authors/${encodeURIComponent(raw)}.json`).catch(() => null)",
+        "fetchJson(`authors/${encodeURIComponent(raw)}.json`)\n"
+        '            .catch((error) => error.message === "HTTP 404" ? null : false)',
+        1,
+    ),
+    (
+        "        if (!detail) {",
+        "        if (detail === false) {\n"
+        '          showMessage("Data could not load", "Reload the page to try again.", "error");\n'
+        "          return;\n"
+        "        }\n"
+        "        if (!detail) {",
+        1,
+    ),
 )
 
 
-def render(source: str, slug: str) -> str:
+def render(source: str, slug: str, tier: HostingTier = "pages") -> str:
     """Return the region page for slug; raises ValueError when a substitution does not match."""
     text = source
     for old, new, expected in SUBSTITUTIONS:
         found = text.count(old)
         if found != expected:
             raise ValueError(f"{SOURCE.name}: expected {expected} x {old!r}, found {found}")
-        text = text.replace(old, new.replace("{slug}", slug))
-    return text
+        text = text.replace(old, new)
+    host = "data.plastiverse.live" if tier == "r2" else "this site"
+    marker = '<p class="footer-copy">Author records come from'
+    if text.count(marker) != 1:
+        raise ValueError(f"{SOURCE.name}: missing unique profile source line for {slug}")
+    line = (
+        f'<p class="footer-copy"><small>Data files for this region are served from {host}.'
+        "</small></p>"
+    )
+    return text.replace(marker, line + "\n            " + marker)
 
 
 def render_token_css(tokens: str) -> str:
@@ -167,16 +215,23 @@ def main(argv: list[str] | None = None) -> int:
     css_stale = current_css != css
     token_css_stale = current_token_css != token_css
     stale = []
-    for slug in REGIONS:
-        target = ROOT / "site" / slug / "expert.html"
-        page = render(source, slug)
-        current = target.read_bytes().decode("utf-8") if target.is_file() else None
-        if current == page:
+    outputs = {
+        ROOT / "site" / region.slug / "expert.html": render(
+            source, region.slug, region.hosting_tier
+        ).encode("utf-8")
+        for region in REGIONS
+    }
+    if REGIONS:
+        # Standalone profiles also work when the Framework build is unavailable.
+        for name in ("atlas.js", "region_registry.js"):
+            outputs[RUNTIME_DIR / name] = (COMPONENTS / name).read_bytes()
+    for target, body in outputs.items():
+        if target.is_file() and target.read_bytes() == body:
             continue
         stale.append(target)
         if not args.check:
             target.parent.mkdir(parents=True, exist_ok=True)
-            target.write_bytes(page.encode("utf-8"))
+            target.write_bytes(body)
     if css_stale and not args.check:
         PROFILE_CSS.parent.mkdir(parents=True, exist_ok=True)
         PROFILE_CSS.write_bytes(css.encode("utf-8"))
@@ -199,7 +254,7 @@ def main(argv: list[str] | None = None) -> int:
         )
         return 0
     print(
-        f"wrote {len(stale)} of {len(REGIONS)} region profile pages; "
+        f"wrote {len(stale)} of {len(outputs)} region profile pages and runtime assets; "
         f"profile stylesheet updated: {css_stale}; token stylesheet updated: {token_css_stale}"
     )
     return 0

@@ -230,5 +230,5 @@ def test_explore_links_norway_to_its_region_page_and_postbuild_describes_it() ->
 
 def test_atlas_region_file_helper_is_the_only_region_data_path() -> None:
     text = ATLAS.read_text(encoding="utf-8")
-    assert "export function regionFileUrl(slug, file)" in text
+    assert "export function regionFileUrl(slug, file, base = pageBase())" in text
     assert "data/${" in text and "siteRoot()" in text

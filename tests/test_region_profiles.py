@@ -59,7 +59,16 @@ def test_profile_generator_checks_crlf_token_and_css_copies(tmp_path: Path, monk
 def test_region_copy_reads_its_own_data_folder_only() -> None:
     page = BRP.render(BRP.SOURCE.read_text(encoding="utf-8"), "norway")
     assert "../data/california/" not in page
-    assert page.count("../data/norway/") == 5
+    assert "../data/" not in page
+    assert 'import {regionDataUrl} from "../assets/region-data/atlas.js"' in page
+    assert 'fetch(regionDataUrl(path), { cache: "no-cache" })' in page
+    assert 'fetchJson("institutions.json")' in page
+    assert 'fetchJson("index.json")' in page
+    assert "fetchJson(`authors/${encodeURIComponent(raw)}.json`)" in page
+    assert 'url.searchParams.delete("regiondata")' not in page
+    remote = BRP.render(BRP.SOURCE.read_text(encoding="utf-8"), "norway", "r2")
+    assert "Data files for this region are served from data.plastiverse.live." in remote
+    assert "Data could not load" in remote
     assert "S.badgesPromise = Promise.resolve(null);" in page
     assert "../assets/pv-profile.css" in page
     assert '@import url("./pv-tokens.css")' in BRP.render_profile_css(

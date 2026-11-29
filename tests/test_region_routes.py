@@ -15,6 +15,7 @@ from atlas.regions.atlas import (
     templated_slugs,
     valid_region_name,
 )
+from atlas.regions.hosting import HOSTING_SIZES, PAGES_LIMIT
 
 ROOT = Path(__file__).resolve().parents[1]
 SPEC = importlib.util.spec_from_file_location(
@@ -107,6 +108,29 @@ def test_atlas_regions_keeps_registry_order_and_filters(tmp_path: Path) -> None:
 def test_region_without_index_json_or_retired_is_excluded(tmp_path: Path) -> None:
     root = make_tree(tmp_path, with_index=("california",))
     assert [r.slug for r in atlas_regions(root)] == ["california"]
+
+
+def test_r2_pages_still_resolve_after_large_index_is_removed_from_git(tmp_path: Path) -> None:
+    root = make_tree(tmp_path)
+    folder = root / "site/data/norway"
+    index = folder / "index.json"
+    with index.open("wb") as output:
+        output.truncate(PAGES_LIMIT + 1)
+    (folder / "region.json").write_text("{}", encoding="utf-8")
+    assert BRR.main(["--root", str(root)]) == 0
+    receipts = json.loads((root / HOSTING_SIZES).read_bytes())
+    assert receipts["norway"] == [PAGES_LIMIT + 3, PAGES_LIMIT + 1]
+    assert 'hostingTier: "r2"' in (root / BRR.REGISTRY_JS).read_text(encoding="utf-8")
+    index.unlink()
+    assert BRR.main(["--root", str(root), "--check"]) == 0
+    assert atlas_regions(root)[1].hosting_tier == "r2"
+
+    index.write_text("{}", encoding="utf-8")
+    (folder / "work_text").mkdir()
+    (folder / "work_text/abstracts.json").write_text("{}", encoding="utf-8")
+    assert BRR.main(["--root", str(root)]) == 0
+    assert atlas_regions(root)[1].hosting_tier == "pages"
+    assert json.loads((root / HOSTING_SIZES).read_bytes()) == {}
 
 
 def test_templated_region_name_must_be_letters_and_safe_punctuation(tmp_path: Path) -> None:
@@ -226,7 +250,10 @@ def test_registry_js_lists_every_region_and_route() -> None:
         AtlasRegion("norway", "Norway", templated=True),
     )
     js = BRR.render_registry_js(regions, (("Authors", "authors"),))
-    assert '  Object.freeze({slug: "norway", name: "Norway", templated: true}),\n' in js
+    assert (
+        'Object.freeze({slug: "norway", name: "Norway", templated: true, hostingTier: "pages"})'
+        in js
+    )
     assert '  Object.freeze(["Authors", "authors"]),\n' in js
     assert js.endswith("]);\n")
 

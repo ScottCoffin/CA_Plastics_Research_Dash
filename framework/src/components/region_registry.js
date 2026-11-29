@@ -2,21 +2,22 @@
 // framework/region_templates/routes.json. Do not edit by hand; rerun the script.
 // ATLAS_REGIONS: every region with an atlas folder, in registry order. `templated` is true when all its
 // pages are rendered from framework/region_templates/. California may opt in page by page.
+// hostingTier selects the data host.
 // REGION_ROUTES: [label, route] for the templated region pages, in menu order (home excluded).
 export const ATLAS_REGIONS = Object.freeze([
-  Object.freeze({slug: "california", name: "California", templated: false}),
-  Object.freeze({slug: "norway", name: "Norway", templated: true}),
-  Object.freeze({slug: "belgium", name: "Belgium", templated: true}),
-  Object.freeze({slug: "thailand", name: "Thailand", templated: true}),
-  Object.freeze({slug: "kenya", name: "Kenya", templated: true}),
-  Object.freeze({slug: "iceland", name: "Iceland", templated: true}),
-  Object.freeze({slug: "fiji", name: "Fiji", templated: true}),
-  Object.freeze({slug: "laos", name: "Laos", templated: true}),
-  Object.freeze({slug: "bhutan", name: "Bhutan", templated: true}),
-  Object.freeze({slug: "seychelles", name: "Seychelles", templated: true}),
-  Object.freeze({slug: "barbados", name: "Barbados", templated: true}),
-  Object.freeze({slug: "palau", name: "Palau", templated: true}),
-  Object.freeze({slug: "south-sudan", name: "South Sudan", templated: true}),
+  Object.freeze({slug: "california", name: "California", templated: false, hostingTier: "pages"}),
+  Object.freeze({slug: "norway", name: "Norway", templated: true, hostingTier: "pages"}),
+  Object.freeze({slug: "belgium", name: "Belgium", templated: true, hostingTier: "pages"}),
+  Object.freeze({slug: "thailand", name: "Thailand", templated: true, hostingTier: "pages"}),
+  Object.freeze({slug: "kenya", name: "Kenya", templated: true, hostingTier: "pages"}),
+  Object.freeze({slug: "iceland", name: "Iceland", templated: true, hostingTier: "pages"}),
+  Object.freeze({slug: "fiji", name: "Fiji", templated: true, hostingTier: "pages"}),
+  Object.freeze({slug: "laos", name: "Laos", templated: true, hostingTier: "pages"}),
+  Object.freeze({slug: "bhutan", name: "Bhutan", templated: true, hostingTier: "pages"}),
+  Object.freeze({slug: "seychelles", name: "Seychelles", templated: true, hostingTier: "pages"}),
+  Object.freeze({slug: "barbados", name: "Barbados", templated: true, hostingTier: "pages"}),
+  Object.freeze({slug: "palau", name: "Palau", templated: true, hostingTier: "pages"}),
+  Object.freeze({slug: "south-sudan", name: "South Sudan", templated: true, hostingTier: "pages"}),
 ]);
 export const REGION_ROUTES = Object.freeze([
   Object.freeze(["Authors", "authors"]),

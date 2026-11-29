@@ -1,5 +1,6 @@
-"""Region registry and predicates (PLAT-3 slice 1). See docs/PLATFORM_ARCHITECTURE.md."""
+"""Region registry, predicates and hosting policy."""
 
+from atlas.regions.hosting import HostingTier, hosting_tier
 from atlas.regions.registry import (
     DEFAULT_REGISTRY_PATH,
     Predicate,
@@ -13,10 +14,12 @@ from atlas.regions.registry import (
 
 __all__ = [
     "DEFAULT_REGISTRY_PATH",
+    "HostingTier",
     "Predicate",
     "Region",
     "Registry",
     "get_region",
+    "hosting_tier",
     "load_registry",
     "parse_registry",
     "regions",

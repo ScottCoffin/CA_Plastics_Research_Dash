@@ -8,13 +8,14 @@ import os
 import re
 import tempfile
 import time
-from collections.abc import Callable, Iterator, Mapping
+from collections.abc import Callable, Iterator, Mapping, Sequence
 from contextlib import contextmanager, nullcontext
 from dataclasses import dataclass
 from datetime import UTC, datetime
 from hashlib import sha256
 from http.client import HTTPException
 from pathlib import Path
+from typing import Protocol
 from urllib.error import HTTPError
 from urllib.parse import quote, urlsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
@@ -30,6 +31,7 @@ MANIFEST_SCHEMA = "gx3-author-manifest-v1"
 ENV_KEYS = ("R2_ACCOUNT_ID", "R2_ACCESS_KEY_ID", "R2_SECRET_ACCESS_KEY", "R2_BUCKET")
 AUTHOR_KEY = re.compile(r"authors/([0-9a-f]{2})/\1[0-9a-f]\.json")
 HEX_DIGEST = re.compile(r"[0-9a-f]{64}")
+CONTENT_TYPES = {".json": "application/json", ".parquet": "application/vnd.apache.parquet"}
 
 
 class PublishError(Exception):
@@ -159,9 +161,9 @@ class R2Client:
         url = self._base_url + quote(key, safe="/")
         headers = {}
         if method == "PUT":
-            ttl = 300 if key == MANIFEST_KEY else 3600
+            ttl = 300 if key.rsplit("/", 1)[-1] in {MANIFEST_KEY, "index.json"} else 3600
             headers = {
-                "content-type": "application/json",
+                "content-type": CONTENT_TYPES.get(Path(key).suffix, "application/octet-stream"),
                 "cache-control": f"public, max-age={ttl}",
             }
         for attempt in range(4):
@@ -175,6 +177,7 @@ class R2Client:
                 headers=headers,
             )
             request = Request(url, body if method == "PUT" else None, signed, method=method)
+            request.add_header("User-Agent", "Plastiverse-Atlas-R2/1.0")
             if before_put is not None:
                 before_put()
             try:
@@ -203,6 +206,17 @@ class R2Client:
 class ObjectInfo:
     sha256: str
     bytes: int
+
+
+class ObjectManifest(Protocol):
+    @property
+    def body(self) -> bytes: ...
+
+    @property
+    def objects(self) -> Mapping[str, ObjectInfo]: ...
+
+    @property
+    def fingerprint(self) -> str: ...
 
 
 @dataclass(frozen=True)
@@ -265,7 +279,7 @@ class PublishPlan:
 
 
 def plan_publish(
-    local: Manifest, previous: Manifest | None, *, full_rewrite: bool = False
+    local: ObjectManifest, previous: ObjectManifest | None, *, full_rewrite: bool = False
 ) -> PublishPlan:
     old = previous.objects if previous else {}
     shards = tuple(
@@ -361,6 +375,82 @@ class WriteBudget:
         self.attempts += 1
 
 
+@dataclass(frozen=True)
+class PublishTarget:
+    folder: Path
+    manifest: ObjectManifest
+    parse_previous: Callable[[bytes], ObjectManifest]
+    client: R2Client | None = None
+    previous_path: Path | None = None
+
+    def prepare(self, counter: Path, full_rewrite: bool) -> tuple[PublishPlan, Path | None, str]:
+        fingerprint = self.manifest.fingerprint
+        pending = None
+        if self.client is not None:
+            pending = counter.with_name(f"{counter.name}.{self.client.target_id}.pending")
+            try:
+                saved = pending.read_text(encoding="ascii")
+            except FileNotFoundError:
+                saved = ""
+            if saved:
+                previous_fingerprint, _, mode = saved.partition(":")
+                if previous_fingerprint != fingerprint and not full_rewrite:
+                    raise PublishError(
+                        "An incomplete publish targets another build. Use --full-rewrite."
+                    )
+                full_rewrite = full_rewrite or mode == "rewrite"
+        if self.previous_path is not None:
+            baseline = self.previous_path.read_bytes()
+        else:
+            baseline = self.client.get_manifest() if self.client else None
+        previous = self.parse_previous(baseline) if baseline is not None else None
+        plan = plan_publish(self.manifest, previous, full_rewrite=full_rewrite)
+        # A partial run may overwrite objects before advancing the manifest. Pin the attempted
+        # build and any full-rewrite mode until all writes succeed.
+        marker = fingerprint + (":rewrite" if full_rewrite else "")
+        return plan, pending, marker
+
+
+def publish_many(
+    targets: Sequence[PublishTarget],
+    counter: Path,
+    *,
+    apply: bool = False,
+    full_rewrite: bool = False,
+    ceiling: int = DEFAULT_CEILING,
+    max_writes: int | None = None,
+    report: Callable[[PublishTarget, PublishPlan], None] = lambda target, plan: None,
+    clock: Callable[[], datetime] = utc_now,
+) -> tuple[PublishPlan, ...]:
+    """Preflight every target before any PUT and charge attempts to one shared counter."""
+    if apply and any(target.client is None for target in targets):
+        raise PublishError("R2 credentials are required for upload.")
+    with _publish_lock(counter) if apply else nullcontext():
+        ready = [target.prepare(counter, full_rewrite) for target in targets]
+        for target, (plan, _, _) in zip(targets, ready, strict=True):
+            report(target, plan)
+        budget = WriteBudget(counter, ceiling, max_writes, clock)
+        budget.preflight(sum(plan.write_count for plan, _, _ in ready))
+        if apply:
+            for target, (plan, pending, marker) in zip(targets, ready, strict=True):
+                client = target.client
+                assert client is not None and pending is not None
+                if plan.write_count:
+                    budget.preflight(plan.write_count)
+                    _atomic_write(pending, marker.encode("ascii"))
+                    for key in plan.shards:
+                        body = (target.folder / key).read_bytes()
+                        info = target.manifest.objects[key]
+                        if len(body) != info.bytes or sha256(body).hexdigest() != info.sha256:
+                            raise PublishError(
+                                "A local shard differs from the manifest. Rebuild the shards."
+                            )
+                        client.put(key, body, budget.reserve_attempt)
+                    client.put(MANIFEST_KEY, target.manifest.body, budget.reserve_attempt)
+                pending.unlink(missing_ok=True)
+        return tuple(plan for plan, _, _ in ready)
+
+
 def publish(
     folder: Path,
     counter: Path,
@@ -376,48 +466,15 @@ def publish(
 ) -> PublishPlan:
     if client is None and (apply or previous_path is None):
         raise PublishError("R2 credentials are required for remote comparison or upload.")
-    with _publish_lock(counter) if apply else nullcontext():
-        local = parse_manifest((folder / MANIFEST_KEY).read_bytes())
-        pending = None
-        fingerprint = local.fingerprint
-        if client is not None:
-            pending = counter.with_name(f"{counter.name}.{client.target_id}.pending")
-            try:
-                saved = pending.read_text(encoding="ascii")
-            except FileNotFoundError:
-                saved = ""
-            if saved:
-                previous_fingerprint, _, mode = saved.partition(":")
-                if previous_fingerprint != fingerprint and not full_rewrite:
-                    raise PublishError(
-                        "An incomplete publish targets another build. Use --full-rewrite."
-                    )
-                full_rewrite = full_rewrite or mode == "rewrite"
-        baseline = (
-            previous_path.read_bytes() if previous_path is not None else client.get_manifest()
-        )
-        previous = parse_manifest(baseline) if baseline is not None else None
-        plan = plan_publish(local, previous, full_rewrite=full_rewrite)
-        report(plan)
-        budget = WriteBudget(counter, ceiling, max_writes, clock)
-        budget.preflight(plan.write_count)
-        if not apply:
-            return plan
-
-        assert client is not None and pending is not None
-        if not plan.write_count:
-            pending.unlink(missing_ok=True)
-            return plan
-        # A partial run may have overwritten objects before advancing the manifest.
-        # Retain the attempted build and any full-rewrite mode until all writes succeed.
-        marker = fingerprint + (":rewrite" if full_rewrite else "")
-        _atomic_write(pending, marker.encode("ascii"))
-        for key in plan.shards:
-            body = (folder / key).read_bytes()
-            info = local.objects[key]
-            if len(body) != info.bytes or sha256(body).hexdigest() != info.sha256:
-                raise PublishError("A local shard differs from the manifest. Rebuild the shards.")
-            client.put(key, body, budget.reserve_attempt)
-        client.put(MANIFEST_KEY, local.body, budget.reserve_attempt)
-        pending.unlink()
-        return plan
+    local = parse_manifest((folder / MANIFEST_KEY).read_bytes())
+    (plan,) = publish_many(
+        [PublishTarget(folder, local, parse_manifest, client, previous_path)],
+        counter,
+        apply=apply,
+        full_rewrite=full_rewrite,
+        ceiling=ceiling,
+        max_writes=max_writes,
+        report=lambda target, plan: report(plan),
+        clock=clock,
+    )
+    return plan

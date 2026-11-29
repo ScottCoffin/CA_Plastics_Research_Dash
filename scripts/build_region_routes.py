@@ -28,6 +28,8 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
 from atlas.regions.atlas import AtlasRegion, atlas_regions, region_routes  # noqa: E402
+from atlas.regions.hosting import HOSTING_SIZES, PILOTS, hosting_sizes, measure_payload  # noqa: E402
+from atlas.regions.registry import load_registry  # noqa: E402
 
 TEMPLATES_DIR = Path("framework") / "region_templates"
 SRC_DIR = Path("framework") / "src"
@@ -63,6 +65,7 @@ JS_HEADER = (
     "// ATLAS_REGIONS: every region with an atlas folder, in registry order. "
     "`templated` is true when all its\n"
     "// pages are rendered from framework/region_templates/. California may opt in page by page.\n"
+    "// hostingTier selects the data host.\n"
     "// REGION_ROUTES: [label, route] for the templated region pages, in menu order "
     "(home excluded).\n"
 )
@@ -129,7 +132,7 @@ def render_registry_js(
         flag = "true" if region.templated else "false"
         lines.append(
             f"  Object.freeze({{slug: {js_string(region.slug)}, name: {js_string(region.name)}, "
-            f"templated: {flag}}}),\n"
+            f"templated: {flag}, hostingTier: {js_string(region.hosting_tier)}}}),\n"
         )
     lines.append("]);\n")
     lines.append("export const REGION_ROUTES = Object.freeze([\n")
@@ -179,6 +182,19 @@ def expected_outputs(root: Path) -> dict[Path, str]:
             target = root / SRC_DIR / region.slug / template.name
             outputs[target] = render_page(text, region, regions)
     outputs[root / REGISTRY_JS] = render_registry_js(regions, region_routes(root))
+    recorded = hosting_sizes(root)
+    crossed = {r.slug for r in regions if r.slug in PILOTS and r.hosting_tier == "r2"}
+    for region in regions:
+        if region.hosting_tier == "pages":
+            recorded.pop(region.slug, None)
+    if crossed - recorded.keys():
+        registry = load_registry(root / "regions" / "_registry.yml")
+        for slug in sorted(crossed - recorded.keys()):
+            data_dir = registry.get(slug).site_data_dir
+            assert data_dir is not None
+            recorded[slug] = measure_payload(root / data_dir)
+    if recorded or (root / HOSTING_SIZES).is_file():
+        outputs[root / HOSTING_SIZES] = json.dumps(recorded, sort_keys=True, indent=2) + "\n"
     # Only regions with an allowlist file. The Worker may accept a region before its page exists.
     with_allowlist = tuple(
         region.slug

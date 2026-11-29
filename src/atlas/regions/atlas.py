@@ -1,7 +1,7 @@
 """Atlas regions: which registry regions get an atlas folder and templated pages (GP-SCALE-1).
 
 A region is an atlas region when it is not the root, not retired, has a ``site_data_dir`` and that
-folder holds ``index.json``. California keeps its own hand-written pages; every other atlas region
+folder holds its export. California keeps its own hand-written pages; every other atlas region
 is rendered from framework/region_templates/ by scripts/build_region_routes.py.
 """
 
@@ -11,6 +11,13 @@ import json
 from dataclasses import dataclass
 from pathlib import Path
 
+from atlas.regions.hosting import (
+    PILOTS,
+    HostingTier,
+    hosting_sizes,
+    hosting_tier,
+    measure_payload,
+)
 from atlas.regions.registry import REPO_ROOT, load_registry
 
 REGISTRY_RELPATH = Path("regions") / "_registry.yml"
@@ -25,6 +32,7 @@ class AtlasRegion:
     slug: str
     name: str
     templated: bool
+    hosting_tier: HostingTier = "pages"
 
 
 def valid_region_name(name: str) -> bool:
@@ -35,11 +43,24 @@ def valid_region_name(name: str) -> bool:
 def atlas_regions(root: Path = REPO_ROOT) -> tuple[AtlasRegion, ...]:
     """Atlas regions in registry order; raises ValueError for an unsafe templated region name."""
     registry = load_registry(root / REGISTRY_RELPATH)
+    recorded = hosting_sizes(root)
     found: list[AtlasRegion] = []
     for region in registry.regions:
         if region.tier == "root" or region.status == "retired" or region.site_data_dir is None:
             continue
-        if not (root / region.site_data_dir / "index.json").is_file():
+        folder = root / region.site_data_dir
+        size = recorded.get(region.slug)
+        # The batch always writes abstracts.json. A clean R2 checkout omits work_text/, so
+        # its retained files alone cannot tell us whether a migrated pilot fits on Pages again.
+        if region.slug in PILOTS and (
+            size is None or (folder / "work_text/abstracts.json").is_file()
+        ):
+            size = measure_payload(folder)
+        tier = hosting_tier(region.slug, size or (0, 0))
+        # R2 regions retain the small overview metadata even when index.json is R2-only.
+        if not (folder / "index.json").is_file() and not (
+            tier == "r2" and (folder / "region.json").is_file()
+        ):
             continue
         templated = region.slug not in UNTEMPLATED_SLUGS
         if templated and not valid_region_name(region.name):
@@ -47,7 +68,7 @@ def atlas_regions(root: Path = REPO_ROOT) -> tuple[AtlasRegion, ...]:
                 f"region {region.slug!r} name {region.name!r} may only contain letters, spaces, "
                 "hyphens, apostrophes, periods and parentheses"
             )
-        found.append(AtlasRegion(slug=region.slug, name=region.name, templated=templated))
+        found.append(AtlasRegion(region.slug, region.name, templated, tier))
     return tuple(found)
 
 

@@ -1,7 +1,7 @@
 import {ATLAS_REGIONS} from "./region_registry.js";
 
 // Shared runtime helpers for the Framework pages (AT-5).
-// Data: pages fetch the site's committed payloads (site/data) at runtime. Since PLAT-1
+// Data: pages fetch their region's payloads from Pages or R2 at runtime. Since PLAT-1
 // (2026-11-17) the California pages live in src/california/ and deploy to /california/, while
 // data/ and assets/ stay at the site root, so a California page reads ../data/. The side-by-side
 // layout (app under /app/, scripts/serve_framework_preview.py without --assembled) adds one more
@@ -18,6 +18,8 @@ export const REGION_SLUGS = Object.freeze(ATLAS_REGIONS.map((r) => r.slug));
 export const DEFAULT_REGION_SLUG = "california";
 // Display names for the region slugs (wording on region pages). Keys are REGION_SLUGS.
 export const REGION_NAMES = Object.freeze(Object.fromEntries(ATLAS_REGIONS.map((r) => [r.slug, r.name])));
+const REGION_HOSTING = new Map(ATLAS_REGIONS.map((r) => [r.slug, r.hostingTier]));
+const REGION_R2_BASE = "https://data.plastiverse.live/regions/";
 
 // The display name of a region slug, or the slug itself when it is not in the registry.
 export function regionName(slug = regionSlug()) {
@@ -56,19 +58,36 @@ export function regionSlug(base = pageBase()) {
   return match ? match[1] : DEFAULT_REGION_SLUG;
 }
 
-// A region's data file under data/<slug>/ for the page's region (California unless the page is
-// under /norway/ or /belgium/ or another registry region folder).
+export function regionHostingTier(slug = regionSlug()) {
+  return REGION_HOSTING.get(slug) ?? "pages";
+}
+
+function regionDataFolder(slug, base) {
+  if (regionHostingTier(slug) === "pages") return new URL(`data/${slug}/`, siteRoot(base));
+  const page = new URL(base);
+  const override = page.searchParams.get("regiondata");
+  if (!override) return new URL(`${slug}/`, REGION_R2_BASE);
+  const folder = new URL(override, page);
+  if (/^(?:[a-z][a-z\d+.-]*:|\/\/)/i.test(override.trim()) ||
+      override.includes("\\") || folder.origin !== page.origin || folder.search || folder.hash) {
+    throw new TypeError("The regiondata override must be a same-origin relative folder");
+  }
+  if (!folder.pathname.endsWith("/")) folder.pathname += "/";
+  return folder;
+}
+
+// Both URL helpers use the same host decision. regionFileUrl also serves cross-region views.
+export function regionFileUrl(slug, file, base = pageBase()) {
+  const folder = regionDataFolder(String(slug).replace(/[^a-z0-9_-]/g, ""), base);
+  return new URL(`./${String(file).replace(/^\/+/, "")}`, folder).href;
+}
+
 export function regionDataUrl(path, base = pageBase()) {
-  return dataFolderUrl(`data/${regionSlug(base)}/`, path, base);
+  return regionFileUrl(regionSlug(base), path, base);
 }
 
 export function globalDataUrl(path) {
   return dataFolderUrl("data/global/", path);
-}
-
-// A region's file under data/<slug>/ (docs/REGION_PAGES.md, region-v1). The slug names the folder only.
-export function regionFileUrl(slug, file) {
-  return new URL(`data/${String(slug).replace(/[^a-z0-9_-]/g, "")}/${String(file).replace(/^\/+/, "")}`, siteRoot()).href;
 }
 
 export function rootDataUrl(path) {

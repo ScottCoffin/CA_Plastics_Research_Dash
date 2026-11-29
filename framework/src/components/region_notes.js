@@ -1,4 +1,4 @@
-import {escapeHtml, regionDataUrl, siteRoot} from "./atlas.js";
+import {escapeHtml, regionDataUrl, regionHostingTier, regionSlug, siteRoot} from "./atlas.js";
 
 const VIEWS = new Set(["index", "authors", "institutions", "network", "topics", "evidence", "search"]);
 const countText = (value) => Number.isSafeInteger(Number(value)) && Number(value) >= 0
@@ -43,11 +43,17 @@ async function fetchJson(url) {
   return response.json();
 }
 
-// Mount a note only when the available counts call for one. Failure leaves the slot empty.
+// Show the host even if the region data is unavailable.
 export async function mountRegionNote(el) {
   if (!el) return;
   const view = el.dataset.regionNote;
   if (!VIEWS.has(view)) return;
+  const slug = regionSlug();
+  const remote = regionHostingTier(slug) === "r2";
+  const source = slug === "california" ? "" : `<p><small>${remote
+    ? "Data files for this region are served from data.plastiverse.live"
+    : "Data files for this region are served from this site"}.</small></p>`;
+  el.innerHTML = source;
   try {
     const baseUrl = regionDataUrl("region.json");
     const region = await fetchJson(baseUrl);
@@ -57,8 +63,8 @@ export async function mountRegionNote(el) {
     const authorCount = view === "authors" && works > 0 && works < 50
       ? (await fetchJson(regionDataUrl("index.json")))?.authors?.length ?? null : null;
     const ambassadorsHref = new URL("ambassadors", siteRoot()).href;
-    el.innerHTML = regionNoteMarkup(view, region, network, ambassadorsHref, authorCount);
+    el.innerHTML = source + regionNoteMarkup(view, region, network, ambassadorsHref, authorCount);
   } catch {
-    el.replaceChildren();
+    if (remote) el.innerHTML = source + '<p role="status">Data could not load. Reload the page to try again.</p>';
   }
 }

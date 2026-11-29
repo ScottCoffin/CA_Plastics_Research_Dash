@@ -58,6 +58,10 @@ jobs:
       - name: Check generated region routes
         run: python scripts/build_region_routes.py --check
 
+      - name: Check tracked region data budget
+        if: ${{ hashFiles('regions/_registry.yml') != '' }}
+        run: python scripts/check_region_git_budget.py
+
       # AMB-ROSTER-QC: the committed roster_qc.json must match the committed roster and curation.
       - name: Check roster QC candidates
         run: python scripts/build_roster_qc.py --check

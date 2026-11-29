@@ -289,6 +289,7 @@
         <div class="footer-inner">
           <img class="footer-logo" src="../assets/landing/logo_282.webp" width="282" height="282" alt="Plastiverse Live: From Pollution to Progress">
           <div>
+            <p class="footer-copy"><small>Data files for this region are served from this site.</small></p>
             <p class="footer-copy">Author records come from the Atlas static snapshot. Publication lists are not a complete census of a researcher's output.</p>
             <p class="footer-copy">Created by <a href="https://scottcoff.in" target="_blank" rel="noreferrer">Scott Coffin</a>.</p>
             <p class="footer-copy"><a href="authors">Back to the Authors list</a></p>
@@ -306,7 +307,8 @@
 
     <script src="../assets/topics.js"></script>
     <script src="../assets/expert_page.js"></script>
-    <script id="expert-app">
+    <script type="module" id="expert-app">
+      import {regionDataUrl} from "../assets/region-data/atlas.js";
       "use strict";
 
       const { escapeHtml, safeHttpUrl, parseExpertId, filterWorks, sortWorks, mQuotientText, plasticShare, yearRangesText, coauthorCounts, tagScale, bylineNames, coauthorEntries, authorLineHtml, profileHtml, citationSeries, citationHistogramSvg, isoDate, fundingStatus, expertBadgesHtml, networkBadgesHtml, fundingHtml, datasetsHtml, coauthorInstitutionSummary, coauthorInstitutionsHtml, expertiseStatement } = AtlasExpert;
@@ -357,15 +359,15 @@
       function sourceLabel(source) {
         return Object.hasOwn(SOURCE_LABELS, source) ? SOURCE_LABELS[source] : "";
       }
-      function fetchJson(url) {
-        return fetch(url, { cache: "no-cache" }).then((res) => {
+      async function fetchJson(path) {
+        return fetch(regionDataUrl(path), { cache: "no-cache" }).then((res) => {
           if (!res.ok) throw new Error(`HTTP ${res.status}`);
           return res.json();
         });
       }
       function loadInstitutions() {
         if (!S.institutions) {
-          S.institutions = fetchJson("../data/belgium/institutions.json")
+          S.institutions = fetchJson("institutions.json")
             .then((json) => new Map((json.institutions || []).map((inst) => [inst.inst_id, inst])))
             .catch(() => new Map());
         }
@@ -382,7 +384,7 @@
       // Expert id -> name from data/california/index.json (about 2.5 MB). Fetched once; null when unavailable.
       function loadExpertNames() {
         if (!S.expertNamesPromise) {
-          S.expertNamesPromise = fetchJson("../data/belgium/index.json")
+          S.expertNamesPromise = fetchJson("index.json")
             .then((json) => {
               S.expertNames = new Map((json.authors || []).map((a) => [a.author_id, a.name]));
               return S.expertNames;
@@ -391,7 +393,7 @@
         }
         return S.expertNamesPromise;
       }
-      // Funding, dataset and method notes (../data/belgium/expert_badges.json). Fetched once; null when unavailable,
+      // Funding, dataset and method notes (expert_badges.json). Fetched once; null when unavailable,
       // which hides the new sections.
       function loadBadges() {
         if (!S.badgesPromise) {
@@ -399,7 +401,7 @@
         }
         return S.badgesPromise;
       }
-      // Research network rosters (../data/belgium/research_networks.json). Fetched once; null when unavailable, which
+      // Research network rosters (research_networks.json). Fetched once; null when unavailable, which
       // shows no consortium badge.
       function loadNetworks() {
         if (!S.networksPromise) {
@@ -730,7 +732,11 @@
         }
         const raw = expert.id;
         // Old ?id= or ?author= addresses are rewritten to the canonical #author= form.
-        if (location.search) history.replaceState(null, "", `${location.pathname}#author=${encodeURIComponent(raw)}`);
+        const url = new URL(location.href);
+        url.searchParams.delete("id");
+        url.searchParams.delete("author");
+        url.hash = `author=${encodeURIComponent(raw)}`;
+        if (url.href !== location.href) history.replaceState(null, "", url);
         if (raw === S.id && S.author) return;
         const token = ++S.loadToken;
         S.id = raw;
@@ -744,12 +750,17 @@
         $("expert-now").innerHTML = "";
         $("open-in-list").href = `authors#author=${encodeURIComponent(raw)}`;
         const [detail, institutions, badges, networks] = await Promise.all([
-          fetchJson(`../data/belgium/authors/${encodeURIComponent(raw)}.json`).catch(() => null),
+          fetchJson(`authors/${encodeURIComponent(raw)}.json`)
+            .catch((error) => error.message === "HTTP 404" ? null : false),
           loadInstitutions(),
           loadBadges(),
           loadNetworks()
         ]);
         if (token !== S.loadToken) return;
+        if (detail === false) {
+          showMessage("Data could not load", "Reload the page to try again.", "error");
+          return;
+        }
         if (!detail) {
           showMessage("Profile not available", `No profile is available for "${raw}" in this snapshot.`, "error");
           return;

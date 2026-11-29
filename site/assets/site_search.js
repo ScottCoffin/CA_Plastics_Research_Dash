@@ -1,15 +1,18 @@
 /* Site-wide search (VD-19): the header combobox, the /search results page, and the expert hero
-   form. A plain script with no imports or dependencies, loaded on every page from the config head.
-   The index (data/<region>/search_index.json, built by scripts/build_search_index.py) loads once, on the
+   form. Loaded on every page from the config head, with routing shared with the Atlas pages.
+   The region search index (built by scripts/build_search_index.py) loads once, on the
    first focus or keystroke, and is matched in the browser. */
 (function () {
   "use strict";
 
   var script = document.currentScript;
   var BASE = script && script.src ? new URL("../", script.src) : new URL("./", location.href);
-  var regionMatch = location.pathname.match(/\/(california|norway|belgium)(?:\/|$)/);
-  var REGION = regionMatch ? regionMatch[1] : "california";
-  var INDEX_URL = new URL("data/" + REGION + "/search_index.json", BASE).href;
+  var REGION = "california";
+  var routing = import(new URL("assets/region-data/atlas.js", BASE).href).then(function (atlas) {
+    REGION = atlas.regionSlug(location.href);
+    return atlas;
+  });
+  routing.catch(function () {});
   var PER_GROUP = 5;
   var GROUP_NAMES = {
     page: "Pages",
@@ -65,7 +68,9 @@
   function loadIndex() {
     if (!store.promise) {
       store.status = "loading";
-      store.promise = fetch(INDEX_URL, {credentials: "same-origin"})
+      store.promise = routing.then(function (atlas) {
+        return fetch(atlas.regionDataUrl("search_index.json", location.href), {credentials: "same-origin"});
+      })
         .then(function (response) {
           if (!response.ok) throw new Error("search index HTTP " + response.status);
           return response.json();
@@ -457,7 +462,7 @@
     document.addEventListener("mousedown", onMouseDown);
     document.addEventListener("click", onClick);
     document.addEventListener("submit", onSubmit);
-    initResultsPage();
+    routing.then(initResultsPage, initResultsPage);
   }
 
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start);

@@ -1,13 +1,16 @@
 // Runtime checks for the region-aware data URL helpers (GP-5 step 1) in framework/src/components/atlas.js.
 // Run by tests/test_region_data_url.py with the node binary found on PATH.
 import assert from "node:assert/strict";
+import {readFile} from "node:fs/promises";
 import {pathToFileURL} from "node:url";
 
-const atlas = await import(pathToFileURL(process.argv[2]).href);
+const atlasUrl = process.argv[2] ? pathToFileURL(process.argv[2]) : new URL("../framework/src/components/atlas.js", import.meta.url);
+const atlas = await import(atlasUrl.href);
+const {ATLAS_REGIONS} = await import(new URL("region_registry.js", atlasUrl).href);
 const {regionDataUrl, regionSlug, REGION_SLUGS, siteRoot} = atlas;
 
 // The registry slugs, passed in by the Python runner (regions/_registry.yml, tier A).
-const registrySlugs = JSON.parse(process.argv[3]);
+const registrySlugs = process.argv[3] ? JSON.parse(process.argv[3]) : ATLAS_REGIONS.map(({slug}) => slug);
 assert.deepEqual([...REGION_SLUGS].sort(), [...registrySlugs].sort());
 
 const HOST = "https://example.org";
@@ -62,5 +65,50 @@ assert.equal(siteRoot(at("/explore")).href, `${HOST}/`);
 
 // With no base argument, the helper reads document.baseURI or the Node fallback (/app/ -> California).
 assert.equal(regionDataUrl("x.json"), "http://localhost/data/california/x.json");
+
+// Inject an R2 registry entry while the committed pilots are all on Pages.
+const moduleUrl = (source) => `data:text/javascript,${encodeURIComponent(source)}`;
+const registry = moduleUrl(`export const ATLAS_REGIONS = ${JSON.stringify([
+  ...ATLAS_REGIONS,
+  {slug: "sample-country", name: "Sample Country", templated: true, hostingTier: "r2"},
+])}`);
+const remoteAtlasUrl = moduleUrl((await readFile(atlasUrl, "utf8")).replace("./region_registry.js", registry));
+const {regionDataUrl: remoteUrl, regionFileUrl, regionHostingTier} = await import(remoteAtlasUrl);
+const R2 = "https://data.plastiverse.live/regions/sample-country/";
+const regional = at("/sample-country/authors");
+assert.equal(regionHostingTier("sample-country"), "r2");
+assert.equal(regionHostingTier("california"), "pages");
+assert.equal(remoteUrl("index.json", regional), `${R2}index.json`);
+assert.equal(remoteUrl("bundle/", at("/app/sample-country/evidence")), `${R2}bundle/`);
+assert.equal(regionFileUrl("sample-country", "/institutions.json", at("/ambassador-workspace")), `${R2}institutions.json`);
+assert.equal(regionFileUrl("norway", "index.json", at("/app/sample-country/authors")), `${HOST}/data/norway/index.json`);
+assert.equal(remoteUrl("index.json", `${regional}?regiondata=./r2-sample/`), `${HOST}/sample-country/r2-sample/index.json`);
+assert.equal(remoteUrl("index.json", `${regional}?regiondata=/r2-sample`), `${HOST}/r2-sample/index.json`);
+assert.equal(regionFileUrl("sample-country", "index.json", at("/ambassador-workspace?regiondata=./r2-sample/")), `${HOST}/r2-sample/index.json`);
+for (const override of ["https://evil.test/", "//evil.test/", "/\\evil.test/", "javascript:alert(1)", "./folder/?q=1", "./folder/#x"]) {
+  assert.throws(() => remoteUrl("index.json", `${regional}?regiondata=${encodeURIComponent(override)}`), /same-origin relative folder/);
+}
+assert.equal(remoteUrl("index.json", at("/california/authors?regiondata=./r2-sample/")), `${HOST}/data/california/index.json`);
+
+const notesUrl = moduleUrl((await readFile(new URL("region_notes.js", atlasUrl), "utf8")).replace("./atlas.js", remoteAtlasUrl));
+const {mountRegionNote} = await import(notesUrl);
+const oldFetch = globalThis.fetch;
+const oldDocument = globalThis.document;
+try {
+  globalThis.document = {baseURI: regional};
+  const el = {dataset: {regionNote: "authors"}, innerHTML: ""};
+  const requests = [];
+  globalThis.fetch = async (url) => {
+    requests.push(url);
+    throw new Error("R2 is down");
+  };
+  await mountRegionNote(el);
+  assert.deepEqual(requests, [`${R2}region.json`]);
+  assert.match(el.innerHTML, /Data files for this region are served from data\.plastiverse\.live/);
+  assert.match(el.innerHTML, /Data could not load/);
+} finally {
+  globalThis.fetch = oldFetch;
+  globalThis.document = oldDocument;
+}
 
 console.log("region data URL runtime checks passed");

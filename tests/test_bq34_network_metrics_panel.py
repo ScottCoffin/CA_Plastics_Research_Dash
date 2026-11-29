@@ -62,7 +62,8 @@ def test_payload_is_loaded_through_site_root_and_lazily() -> None:
     atlas = ATLAS_JS.read_text(encoding="utf-8")
     assert "export async function loadJson" in atlas
     # GP-5: the region comes from the page folder; California stays the default region.
-    assert "dataFolderUrl(`data/${regionSlug(base)}/`, path, base)" in atlas
+    # GP-SCALE-3: regionDataUrl resolves through regionFileUrl, which picks Pages or R2 by tier.
+    assert "return regionFileUrl(regionSlug(base), path, base);" in atlas
     assert 'DEFAULT_REGION_SLUG = "california"' in atlas
     assert "siteRoot(base)" in atlas
     # Lazy: the payload is fetched only when the panel nears the viewport.
