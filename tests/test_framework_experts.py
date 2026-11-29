@@ -34,7 +34,7 @@ def test_removed_preset_and_url_pill_stay_removed() -> None:
     # The rising sort option stays; only the one-click shortcut was removed.
     assert '<option value="rising">' in page
     # URL state still round-trips through the hash.
-    assert "formatExpertHash(state.filters)" in component
+    assert "formatExpertHash(state.filters, page)" in component
 
 
 def test_more_filters_use_equal_columns_and_a_select_height_checkbox() -> None:

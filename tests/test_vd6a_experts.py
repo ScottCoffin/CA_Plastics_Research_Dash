@@ -72,7 +72,7 @@ def test_expert_filter_ids_names_and_hash_interface_are_preserved() -> None:
     declaration = "FILTER_IDS = [" + ", ".join(f'"{item}"' for item in filter_ids) + "]"
     assert declaration in component
     assert "parseExpertHash(window.location.hash)" in component
-    assert "formatExpertHash(state.filters)" in component
+    assert "formatExpertHash(state.filters, page)" in component
     assert 'id="expert-state"' in page and 'id="expert-list"' in page
 
 

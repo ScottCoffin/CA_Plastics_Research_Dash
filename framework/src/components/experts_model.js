@@ -3,7 +3,7 @@
 // profileHtml, drawerStatsHtml, renderVirtualRows, openDrawer, the CSV export and the hash
 // read/write). No DOM access at module load; the Node runtime test imports this file.
 // Topic helpers come from the global AtlasTopics (components/shared/topics.js).
-import {escapeHtml, pageUrl} from "./atlas.js";
+import {escapeHtml, loadJson, pageUrl, regionDataUrl} from "./atlas.js";
 
 export const SORT_KEYS = ["ca_works", "cited_by", "h_index", "plastic_citations", "plastic_works", "m_quotient", "rising"];
 export const SORT_FIELDS = Object.freeze({cited_by: "cited_by_count", h_index: "h_index", plastic_citations: "plastic_citations", plastic_works: "plastic_works_count", m_quotient: "m_quotient", rising: "rising_score"});
@@ -17,6 +17,143 @@ export const EMPTY_MATCH_TEXT = "No authors match these filters.";
 export const RISING_TITLE = "Rising citation momentum: trend in this author's share of all Atlas authors' plastics citations over the last 5 complete years (percentile among authors with at least 10 plastics citations in that window).";
 export const CSV_HEADER = ["author_id", "name", "work_count", "ca_works_count", "first_year", "last_year", "ca_basis", "domain_tags", "institution_ids", "cited_by_count", "h_index", "plastic_works_count", "plastic_citations", "plastic_citation_share_pct", "topic_counts"];
 
+// Both scope lists share this file layout. Detect older exports by the missing summary.
+export async function loadScopeSummary(view) {
+  const path = `views/${view}_summary.json`;
+  // Only a 404 means the export predates views/. A rejected fetch or any other error propagates.
+  const response = await fetch(regionDataUrl(path), {cache: "no-cache"});
+  if (response.status === 404) return null;
+  if (!response.ok) throw new Error(`${path} returned HTTP ${response.status}`);
+  const summary = await response.json();
+  if (summary.schema !== 1 || !Number.isSafeInteger(summary.count) || summary.count < 0 ||
+      !Number.isSafeInteger(summary.pageSize) || summary.pageSize < 1) {
+    throw new Error(`Invalid ${view} summary`);
+  }
+  return summary;
+}
+
+export function scopePageSource(view, size) {
+  const pages = new Map();
+  function page(number) {
+    let pending = pages.get(number);
+    if (pending) {
+      pages.delete(number);
+    } else {
+      pending = loadJson(`views/${view}_pages/${number + 1}.json`).catch((error) => {
+        if (pages.get(number) === pending) pages.delete(number);
+        throw error;
+      });
+    }
+    pages.set(number, pending);
+    if (pages.size > 48) pages.delete(pages.keys().next().value);
+    return pending;
+  }
+  async function rows(ordinals) {
+    const numbers = [...new Set(ordinals.map((ordinal) => Math.floor(ordinal / size)))];
+    const loaded = await Promise.all(numbers.map(async (number) => [number, await page(number)]));
+    const byNumber = new Map(loaded);
+    return ordinals.map((ordinal) => {
+      const row = byNumber.get(Math.floor(ordinal / size))[ordinal % size];
+      if (!row) throw new Error(`Missing row ${ordinal + 1} in the ${view} snapshot`);
+      return row;
+    });
+  }
+  return {page, rows};
+}
+
+export function scopePager(anchor, label, onPage, {after = false, id = ""} = {}) {
+  const container = document.createElement("nav");
+  container.setAttribute("aria-label", label);
+  if (id) {
+    document.getElementById(id)?.remove();
+    container.id = id;
+  }
+  container.hidden = true;
+  container.innerHTML = '<button class="atlas-btn atlas-btn--secondary" type="button">Previous page</button> <button class="atlas-btn atlas-btn--secondary" type="button">Next page</button>';
+  const [previous, next] = container.querySelectorAll("button");
+  previous.addEventListener("click", () => onPage(-1));
+  next.addEventListener("click", () => onPage(1));
+  if (after) anchor.after(container);
+  else anchor.before(container);
+  return (page, size, count) => {
+    const ended = (page + 1) * size >= count;
+    const active = document.activeElement;
+    container.hidden = count <= size;
+    container.classList.toggle("button-row", !container.hidden);
+    previous.disabled = page === 0;
+    next.disabled = ended;
+    if (previous.disabled && active === previous && !ended) next.focus();
+    if (next.disabled && active === next && page > 0) previous.focus();
+  };
+}
+
+// Sparse facet postings are delta-coded row numbers, packed unsigned LEB128 in base64.
+export function decodeScopePosting(encoded = "") {
+  const packed = atob(encoded);
+  const rows = new Uint32Array(packed.length);
+  let length = 0, delta = 0, scale = 1, ordinal = 0;
+  for (let offset = 0; offset < packed.length; offset += 1) {
+    const byte = packed.charCodeAt(offset);
+    delta += (byte & 127) * scale;
+    if (byte & 128) {
+      scale *= 128;
+      continue;
+    }
+    ordinal += delta;
+    rows[length++] = ordinal;
+    delta = 0;
+    scale = 1;
+  }
+  return rows.subarray(0, length);
+}
+
+export function scopedAuthorDirectory(rows) {
+  const fields = Object.values(SORT_FIELDS);
+  const authors = rows.map(([author_id, name, primary_affiliations, ca_works_count, work_count, ...metrics], ordinal) => ({
+    author_id, name, primary_affiliations, ca_works_count, work_count, ordinal,
+    ...Object.fromEntries(fields.map((field, index) => [field, metrics[index]]))
+  }));
+  return {authors, byId: new Map(authors.map((author) => [author.author_id, author]))};
+}
+
+// The author search file is needed for a text query or for any sort other than the page's default.
+export function needsAuthorDirectory(filters, defaultSort) {
+  return Boolean(filters.search.trim()) || filters.sort !== defaultSort;
+}
+
+export function scopedAuthorOrdinals(summary, index, filters, directory, rankedIds) {
+  const facets = ["tag", "institution", "institutionType", "caBasis", "oa", "now", "early"];
+  const sets = facets.filter((facet) => filters[facet]).map((facet) => {
+    const key = facet === "early" ? "1" : filters[facet];
+    const values = index.postings[facet];
+    return decodeScopePosting(Object.hasOwn(values, key) ? values[key] : "");
+  });
+  sets.sort((a, b) => a.length - b.length);
+  const first = sets.shift() ?? index.years.keys();
+  const remaining = sets.map((set) => new Set(set));
+  const query = filters.search.trim().toLowerCase();
+  const result = Array.from(first).filter((ordinal) => {
+    if (!remaining.every((set) => set.has(ordinal))) return false;
+    const [min, max] = index.years[ordinal];
+    if (filters.yearFrom && (max === null || !(max >= Number(filters.yearFrom)))) return false;
+    if (filters.yearTo && (min === null || !(min <= Number(filters.yearTo)))) return false;
+    if (!query) return true;
+    const author = directory.authors[ordinal];
+    return authorMatchesSearch(author, query, rankedIds);
+  });
+  if (directory && filters.sort !== summary.defaultSort) {
+    const compare = expertComparator(filters.sort);
+    result.sort((a, b) => compare(directory.authors[a], directory.authors[b]));
+  }
+  return result;
+}
+
+export function orderTopicWeights(entries) {
+  // AtlasTopics.weights preserves encounter order for equal-weight unknown tags.
+  const {order} = topics();
+  return entries.sort((a, b) => b[1] - a[1] || order(a[0]) - order(b[0]));
+}
+
 function topics() {
   const api = globalThis.AtlasTopics;
   if (!api) throw new Error("AtlasTopics is not loaded (shared/topics.js)");
@@ -24,6 +161,20 @@ function topics() {
 }
 
 // ---- Hash state -----------------------------------------------------------------------------
+
+// Page numbers are 1-based in the URL and omitted for page 1. Returns the 0-based page.
+export function pageIndex(value) {
+  const number = Number(value);
+  return Number.isSafeInteger(number) && number > 1 ? number - 1 : 0;
+}
+
+export function parseExpertPage(hash) {
+  return pageIndex(expertHashParams(hash).get("page"));
+}
+
+export function pageStatusText(page, size, count) {
+  return `Page ${page + 1} of ${Math.max(1, Math.ceil(count / size))}`;
+}
 
 export function defaultFilters() {
   return {search: "", institutionType: "", institution: "", tag: "", yearFrom: "", yearTo: "", caBasis: "", oa: "", now: "", early: false, sort: DEFAULT_SORT, collab: false};
@@ -35,11 +186,15 @@ export function resetFilters(filters) {
 }
 
 // Accepts "#<params>" and the legacy "#experts?<params>" (and bare "#experts").
-export function parseExpertHash(hash) {
+function expertHashParams(hash) {
   let raw = String(hash ?? "").replace(/^#/, "");
   if (raw === "experts") raw = "";
   else if (raw.startsWith("experts?")) raw = raw.slice("experts?".length);
-  const params = new URLSearchParams(raw);
+  return new URLSearchParams(raw);
+}
+
+export function parseExpertHash(hash) {
+  const params = expertHashParams(hash);
   const pick = (name) => params.get(name) || "";
   const filters = {
     search: pick("search"),
@@ -78,8 +233,11 @@ export function formatExpertQuery(filters) {
 }
 
 // "#<params>", or "" when every filter is at its default (the caller then drops the hash).
-export function formatExpertHash(filters) {
-  const query = formatExpertQuery(filters);
+// `page` is the 0-based page; page 1 is omitted.
+export function formatExpertHash(filters, page = 0) {
+  const params = new URLSearchParams(formatExpertQuery(filters));
+  if (page > 0) params.set("page", String(page + 1));
+  const query = params.toString();
   return query ? `#${query}` : "";
 }
 
@@ -141,18 +299,49 @@ export function searchAuthorIds(index, query) {
   return new Set(index.search(query, {prefix: true, fuzzy: 0.2, combineWith: "AND"}).map((hit) => hit.id));
 }
 
+function authorMatchesSearch(author, search, rankedIds) {
+  const idMatch = String(author.author_id).toLowerCase() === search;
+  return idMatch || (rankedIds ? rankedIds.has(author.author_id) :
+    `${author.name} ${author.author_id}`.toLowerCase().includes(search));
+}
+
+// Tiebreak name key, as in scope_payloads.py _name_key: casefolded, NFKD, then without combining marks.
+// toUpperCase().toLowerCase() approximates casefold (for example "ß" becomes "ss").
+const nameKeys = new WeakMap();
+function nameSortKey(author) {
+  if (!nameKeys.has(author)) {
+    const text = String(author.name ?? "");
+    const folded = text.toUpperCase().toLowerCase().normalize("NFKD");
+    nameKeys.set(author, [folded.replace(/\p{M}/gu, ""), folded, text]);
+  }
+  return nameKeys.get(author);
+}
+
+function compareTuples(a, b) {
+  for (let index = 0; index < a.length; index += 1) {
+    if (a[index] < b[index]) return -1;
+    if (a[index] > b[index]) return 1;
+  }
+  return 0;
+}
+
+// Same order as the builder's default: works in the region, all works, name key, then author id.
+function baseOrder(a, b) {
+  return (b.ca_works_count || 0) - (a.ca_works_count || 0) || (b.work_count || 0) - (a.work_count || 0) ||
+    compareTuples(nameSortKey(a), nameSortKey(b)) || compareTuples([a.author_id], [b.author_id]);
+}
+
 export function expertComparator(sortKey) {
-  const base = (a, b) => (b.ca_works_count || 0) - (a.ca_works_count || 0) || (b.work_count || 0) - (a.work_count || 0) || String(a.name).localeCompare(String(b.name));
   const field = Object.hasOwn(SORT_FIELDS, sortKey) ? SORT_FIELDS[sortKey] : undefined;
-  if (!field) return base;
+  if (!field) return baseOrder;
   // Null metrics sort last in either case; ties fall back to the CA-works order.
   return (a, b) => {
     const x = metricValue(a[field]);
     const y = metricValue(b[field]);
-    if (x === null && y === null) return base(a, b);
+    if (x === null && y === null) return baseOrder(a, b);
     if (x === null) return 1;
     if (y === null) return -1;
-    return y - x || base(a, b);
+    return y - x || baseOrder(a, b);
   };
 }
 
@@ -160,9 +349,7 @@ export function expertComparator(sortKey) {
 export function filterAuthors(summaries, filters, rankedIds = null) {
   const search = filters.search.trim().toLowerCase();
   return summaries.filter((author) => {
-    const haystack = `${author.name} ${author.author_id}`.toLowerCase();
-    const idMatch = String(author.author_id).toLowerCase() === search;
-    if (search && !idMatch && !(rankedIds ? rankedIds.has(author.author_id) : haystack.includes(search))) return false;
+    if (search && !authorMatchesSearch(author, search, rankedIds)) return false;
     if (filters.institutionType && !author.types.includes(filters.institutionType)) return false;
     if (filters.institution && !author.institutionRows.some((institution) => institution.inst_id === filters.institution)) return false;
     if (filters.tag && !author.tags.includes(filters.tag)) return false;
@@ -325,7 +512,7 @@ export function drawerStatsHtml(author, works, coauthorCount, {isCalifornia = tr
   const workYears = works.map((work) => isCalifornia ? Number(work.year) : readMetric(work.year));
   const years = workYears.filter(Number.isFinite);
   const latest = years.length ? Math.max(...years) : null;
-  const recent = latest === null ? null : workYears.filter((year) => year !== null && year >= latest - 4).length;
+  const recent = latest === null ? author.recentCount ?? null : workYears.filter((year) => year !== null && year >= latest - 4).length;
   const first = readMetric(author.first_year);
   const last = readMetric(author.last_year);
   const activeYears = first === null && last === null ? missing : `${first ?? "—"}–${last ?? "—"}`;
@@ -432,7 +619,8 @@ export function drawerContentHtml({author, works, authorId, profile, expertsById
   const authorList = `${isCalifornia ? "California" : escapeHtml(regionName)} author list`;
   const authorCountLabel = `${isCalifornia ? "CA" : escapeHtml(regionName)} authors`;
   const connectedWorks = isCalifornia ? ` · ${escapeHtml(author.ca_works_count || 0)} CA-connected works` : "";
-  const drawerTopics = topics().weights(works, {matrices: true});
+  const drawerTopics = works.length ? topics().weights(works, {matrices: true}) :
+    orderTopicWeights([...(author.topicWeights || []), ...(author.matrixWeights || [])]);
   const history = historyFromAuthor(author, works, institutionsById, unnamedInstitution);
   const historyHtml = history.map((item) => { const years = item.years.length ? ` <span class="detail-meta">(${item.years.length > 1 ? `${Math.min(...item.years)}–${Math.max(...item.years)}` : item.years[0]})</span>` : ""; return `<li>${escapeHtml(item.name)}${years}</li>`; }).join("");
   const primaryText = primaryAffiliationText(author);

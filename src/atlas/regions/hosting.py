@@ -10,7 +10,8 @@ from typing import Literal
 HostingTier = Literal["pages", "r2"]
 PAGES_LIMIT = 25_000_000
 BULKY_FILE_LIMIT = 1_000_000
-BULKY_FOLDERS = frozenset({"authors", "institution_works", "work_text"})
+# The Git budget guard uses this only for R2 regions. Scoped shards stay with their data host.
+BULKY_FOLDERS = frozenset({"authors", "institution_works", "work_text", "views"})
 PILOTS = frozenset(
     {
         "barbados",

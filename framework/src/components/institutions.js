@@ -9,12 +9,15 @@ import {monitoringMap, attachMapInteractions, ensureCaBasemap, caBasemapFeatures
 import {instTiers} from "./inst_tiers.js";
 import {institutionTypeLabel} from "./shared/labels.js";
 import {countsAsPlastic, hasUnscreenedWorks, UNSCREENED_NOTE} from "./institution_model.js";
+import {loadScopeSummary, orderTopicWeights, pageIndex, pageStatusText, scopePager, scopePageSource} from "./experts_model.js";
 
 const $ = (id) => document.getElementById(id);
 // AtlasTopics is set by shared/topics.js (imported above); read it at call time, as experts_model.js does.
 const topics = () => globalThis.AtlasTopics;
 const countFormat = new Intl.NumberFormat("en-US");
 const TIERS_PATH = "bundle/inst_tiers.json";
+const TIER_PAGE_SIZE = 144;
+const LEGACY_PAGE_SIZE = 16;
 // The California-only parts of this page (tiers, the out-of-state filter, the CA basemap and the
 // "California" wording). Region pages (GP-5) show the list and say that locations are not available.
 const caOnly = () => regionSlug() === DEFAULT_REGION_SLUG;
@@ -22,8 +25,9 @@ const LEGACY_TAB = "institutions";
 
 // Page state (classic: the institution* variables and the institution fields of the shared state object).
 const state = {
-  data: null, // {index, institutions}
-  worksByInst: new Map(), // inst_id -> plastic-related works
+  data: null,
+  page: 0,
+  request: 0,
   includeCollaborators: false,
   instView: "tiers", // inst_view hash parameter: "tiers" (default) or "list"
   institutionViewType: "", // atlas_type chip; "" means all types
@@ -41,9 +45,15 @@ const map = {
   frame: 0,
   lacking: 0, // qualifying institutions without coordinates
   container: null,
+  request: 0,
 };
 // False when a region payload has no coordinates at all (GP-5): the map then shows a caption.
 let hasLocations = true;
+let updatePager;
+// One controller per mount: a remount aborts the previous page's listeners and loads.
+let controller = null;
+// The state panel is created on first use (it is not in the page markup).
+let statePanelEl = null;
 
 // Pure helpers (DOM-free; exported for tests/test_framework_institutions.py via the runtime check).
 export function taggedWork(work) {
@@ -84,6 +94,22 @@ export function institutionMetrics(institution, worksByInst) {
   return { institution, works, taggedCount: works.length, recentCount: recentCutoff === null ? 0 : years.filter((year) => year >= recentCutoff).length, trendYears, series, topics: topics().weights(works) };
 }
 
+function scopeMetrics(index) {
+  return index.rows.map(([inst_id, name, atlas_type, ca_flag, taggedCount, recentCount, packedTopics, lat, lon], ordinal) => {
+    const entries = [];
+    for (let pos = 0; pos < packedTopics.length; pos += 2) {
+      entries.push([index.tags[packedTopics[pos]], packedTopics[pos + 1]]);
+    }
+    return {institution: {inst_id, name, atlas_type, ca_flag, lat, lon}, taggedCount, recentCount, topics: orderTopicWeights(entries), ordinal};
+  });
+}
+
+function prepareInstitution(metric) {
+  orderTopicWeights(metric.topics);
+  metric.trendYears = metric.series.map((_, index) => metric.firstYear + index);
+  return metric;
+}
+
 export function primaryTopic(metric) {
   const entry = metric.topics.find(([tag]) => !topics().isMatrix(tag));
   return entry ? entry[0] : "";
@@ -122,12 +148,15 @@ function readHash() {
   const params = hashParams();
   state.instView = instTiers.viewFromParams(params);
   state.includeCollaborators = params.get("collab") === "1";
+  state.page = pageIndex(params.get("page"));
 }
 
 function writeHash() {
   const params = new URLSearchParams();
   if (state.includeCollaborators) params.set("collab", "1");
   instTiers.applyViewParam(params, state.instView);
+  // Page 1 is omitted; the page is 1-based in the URL.
+  if (state.page > 0) params.set("page", String(state.page + 1));
   const query = params.toString();
   const next = query ? `#${query}` : "";
   if (window.location.hash !== next) window.history.replaceState(null, "", `${window.location.pathname}${window.location.search}${next}`);
@@ -267,16 +296,27 @@ function drawInstitutionMap() {
   $("institution-map-note").textContent = `${state.includeCollaborators ? `The map shows ${regionName()} institutions only; out-of-state collaborators have no ${regionName()} location. ` : ""}${map.points.length} ${regionName()} institution${map.points.length === 1 ? "" : "s"} mapped${map.lacking ? `; ${map.lacking} qualifying institution${map.lacking === 1 ? "" : "s"} lack coordinates` : ""}. Zoom ${monitoringMap.zoomScale(view).toFixed(1)}x; nearby institutions are grouped into numbered clusters that split as you zoom in.${basemapNote}`;
 }
 
-function renderInstitutionMapDetails() {
+async function renderInstitutionMapDetails() {
   const panel = $("institution-map-details");
+  const request = ++map.request;
   const ids = map.selection ? map.selection.ids : [];
   const byId = new Map(map.points.map((point) => [point.item.institution.inst_id, point.item]));
   const metrics = ids.map((id) => byId.get(id)).filter(Boolean).sort((a, b) => b.taggedCount - a.taggedCount);
   if (!metrics.length) { panel.innerHTML = ""; return; }
-  const shown = metrics.slice(0, 5);
+  let shown = metrics.slice(0, 5);
+  if (state.data.pages) {
+    panel.textContent = "Loading institution details…";
+    try {
+      shown = (await state.data.pages.rows(shown.map((metric) => metric.ordinal))).map(prepareInstitution);
+    } catch {
+      if (request === map.request) panel.textContent = "Institution details could not load. Select the marker to try again.";
+      return;
+    }
+    if (request !== map.request) return;
+  }
   const blocks = shown.map((metric) => {
     const institution = metric.institution;
-    const years = metric.works.length ? `${metric.trendYears[0]}–${metric.trendYears[metric.trendYears.length - 1]}` : (institution.years || []).length ? `${Math.min(...institution.years)}–${Math.max(...institution.years)}` : "—";
+    const years = metric.trendYears.length ? `${metric.trendYears[0]}–${metric.trendYears.at(-1)}` : (institution.years || []).length ? `${Math.min(...institution.years)}–${Math.max(...institution.years)}` : "—";
     const stat = (name, value) => `<div><dt>${name}</dt><dd>${escapeHtml(value)}</dd></div>`;
     return `<section class="map-inst"><h4>${escapeHtml(institution.name)}</h4><div><span class="atlas-badge">${escapeHtml(institutionTypeLabel(institution.atlas_type || "other"))}</span></div><dl class="map-inst-stats">${stat("Works", metricNumber(institution.work_count))}${stat("Plastic-related works", metricNumber(metric.taggedCount))}${stat("Authors", metricNumber(institution.author_count))}${stat("Years active", years)}${stat("Recent 5 years", metricNumber(metric.recentCount))}</dl>${topicBar(metric.topics, institution.name)}${topicChipList(metric.topics, 3)}${topExpertsHtml(institution)}<div class="institution-actions"><button class="institution-expert-link" type="button" data-institution-id="${escapeHtml(institution.inst_id)}">Show authors</button>${publicationsLink(institution.inst_id)}</div></section>`;
   }).join("");
@@ -330,10 +370,9 @@ function ensureInstitutionTiers() {
   // bundle/inst_tiers.json is California-only; region pages show the list view.
   if (!caOnly()) { tiers.status = "failed"; return; }
   tiers.status = "loading";
-  loadJson(TIERS_PATH)
+  return loadJson(TIERS_PATH)
     .then((payload) => { if (!payload || !Array.isArray(payload.tiers) || !payload.tiers.length) throw new Error("no tiers"); tiers.rows = payload.tiers; tiers.status = "ready"; })
-    .catch(() => { tiers.status = "failed"; })
-    .then(() => { if (tiers.status === "ready") renderInstitutions(); });
+    .catch(() => { tiers.status = "failed"; });
 }
 
 function renderInstitutionTiers() {
@@ -343,69 +382,136 @@ function renderInstitutionTiers() {
   $("institution-tiers").hidden = !on;
   $("institution-list").hidden = on;
   root.querySelectorAll("[data-inst-view]").forEach((button) => button.setAttribute("aria-pressed", String(button.dataset.instView === (on ? "tiers" : "list"))));
-  if (!on) return;
+  const container = $("institution-tier-groups");
+  if (!on) {
+    container.replaceChildren();
+    return;
+  }
   // inst_tiers.js must stay a code-identical port of the classic helper (drift test), so the chip text
   // is labelled here: filter on the raw type first, then pass rows whose atlas_type is the display label.
-  const typedRows = tiers.rows.filter((r) => !state.institutionViewType || (r.atlas_type || "other") === state.institutionViewType);
-  const labelledRows = typedRows.map((r) => ({...r, atlas_type: institutionTypeLabel(r.atlas_type || "other")}));
-  $("institution-tier-groups").innerHTML = instTiers.tiersHtml(labelledRows, "");
   const groups = instTiers.groupTiers(tiers.rows, state.institutionViewType);
-  $("institution-count").textContent = `${groups.reduce((n, g) => n + g.rows.length, 0)} California institutions in ${groups.length} tiers, sorted by fractional works within each tier`;
+  const total = groups.reduce((count, group) => count + group.rows.length, 0);
+  const {start, end} = institutionRange(total, TIER_PAGE_SIZE);
+  const sections = [];
+  let offset = 0;
+  for (const group of groups) {
+    const rows = group.rows.slice(Math.max(0, start - offset), Math.max(0, end - offset));
+    offset += group.rows.length;
+    if (!rows.length) continue;
+    const opened = group.tier <= 2 || (state.page > 0 && !sections.length);
+    const articles = rows.map((row) => {
+      const labelled = {...row, atlas_type: institutionTypeLabel(row.atlas_type || "other")};
+      return instTiers.rowHtml(labelled, group)
+        .replace('<li class="tier-row">', '<li><article class="tier-row">')
+        .replace(/<\/li>$/, "</article></li>");
+    }).join("");
+    sections.push(`<details class="tier-group"${opened ? " open" : ""}><summary>${instTiers.summary(group)}</summary><ul class="tier-list" role="list">${articles}</ul></details>`);
+  }
+  container.innerHTML = sections.join("") || '<p class="empty">No ranked institutions match this type filter.</p>';
+  const shown = total > TIER_PAGE_SIZE ? ` Showing ${countFormat.format(start + 1)}–${countFormat.format(end)} · ${pageStatusText(state.page, TIER_PAGE_SIZE, total)}.` : "";
+  $("institution-count").textContent = `${total} California institutions in ${groups.length} tiers, sorted by fractional works within each tier.${shown}`;
 }
 
 function institutionCardHtml(metric) {
   const institution = metric.institution;
-  return `<article class="atlas-card institution-card" data-institution-id="${escapeHtml(institution.inst_id)}"><div class="card-header"><h2><a href="${escapeHtml(institutionPageUrl(institution.inst_id))}">${escapeHtml(institution.name)}</a></h2><span class="atlas-badge">${escapeHtml(institutionTypeLabel(institution.atlas_type || "other"))}</span></div>${collaboratorLine(institution)}${primaryTopicLine(metric)}<p class="institution-stats"><span>${metric.taggedCount} tagged works all time</span><span>${metric.recentCount} in recent 5 years</span><span>${metric.works.length ? `${metric.trendYears[0]}–${metric.trendYears[metric.trendYears.length - 1]}` : "Year unavailable"}</span></p><div class="institution-topics">${topicBar(metric.topics, institution.name)}${topicChipList(metric.topics, 5)}</div>${sparkline(metric)}${topExpertsHtml(institution)}<div class="institution-actions">${institution.ca_flag ? institutionExpertLink(institution.inst_id) : ""}${publicationsLink(institution.inst_id)}</div></article>`;
+  return `<article class="atlas-card institution-card" data-institution-id="${escapeHtml(institution.inst_id)}"><div class="card-header"><h2><a href="${escapeHtml(institutionPageUrl(institution.inst_id))}">${escapeHtml(institution.name)}</a></h2><span class="atlas-badge">${escapeHtml(institutionTypeLabel(institution.atlas_type || "other"))}</span></div>${collaboratorLine(institution)}${primaryTopicLine(metric)}<p class="institution-stats"><span>${metric.taggedCount} tagged works all time</span><span>${metric.recentCount} in recent 5 years</span><span>${metric.trendYears.length ? `${metric.trendYears[0]}–${metric.trendYears.at(-1)}` : "Year unavailable"}</span></p><div class="institution-topics">${topicBar(metric.topics, institution.name)}${topicChipList(metric.topics, 5)}</div>${sparkline(metric)}${topExpertsHtml(institution)}<div class="institution-actions">${institution.ca_flag ? institutionExpertLink(institution.inst_id) : ""}${publicationsLink(institution.inst_id)}</div></article>`;
 }
 
-function renderInstitutions() {
+function institutionRange(count, size) {
+  state.page = Math.min(state.page, Math.max(0, Math.ceil(count / size) - 1));
+  updatePager(state.page, size, count);
+  return {start: state.page * size, end: Math.min((state.page + 1) * size, count)};
+}
+
+async function renderInstitutions() {
   if (!state.data) return;
-  ensureInstitutionTiers();
-  const all = (state.data.institutions.institutions || []).filter((institution) => !caOnly() || state.includeCollaborators || institution.ca_flag).map((institution) => institutionMetrics(institution, state.worksByInst)).filter((metric) => metric.taggedCount > 0);
+  setStatePanel("");
+  const request = ++state.request;
+  const {metrics, pages, pageSize} = state.data;
+  const all = metrics.filter((metric) => !caOnly() || state.includeCollaborators || metric.institution.ca_flag);
   $("institution-collab").checked = state.includeCollaborators;
   const types = [...new Set(all.map((metric) => metric.institution.atlas_type || "other"))].sort((a, b) => institutionTypeLabel(a).localeCompare(institutionTypeLabel(b)));
   const selected = state.institutionViewType;
   setupInstitutionControls(all);
   const topicFilter = state.institutionPrimaryTopic;
-  const filtered = all.filter((metric) => (!selected || (metric.institution.atlas_type || "other") === selected) && (!topicFilter || primaryTopic(metric) === topicFilter)).sort(institutionComparator(state.institutionSort));
-  $("institution-type-chips").innerHTML = [`<button class="chip-button institution-type-chip" type="button" data-institution-type="" aria-pressed="${selected === ""}">All types</button>`, ...types.map((type) => `<button class="chip-button institution-type-chip" type="button" data-institution-type="${escapeHtml(type)}" aria-pressed="${selected === type}">${escapeHtml(institutionTypeLabel(type))}</button>`)].join("");
+  const filtered = all.filter((metric) => (!selected || (metric.institution.atlas_type || "other") === selected) && (!topicFilter || primaryTopic(metric) === topicFilter));
+  if (!pages || state.institutionSort !== "tagged") filtered.sort(institutionComparator(state.institutionSort));
+  const chips = $("institution-type-chips");
+  const signature = types.join("|");
+  if (chips.dataset.signature !== signature) {
+    chips.dataset.signature = signature;
+    chips.innerHTML = ['<button class="chip-button institution-type-chip" type="button" data-institution-type="">All types</button>', ...types.map((type) => `<button class="chip-button institution-type-chip" type="button" data-institution-type="${escapeHtml(type)}">${escapeHtml(institutionTypeLabel(type))}</button>`)].join("");
+  }
+  chips.querySelectorAll("button").forEach((button) => button.setAttribute("aria-pressed", String(button.dataset.institutionType === selected)));
+  clusterMap(filtered);
+  renderInstitutionTiers();
+  const list = $("institution-list");
+  if (list.hidden) {
+    list.replaceChildren();
+    list.removeAttribute("aria-busy");
+    return;
+  }
+  const {start, end} = institutionRange(filtered.length, pageSize);
   const sortLabel = $("institution-sort").selectedOptions[0]?.textContent || "";
   const topicNote = topicFilter ? `; primary topic: ${topics().label(topicFilter)}` : "";
-  const shownText = `${filtered.length} of ${all.length}`;
+  const shownText = `${countFormat.format(filtered.length)} of ${countFormat.format(all.length)}`;
   const sortText = `sorted by ${sortLabel.toLowerCase()}`;
   const countText = caOnly()
     ? `${shownText} ${state.includeCollaborators ? "" : "California "}qualifying institution${all.length === 1 ? "" : "s"} shown${topicNote}; ${sortText}. Qualifying means at least one plastic-related work; the Overview's California count includes every California institution with any published work.`
     : `${shownText} ${regionName()} institution${all.length === 1 ? "" : "s"} shown${topicNote}; ${sortText}. Institutions with at least one work found by the Atlas search (not yet reviewed for relevance).`;
-  $("institution-count").textContent = countText;
-  $("institution-list").innerHTML = filtered.length ? filtered.map(institutionCardHtml).join("") : '<p class="empty">No qualifying institutions match this type filter.</p>';
-  $("institution-type-chips").querySelectorAll(".institution-type-chip").forEach((button) => button.addEventListener("click", () => { state.institutionViewType = button.dataset.institutionType; renderInstitutions(); }));
-  $("institution-list").querySelectorAll(".institution-expert-link").forEach((button) => button.addEventListener("click", () => openInstitutionExperts(button.dataset.institutionId)));
-  clusterMap(filtered);
-  renderInstitutionTiers();
+  const range = filtered.length ? ` Showing ${countFormat.format(start + 1)}–${countFormat.format(end)} · ${pageStatusText(state.page, pageSize, filtered.length)}.` : "";
+  list.setAttribute("aria-busy", "true");
+  try {
+    let visible = filtered.slice(start, end);
+    if (pages) visible = (await pages.rows(visible.map((metric) => metric.ordinal))).map(prepareInstitution);
+    if (request !== state.request) return;
+    $("institution-count").textContent = countText + range;
+    list.innerHTML = visible.length ? visible.map(institutionCardHtml).join("") : '<p class="empty">No qualifying institutions match these filters.</p>';
+  } catch (error) {
+    if (request === state.request) showLoadFailure(error);
+  } finally {
+    if (request === state.request) list.removeAttribute("aria-busy");
+  }
 }
 
-function bindEvents() {
+// Filter, sort and view changes start again on page 1.
+function refreshInstitutions() {
+  state.page = 0;
+  writeHash();
+  renderInstitutions();
+}
+
+function bindEvents(signal) {
   const root = $("institutions-root");
   // Delegated clicks: view switch and tier names (classic document-level listener, scoped to this page).
   root.addEventListener("click", (event) => {
     const view = event.target.closest("[data-inst-view]");
-    if (view) { state.instView = view.dataset.instView; writeHash(); renderInstitutions(); return; }
+    if (view) { state.instView = view.dataset.instView; refreshInstitutions(); return; }
+    const type = event.target.closest("[data-institution-type]");
+    if (type) { state.institutionViewType = type.dataset.institutionType; refreshInstitutions(); return; }
+    const button = event.target.closest("#institution-list .institution-expert-link");
+    if (button) { openInstitutionExperts(button.dataset.institutionId); return; }
+    if (event.target.closest("#institution-retry")) {
+      if (state.data) renderInstitutions();
+      else loadInstitutionData(signal);
+      return;
+    }
     const name = event.target.closest("#institution-tier-groups .tier-name");
     if (name) openInstitution(name.dataset.institutionId);
-  });
-  $("institution-sort").addEventListener("change", (event) => { state.institutionSort = event.target.value; renderInstitutions(); });
-  $("institution-topic-filter").addEventListener("change", (event) => { state.institutionPrimaryTopic = event.target.value; renderInstitutions(); });
+  }, {signal});
+  $("institution-sort").addEventListener("change", (event) => { state.institutionSort = event.target.value; refreshInstitutions(); }, {signal});
+  $("institution-topic-filter").addEventListener("change", (event) => { state.institutionPrimaryTopic = event.target.value; refreshInstitutions(); }, {signal});
   $("institution-collab").addEventListener("change", (event) => {
     state.includeCollaborators = event.target.checked;
     writeHash();
-    if (state.data) renderInstitutions();
-  });
+    refreshInstitutions();
+  }, {signal});
   const mapContainer = $("institution-map");
   map.container = mapContainer;
   attachMapInteractions(mapContainer, { getView: institutionMapCurrentView, setView: (view) => { map.view = view; scheduleInstitutionMapDraw(); }, select: selectInstitutionCluster });
-  $("institution-zoom-in").addEventListener("click", () => { map.view = monitoringMap.zoomView(institutionMapCurrentView(), 1.5); scheduleInstitutionMapDraw(); });
-  $("institution-zoom-out").addEventListener("click", () => { map.view = monitoringMap.zoomView(institutionMapCurrentView(), 1 / 1.5); scheduleInstitutionMapDraw(); });
-  $("institution-zoom-reset").addEventListener("click", () => { map.view = null; scheduleInstitutionMapDraw(); });
+  $("institution-zoom-in").addEventListener("click", () => { map.view = monitoringMap.zoomView(institutionMapCurrentView(), 1.5); scheduleInstitutionMapDraw(); }, {signal});
+  $("institution-zoom-out").addEventListener("click", () => { map.view = monitoringMap.zoomView(institutionMapCurrentView(), 1 / 1.5); scheduleInstitutionMapDraw(); }, {signal});
+  $("institution-zoom-reset").addEventListener("click", () => { map.view = null; scheduleInstitutionMapDraw(); }, {signal});
   $("institution-map-details").addEventListener("click", (event) => {
     const expertButton = event.target.closest(".institution-expert-link");
     if (expertButton) { openInstitutionExperts(expertButton.dataset.institutionId); return; }
@@ -421,25 +527,74 @@ function bindEvents() {
       drawInstitutionMap();
       map.container.focus({ preventScroll: true });
     }
-  });
-  window.addEventListener("hashchange", () => { readHash(); if (state.data) renderInstitutions(); });
+  }, {signal});
+  // Back and Forward restore the view and page from the hash; the filters keep their values.
+  window.addEventListener("hashchange", () => { readHash(); renderInstitutions(); }, {signal});
 }
 
-// Entry point for src/institutions.md. Reads the hash, binds the page, then loads the S3.1 payloads.
-export async function mountInstitutions() {
-  readHash();
-  bindEvents();
-  try {
-    const [index, institutions] = await Promise.all([loadJson("index.json"), loadJson("institutions.json")]);
-    if (!index || !Array.isArray(index.authors) || !Array.isArray(index.works)) throw new Error("index.json does not match the S3.1 contract");
-    state.data = {index, institutions};
-    state.worksByInst = buildInstitutionWorksIndex(index);
-    hasLocations = (institutions.institutions || []).some((row) => monitoringView.coordinates({ lat: row.lat, lon: row.lon }) !== null);
-    if (!caOnly()) document.querySelector(".institution-collab-field").hidden = true;
-    if (hasUnscreenedWorks(index.works)) $("institution-count").insertAdjacentHTML("afterend", `<p class="data-note" id="institution-unscreened-note">${escapeHtml(UNSCREENED_NOTE)}</p>`);
-    renderInstitutions();
-  } catch (error) {
-    $("institution-count").textContent = "Institution data unavailable.";
-    $("institution-list").innerHTML = `<p class="empty">${escapeHtml(error.message)}<br>Run the site through a web server and rebuild the S3.1 data export.</p>`;
+// Errors sit under the count, which shows in both the tiers and the list view.
+function setStatePanel(html) {
+  if (!statePanelEl?.isConnected) {
+    statePanelEl = document.createElement("div");
+    statePanelEl.id = "institution-state";
+    $("institution-count").after(statePanelEl);
   }
+  statePanelEl.innerHTML = html;
+  statePanelEl.hidden = !html;
+}
+
+function showLoadFailure(error) {
+  $("institution-count").textContent = "Institution data unavailable.";
+  setStatePanel(`<p class="empty" role="alert">${escapeHtml(error.message)}</p><button id="institution-retry" class="atlas-btn atlas-btn--secondary" type="button">Retry</button>`);
+}
+
+async function loadInstitutionData(signal) {
+  $("institution-count").textContent = "Loading institutions…";
+  setStatePanel("");
+  try {
+    const summary = await loadScopeSummary("institutions");
+    if (signal.aborted) return;
+    let unscreened;
+    if (summary) {
+      const pages = scopePageSource("institutions", summary.pageSize);
+      const [index] = await Promise.all([loadJson("views/institutions_index.json"), pages.page(0)]);
+      if (signal.aborted) return;
+      if (index.rows.length !== summary.count) throw new Error("Institutions summary and index are out of sync");
+      state.data = {metrics: scopeMetrics(index), pages, pageSize: summary.pageSize};
+      hasLocations = summary.hasLocations;
+      unscreened = summary.unscreened;
+    } else {
+      const [index, institutions] = await Promise.all([loadJson("index.json"), loadJson("institutions.json")]);
+      if (signal.aborted) return;
+      if (!index || !Array.isArray(index.authors) || !Array.isArray(index.works)) throw new Error("index.json does not match the S3.1 contract");
+      const worksByInst = buildInstitutionWorksIndex(index);
+      const rows = institutions.institutions || [];
+      const metrics = rows.map((institution) => institutionMetrics(institution, worksByInst)).filter((metric) => metric.taggedCount > 0);
+      state.data = {metrics, pageSize: LEGACY_PAGE_SIZE};
+      hasLocations = rows.some((row) => monitoringView.coordinates({lat: row.lat, lon: row.lon}) !== null);
+      unscreened = hasUnscreenedWorks(index.works);
+    }
+    if (!caOnly()) document.querySelector(".institution-collab-field").hidden = true;
+    if (unscreened) $("institution-count").insertAdjacentHTML("afterend", `<p class="data-note" id="institution-unscreened-note">${escapeHtml(UNSCREENED_NOTE)}</p>`);
+    await ensureInstitutionTiers();
+    await renderInstitutions();
+  } catch (error) {
+    if (!signal.aborted) showLoadFailure(error);
+  }
+}
+
+// Entry point for the region pages. The summary is the capability check for the scoped export.
+export async function mountInstitutions() {
+  controller?.abort();
+  controller = new AbortController();
+  readHash();
+  bindEvents(controller.signal);
+  // Focus goes to the result count after a page change; the count is the polite live region.
+  $("institution-count").tabIndex = -1;
+  updatePager = scopePager($("institution-count"), "Institution pages", (step) => {
+    state.page = Math.max(0, state.page + step);
+    writeHash();
+    renderInstitutions().then(() => $("institution-count").focus());
+  }, {after: true, id: "institution-pagination"});
+  await loadInstitutionData(controller.signal);
 }

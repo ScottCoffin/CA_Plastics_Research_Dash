@@ -6,7 +6,7 @@ import "./shared/topics.js";
 import "./shared/expert_page.js";
 import {icon} from "./shared/icons.js";
 import {institutionTypeLabel} from "./shared/labels.js";
-import {regionDataUrl, regionSlug, regionName, escapeHtml} from "./atlas.js";
+import {loadJson, regionDataUrl, regionSlug, regionName, escapeHtml} from "./atlas.js";
 import {abstractHtml, createRegionAbstractLoader} from "./region_abstracts.js";
 import {
   EMPTY_MATCH_TEXT,
@@ -20,10 +20,19 @@ import {
   expertRowHtml,
   filterAuthors,
   formatExpertHash,
+  loadScopeSummary,
+  needsAuthorDirectory,
+  orderTopicWeights,
+  pageStatusText,
   parseExpertHash,
+  parseExpertPage,
   profileCorrectionUrl,
   resetFilters,
   rowHeightForWidth,
+  scopedAuthorDirectory,
+  scopedAuthorOrdinals,
+  scopePager,
+  scopePageSource,
   searchAuthorIds,
   summarizeAuthor,
   virtualWindow
@@ -37,6 +46,11 @@ const EMPTY_RESULTS_HTML = `<p class="expert-state-message">${EMPTY_MATCH_TEXT}<
 
 const state = {
   data: null,
+  scope: null,
+  page: 0,
+  pageRequest: 0,
+  drawerRequest: 0,
+  institutionOptionsReady: false,
   filters: defaultFilters(),
   pendingAuthor: "",
   lastFilterSignature: "",
@@ -48,19 +62,18 @@ const state = {
   rowHeight: 232
 };
 let controller = null;
+let updatePager = null;
 
 function summaries() {
   if (!state.summaries) {
-    state.lookups = buildLookups(state.data.index, state.data.institutions);
     state.summaries = state.data.index.authors.map((author) => summarizeAuthor(author, state.lookups.worksById, state.lookups.institutionsById));
   }
   return state.summaries;
 }
 
 // One MiniSearch index per loaded payload; null when MiniSearch is missing (substring fallback).
-function rankedIdsFor(query) {
+function rankedIdsFor(query, list = summaries()) {
   if (!query || typeof window.MiniSearch !== "function") return null;
-  const list = summaries();
   if (!state.rankSearch || state.rankSearch.source !== list) {
     state.rankSearch = {source: list, index: buildAuthorSearchIndex(window.MiniSearch, list), query: null, ids: null};
   }
@@ -77,25 +90,51 @@ function currentAuthors() {
   return filterAuthors(summaries(), state.filters, rankedIdsFor(query));
 }
 
-function populateFilters() {
-  const tags = new Set();
-  state.data.index.works.forEach((work) => [...(work.domain_tags || []), ...(work.facet_tags || [])].forEach((tag) => tags.add(tag)));
-  const types = new Set();
-  const institutions = new Map();
-  (state.data.institutions || []).forEach((institution) => {
-    types.add(institution.atlas_type || "other");
-    institutions.set(institution.inst_id, institution);
+function authorDirectory() {
+  const scope = state.scope;
+  scope.directory ??= loadJson("views/authors_search.json").then(scopedAuthorDirectory).catch((error) => {
+    scope.directory = null;
+    throw error;
   });
-  const topics = window.AtlasTopics;
-  $("institution-type-filter").innerHTML = '<option value="">All institution types</option>' + [...types].sort((a, b) => institutionTypeLabel(a).localeCompare(institutionTypeLabel(b))).map((type) => `<option value="${escapeHtml(type)}">${escapeHtml(institutionTypeLabel(type))}</option>`).join("");
+  return scope.directory;
+}
+
+async function matchingOrdinals(filters) {
+  const {summary, index} = state.scope;
+  const query = filters.search.trim();
+  const directory = needsAuthorDirectory(filters, summary.defaultSort) ? await authorDirectory() : null;
+  const ranked = directory ? rankedIdsFor(query, directory.authors) : null;
+  return scopedAuthorOrdinals(summary, index, filters, directory, ranked);
+}
+
+function prepareAuthor(row) {
+  orderTopicWeights(row.topicWeights);
+  orderTopicWeights(row.matrixWeights);
+  return row;
+}
+
+function populateInstitutionOptions() {
+  if (state.institutionOptionsReady || !state.data) return;
+  const institutions = state.lookups.institutionsById;
   $("institution-filter").innerHTML = '<option value="">All institutions</option>' + [...institutions.values()].sort((a, b) => String(a.name).localeCompare(String(b.name))).map((institution) => `<option value="${escapeHtml(institution.inst_id)}">${escapeHtml(institution.name)}</option>`).join("");
-  const sortedTags = topics.sortTags([...tags]);
+  $("institution-filter").value = state.filters.institution;
+  state.institutionOptionsReady = true;
+}
+
+function populateFilters() {
+  const facets = state.scope?.summary.facetCounts;
+  const tags = facets ? Object.keys(facets.tag) : state.data.index.works.flatMap((work) => [...(work.domain_tags || []), ...(work.facet_tags || [])]);
+  const types = facets ? Object.keys(facets.institutionType) : [...new Set(state.data.institutions.map((row) => row.atlas_type || "other"))];
+  const topics = window.AtlasTopics;
+  $("institution-type-filter").innerHTML = '<option value="">All institution types</option>' + types.sort((a, b) => institutionTypeLabel(a).localeCompare(institutionTypeLabel(b))).map((type) => `<option value="${escapeHtml(type)}">${escapeHtml(institutionTypeLabel(type))}</option>`).join("");
+  const sortedTags = topics.sortTags(tags);
   const tagOption = (tag) => `<option value="${escapeHtml(tag)}">${escapeHtml(topics.label(tag))}</option>`;
   $("tag-filter").innerHTML = '<option value="">All tags</option>' + `<optgroup label="Research topics">${sortedTags.filter((tag) => !topics.isMatrix(tag)).map(tagOption).join("")}</optgroup><optgroup label="Matrices">${sortedTags.filter(topics.isMatrix).map(tagOption).join("")}</optgroup>`;
 }
 
 function applyControls() {
   const f = state.filters;
+  if (f.institution || $("expert-more-filters").open) populateInstitutionOptions();
   $("expert-search").value = f.search;
   $("institution-type-filter").value = f.institutionType;
   $("institution-filter").value = f.institution;
@@ -115,11 +154,14 @@ function readHash() {
   // plastics-citation default and the full California sort menu.
   state.filters = regionSlug() === "california" ? filters : {...filters, sort: "ca_works"};
   state.pendingAuthor = author;
+  state.page = parseExpertPage(window.location.hash);
 }
 
 function writeHash() {
   // Regions write their single regional sort; California keeps its full filter state.
-  const hash = regionSlug() === "california" ? formatExpertHash(state.filters) : formatExpertHash({...state.filters, sort: DEFAULT_SORT});
+  // The page is written only once the Authors pages are loaded (the list has no page otherwise).
+  const page = state.scope ? state.page : 0;
+  const hash = regionSlug() === "california" ? formatExpertHash(state.filters, page) : formatExpertHash({...state.filters, sort: DEFAULT_SORT}, page);
   if (window.location.hash !== hash) window.history.replaceState(null, "", `${window.location.pathname}${window.location.search}${hash}`);
 }
 
@@ -183,18 +225,49 @@ function setStatePanel(html) {
   panel.hidden = !html;
 }
 
-function renderExperts() {
-  const authors = currentAuthors();
+function showExperts(authors, count, total) {
   state.filteredAuthors = authors;
   updateRowHeight();
   openMoreFiltersWhenNeeded();
-  renderActiveFilters();
-  $("expert-count").textContent = expertCountText(authors.length, summaries().length);
+  const size = state.scope?.summary.pageSize;
+  const range = size && count ? ` · Showing ${(state.page * size + 1).toLocaleString()}–${Math.min((state.page + 1) * size, count).toLocaleString()} · ${pageStatusText(state.page, size, count)}` : "";
+  $("expert-count").textContent = expertCountText(count, total) + range;
+  updatePager(state.page, size ?? count, count);
   const empty = !authors.length;
   setStatePanel(empty ? EMPTY_RESULTS_HTML : "");
   $("expert-list").hidden = empty;
+  $("expert-list").scrollTop = 0;
   $("expert-spacer").style.height = `${Math.max(authors.length * state.rowHeight, authors.length ? 1 : 0)}px`;
   renderVirtualRows();
+}
+
+async function renderExperts() {
+  if (!state.data) return;
+  renderActiveFilters();
+  if (!state.scope) {
+    state.page = 0;
+    const authors = currentAuthors();
+    showExperts(authors, authors.length, summaries().length);
+    return;
+  }
+  const {summary, pages} = state.scope;
+  const {filters} = state;
+  const request = ++state.pageRequest;
+  const list = $("expert-list");
+  list.setAttribute("aria-busy", "true");
+  try {
+    const ordinals = await matchingOrdinals(filters);
+    if (request !== state.pageRequest) return;
+    const page = Math.min(state.page, Math.max(0, Math.ceil(ordinals.length / summary.pageSize) - 1));
+    state.page = page;
+    updatePager(page, summary.pageSize, ordinals.length);
+    const rows = await pages.rows(ordinals.slice(page * summary.pageSize, (page + 1) * summary.pageSize));
+    if (request === state.pageRequest) showExperts(rows.map(prepareAuthor), ordinals.length, summary.count);
+  } catch (error) {
+    if (request === state.pageRequest) showLoadFailure(error);
+  } finally {
+    if (request === state.pageRequest) list.removeAttribute("aria-busy");
+  }
 }
 
 function updateViews() {
@@ -247,21 +320,40 @@ function regionAbstractLoader() {
 }
 
 async function openDrawer(authorId) {
-  state.drawerPrevious = document.activeElement;
+  const request = ++state.drawerRequest;
+  if ($("researcher-drawer").hidden) state.drawerPrevious = document.activeElement;
   $("researcher-drawer").hidden = false;
   $("drawer-backdrop").hidden = false;
   $("drawer-issue-link").href = profileCorrectionUrl(authorId, authorId);
   $("drawer-content").innerHTML = '<p class="detail-meta">Loading researcher details…</p>';
   $("drawer-close").focus();
   try {
-    const response = await fetch(regionDataUrl(`authors/${encodeURIComponent(authorId)}.json`), {cache: "no-cache"});
-    if (!response.ok) throw new Error(`author detail returned HTTP ${response.status}`);
-    const detail = await response.json();
-    const all = summaries();
-    const summary = all.find((item) => item.author_id === authorId) || {};
+    const scoped = Boolean(state.scope);
+    const detailRequest = fetch(regionDataUrl(`authors/${encodeURIComponent(authorId)}.json`), {cache: "no-cache"}).catch((error) => {
+      if (scoped) return null;
+      throw error;
+    }).then((response) => {
+      if (!response) return null;
+      if (scoped && response.status === 404) return null;
+      if (!response.ok) throw new Error(`author detail returned HTTP ${response.status}`);
+      return response.json();
+    });
+    const directoryRequest = state.scope ? authorDirectory() : Promise.resolve(null);
+    const [loadedDetail, directory] = await Promise.all([detailRequest, directoryRequest]);
+    if (request !== state.drawerRequest) return;
+    const all = directory ? null : summaries();
+    const expertsById = directory?.byId ?? new Map(all.map((item) => [item.author_id, item]));
+    const entry = expertsById.get(authorId);
+    let summary = state.filteredAuthors.find((item) => item.author_id === authorId) || entry || {};
+    if (!loadedDetail && directory) {
+      if (!entry) throw new Error("Author details are unavailable.");
+      [summary] = await state.scope.pages.rows([entry.ordinal]);
+      prepareAuthor(summary);
+    }
+    if (request !== state.drawerRequest) return;
+    const detail = loadedDetail ?? {};
     const author = {...summary, ...(detail.author || {})};
     const works = detail.works || [];
-    const expertsById = new Map(all.map((item) => [item.author_id, item]));
     $("drawer-title").textContent = author.name || "Researcher";
     $("drawer-issue-link").href = profileCorrectionUrl(author.name, author.author_id || authorId);
     const currentRegion = regionSlug();
@@ -299,7 +391,7 @@ async function openDrawer(authorId) {
     }
     $("drawer-content").querySelectorAll(".coauthor-link").forEach((button) => button.addEventListener("click", () => openDrawer(button.dataset.authorId)));
   } catch (error) {
-    $("drawer-content").innerHTML = `<p class="empty">${escapeHtml(error.message)}</p>`;
+    if (request === state.drawerRequest) $("drawer-content").innerHTML = `<p class="empty">${escapeHtml(error.message)}</p>`;
   }
 }
 
@@ -356,6 +448,7 @@ function openPendingAuthor() {
 }
 
 function closeDrawer() {
+  state.drawerRequest += 1;
   $("researcher-drawer").hidden = true;
   $("drawer-backdrop").hidden = true;
   if (state.drawerPrevious && typeof state.drawerPrevious.focus === "function") state.drawerPrevious.focus();
@@ -382,6 +475,7 @@ function onFilterChange() {
   const signature = JSON.stringify([f.search, f.institutionType, f.institution, f.tag, f.yearFrom, f.yearTo, f.caBasis, f.oa, f.now, f.early, f.sort]);
   if (signature === state.lastFilterSignature) return;
   state.lastFilterSignature = signature;
+  state.page = 0;
   writeHash();
   renderExperts();
 }
@@ -390,6 +484,7 @@ function onFilterChange() {
 function resetAllFilters() {
   state.filters = resetFilters(state.filters);
   state.lastFilterSignature = "";
+  state.page = 0;
   writeHash();
   updateViews();
   $("expert-search").focus();
@@ -401,20 +496,42 @@ function removeActiveFilter(key) {
   const cleared = key === "early" ? false : "";
   state.filters = {...state.filters, [key]: cleared};
   state.lastFilterSignature = "";
+  state.page = 0;
   writeHash();
   updateViews();
   $(fields[key]).focus();
 }
 
-function exportCsv() {
+async function exportCsv() {
   if (!state.data) return;
-  const blob = new Blob([csvText(currentAuthors())], {type: "text/csv;charset=utf-8"});
-  const url = URL.createObjectURL(blob);
-  const link = document.createElement("a");
-  link.href = url;
-  link.download = "ca-plastics-atlas-authors.csv";
-  link.click();
-  URL.revokeObjectURL(url);
+  const button = $("export-csv");
+  button.disabled = true;
+  try {
+    let rows;
+    if (state.scope) {
+      const {pages, summary} = state.scope;
+      const ordinals = await matchingOrdinals(state.filters);
+      rows = [];
+      const batchSize = summary.pageSize * 4;
+      for (let start = 0; start < ordinals.length; start += batchSize) {
+        const batch = await pages.rows(ordinals.slice(start, start + batchSize));
+        rows.push(...batch.map(prepareAuthor));
+      }
+    } else {
+      rows = currentAuthors();
+    }
+    const blob = new Blob([csvText(rows)], {type: "text/csv;charset=utf-8"});
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement("a");
+    link.href = url;
+    link.download = "ca-plastics-atlas-authors.csv";
+    link.click();
+    URL.revokeObjectURL(url);
+  } catch {
+    $("expert-count").textContent = "The filtered CSV could not be downloaded. Try again.";
+  } finally {
+    button.disabled = false;
+  }
 }
 
 // Region author lists (GP-2) have no California basis or current-affiliation data: hide those filters.
@@ -428,17 +545,30 @@ function hideRegionOnlyControls() {
 }
 
 async function loadData() {
+  const signal = controller.signal;
+  state.pageRequest += 1;
   $("expert-count").textContent = "Loading authors…";
   $("expert-list").hidden = true;
   setStatePanel(LOADING_HTML);
   try {
-    const [index, institutions] = await Promise.all(["index.json", "institutions.json"].map(async (path) => {
-      const response = await fetch(regionDataUrl(path), {cache: "no-cache"});
-      if (!response.ok) throw new Error(`${path} returned HTTP ${response.status}`);
-      return response.json();
-    }));
-    if (!index || !Array.isArray(index.authors) || !Array.isArray(index.works)) throw new Error("index.json does not match the S3.1 contract");
-    state.data = {index, institutions: (institutions && institutions.institutions) || []};
+    const summary = await loadScopeSummary("authors");
+    if (summary) {
+      const pages = scopePageSource("authors", summary.pageSize);
+      const [index] = await Promise.all([loadJson("views/authors_index.json"), pages.page(0)]);
+      if (signal.aborted) return;
+      if (index.years.length !== summary.count) throw new Error("Authors summary and index are out of sync");
+      const institutions = index.institutions.map(([inst_id, name]) => ({inst_id, name}));
+      state.scope = {summary, pages, index};
+      state.data = {institutions};
+      state.lookups = buildLookups(null, institutions);
+    } else {
+      const [index, institutions] = await Promise.all(["index.json", "institutions.json"].map((path) => loadJson(path)));
+      if (signal.aborted) return;
+      if (!index || !Array.isArray(index.authors) || !Array.isArray(index.works)) throw new Error("index.json does not match the S3.1 contract");
+      state.scope = null;
+      state.data = {index, institutions: institutions.institutions || []};
+      state.lookups = buildLookups(index, state.data.institutions);
+    }
     state.summaries = null;
     state.rankSearch = null;
     populateFilters();
@@ -446,10 +576,16 @@ async function loadData() {
     updateViews();
     openPendingAuthor();
   } catch (error) {
-    $("expert-count").textContent = "The static data could not be loaded.";
-    $("expert-list").hidden = true;
-    setStatePanel(`<p class="expert-state-message" role="alert">${escapeHtml(error.message)}. Run the site through a web server and rebuild the S3.1 data export.</p><button id="expert-retry" class="atlas-btn atlas-btn--secondary" type="button">Retry</button>`);
+    if (!signal.aborted) showLoadFailure(error);
   }
+}
+
+function showLoadFailure(error) {
+  $("expert-count").textContent = "The static data could not be loaded.";
+  $("expert-list").hidden = true;
+  // A failed page keeps the pager, so Retry can reload that page.
+  if (!state.scope) updatePager(0, 0, 0);
+  setStatePanel(`<p class="expert-state-message" role="alert">${escapeHtml(error.message)}.</p><button id="expert-retry" class="atlas-btn atlas-btn--secondary" type="button">Retry</button>`);
 }
 
 function bindEvents(signal) {
@@ -463,12 +599,16 @@ function bindEvents(signal) {
     const button = event.target.closest("button[data-filter]");
     if (button) removeActiveFilter(button.dataset.filter);
   }, {signal});
+  $("expert-more-filters").addEventListener("toggle", (event) => {
+    if (event.target.open) populateInstitutionOptions();
+  }, {signal});
   // The state panel is rebuilt on every change, so one delegated listener serves its buttons.
   $("expert-state").addEventListener("click", (event) => {
     if (event.target.closest("#expert-state-reset")) resetAllFilters();
     else if (event.target.closest("#expert-retry")) {
       $("expert-state").focus();
-      loadData();
+      if (state.scope) renderExperts();
+      else loadData();
     }
   }, {signal});
   $("export-csv").addEventListener("click", exportCsv, {signal});
@@ -478,6 +618,7 @@ function bindEvents(signal) {
     if (event.key === "Escape" && !$("researcher-drawer").hidden) closeDrawer();
   }, {signal});
   window.addEventListener("hashchange", () => {
+    // The page comes from the hash, so Back and Forward restore it.
     readHash();
     if (state.data) {
       updateViews();
@@ -490,8 +631,8 @@ function bindEvents(signal) {
     resizeFrame = window.requestAnimationFrame(() => {
       resizeFrame = 0;
       if (!state.data) return;
-      if (updateRowHeight()) renderExperts();
-      else renderVirtualRows();
+      if (updateRowHeight()) $("expert-spacer").style.height = `${state.filteredAuthors.length * state.rowHeight}px`;
+      renderVirtualRows();
     });
   }, {signal});
   $("expert-list").addEventListener("scroll", () => window.requestAnimationFrame(renderVirtualRows), {passive: true, signal});
@@ -502,10 +643,21 @@ export function mountExperts() {
   if (controller) controller.abort();
   controller = new AbortController();
   state.data = null;
+  state.scope = null;
+  state.page = 0;
+  state.drawerRequest += 1;
+  state.institutionOptionsReady = false;
   state.summaries = null;
   state.rankSearch = null;
   state.lastFilterSignature = "";
   readHash();
+  // Focus goes to the result count after a page change; the count is the polite live region.
+  $("expert-count").tabIndex = -1;
+  updatePager = scopePager($("expert-list"), "Author pages", (step) => {
+    state.page = Math.max(0, state.page + step);
+    writeHash();
+    renderExperts().then(() => $("expert-count").focus());
+  }, {id: "expert-pagination"});
   bindEvents(controller.signal);
   loadData();
 }

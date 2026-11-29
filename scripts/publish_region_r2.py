@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+import json
 import sys
 from functools import partial
 from pathlib import Path
@@ -11,6 +12,12 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
 from atlas.build.region_export import validate_structure  # noqa: E402
+from atlas.build.scope_payloads import (  # noqa: E402
+    VIEWS,
+    build_scope_payloads,
+    expected_scope_files,
+    sync_scope_payloads,
+)
 from atlas.publish.r2 import (  # noqa: E402
     DEFAULT_CEILING,
     MANIFEST_KEY,
@@ -25,6 +32,25 @@ from atlas.publish.region_r2 import build_manifest, parse_manifest  # noqa: E402
 from atlas.regions.atlas import REGISTRY_RELPATH, atlas_regions  # noqa: E402
 from atlas.regions.hosting import PILOTS  # noqa: E402
 from atlas.regions.registry import load_registry  # noqa: E402
+
+
+def _check_scope_views(folder: Path, slug: str) -> None:
+    """Stop before publishing when views/ was built from an older index.json (check mode).
+
+    Legacy exports have no views/ folder; the manifest check above covers those.
+    """
+    if not (folder / "views").is_dir():
+        return
+    try:
+        files = build_scope_payloads(folder, slug)
+        changes = sync_scope_payloads(folder / "views", files, check=True)
+    except (OSError, ValueError, KeyError) as error:
+        raise PublishError(f"Cannot check views for {slug}: {error}") from error
+    if changes:
+        raise PublishError(
+            f"Stale views for {slug}: {changes[0]} differs from index.json. "
+            f"Rebuild with: py -3.14 scripts/build_scope_payloads.py --region {slug}"
+        )
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -84,7 +110,22 @@ def main(argv: list[str] | None = None) -> int:
             data_dir = registry.get(slug).site_data_dir
             assert data_dir is not None
             folder = root / data_dir
+            _check_scope_views(folder, slug)
             manifest = build_manifest(folder, slug)
+            # The manifest recursively includes views/. Legacy exports may have none.
+            if any(key.startswith("views/") for key in manifest.objects):
+                for view in VIEWS:
+                    try:
+                        summary = json.loads((folder / f"views/{view}_summary.json").read_bytes())
+                        expected = {f"views/{key}" for key in expected_scope_files(view, summary)}
+                    except (OSError, ValueError, KeyError, TypeError) as error:
+                        raise PublishError(
+                            f"Invalid {view} snapshot for {slug}: {error}"
+                        ) from error
+                    if missing := expected - manifest.objects.keys():
+                        raise PublishError(
+                            f"Incomplete {view} snapshot for {slug}: missing {min(missing)}."
+                        )
             if problems := validate_structure(folder):
                 raise PublishError(f"Invalid export for {slug}: {problems[0]}")
             previous = (

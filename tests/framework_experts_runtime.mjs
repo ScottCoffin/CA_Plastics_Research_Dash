@@ -11,7 +11,13 @@ import {
   filterAuthors,
   formatExpertHash,
   formatExpertQuery,
+  loadScopeSummary,
+  needsAuthorDirectory,
+  pageIndex,
+  pageStatusText,
   parseExpertHash,
+  parseExpertPage,
+  expertComparator,
   resetFilters,
   rowHeightForWidth,
   bylineNames,
@@ -180,5 +186,60 @@ assert.equal(currentAffiliationHtml(nowSummaries[2]), "", "unknown: no badge");
 const outsideRow = expertRowHtml(nowSummaries[0], 0, 232, "plastic_citations");
 assert.ok(outsideRow.includes('<p class="card-meta expert-affil" title="') && outsideRow.includes('</span> <span class="detail-meta">· last California affiliation 2019</span> · '), outsideRow);
 assert.ok(!expertRowHtml(nowSummaries[1], 0, 232, "plastic_citations").includes("now-badge"), "in-California row has no badge");
+
+// Page numbers: 1-based in the URL, omitted for page 1, anything malformed reads as page 1.
+assert.equal(pageIndex(null), 0);
+assert.equal(pageIndex("1"), 0);
+assert.equal(pageIndex("3"), 2);
+assert.equal(pageIndex("0"), 0);
+assert.equal(pageIndex("2.5"), 0);
+assert.equal(pageIndex("x"), 0);
+assert.equal(parseExpertPage("#sort=h_index&page=4"), 3, "page is restored from the hash");
+assert.equal(parseExpertPage("#experts?page=2"), 1, "legacy prefix");
+assert.equal(parseExpertPage(""), 0);
+assert.equal(formatExpertHash(defaultFilters(), 0), "", "page 1 writes no hash");
+assert.equal(formatExpertHash(defaultFilters(), 2), "#page=3");
+assert.equal(formatExpertHash({...defaultFilters(), search: "roch"}, 1), "#search=roch&page=2");
+assert.equal(pageStatusText(2, 36, 100), "Page 3 of 3");
+assert.equal(pageStatusText(0, 36, 0), "Page 1 of 1", "an empty list still reads as one page");
+
+// The author search file is loaded only for a text query or a sort other than the page default.
+assert.equal(needsAuthorDirectory(defaultFilters(), "plastic_citations"), false, "California default view");
+assert.equal(needsAuthorDirectory({...defaultFilters(), sort: "ca_works"}, "ca_works"), false, "region default view");
+assert.equal(needsAuthorDirectory({...defaultFilters(), sort: "ca_works"}, "plastic_citations"), true);
+assert.equal(needsAuthorDirectory({...defaultFilters(), search: "   ", sort: "ca_works"}, "ca_works"), false, "blank search is no query");
+assert.equal(needsAuthorDirectory({...defaultFilters(), search: "roch"}, "ca_works"), true);
+
+// Tiebreak as the builder: name key without combining marks, then the NFKD-folded name, then author id.
+const tied = [
+  {author_id: "B2", name: "Émile Zola", ca_works_count: 1, work_count: 1},
+  {author_id: "B1", name: "Emile Zola", ca_works_count: 1, work_count: 1},
+  {author_id: "B0", name: "anna", ca_works_count: 1, work_count: 1},
+  {author_id: "B3", name: "Anna", ca_works_count: 1, work_count: 1},
+];
+assert.deepEqual(tied.sort(expertComparator("ca_works")).map((author) => author.author_id), ["B3", "B0", "B1", "B2"]);
+
+// Summary loading: only a 404 means the export predates views/; anything else reaches the caller.
+const realFetch = globalThis.fetch;
+const requested = [];
+const respond = (impl) => {
+  globalThis.fetch = async (url) => {
+    requested.push(String(url));
+    return impl();
+  };
+};
+try {
+  respond(() => new Response(null, {status: 404}));
+  assert.equal(await loadScopeSummary("authors"), null, "404 falls back to the legacy export");
+  assert.ok(requested.at(-1).endsWith("/views/authors_summary.json"), requested.at(-1));
+  respond(() => new Response("down", {status: 500}));
+  await assert.rejects(loadScopeSummary("authors"), /views\/authors_summary\.json returned HTTP 500/);
+  respond(() => { throw new TypeError("Failed to fetch"); });
+  await assert.rejects(loadScopeSummary("institutions"), /Failed to fetch/, "a rejected fetch is not a missing export");
+  respond(() => new Response(JSON.stringify({schema: 1, count: 3, pageSize: 36}), {status: 200}));
+  assert.equal((await loadScopeSummary("institutions")).count, 3);
+} finally {
+  globalThis.fetch = realFetch;
+}
 
 console.log("framework_experts_runtime: all assertions passed");

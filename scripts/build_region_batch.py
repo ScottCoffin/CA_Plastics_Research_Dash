@@ -1,7 +1,8 @@
 """Build the data and generated pages for one or more registry regions (GP-SCALE-2).
 
 Per region: build_region_export, build_region_pages, build_topics_json, build_network and
-build_ambassador_data (offline; domains come from the cache). Then build_region_routes and
+build_ambassador_data (offline; domains come from the cache), then build_scope_payloads.
+Then build_region_routes and
 build_region_profiles once, build_search_index per region (it reads the generated region pages),
 build_groups and build_ambassador_regions (offered regions and their eligibility file). Each region
 prints its works, total bytes, largest file and KB per work (``--report`` writes them as JSON).
@@ -86,6 +87,7 @@ def main(argv: list[str] | None = None) -> int:
             ["scripts/build_topics_json.py", "--region", slug],
             ["scripts/build_network.py", "--region", slug],
             ["scripts/build_ambassador_data.py", "--slug", slug],
+            ["scripts/build_scope_payloads.py", "--region", slug],
         ):
             if not _run(step, args.check):
                 return 1
