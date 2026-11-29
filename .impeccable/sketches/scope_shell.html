@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f6f8f9">
+<title>Evidence map scope shell · Plastiverse Live (design prototype)</title>
+<link rel="icon" href="../../site/assets/landing/logo_282.webp">
+<link rel="stylesheet" href="../../site/assets/pv-tokens.css">
+<link rel="stylesheet" href="scope_shell.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="proto" role="region" aria-label="Prototype controls">
+  <div class="wrap protoin">
+    <span class="proto-tag">Design prototype</span>
+    <span id="proto-label" class="proto-label">Scope state shown:</span>
+    <div class="seg" role="group" aria-labelledby="proto-label" id="proto-seg"></div>
+  </div>
+</div>
+
+<header class="top">
+  <div class="wrap topin">
+    <a class="brand" href="#" data-proto="/ (Home)">
+      <svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="4"/><circle cx="5" cy="7" r="2.4"/><circle cx="23" cy="8" r="2.4"/><circle cx="21" cy="22" r="2.4"/><line x1="14" y1="14" x2="5" y2="7"/><line x1="14" y1="14" x2="23" y2="8"/><line x1="14" y1="14" x2="21" y2="22"/></svg>
+      <span class="wordmark">PLASTIVERSE <b>LIVE</b></span>
+    </a>
+    <button class="menubtn" id="menubtn" aria-expanded="false" aria-controls="topnav">Menu</button>
+    <nav class="topnav" id="topnav" aria-label="Site">
+      <a href="#" data-proto="/ (Home)">Home</a>
+      <a href="#" data-proto="/explore (Evidence map)" aria-current="page">Evidence map</a>
+      <a href="#" data-proto="/authors">Authors</a>
+      <a href="#" data-proto="/groups">Groups</a>
+      <a href="#" data-proto="/methods">Methods</a>
+      <a href="#" data-proto="/about">About</a>
+      <a class="navbtn" href="#" data-proto="/updates?scope=current scope preselected">Get updates</a>
+    </nav>
+  </div>
+</header>
+
+<div class="scopebar">
+  <div class="wrap scopein">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol id="crumbs"></ol></nav>
+    <div class="switcher">
+      <label for="scope-input" class="sw-label">Switch scope</label>
+      <div class="combo">
+        <input id="scope-input" type="text" role="combobox" aria-expanded="false" aria-controls="scope-list" aria-autocomplete="list" aria-describedby="scope-hint" autocomplete="off" spellcheck="false" placeholder="Search places">
+        <ul id="scope-list" role="listbox" aria-label="Scopes" hidden></ul>
+      </div>
+      <p id="scope-hint" class="sr">Type to filter scopes. Use the up and down arrows to move, Enter to open a scope, Escape to close.</p>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="tabs-wrap" id="tabs-wrap">
+      <div role="tablist" aria-label="Views of this scope" id="tablist"></div>
+    </div>
+    <nav class="onepage-nav" id="onepage-nav" aria-label="On this page" hidden></nav>
+  </div>
+</div>
+
+<p class="proto-msg wrap" id="proto-msg" role="status" aria-live="polite"></p>
+
+<main id="main" class="wrap main" tabindex="-1">
+  <div id="view"></div>
+</main>
+
+<footer class="foot">
+  <div class="wrap footin">
+    <span>Plastiverse Live: a living evidence map of plastics research.</span>
+    <span class="mono">Prototype. Counts from site/data/*/region.json and index.json (2026-11-28 build). Flagged values are illustrative.</span>
+  </div>
+</footer>
+
+<script src="scope_shell_data.js"></script>
+<script src="scope_shell.js"></script>
+</body>
+</html>

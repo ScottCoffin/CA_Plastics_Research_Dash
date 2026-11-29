@@ -30,12 +30,21 @@ Your 2026-11-29 feedback is applied by Codex Sol: whole-world places with a dril
 2. Read `docs/ALERTS_GLOBAL_DESIGN.md` section 10 (the new journal-screen and abstract decisions have recommended defaults).
 3. Reply **"H69 approved"**, or list what to change.
 
-### H73. Turn on edge caching for the data host (Cloudflare, about 5 minutes)
-Region data on `data.plastiverse.live` is read from R2 on every page view today (`cf-cache-status: DYNAMIC`). The free plan allows 10 million R2 reads a month; a cache rule serves repeat reads from Cloudflare's edge instead, for free (D6 in `docs/EVIDENCE_MAP_IA.md`).
-1. Cloudflare dashboard → the `plastiverse.live` zone → Caching → Cache Rules → Create rule.
-2. Name "Cache data host". When incoming requests match: Hostname equals `data.plastiverse.live`.
-3. Then: Cache eligibility **Eligible for cache**; Edge TTL **Override origin, 1 day**; Browser TTL **Respect origin**. Deploy.
-4. Tell the agent "H73 done"; it checks that `cf-cache-status` reads HIT on a second request. (Publishing already refreshes `index.json` and manifests with short cache times.)
+### H75. Review the scope-shell prototype (EM-SCOPE-3, about 10 minutes)
+A clickable prototype of the new place pages (one evidence map, many scopes): China (large, tabs), Kenya (mid), French Guiana (4 works, everything on one page) and California (with its Monitoring/Funding/Policy modules). Real counts; values marked "illustrative" are not built yet.
+1. From the repo folder run `py -3.14 -m http.server 8890 --bind 127.0.0.1`, then visit http://127.0.0.1:8890/.impeccable/sketches/scope_shell.html (try desktop and phone width; the strip at the top switches scopes).
+2. Skim `docs/SCOPE_SHELL_PROTOTYPE.md` (open questions at the end).
+3. Reply **"H75 approved"** or list what to change. The build (EM-SCOPE-3) starts after approval.
+
+### H74. Seven wording questions for the global site (about 5 minutes; defaults are already in use)
+From the global About/Methods audit (`docs/SITE_GLOBAL_LENS_PLAN.md`, "Open owner questions"). Reply **"H74 defaults"** or change any:
+1. Author count on About: the committed count of distinct authors on search hits with core pollution terms, labelled with its scope and date.
+2. Citation: cite Plastiverse Live as a website with an access date; link California's versioned Zenodo citation for that collection.
+3. Which places count as live region pages: derived from the registry, with automated country profiles and local data marked separately.
+4. Updates and site search: existing feed and ntfy links are labelled as California alerts until the global alerts (ALERTS-GLOBAL) launch; global works go through Explore.
+5. Refresh and corrections: publish dated snapshots and the verified daily refresh; give the contact address with no global service deadline.
+6. Two approved landing story-map captions are now out of date (wording only; the story map itself stays): "Regional atlases zoom in on the people, monitoring, funding and policy of one place." → suggested "Region pages zoom in on the people, monitoring, funding and policy of one place."; and "California is live; Norway is next." → suggested "California and 78 countries are live; every country is on the way." (the count updates as stages ship). Reply "6 OK" or give your wording.
+7. The approved ambassador terms (`docs/AMBASSADOR_TERMS.md`, items 2, 5 and 6) say "Atlas". Suggested: "Plastiverse Live" for the site and "evidence map" for the data, no other change. Reply "7 OK" to re-approve with that wording.
 
 ### H71. Sign off the California before/after visuals (SITE-HARMONIZE slice 35, about 10 minutes)
 A side-by-side page shows every California route (17 pages, desktop and phone) before and after the shared design. Once you approve, it records these as the GP-1 visual baseline.
@@ -264,6 +273,8 @@ leak-check works wait for S5.7.
 ---
 
 ## Done
+
+- H73 (2026-11-29): owner added the Cloudflare cache rule for `data.plastiverse.live`; the lead verified MISS then HIT, with `Vary: Origin` keeping the CORS header on cached browser responses. Suggested follow-up (optional): Edge TTL "use cache-control header if present" so republished files refresh within the 5-minute/1-hour origin times instead of up to 1 day.
 
 - H72 (2026-11-29): owner accepted every default D1-D7 in `docs/EVIDENCE_MAP_IA.md` (scope model, 50-work one-page threshold, prebuilt shards plus facet bitsets, 14-day new-works window, "evidence map" wording, edge cache rule, hold the five largest countries). Also: keep the landing story map. Recorded as ADR-EVIDENCE-MAP-SCOPES-2026-11-29.
 
