@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: feedback
   originSessionId: 408f87cd-94ef-4243-a3e8-5132bd670a83
-  modified: 2026-11-28T23:35:06.874Z
+  modified: 2026-11-29T00:10:43.599Z
 ---
 
 Route each bounded worker task by what it must run, not by habit:
@@ -15,9 +15,9 @@ Route each bounded worker task by what it must run, not by habit:
 - Small edits, `.agent/*`, gates, builds and commits stay inline with the lead (CLAUDE.md).
 - **Escalate to Terra/Sol** only for security or data-rights work (Worker auth, sign-up, membership rules, D1 migrations), cross-cutting design, a Luna job that failed one retry, or a pre-deploy second-opinion review of outward-facing Worker changes. Record the reason first.
 
-**Luna's record (2026-11-28, 5 jobs):** correct, tested code every time, and the 1 finding in a read-only review was real. Misses were small judgment calls that the lead's diff review caught: a memoised fetch that cached a failure (no retry), a loader rebuilt on every drawer open (refetch), a duplicated "What's next" mail block, a plain-text licence URL, stale header comments. So: always review Luna diffs for caching scope, duplication and failure paths; never commit them unread.
+**Luna's record (2026-11-28, 5 jobs):** correct, tested code every time, and the 1 finding in a read-only review was real. Misses were small judgment calls that the lead's diff review caught: a memoised fetch that cached a failure (no retry), a loader rebuilt on every drawer open (refetch), a duplicated "What's next" mail block, a plain-text licence URL, stale header comments, and once a 40-line copy of the drawer renderer instead of a parameter (fixed on one retry). So: always review Luna diffs for caching scope, duplication and failure paths; never commit them unread.
 
-**Codex sandbox recipe (elevated mode, user `CodexSandboxOffline`, probed 2026-11-28):** tell briefs to use `npm.cmd`/`npx.cmd` (PowerShell blocks `npm.ps1`), `& "C:\Users\scoff\AppData\Local\Python\pythoncore-3.14-64\python.exe" -m pytest -q -p no:cacheprovider --basetemp=scratch/<dir> <tests>` (the `py` alias fails; a quoted path needs `&` in PowerShell). Works: focused pytest, atlas imports, the full Worker vitest suite (248/248), `tsc`. Framework `npm.cmd run build` failed with esbuild "Cannot read directory ../..: Access is denied" because the sandbox group could not list `C:\Users\scoff`; fix = `MSYS_NO_PATHCONV=1 icacls 'C:\Users\scoff' /grant 'scott\CodexSandboxUsers:(RD)'` (this folder only, not inherited; undo with `/remove`). Unelevated mode (`-c 'windows.sandbox="unelevated"'`) runs `py` and `npm` but vitest fails `spawn EPERM`, so elevated stays the default.
+**Codex sandbox recipe (elevated mode, user `CodexSandboxOffline`, probed 2026-11-28):** tell briefs to use `npm.cmd`/`npx.cmd` (PowerShell blocks `npm.ps1`), `& "C:\Users\scoff\AppData\Local\Python\pythoncore-3.14-64\python.exe" -m pytest -q -p no:cacheprovider --basetemp=scratch/<dir> <tests>` (the `py` alias fails; a quoted path needs `&` in PowerShell). Works: focused pytest, atlas imports, the full Worker vitest suite (248/248), `tsc`. Framework `npm.cmd run build` FAILS inside Codex: esbuild "Cannot read directory ../..: Access is denied" (the sandbox cannot list `C:\Users\scoff`). Granting list-folder (RD, this folder only) to `CodexSandboxUsers`, the capability SID, both synthetic workspace SIDs and RESTRICTED (S-1-5-12) did NOT fix it (tested 2026-11-28; all grants removed again), so the lead runs builds, assembly and Chromium. Do not retry ACL changes. Only `--sandbox danger-full-access` would let Codex build, and that needs the owner's explicit per-call OK. Unelevated mode (`-c 'windows.sandbox="unelevated"'`) runs `py` and `npm` but vitest fails `spawn EPERM`, so elevated stays the default.
 
 **Why:** owner asked 2026-11-28 whether GP-SCALE-2 slice 1 was optimized (it was not: the lead re-ran Codex's Python checks and traced pipelines on Opus), then asked to maximise Luna, to record Luna's quality, and to remove Codex's sandbox limits.
 

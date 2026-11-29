@@ -5,7 +5,7 @@
 - GP-SCALE-6 slice 2: region `work_text/abstracts.json` (3,337 abstracts, 5.8 MB over 12 regions; Haiku) and lazy drawer loading via `components/region_abstracts.js` (Luna); California never fetches it.
 - GP-SCALE-5 follow-up (Luna review finding): the "Can I join?" checker says the lists could not load when the eligibility file fails, instead of "not eligible".
 - GRP-ENRICH done: slice 4 adds Charity Commission (GB 15/104) and ACNC (AU 5/40) suggestions with verified licences and attributions (Haiku + Luna).
-- Codex sandbox: recipe in CLAUDE.md and memory `route-workers-by-runtime` (`npm.cmd`, `& python.exe`). `CodexSandboxUsers` got list-folder (RD) on `C:/Users/scoff` only (not inherited). The Framework build inside Codex still failed with esbuild "Cannot read directory ../..", so (RD) is also being granted to Codex's capability SID `S-1-15-3-65536-599108337-...`; re-probe with `scratch/codex_probe/probe3.md`.
+- Codex sandbox: recipe in CLAUDE.md and memory `route-workers-by-runtime` (`npm.cmd`, `& python.exe`). The Framework build cannot run inside Codex (esbuild "Cannot read directory ../.." on `C:/Users/scoff`); list-folder grants to four SIDs did not help and were removed again, so the lead builds. GP-SCALE-6 slice 3a also done (region drawer wording, hidden empty stats).
 
 ## State of the repo
 
