@@ -19,14 +19,12 @@ const siteAssets = join(here, "..", "..", "site", "assets");
 const REGION_SHELL_ASSETS = ["fonts/SchibstedGrotesk-Variable-latin.woff2", "fonts/MartianMono-Regular-latin.woff2"];
 const REGION_SLUG_ALTERNATION = ATLAS_REGIONS.map(({slug}) => slug).join("|");
 const FONT_PRELOAD =
-  '<link rel="preload" href="./assets/fonts/Archivo-Variable-latin.woff2" ' +
-  'as="font" type="font/woff2" crossorigin>';
-// Matches the preload at any depth (./ for root pages, ../ after nestAssets), so fixHtml is idempotent.
-const FONT_PRELOAD_PATTERN = /<link\b(?=[^>]*\bhref=["'](?:\.\.?\/)+assets\/fonts\/Archivo-Variable-latin\.woff2["'])[^>]*>\s*/gi;
-const SCHIBSTED_FONT_PRELOAD =
   '<link rel="preload" href="./assets/fonts/SchibstedGrotesk-Variable-latin.woff2" ' +
   'as="font" type="font/woff2" crossorigin>';
-const REGION_FONT_PRELOAD_PATTERN = /<link\b(?=[^>]*\bhref=["'](?:\.\.?\/)+assets\/fonts\/SchibstedGrotesk-Variable-latin\.woff2["'])[^>]*>\s*/gi;
+// Matches the preload at any depth (./ for root pages, ../ after nestAssets), so fixHtml is idempotent.
+const FONT_PRELOAD_PATTERN = /<link\b(?=[^>]*\bhref=["'](?:\.\.?\/)+assets\/fonts\/SchibstedGrotesk-Variable-latin\.woff2["'])[^>]*>\s*/gi;
+const LEGACY_FONT_PRELOAD_PATTERN = /<link\b(?=[^>]*\bhref=["'](?:\.\.?\/)+assets\/fonts\/Archivo-Variable-latin\.woff2["'])[^>]*>\s*/gi;
+const SHARED_FONT_FACE_PATTERN = /@font-face\s*\{(?=[^}]*font-family:\s*["'](?:Schibsted Grotesk|Martian Mono)["'])[^}]*\}\s*/gi;
 const SKIP_LINK ='<a class="atlas-skip-link" href="#observablehq-main">Skip to content</a>';
 const CONFIG_HEAD = frameworkConfig.head;
 const GLOBAL_FONT_STYLE = CONFIG_HEAD.match(/<style\b[\s\S]*?<\/style>/i)?.[0];
@@ -48,7 +46,7 @@ const GLOBAL_SEARCH_SCRIPT = CONFIG_HEAD.match(
 
 if (!GLOBAL_FONT_STYLE || !FAVICON_LINK.test(GLOBAL_FAVICON) || !GLOBAL_SEARCH_STYLE || !GLOBAL_SEARCH_SCRIPT) {
   throw new Error(
-    "Framework config.head must include the Atlas font faces, data favicon and site search assets"
+    "Framework config.head must include the shared font faces, data favicon and site search assets"
   );
 }
 
@@ -60,17 +58,6 @@ export function fixHtml(html, page) {
   const regionalPage = new RegExp(`^(${REGION_SLUG_ALTERNATION})\\/(index|authors|institutions|institution|network|topics|evidence|search|monitoring|funding|policy|resources|about|glossary|quality|styleguide)$`).test(page);
   if (regionalPage && !fixed.includes("region_shell.css")) {
     fixed = fixed.replace("</head>", '<link rel="stylesheet" href="./assets/region_shell.css">\n</head>');
-  }
-  if (regionalPage) {
-    fixed = fixed.replace(FONT_PRELOAD_PATTERN, "");
-    if (!REGION_FONT_PRELOAD_PATTERN.test(fixed)) fixed = fixed.replace("</head>", `${SCHIBSTED_FONT_PRELOAD}\n</head>`);
-    REGION_FONT_PRELOAD_PATTERN.lastIndex = 0;
-  }
-  // The landing page sets its own faces and never uses Archivo: preload its text face instead
-  // (its LCP is header text, so the face must not queue behind the story's images).
-  if (page === "index") {
-    fixed = fixed.replace(FONT_PRELOAD_PATTERN, "");
-    if (!fixed.includes(SCHIBSTED_FONT_PRELOAD)) fixed = fixed.replace("</head>", `${SCHIBSTED_FONT_PRELOAD}\n</head>`);
   }
   return nestAssets(fixed, page);
 }
@@ -93,16 +80,24 @@ export function copyRegionalShellAssets(output = dist) {
 }
 
 function addGlobalHead(html) {
+  // Framework front matter and generated region pages may carry historical face copies.
+  // The config head is the single source of truth for both shared local faces.
+  const withoutLocalFaces = html.replace(/<style\b[^>]*>[\s\S]*?<\/style>/gi, style => {
+    if (style.includes("PV_SHARED_FONT_FACES")) return style;
+    return style
+      .replace(SHARED_FONT_FACE_PATTERN, "")
+      .replace(/^<style\b[^>]*>\s*<\/style>\s*$/i, "");
+  });
   const missing = [];
-  if (!/@font-face\b[\s\S]*?font-family:\s*["']Archivo["']/i.test(html)) {
+  if (!/@font-face\b[\s\S]*?font-family:\s*["']Schibsted Grotesk["']/i.test(withoutLocalFaces)) {
     missing.push(GLOBAL_FONT_STYLE);
   }
-  if (!FAVICON_LINK.test(html)) {
+  if (!FAVICON_LINK.test(withoutLocalFaces)) {
     missing.push(GLOBAL_FAVICON);
   }
-  if (!/site_search\.css/.test(html)) missing.push(GLOBAL_SEARCH_STYLE);
-  if (!/site_search\.js/.test(html)) missing.push(GLOBAL_SEARCH_SCRIPT);
-  return missing.length ? html.replace("</head>", `${missing.join("\n")}\n</head>`) : html;
+  if (!/site_search\.css/.test(withoutLocalFaces)) missing.push(GLOBAL_SEARCH_STYLE);
+  if (!/site_search\.js/.test(withoutLocalFaces)) missing.push(GLOBAL_SEARCH_SCRIPT);
+  return missing.length ? withoutLocalFaces.replace("</head>", `${missing.join("\n")}\n</head>`) : withoutLocalFaces;
 }
 
 function fixShell(html, page) {
@@ -128,17 +123,24 @@ function fixShell(html, page) {
 }
 
 function fixTemplate(html) {
-  const withoutFontPreloads = html.replace(FONT_PRELOAD_PATTERN, "");
-  return withoutFontPreloads
+  const withoutLegacyPreloads = html.replace(LEGACY_FONT_PRELOAD_PATTERN, "");
+  let foundFontPreload = false;
+  const withoutDuplicatePreloads = withoutLegacyPreloads.replace(FONT_PRELOAD_PATTERN, match => {
+    if (foundFontPreload) return "";
+    foundFontPreload = true;
+    return match;
+  });
+  let fixed = withoutDuplicatePreloads
     .replace(/<html>/, '<html lang="en">')
     .replace(/(<meta name="viewport" content="[^"]*?),\s*maximum-scale=1/, "$1")
     .replace(/<input id="observablehq-sidebar-toggle" type="checkbox" title="([^"]*)">/,
       '<input id="observablehq-sidebar-toggle" type="checkbox" title="$1" aria-label="$1">')
     // Owner 2026-11-17: page titles are not links. Framework wraps every heading with an id in a
     // self-link; unwrap it on h1 only (section headings keep their anchors for deep links).
-    .replace(/(<h1\b[^>]*>)<a class="observablehq-header-anchor" href="#[^"]*">([\s\S]*?)<\/a>(<\/h1>)/g, "$1$2$3")
-    // Inject after Framework's build so it leaves the assembled site's local URL intact.
-    .replace("</head>", `${FONT_PRELOAD}\n</head>`);
+    .replace(/(<h1\b[^>]*>)<a class="observablehq-header-anchor" href="#[^"]*">([\s\S]*?)<\/a>(<\/h1>)/g, "$1$2$3");
+  // Preserve an existing preload's position. Insert one only when Framework has none.
+  if (!foundFontPreload) fixed = fixed.replace("</head>", `${FONT_PRELOAD}\n</head>`);
+  return fixed;
 }
 
 // Plain-language meta descriptions per built page (SEO audit). Keyed by page path without .html.

@@ -117,34 +117,43 @@ def test_policy_timeline_reserves_successful_payload_height() -> None:
         assert f"min-height: {value};" in policy
 
 
-def test_archivo_is_one_self_hosted_variable_face() -> None:
+def test_shared_pv_faces_are_self_hosted_once() -> None:
     tokens = (ROOT / "framework" / "src" / "design" / "tokens.css").read_text(encoding="utf-8")
     config = (ROOT / "framework" / "observablehq.config.js").read_text(encoding="utf-8")
+    shell = (ROOT / "site" / "assets" / "region_shell.css").read_text(encoding="utf-8")
     fonts = ROOT / "site" / "assets" / "fonts"
 
-    # VD-25a: one variable face (wght 400-800, wdth trimmed to 75-100 for the 60 KB font budget)
-    # replaces the two Barlow faces.
-    assert config.count("@font-face {") == 1
-    assert config.count('font-family: "Archivo";') == 1
-    assert "font-weight: 400 800;" in config
-    assert "font-stretch: 75% 100%;" in config
+    assert config.count("@font-face {") == 2
+    assert config.count('font-family: "Schibsted Grotesk";') == 1
+    assert config.count('font-family: "Martian Mono";') == 1
+    assert 'url("./assets/fonts/SchibstedGrotesk-Variable-latin.woff2") format("woff2")' in config
+    assert 'url("./assets/fonts/MartianMono-Regular-latin.woff2") format("woff2")' in config
     assert "font-display: swap;" in config
-    assert 'url("./assets/fonts/Archivo-Variable-latin.woff2") format("woff2")' in config
-    assert "unicode-range: U+0000-00FF" in config
     assert "Barlow" not in config
-    assert "@font-face" not in tokens
+    assert "@font-face" not in shell
     assert "fonts.googleapis.com" not in f"{config}\n{tokens}"
     assert "fonts.gstatic.com" not in f"{config}\n{tokens}"
-    assert (fonts / "Archivo-Variable-latin.woff2").is_file()
-    assert (fonts / "OFL-Archivo.txt").is_file()
-    # Lead decision (VD-25): axes trimmed to fit the 60 KB FONT_TRANSFER_LIMIT in
-    # scripts/design_snapshots.py rather than raising the limit.
-    assert (fonts / "Archivo-Variable-latin.woff2").stat().st_size <= 60 * 1024
-    assert '--atlas-font-display: "Archivo"' in tokens
+    assert (fonts / "SchibstedGrotesk-Variable-latin.woff2").is_file()
+    assert (fonts / "MartianMono-Regular-latin.woff2").is_file()
+    combined_bytes = (fonts / "SchibstedGrotesk-Variable-latin.woff2").stat().st_size + (
+        fonts / "MartianMono-Regular-latin.woff2"
+    ).stat().st_size
+    assert combined_bytes <= 60 * 1024
+    assert "--atlas-font-display: var(--pv-sans);" in tokens
+    assert "--atlas-font-body: var(--pv-sans);" in tokens
+    assert "--atlas-font-mono: var(--pv-mono);" in tokens
     assert "Palatino Linotype" not in tokens
     assert "Times New Roman" not in tokens
     assert 'rel="preload"' not in config
     assert 'rel="icon"' in config
+    for path in (
+        ROOT / "framework/src/index.md",
+        ROOT / "framework/src/explore.md",
+        ROOT / "framework/src/groups.md",
+        ROOT / "framework/src/quality.md",
+        ROOT / "framework/region_templates/index.md",
+    ):
+        assert "@font-face" not in path.read_text(encoding="utf-8")
     assert not (ROOT / "framework" / "src" / "assets" / "fonts").exists()
 
 

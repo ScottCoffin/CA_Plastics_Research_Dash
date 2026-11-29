@@ -1,18 +1,3 @@
-@font-face {
-  font-family: "Schibsted Grotesk";
-  font-style: normal;
-  font-weight: 400 700;
-  font-display: swap;
-  src: url("./fonts/SchibstedGrotesk-Variable-latin.woff2") format("woff2");
-}
-@font-face {
-  font-family: "Martian Mono";
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url("./fonts/MartianMono-Regular-latin.woff2") format("woff2");
-}
-
 body:has(.pv-region-header) { margin: 0; background: var(--pv-ground); color: var(--pv-ink); font-family: var(--pv-sans); }
 /* Regional Atlas feature pages use the same PV visual roles as the global app. These aliases are
    scoped by the opt-in region shell so classic and unwrapped routes keep their own styling. */

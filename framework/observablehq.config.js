@@ -178,18 +178,22 @@ export default {
   // ATLAS_FW_OUT lets parallel local builds use separate folders (dist-*/ is gitignored).
   output: process.env.ATLAS_FW_OUT || "dist",
   theme: "air",
-  // Page-relative font URLs resolve to site/assets/fonts after assembly.
-  // postbuild adds the preload after Framework has finished parsing assets.
+  // Shared local faces serve every Framework route; postbuild adds one preload after asset parsing.
   head: `<style>
+      /* PV_SHARED_FONT_FACES */
       @font-face {
-        font-family: "Archivo";
+        font-family: "Schibsted Grotesk";
         font-style: normal;
-        font-weight: 400 800;
-        font-stretch: 75% 100%;
+        font-weight: 400 700;
         font-display: swap;
-        src: url("./assets/fonts/Archivo-Variable-latin.woff2") format("woff2");
-        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304,
-          U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+        src: url("./assets/fonts/SchibstedGrotesk-Variable-latin.woff2") format("woff2");
+      }
+      @font-face {
+        font-family: "Martian Mono";
+        font-style: normal;
+        font-weight: 400;
+        font-display: swap;
+        src: url("./assets/fonts/MartianMono-Regular-latin.woff2") format("woff2");
       }
     </style>
     <link rel="icon" href="${FAVICON}">

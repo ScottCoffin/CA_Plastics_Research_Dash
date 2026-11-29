@@ -68,24 +68,23 @@ def test_image_metrics_matches_pixel_function(tmp_path: Path) -> None:
 
 def test_font_problems_accepts_target_faces() -> None:
     target = {
-        "h1": ["Archivo"],
-        "h2": ["Archivo"],
+        "h1": ["Schibsted Grotesk"],
+        "h2": ["Schibsted Grotesk"],
         "p": ["Segoe UI"],
-        "sidebar_link": ["Archivo"],
-        "header": ["Archivo"],
+        "sidebar_link": ["Schibsted Grotesk"],
+        "header": ["Schibsted Grotesk"],
     }
     assert design_snapshots.font_problems(target) == []
 
 
 def test_font_problems_accepts_weight_variants_of_target_faces() -> None:
-    weighted = {"h2": ["Archivo ExtraBold"], "p": ["Segoe UI Semibold"]}
+    weighted = {"h2": ["Schibsted Grotesk Bold"], "p": ["Segoe UI Semibold"]}
     assert design_snapshots.font_problems(weighted) == []
 
 
-def test_font_problems_accepts_archivo_body_text() -> None:
-    # VD-25a: body text is Archivo too, so p may render Archivo or one of its weights.
-    assert design_snapshots.font_problems({"p": ["Archivo"]}) == []
-    assert design_snapshots.font_problems({"p": ["Archivo SemiBold"]}) == []
+def test_font_problems_accepts_schibsted_body_text() -> None:
+    assert design_snapshots.font_problems({"p": ["Schibsted Grotesk"]}) == []
+    assert design_snapshots.font_problems({"p": ["Schibsted Grotesk SemiBold"]}) == []
 
 
 def test_font_problems_flags_banned_and_wrong_faces() -> None:
@@ -94,8 +93,8 @@ def test_font_problems_flags_banned_and_wrong_faces() -> None:
     assert "h1 renders Palatino Linotype" in problems
     assert "p renders Times New Roman" in problems
     assert "header renders Arial" in problems
-    assert "h1 renders Palatino Linotype, not Archivo" in problems
-    assert "p renders Times New Roman, not Archivo or the system face" in problems
+    assert "h1 renders Palatino Linotype, not Schibsted Grotesk" in problems
+    assert "p renders Times New Roman, not Schibsted Grotesk or the system face" in problems
 
 
 def test_route_keys_match_baseline() -> None:
