@@ -1,6 +1,6 @@
 # Global research alerts
 
-**Owner review · ALERTS-GLOBAL · 2026-11-28**
+**Owner review H69 · ALERTS-GLOBAL · 2026-11-29**
 
 Run one weekly OpenAlex search for the most recent complete publication week.
 A GitHub Action uses the Atlas's active query and turns the results into a small
@@ -23,11 +23,18 @@ The email should describe its source accordingly.
 - On `/groups`, link to **Get research updates** with the current region
   prefilled when there is one. The link opens the same flow for research papers.
   Community groups and changes to their records are outside this release.
+- Use **Stay informed with custom research alerts** as the `/updates` heading.
+  In the prototype, align the headline and both desktop placement examples
+  to the same top grid. Show a compact initial set of topic chips and let
+  readers expand the list without clearing any choices.
 - Show the saved choices in a sentence above the email field, such as “Get
   papers about wastewater and human exposure from Kenya or Norway, plus papers
-  by Amina Example.” Offer a clear **Email me research updates** action with
-  the privacy notice beside it. Then show “Check your inbox and confirm your
-  email.” Open the confirmation page from the email and select **Confirm updates**.
+  by Amina Example.” Label the submit button **Send confirmation email** and
+  give it the same top edge and height as the input. Keep the helper under the
+  input and the privacy notice with the form. Then show “Check your inbox and
+  confirm your email.” Open the confirmation page from the email and select
+  **Confirm updates**. Keep the sample digest collapsed behind **View sample
+  email** until the reader opens it.
 - Use the same controls for sign-up and settings. Keep them keyboard operable,
   label the topic choices and how they combine, announce search results and
   errors, and keep the selections in place if a request fails. Give zero-work
@@ -40,19 +47,42 @@ The email should describe its source accordingly.
 | Topics in places | In one rule, a work must have **all** selected topics and match **any** selected place. “All topics” also allows works with no topic tags. “Worldwide” includes records without a known affiliation country. | Up to 5 rules, 1–3 topics or “All topics” per rule, and 1–10 places or “Worldwide” per rule. |
 | Authors and institutions | Any followed author or institution qualifies independently of the topic and place rules. Use the IDs on the work's authorships, including coauthors and their institutions. | Up to 10 authors and 10 institutions. |
 
-A match on any rule or follow gets the work into the same email once, using the
-canonical work ID, with a short reason it matched. Places describe affiliations
-on the paper. A multinational paper can match several places. This says where
-researchers are affiliated and does not locate a field site.
+A match on any rule or follow qualifies the work, subject to the optional
+journal screens. Include each surviving canonical work ID once, with a short
+reason it matched. Places describe researcher affiliations on the paper.
+A multinational paper can match several places.
 
 Use the published Atlas topic IDs and labels from [the taxonomy](../config/taxonomy.yml)
-and the region rules from [the registry](../regions/_registry.yml). Generate the
-country picker from the Atlas country list plus registered subdivisions, including
-zero-work countries. Use public profile data for search and stable OpenAlex IDs
-for saves. Allow a pasted OpenAlex author or institution link or ID when a
-profile has yet to be indexed, with a note that matches depend on the ID appearing
-in OpenAlex. Map reviewed aliases to canonical IDs where the Atlas has a mapping.
-The same choices work on every country page, independent of where its files live.
+and the region rules from [the registry](../regions/_registry.yml). Build the
+place catalog from the full global country and territory list, including zero-work
+places, with continents and any narrower registered Atlas scopes. A continent
+matches affiliations in its member countries. A country matches by its country
+code. A narrower region matches using its registry predicate. Country-wide Atlas
+entries use the country key when their predicate is equivalent.
+
+Production reuses the map and gestures in [groups_scope_map.js](../framework/src/components/groups_scope_map.js),
+with the alerts place catalog and without the group counts. Browse and zoom from
+world to continent to country to region, with breadcrumbs and an explicit add
+action. The searchable picker offers the same choices by keyboard and on phones,
+including places too small to have a usable map outline. Search and browsing
+preserve any choices already added. The same choices work on every country page,
+independent of where its files live.
+
+Use public profile data for search and stable OpenAlex IDs for saves. Allow a
+pasted OpenAlex author or institution link or ID when a profile has yet to be
+indexed, with a note that matches depend on the ID appearing in OpenAlex. Map
+reviewed aliases to canonical IDs where the Atlas has a mapping.
+
+Both journal screens start off. Readers may search a public journal catalog by
+name or ISSN and exclude individual OpenAlex source IDs. Independently, readers
+may set a minimum for OpenAlex's `two_yr_mean_citedness`, its open impact-factor
+analogue. This is not Clarivate's Journal Impact Factor (JIF). Show `h_index`
+as context where available. These are source-level citation measures. A work
+with a known, explicitly excluded journal ID is dropped. The threshold drops
+a work only when its identified journal has a known value strictly below the
+minimum. Values at the minimum, missing values, and unidentified or non-journal
+sources pass the threshold. Show this rule next to the control. Each screen
+applies to every route into the digest, including follows.
 
 ## 3. Architecture and alternatives
 
@@ -65,6 +95,11 @@ The same choices work on every country page, independent of where its files live
 | Buttondown segments | Keep for an existing California list if needed. Segmentation is a paid add-on and each segment gets a shared issue. Unique intersections and follows would require many segments/issues. |
 | Resend marketing broadcasts | The free plan supports 1,000 marketing contacts. A broadcast targets a segment, which would require managing a second contact list and generating distinct issues for personalized matches. Use individually addressed sends with the existing Resend Email API, subject to confirming this opt-in use with Resend before live mail. [Broadcasts](https://resend.com/docs/dashboard/broadcasts/introduction), [acceptable use](https://resend.com/legal/acceptable-use) |
 | Owner's machine publishes weekly | Useful for comparing the cloud slice with the local corpus and testing regional rules. A weekly production dependency on the machine would miss sends when it is offline. |
+
+Limit each subscriber to 20 distinct journal exclusions and one optional
+citedness threshold, shared across their rules and follows. Enforce these limits
+on signup and settings saves. Persist the stable source IDs so a journal rename
+doesn't undo an exclusion.
 
 ## 4. Weekly data and delivery
 
@@ -90,11 +125,28 @@ The same choices work on every country page, independent of where its files live
    buffer per account. [OpenAlex example costs](https://help.openalex.org/access/example-costs/)
 3. Send a slim file with a schema version, week, query and taxonomy versions,
    count and checksum. Each work carries ID, title, publication date, topic
-   IDs, country and registry-region IDs, and author and institution IDs.
-   Use OpenAlex work links for articles and keep abstracts and raw affiliation
-   strings out of the handoff. Upload bounded, repeatable chunks. Publish the
-   week atomically only after validation, with an explicit zero-work manifest
-   for a valid empty result. Once ready, freeze the week's snapshot.
+   IDs, country and registry-region IDs, author and institution IDs, and its
+   primary OpenAlex source ID, source type, and DOI/publisher URL where known.
+   Reconstruct abstract text from the OpenAlex work's `abstract_inverted_index`, normalize whitespace and
+   carry a plain-text excerpt capped at 80 words and 1,200 UTF-8 bytes, ending
+   at a Unicode word boundary. Use a grapheme boundary if a single token alone
+   exceeds the byte cap. Store an availability/truncation state. An unavailable
+   abstract leaves the work eligible. Keep raw affiliation strings out of the
+   handoff.
+
+   Fetch distinct journal source IDs in `/sources` batches of up to 100, as in
+   [the journal metrics fetcher](../scripts/fetch_journal_metrics.py). Freeze
+   the source ID, name, type, ISSN-L, nullable `summary_stats.2yr_mean_citedness`
+   (stored as `two_yr_mean_citedness`) and nullable `summary_stats.h_index` with
+   the week. Use journal IDs and ISSN-L from the public source catalog for
+   exclusions. Use the work's journal identity, never a title/name-only match
+   or metrics from a repository mistaken for a journal. Leave `is_in_doaj` and
+   `is_core` out of launch screening pending confirmation in the local API notes.
+   A skipped or failed source batch leaves affected metrics unknown, preserves
+   explicit exclusions where the journal ID is known, and surfaces missing
+   coverage to the owner. Upload bounded, repeatable chunks. Publish the week
+   atomically only after validating the works and source snapshot, with an
+   explicit zero-work manifest for a valid empty result. Freeze the ready week.
 4. **Monday from 14:00 UTC at launch.** A second Worker cron ticks every 15
    minutes. Keep the existing nightly ambassador cron. Each tick processes
    a small batch, starting at no more than five due recipients, using indexed
@@ -102,8 +154,16 @@ The same choices work on every country page, independent of where its files live
    Use the latest saved rules at matching time and recheck active consent
    and the preference revision before sending. If the revision changed, drop
    a stale payload and recalculate only if no send was attempted. Rank newest
-   first with work ID as a stable tie-break, show up to 10 matches and the total,
-   and provide a link to explore more research. Skip mail for zero matches.
+   first with work ID as a stable tie-break after applying the journal screens.
+   Lead with the count of unique qualifying works before the display limit
+   and a breakdown by selected places. Count a work once within each place.
+   Show an overlap note when a work counts in more than one place and include
+   a count for works that matched only through follows when applicable.
+   Show up to 10 works, each with its abstract excerpt when available. For a
+   truncated excerpt, add a **Read more** link to its DOI/publisher landing
+   page when known, otherwise to the OpenAlex work record. Link the title to
+   the OpenAlex work. Include those links in plain text and offer a link to
+   explore more research. Skip mail for zero matches.
    Use the shared [branded mail shell](../worker/src/templates.ts) with plain
    text and a footer for settings and unsubscribe.
 5. A unique subscriber/week row, a short claim lease and a Resend idempotency
@@ -141,7 +201,9 @@ Worker and mail processing still need the transfer review below.
 | `alert_follows` | Subscriber FK, author/institution kind, stable entity ID. Unique by subscriber, kind and ID. |
 | `alert_tokens`, `alert_suppressions` | Hashes of random confirmation/recovery tokens with purpose, expiry and consumed time. Suppressions use a keyed address hash with reason and expiry. |
 | `alert_weeks`, `alert_upload_chunks` | Week start, build/checksum, expected counts and staged/ready/failed state. A unique build and chunk number makes uploads repeatable. |
-| `alert_works`, `alert_work_keys` | Week and work ID, display fields, date. One row per work and match key. Index `(week, kind, value, work_id)` for topic, place, author and institution lookups. |
+| `alert_works`, `alert_work_keys` | Week and work ID, display fields, date, nullable primary source ID/type, abstract excerpt and state (`unavailable`, `complete` or `truncated`), and optional DOI/publisher URL. One row per work and match key. Index `(week, kind, value, work_id)` for topic, place, author and institution lookups. |
+| `alert_week_sources` | Primary key `(week, source_id)`. Public source name, type, optional ISSN-L, nullable `two_yr_mean_citedness` and `h_index`. Immutable with the published week. |
+| `alert_journal_filters`, `alert_journal_exclusions` | Nullable minimum citedness per subscriber (`NULL` means off). Separate unique `(subscriber_id, source_id)` exclusions, up to 20. Both cascade on withdrawal and use the same preference revision as rules and follows. |
 | `alert_deliveries` | Unique subscriber/week, state, claim expiry, preference revision, selected work IDs, provider ID and attempt timestamps. Persist the inputs needed to reproduce the message. Delete them with the subscription. |
 | `alert_quota`, `alert_rate_windows` | Atomic counters for mail attempts by UTC day and provider monthly cycle. Expiring counters for signup and recovery by keyed address or short-lived client key. |
 
@@ -204,7 +266,7 @@ hosting and sending domain, standard runners, and free plans.
 
 | Service | Free allowance and proposed use | Source |
 | --- | --- | --- |
-| OpenAlex | $1/day of API allowance with a free key. A search page uses 10 credits ($0.001 of allowance). Cap at 100 credits per run and leave the shared daily guard in place. | [Pricing](https://help.openalex.org/access/pricing/), [example costs](https://help.openalex.org/access/example-costs/) |
+| OpenAlex | $1/day of API allowance with a free key. Reserve up to 100 credits for weekly search (10 per attempt) and 10 credits for up to ten journal source-list attempts at one credit each. Count source retries in that cap and skip enrichment when the shared guard has insufficient headroom. | [Pricing](https://help.openalex.org/access/pricing/), [example costs](https://help.openalex.org/access/example-costs/), [local source batching](../scripts/fetch_journal_metrics.py) |
 | GitHub Actions and Pages | Standard hosted runners are free in public repositories. One weekly job with a 15-minute timeout uses about 60–75 runner minutes/month at most for regular runs. Pages already hosts the site and has a 1 GB published-site limit. Monitor for skipped scheduled runs. | [Actions billing](https://docs.github.com/en/actions/concepts/billing-and-usage), [schedule](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule), [Pages limits](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits) |
 | Cloudflare Workers and cron | 100,000 requests/day shared, 10 ms CPU/invocation including cron, 50 subrequests/invocation, five cron triggers per account. One new trigger means at most 96 ticks/day. Prove batch size under free limits before sending. | [Worker limits](https://developers.cloudflare.com/workers/platform/limits/), [Cron Triggers](https://developers.cloudflare.com/workers/configuration/cron-triggers/) |
 | Cloudflare D1 | 5M rows read/day, 100k written/day, 5 GB/account and 500 MB/database, 50 queries per free invocation. Target alerts under 500k reads and 10k writes on a busy day, including index writes and ingest. Use measured usage to set the cap and leave headroom for other Worker traffic. | [D1 pricing](https://developers.cloudflare.com/d1/platform/pricing/), [D1 limits](https://developers.cloudflare.com/d1/platform/limits/) |
@@ -221,6 +283,18 @@ attempt conservatively, including retries, and enforce both limits using the
 provider's actual monthly quota cycle. Use a shared mail gate and account usage
 checks to give existing sign-in mail priority. Reduce capacity if existing mail,
 retries, or measured Worker/D1 usage need more headroom.
+
+Abstracts and the summary still fit in one email per matched recipient, so the
+recorded Resend free-tier counts stay the same. Check message size instead.
+Start with at most 10 displayed works and the excerpt cap above. Budget at
+most 80 KiB of final UTF-8 HTML and 20 KiB of final plain text for a digest,
+including the template and links. Measure after escaping, using long titles,
+non-ASCII text and the maximum breakdown size in a worst-case fixture. If a
+render runs long, shorten excerpts at word boundaries and, if needed, show
+fewer works with the same total and an explore link. Keep the summary,
+settings and unsubscribe links. Verify the received message for clipping and
+check the provider's message-size ceiling before launch. The offline H69
+review used the previously recorded recipient limits.
 
 Reserve spots for pending confirmations and release them on expiry. At the cap,
 pause signup globally and point readers to the site and its available feeds.
@@ -254,29 +328,45 @@ ntfy links available.
 1. **Weekly feed and parity.** Build the CI fetch and slim file using fixtures
    and a bounded owner-approved OpenAlex dry run. Verify query/date semantics,
    topic intersections, multi-country affiliations, California parity and a
-   small or zero-work country. Show complete, empty, exhausted and partial runs.
+   small or zero-work country. Verify source batching, null metrics and abstract
+   recovery, trimming and link fallback. Show complete, empty, exhausted and
+   partial runs.
 2. **Subscription and privacy.** Apply the additive migration locally. Build
    intake, confirmation, recovery, settings and unsubscribe in the Worker.
    Demonstrate opt-in, duplicate/race handling, expired links, quota
    reservation, suppression, erasure and a scanner GET that changes nothing.
 3. **Matching and sending.** Test one issue per reader with multiple matching
    rules, no issue for empty matches, partial uploads, failed sends, concurrent
-   cron ticks and both quota periods. Measure Workers CPU and D1 usage with a
+   cron ticks and both quota periods. Check explicit exclusions, threshold
+   boundary values, missing metrics, overlapping summary counts and final
+   email size. Measure Workers CPU and D1 usage with a
    full launch cohort. In an owner-only send, inspect DKIM, one-click headers,
    plain text, and absence of tracking. Verify Resend plan fit and privacy terms.
 4. **Reader entry points and rollout.** Connect landing, regional, author,
    institution and groups entry points. Walk the flow on mobile and with a
-   keyboard, including a zero-work country and a profile missing from search.
+   keyboard, including map drill-down, a zero-work country, journal search,
+   an expandable sample email and a profile missing from search.
    Run the owner-only pilot and verify the California cutover path. Open at
    80 only after the checks pass. Revisit weekday cohorts after measuring
    mail headroom and testing the larger load.
 
 ## 10. Owner decisions
 
-1. Weekly source and handoff? **One global OpenAlex search, GitHub Action to private D1.**
-2. What counts as new? **Previous UTC publication week, with late indexing disclosed.**
-3. Preference limits? **Five rules, three topics and ten places per rule, ten follows per entity type.**
-4. What should `/groups` offer? **A link to research updates with the current region selected.**
-5. Mail capacity? **80 at launch, with a global signup pause and about 480 only after measuring weekday cohorts.**
-6. Where should subscriber data live? **Dedicated EU-jurisdiction D1, with processor and transfer review before launch.**
-7. California cutover? **Switch entry points, ask legacy readers to opt in again, then close Buttondown.**
+1. **Accepted.** One global OpenAlex search for the weekly works, with source
+   enrichment as described in §4. GitHub Action hands off to private D1.
+2. **Accepted.** The previous UTC publication week, with late indexing disclosed.
+3. **Accepted with H69 additions.** Five rules, three topics and ten places per
+   rule, and ten follows per entity type. Add up to 20 journal exclusions and
+   one optional threshold per reader. Place choices cover the full world.
+4. **Accepted.** A `/groups` link to research updates with the current region selected.
+5. **Accepted.** 80 at launch, with a global signup pause and about 480 only
+   after measuring weekday cohorts.
+6. **Accepted.** Dedicated EU-jurisdiction D1, with processor and transfer review
+   before launch.
+7. **Accepted.** Switch California entry points, ask legacy readers to opt in
+   again, then close Buttondown.
+8. **New, recommended.** Start with no journal exclusions and the threshold
+   off. On opt-in, suggest a minimum of 1.0 for OpenAlex two-year mean citedness.
+   Keep unknown values eligible unless the journal is explicitly excluded.
+9. **New, recommended.** Include up to 80 words and 1,200 UTF-8 bytes per
+   available abstract, with a **Read more** link for any trimmed excerpt.

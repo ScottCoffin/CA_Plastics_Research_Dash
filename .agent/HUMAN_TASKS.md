@@ -12,7 +12,7 @@ spreadsheet to edit by hand. Small reviews (10 or fewer) may stay as a file edit
 All commands run from the repository folder in Git Bash:
 `cd ~/R_new/CA_Plastics_Research_Dash`
 
-Last updated: 2026-11-26.
+Last updated: 2026-11-29.
 
 ---
 
@@ -24,18 +24,16 @@ Last updated: 2026-11-26.
 
 ### H43 is done (2026-11-25): OpenAlex keys added to this machine's `.env`; `gh auth login` done.
 
-### H68. Deploy the sign-in fix for mail scanners and deep links (about 5 minutes)
-Codex Sol fixed two older sign-in problems it found while reviewing the emails: (1) work-email scanners that open links early no longer use up the one-time sign-in link (the link now opens a "Continue" page first); (2) "Notification settings" and "Open your next task" links in emails now land on that page after sign-in. 268 Worker tests pass. No database change. The site part ships with the next site deploy.
-1. Reply **"H68 approved"** and the agent deploys the Worker (`cd worker && npx wrangler deploy`), or run it yourself after pulling `main`.
+### H69. Review the revised "Get updates" design (ALERTS-GLOBAL, about 10 minutes)
+Your 2026-11-29 feedback is applied by Codex Sol: whole-world places with a drill-down map and a search picker, the heading "Stay informed with custom research alerts" aligned with the two cards, condensed topic chips with "Show more topics", the email box and button on one row, the sample email collapsed, abstracts (up to 80 words) and a weekly summary in each email, and journal screening (exclude up to 20 journals by name, or an optional minimum OpenAlex citedness, suggested 1.0; off by default; works with no metric are kept).
+1. Open the prototype: from the repo folder run `py -3.14 -m http.server 8890 --bind 127.0.0.1`, then visit http://127.0.0.1:8890/.impeccable/sketches/alerts.html (desktop and phone width).
+2. Read `docs/ALERTS_GLOBAL_DESIGN.md` section 10 (the new journal-screen and abstract decisions have recommended defaults).
+3. Reply **"H69 approved"**, or list what to change.
 
-### H69. Review the "Get updates" design (ALERTS-GLOBAL, about 15 minutes)
-1. Read `docs/ALERTS_GLOBAL_DESIGN.md` section 10 (seven decisions, each with a recommended default) and skim sections 1-2.
-2. Open the clickable prototype: from the repo folder run `py -3.14 -m http.server 8890 --bind 127.0.0.1`, then visit http://127.0.0.1:8890/.impeccable/sketches/alerts.html (desktop and phone width).
-3. Reply **"H69 approved"** (defaults accepted), or list the decision numbers you want changed and how.
-
-### H70. Deploy the ambassador Worker so new countries can take sign-ups (about 5 minutes, after each rollout stage)
-The country rollout (GP-SCALE-2) adds regions in stages; the Worker's region list is generated from the registry (33 regions after stage 1, more after stage 2). Sign-ups for a new country work only after a Worker deploy. Also needed: H68 (sign-in fix) ships with the same deploy.
-1. Reply **"H70 approved"** (the agent deploys after the current stage: `cd worker && npx wrangler deploy`, then updates `worker/deployed_regions.json` and the ambassadors page), or run it yourself after pulling `main`.
+### H71. Sign off the California before/after visuals (SITE-HARMONIZE slice 35, about 10 minutes)
+A side-by-side page shows every California route (17 pages, desktop and phone) before and after the shared design. Once you approve, it records these as the GP-1 visual baseline.
+1. Open https://claude.ai/code/artifact/6feaa909-6635-4d91-b6a2-321d52ac952d (private to you) and skim each route; the toggle switches desktop and phone shots.
+2. Reply **"H71 approved"**, or name the routes and what looks wrong.
 
 ### H64. Decide on the LLM tagging pilot (deferred by the owner 2026-11-26: no budget yet; ask again when a budget exists)
 You asked what it would cost for an inexpensive LLM with web search to fill in the community groups. Findings: `docs/GROUP_LLM_ENRICHMENT.md` (all 2,673 groups about $60-$130; a 100-group pilot about $10-$25). The pilot can only start once ambassadors have tagged about 100 groups, but the decisions can be made now. Reply in one line, for example **"H64: pilot OK, $50 cap, Gemini paid tier, suggestions only, ambassadors check quotes, gold 100"**, or change any part:
@@ -259,6 +257,8 @@ leak-check works wait for S5.7.
 ---
 
 ## Done
+
+- H68 + H70 (2026-11-29): owner approved; Worker tests 268 passed; the lead deployed Worker 4851cf94-5e97-4cb0-aa56-80ea4858fa7e (scanner-safe sign-in, deep links, stage 1-2 regions). The ambassadors page offers the new countries once stage 2 is live (deployed_regions.json update). Later rollout stages repeat the deploy under this approval.
 
 - H65 (2026-11-28): owner added the R2 token to `.env` (all four keys); the lead verified it with one list call (HTTP 200, bucket readable). GX-3 publishing started.
 
