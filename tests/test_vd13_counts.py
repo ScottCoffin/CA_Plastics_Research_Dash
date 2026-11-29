@@ -275,8 +275,9 @@ def test_overview_cards_read_the_card_counts_from_build_metadata() -> None:
     # type_summary (owner 2026-11-17) is the living output mix from metadata.flow.by_type.
     assert placeholders - CARD_KEYS == {"authors", "california_institutions", "type_summary"}
     assert "metadata?.flow?.by_type" in page
-    # Four door counts and seven band facts, each hidden unless every value in it is present.
-    assert len(re.findall(r"<(?:li|small)[^>]*data-count-group", page)) == 11
+    # Four task-link counts, seven detail groups and the type summary remain live placeholders.
+    markup = page.split("```js", maxsplit=1)[0]
+    assert markup.count("data-count-group") == 12
     assert 'import {loadJson, aboutViewModel, formatCount} from "../components/atlas.js";' in page
     assert "metadata?.counts" in page
     assert "countText(formatCount(metadataCounts[key]))" in page

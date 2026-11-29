@@ -1,855 +1,106 @@
-/* VD-25b: the Overview is the Plane Poster composition (owner decision ADR-VD25-PLANE-POSTER-2026-11-16),
-   ported from docs/design/intro_option_plane.html. Colours come only from design/tokens.css, so this
-   file holds no hex literals. The hero, the four task bands and the schedule bleed to the viewport with
-   the VD-22 technique: a 100vmax box-shadow clipped by inset(0 -100vmax). Shadows are paint, not layout,
-   so they add no scrollable width. */
-
-.atlas-overview {
-  width: 100%;
-}
-
-/* [hidden] must win over the display rules below: a count group or note with no value is hidden. */
-.atlas-overview [hidden] {
-  display: none !important;
-}
-
-.atlas-overview :focus-visible {
-  outline: 3px solid var(--atlas-accent);
-  outline-offset: 3px;
-}
-
-/* A hidden label for the hero search. The shell has no global visually-hidden utility. */
-.atlas-overview .visually-hidden {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  padding: 0;
-  margin: -1px;
-  overflow: hidden;
-  clip: rect(0, 0, 0, 0);
-  clip-path: inset(50%);
-  white-space: nowrap;
-  border: 0;
-}
-
-.overview-caps {
-  margin: 0;
-  color: var(--atlas-muted);
-  font: 600 0.75rem / 1.3 var(--atlas-font-display);
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-}
-
-/* Hero: copy on the left, the four-plane figure on the right. Paper ground, no outline. */
-.overview-hero,
-.overview-band,
-.overview-clock {
-  position: relative;
-  clip-path: inset(0 -100vmax);
-}
-
-.overview-hero {
-  padding-block: clamp(2rem, 4.5vw, 3.75rem);
-  background: var(--atlas-page);
-  box-shadow: 0 0 0 100vmax var(--atlas-page);
-}
-
-.overview-hero__grid {
-  display: grid;
-  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
-  gap: clamp(1.5rem, 4vw, 4rem);
-  align-items: center;
-}
-
-.overview-hero__copy {
-  min-width: 0;
-}
-
-#observablehq-main .overview-title {
-  margin: 0;
-  color: var(--atlas-ink);
-  font-family: var(--atlas-font-display);
-  font-size: clamp(2.6rem, 1.5rem + 4vw, 4.75rem);
-  font-weight: 800;
-  font-stretch: var(--atlas-display-stretch);
-  line-height: 0.95;
-  letter-spacing: -0.02em;
-  text-wrap: balance;
-}
-
-#observablehq-main .overview-lead {
-  max-width: 46ch;
-  margin: 1.4rem 0 0;
-  color: var(--atlas-muted);
-  font-size: 1.15rem;
-  line-height: 1.5;
-}
-
-/* The four doors: swatch, task, count. Each row is the link; the count reserves its column. */
-.overview-doors {
-  max-width: none;
-  margin: 2rem 0 0;
-  padding: 0;
-  list-style: none;
-  border-top: 2px solid var(--atlas-ink);
-}
-
-#observablehq-main .overview-door,
-#observablehq-main .overview-door:hover,
-#observablehq-main .overview-door:focus-visible {
-  position: relative;
-  display: grid;
-  grid-template-columns: 1.875rem minmax(0, 1fr) minmax(8.5rem, max-content);
-  gap: 1.125rem;
-  align-items: center;
-  padding: 1rem 3.25rem 1rem 0;
-  border-bottom: 1px solid var(--atlas-line);
-  color: var(--atlas-ink);
-  text-decoration: none;
-  transition: padding-left 180ms cubic-bezier(0.2, 0.7, 0.2, 1);
-}
-
-.overview-door__swatch {
-  display: block;
-  width: 1.875rem;
-  height: 1.875rem;
-  background: var(--c);
-}
-
-.overview-door__task {
-  font-family: var(--atlas-font-display);
-  font-size: clamp(1.35rem, 1.1rem + 0.7vw, 1.75rem);
-  font-weight: 700;
-  font-stretch: 94%;
-  line-height: 1.1;
-  letter-spacing: -0.01em;
-}
-
-/* min-height reserves the count's line before the live value arrives (CLS). */
-.overview-door__count {
-  min-height: 1.4em;
-  color: var(--atlas-muted);
-  font-size: 0.9rem;
-  font-variant-numeric: tabular-nums;
-  text-align: right;
-  white-space: nowrap;
-}
-
-.overview-door::after {
-  content: "";
-  position: absolute;
-  top: 50%;
-  right: 0;
-  width: 2.125rem;
-  height: 2.125rem;
-  translate: 0 -50%;
-  background: linear-gradient(135deg, transparent 50%, var(--atlas-ink) 50%), var(--c);
-  clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
-  opacity: 0;
-  transform: scale(0.6);
-  transition: opacity 180ms, transform 180ms;
-}
-
-.overview-door:hover,
-.overview-door:focus-visible,
-.overview-door.is-lit {
-  padding-left: 0.625rem;
-}
-
-.overview-door:hover::after,
-.overview-door:focus-visible::after,
-.overview-door.is-lit::after {
-  opacity: 1;
-  transform: scale(1);
-}
-
-/* Site-wide search: the shared combobox attaches to form[data-atlas-site-search] and its first input. */
-.overview-search {
-  position: relative;
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  gap: 0.5rem;
-  max-width: 34rem;
-  margin: 1.875rem 0 0;
-}
-
-.overview-search__field {
-  display: flex;
-  min-width: 0;
-}
-
-.overview-search input {
-  flex: 1 1 0;
-  min-width: 0;
-  min-height: 2.75rem;
-  padding: 0.75rem 1rem;
-  border: 2px solid var(--atlas-ink);
-  border-right: 0;
-  border-radius: var(--atlas-radius-control);
-  background: var(--atlas-page);
-  color: var(--atlas-ink);
-  font: 400 1rem var(--atlas-font-body);
-}
-
-.overview-search input::placeholder {
-  color: var(--atlas-faint);
-}
-
-.overview-search button {
-  min-height: 2.75rem;
-  padding: 0 1.625rem;
-  border: 0;
-  border-radius: var(--atlas-radius-control);
-  background: linear-gradient(135deg, var(--atlas-ink) 74%, var(--atlas-vermilion) 74%);
-  color: var(--atlas-on-brand);
-  font: 700 0.85rem / 1 var(--atlas-font-display);
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  cursor: pointer;
-}
-
-.overview-search button:hover {
-  background: linear-gradient(135deg, var(--atlas-ink) 62%, var(--atlas-vermilion) 62%);
-}
-
-/* The figure: a clipPath of California with four flat planes. Each plane is a group that carries the
-   same clip, so the map intro can move a plane and its outline together. The planes take their colour
-   from CSS (so the lit state can override it); the others fall back to the line tone. */
-.overview-figure {
-  position: relative;
-  margin: 0;
-  min-width: 0;
-}
-
-/* Overflow is visible so a plane can start outside the SVG during the map intro; the hero clips it then. */
-.overview-figure svg {
-  display: block;
-  width: 100%;
-  height: auto;
-  max-height: 86vh;
-  overflow: visible;
-}
-
-.overview-plane {
-  cursor: pointer;
-  transition: fill 220ms ease;
-}
-
-.overview-plane[data-plane="people"] {
-  fill: var(--atlas-task-people);
-}
-
-.overview-plane[data-plane="water"] {
-  fill: var(--atlas-task-water);
-}
-
-.overview-plane[data-plane="money"] {
-  fill: var(--atlas-task-money);
-}
-
-.overview-plane[data-plane="evidence"] {
-  fill: var(--atlas-task-evidence);
-}
-
-.overview-figure.has-lit .overview-plane:not(.is-lit) {
-  fill: var(--atlas-line);
-}
-
-.overview-figure figcaption {
-  position: absolute;
-  right: 0;
-  bottom: 0;
-  writing-mode: vertical-rl;
+/* California overview: one reusable task navigation map, backed by the shared PV tokens. */
+.atlas-overview { width: 100%; color: var(--pv-ink); background: var(--pv-ground); }
+.atlas-overview *, .atlas-overview *::before, .atlas-overview *::after { box-sizing: border-box; }
+.atlas-overview [hidden] { display: none !important; }
+.atlas-overview :focus-visible { outline: 2px solid var(--pv-coral-ink); outline-offset: 3px; }
+.atlas-overview .visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+.overview-hero, .overview-tasks, .overview-engine, .overview-clock { width: min(1344px, 100%); margin-inline: auto; padding-inline: var(--pv-gut); }
+.overview-hero { padding-block: clamp(36px, 5vw, 64px); }
+.overview-hero__grid { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(240px, .8fr); gap: clamp(32px, 7vw, 104px); align-items: center; }
+.overview-hero__copy { min-width: 0; }
+#observablehq-main .overview-title { max-width: 18ch; margin: 0; color: var(--pv-ink); font: 400 clamp(36px, 4.4vw, 60px)/1.03 var(--pv-sans); letter-spacing: -.03em; text-wrap: balance; }
+#observablehq-main .overview-lead { max-width: 56ch; margin: 16px 0 0; color: var(--pv-ink-2); font-size: clamp(16px, 1.3vw, 19px); line-height: 1.5; }
+.overview-caps { margin: 0; color: var(--pv-ink-2); font: 400 13px/1.45 var(--pv-sans); }
+.overview-doors { max-width: none; display: grid; margin: 28px 0 0; padding: 0; border-top: 1px solid var(--pv-ink); list-style: none; }
+#observablehq-main .overview-door, #observablehq-main .overview-door:hover, #observablehq-main .overview-door:focus-visible { display: grid; grid-template-columns: 12px minmax(0, 1fr) minmax(96px, max-content); align-items: center; gap: 14px; min-height: 52px; padding: 8px 0; border-bottom: 1px solid var(--pv-line); color: var(--pv-ink); text-decoration: none; }
+.overview-door__swatch { width: 12px; height: 24px; background: var(--pv-slate); }
+.overview-door[data-plane="water"] .overview-door__swatch { background: var(--pv-slate-2); }
+.overview-door[data-plane="money"] .overview-door__swatch { background: var(--pv-gold); }
+.overview-door[data-plane="evidence"] .overview-door__swatch { background: var(--pv-ink); }
+.overview-door__task { font-size: 17px; font-weight: 500; }
+.overview-door__count { min-height: 1.5em; color: var(--pv-ink-2); font: 400 12px/1.5 var(--pv-mono); font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap; }
+body:has(.pv-region-header) #observablehq-main .atlas-overview .overview-door, body:has(.pv-region-header) #observablehq-main .atlas-overview .overview-go a { color: var(--pv-ink); }
+.overview-door:hover .overview-door__task, .overview-door:focus-visible .overview-door__task, .overview-door.is-lit .overview-door__task { text-decoration: underline; text-decoration-color: var(--pv-coral-ink); text-underline-offset: 4px; }
+.overview-door.is-lit { background: color-mix(in srgb, var(--pv-slate) 6%, transparent); }
+.overview-search { display: grid; gap: 8px; max-width: 620px; margin: 24px 0 0; }
+.overview-search__field { display: flex; min-width: 0; }
+.overview-search input { flex: 1 1 0; min-width: 0; min-height: 44px; padding: 8px 12px; border: 1px solid var(--pv-line); border-right: 0; border-radius: 0; background: var(--pv-paper); color: var(--pv-ink); font: 400 15px/1.3 var(--pv-sans); }
+.overview-search input::placeholder { color: var(--pv-ink-2); opacity: 1; }
+.overview-search input:focus-visible { outline: 2px solid var(--pv-coral-ink); outline-offset: 2px; }
+.overview-search button { min-height: 44px; padding: 8px 16px; border: 1px solid var(--pv-ink); background: var(--pv-ink); color: var(--pv-paper); font: 400 15px/1.3 var(--pv-sans); cursor: pointer; }
+.overview-search button:hover { background: var(--pv-coral-ink); }
+.overview-figure { position: relative; justify-self: end; width: min(100%, 390px); margin: 0; }
+.overview-figure svg { display: block; width: 100%; height: auto; overflow: visible; }
+.overview-plane { fill: var(--pv-slate); cursor: pointer; transition: fill 140ms ease; }
+.overview-plane[data-plane="water"] { fill: var(--pv-slate-2); }
+.overview-plane[data-plane="money"] { fill: var(--pv-gold); }
+.overview-plane[data-plane="evidence"] { fill: var(--pv-ink); }
+.overview-figure.has-lit .overview-plane:not(.is-lit) { fill: var(--pv-line); }
+.overview-figure figcaption { margin-top: -4px; text-align: right; }
+
+.overview-tasks { border-top: 1px solid var(--pv-line); }
+.overview-task { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(280px, .9fr); gap: clamp(24px, 6vw, 88px); padding-block: 28px; border-bottom: 1px solid var(--pv-line); scroll-margin-top: 76px; }
+#observablehq-main .overview-task h2 { margin: 0; color: var(--pv-ink); font: 400 clamp(24px, 2.2vw, 32px)/1.1 var(--pv-sans); letter-spacing: -.03em; }
+#observablehq-main .overview-task p { max-width: 66ch; margin: 10px 0 0; color: var(--pv-ink-2); }
+.overview-facts { display: flex; flex-wrap: wrap; gap: 12px 24px; max-width: none; margin: 0; padding: 0; list-style: none; }
+.overview-facts li { display: grid; gap: 2px; min-width: 120px; }
+.overview-facts b { min-height: 1.5em; color: var(--pv-ink); font: 400 12px/1.5 var(--pv-mono); font-variant-numeric: tabular-nums; }
+.overview-facts span { color: var(--pv-ink-2); font-size: 14px; }
+.overview-go { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+#observablehq-main .overview-go a { display: inline-flex; align-items: center; min-height: 40px; padding: 8px 14px; border: 1px solid var(--pv-ink); color: var(--pv-ink); text-decoration: none; }
+#observablehq-main .overview-go a:hover { background: var(--pv-ink); color: var(--pv-paper); }
+#observablehq-main .overview-go a:focus-visible { outline: 2px solid var(--pv-coral-ink); outline-offset: 3px; }
+
+.overview-engine { padding-block: 48px; border-top: 1px solid var(--pv-line); }
+#observablehq-main .overview-engine__title, #observablehq-main .overview-clock__title { max-width: none; margin: 0; color: var(--pv-ink); font: 400 clamp(24px, 2.2vw, 32px)/1.1 var(--pv-sans); letter-spacing: -.03em; }
+#observablehq-main .overview-engine__lead, #observablehq-main .overview-engine__types { max-width: 78ch; margin: 12px 0 0; color: var(--pv-ink-2); }
+#observablehq-main .overview-engine__types { min-height: 1.5em; font: 400 12px/1.6 var(--pv-mono); font-variant-numeric: tabular-nums; }
+.overview-pipeline { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 32px; max-width: none; margin: 28px 0 0; padding: 0; list-style: none; }
+.overview-pipe { padding: 20px 0; border-top: 1px solid var(--pv-line); }
+#observablehq-main .overview-pipe h3 { margin: 0; color: var(--pv-ink); font: 500 18px/1.3 var(--pv-sans); }
+#observablehq-main .overview-pipe p { max-width: 68ch; margin: 8px 0 0; color: var(--pv-ink-2); font-size: 15px; line-height: 1.55; }
+#observablehq-main .overview-pipe .overview-pipe__also { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--pv-line); font-size: 14px; }
+.overview-pipe a { color: var(--pv-coral-ink); }
+
+.overview-clock { width: 100%; max-width: none; padding-block: 40px 48px; background: var(--pv-night); color: var(--pv-on-dark); }
+.overview-clock__inner { width: min(1248px, 100%); margin-inline: auto; padding-inline: var(--pv-gut); }
+#observablehq-main .overview-clock__title { color: var(--pv-on-dark); }
+#observablehq-main .overview-clock__text { max-width: 70ch; margin: 10px 0 0; color: var(--pv-credit); }
+.overview-chart { margin-top: 20px; overflow-x: auto; }
+.overview-chart__frame { min-width: 620px; aspect-ratio: 1000 / 260; }
+.overview-chart svg { display: block; width: 100%; height: auto; }
+.overview-chart__axis, .overview-chart__tick, .overview-chart__stem { fill: none; stroke: var(--pv-on-dark-line); stroke-width: 1.5; }
+.overview-chart__axis { stroke: var(--pv-on-dark); stroke-width: 2; }
+.overview-chart__mark-0 { stroke: var(--pv-line); fill: var(--pv-line); }
+.overview-chart__mark-1 { stroke: var(--pv-coral); fill: var(--pv-coral); }
+.overview-chart__mark-2 { stroke: var(--pv-gold); fill: var(--pv-gold); }
+.overview-chart__mark-3 { stroke: var(--pv-slate-2); fill: var(--pv-slate-2); }
+.overview-chart__mark-4 { stroke: var(--pv-on-dark); fill: var(--pv-on-dark); }
+.overview-chart__label, .overview-chart__job, .overview-chart__sub { fill: var(--pv-on-dark); font-family: var(--pv-sans); }
+.overview-chart__label { font-size: 13px; }
+.overview-chart__job { font-size: 15px; font-weight: 600; }
+.overview-chart__sub { font-size: 12px; fill: var(--pv-credit); }
+.overview-notes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--pv-on-dark-line); }
+#observablehq-main .overview-notes h3 { margin: 0; color: var(--pv-on-dark); font: 500 16px/1.35 var(--pv-sans); }
+#observablehq-main .overview-notes p { max-width: 60ch; margin: 8px 0 0; color: var(--pv-credit); font-size: 14px; }
+.overview-clock a, .overview-clock a:visited { color: var(--pv-mint); text-underline-offset: 3px; }
+.overview-refresh { min-height: 1.5em; font: 400 12px/1.5 var(--pv-mono); font-variant-numeric: tabular-nums; }
+
+@media (max-width: 56rem) {
+  .overview-hero__grid { grid-template-columns: minmax(0, 1fr) minmax(200px, .7fr); gap: 28px; }
+  .overview-task { grid-template-columns: minmax(0, 1fr) minmax(220px, .9fr); gap: 24px; }
 }
-
-/* VD-30: the map intro (index.md). Each plane is its own group, so its California clip travels with it.
-   The JS adds transforms only while the intro runs and removes them afterwards, so the finished map has
-   none. During the intro the hero clips to its own box, so planes cannot widen the page. This clip is not
-   permanent: the site-search listbox is a child of the hero, and a permanent clip would cut it off. */
-.overview-hero.is-map-intro {
-  overflow: clip;
-}
-
-/* Task bands: swatch, title, text, facts and the Explore links. Each band has a 1px rule on top
-   that bleeds to the viewport (a pseudo-element with the same 100vmax paint, so no layout width). */
-.overview-band {
-  padding-block: clamp(1.75rem, 3.5vw, 3.25rem);
-  background: var(--atlas-page);
-  box-shadow: 0 0 0 100vmax var(--atlas-page);
-}
-
-.overview-band::before {
-  content: "";
-  position: absolute;
-  inset: 0 0 auto;
-  height: 1px;
-  background: var(--atlas-line);
-  box-shadow: 0 0 0 100vmax var(--atlas-line);
-  clip-path: inset(0 -100vmax);
-}
-
-.overview-band__grid {
-  display: grid;
-  grid-template-columns: minmax(11rem, 18.75rem) minmax(0, 1fr);
-  gap: clamp(1.25rem, 4vw, 3.5rem);
-}
-
-.overview-band__swatch {
-  position: relative;
-  min-height: 13.75rem;
-  overflow: hidden;
-  background: var(--c);
-}
-
-.overview-band__swatch svg {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-}
-
-#observablehq-main .overview-band__title {
-  margin: 0;
-  color: var(--atlas-ink);
-  font-family: var(--atlas-font-display);
-  font-size: clamp(1.9rem, 1.4rem + 1.8vw, 2.75rem);
-  font-weight: 800;
-  font-stretch: 90%;
-  line-height: 1.02;
-  letter-spacing: -0.02em;
-  text-wrap: balance;
-}
-
-#observablehq-main .overview-band__text {
-  max-width: 62ch;
-  margin: 0.875rem 0 0;
-}
-
-/* Facts reserve one line per number (min-height on the figure, min-width on its digits), so a live
-   value does not reflow the band. */
-.overview-facts {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.875rem 2.5rem;
-  max-width: none;
-  margin: 1.375rem 0 0;
-  padding: 0;
-  list-style: none;
-}
-
-.overview-facts li {
-  display: grid;
-  min-width: 0;
-  gap: 0.125rem;
-  margin: 0;
-}
-
-.overview-facts b {
-  min-width: 4.5ch;
-  min-height: 1em;
-  font: 800 2.25rem / 1 var(--atlas-font-display);
-  font-stretch: 85%;
-  font-variant-numeric: tabular-nums;
-}
-
-.overview-facts span {
-  color: var(--atlas-muted);
-}
-
-.overview-go {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.625rem;
-  margin-top: 1.5rem;
-}
-
-#observablehq-main .overview-go a,
-#observablehq-main .overview-go a:visited,
-#observablehq-main .overview-go a:hover {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.625rem;
-  min-height: 2.75rem;
-  padding: 0.6875rem 1rem;
-  border: 2px solid var(--atlas-ink);
-  color: var(--atlas-ink);
-  font-weight: 600;
-  text-decoration: none;
-}
-
-#observablehq-main .overview-go a:hover {
-  background: var(--atlas-ink);
-  color: var(--atlas-on-brand);
-}
-
-#observablehq-main .overview-go a::after {
-  content: "";
-  width: 0;
-  height: 0;
-  border-left: 7px solid var(--atlas-ink);
-  border-block: 5px solid transparent;
-}
-
-#observablehq-main .overview-go a:hover::after {
-  border-left-color: var(--c-arrow, var(--c));
-}
-
-/* How the Atlas stays current: the dark schedule section. */
-.overview-clock {
-  padding-block: clamp(2.25rem, 5vw, 4rem);
-  background: var(--atlas-ink);
-  color: var(--atlas-on-brand);
-  box-shadow: 0 0 0 100vmax var(--atlas-ink);
-}
-
-#observablehq-main .overview-clock__title {
-  margin: 0;
-  color: var(--atlas-on-brand);
-  font-family: var(--atlas-font-display);
-  font-size: clamp(1.9rem, 1.4rem + 1.8vw, 2.75rem);
-  font-weight: 800;
-  font-stretch: 90%;
-  line-height: 1.02;
-  letter-spacing: -0.02em;
-}
-
-#observablehq-main .overview-clock__text {
-  max-width: 62ch;
-  margin: 0.875rem 0 0;
-  color: var(--atlas-on-brand-muted);
-}
-
-/* The chart frame has the chart's own aspect ratio and a 760 px floor, so the SVG is sized before
-   the script draws it and the notes below do not move. The wrapper scrolls on narrow screens. */
-.overview-chart {
-  margin-top: 1.625rem;
-  overflow-x: auto;
-}
-
-.overview-chart__frame {
-  width: 100%;
-  min-width: 760px;
-  aspect-ratio: 1000 / 260;
-}
-
-.overview-chart svg {
-  display: block;
-  width: 100%;
-  height: 100%;
-}
-
-.overview-chart text {
-  fill: var(--atlas-on-brand);
-  font-family: var(--atlas-font-display);
-}
-
-.overview-notes {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
-  gap: 1.125rem 2.5rem;
-  margin-top: 1.875rem;
-  padding-top: 1.5rem;
-  border-top: 1px solid var(--atlas-faint);
-}
-
-.overview-notes h3 {
-  margin: 0 0 0.375rem;
-  color: var(--atlas-on-brand);
-  font: 700 1.15rem / 1.2 var(--atlas-font-display);
-}
-
-#observablehq-main .overview-notes p {
-  margin: 0;
-  max-width: none;
-  color: var(--atlas-on-brand-muted);
-}
-
-#observablehq-main .overview-notes .stat-note {
-  margin-top: 0.5rem;
-  font-size: var(--atlas-type-small-size);
-  line-height: 1.45;
-}
-
-#observablehq-main .overview-notes .overview-refresh {
-  min-height: 1.5em;
-  margin-top: 0.5rem;
-}
-
-/* A 24 px hit area for the inline "Read the methods" and "glossary" links (WCAG 2.5.8). */
-#observablehq-main .overview-notes a {
-  display: inline-flex;
-  align-items: center;
-  min-height: 1.5rem;
-}
-
-#observablehq-main .overview-clock a,
-#observablehq-main .overview-clock a:visited {
-  color: var(--atlas-gold);
-  text-underline-offset: 3px;
-}
-
-@media (max-width: 64rem) {
-  .overview-hero__grid,
-  .overview-band__grid {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
-  .overview-figure {
-    justify-self: center;
-    width: 100%;
-    max-width: 30rem;
-  }
-
-  .overview-band__swatch {
-    min-height: 7.5rem;
-  }
-}
-
 @media (max-width: 42rem) {
-  .overview-figure {
-    order: -1;
-    max-width: 26rem;
-  }
-
-  .overview-figure figcaption {
-    display: none;
-  }
+  .overview-hero { padding-block: 32px; }
+  .overview-hero__grid, .overview-task { grid-template-columns: minmax(0, 1fr); }
+  .overview-figure { justify-self: start; width: min(240px, 72vw); }
+  .overview-doors { margin-top: 24px; }
+  #observablehq-main .overview-door, #observablehq-main .overview-door:hover, #observablehq-main .overview-door:focus-visible { grid-template-columns: 8px minmax(0, 1fr); gap: 10px; }
+  .overview-door__swatch { width: 8px; height: 22px; }
+  .overview-door__count { grid-column: 2; text-align: left; }
+  .overview-task { gap: 12px; padding-block: 22px; }
+  .overview-engine { padding-block: 32px; }
+  .overview-pipeline { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .overview-notes { grid-template-columns: minmax(0, 1fr); gap: 18px; }
 }
-
-@media (max-width: 26rem) {
-  #observablehq-main .overview-door,
-  #observablehq-main .overview-door:hover,
-  #observablehq-main .overview-door:focus-visible {
-    grid-template-columns: 1.375rem minmax(0, 1fr);
-    padding-right: 2.5rem;
-  }
-
-  .overview-door__swatch {
-    width: 1.375rem;
-    height: 1.375rem;
-  }
-
-  .overview-door__count {
-    grid-column: 2;
-    text-align: left;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .overview-door,
-  .overview-door::after,
-  .overview-plane,
-  .overview-go a {
-    transition: none;
-    animation: none;
-  }
-}
-
-/* VD-SM: the Atlas entry page follows the live global app inside the regional shell. */
-body:has(.pv-region-header) .atlas-overview {
-  --overview-rule: var(--pv-line);
-  color: var(--pv-ink);
-  font-family: var(--pv-sans);
-}
-
-body:has(.pv-region-header) .atlas-overview :focus-visible {
-  outline: 2px solid var(--pv-coral-ink);
-  outline-offset: 3px;
-}
-
-body:has(.pv-region-header) .overview-hero,
-body:has(.pv-region-header) .overview-band,
-body:has(.pv-region-header) .overview-clock,
-body:has(.pv-region-header) .overview-engine {
-  clip-path: none;
-  box-shadow: none;
-}
-
-body:has(.pv-region-header) .overview-hero,
-body:has(.pv-region-header) .overview-band,
-body:has(.pv-region-header) .overview-engine {
-  background: var(--pv-ground);
-}
-
-body:has(.pv-region-header) .overview-hero {
-  padding-block: 0 32px;
-}
-
-body:has(.pv-region-header) .overview-hero__grid {
-  grid-template-columns: minmax(0, 1.2fr) minmax(240px, .8fr);
-  gap: clamp(24px, 4vw, 56px);
-  align-items: start;
-}
-
-body:has(.pv-region-header) #observablehq-main .overview-title {
-  max-width: 16ch;
-  font: 400 clamp(36px, 4.4vw, 60px)/1.03 var(--pv-sans);
-  letter-spacing: -.03em;
-}
-
-body:has(.pv-region-header) #observablehq-main .overview-lead {
-  max-width: 62ch;
-  margin-top: 16px;
-  color: var(--pv-ink-2);
-  font-size: 17px;
-}
-
-body:has(.pv-region-header) .overview-doors {
-  margin-top: 28px;
-  border-top: 1px solid var(--pv-line);
-}
-
-body:has(.pv-region-header) #observablehq-main .overview-door,
-body:has(.pv-region-header) #observablehq-main .overview-door:hover,
-body:has(.pv-region-header) #observablehq-main .overview-door:focus-visible {
-  grid-template-columns: 12px minmax(0, 1fr) minmax(7rem, max-content);
-  gap: 14px;
-  min-height: 56px;
-  padding: 8px 0;
-  border-color: var(--pv-line);
-  background: transparent;
-  color: var(--pv-ink);
-}
-
-body:has(.pv-region-header) .overview-door__swatch {
-  width: 8px;
-  height: 28px;
-}
-
-body:has(.pv-region-header) .overview-door__task {
-  font: 400 17px/1.4 var(--pv-sans);
-  letter-spacing: 0;
-}
-
-body:has(.pv-region-header) .overview-door__count {
-  color: var(--pv-ink-2);
-  font: 400 12px/1.5 var(--pv-mono);
-}
-
-body:has(.pv-region-header) .overview-door::after { display: none; }
-body:has(.pv-region-header) .overview-door:hover .overview-door__task,
-body:has(.pv-region-header) .overview-door:focus-visible .overview-door__task { text-decoration: underline; text-underline-offset: 4px; }
-
-body:has(.pv-region-header) .overview-search {
-  max-width: 620px;
-  margin-top: 24px;
-}
-
-body:has(.pv-region-header) .overview-caps {
-  color: var(--pv-ink-2);
-  font: 600 13px/1.45 var(--pv-sans);
-  letter-spacing: 0;
-  text-transform: none;
-}
-
-body:has(.pv-region-header) .overview-search input {
-  min-height: 44px;
-  border: 1px solid var(--pv-line);
-  border-radius: 0;
-  background: var(--pv-paper);
-  font: 400 15px/1.3 var(--pv-sans);
-}
-
-body:has(.pv-region-header) .overview-search input::placeholder { color: var(--pv-ink-2); }
-body:has(.pv-region-header) .overview-search input:focus-visible { outline: 2px solid var(--pv-coral-ink); outline-offset: 2px; }
-
-body:has(.pv-region-header) .overview-search button {
-  min-height: 44px;
-  border: 1px solid var(--pv-ink);
-  background: var(--pv-ink);
-  color: var(--pv-paper);
-  font: 400 15px/1.2 var(--pv-sans);
-  letter-spacing: 0;
-  text-transform: none;
-}
-
-body:has(.pv-region-header) .overview-search button:hover { background: var(--pv-coral-ink); }
-body:has(.pv-region-header) .overview-figure { align-self: center; width: 100%; max-width: 390px; justify-self: end; }
-body:has(.pv-region-header) .overview-figure figcaption { writing-mode: horizontal-tb; color: var(--pv-ink-2); }
-body:has(.pv-region-header) .overview-plane[data-plane="people"] { fill: var(--pv-slate); }
-body:has(.pv-region-header) .overview-plane[data-plane="water"] { fill: var(--pv-mint); }
-body:has(.pv-region-header) .overview-plane[data-plane="money"] { fill: var(--pv-gold); }
-body:has(.pv-region-header) .overview-plane[data-plane="evidence"] { fill: var(--pv-ink); }
-body:has(.pv-region-header) .overview-figure.has-lit .overview-plane:not(.is-lit) { fill: var(--pv-line); }
-body:has(.pv-region-header) .overview-figure .overview-piece[data-plane="people"] > path { fill: var(--pv-coral); }
-
-body:has(.pv-region-header) .overview-band,
-body:has(.pv-region-header) .overview-engine,
-body:has(.pv-region-header) .overview-clock {
-  padding-block: 32px;
-  border-top: 1px solid var(--pv-line);
-}
-
-body:has(.pv-region-header) .overview-band::before { display: none; }
-body:has(.pv-region-header) .overview-band__swatch { min-height: 0; height: 130px; background: var(--pv-paper); }
-body:has(.pv-region-header) #observablehq-main .overview-band__title,
-body:has(.pv-region-header) #observablehq-main .overview-engine__title,
-body:has(.pv-region-header) #observablehq-main .overview-clock__title {
-  color: var(--pv-ink);
-  font: 400 clamp(24px, 2.2vw, 32px)/1.1 var(--pv-sans);
-  letter-spacing: -.03em;
-}
-
-body:has(.pv-region-header) #observablehq-main .overview-band__text,
-body:has(.pv-region-header) #observablehq-main .overview-engine__lead { color: var(--pv-ink-2); }
-body:has(.pv-region-header) .overview-facts b { color: var(--pv-ink); font: 400 12px/1.5 var(--pv-mono); }
-body:has(.pv-region-header) .overview-facts span { color: var(--pv-ink-2); font-size: 14px; }
-body:has(.pv-region-header) #observablehq-main .overview-go a,
-body:has(.pv-region-header) #observablehq-main .overview-go a:visited,
-body:has(.pv-region-header) #observablehq-main .overview-go a:hover {
-  min-height: 40px;
-  border: 1px solid var(--pv-ink);
-  color: var(--pv-ink);
-  font-weight: 400;
-}
-
-body:has(.pv-region-header) #observablehq-main .overview-go a:hover { background: var(--pv-ink); color: var(--pv-paper); }
-body:has(.pv-region-header) #observablehq-main .overview-go a::after { border-left-color: currentColor; }
-body:has(.pv-region-header) .overview-clock { background: var(--pv-night); color: var(--pv-on-dark); }
-body:has(.pv-region-header) #observablehq-main .overview-clock__title { color: var(--pv-on-dark); }
-body:has(.pv-region-header) #observablehq-main .overview-clock__text,
-body:has(.pv-region-header) #observablehq-main .overview-notes p { color: var(--pv-credit); }
-body:has(.pv-region-header) .overview-chart text { fill: var(--pv-on-dark); font-family: var(--pv-sans); }
-body:has(.pv-region-header) .overview-notes { border-color: var(--pv-on-dark-line); }
-body:has(.pv-region-header) .overview-notes h3 { color: var(--pv-on-dark); font: 500 17px/1.3 var(--pv-sans); }
-body:has(.pv-region-header) .overview-clock a,
-body:has(.pv-region-header) .overview-clock a:visited { color: var(--pv-mint); }
-body:has(.pv-region-header) .overview-pipe { border: 1px solid var(--pv-line); border-top-width: 1px; background: var(--pv-paper); transition: none; }
-body:has(.pv-region-header) .overview-pipe:hover,
-body:has(.pv-region-header) .overview-pipe:focus-within { box-shadow: none; transform: none; }
-body:has(.pv-region-header) .overview-pipe__n { background: var(--c); color: var(--pv-ink); font: 500 14px/1 var(--pv-sans); }
-body:has(.pv-region-header) #observablehq-main .overview-pipe h3 { font: 500 17px/1.3 var(--pv-sans); }
-body:has(.pv-region-header) #observablehq-main .overview-pipe .overview-pipe__also { color: var(--pv-ink-2); }
-
-@media (max-width: 64rem) {
-  body:has(.pv-region-header) .overview-hero__grid { grid-template-columns: minmax(0, 1fr) minmax(220px, .7fr); }
-}
-
-@media (max-width: 42rem) {
-  body:has(.pv-region-header) .overview-hero__grid { grid-template-columns: minmax(0, 1fr); }
-  body:has(.pv-region-header) .overview-figure { order: 1; justify-self: start; max-width: 240px; margin-top: 24px; }
-  body:has(.pv-region-header) .overview-figure figcaption { display: block; }
-}
-
-@media (max-width: 26rem) {
-  body:has(.pv-region-header) #observablehq-main .overview-door,
-  body:has(.pv-region-header) #observablehq-main .overview-door:hover,
-  body:has(.pv-region-header) #observablehq-main .overview-door:focus-visible { grid-template-columns: 8px minmax(0, 1fr); padding-right: 0; }
-  body:has(.pv-region-header) .overview-door__count { grid-column: 2; text-align: left; }
-}
-
-/* VD-27 (owner 2026-11-17): what the pipeline does, before the schedule. Four numbered task planes. */
-.overview-engine {
-  padding-block: clamp(2.25rem, 5vw, 4rem);
-  background: var(--atlas-surface);
-  box-shadow: 0 0 0 100vmax var(--atlas-surface);
-  clip-path: inset(0 -100vmax);
-}
-
-.overview-engine__head {
-  max-width: none;
-}
-
-#observablehq-main .overview-engine__title {
-  max-width: none;
-  margin: 0.25rem 0 0;
-  font-family: var(--atlas-font-display);
-  font-size: clamp(1.9rem, 1.4rem + 1.8vw, 2.75rem);
-  font-weight: 800;
-  line-height: 1.05;
-}
-
-#observablehq-main .overview-engine__lead,
-#observablehq-main .overview-engine__types {
-  max-width: none;
-  margin: 0.875rem 0 0;
-  font-size: 1.08rem;
-}
-
-#observablehq-main .overview-engine__types {
-  min-height: 1.5em;
-  color: var(--atlas-muted);
-  font-size: var(--atlas-type-small-size);
-  font-variant-numeric: tabular-nums;
-}
-
-.overview-pipeline {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(14.5rem, 1fr));
-  gap: var(--atlas-space-4);
-  margin: var(--atlas-space-8) 0 0;
-  padding: 0;
-  list-style: none;
-}
-
-.overview-pipe {
-  position: relative;
-  padding: var(--atlas-space-6) var(--atlas-space-5) var(--atlas-space-5);
-  border: 1px solid var(--atlas-line);
-  border-top: 6px solid var(--c);
-  background: var(--atlas-page);
-  transition: transform 160ms ease-out, box-shadow 160ms ease-out;
-}
-
-.overview-pipe:hover,
-.overview-pipe:focus-within {
-  box-shadow: 6px 6px 0 var(--c);
-  transform: translate(-3px, -3px);
-}
-
-.overview-pipe__n {
-  position: absolute;
-  top: var(--atlas-space-4);
-  right: var(--atlas-space-4);
-  display: grid;
-  width: 2rem;
-  height: 2rem;
-  place-items: center;
-  background: var(--c);
-  color: var(--atlas-on-brand);
-  font: 800 1rem / 1 var(--atlas-font-display);
-}
-
-.overview-pipe[style*="task-money"] .overview-pipe__n {
-  color: var(--atlas-ink);
-}
-
-#observablehq-main .overview-pipe h3 {
-  margin: 0 2.5rem var(--atlas-space-2) 0;
-  font: 800 1.3rem / 1.15 var(--atlas-font-display);
-}
-
-#observablehq-main .overview-pipe p {
-  max-width: none;
-  margin: 0;
-  font-size: 0.95rem;
-  line-height: 1.5;
-}
-
-#observablehq-main .overview-pipe .overview-pipe__also {
-  margin-top: var(--atlas-space-3);
-  padding-top: var(--atlas-space-3);
-  border-top: 1px solid var(--atlas-line);
-  color: var(--atlas-muted);
-  font-size: var(--atlas-type-small-size);
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .overview-pipe {
-    transition: none;
-  }
-
-  .overview-pipe:hover,
-  .overview-pipe:focus-within {
-    transform: none;
-  }
-}
-
-#observablehq-main .overview-pipeline {
-  max-width: none;
-}
-
-#observablehq-main .overview-pipe a {
-  display: inline;
-  min-height: 0;
-}
+@media (prefers-reduced-motion: reduce) { .overview-plane { transition: none; } }

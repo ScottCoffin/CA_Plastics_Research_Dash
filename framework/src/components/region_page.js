@@ -199,7 +199,7 @@ export function renderRegion(model, ambassadorsHref, knownIds = null) {
       `<span class="rg-list-count">${escapeHtml(formatCount(i.works))} works</span></li>`;
   }).join("") + `</ol>` : `<p class="rg-state">No institutions listed yet.</p>`)
     + (knownIds ? `<p class="rg-state"><a href="./institutions">See all institutions</a></p>` : "");
-  const researcherList = researchers.length ? `<ol class="rg-list">` + researchers.map((r) => {
+  const authorList = researchers.length ? `<ol class="rg-list">` + researchers.map((r) => {
     const url = openalexAuthorUrl(r.id);
     const name = escapeHtml(publicText(r.name || "Unnamed author"));
     // Region authors with an author file (two or more region works, GP-2) link to the region profile.
@@ -208,7 +208,7 @@ export function renderRegion(model, ambassadorsHref, knownIds = null) {
     const link = profile ? `<a href="${escapeHtml(profile)}">${name}</a>` : url ? `<a href="${escapeHtml(url)}" rel="noreferrer">${name}</a>` : name;
     return `<li><span class="rg-list-name">${link}</span>` +
       `<span class="rg-list-count">${escapeHtml(formatCount(r.works))} works</span></li>`;
-  }).join("") + `</ol>` : `<p class="rg-state">No researchers listed yet.</p>`;
+  }).join("") + `</ol>` : `<p class="rg-state">No authors listed yet.</p>`;
   const partnerList = partners.length ? `<ol class="rg-list">` + partners.map((p) =>
     `<li><span class="rg-list-name">${escapeHtml(publicText(p.name || p.iso || ""))}</span>` +
     `<span class="rg-list-count">${escapeHtml(formatCount(p.works))} works</span></li>`).join("") + `</ol>`
@@ -236,8 +236,8 @@ export function renderRegion(model, ambassadorsHref, knownIds = null) {
     VIEW_TOGGLE("topics", topics.length ? barListHtml(topics, (t) => publicText(t.name || t.id || ""), (t) => Number(t.count) || 0) : `<p class="rg-state">No topics yet.</p>`, topicTable) +
     `</section>` +
     `<section class="rg-block" aria-labelledby="rg-inst-h"><h2 id="rg-inst-h">Top institutions</h2>${instList}</section>` +
-    `<section class="rg-block" aria-labelledby="rg-res-h"><h2 id="rg-res-h">Top researchers</h2>` +
-    `<p class="rg-note">Public names from OpenAlex, ranked by works with an author in this region. Each name links to the OpenAlex author page.</p>${researcherList}${networkLink}</section>` +
+    `<section class="rg-block" aria-labelledby="rg-res-h"><h2 id="rg-res-h">Top authors</h2>` +
+    `<p class="rg-note">Public author names from OpenAlex, ranked by works in this region. Each name links to the OpenAlex author page.</p>${authorList}${networkLink}</section>` +
     `<section class="rg-block" aria-labelledby="rg-part-h"><h2 id="rg-part-h">Partner countries</h2>` +
     `<p class="rg-note">Countries most often on the same works.</p>${partnerList}</section>` +
     `<div class="rg-local" aria-label="Local sections">` +
@@ -270,8 +270,38 @@ async function regionInstitutionIds(slug) {
   }
 }
 
+function ensureRegionMenuFilter(details) {
+  const list = details?.querySelector("ul");
+  if (!list) return;
+  if (!list.querySelector("[data-region-filter]")) {
+    const row = document.createElement("li");
+    row.className = "rg-regions-find";
+    const label = document.createElement("label");
+    label.htmlFor = "rg-regions-q";
+    label.textContent = "Find a region";
+    const input = document.createElement("input");
+    input.type = "search";
+    input.id = "rg-regions-q";
+    input.autocomplete = "off";
+    input.dataset.regionFilter = "";
+    row.append(label, input);
+    list.prepend(row);
+  }
+  if (!list.querySelector(".rg-regions-none")) {
+    const row = document.createElement("li");
+    row.className = "rg-regions-none";
+    row.hidden = true;
+    row.textContent = "No region matches.";
+    list.append(row);
+  }
+}
+
 export async function mountRegion(root, slug) {
-  if (typeof document !== "undefined") mountRegionMenu(document.querySelector(".rg-regions"));
+  if (typeof document !== "undefined") {
+    const menu = document.querySelector(".rg-regions");
+    ensureRegionMenuFilter(menu);
+    mountRegionMenu(menu);
+  }
   root.innerHTML = LOADING;
   root.onclick = onToggle;
   let model = null;

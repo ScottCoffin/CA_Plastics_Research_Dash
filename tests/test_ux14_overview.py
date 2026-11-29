@@ -65,8 +65,10 @@ def test_pages_render_time_element_and_start_row() -> None:
     about = (SRC / "california" / "about.md").read_text(encoding="utf-8")
     for text in (index, about):
         assert "<time datetime=${snapshot.refreshIso}>" in text
-    # VD-25: the Start here row became the four door rows beside the California figure.
-    assert '<ul class="overview-doors" aria-label="Start here">' in index
+    # Slice 6 keeps the four linked task rows and the reusable California map.
+    assert (
+        '<nav class="overview-doors" aria-label="Start with a California research topic">' in index
+    )
     for href in ("./authors", "./funding", "./monitoring", "./evidence"):
         assert 'class="overview-door" data-plane=' in index
-        assert f'href="{href}" style="--c: var(--atlas-task-' in index
+        assert f'href="{href}"' in index
