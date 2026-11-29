@@ -1,96 +1,96 @@
 /* Evidence map publication table (EV-TABLE). Every rule is scoped to .ev-table-root or .ev-recent.
- * Light theme only; text and controls meet 4.5:1 against their backgrounds. Chip colours come from
+ * Chip colours come from
  * topics.js (.topic-chip) and are injected separately. */
-.ev-table-root { color: var(--atlas-text); font-size: 0.95rem; max-width: 100%; }
+.ev-table-root { color: var(--pv-ink); font-size: 0.95rem; max-width: 100%; }
 .ev-table-root .ev-table-tools { display: flex; flex-wrap: wrap; gap: 0.6rem 0.9rem; align-items: flex-end; margin: 0 0 0.75rem; }
-.ev-table-root .ev-field { display: flex; flex-direction: column; gap: 0.2rem; font-size: 0.85rem; font-weight: 600; color: var(--atlas-muted); }
+.ev-table-root .ev-field { display: flex; flex-direction: column; gap: 0.2rem; font-size: 0.85rem; font-weight: 600; color: var(--pv-ink-2); }
 .ev-table-root .ev-field input, .ev-table-root .ev-field select {
   font: inherit; font-weight: 400; min-height: 2.1rem; padding: 0.3rem 0.5rem;
-  border: 1px solid var(--atlas-boundary); border-radius: var(--atlas-radius-control); background: var(--atlas-surface); color: var(--atlas-text);
+  border: 1px solid var(--pv-ink); border-radius: 0; background: var(--pv-paper); color: var(--pv-ink);
 }
 .ev-table-root .ev-field-search input { min-width: 14rem; }
 .ev-table-root .ev-field input[type="number"] { width: 7.5rem; }
-.ev-table-root .ev-check { display: flex; align-items: center; gap: 0.35rem; min-height: 2.1rem; font-size: 0.9rem; color: var(--atlas-text); }
+.ev-table-root .ev-check { display: flex; align-items: center; gap: 0.35rem; min-height: 2.1rem; font-size: 0.9rem; color: var(--pv-ink); }
 .ev-table-root .ev-check input[type="checkbox"] {
   flex: 0 0 auto; width: 1.5rem; height: 1.5rem; min-width: 1.5rem; min-height: 1.5rem; margin: 0;
 }
 .ev-table-root .ev-btn {
-  font: inherit; font-size: 0.9rem; min-height: 2.1rem; padding: 0.35rem 0.8rem; border-radius: var(--atlas-radius-control);
-  border: 1px solid var(--atlas-brand); background: var(--atlas-surface); color: var(--atlas-brand); cursor: pointer;
+  font: inherit; font-size: 0.9rem; min-height: 2.1rem; padding: 0.35rem 0.8rem; border-radius: 0;
+  border: 1px solid var(--pv-ink); background: var(--pv-paper); color: var(--pv-ink); cursor: pointer;
 }
-.ev-table-root .ev-btn:hover:not(:disabled) { background: var(--atlas-brand-wash); }
-.ev-table-root .ev-btn:disabled { color: var(--atlas-faint); border-color: var(--atlas-boundary); cursor: default; }
-.ev-table-root :focus-visible { outline: 3px solid var(--atlas-accent); outline-offset: 2px; }
-.ev-table-root .ev-status { margin: 0.25rem 0 0.5rem; color: var(--atlas-muted); font-size: 0.9rem; }
-.ev-table-root .ev-hint { margin: 0 0 0.6rem; color: var(--atlas-muted); font-size: 0.9rem; }
-.ev-table-root .ev-table-scroll { overflow-x: auto; border: 1px solid var(--atlas-line); border-radius: var(--atlas-radius-card); }
-.ev-table-root table.ev-works { width: 100%; min-width: 52rem; border-collapse: collapse; background: var(--atlas-surface); }
-.ev-table-root caption { caption-side: top; text-align: left; padding: 0.5rem 0.75rem; font-weight: 600; color: var(--atlas-text); }
-.ev-table-root th, .ev-table-root td { text-align: left; vertical-align: top; padding: 0.55rem 0.7rem; border-bottom: 1px solid var(--atlas-line); }
-.ev-table-root th { background: var(--atlas-sunken); font-size: 0.85rem; color: var(--atlas-text); white-space: nowrap; }
-.ev-table-root .ev-sort { font: inherit; font-weight: 700; min-height: 24px; padding: 0; border: 0; background: none; color: var(--atlas-text); cursor: pointer; }
+.ev-table-root .ev-btn:hover:not(:disabled) { background: var(--pv-wash); }
+.ev-table-root .ev-btn:disabled { color: var(--pv-ink-2); border-color: var(--pv-ink); cursor: default; }
+.ev-table-root :focus-visible { outline: 2px solid var(--pv-coral-ink); outline-offset: 3px; }
+.ev-table-root .ev-status { margin: 0.25rem 0 0.5rem; color: var(--pv-ink-2); font-size: 0.9rem; }
+.ev-table-root .ev-hint { margin: 0 0 0.6rem; color: var(--pv-ink-2); font-size: 0.9rem; }
+.ev-table-root .ev-table-scroll { overflow-x: auto; border: 1px solid var(--pv-line); border-radius: 0; }
+.ev-table-root table.ev-works { width: 100%; min-width: 52rem; border-collapse: collapse; background: var(--pv-paper); }
+.ev-table-root caption { caption-side: top; text-align: left; padding: 0.5rem 0.75rem; font-weight: 600; color: var(--pv-ink); }
+.ev-table-root th, .ev-table-root td { text-align: left; vertical-align: top; padding: 0.55rem 0.7rem; border-bottom: 1px solid var(--pv-line); }
+.ev-table-root th { background: var(--pv-ground); font-size: 0.85rem; color: var(--pv-ink); white-space: nowrap; }
+.ev-table-root .ev-sort { font: inherit; font-weight: 700; min-height: 24px; padding: 0; border: 0; background: none; color: var(--pv-ink); cursor: pointer; }
 .ev-table-root th[aria-sort="ascending"] .ev-sort::after { content: " \25B2"; }
 .ev-table-root th[aria-sort="descending"] .ev-sort::after { content: " \25BC"; }
 .ev-table-root .num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .ev-table-root td .topic-chips { min-width: 9rem; }
 .ev-table-root .ev-title { font-weight: 600; }
-.ev-table-root .ev-authors { margin-top: 0.2rem; font-size: 0.85rem; color: var(--atlas-muted); }
+.ev-table-root .ev-authors { margin-top: 0.2rem; font-size: 0.85rem; color: var(--pv-ink-2); }
 .ev-table-root .ev-badge {
-  display: inline-block; margin-left: 0.35rem; padding: 0.05rem 0.4rem; border-radius: var(--atlas-radius-control);
-  background: var(--atlas-accent); color: var(--atlas-surface); font-size: 0.75rem; font-weight: 700; vertical-align: middle;
+  display: inline-block; margin-left: 0.35rem; padding: 0.05rem 0.4rem; border-radius: 0;
+  background: var(--pv-slate); color: var(--pv-paper); font-size: 0.75rem; font-weight: 600; vertical-align: middle;
 }
 .ev-table-root .ev-links { display: flex; flex-direction: column; gap: 0.25rem; }
 .ev-table-root a, .ev-recent a {
   display: inline-flex; align-items: center; min-width: 1.5rem; min-height: 1.5rem;
 }
-.ev-table-root a { color: var(--atlas-brand); }
+.ev-table-root a { color: var(--pv-coral-ink); }
 .ev-table-root details.ev-abstract { margin-top: 0.3rem; }
 .ev-table-root details.ev-abstract summary {
-  cursor: pointer; min-height: 1.5rem; padding-block: 0.1rem; font-size: 0.88rem; font-weight: 600; color: var(--atlas-brand);
+  cursor: pointer; min-height: 1.5rem; padding-block: 0.1rem; font-size: 0.88rem; font-weight: 600; color: var(--pv-coral-ink);
 }
-.ev-table-root .ev-abstract-text { max-width: 60ch; margin: 0.4rem 0 0; font-size: 0.88rem; line-height: 1.5; color: var(--atlas-text); }
-.ev-table-root .ev-no-abstract { margin: 0.3rem 0 0; font-size: 0.85rem; font-style: italic; color: var(--atlas-muted); }
-.ev-table-root .ev-empty { text-align: center; padding: 1rem; color: var(--atlas-muted); }
+.ev-table-root .ev-abstract-text { max-width: 60ch; margin: 0.4rem 0 0; font-size: 0.88rem; line-height: 1.5; color: var(--pv-ink); }
+.ev-table-root .ev-no-abstract { margin: 0.3rem 0 0; font-size: 0.85rem; font-style: italic; color: var(--pv-ink-2); }
+.ev-table-root .ev-empty { text-align: center; padding: 1rem; color: var(--pv-ink-2); }
 .ev-table-root .ev-sr-only {
   position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden;
   clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
 }
-.ev-table-root .ev-pager { display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center; justify-content: space-between; margin-top: 0.75rem; font-size: 0.9rem; color: var(--atlas-text); }
+.ev-table-root .ev-pager { display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center; justify-content: space-between; margin-top: 0.75rem; font-size: 0.9rem; color: var(--pv-ink); }
 .ev-recent {
   margin: 0 0 1rem;
 }
 .ev-recent[hidden] { display: none; }
 .ev-recent .ev-recent-title { margin: 0 0 0.3rem; font-size: 1.1rem; }
-.ev-recent .ev-recent-note { margin: 0; font-size: 0.9rem; color: var(--atlas-muted); }
+.ev-recent .ev-recent-note { margin: 0; font-size: 0.9rem; color: var(--pv-ink-2); }
 .ev-recent .ev-recent-list { margin: 0.4rem 0 0; padding-left: 1.1rem; }
 .ev-recent .ev-recent-list li { margin: 0.2rem 0; }
-.ev-recent a { color: var(--atlas-brand); }
-.ev-recent .ev-recent-meta { font-size: 0.88rem; color: var(--atlas-muted); }
+.ev-recent a { color: var(--pv-coral-ink); }
+.ev-recent .ev-recent-meta { font-size: 0.88rem; color: var(--pv-ink-2); }
 /* Full-width table: the title column gets room to read (owner 2026-11-12). */
 .ev-table-root td:has(> .ev-title) { min-width: 22rem; }
 /* Heatmap selection feedback stays a removable filter chip; selection and clear behavior live in
  * evidence.js and are unchanged here. */
 .ev-table-root.ev-table-selection {
   display: inline-flex; flex-wrap: wrap; gap: 0.35rem 0.6rem; align-items: center; max-width: 100%;
-  margin: 0 0 0.75rem; padding: 0.3rem 0.55rem; border: 1px solid var(--theme-foreground-faint);
-  border-radius: var(--atlas-radius-pill); background: var(--theme-background-alt); color: var(--theme-foreground); font-size: 0.9rem;
+  margin: 0 0 0.75rem; padding: 0.3rem 0.55rem; border: 1px solid var(--pv-line);
+  border-radius: 0; background: var(--pv-wash); color: var(--pv-ink); font-size: 0.9rem;
 }
 .ev-table-root.ev-table-selection[hidden] { display: none; }
 .ev-table-root.ev-table-selection .ev-table-selection-text { flex: 1 1 14rem; min-width: 0; }
 .ev-table-root.ev-table-selection button {
-  font: inherit; font-size: 0.85rem; min-height: 2rem; padding: 0.25rem 0.65rem; border-radius: var(--atlas-radius-pill);
-  border: 1px solid var(--theme-foreground-focus); background: var(--theme-background);
-  color: var(--theme-foreground-focus); cursor: pointer;
+  font: inherit; font-size: 0.85rem; min-height: 2rem; padding: 0.25rem 0.65rem; border-radius: 0;
+  border: 1px solid var(--pv-ink); background: var(--pv-paper);
+  color: var(--pv-ink); cursor: pointer;
 }
-.ev-table-root.ev-table-selection button:hover { background: var(--theme-foreground-faintest); }
-.ev-table-root.ev-table-selection button:focus-visible { outline: 3px solid var(--atlas-accent); outline-offset: 2px; }
+.ev-table-root.ev-table-selection button:hover { background: var(--pv-ground); }
+.ev-table-root.ev-table-selection button:focus-visible { outline: 2px solid var(--pv-coral-ink); outline-offset: 3px; }
 /* VD-34: the 2-yr mean citedness column. The help link is a small round "?" that opens its glossary entry. */
 .ev-table-root .ev-col-help {
   display: inline-flex; align-items: center; justify-content: center; min-width: 1.5rem; min-height: 1.5rem;
-  margin-inline-start: 0.25rem; border: 1px solid var(--atlas-brand); border-radius: 50%;
-  font-size: 0.8rem; font-weight: 700; color: var(--atlas-brand); text-decoration: none; vertical-align: middle;
+  margin-inline-start: 0.25rem; border: 1px solid var(--pv-ink); border-radius: 0;
+  font-size: 0.8rem; font-weight: 700; color: var(--pv-coral-ink); text-decoration: none; vertical-align: middle;
 }
-.ev-table-root .ev-col-help:hover { background: var(--atlas-brand-wash); }
+.ev-table-root .ev-col-help:hover { background: var(--pv-wash); }
 /* position: relative keeps the screen-reader text of an empty value inside the scroll wrapper; an absolutely
    positioned child of a static cell escapes the wrapper and widens the whole page at 390 px. */
-.ev-table-root .ev-none { color: var(--atlas-muted); position: relative; }
+.ev-table-root .ev-none { color: var(--pv-ink-2); position: relative; }

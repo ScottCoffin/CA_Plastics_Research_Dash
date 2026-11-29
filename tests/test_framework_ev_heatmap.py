@@ -96,9 +96,9 @@ def test_css_softens_only_unselected_cell_fills_and_rings_selected_ones() -> Non
         ":is(#ev-heatmap, .ev-heatmap).ev-heatmap-selecting .ev-heatmap-cell"
         ':not(:disabled):not([aria-pressed="true"])'
     ) in text
-    assert "background: var(--ev-heatmap-soft-fill); color: var(--atlas-text);" in text
+    assert "background: var(--ev-heatmap-soft-fill); color: var(--pv-ink);" in text
     assert "opacity: 0.45" not in text
-    assert "inset 0 0 0 3px var(--atlas-text)" in text
+    assert "inset 0 0 0 2px var(--pv-ink)" in text
     assert ".ev-heatmap-colbtn" in text
 
 

@@ -159,5 +159,5 @@ def test_zero_count_filter_labels_remain_opaque_and_readable() -> None:
     assert "#evidence-root .ev-option.ev-zero { opacity:" not in css
     assert (
         "#evidence-root .ev-option.ev-zero .ev-option-name,\n"
-        "#evidence-root .ev-option.ev-zero .ev-count { color: var(--theme-foreground-muted); }"
+        "#evidence-root .ev-option.ev-zero .ev-count { color: var(--pv-ink-2); }"
     ) in css

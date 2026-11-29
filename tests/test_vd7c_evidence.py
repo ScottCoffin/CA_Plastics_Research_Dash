@@ -121,7 +121,7 @@ def test_development_information_and_recent_items_use_callouts() -> None:
     assert "align-items: center" in info_link
     assert "padding-inline" not in info_link
     caution = _rule(css, "#evidence-root .ev-volume-callout > .volume-caption")
-    assert "color: var(--atlas-caution-ink)" in caution
+    assert "color: var(--pv-ink)" in caution
 
 
 def test_topic_filter_rows_get_decorative_colored_pattern_dots() -> None:
@@ -179,11 +179,11 @@ def test_ux30_banner_semantics_are_retained_with_filter_chip_presentation() -> N
     chip = re.search(r"\.ev-table-root\.ev-table-selection\s*\{([^}]*)\}", css, flags=re.DOTALL)
     assert chip is not None
     assert "display: inline-flex" in chip.group(1)
-    assert "border-radius: var(--atlas-radius-pill)" in chip.group(1)
-    assert "background: var(--theme-background-alt)" in chip.group(1)
+    assert "border-radius: 0" in chip.group(1)
+    assert "background: var(--pv-wash)" in chip.group(1)
     assert re.search(
         r"\.ev-table-root\.ev-table-selection button\s*\{[^}]*"
-        r"border-radius: var\(--atlas-radius-pill\)",
+        r"border-radius: 0",
         css,
         flags=re.DOTALL,
     )
