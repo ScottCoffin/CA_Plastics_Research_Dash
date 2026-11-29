@@ -149,6 +149,14 @@
   background: var(--atlas-brand);
   color: var(--atlas-on-brand);
 }
+/* The PV shell link rule has two ID selectors and otherwise overrides the button text. */
+body:has(.pv-region-header) #observablehq-main #experts-root a.button-link,
+body:has(.pv-region-header) #observablehq-main #experts-root a.button-link:visited,
+body:has(.pv-region-header) #observablehq-main #experts-root a.button-link:hover,
+body:has(.pv-region-header) #observablehq-main #experts-root a.button-link:focus-visible {
+  background: var(--pv-ink);
+  color: var(--pv-paper);
+}
 
 @media (max-width: 62rem) {
   #experts-root .expert-primary-filters,

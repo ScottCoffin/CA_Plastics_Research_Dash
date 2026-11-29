@@ -192,6 +192,34 @@ def test_render_rejects_unknown_placeholder() -> None:
         BRR.render_page("{{nope}}", region, (region,))
 
 
+def test_render_page_selects_california_and_region_blocks() -> None:
+    template = "{{#if california}}\nCalifornia\n{{/if}}\n{{#if region}}\n{{name}}\n{{/if}}\n"
+    california = AtlasRegion("california", "California", templated=False)
+    norway = AtlasRegion("norway", "Norway", templated=True)
+    assert BRR.render_page(template, california, (california, norway)) == "California\n"
+    assert BRR.render_page(template, norway, (california, norway)) == "Norway\n"
+
+
+def test_california_template_opt_in_is_per_page(tmp_path: Path) -> None:
+    root = make_tree(tmp_path)
+    templates = root / "framework" / "region_templates"
+    (templates / "authors.md").write_text(
+        "<!-- california-template: true -->\n"
+        "{{#if california}}\nCA\n{{/if}}\n"
+        "{{#if region}}\n{{name}}\n{{/if}}\n",
+        encoding="utf-8",
+    )
+    (templates / "about.md").write_text("{{name}} about\n", encoding="utf-8")
+
+    outputs = BRR.expected_outputs(root)
+    california_authors = root / "framework" / "src" / "california" / "authors.md"
+    norway_authors = root / "framework" / "src" / "norway" / "authors.md"
+    california_about = root / "framework" / "src" / "california" / "about.md"
+    assert outputs[california_authors].replace("\r\n", "\n") == "CA\n"
+    assert outputs[norway_authors].replace("\r\n", "\n") == "Norway\n"
+    assert california_about not in outputs
+
+
 def test_registry_js_lists_every_region_and_route() -> None:
     regions = (
         AtlasRegion("california", "California", templated=False),

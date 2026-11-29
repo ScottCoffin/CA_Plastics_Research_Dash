@@ -10,6 +10,7 @@ import {regionDataUrl, regionSlug, regionName, escapeHtml} from "./atlas.js";
 import {abstractHtml, createRegionAbstractLoader} from "./region_abstracts.js";
 import {
   EMPTY_MATCH_TEXT,
+  DEFAULT_SORT,
   buildAuthorSearchIndex,
   buildLookups,
   csvText,
@@ -110,12 +111,15 @@ function applyControls() {
 
 function readHash() {
   const {filters, author} = parseExpertHash(window.location.hash);
-  state.filters = filters;
+  // Regional author pages expose only the regional work-count sort; California keeps its
+  // plastics-citation default and the full California sort menu.
+  state.filters = regionSlug() === "california" ? filters : {...filters, sort: "ca_works"};
   state.pendingAuthor = author;
 }
 
 function writeHash() {
-  const hash = formatExpertHash(state.filters);
+  // Regions write their single regional sort; California keeps its full filter state.
+  const hash = regionSlug() === "california" ? formatExpertHash(state.filters) : formatExpertHash({...state.filters, sort: DEFAULT_SORT});
   if (window.location.hash !== hash) window.history.replaceState(null, "", `${window.location.pathname}${window.location.search}${hash}`);
 }
 
@@ -304,6 +308,8 @@ function applyDrawerComponents(root) {
   if (stats) {
     const wrapper = document.createElement("div");
     wrapper.className = "atlas-table-wrap";
+    wrapper.tabIndex = 0;
+    wrapper.setAttribute("aria-label", "Summary metrics table");
     const table = document.createElement("table");
     table.className = "atlas-table drawer-stats";
     table.setAttribute("aria-label", "Summary metrics");

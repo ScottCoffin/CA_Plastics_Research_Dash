@@ -128,7 +128,7 @@ METHOD_NOTE = (
     "query hits (screening_status). plastic_related and reference-only fields are null; "
     "domain_tags and facet_tags come from the reference rule labeller (title and abstract, with "
     "OpenAlex topic names); lat, lon and city are null. atlas_type maps the "
-    "OpenAlex type (education and government map to other). Expert topics are OpenAlex primary "
+    "OpenAlex type (education and government map to other). Author topics are OpenAlex primary "
     "topics."
 )
 

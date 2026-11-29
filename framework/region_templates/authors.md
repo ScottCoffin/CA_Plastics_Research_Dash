@@ -2,6 +2,8 @@
 title: Authors
 ---
 
+<!-- california-template: true -->
+
 <link rel="stylesheet" href="../components/experts.css">
 
 <div id="experts-root">
@@ -9,13 +11,20 @@ title: Authors
 <div class="motif" aria-hidden="true"></div>
 <p class="atlas-page-head__eyebrow">${icon("person")} Explore</p>
 <h1>Authors</h1>
+{{#if california}}
+<p class="atlas-page-head__lead">Explore California-linked researchers and plastics topics. Filter the index or share a focused view by URL.</p>
+{{/if}}
+{{#if region}}
 <p class="atlas-page-head__lead">Explore {{name}}-linked researchers and plastics topics. Filter the index or share a focused view by URL.</p>
+{{/if}}
 <div class="atlas-page-head__meta">
 <span class="atlas-pill atlas-pill--brand">${icon("person")} Research profiles</span>
 <a class="atlas-pill" href="./glossary#plastic-related">Author terms in the glossary</a>
 </div>
 </header>
+{{#if region}}
 <div class="rg-note-slot" data-region-note="authors"></div>
+{{/if}}
 
 <section id="panel-experts" aria-label="Authors">
 <section class="atlas-filters" aria-labelledby="expert-filters-heading">
@@ -40,7 +49,12 @@ title: Authors
 </div>
 <div class="atlas-field">
 <label class="atlas-label" for="expert-sort">Sort by</label>
+{{#if california}}
+<select id="expert-sort" class="atlas-select" name="sort"><option value="plastic_citations">Plastics citations</option><option value="plastic_works">Plastics works</option><option value="rising">Rising (citation momentum)</option><option value="m_quotient">m-quotient (h per career year)</option><option value="h_index">h-index</option><option value="cited_by">Total citations</option><option value="ca_works">CA works</option></select>
+{{/if}}
+{{#if region}}
 <select id="expert-sort" class="atlas-select" name="sort"><option value="ca_works">Works in region</option></select>
+{{/if}}
 </div>
 </div>
 <details id="expert-more-filters" class="atlas-filters__more">
@@ -97,11 +111,22 @@ title: Authors
 <summary>What do the author terms mean?</summary>
 <div class="atlas-disclosure__body">
 <p class="expert-term-note">Chips show each author's research topics with the number of their works in each topic. Citation figures are career-wide OpenAlex counts; "on plastics" counts citations of the author's plastic-related works in this corpus, so a low share suggests plastics is a secondary focus.</p>
+{{#if region}}
 <ul>
 <li><a href="./glossary#unscreened-query-hit">Unscreened query hit</a>: a work that matched the Atlas plastics search and lists an author at an institution in {{name}}. {{name}} works have not been screened for relevance yet.</li>
 <li><a href="./glossary#plastic-related">Plastic-related</a>: the relevance screen used in the California atlas; {{name}} counts include every unscreened query hit.</li>
 <li><a href="./glossary#matrix">Matrix</a>: the sampled medium; the tag filter uses provisional work tags.</li>
 </ul>
+{{/if}}
+{{#if california}}
+<ul>
+<li><a href="./glossary#m-quotient">m-quotient</a>: h-index divided by career length in years.</li>
+<li><a href="./glossary#rising-percentile">Rising percentile</a>: rank of citation momentum among scored authors (those with at least 10 plastics citations in the last 5 complete years).</li>
+<li><a href="./glossary#plastic-related">Plastic-related</a> works, and the <a href="./glossary#ca-led">CA-led</a> and <a href="./glossary#ca-sampled">CA-sampled</a> bases for the CA basis filter.</li>
+<li><a href="./glossary#current-affiliation">Current affiliation</a>: where the author's latest affiliations are. "Outside California now" means none is a California institution in the Atlas registry.</li>
+<li><a href="./glossary#matrix">Matrix</a>: the sampled medium; the tag filter uses provisional work tags.</li>
+</ul>
+{{/if}}
 </div>
 </details>
 </section>
@@ -123,7 +148,9 @@ title: Authors
 ```js
 import {icon} from "../components/shared/icons.js";
 import {mountExperts} from "../components/experts.js";
+{{#if region}}
 import {mountRegionNote} from "../components/region_notes.js";
 mountRegionNote(document.querySelector('[data-region-note="authors"]'));
+{{/if}}
 mountExperts();
 ```
