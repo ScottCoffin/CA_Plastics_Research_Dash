@@ -117,9 +117,10 @@ def test_amount_figures_carry_the_not_comparable_caveat() -> None:
     assert 'const AMOUNT_CAVEAT = "source bases differ";' in viz
 
 
-def test_viz_css_uses_theme_variables_and_scrolls_the_sankey_box() -> None:
+def test_viz_css_uses_plastiverse_tokens_and_scrolls_the_sankey_box() -> None:
     css = _read(VIZ_CSS)
-    assert "var(--theme-foreground" in css
+    assert "var(--pv-ink" in css
+    assert "var(--pv-ink-2" in css
     assert re.search(r"\.fv-sankey-wrap \{[^}]*overflow-x: auto", css)
     assert re.search(r"\.fv-root \{[^}]*max-width: 100%", css)
 
@@ -169,7 +170,7 @@ def test_funding_tables_are_not_capped_at_the_framework_default_width() -> None:
     assert "#funding-root table { max-width: none; }" in css
     assert re.search(r"#funding-root \.grants-subtotals \{[^}]*width: 100%", css)
     assert re.search(r"#funding-root #grants-basis \{[^}]*overflow-x: auto", css)
-    assert re.search(r"\.grants-subtotals \{[^}]*min-width: 36rem", css)
+    assert re.search(r"\.grants-subtotals \{[^}]*min-width: 48rem", css)
 
 
 def test_sankey_table_gives_the_from_and_to_columns_room() -> None:
@@ -184,8 +185,8 @@ def test_sankey_table_gives_the_from_and_to_columns_room() -> None:
 def test_heatmap_selection_styles_use_tokens_and_respect_reduced_motion() -> None:
     css = _read(VIZ_CSS)
     assert 'aria-pressed="true"' in css
-    assert "outline: 2px solid var(--atlas-ink)" in css
-    assert "var(--atlas-task-money)" in css
+    assert "outline: 2px solid var(--pv-ink)" in css
+    assert "var(--pv-gold)" in css
     # Transitions only when the reader has not asked for reduced motion.
     motion = re.search(r"@media \(prefers-reduced-motion: no-preference\) \{(.*?)\n\}", css, re.S)
     assert motion, "heatmap transitions must sit behind prefers-reduced-motion"

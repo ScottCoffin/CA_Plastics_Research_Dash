@@ -2,12 +2,33 @@
  * come from design/components.css. This file adds the page's field grids, the award table, the pager and
  * the amount-basis tables. Colours come from design tokens only. Rules are scoped to #funding-root. */
 #funding-root {
-  --ink: var(--atlas-ink);
-  --muted: var(--atlas-muted);
-  --brand-dark: var(--atlas-brand-strong);
-  --line: var(--atlas-line);
-  --atlas-task: var(--atlas-task-money);
-  color: var(--ink);
+  color: var(--pv-ink);
+  /* Bridge the shared Framework primitives onto the Plastiverse palette for this page. */
+  --atlas-ink: var(--pv-ink);
+  --atlas-text: var(--pv-ink);
+  --atlas-muted: var(--pv-ink-2);
+  --atlas-faint: var(--pv-ink-2);
+  --atlas-boundary: var(--pv-ink);
+  --atlas-line: var(--pv-line);
+  --atlas-surface: var(--pv-paper);
+  --atlas-sunken: var(--pv-ground);
+  --atlas-brand: var(--pv-ink);
+  --atlas-brand-strong: var(--pv-ink);
+  --atlas-brand-wash: var(--pv-wash);
+  --atlas-brand-tint: var(--pv-wash);
+  --atlas-accent: var(--pv-coral-ink);
+  --atlas-accent-strong: var(--pv-coral-ink);
+  --atlas-caution-wash: var(--pv-sun);
+  --atlas-caution-ink: var(--pv-ink);
+  --atlas-task-money: var(--pv-gold);
+  --atlas-task: var(--pv-gold);
+  --atlas-font-body: var(--pv-sans);
+  --atlas-font-display: var(--pv-sans);
+  --atlas-font-mono: var(--pv-mono);
+  --atlas-radius-control: 0;
+  --atlas-radius-card: 0;
+  --atlas-radius-pill: 0;
+  --atlas-shadow-raised: none;
 }
 
 #funding-root * { box-sizing: border-box; }
@@ -16,18 +37,18 @@
 #funding-root select { font: inherit; }
 #funding-root button { min-height: 2.5rem; cursor: pointer; }
 #funding-root button:disabled { opacity: 0.5; cursor: default; }
-#funding-root a { color: var(--brand-dark); }
-#funding-root :focus-visible { outline: 3px solid var(--atlas-accent); outline-offset: 2px; }
+#funding-root a { color: var(--pv-coral-ink); }
+#funding-root :focus-visible { outline: 3px solid var(--pv-coral-ink); outline-offset: 3px; }
 
 #funding-root .funding-page-head { margin-bottom: 0.15rem; }
 #funding-root .atlas-callout .volume-caption,
 #funding-root .atlas-callout p { margin: 0; color: inherit; font-size: inherit; }
-#funding-root .data-note { margin: 0.75rem 0 0; color: var(--muted); font-size: 0.9rem; }
-#funding-root .result-count { margin: 0; color: var(--muted); font-size: 0.9rem; }
+#funding-root .data-note { margin: 0.75rem 0 0; color: var(--pv-ink-2); font-size: 0.875rem; }
+#funding-root .result-count { margin: 0; color: var(--pv-ink-2); font-size: 0.875rem; }
 
 #funding-root .atlas-filters { margin: 0.25rem 0 0.1rem; }
 #funding-root .atlas-filters__head { min-height: 2.5rem; padding: 0.25rem 0.75rem; }
-#funding-root .atlas-filters__head h2 { font-size: var(--atlas-type-subsection-size); }
+#funding-root .atlas-filters__head h2 { color: var(--pv-ink); font: 500 1.125rem / 1.2 var(--pv-sans); letter-spacing: -0.01em; }
 #funding-root .atlas-filters__body { gap: 0.4rem; padding: 0.5rem 0.75rem; }
 #funding-root .atlas-filters__grid { gap: 0.65rem; }
 #funding-root .grants-primary-filters { grid-template-columns: minmax(15rem, 2fr) repeat(4, minmax(9rem, 1fr)); }
@@ -51,10 +72,10 @@
 #funding-root .atlas-result-line > .atlas-btn { margin-left: auto; }
 
 #funding-root .grants-list { min-width: 0; margin-top: var(--atlas-space-5); }
-#funding-root .grants-table-wrap { max-height: 75vh; overflow: auto; border: 1px solid var(--line); border-radius: var(--atlas-radius-card); background: var(--atlas-surface); }
+#funding-root .grants-table-wrap { max-height: 75vh; overflow: auto; border: 1px solid var(--pv-line); background: var(--pv-paper); }
 #funding-root .grants-table { width: 100%; min-width: 68rem; border-collapse: collapse; font-size: 0.85rem; }
 #funding-root .grants-table th,
-#funding-root .grants-table td { padding: 0.45rem; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+#funding-root .grants-table td { padding: 0.45rem; border-bottom: 1px solid var(--pv-line); text-align: left; vertical-align: top; }
 #funding-root .grants-table tbody th { min-width: 16rem; max-width: 24rem; font-weight: 400; }
 /* UX-32: award-title links fill their row-header cell, so keep a 24 px target. */
 #funding-root .grants-table tbody th a { display: inline-block; min-height: 1.5rem; padding-block: 0.2rem; box-sizing: border-box; }
@@ -62,7 +83,7 @@
 #funding-root .grants-table td { min-width: 5.5rem; }
 #funding-root .grants-table td:nth-child(2) { min-width: 11rem; }
 #funding-root .grants-table td:nth-child(7) { white-space: nowrap; }
-#funding-root .grants-table thead th { position: sticky; top: 0; z-index: 1; padding: 0; background: var(--atlas-sunken); border-bottom: 1px solid var(--line); white-space: nowrap; }
+#funding-root .grants-table thead th { position: sticky; top: 0; z-index: 1; padding: 0; background: var(--pv-ground); border-bottom: 1px solid var(--pv-line); white-space: nowrap; }
 #funding-root .grants-table thead th.num,
 #funding-root .grants-table td.num { text-align: right; font-variant-numeric: tabular-nums; }
 #funding-root .grants-sort { all: unset; box-sizing: border-box; display: flex; align-items: center; gap: 0.3rem; width: 100%; padding: 0.5rem 0.45rem; font-weight: 700; cursor: pointer; }
@@ -81,25 +102,26 @@
 #funding-root .grants-table .topic-chip { font-size: 0.72rem; padding: 0.1rem 0.45rem; }
 #funding-root .grants-table .atlas-badge { min-height: 1.5rem; font-size: 0.75rem; }
 #funding-root .grants-sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-#funding-root .empty { padding: 1.25rem; border: 1px dashed var(--atlas-boundary); border-radius: var(--atlas-radius-control); color: var(--muted); text-align: center; }
+#funding-root .empty { padding: 1.25rem; border: 1px dashed var(--pv-line); color: var(--pv-ink-2); text-align: center; }
 
 #funding-root .grants-pager { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; margin-top: 0.6rem; font-size: 0.85rem; }
 #funding-root .grants-pager label { display: inline-flex; gap: 0.35rem; align-items: center; margin-left: auto; }
 #funding-root .grants-pager .atlas-select { min-height: 2.5rem; width: auto; }
 
 #funding-root .grants-basis > h2,
-#funding-root .open-calls > h2 { margin: var(--atlas-space-5) 0 var(--atlas-space-2); font-size: var(--atlas-type-subsection-size); }
+#funding-root .open-calls > h2 { margin: var(--atlas-space-5) 0 var(--atlas-space-2); color: var(--pv-ink); font: 500 clamp(24px, 2.2vw, 32px) / 1.1 var(--pv-sans); letter-spacing: -0.03em; }
 /* Framework's default stylesheet caps every table at 640 px (40rem), which narrowed the amount-basis table and
- * the Sankey table on wide screens. The Funding page lifts that cap for all of its tables. Below about 36rem
+ * the Sankey table on wide screens. The Funding page lifts that cap for all of its tables. Below about 48rem
  * a table scrolls inside its own box instead of wrapping every cell. */
 #funding-root table { max-width: none; }
 #funding-root #grants-basis { max-width: 100%; overflow-x: auto; }
-#funding-root .grants-subtotals { width: 100%; min-width: 36rem; margin: 0.5rem 0; border-collapse: collapse; font-size: 0.85rem; }
-#funding-root .grants-subtotals th[scope="row"] { min-width: 12rem; }
-#funding-root .grants-subtotals td:last-child { min-width: 14rem; }
-#funding-root .grants-subtotals caption { padding-bottom: 0.4rem; color: var(--muted); text-align: left; }
+#funding-root .grants-subtotals { width: 100%; min-width: 48rem; margin: 0.5rem 0; border-collapse: collapse; table-layout: fixed; font-size: 0.85rem; }
+#funding-root .grants-subtotals tr > :nth-child(1) { width: 13rem; }
+#funding-root .grants-subtotals tr > :nth-child(2) { width: 9rem; white-space: nowrap; }
+#funding-root .grants-subtotals tr > :nth-child(3) { width: 12rem; white-space: nowrap; }
+#funding-root .grants-subtotals caption { padding-bottom: 0.4rem; color: var(--pv-ink-2); text-align: left; }
 #funding-root .grants-subtotals th,
-#funding-root .grants-subtotals td { padding: 0.4rem; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; overflow-wrap: anywhere; }
+#funding-root .grants-subtotals td { padding: 0.4rem; border-bottom: 1px solid var(--pv-line); text-align: left; vertical-align: top; overflow-wrap: anywhere; }
 #funding-root .grants-subtotals .num { text-align: right; }
 /* Heatmap cells are buttons. An empty cell is disabled, but it keeps the full fill of the grid, not the 50% fade. */
 #funding-root .fv-cell:disabled { opacity: 1; cursor: default; }
