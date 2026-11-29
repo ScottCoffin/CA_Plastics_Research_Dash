@@ -1,0 +1,423 @@
+"""Incrementally publish GX-3 JSON objects to R2 with a local Class A write budget."""
+
+from __future__ import annotations
+
+import hmac
+import json
+import os
+import re
+import tempfile
+import time
+from collections.abc import Callable, Iterator, Mapping
+from contextlib import contextmanager, nullcontext
+from dataclasses import dataclass
+from datetime import UTC, datetime
+from hashlib import sha256
+from http.client import HTTPException
+from pathlib import Path
+from urllib.error import HTTPError
+from urllib.parse import quote, urlsplit
+from urllib.request import HTTPRedirectHandler, Request, build_opener
+
+if os.name == "nt":
+    import msvcrt
+else:
+    import fcntl
+
+DEFAULT_CEILING = 800_000
+MANIFEST_KEY = "manifest.json"
+MANIFEST_SCHEMA = "gx3-author-manifest-v1"
+ENV_KEYS = ("R2_ACCOUNT_ID", "R2_ACCESS_KEY_ID", "R2_SECRET_ACCESS_KEY", "R2_BUCKET")
+AUTHOR_KEY = re.compile(r"authors/([0-9a-f]{2})/\1[0-9a-f]\.json")
+HEX_DIGEST = re.compile(r"[0-9a-f]{64}")
+
+
+class PublishError(Exception):
+    """A publish failure with a message safe to display."""
+
+
+@dataclass(frozen=True, repr=False)
+class Credentials:
+    account_id: str
+    access_key: str
+    secret_key: str
+    bucket: str
+
+
+def load_credentials(dotenv: Path) -> Credentials:
+    """Read only the requested R2 variables, with environment values taking precedence."""
+    values = {key: os.environ.get(key, "").strip() for key in ENV_KEYS}
+    missing = {key for key, value in values.items() if not value}
+    if missing:
+        try:
+            lines = dotenv.read_text(encoding="utf-8-sig").splitlines()
+        except FileNotFoundError:
+            lines = []
+        except (OSError, ValueError):
+            raise PublishError("Cannot read the R2 environment file.") from None
+        for line in lines:
+            key, sep, value = line.strip().removeprefix("export ").partition("=")
+            key, value = key.strip(), value.strip()
+            if sep and key in missing:
+                if len(value) >= 2 and value[0] in "\"'" and value[0] == value[-1]:
+                    value = value[1:-1]
+                values[key] = value
+    if not all(values.values()):
+        raise PublishError(
+            "Set R2_ACCOUNT_ID, R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY and R2_BUCKET."
+        )
+    for key in ("R2_ACCOUNT_ID", "R2_BUCKET"):
+        if not re.fullmatch(r"[a-z0-9-]+", values[key]):
+            raise PublishError(
+                "R2 account ID and bucket must contain lowercase letters, digits or hyphens."
+            )
+    if not re.fullmatch(r"[A-Za-z0-9_-]+", values["R2_ACCESS_KEY_ID"]):
+        raise PublishError("Invalid R2 access key format.")
+    return Credentials(*(values[key] for key in ENV_KEYS))
+
+
+def utc_now() -> datetime:
+    return datetime.now(UTC)
+
+
+def sign_headers(
+    method: str,
+    url: str,
+    body: bytes,
+    access_key: str,
+    secret_key: str,
+    now: datetime,
+    *,
+    headers: Mapping[str, str] | None = None,
+    region: str = "auto",
+) -> dict[str, str]:
+    """Sign an already URI-encoded S3 path with no query string."""
+    parts = urlsplit(url)
+    if parts.query or parts.fragment:
+        raise ValueError("Signed S3 URLs must have no query or fragment.")
+    stamp = now.astimezone(UTC).strftime("%Y%m%dT%H%M%SZ")
+    day = stamp[:8]
+    payload_hash = sha256(body).hexdigest()
+    signed = {name.lower(): " ".join(value.split()) for name, value in (headers or {}).items()}
+    signed.update(host=parts.netloc)
+    signed["x-amz-date"] = stamp
+    signed["x-amz-content-sha256"] = payload_hash
+    names = sorted(signed)
+    canonical_headers = "".join(f"{name}:{signed[name]}\n" for name in names)
+    signed_names = ";".join(names)
+    canonical = "\n".join(
+        (method, parts.path or "/", "", canonical_headers, signed_names, payload_hash)
+    )
+    scope = f"{day}/{region}/s3/aws4_request"
+    to_sign = "\n".join(("AWS4-HMAC-SHA256", stamp, scope, sha256(canonical.encode()).hexdigest()))
+    key = ("AWS4" + secret_key).encode()
+    for component in (day, region, "s3", "aws4_request"):
+        key = hmac.digest(key, component.encode(), "sha256")
+    signature = hmac.digest(key, to_sign.encode(), "sha256").hex()
+    signed["authorization"] = (
+        f"AWS4-HMAC-SHA256 Credential={access_key}/{scope}, "
+        f"SignedHeaders={signed_names}, Signature={signature}"
+    )
+    return signed
+
+
+class _NoRedirect(HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        return None
+
+
+class R2Client:
+    def __init__(
+        self,
+        credentials: Credentials,
+        prefix: str,
+        *,
+        clock: Callable[[], datetime] = utc_now,
+        sleep: Callable[[float], None] = time.sleep,
+    ) -> None:
+        prefix = prefix.strip("/")
+        if prefix and any(part in {"", ".", ".."} for part in prefix.split("/")):
+            raise PublishError("Invalid R2 object prefix.")
+        path = f"{credentials.bucket}/{prefix}/" if prefix else f"{credentials.bucket}/"
+        self._base_url = (
+            f"https://{credentials.account_id}.r2.cloudflarestorage.com/{quote(path, safe='/')}"
+        )
+        self.target_id = sha256(self._base_url.encode()).hexdigest()
+        self._credentials = credentials
+        self._clock = clock
+        self._sleep = sleep
+        self._open = build_opener(_NoRedirect()).open
+
+    def _request(
+        self,
+        method: str,
+        key: str,
+        body: bytes = b"",
+        *,
+        before_put: Callable[[], None] | None = None,
+    ) -> bytes | None:
+        url = self._base_url + quote(key, safe="/")
+        headers = {}
+        if method == "PUT":
+            ttl = 300 if key == MANIFEST_KEY else 3600
+            headers = {
+                "content-type": "application/json",
+                "cache-control": f"public, max-age={ttl}",
+            }
+        for attempt in range(4):
+            signed = sign_headers(
+                method,
+                url,
+                body,
+                self._credentials.access_key,
+                self._credentials.secret_key,
+                self._clock(),
+                headers=headers,
+            )
+            request = Request(url, body if method == "PUT" else None, signed, method=method)
+            if before_put is not None:
+                before_put()
+            try:
+                with self._open(request, timeout=60) as response:
+                    return response.read() if method == "GET" else b""
+            except HTTPError as exc:
+                status = exc.code
+                exc.close()
+                if method == "GET" and status == 404:
+                    return None
+                if attempt == 3 or (status != 429 and not 500 <= status <= 599):
+                    raise PublishError(f"R2 {method} failed with HTTP {status}.") from None
+            except (OSError, HTTPException):
+                raise PublishError(f"R2 {method} failed during transport.") from None
+            self._sleep(2**attempt)
+        raise AssertionError("request retry loop exhausted")
+
+    def get_manifest(self) -> bytes | None:
+        return self._request("GET", MANIFEST_KEY)
+
+    def put(self, key: str, body: bytes, before_put: Callable[[], None]) -> None:
+        self._request("PUT", key, body, before_put=before_put)
+
+
+@dataclass(frozen=True)
+class ObjectInfo:
+    sha256: str
+    bytes: int
+
+
+@dataclass(frozen=True)
+class Manifest:
+    body: bytes
+    shard_count: int
+    author_count: int
+    objects: dict[str, ObjectInfo]
+
+    @property
+    def fingerprint(self) -> str:
+        """Stable identifier for the manifest contents, excluding its build timestamp."""
+        objects = [(key, item.sha256, item.bytes) for key, item in sorted(self.objects.items())]
+        content = json.dumps([self.shard_count, self.author_count, objects]).encode()
+        return sha256(content).hexdigest()
+
+
+def _valid_object_key(key: str) -> bool:
+    if AUTHOR_KEY.fullmatch(key):
+        return True
+    if not key.startswith("search/") or not key.endswith(".json"):
+        return False
+    prefix = key[len("search/") : -len(".json")]
+    return prefix == "_" or (1 <= len(prefix) <= 2 and prefix.isalpha())
+
+
+def parse_manifest(raw: bytes) -> Manifest:
+    try:
+        data = json.loads(raw)
+        if data["schema"] != MANIFEST_SCHEMA or not isinstance(data["generated_at"], str):
+            raise ValueError
+        shard_count, author_count = data["shard_count"], data["author_count"]
+        if type(shard_count) is not int or not 1 <= shard_count <= 4096:
+            raise ValueError
+        if type(author_count) is not int or author_count < 0:
+            raise ValueError
+        objects = {}
+        for key, info in data["objects"].items():
+            if (
+                not _valid_object_key(key)
+                or not HEX_DIGEST.fullmatch(info["sha256"])
+                or type(info["bytes"]) is not int
+                or info["bytes"] < 1
+            ):
+                raise ValueError
+            objects[key] = ObjectInfo(info["sha256"], info["bytes"])
+        expected = {f"authors/{index >> 4:02x}/{index:03x}.json" for index in range(shard_count)}
+        if {key for key in objects if key.startswith("authors/")} != expected:
+            raise ValueError
+    except (ValueError, TypeError, AttributeError, KeyError):
+        raise PublishError("Invalid GX-3 manifest.") from None
+    return Manifest(raw, shard_count, author_count, objects)
+
+
+@dataclass(frozen=True)
+class PublishPlan:
+    shards: tuple[str, ...]
+    write_count: int
+    bytes: int
+
+
+def plan_publish(
+    local: Manifest, previous: Manifest | None, *, full_rewrite: bool = False
+) -> PublishPlan:
+    old = previous.objects if previous else {}
+    shards = tuple(
+        key
+        for key, info in sorted(local.objects.items())
+        if full_rewrite or key not in old or info.sha256 != old[key].sha256
+    )
+    if not shards and previous and local.fingerprint == previous.fingerprint:
+        return PublishPlan((), 0, 0)
+    return PublishPlan(
+        shards, len(shards) + 1, sum(local.objects[k].bytes for k in shards) + len(local.body)
+    )
+
+
+def _atomic_write(path: Path, data: bytes) -> None:
+    with tempfile.NamedTemporaryFile(dir=path.parent, delete=False) as stream:
+        temporary = Path(stream.name)
+        stream.write(data)
+        stream.flush()
+        os.fsync(stream.fileno())
+    try:
+        temporary.replace(path)
+    finally:
+        temporary.unlink(missing_ok=True)
+
+
+@contextmanager
+def _publish_lock(counter: Path) -> Iterator[None]:
+    counter.parent.mkdir(parents=True, exist_ok=True)
+    lock = counter.with_name(counter.name + ".lock")
+    with lock.open("a+b") as stream:
+        stream.seek(0)
+        try:
+            if os.name == "nt":
+                msvcrt.locking(stream.fileno(), msvcrt.LK_NBLCK, 1)
+            else:
+                fcntl.flock(stream.fileno(), fcntl.LOCK_EX | fcntl.LOCK_NB)
+        except OSError:
+            raise PublishError("Another publisher holds the local write-counter lock.") from None
+        yield  # Closing the handle releases the lock on either platform.
+
+
+class WriteBudget:
+    def __init__(
+        self,
+        path: Path,
+        ceiling: int,
+        max_writes: int | None,
+        clock: Callable[[], datetime] = utc_now,
+    ) -> None:
+        self.path = path
+        self.ceiling = ceiling
+        self.max_writes = max_writes
+        self.clock = clock
+        self.attempts = 0
+        self._counts = self._read()
+
+    def _read(self) -> dict[str, int]:
+        try:
+            counts = json.loads(self.path.read_bytes())
+        except FileNotFoundError:
+            return {}
+        except (OSError, ValueError):
+            raise PublishError("Cannot read the R2 write counter.") from None
+        if not isinstance(counts, dict) or any(
+            not re.fullmatch(r"[0-9]{4}-(0[1-9]|1[0-2])", month)
+            or type(count) is not int
+            or count < 0
+            for month, count in counts.items()
+        ):
+            raise PublishError("Invalid R2 write counter.")
+        return counts
+
+    def _month(self) -> str:
+        return self.clock().astimezone(UTC).strftime("%Y-%m")
+
+    def _check(self, month: str, writes: int) -> None:
+        if self._counts.get(month, 0) + writes > self.ceiling:
+            raise PublishError(f"Monthly R2 write ceiling ({self.ceiling:,}) would be exceeded.")
+        if self.max_writes is not None and self.attempts + writes > self.max_writes:
+            raise PublishError(f"Per-run R2 write limit ({self.max_writes:,}) would be exceeded.")
+
+    def preflight(self, writes: int) -> None:
+        if writes:
+            self._check(self._month(), writes)
+
+    def reserve_attempt(self) -> None:
+        """Charge before each PUT, including retries and requests with unknown outcomes."""
+        month = self._month()
+        self._check(month, 1)
+        self._counts[month] = self._counts.get(month, 0) + 1
+        _atomic_write(self.path, (json.dumps(self._counts, sort_keys=True) + "\n").encode())
+        self.attempts += 1
+
+
+def publish(
+    folder: Path,
+    counter: Path,
+    *,
+    client: R2Client | None = None,
+    previous_path: Path | None = None,
+    apply: bool = False,
+    full_rewrite: bool = False,
+    ceiling: int = DEFAULT_CEILING,
+    max_writes: int | None = None,
+    report: Callable[[PublishPlan], None] = lambda plan: None,
+    clock: Callable[[], datetime] = utc_now,
+) -> PublishPlan:
+    if client is None and (apply or previous_path is None):
+        raise PublishError("R2 credentials are required for remote comparison or upload.")
+    with _publish_lock(counter) if apply else nullcontext():
+        local = parse_manifest((folder / MANIFEST_KEY).read_bytes())
+        pending = None
+        fingerprint = local.fingerprint
+        if client is not None:
+            pending = counter.with_name(f"{counter.name}.{client.target_id}.pending")
+            try:
+                saved = pending.read_text(encoding="ascii")
+            except FileNotFoundError:
+                saved = ""
+            if saved:
+                previous_fingerprint, _, mode = saved.partition(":")
+                if previous_fingerprint != fingerprint and not full_rewrite:
+                    raise PublishError(
+                        "An incomplete publish targets another build. Use --full-rewrite."
+                    )
+                full_rewrite = full_rewrite or mode == "rewrite"
+        baseline = (
+            previous_path.read_bytes() if previous_path is not None else client.get_manifest()
+        )
+        previous = parse_manifest(baseline) if baseline is not None else None
+        plan = plan_publish(local, previous, full_rewrite=full_rewrite)
+        report(plan)
+        budget = WriteBudget(counter, ceiling, max_writes, clock)
+        budget.preflight(plan.write_count)
+        if not apply:
+            return plan
+
+        assert client is not None and pending is not None
+        if not plan.write_count:
+            pending.unlink(missing_ok=True)
+            return plan
+        # A partial run may have overwritten objects before advancing the manifest.
+        # Retain the attempted build and any full-rewrite mode until all writes succeed.
+        marker = fingerprint + (":rewrite" if full_rewrite else "")
+        _atomic_write(pending, marker.encode("ascii"))
+        for key in plan.shards:
+            body = (folder / key).read_bytes()
+            info = local.objects[key]
+            if len(body) != info.bytes or sha256(body).hexdigest() != info.sha256:
+                raise PublishError("A local shard differs from the manifest. Rebuild the shards.")
+            client.put(key, body, budget.reserve_attempt)
+        client.put(MANIFEST_KEY, local.body, budget.reserve_attempt)
+        pending.unlink()
+        return plan
