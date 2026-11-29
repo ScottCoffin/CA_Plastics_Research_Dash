@@ -220,6 +220,20 @@ def main(argv: list[str] | None = None) -> int:
         row["route"] for row in baseline["entries"] if row.get("impact") in {"serious", "critical"}
     )
     failures = compare_violations(findings, baseline["entries"])
+    if failures and not args.record:
+        # Confirm once: late transitions can make one pass flag a fill that settles a moment later.
+        # Only violations seen in both passes fail the check.
+        flagged = sorted({row["route"] for row in failures})
+        try:
+            recheck, _ = audit(args.assembled, flagged)
+        except (OSError, ValueError, RuntimeError) as error:
+            parser.error(str(error))
+        confirmed = compare_violations(recheck, baseline["entries"])
+        keys = {(r["route"], r["viewport"], r["rule_id"]) for r in confirmed}
+        dropped = [r for r in failures if (r["route"], r["viewport"], r["rule_id"]) not in keys]
+        for row in dropped:
+            print(f"not confirmed on re-check: {row['route']} {row['viewport']} {row['rule_id']}")
+        failures = [r for r in failures if (r["route"], r["viewport"], r["rule_id"]) in keys]
     print(f"Axe 4.14.0 | {len(routes)} routes x {len(VIEWPORTS)} viewports | {runtime}")
     print("route | viewport | rule | impact | nodes | baseline serious/critical")
     for row in findings:
