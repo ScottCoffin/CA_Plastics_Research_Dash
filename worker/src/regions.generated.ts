@@ -13,7 +13,27 @@ import r_seychelles from "../../site/data/seychelles/ambassador_institutions.jso
 import r_barbados from "../../site/data/barbados/ambassador_institutions.json";
 import r_palau from "../../site/data/palau/ambassador_institutions.json";
 import r_south_sudan from "../../site/data/south-sudan/ambassador_institutions.json";
-export const REGIONS = ["california", "norway", "belgium", "thailand", "kenya", "iceland", "fiji", "laos", "bhutan", "seychelles", "barbados", "palau", "south-sudan"] as const;
+import r_afghanistan from "../../site/data/afghanistan/ambassador_institutions.json";
+import r_albania from "../../site/data/albania/ambassador_institutions.json";
+import r_algeria from "../../site/data/algeria/ambassador_institutions.json";
+import r_angola from "../../site/data/angola/ambassador_institutions.json";
+import r_antigua_and_barbuda from "../../site/data/antigua-and-barbuda/ambassador_institutions.json";
+import r_argentina from "../../site/data/argentina/ambassador_institutions.json";
+import r_armenia from "../../site/data/armenia/ambassador_institutions.json";
+import r_aruba from "../../site/data/aruba/ambassador_institutions.json";
+import r_australia from "../../site/data/australia/ambassador_institutions.json";
+import r_austria from "../../site/data/austria/ambassador_institutions.json";
+import r_azerbaijan from "../../site/data/azerbaijan/ambassador_institutions.json";
+import r_bahamas from "../../site/data/bahamas/ambassador_institutions.json";
+import r_bahrain from "../../site/data/bahrain/ambassador_institutions.json";
+import r_bangladesh from "../../site/data/bangladesh/ambassador_institutions.json";
+import r_belarus from "../../site/data/belarus/ambassador_institutions.json";
+import r_belize from "../../site/data/belize/ambassador_institutions.json";
+import r_benin from "../../site/data/benin/ambassador_institutions.json";
+import r_bermuda from "../../site/data/bermuda/ambassador_institutions.json";
+import r_bolivia from "../../site/data/bolivia/ambassador_institutions.json";
+import r_bosnia_and_herzegovina from "../../site/data/bosnia-and-herzegovina/ambassador_institutions.json";
+export const REGIONS = ["california", "norway", "belgium", "thailand", "kenya", "iceland", "fiji", "laos", "bhutan", "seychelles", "barbados", "palau", "south-sudan", "afghanistan", "albania", "algeria", "angola", "antigua-and-barbuda", "argentina", "armenia", "aruba", "australia", "austria", "azerbaijan", "bahamas", "bahrain", "bangladesh", "belarus", "belize", "benin", "bermuda", "bolivia", "bosnia-and-herzegovina"] as const;
 export type Region = (typeof REGIONS)[number];
 export const REGION_FILES: Record<Region, unknown> = {
   "california": r_california,
@@ -29,4 +49,24 @@ export const REGION_FILES: Record<Region, unknown> = {
   "barbados": r_barbados,
   "palau": r_palau,
   "south-sudan": r_south_sudan,
+  "afghanistan": r_afghanistan,
+  "albania": r_albania,
+  "algeria": r_algeria,
+  "angola": r_angola,
+  "antigua-and-barbuda": r_antigua_and_barbuda,
+  "argentina": r_argentina,
+  "armenia": r_armenia,
+  "aruba": r_aruba,
+  "australia": r_australia,
+  "austria": r_austria,
+  "azerbaijan": r_azerbaijan,
+  "bahamas": r_bahamas,
+  "bahrain": r_bahrain,
+  "bangladesh": r_bangladesh,
+  "belarus": r_belarus,
+  "belize": r_belize,
+  "benin": r_benin,
+  "bermuda": r_bermuda,
+  "bolivia": r_bolivia,
+  "bosnia-and-herzegovina": r_bosnia_and_herzegovina,
 };

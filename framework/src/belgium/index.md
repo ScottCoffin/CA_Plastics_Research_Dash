@@ -26,6 +26,7 @@ head: |
     <details class="rg-regions">
       <summary>Regions</summary>
       <ul>
+        <li class="rg-regions-find"><label for="rg-regions-q">Find a region</label><input id="rg-regions-q" type="search" autocomplete="off" data-region-filter></li>
         <li><a href="../california/">California</a></li>
         <li><a href="../norway/">Norway</a></li>
         <li><a href="../belgium/" aria-current="page">Belgium</a></li>
@@ -39,6 +40,28 @@ head: |
         <li><a href="../barbados/">Barbados</a></li>
         <li><a href="../palau/">Palau</a></li>
         <li><a href="../south-sudan/">South Sudan</a></li>
+        <li><a href="../afghanistan/">Afghanistan</a></li>
+        <li><a href="../albania/">Albania</a></li>
+        <li><a href="../algeria/">Algeria</a></li>
+        <li><a href="../angola/">Angola</a></li>
+        <li><a href="../antigua-and-barbuda/">Antigua and Barbuda</a></li>
+        <li><a href="../argentina/">Argentina</a></li>
+        <li><a href="../armenia/">Armenia</a></li>
+        <li><a href="../aruba/">Aruba</a></li>
+        <li><a href="../australia/">Australia</a></li>
+        <li><a href="../austria/">Austria</a></li>
+        <li><a href="../azerbaijan/">Azerbaijan</a></li>
+        <li><a href="../bahamas/">Bahamas</a></li>
+        <li><a href="../bahrain/">Bahrain</a></li>
+        <li><a href="../bangladesh/">Bangladesh</a></li>
+        <li><a href="../belarus/">Belarus</a></li>
+        <li><a href="../belize/">Belize</a></li>
+        <li><a href="../benin/">Benin</a></li>
+        <li><a href="../bermuda/">Bermuda</a></li>
+        <li><a href="../bolivia/">Bolivia</a></li>
+        <li><a href="../bosnia-and-herzegovina/">Bosnia and Herzegovina</a></li>
+        <li class="rg-regions-none" hidden>No region matches.</li>
+        <li class="rg-regions-all"><a href="../explore">All countries on the map</a></li>
       </ul>
     </details>
     <a href="./about#how-works-are-found">Methods</a>
