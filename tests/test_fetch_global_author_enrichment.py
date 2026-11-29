@@ -87,3 +87,55 @@ def test_datacite_request_cap_stops_run_and_uses_cache(tmp_path, monkeypatch):
     assert pauses == [1.0, 1.0]
     result = json.loads((tmp_path / "cache/authors.json").read_text(encoding="utf-8"))
     assert len(result["authors"]) == 2
+
+
+class _Response:
+    def __init__(self, body: bytes):
+        self._body = body
+
+    def read(self) -> bytes:
+        return self._body
+
+    def __enter__(self):
+        return self
+
+    def __exit__(self, *exc) -> None:
+        return None
+
+
+def _urlopen_sequence(monkeypatch, results):
+    import urllib.error
+
+    calls = []
+    results = iter(results)
+
+    def fake_urlopen(request, timeout):
+        calls.append(request.full_url)
+        result = next(results)
+        if isinstance(result, int):
+            raise urllib.error.HTTPError(request.full_url, result, "status", {}, None)
+        if isinstance(result, BaseException):
+            raise result
+        return _Response(result)
+
+    monkeypatch.setattr(enrichment.urllib.request, "urlopen", fake_urlopen)
+    return calls
+
+
+def test_get_json_retries_reset_connections_and_5xx(monkeypatch):
+    calls = _urlopen_sequence(monkeypatch, [ConnectionResetError(), 503, b'{"ok": 1}'])
+    sleeps = []
+    assert enrichment._get_json("https://example.org/x", sleep=sleeps.append) == {"ok": 1}
+    assert len(calls) == 3
+    assert sleeps == [2, 8]
+
+
+def test_get_json_does_not_retry_client_errors(monkeypatch):
+    import urllib.error
+
+    import pytest
+
+    calls = _urlopen_sequence(monkeypatch, [404])
+    with pytest.raises(urllib.error.HTTPError):
+        enrichment._get_json("https://example.org/x", sleep=lambda _: None)
+    assert len(calls) == 1

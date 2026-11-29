@@ -6,6 +6,7 @@ import argparse
 import json
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from collections import defaultdict
@@ -117,12 +118,26 @@ def _write(path: Path, payload: Any) -> None:
     )
 
 
-def _get_json(url: str) -> dict[str, Any]:
+RETRY_DELAYS = (2, 8, 30)  # seconds before attempts 2-4 on a dropped connection, 429 or 5xx
+
+
+def _get_json(url: str, sleep=time.sleep) -> dict[str, Any]:
+    """GET JSON; a long run must survive one reset connection or a brief 503 from the API."""
     request = urllib.request.Request(
         url, headers={"Accept": "application/json", "User-Agent": USER_AGENT}
     )
-    with urllib.request.urlopen(request, timeout=30) as response:
-        return json.loads(response.read().decode("utf-8"))
+    for attempt in range(len(RETRY_DELAYS) + 1):
+        try:
+            with urllib.request.urlopen(request, timeout=30) as response:
+                return json.loads(response.read().decode("utf-8"))
+        except urllib.error.HTTPError as exc:
+            if exc.code != 429 and exc.code < 500 or attempt == len(RETRY_DELAYS):
+                raise
+        except (urllib.error.URLError, ConnectionError, TimeoutError):
+            if attempt == len(RETRY_DELAYS):
+                raise
+        sleep(RETRY_DELAYS[attempt])
+    raise AssertionError("retry loop exhausted")
 
 
 def _profile(person: dict[str, Any]) -> dict[str, Any]:
