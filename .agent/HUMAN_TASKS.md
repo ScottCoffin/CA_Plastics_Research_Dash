@@ -30,6 +30,11 @@ Your 2026-11-29 feedback is applied by Codex Sol: whole-world places with a dril
 2. Read `docs/ALERTS_GLOBAL_DESIGN.md` section 10 (the new journal-screen and abstract decisions have recommended defaults).
 3. Reply **"H69 approved"**, or list what to change.
 
+### H72. Decide the site structure for a global evidence map (about 15 minutes)
+The lead measured the region pages against every-country scale (China's Authors page downloads 31 MB; Institutions renders a page about a million pixels tall; most countries have under 50 works but get ten pages) and recommends one evidence map with scopes (world, continent, country, region) instead of a mini-atlas per region. Every California feature is kept.
+1. Read `docs/EVIDENCE_MAP_IA.md` (sections 2, 4, 5 and 9 are enough).
+2. Reply in one line, for example **"H72: D1-D7 defaults"**, or change any decision (D1 scope model, D2 small-scope threshold, D3 filtering, D4 new-works window, D5 "evidence map" wording, D6 Cloudflare cache rule, D7 hold the five largest countries).
+
 ### H71. Sign off the California before/after visuals (SITE-HARMONIZE slice 35, about 10 minutes)
 A side-by-side page shows every California route (17 pages, desktop and phone) before and after the shared design. Once you approve, it records these as the GP-1 visual baseline.
 1. Open https://claude.ai/code/artifact/6feaa909-6635-4d91-b6a2-321d52ac952d (private to you) and skim each route; the toggle switches desktop and phone shots.

@@ -72,9 +72,9 @@ button:disabled { cursor: default; }
 .stepnav[aria-current="step"]::before { background: var(--pv-ink); color: var(--pv-paper); border-color: var(--pv-ink); }
 
 .section { padding-block: 42px; border-bottom: 1px solid var(--pv-line); }
-.section-head { display: grid; grid-template-columns: minmax(0, .88fr) minmax(0, 1fr); gap: 24px; align-items: end; margin-bottom: 24px; }
-.section h2, .email-zone h2 { max-width: 22ch; margin: 0; font-size: clamp(28px, 3.2vw, 38px); font-weight: 400; line-height: 1.1; letter-spacing: -.03em; }
-.section-head p { max-width: 58ch; margin: 0; color: var(--pv-ink-2); }
+.section-head { display: grid; gap: 10px; justify-items: start; margin-bottom: 24px; }
+.section h2, .email-zone h2 { max-width: none; margin: 0; font-size: clamp(28px, 3.2vw, 38px); font-weight: 400; line-height: 1.1; letter-spacing: -.03em; }
+.section-head p { max-width: 100ch; margin: 0; color: var(--pv-ink-2); }
 .form-grid { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 32px; align-items: start; }
 .fieldset { border: 0; border-top: 1px solid var(--pv-line); padding: 12px 0 0; margin: 0 0 28px; min-width: 0; }
 .fieldset:last-child { margin-bottom: 0; }
@@ -163,8 +163,8 @@ button:disabled { cursor: default; }
 .emailrow input { grid-area: 2 / 1; min-width: 0; }
 .emailrow button { grid-area: 2 / 2; }
 .emailrow .helper { margin: 5px 0 0; }
-.choice { display: flex; align-items: flex-start; gap: 10px; max-width: 700px; margin-top: 12px; padding-block: 8px; cursor: pointer; font-size: 15px; }
-.privacy { max-width: 700px; margin: 12px 0 0; padding: 12px 14px; background: var(--pv-wash); border: 1px solid var(--pv-line); font-size: 14px; }
+.choice { display: flex; align-items: flex-start; gap: 10px; max-width: 100ch; margin-top: 12px; padding-block: 8px; cursor: pointer; font-size: 15px; }
+.privacy { max-width: 100ch; margin: 12px 0 0; padding: 12px 14px; background: var(--pv-wash); border: 1px solid var(--pv-line); font-size: 14px; }
 .actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
 .status { max-width: 700px; padding: 14px 16px; border: 1px solid var(--pv-ink); background: var(--pv-mint); }
 .status h3 { margin: 0 0 4px; font-size: 19px; font-weight: 600; }
