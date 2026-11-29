@@ -239,7 +239,8 @@ def run_source(
     else:  # funders are local-only
         wanted = {wid for ids in work_ids.values() for wid in ids}
         by_work: dict[str, dict[str, Any]] = {}
-        for _, path in _ordered_pages(raw_dir):
+        headers, _, _ = _ordered_pages(raw_dir)  # same order as region_export.read_raw_fields
+        for _, path in headers:
             for record in _iter_works(path):
                 wid = _short_id(record.get("id"))
                 if wid in wanted:
