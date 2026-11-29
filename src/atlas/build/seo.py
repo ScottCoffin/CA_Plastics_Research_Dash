@@ -14,6 +14,7 @@ import json
 import re
 from pathlib import Path
 from typing import Any
+from xml.etree import ElementTree as ET
 from xml.sax.saxutils import escape as xml_escape
 
 from atlas.regions.scope import region_data_folder
@@ -511,6 +512,28 @@ def _sitemap_index(entries: list[tuple[str, str | None]]) -> str:
         lines.append("  </sitemap>")
     lines.append("</sitemapindex>")
     return "\n".join(lines) + "\n"
+
+
+def global_sitemap_index(site_dir: Path, filenames: list[str], base: str) -> str | None:
+    """Prepare a sitemap index with fresh GX-5 entries and the existing regional entries."""
+    path = site_dir / "sitemap.xml"
+    existing = []
+    if path.is_file():
+        ns = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
+        root = ET.parse(path).getroot()
+        if root.tag != f"{ns}sitemapindex":
+            raise ValueError("expected a sitemap index in sitemap.xml")
+        existing = [
+            (item.findtext(f"{ns}loc"), item.findtext(f"{ns}lastmod"))
+            for item in root.findall(f"{ns}sitemap")
+        ]
+    entries = [
+        (loc, date)
+        for loc, date in existing
+        if loc and not re.fullmatch(r"sitemap-authors-\d+\.xml", loc.rsplit("/", 1)[-1])
+    ]
+    entries.extend((f"{base}/{filename}", None) for filename in filenames)
+    return _sitemap_index(entries) if entries != existing else None
 
 
 def build_site(site_dir: Path, base_url: str = DEFAULT_BASE_URL) -> dict[str, int]:

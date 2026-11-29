@@ -5,7 +5,7 @@ from __future__ import annotations
 import json
 import unicodedata
 from collections import Counter, defaultdict
-from collections.abc import Iterator, Sequence
+from collections.abc import Iterable, Iterator, Sequence
 from datetime import UTC, datetime
 from hashlib import sha256
 from pathlib import Path
@@ -13,7 +13,19 @@ from typing import Any
 
 import pyarrow.parquet as pq
 
+from atlas.build.curation import load_suppressions
 from atlas.build.expert_metrics import primary_affiliations
+from atlas.build.global_seo import (
+    AUTHOR_ID,
+    BUNDLE_SCHEMA,
+    INDEX_SCHEMA,
+    MAX_OBJECT_BYTES,
+    PROFILES_PER_BUNDLE,
+    TOP_AUTHOR_LIMIT,
+    bundle_key,
+    checked_object,
+    project_profile,
+)
 from atlas.build.region_export import (
     AUTHOR_FILE_KEYS,
     AUTHORSHIP_COLUMNS,
@@ -30,6 +42,7 @@ from atlas.build.region_export import (
     read_work_countries,
 )
 from atlas.ingest.global_raw import _atomic_write_bytes
+from atlas.publish.r2 import parse_manifest
 
 DEFAULT_SHARD_COUNT = 4096
 MANIFEST_SCHEMA = "gx3-author-manifest-v1"
@@ -243,4 +256,88 @@ def build_author_shards(
             pass
     manifest["generated_at"] = generated_at or datetime.now(UTC).isoformat(timespec="seconds")
     _atomic_write_bytes(manifest_path, encode(manifest))
+    return manifest
+
+
+def rank_seo_authors(
+    records: Iterable[dict[str, Any]],
+    suppressed: frozenset[str],
+    limit: int = TOP_AUTHOR_LIMIT,
+) -> list[str]:
+    """Sort by corpus works, career citations, latest corpus year and compact author ID."""
+    eligible = [
+        row
+        for row in records
+        if row["works_count"] >= MIN_WORKS
+        and row["author_id"] not in suppressed
+        and AUTHOR_ID.fullmatch(row["author_id"] or "")
+    ]
+    eligible.sort(
+        key=lambda row: (
+            -row["works_count"],
+            -(row["cited_by_count"] or 0),
+            -(row["last_year"] or 0),
+            row["author_id"],
+        )
+    )
+    return [row["author_id"] for row in eligible[:limit]]
+
+
+def build_seo_bundles(
+    records_path: Path,
+    shard_dir: Path,
+    out_dir: Path,
+    suppressions: Path,
+    *,
+    generated_at: str | None = None,
+) -> dict[str, Any]:
+    """Create a ranked manifest and browser-independent SEO bundles from local GX-3 shards."""
+    if shard_dir.resolve() == out_dir.resolve():
+        raise ValueError("GX-5 and GX-3 require separate output directories")
+    source = parse_manifest((shard_dir / "manifest.json").read_bytes())
+    suppressed_authors, suppressed_works = load_suppressions(suppressions)
+    columns = ("author_id", "works_count", "cited_by_count", "last_year")
+    ids = rank_seo_authors(_rows(records_path, columns), suppressed_authors)
+    if len(set(ids)) != len(ids):
+        raise ValueError("duplicate author ID in SEO selection")
+
+    by_shard = defaultdict(list)
+    for aid in ids:
+        by_shard[author_shard_key(aid, source.shard_count)].append(aid)
+
+    def read_object(key: str) -> bytes:
+        return (shard_dir / key).read_bytes()
+
+    profiles = {}
+    for key, selected in sorted(by_shard.items()):
+        shard = json.loads(checked_object(read_object, source, key))
+        if shard["schema"] != SHARD_SCHEMA:
+            raise ValueError(f"unexpected GX-3 author shard schema: {key}")
+        for aid in selected:
+            payload = shard["authors"].get(aid)
+            if not payload or payload["author"]["author_id"] != aid:
+                raise ValueError(
+                    f"{aid} missing from {key}; rebuild GX-3 shards from these records"
+                )
+            profiles[aid] = project_profile(payload, suppressed_works)
+
+    objects = {}
+    for start in range(0, max(1, len(ids)), PROFILES_PER_BUNDLE):
+        key = bundle_key(start // PROFILES_PER_BUNDLE)
+        batch = [profiles[aid] for aid in ids[start : start + PROFILES_PER_BUNDLE]]
+        data = encode({"schema": BUNDLE_SCHEMA, "profiles": batch})
+        if len(data) > MAX_OBJECT_BYTES:
+            raise ValueError(f"oversized GX-5 bundle: {key}")
+        _atomic_write_bytes(out_dir / key, data)
+        objects[key] = {"sha256": sha256(data).hexdigest(), "bytes": len(data)}
+    manifest = {
+        "schema": MANIFEST_SCHEMA,
+        "seo_schema": INDEX_SCHEMA,
+        "shard_count": len(objects),
+        "author_count": len(ids),
+        "ranked_ids": ids,
+        "objects": objects,
+        "generated_at": generated_at or datetime.now(UTC).isoformat(timespec="seconds"),
+    }
+    _atomic_write_bytes(out_dir / "manifest.json", encode(manifest))
     return manifest

@@ -10,7 +10,12 @@ from statistics import median
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
-from atlas.build.global_authors import DEFAULT_SHARD_COUNT, build_author_shards  # noqa: E402
+from atlas.build.global_authors import (  # noqa: E402
+    DEFAULT_SHARD_COUNT,
+    build_author_shards,
+    build_seo_bundles,
+)
+from atlas.publish.r2 import PublishError  # noqa: E402
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -21,18 +26,36 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--shard-count", type=int, default=DEFAULT_SHARD_COUNT)
     parser.add_argument("--raw-dir", type=Path, help="optional local OpenAlex raw cache")
     parser.add_argument("--generated-at", help="optional fixed timestamp for reproducible builds")
+    parser.add_argument(
+        "--seo-only", action="store_true", help="build GX-5 from existing GX-3 shards"
+    )
+    parser.add_argument("--seo-output", type=Path, help="default: PARTITION/author_seo_shards")
+    parser.add_argument("--suppressions", type=Path, default=ROOT / "curation/suppressions.csv")
     args = parser.parse_args(argv)
     out_dir = args.output or args.partition / "author_shards"
+    records = args.records or args.partition / "author_records.parquet"
     try:
+        if args.seo_only:
+            seo_dir = args.seo_output or args.partition / "author_seo_shards"
+            manifest = build_seo_bundles(
+                records, out_dir, seo_dir, args.suppressions, generated_at=args.generated_at
+            )
+            total = sum(obj["bytes"] for obj in manifest["objects"].values())
+            total += (seo_dir / "manifest.json").stat().st_size
+            print(
+                f"{manifest['author_count']:,} ranked authors, "
+                f"{manifest['shard_count']:,} SEO bundles, {total:,} bytes"
+            )
+            return 0
         manifest = build_author_shards(
             args.partition,
-            args.records or args.partition / "author_records.parquet",
+            records,
             out_dir,
             shard_count=args.shard_count,
             raw_dir=args.raw_dir,
             generated_at=args.generated_at,
         )
-    except (OSError, ValueError) as exc:
+    except (OSError, ValueError, PublishError) as exc:
         parser.exit(1, f"Build failed: {exc}\n")
     objects = manifest["objects"]
     sizes = [obj["bytes"] for path, obj in objects.items() if path.startswith("authors/")]

@@ -1,0 +1,232 @@
+"""GX-5 ranking, publishing and deploy checks using local fixtures."""
+
+from __future__ import annotations
+
+import json
+from hashlib import sha256
+from xml.etree import ElementTree as ET
+
+import pyarrow as pa
+import pyarrow.parquet as pq
+import pytest
+
+from atlas.build import global_authors, global_seo
+from atlas.build.seo import build_site
+from atlas.publish.r2 import parse_manifest, plan_publish
+from scripts import build_global_author_shards, build_global_seo_pages
+
+BASE = "https://plastiverse.live"
+NS = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
+ORCID = "https://orcid.org/0000-0000-0000-0001"
+NAME = "José </script> & Co"
+
+
+def _record(aid, works, citations, year):
+    return {"author_id": aid, "works_count": works, "cited_by_count": citations, "last_year": year}
+
+
+def _locations(path):
+    return [element.text for element in ET.parse(path).findall(".//s:loc", NS)]
+
+
+def _suppressions(path, *ids):
+    rows = ["kind,id,reason,requested_at,reviewed_by"]
+    for item in ids:
+        kind = "author" if item.startswith("A") else "work"
+        rows.append(f"{kind},https://openalex.org/{item},fixture,2026-11-29,owner")
+    path.write_text("\n".join(rows) + "\n", encoding="utf-8")
+    return path
+
+
+def _gx3_profile(aid):
+    return {
+        "author": {
+            "author_id": aid,
+            "name": NAME,
+            "work_count": 4,
+            "plastic_citations": 104,
+            "orcid": ORCID,
+            "top_topics": ["Microplastics"],
+            "primary_affiliations": [{"id": "I1", "name": "Example & Institute"}],
+            "contact_email": "contact@example.test",
+        },
+        "works": [
+            {
+                "work_id": "W1",
+                "title": "Ocean & river",
+                "year": 2024,
+                "cited_by_count": 100,
+                "doi": "10.1234/example",
+                "abstract": "PRIVATE_ABSTRACT",
+                "authors": [{"id": "A900", "name": "Unlisted collaborator"}],
+            },
+            {"work_id": "W2", "title": "Estuary study", "year": 2025, "cited_by_count": 4},
+        ],
+    }
+
+
+def _write_gx3(source, aids):
+    count = 8
+    objects = {}
+    for i in range(count):
+        key = global_seo.bundle_key(i)
+        path = source / key
+        path.parent.mkdir(parents=True, exist_ok=True)
+        profiles = {
+            aid: _gx3_profile(aid)
+            for aid in aids
+            if global_authors.author_shard_key(aid, count) == key
+        }
+        data = json.dumps({"schema": global_authors.SHARD_SCHEMA, "authors": profiles}).encode()
+        path.write_bytes(data)
+        objects[key] = {"sha256": sha256(data).hexdigest(), "bytes": len(data)}
+    (source / "manifest.json").write_text(
+        json.dumps(
+            {
+                "schema": global_authors.MANIFEST_SCHEMA,
+                "shard_count": count,
+                "author_count": len(aids),
+                "objects": objects,
+                "generated_at": "2026-11-29T12:00:00Z",
+            }
+        ),
+        encoding="utf-8",
+    )
+
+
+@pytest.fixture
+def seo_build(tmp_path, monkeypatch):
+    # Small bundles exercise multiple GETs, including a bundle skipped entirely after opt-out.
+    monkeypatch.setattr(global_authors, "PROFILES_PER_BUNDLE", 1)
+    monkeypatch.setattr(global_seo, "PROFILES_PER_BUNDLE", 1)
+    records = tmp_path / "author_records.parquet"
+    rows = [_record(f"A{i}", 4, 100 + i, 2025) for i in range(1, 4)]
+    pq.write_table(pa.Table.from_pylist(rows), records)
+    _write_gx3(tmp_path / "author_shards", [row["author_id"] for row in rows])
+    suppressions = _suppressions(tmp_path / "suppressions.csv", "A3", "W2")
+    assert (
+        build_global_author_shards.main(
+            ["--seo-only", "--partition", str(tmp_path), "--suppressions", str(suppressions)]
+        )
+        == 0
+    )
+    output = tmp_path / "author_seo_shards"
+    raw = (output / "manifest.json").read_bytes()
+    parsed = parse_manifest(raw)
+    assert json.loads(raw)["ranked_ids"] == ["A2", "A1"]
+    assert plan_publish(parsed, None).write_count == 3
+    assert plan_publish(parsed, parsed).write_count == 0
+    site = tmp_path / "site"
+    build_site(site)
+    return site, output, suppressions
+
+
+def test_rank_by_works_then_total_citations_then_year_then_author_id():
+    rows = [
+        _record("A10", 4, 5, 2024),
+        _record("A20", 4, 5, 2024),
+        _record("A1", 4, 5, 2023),
+        _record("A2", 4, 4, 2025),
+        _record("A3", 5, 1, 2020),
+        _record("A4", 8, 0, 2025),  # opted out
+        _record("A5", 2, 100, 2025),  # below GX-3 threshold
+        _record("A6", 4, None, None),
+        _record("A8", 4, 5, None),
+    ]
+    expected = ["A3", "A10", "A20", "A1", "A8", "A2", "A6"]
+    assert global_authors.rank_seo_authors(iter(rows), frozenset({"A4"})) == expected
+    assert global_authors.rank_seo_authors(reversed(rows), frozenset({"A4"}), 2) == expected[:2]
+
+
+def test_build_pages_and_check_current_opt_outs(seo_build, monkeypatch):
+    site, output, suppressions = seo_build
+    body = (output / global_seo.bundle_key(0)).read_text(encoding="utf-8")
+    assert all(
+        text not in body
+        for text in ("contact@example.test", "PRIVATE_ABSTRACT", "Unlisted collaborator", "W2")
+    )
+    regional = _locations(site / "sitemap.xml")
+    california = site / "california" / "experts" / "A2" / "index.html"
+    california.parent.mkdir(parents=True)
+    california.write_text("California page", encoding="utf-8")
+    _suppressions(suppressions, "A3", "A1")
+    reads = []
+
+    def fetch(key):
+        reads.append(key)
+        return (output / key).read_bytes()
+
+    monkeypatch.setattr(build_global_seo_pages, "fetch_object", fetch)
+    assert (
+        build_global_seo_pages.main(["--site", str(site), "--suppressions", str(suppressions)]) == 0
+    )
+    assert reads == ["manifest.json", global_seo.bundle_key(0)]
+    assert not (site / "authors" / "A1").exists()
+    assert not (site / "authors" / "A3").exists()
+    assert california.read_text(encoding="utf-8") == "California page"
+    canonical = f"{BASE}/authors/A2/"
+    html = (site / "authors" / "A2" / "index.html").read_text(encoding="utf-8")
+    assert f'<link rel="canonical" href="{canonical}">' in html
+    assert f'href="{BASE}/author#author=A2"' in html
+    assert 'href="../../assets/pv-profile.css"' in html
+    assert "<style" not in html and "style=" not in html
+    assert "Ocean &amp; river" in html and "Estuary study" not in html
+    assert "https://doi.org/10.1234/example" in html
+    data = html.split('<script type="application/ld+json">')[1].split("</script>")[0]
+    assert json.loads(data) == {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": NAME,
+        "url": canonical,
+        "sameAs": ["https://openalex.org/A2", ORCID],
+        "affiliation": [{"@type": "Organization", "name": "Example & Institute"}],
+        "knowsAbout": ["Microplastics"],
+    }
+    assert _locations(site / "sitemap-authors-1.xml") == [canonical]
+    assert _locations(site / "sitemap.xml") == [*regional, f"{BASE}/sitemap-authors-1.xml"]
+
+
+def test_sitemap_shards_split_at_10000(tmp_path):
+    urls = [f"{BASE}/authors/A{i}/" for i in range(10_001)]
+    filenames, size = global_seo.write_author_sitemaps(tmp_path, urls)
+    assert filenames == ["sitemap-authors-1.xml", "sitemap-authors-2.xml"]
+    assert _locations(tmp_path / filenames[0]) == urls[:10_000]
+    assert _locations(tmp_path / filenames[1]) == urls[10_000:]
+    assert size == sum((tmp_path / name).stat().st_size for name in filenames)
+
+
+def test_fetch_failure_skips_all_pages_even_after_a_good_bundle(seo_build, monkeypatch, caplog):
+    site, output, suppressions = seo_build
+    args = ["--site", str(site), "--suppressions", str(suppressions)]
+    regional_sitemap = (site / "sitemap.xml").read_bytes()
+    assert build_global_seo_pages.main([*args, "--local-shards", str(output)]) == 0
+    assert (site / "authors" / "A2" / "index.html").exists()
+
+    def fetch(key):
+        if key == global_seo.bundle_key(1):
+            raise TimeoutError("fixture timeout")
+        return (output / key).read_bytes()
+
+    monkeypatch.setattr(build_global_seo_pages, "fetch_object", fetch)
+    assert build_global_seo_pages.main(args) == 0
+    assert "Global author SEO pages skipped: fixture timeout" in caplog.text
+    assert not (site / "authors").exists()
+    assert not list(site.glob("sitemap-authors-*.xml"))
+    assert (site / "sitemap.xml").read_bytes() == regional_sitemap
+    assert (site / "sitemap-experts.xml").exists()
+
+
+def test_collision_guards_reject_unsafe_ids_and_an_existing_authors_route(seo_build):
+    site, _, suppressions = seo_build
+    with pytest.raises(ValueError, match="invalid OpenAlex"):
+        global_seo.author_path("../california/experts/A1")
+    other = site / "authors" / "index.html"
+    other.parent.mkdir()
+    other.write_text("Existing route", encoding="utf-8")
+
+    def unexpected(key):
+        pytest.fail(f"unexpected fetch of {key}")
+
+    with pytest.raises(ValueError, match="replace an existing route"):
+        global_seo.build_global_site(site, suppressions, fetch=unexpected)
+    assert other.read_text(encoding="utf-8") == "Existing route"

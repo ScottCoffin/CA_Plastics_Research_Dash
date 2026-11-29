@@ -97,6 +97,11 @@ jobs:
         if: ${{ steps.framework.outcome == 'success' }}
         run: python scripts/assemble_site.py --site site --dist framework/dist --out site
 
+      - name: Build global author SEO pages
+        if: ${{ steps.framework.outcome == 'success' }}
+        continue-on-error: true
+        run: python scripts/build_global_seo_pages.py --site site
+
       - name: Upload static site
         uses: actions/upload-pages-artifact@v5
         with:
