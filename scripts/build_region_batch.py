@@ -17,6 +17,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import subprocess
 import sys
 from pathlib import Path
@@ -48,7 +49,9 @@ def _run(command: list[str], check: bool) -> bool:
     full_command = [sys.executable, *command]
     if check:
         full_command.append("--check")
-    result = subprocess.run(full_command, cwd=ROOT, check=False)
+    # UTF-8 output: names such as "Sveučilište" or "Đakovo" must print on a Windows console too.
+    env = {**os.environ, "PYTHONIOENCODING": "utf-8"}
+    result = subprocess.run(full_command, cwd=ROOT, check=False, env=env)
     if result.returncode:
         print(
             f"ERROR: stopped after failure (exit {result.returncode}): {' '.join(full_command)}",
