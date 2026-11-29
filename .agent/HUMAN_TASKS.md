@@ -33,6 +33,10 @@ Codex Sol fixed two older sign-in problems it found while reviewing the emails: 
 2. Open the clickable prototype: from the repo folder run `py -3.14 -m http.server 8890 --bind 127.0.0.1`, then visit http://127.0.0.1:8890/.impeccable/sketches/alerts.html (desktop and phone width).
 3. Reply **"H69 approved"** (defaults accepted), or list the decision numbers you want changed and how.
 
+### H70. Deploy the ambassador Worker so new countries can take sign-ups (about 5 minutes, after each rollout stage)
+The country rollout (GP-SCALE-2) adds regions in stages; the Worker's region list is generated from the registry (33 regions after stage 1, more after stage 2). Sign-ups for a new country work only after a Worker deploy. Also needed: H68 (sign-in fix) ships with the same deploy.
+1. Reply **"H70 approved"** (the agent deploys after the current stage: `cd worker && npx wrangler deploy`, then updates `worker/deployed_regions.json` and the ambassadors page), or run it yourself after pulling `main`.
+
 ### H64. Decide on the LLM tagging pilot (deferred by the owner 2026-11-26: no budget yet; ask again when a budget exists)
 You asked what it would cost for an inexpensive LLM with web search to fill in the community groups. Findings: `docs/GROUP_LLM_ENRICHMENT.md` (all 2,673 groups about $60-$130; a 100-group pilot about $10-$25). The pilot can only start once ambassadors have tagged about 100 groups, but the decisions can be made now. Reply in one line, for example **"H64: pilot OK, $50 cap, Gemini paid tier, suggestions only, ambassadors check quotes, gold 100"**, or change any part:
 1. Spend cap for the pilot (suggested $50) and the provider to test first (suggested Gemini Flash-Lite on the paid tier, so prompts are not used for Google training).

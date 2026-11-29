@@ -1,32 +1,29 @@
-# Handoff — 2026-11-28 — Codex-first run: auth fix, region metrics, UX-17, alerts design, harmonize plan
+# Handoff — 2026-11-29 — Codex-first run: harmonize, global authors, R2 tiers, country rollout
 
-## Done
+## Done (all pushed, CI green unless noted)
 
-- H67 live: Worker 83954fa0 with styled mails after a Codex Sol review (Outlook preheader fix).
-- AMB-AUTH-PREFETCH built by Codex Sol, reviewed by the lead (scanner-safe GET preview + POST claim; deep-link return through ORCID sign-in). Not deployed: owner H68.
-- GP-SCALE-6 slice 3b: region author metrics (OpenAlex batch, 39 credits) and corpus counts in 12 regions; region drawer tiles relabelled.
-- UX-17: CI axe audit with committed baseline (`config/a11y_baseline.json`, 26 serious contrast entries on region pages) and `a11y.yml`.
-- UXD-4..9 answered by the owner: UXD-5/6/8 already met, UXD-7 table dates YYYY-MM-DD done, UXD-4 goes with SITE-HARMONIZE.
-- GX-1 measured; PLAT-3, PLAT-4, MAIL-1 closed.
-- ALERTS-GLOBAL design (Sol doc + Luna prototype) waits for owner review H69.
-- SITE-HARMONIZE (owner: one design across the site, California unfrozen): plan `docs/SITE_HARMONIZE_PLAN.md` (35 slices); slice 1 (fonts) running with Codex Luna in `C:\codexws\atlas2`.
+- SITE-HARMONIZE slices 1-33 except 34 (retire the compatibility stylesheet) and 35 (GP-1 visual baseline, needs owner sign-off of California before/after visuals). Axe baseline is empty; `check_a11y.py` confirms new violations on a second pass and serves R2-tier data locally.
+- GX-1..GX-5 done: global author records (43,259), shards on R2 (`gx3/`), `/author` page, 20,000 static SEO pages built at deploy from R2. GX-6 code done; enrichment fetches running (funders done locally; ORCID 12k+ of 35,612; DataCite queued; Wikidata photos next), then rebuild shards and `publish_r2.py --apply --prefix gx3/`.
+- GP-SCALE-3 hosting tiers: pilots on Pages, every other country on R2 (`data.plastiverse.live/regions/<slug>/`); Fiji trial and stage 1 live.
+- GP-SCALE-2 rollout: registry generator; stage 1 (20 countries) live; stage 2 (45 countries) batch running; 130 to go. Per stage: `add_registry_countries.py --limit N`, `build_region_batch.py --region ...`, `publish_region_r2.py --region ... --apply`, stage the non-bulky files (skip authors/, institution_works/, work_text/, files > 1 MB), build, GP-1, links, band smoke, axe, clean gate, push.
+- AMB-MAIL-STYLE live (H67). AMB-AUTH-PREFETCH built (deploy H68). ALERTS-GLOBAL design waits for H69. UX-17 done. UXD answers applied.
 
 ## State of the repo
 
-- Codex runs everything from worktrees outside the profile: `C:\codexws\atlas` (stale; reset blocked by a permission rule, safe to remove after review) and `C:\codexws\atlas2` (branch codex-ws2, in use). Recipe in CLAUDE.md "Worker routing".
-- Verified this round: routes --check, batch, build, assembly, GP-1 passed, region links 132/8,664/0, Chromium Thailand drawer stats at 1440/390, Worker 268/268, node ambassador suites, full gate.
+- Codex worktrees under `C:\codexws\atlas*` (copied node_modules and Observable npm cache; Python via full path with PYTHONPATH). Codex usage can run out (hit once at ~01:40, reset 02:21): fall back to Haiku.
+- R2 writes this month: see data/interim/r2_writes.json (11,429 after stage 1; ceiling 800,000).
 
 ## Next task (suggested)
 
-- SITE-HARMONIZE slices in plan order (2, 7, 8, 9 shared; then pages in parallel); slice 35 needs owner sign-off of California visuals.
-- GX-2 (global author records, generalise `fetch_region_author_metrics.py`), then GX-3 / GP-SCALE-3 (needs H65 step 2).
+- Finish stage 2: verify, publish to R2, stage non-bulky files, gate, push; then stages 3-4 (130 countries); then H70 Worker deploy.
+- Finish GX-6 fetches and republish shards. SITE-HARMONIZE 34, then 35 with the owner.
 
-## Gotchas the next agent must know
+## Gotchas
 
-- Review every Codex diff (caching scope, duplication, failure paths); carry with `git diff --binary | git apply`, gate in the main repo.
-- `build_region_batch.py` rewrites `generated_at`: revert timestamp-only files (one `git show` per file; slow on 4k files).
-- Two local-only pytest failures (`test_ambassador_data`, `test_bq24_denominators` `--check`).
+- Review every Codex diff; reset worktrees only after the base contains prior commits (slice 23 conflict).
+- Region batches rewrite generated_at: revert timestamp-only files. Clean checkouts convert unpinned files to CRLF: pin generated copies with .gitattributes.
+- Two local-only pytest failures (`test_ambassador_data` network check, `test_bq24_denominators --check`).
 
 ## Needs owner input
 
-- H68 (deploy auth fix), H69 (alerts design review), H65 step 2 at GP-SCALE-3, slice 35 visual sign-off later. Existing: H39, H28, H42, optional H58; H64 deferred.
+- H68 (sign-in fix deploy), H69 (Get updates design), H70 (Worker deploy for new countries), SITE-HARMONIZE slice 35 visual sign-off. Existing: H39, H28, H42, optional H58; H64 deferred.
