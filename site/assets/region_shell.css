@@ -117,6 +117,10 @@ body:has(.pv-region-header) #observablehq-main h2,
 body:has(.pv-region-header) #observablehq-main h3 { color: var(--pv-ink); font-family: var(--pv-sans); font-weight: 400; letter-spacing: -.03em; }
 body:has(.pv-region-header) #observablehq-main a { color: var(--pv-coral-ink); }
 body:has(.pv-region-header) #observablehq-main .atlas-callout a { color: var(--pv-ink); }
+body:has(.pv-region-header) #observablehq-main #institutions-root .button-link,
+body:has(.pv-region-header) #observablehq-main #institutions-root .button-link:visited,
+body:has(.pv-region-header) #observablehq-main #institutions-root .button-link:hover,
+body:has(.pv-region-header) #observablehq-main #institutions-root .button-link:focus-visible { color: var(--pv-paper); }
 body:has(.pv-region-header) #observablehq-main :focus-visible { outline: 2px solid var(--pv-coral-ink); outline-offset: 3px; }
 /* Keep component link and status colors legible against their own regional surfaces. */
 body:has(.pv-region-header) #observablehq-main .overview-clock a,

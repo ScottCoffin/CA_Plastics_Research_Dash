@@ -45,6 +45,8 @@
 
 #institutions-root .card-header { display: flex; justify-content: space-between; gap: 0.75rem; }
 #institutions-root .card-header h2 { color: var(--brand-dark); }
+/* Region names can be a single long word; wrap them to prevent horizontal overflow on phones. */
+#institutions-root .card-header > :first-child { min-width: 0; overflow-wrap: anywhere; }
 #institutions-root .institution-card { display: grid; gap: 0.5rem; }
 #institutions-root .institution-card .card-header { align-items: start; }
 #institutions-root .institution-stats { display: flex; flex-wrap: wrap; gap: 0.45rem 1rem; margin: 0; color: var(--muted); font-size: 0.9rem; }

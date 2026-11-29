@@ -1,49 +1,6 @@
 {
   "schema": "a11y-baseline-v1",
   "axe_version": "4.14.0",
-  "generated_at": "2026-11-29T03:56:09Z",
-  "entries": [
-    {
-      "route": "/thailand/institutions",
-      "viewport": "desktop",
-      "rule_id": "color-contrast",
-      "impact": "serious",
-      "node_count": 155
-    },
-    {
-      "route": "/laos/institutions",
-      "viewport": "desktop",
-      "rule_id": "color-contrast",
-      "impact": "serious",
-      "node_count": 5
-    },
-    {
-      "route": "/palau/institutions",
-      "viewport": "desktop",
-      "rule_id": "color-contrast",
-      "impact": "serious",
-      "node_count": 1
-    },
-    {
-      "route": "/thailand/institutions",
-      "viewport": "mobile",
-      "rule_id": "color-contrast",
-      "impact": "serious",
-      "node_count": 155
-    },
-    {
-      "route": "/laos/institutions",
-      "viewport": "mobile",
-      "rule_id": "color-contrast",
-      "impact": "serious",
-      "node_count": 5
-    },
-    {
-      "route": "/palau/institutions",
-      "viewport": "mobile",
-      "rule_id": "color-contrast",
-      "impact": "serious",
-      "node_count": 1
-    }
-  ]
+  "generated_at": "2026-11-29T04:56:41Z",
+  "entries": []
 }

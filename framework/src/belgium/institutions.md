@@ -3,11 +3,6 @@ title: Belgium institutions
 ---
 
 <link rel="stylesheet" href="../components/institutions.css">
-<style>
-  /* Region names can be one long word (e.g. Mahachulalongkornrajavidyalaya, Thailand): let the
-     card title wrap so the card never widens the page on phones (GP-SCALE-2). Region pages only. */
-  #institutions-root .card-header > :first-child { min-width: 0; overflow-wrap: anywhere; }
-</style>
 
 <div id="institutions-root">
 <header class="atlas-page-head institutions-page-head">
