@@ -33,16 +33,6 @@ Codex Sol fixed two older sign-in problems it found while reviewing the emails: 
 2. Open the clickable prototype: from the repo folder run `py -3.14 -m http.server 8890 --bind 127.0.0.1`, then visit http://127.0.0.1:8890/.impeccable/sketches/alerts.html (desktop and phone width).
 3. Reply **"H69 approved"** (defaults accepted), or list the decision numbers you want changed and how.
 
-### H65 (step 2). Add the R2 write token so global author pages can publish (GX-3 / GP-SCALE-3 are ready, about 10 minutes)
-Step 1 (the $1 billing alert) is done. The global author records are built (43,259 authors, GX-2), so the publishing step can start. Publishing runs from this computer, because the global data lives only here.
-1. Cloudflare dashboard -> R2 -> Manage R2 API tokens -> Create API token. Permission: **Object Read & Write**, applied to the **one bucket** behind `data.plastiverse.live` only. TTL: no expiry or 1 year.
-2. Add these four lines to the repo's `.env` (never committed):
-   `R2_ACCOUNT_ID=<your Cloudflare account id>`
-   `R2_ACCESS_KEY_ID=<token access key id>`
-   `R2_SECRET_ACCESS_KEY=<token secret>`
-   `R2_BUCKET=<bucket name>`
-3. Reply **"H65 done"**. The agent never prints these values; it checks the token with one list call and starts GX-3 with a write counter that stops well below the free limit.
-
 ### H64. Decide on the LLM tagging pilot (deferred by the owner 2026-11-26: no budget yet; ask again when a budget exists)
 You asked what it would cost for an inexpensive LLM with web search to fill in the community groups. Findings: `docs/GROUP_LLM_ENRICHMENT.md` (all 2,673 groups about $60-$130; a 100-group pilot about $10-$25). The pilot can only start once ambassadors have tagged about 100 groups, but the decisions can be made now. Reply in one line, for example **"H64: pilot OK, $50 cap, Gemini paid tier, suggestions only, ambassadors check quotes, gold 100"**, or change any part:
 1. Spend cap for the pilot (suggested $50) and the provider to test first (suggested Gemini Flash-Lite on the paid tier, so prompts are not used for Google training).
@@ -265,6 +255,8 @@ leak-check works wait for S5.7.
 ---
 
 ## Done
+
+- H65 (2026-11-28): owner added the R2 token to `.env` (all four keys); the lead verified it with one list call (HTTP 200, bucket readable). GX-3 publishing started.
 
 - H67 (2026-11-28): owner approved; after a Sol review and one Outlook preheader fix, the lead deployed Worker 83954fa0-7eab-4467-923e-92a08ab547f1 with the styled ambassador emails.
 
