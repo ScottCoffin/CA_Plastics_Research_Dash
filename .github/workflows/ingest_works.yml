@@ -111,6 +111,13 @@ jobs:
         if: steps.refresh.outputs.status == 'success'
         run: python scripts/build_export_site.py
 
+      # EM-SCOPE-1: paged Authors/Institutions views read the fresh export, so they rebuild with it.
+      - name: Build scope payloads
+        if: steps.refresh.outputs.status == 'success'
+        run: |
+          python scripts/build_scope_payloads.py --region california
+          python scripts/check_scope_payload_budget.py --region california
+
       # AT-3 analytics (DuckDB) over the published works, then the AT-4 serving bundle.
       - name: Build analytics and serving bundle
         if: steps.refresh.outputs.status == 'success'
@@ -292,7 +299,7 @@ jobs:
             site/data/california/network_metrics.json
           # The denominator cache is optional on the first run (created by the fetch above).
           if [[ -f data/interim/denominator_series_cache.json ]]; then git add -f data/interim/denominator_series_cache.json; fi
-          git add -A site/data/california/authors site/data/california/institution_works site/data/california/bundle site/data/california/work_text
+          git add -A site/data/california/authors site/data/california/institution_works site/data/california/bundle site/data/california/work_text site/data/california/views
           git diff --cached --quiet && echo "No generated output changes" && exit 0
           git commit -m "chore: refresh OpenAlex works data"
           git pull --rebase origin "$DEFAULT_BRANCH"
