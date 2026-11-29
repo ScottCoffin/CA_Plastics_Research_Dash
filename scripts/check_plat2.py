@@ -49,10 +49,10 @@ CAPTIONS = (
     "The problem is global.",
     "Plastics research now comes from almost every country.",
     "Local knowledge and connections matter.",
-    "Regional atlases zoom in on the people, monitoring, funding and policy of one place. "
+    "Region pages zoom in on the people, monitoring, funding and policy of one place. "
     "Powered by local researchers and community leaders.",
     "Join the movement, and become a local ambassador",
-    "California is live; Norway is next.",
+    "California and dozens of countries are live; every country is on the way.",
 )
 # (beat, middle, end) in scroll units; the end is just before the beat's captions fade out.
 BEATS = (

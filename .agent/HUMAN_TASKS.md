@@ -30,27 +30,6 @@ Your 2026-11-29 feedback is applied by Codex Sol: whole-world places with a dril
 2. Read `docs/ALERTS_GLOBAL_DESIGN.md` section 10 (the new journal-screen and abstract decisions have recommended defaults).
 3. Reply **"H69 approved"**, or list what to change.
 
-### H75. Review the scope-shell prototype (EM-SCOPE-3, about 10 minutes)
-A clickable prototype of the new place pages (one evidence map, many scopes): China (large, tabs), Kenya (mid), French Guiana (4 works, everything on one page) and California (with its Monitoring/Funding/Policy modules). Real counts; values marked "illustrative" are not built yet.
-1. From the repo folder run `py -3.14 -m http.server 8890 --bind 127.0.0.1`, then visit http://127.0.0.1:8890/.impeccable/sketches/scope_shell.html (try desktop and phone width; the strip at the top switches scopes).
-2. Skim `docs/SCOPE_SHELL_PROTOTYPE.md` (open questions at the end).
-3. Reply **"H75 approved"** or list what to change. The build (EM-SCOPE-3) starts after approval.
-
-### H74. Seven wording questions for the global site (about 5 minutes; defaults are already in use)
-From the global About/Methods audit (`docs/SITE_GLOBAL_LENS_PLAN.md`, "Open owner questions"). Reply **"H74 defaults"** or change any:
-1. Author count on About: the committed count of distinct authors on search hits with core pollution terms, labelled with its scope and date.
-2. Citation: cite Plastiverse Live as a website with an access date; link California's versioned Zenodo citation for that collection.
-3. Which places count as live region pages: derived from the registry, with automated country profiles and local data marked separately.
-4. Updates and site search: existing feed and ntfy links are labelled as California alerts until the global alerts (ALERTS-GLOBAL) launch; global works go through Explore.
-5. Refresh and corrections: publish dated snapshots and the verified daily refresh; give the contact address with no global service deadline.
-6. Two approved landing story-map captions are now out of date (wording only; the story map itself stays): "Regional atlases zoom in on the people, monitoring, funding and policy of one place." → suggested "Region pages zoom in on the people, monitoring, funding and policy of one place."; and "California is live; Norway is next." → suggested "California and 78 countries are live; every country is on the way." (the count updates as stages ship). Reply "6 OK" or give your wording.
-7. The approved ambassador terms (`docs/AMBASSADOR_TERMS.md`, items 2, 5 and 6) say "Atlas". Suggested: "Plastiverse Live" for the site and "evidence map" for the data, no other change. Reply "7 OK" to re-approve with that wording.
-
-### H71. Sign off the California before/after visuals (SITE-HARMONIZE slice 35, about 10 minutes)
-A side-by-side page shows every California route (17 pages, desktop and phone) before and after the shared design. Once you approve, it records these as the GP-1 visual baseline.
-1. Open https://claude.ai/code/artifact/6feaa909-6635-4d91-b6a2-321d52ac952d (private to you) and skim each route; the toggle switches desktop and phone shots.
-2. Reply **"H71 approved"**, or name the routes and what looks wrong.
-
 ### H64. Decide on the LLM tagging pilot (deferred by the owner 2026-11-26: no budget yet; ask again when a budget exists)
 You asked what it would cost for an inexpensive LLM with web search to fill in the community groups. Findings: `docs/GROUP_LLM_ENRICHMENT.md` (all 2,673 groups about $60-$130; a 100-group pilot about $10-$25). The pilot can only start once ambassadors have tagged about 100 groups, but the decisions can be made now. Reply in one line, for example **"H64: pilot OK, $50 cap, Gemini paid tier, suggestions only, ambassadors check quotes, gold 100"**, or change any part:
 1. Spend cap for the pilot (suggested $50) and the provider to test first (suggested Gemini Flash-Lite on the paid tier, so prompts are not used for Google training).
@@ -273,6 +252,10 @@ leak-check works wait for S5.7.
 ---
 
 ## Done
+
+- H75 (2026-11-29): owner approved the scope-shell prototype with conditions: every scope keeps California's interconnectivity (authors and institutions link to full profiles, work tags clickable), the Authors page keeps the full California design (filters, sorting, tags, drawer), fix the evidence-table year overflow. EM-SCOPE-3 phase 1 started.
+- H74 (2026-11-29): owner approved the defaults; items 6-7 applied (story captions now "Region pages zoom in..." and "California and dozens of countries are live; every country is on the way."; ambassador terms say Plastiverse Live / evidence map).
+- H71 (2026-11-29): owner approved the California before/after visuals; GP-1 candidate differed only where intended (Institutions paged: 144 articles vs 171, min 136; text lengths), so the committed contract stays and the approved shots are the visual baseline (SITE-HARMONIZE slice 35 done).
 
 - H73 (2026-11-29): owner added the Cloudflare cache rule for `data.plastiverse.live`; the lead verified MISS then HIT, with `Vary: Origin` keeping the CORS header on cached browser responses. Suggested follow-up (optional): Edge TTL "use cache-control header if present" so republished files refresh within the 5-minute/1-hour origin times instead of up to 1 day.
 

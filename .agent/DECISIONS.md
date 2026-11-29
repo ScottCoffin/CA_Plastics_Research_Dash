@@ -1000,3 +1000,11 @@ The optional public name correction uses the stable group ID and goes through th
 - Owner constraint (same day): "definitely DO NOT delete the storymap component on the landing page" (`framework/src/components/landing_story.js`).
 - Network (section 10, owner review same day): the global author graph is unusable at 20,000 nodes; adopt selection rules (fade non-neighbours, fit camera to the neighbourhood), Focus (ego) view above about 1,500 authors, and a community-map overview with drill-down.
 - Supersedes the per-region mini-atlas layout (REG-1 region pages with their own About, Glossary and Search).
+
+## ADR-OWNER-2026-11-29-REVIEWS
+
+- H75: scope-shell prototype approved with conditions: every scope matches California's interconnectivity (author and institution names link to full profiles; work metadata tags are clickable), the Authors page keeps the full California design (filters, sorting, tags, rising authors, drawer) rather than the prototype's lean list, and the evidence-table year column must not overflow.
+- H74: global wording defaults approved, including the two story-map captions and the ambassador-terms wording (no "Atlas").
+- H71: California before/after visuals approved; SITE-HARMONIZE slice 35 closed with the committed GP-1 contract unchanged.
+- Network round 4 (owner): the global viewer must keep California's re-draw-on-current-view, full screen and node dragging; author search must work in the community view; Focus must show which communities co-authors belong to; greyed nodes must never cover highlighted ones; the global layout must show heterogeneous, interconnected clusters, not uniform circles.
+- Tooling: "use whatever tools necessary to do this work right. install whatever software/packages you need. don't compromise." Installing pinned packages for quality is pre-authorized; record each in pyproject/package.json or a tools README and here.
