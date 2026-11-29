@@ -680,35 +680,21 @@
 }
 
 .atlas-callout {
-  position: relative;
   display: grid;
   grid-template-columns: 1.25rem minmax(0, 1fr);
   align-items: start;
   gap: var(--atlas-space-2);
   margin: var(--atlas-space-4) 0;
-  /* VD-25a: a 1px stone rule on every side, and a 12px square plane (--atlas-callout-plane) before the text. */
-  padding: var(--atlas-space-3) var(--atlas-space-4) var(--atlas-space-3)
-    calc(var(--atlas-space-4) + 12px + var(--atlas-space-3));
-  border: 1px solid var(--atlas-line);
-  border-radius: var(--atlas-radius-control);
-  background: var(--atlas-surface);
-  color: var(--atlas-ink);
-  --atlas-callout-plane: var(--atlas-brand);
-}
-
-.atlas-callout::before {
-  position: absolute;
-  top: calc(var(--atlas-space-3) + 0.4rem);
-  left: var(--atlas-space-4);
-  width: 12px;
-  height: 12px;
-  background: var(--atlas-callout-plane);
-  content: "";
+  padding: var(--atlas-space-3) var(--atlas-space-4);
+  border: 1px solid var(--pv-line);
+  border-radius: 0;
+  background: var(--pv-paper);
+  color: var(--pv-ink);
 }
 
 .atlas-callout > .icon {
   margin-top: 0.12rem;
-  color: var(--atlas-brand-strong);
+  color: var(--pv-ink);
 }
 
 .atlas-callout > :last-child {
@@ -716,29 +702,40 @@
 }
 
 .atlas-callout--info {
-  --atlas-callout-plane: var(--atlas-brand);
-  background: var(--atlas-brand-wash);
+  border-color: var(--pv-slate);
+  background: var(--pv-wash);
 }
 
 .atlas-callout--caution {
-  --atlas-callout-plane: var(--atlas-gold);
-  background: var(--atlas-caution-wash);
-  color: var(--atlas-caution-ink);
+  border-color: var(--pv-gold);
+  background: var(--pv-cream);
 }
 
 .atlas-callout--new {
-  --atlas-callout-plane: var(--atlas-vermilion);
-  background: var(--atlas-accent-wash);
+  border-color: var(--pv-coral-ink);
+  background: var(--pv-wash);
 }
 
 .atlas-callout--dev {
-  --atlas-callout-plane: var(--atlas-muted);
-  background: var(--atlas-sunken);
+  border-color: var(--pv-ink-2);
+  background: var(--pv-ground);
 }
 
-.atlas-callout--caution > .icon { color: var(--atlas-caution-ink); }
-.atlas-callout--new > .icon { color: var(--atlas-accent-strong); }
-.atlas-callout--dev > .icon { color: var(--atlas-muted); }
+.atlas-callout--caution > .icon { color: var(--pv-ink); }
+.atlas-callout--new > .icon { color: var(--pv-coral-ink); }
+.atlas-callout--dev > .icon { color: var(--pv-ink-2); }
+
+/* Keep callout links legible on tinted notice surfaces; the underline remains a second cue. */
+#observablehq-main .atlas-callout a { color: var(--pv-ink); }
+
+/* Notices share the PV ruled treatment while retaining their visible status copy. */
+#observablehq-main .atlas-notice {
+  max-width: none;
+  padding: var(--atlas-space-3) var(--atlas-space-4);
+  border: 1px solid var(--pv-line);
+  background: var(--pv-wash);
+  color: var(--pv-ink);
+}
 
 .atlas-badge {
   display: inline-flex;
