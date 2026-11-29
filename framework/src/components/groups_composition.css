@@ -2,8 +2,8 @@
    Every background is paired with a text colour from a token pair that meets 4.5:1 (checked in
    tests/test_groups_composition.py). */
 .groups-composition {
-  font-family: var(--atlas-font-body);
-  color: var(--atlas-text);
+  font-family: var(--pv-sans);
+  color: var(--pv-ink);
   max-width: 100%;
   overflow-wrap: anywhere;
 }
@@ -14,7 +14,7 @@
 }
 
 .groups-composition__section h3 {
-  font-family: var(--atlas-font-display);
+  font-family: var(--pv-sans);
   font-size: 1.15rem;
   margin: 0 0 0.5rem;
 }
@@ -37,15 +37,15 @@
 
 .groups-composition__summary,
 .groups-composition__note {
-  color: var(--atlas-muted);
+  color: var(--pv-ink-2);
   font-size: 0.9rem;
   margin: 0.4rem 0 0;
 }
 
 .groups-composition__empty {
-  color: var(--atlas-muted);
-  background: var(--atlas-surface);
-  border-left: 3px solid var(--atlas-boundary);
+  color: var(--pv-ink-2);
+  background: var(--pv-ground);
+  border-left: 3px solid var(--pv-line);
   padding: 0.6rem 0.8rem;
   margin: 0;
 }
@@ -60,16 +60,16 @@
 .groups-composition__crumb {
   font: inherit;
   font-size: 0.9rem;
-  background: var(--atlas-surface);
-  color: var(--atlas-text);
-  border: 1px solid var(--atlas-line);
+  background: var(--pv-ground);
+  color: var(--pv-ink);
+  border: 1px solid var(--pv-line);
   padding: 0.2rem 0.6rem;
   cursor: pointer;
 }
 
 .groups-composition__crumb[aria-current="location"] {
-  background: var(--atlas-brand-tint);
-  color: var(--atlas-text);
+  background: var(--pv-wash);
+  color: var(--pv-ink);
   font-weight: 600;
 }
 
@@ -80,17 +80,17 @@
   width: 100%;
   max-width: 100%;
   overflow: hidden;
-  background: var(--atlas-surface);
-  color: var(--atlas-text);
+  background: var(--pv-ground);
+  color: var(--pv-ink);
 }
 
 .groups-composition__group {
   position: absolute;
   box-sizing: border-box;
   overflow: hidden;
-  border: 2px solid var(--atlas-surface);
-  background: var(--atlas-brand-tint);
-  color: var(--atlas-plane-ink);
+  border: 2px solid var(--pv-ground);
+  background: var(--pv-wash);
+  color: var(--pv-ink);
 }
 
 /* Header strip, 24 px tall (HEADER_PX in groups_composition.js). Core: navy strip, light text. */
@@ -115,40 +115,40 @@
 }
 
 .groups-composition__group--core {
-  background: var(--atlas-brand-tint);
-  color: var(--atlas-plane-ink);
+  background: var(--pv-wash);
+  color: var(--pv-ink);
 }
 
 .groups-composition__group--core .groups-composition__group-head {
-  background: var(--atlas-indigo);
-  color: var(--atlas-on-brand);
+  background: var(--pv-slate);
+  color: var(--pv-paper);
 }
 
 .groups-composition__group--core .groups-composition__tile {
   background: var(--seq-300);
-  color: var(--atlas-plane-ink);
+  color: var(--pv-ink);
 }
 
 /* Adjacent: gold strip with dark text (gold is light enough for ink, not for light text). */
 .groups-composition__group--adjacent {
-  background: var(--atlas-caution-wash);
-  color: var(--atlas-plane-ink);
+  background: var(--pv-wash);
+  color: var(--pv-ink);
 }
 
 .groups-composition__group--adjacent .groups-composition__group-head {
-  background: var(--atlas-gold);
-  color: var(--atlas-plane-ink);
+  background: var(--pv-gold);
+  color: var(--pv-ink);
 }
 
 .groups-composition__group--adjacent .groups-composition__tile {
-  background: var(--atlas-surface);
-  color: var(--atlas-plane-ink);
+  background: var(--pv-ground);
+  color: var(--pv-ink);
 }
 
 .groups-composition__group--other,
 .groups-composition__group--other .groups-composition__group-head {
-  background: var(--atlas-sunken);
-  color: var(--atlas-plane-ink);
+  background: var(--pv-hatch);
+  color: var(--pv-ink);
 }
 
 .groups-composition__tile {
@@ -157,9 +157,9 @@
   margin: 0;
   padding: 0.25rem 0.35rem;
   overflow: hidden;
-  border: 2px solid var(--atlas-surface);
+  border: 2px solid var(--pv-ground);
   background: var(--seq-200);
-  color: var(--atlas-plane-ink);
+  color: var(--pv-ink);
   font: inherit;
   font-size: 0.8rem;
   text-align: left;
@@ -168,13 +168,13 @@
 
 .groups-composition__stage > .groups-composition__tile {
   background: var(--seq-200);
-  color: var(--atlas-plane-ink);
+  color: var(--pv-ink);
 }
 
 .groups-composition__group-head:focus-visible,
 .groups-composition__tile:focus-visible,
 .groups-composition__crumb:focus-visible {
-  outline: 3px solid var(--atlas-accent);
+  outline: 3px solid var(--pv-coral-ink);
   outline-offset: 2px;
 }
 
@@ -187,7 +187,7 @@
 
 .groups-composition__table caption {
   text-align: left;
-  color: var(--atlas-muted);
+  color: var(--pv-ink-2);
   padding-bottom: 0.4rem;
 }
 
@@ -196,11 +196,11 @@
   text-align: left;
   vertical-align: top;
   padding: 0.4rem 0.5rem;
-  border-bottom: 1px solid var(--atlas-line);
+  border-bottom: 1px solid var(--pv-line);
 }
 
 .groups-composition__table thead th {
-  color: var(--atlas-muted);
+  color: var(--pv-ink-2);
   font-weight: 600;
 }
 

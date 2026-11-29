@@ -85,13 +85,13 @@ def test_tokens_are_imported_after_theme_and_running_links_stay_underlined() -> 
 def test_required_sequential_ramp_is_centralized_in_tokens() -> None:
     tokens = (ROOT / "framework" / "src" / "design" / "tokens.css").read_text(encoding="utf-8")
     expected = {
-        "--seq-100": "#e6e8ef",
-        "--seq-200": "#c3c8db",
-        "--seq-300": "#97a0c2",
-        "--seq-400": "#6a77a6",
-        "--seq-500": "#444f86",
-        "--seq-600": "#2e3a6d",
-        "--seq-700": "#1a2448",
+        "--seq-100": "#e9f1ef",
+        "--seq-200": "#c5eadf",
+        "--seq-300": "#86a9bf",
+        "--seq-400": "#436487",
+        "--seq-500": "#2d4462",
+        "--seq-600": "#17263d",
+        "--seq-700": "#000000",
     }
 
     for name, value in expected.items():
@@ -184,8 +184,8 @@ def test_type_scale_and_surface_tokens_are_applied() -> None:
     assert "line-height: 1.2;" in tokens
     assert "font-size: var(--atlas-type-caption-size);" in tokens
     assert "background-color: var(--atlas-page);" in tokens
-    assert "--atlas-page: #ece7dc;" in tokens
-    assert "--atlas-surface: #f6f3ec;" in tokens
+    assert "--atlas-page: #f6f8f9;" in tokens
+    assert "--atlas-surface: #f6f8f9;" in tokens
     assert ".card { background-color: var(--atlas-surface); }" in style
     assert "background-color: var(--atlas-surface);" in style
     assert "--theme-background: var(--atlas-page);" in tokens

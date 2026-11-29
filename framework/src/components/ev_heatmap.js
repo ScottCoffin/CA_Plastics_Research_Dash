@@ -90,7 +90,7 @@ function tableHtml(model, mode, selected) {
           const fill = colorFor(cell.count, model.max);
           const ink = textInk(fill);
           const fillStyle =
-            `--ev-heatmap-fill:${fill};--ev-heatmap-soft-fill:color-mix(in srgb, ${fill} 50%, var(--atlas-surface));` +
+            `--ev-heatmap-fill:${fill};--ev-heatmap-soft-fill:color-mix(in srgb, ${fill} 25%, var(--pv-ground));` +
             `--ev-heatmap-ink:${ink}`;
           const name = `${labelFor(row)}, ${colLabel(col)}: ${plural(cell.count, "work", "works")}`;
           if (!cell.count) {

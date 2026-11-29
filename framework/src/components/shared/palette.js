@@ -13,18 +13,17 @@ export const SECONDARY_ALL_PAIRS = Object.freeze(SECONDARY.slice(0, 6));
 // The one grey for every "Other" or unknown slot.
 export const OTHER = "#8a969c";
 
-// Sequential indigo ramp, light to dark (--seq-100 to --seq-700), for every heatmap and choropleth.
-export const SEQ = Object.freeze(["#e6e8ef", "#c3c8db", "#97a0c2", "#6a77a6", "#444f86", "#2e3a6d", "#1a2448"]);
+// Plastiverse light-to-dark data ramp (--seq-100 to --seq-700), shared by heatmaps and choropleths.
+export const SEQ = Object.freeze(["#e9f1ef", "#c5eadf", "#86a9bf", "#436487", "#2d4462", "#17263d", "#000000"]);
 
-// Chart chrome. Gridlines use grid; axes and tick labels use axis; text stays in text or ink colours.
-// page is the paper ground (--atlas-page), used for the faintest network edges.
+// Chart chrome mirrors the Plastiverse light ground, grid, and ink tokens.
 export const CHROME = Object.freeze({
-  grid: "#d8d3c5",
-  axis: "#4b463e",
-  text: "#1f1d1a",
-  surface: "#f6f3ec",
-  sunken: "#e2dccf",
-  page: "#ece7dc"
+  grid: "#c4d0d6",
+  axis: "#4d5d73",
+  text: "#17263d",
+  surface: "#f6f8f9",
+  sunken: "#f0f3f5",
+  page: "#f6f8f9"
 });
 
 // Cell label ink: black or white, whichever contrasts more with the fill.

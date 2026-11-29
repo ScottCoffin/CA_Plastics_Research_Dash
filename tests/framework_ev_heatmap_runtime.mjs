@@ -113,9 +113,9 @@ assert.throws(() => heatmapCells([], "topic-size"));
 
 // colorFor: zero is the near-white empty fill and distinct from 1; luminance never rises as the count grows.
 {
-  assert.equal(colorFor(0, 10), "#e2dccf");
-  assert.equal(colorFor(0, 0), "#e2dccf");
-  assert.notEqual(colorFor(1, 10), "#e2dccf");
+  assert.equal(colorFor(0, 10), "#f0f3f5");
+  assert.equal(colorFor(0, 0), "#f0f3f5");
+  assert.notEqual(colorFor(1, 10), "#f0f3f5");
   const lum = (hex) => {
     const n = parseInt(hex.slice(1), 16);
     const lin = [(n >> 16) & 255, (n >> 8) & 255, n & 255].map((v) => {
@@ -131,11 +131,11 @@ assert.throws(() => heatmapCells([], "topic-size"));
     assert.ok(lum(fill) <= previous, `luminance rose at count ${count}`);
     previous = lum(fill);
   }
-  assert.equal(colorFor(40, 40), "#1a2448");
+  assert.equal(colorFor(40, 40), "#000000");
   // Non-zero counts span seq-200..seq-700, so the midpoint sits between seq-400 and seq-500.
-  assert.equal(colorFor(20, 40), "#576396");
+  assert.equal(colorFor(20, 40), "#385475");
   // The smallest non-zero count starts at seq-200, clearly apart from the empty fill.
-  assert.equal(colorFor(1e-9, 1), "#c3c8db");
+  assert.equal(colorFor(1e-9, 1), "#c5eadf");
 }
 
 // textInk: black or white text reaches 4.5:1 on every fill in the ramp and on a grey sweep.

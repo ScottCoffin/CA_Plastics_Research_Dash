@@ -3,14 +3,14 @@
 :root {
   /* Interface colour palette (Plane Poster, VD-25: paper ground, flat planes, no outlines). */
   --atlas-ink: #141311;
-  --atlas-text: #1f1d1a;
-  --atlas-muted: #4b463e;
-  --atlas-faint: #5d574d;
-  --atlas-boundary: #8a8478;
-  --atlas-line: #d8d3c5;
-  --atlas-page: #ece7dc;
-  --atlas-surface: #f6f3ec;
-  --atlas-sunken: #e2dccf;
+  --atlas-text: #17263d;
+  --atlas-muted: #4d5d73;
+  --atlas-faint: #4d5d73;
+  --atlas-boundary: #86a9bf;
+  --atlas-line: #c4d0d6;
+  --atlas-page: #f6f8f9;
+  --atlas-surface: #f6f8f9;
+  --atlas-sunken: #f0f3f5;
   --atlas-brand: #23305e;
   --atlas-brand-strong: #141311;
   --atlas-brand-action: #23305e;
@@ -42,14 +42,14 @@
   /* Full-bleed band behind each top-level page head (VD-24), now a stone band. */
   --atlas-head-band: #e0dacb;
 
-  /* Shared sequential data ramp (indigo); categorical topic colours remain in topics.js. */
-  --seq-100: #e6e8ef;
-  --seq-200: #c3c8db;
-  --seq-300: #97a0c2;
-  --seq-400: #6a77a6;
-  --seq-500: #444f86;
-  --seq-600: #2e3a6d;
-  --seq-700: #1a2448;
+  /* Shared data ramp (light to dark); categorical topic colours remain in topics.js. */
+  --seq-100: #e9f1ef;
+  --seq-200: #c5eadf;
+  --seq-300: #86a9bf;
+  --seq-400: #436487;
+  --seq-500: #2d4462; /* navy-slate midpoint: keeps the ramp's lightness falling steadily */
+  --seq-600: #17263d;
+  --seq-700: #000000;
 
   /* Chart chrome: gridlines use the line token (framework/src/components/shared/palette.js mirrors these). */
   --atlas-chart-grid: var(--atlas-line);
