@@ -182,5 +182,24 @@ scope, and adapt to the size of the data.
 6. **Accessibility.** The table and details panel stay the source of truth for screen readers, as
    now.
 
-Build order: selection rules (small, helps every graph today), then Focus view with the shard
-co-author lists, then the community map.
+**Silos and bridges are the point (owner, 2026-11-29).** Every network view must show who works only
+with each other and who works across institutions, topics and regions. At global scale most authors
+cluster by region and a few authors carry most international collaboration; the viewer must make
+both visible, as the California network does with clusters and its "How California authors
+collaborate" measures. So:
+
+- With no author chosen, the world graph opens on the community map (the silo overview), coloured
+  by each community's dominant country or continent, with each community's openness (share of its
+  links that leave it) and its partner communities.
+- Per-author bridge measures from the graph: co-author countries, co-author communities,
+  participation coefficient across communities, and share of shared works with other countries.
+  "Colour by: Bridging" in the whole network and a ranked "Bridge authors" list.
+- Focus view marks same-country and other-country co-authors and cross-country links, and states
+  the author's reach in plain words.
+- A summary of the snapshot: share of links inside one country, inside one community, authors whose
+  co-authors are all in their own country, modularity. These describe collaboration patterns, not
+  quality.
+- Region and California networks keep their cluster colouring and collaboration measures.
+
+Build order: selection rules (small, helps every graph today), then Focus view, then the community
+map with silo and bridge measures.

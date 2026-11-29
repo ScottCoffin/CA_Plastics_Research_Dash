@@ -15,7 +15,7 @@ Plastiverse Live is a **living systematic evidence map and bibliometrics dashboa
 **How to apply:**
 - Never delete or replace the landing page story map component (`framework/src/components/landing_story.js`); owner said "definitely DO NOT delete" it.
 - New UI work follows the scope model and per-view payload budgets; avoid per-region duplicated text.
-- Large graphs need focus/ego views and fading of non-neighbours (owner found the global author graph unusable).
+- Large graphs need focus/ego views and fading of non-neighbours (owner found the global author graph unusable), but network views must always show SILOS vs BRIDGES (who collaborates only within a group, who crosses institutions/topics/regions); the world graph opens on a silo overview (community map), not an ego view.
 - Hold the five largest remaining countries in the rollout until the data-diet slice lands.
 
 Related: [[owner-priorities-2026-11-25]], [[every-country-at-zero-cost]].
