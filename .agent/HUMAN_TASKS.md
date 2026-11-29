@@ -24,6 +24,15 @@ Last updated: 2026-11-26.
 
 ### H43 is done (2026-11-25): OpenAlex keys added to this machine's `.env`; `gh auth login` done.
 
+### H68. Deploy the sign-in fix for mail scanners and deep links (about 5 minutes)
+Codex Sol fixed two older sign-in problems it found while reviewing the emails: (1) work-email scanners that open links early no longer use up the one-time sign-in link (the link now opens a "Continue" page first); (2) "Notification settings" and "Open your next task" links in emails now land on that page after sign-in. 268 Worker tests pass. No database change. The site part ships with the next site deploy.
+1. Reply **"H68 approved"** and the agent deploys the Worker (`cd worker && npx wrangler deploy`), or run it yourself after pulling `main`.
+
+### H69. Review the "Get updates" design (ALERTS-GLOBAL, about 15 minutes)
+1. Read `docs/ALERTS_GLOBAL_DESIGN.md` section 10 (seven decisions, each with a recommended default) and skim sections 1-2.
+2. Open the clickable prototype: from the repo folder run `py -3.14 -m http.server 8890 --bind 127.0.0.1`, then visit http://127.0.0.1:8890/.impeccable/sketches/alerts.html (desktop and phone width).
+3. Reply **"H69 approved"** (defaults accepted), or list the decision numbers you want changed and how.
+
 ### H64. Decide on the LLM tagging pilot (deferred by the owner 2026-11-26: no budget yet; ask again when a budget exists)
 You asked what it would cost for an inexpensive LLM with web search to fill in the community groups. Findings: `docs/GROUP_LLM_ENRICHMENT.md` (all 2,673 groups about $60-$130; a 100-group pilot about $10-$25). The pilot can only start once ambassadors have tagged about 100 groups, but the decisions can be made now. Reply in one line, for example **"H64: pilot OK, $50 cap, Gemini paid tier, suggestions only, ambassadors check quotes, gold 100"**, or change any part:
 1. Spend cap for the pilot (suggested $50) and the provider to test first (suggested Gemini Flash-Lite on the paid tier, so prompts are not used for Google training).

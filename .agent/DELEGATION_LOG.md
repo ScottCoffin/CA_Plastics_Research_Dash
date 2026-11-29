@@ -309,3 +309,14 @@ sessions and $0 incremental paid API/model or external-service spend.
 | 2026-11-28 | GRP-ENRICH slice 4 JS | gpt-6-luna (workspace-write) | Register parts + attributions in the tag form | Accepted; lead linked the licence URL | 1 session |
 | 2026-11-28 | Codex sandbox probes x4 | gpt-6-luna | Find what blocks py, npm, vitest, build in Codex | Recipe recorded (npm.cmd, & python.exe); build blocked by profile-folder ACL, fix in progress | 4 sessions |
 | 2026-11-28 | GP-SCALE-6 slice 3a | gpt-6-luna (workspace-write) | Region drawer wording, hide blank stats | Review failed: duplicated the 40-line drawer and kept a California-only tile; one retry sent | 2 sessions |
+| 2026-11-28 | H67 pre-deploy review | Codex Sol (gpt-6.2-sol, read-only) | Outward-facing mail change | 1 new Outlook issue (fixed), 2 pre-existing auth issues -> AMB-AUTH-PREFETCH | 1 session |
+| 2026-11-28 | Codex worktree probes x3 | gpt-6-luna | Build/pytest/GP-1 from C:/codexws/atlas | All green outside the profile; recipe recorded | 3 sessions |
+| 2026-11-28 | AMB-AUTH-PREFETCH | Codex Sol (workspace-write) | Security: scanner-safe verify, deep-link return | Accepted after lead review; 268/268 vitest; deploy H68 | 1 session |
+| 2026-11-28 | GP-SCALE-6 slice 3b scout | gpt-6-luna (read-only) | Metrics sources, costs, SEO | Used for the brief | 1 session |
+| 2026-11-28 | GP-SCALE-6 slice 3b | gpt-6-luna (worktree) | Region author metrics fetcher + export fields + labels | Accepted; lead anchored the cache path to REPO_ROOT and ran the live fetch (39 credits) and batch | 1 session |
+| 2026-11-28 | GX-1 measure | haiku-developer | Needs ignored local partition | Accepted | 1 dispatch |
+| 2026-11-28 | ALERTS-GLOBAL design | Codex Sol | Architecture proposal | Accepted for owner review (H69) | 1 session |
+| 2026-11-28 | ALERTS-GLOBAL prototype | gpt-6-luna | Clickable sketch | Accepted for owner review (H69) | 1 session |
+| 2026-11-28 | SITE-HARMONIZE plan | Codex Sol | Cross-cutting design plan, 35 slices | Accepted; defaults recorded | 1 session |
+| 2026-11-28 | UX-17 | gpt-6-luna (atlas2) | CI axe audit + baseline + workflow | Accepted; lead fixed the Lighthouse server step | 1 session |
+| 2026-11-28 | UXD scout + UXD-7 | gpt-6-luna | Check UXD-5/6/7, fix table dates | Accepted unchanged | 2 sessions |

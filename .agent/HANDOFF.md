@@ -1,26 +1,32 @@
-# Handoff — 2026-11-28 — GP-SCALE-6 slice 2, GRP-ENRICH slice 4, Codex sandbox
+# Handoff — 2026-11-28 — Codex-first run: auth fix, region metrics, UX-17, alerts design, harmonize plan
 
 ## Done
 
-- GP-SCALE-6 slice 2: region `work_text/abstracts.json` (3,337 abstracts, 5.8 MB over 12 regions; Haiku) and lazy drawer loading via `components/region_abstracts.js` (Luna); California never fetches it.
-- GP-SCALE-5 follow-up (Luna review finding): the "Can I join?" checker says the lists could not load when the eligibility file fails, instead of "not eligible".
-- GRP-ENRICH done: slice 4 adds Charity Commission (GB 15/104) and ACNC (AU 5/40) suggestions with verified licences and attributions (Haiku + Luna).
-- Codex sandbox: recipe in CLAUDE.md and memory `route-workers-by-runtime` (`npm.cmd`, `& python.exe`). The Framework build cannot run inside Codex (esbuild "Cannot read directory ../.." on `C:/Users/scoff`); list-folder grants to four SIDs did not help and were removed again, so the lead builds. GP-SCALE-6 slice 3a also done (region drawer wording, hidden empty stats).
+- H67 live: Worker 83954fa0 with styled mails after a Codex Sol review (Outlook preheader fix).
+- AMB-AUTH-PREFETCH built by Codex Sol, reviewed by the lead (scanner-safe GET preview + POST claim; deep-link return through ORCID sign-in). Not deployed: owner H68.
+- GP-SCALE-6 slice 3b: region author metrics (OpenAlex batch, 39 credits) and corpus counts in 12 regions; region drawer tiles relabelled.
+- UX-17: CI axe audit with committed baseline (`config/a11y_baseline.json`, 26 serious contrast entries on region pages) and `a11y.yml`.
+- UXD-4..9 answered by the owner: UXD-5/6/8 already met, UXD-7 table dates YYYY-MM-DD done, UXD-4 goes with SITE-HARMONIZE.
+- GX-1 measured; PLAT-3, PLAT-4, MAIL-1 closed.
+- ALERTS-GLOBAL design (Sol doc + Luna prototype) waits for owner review H69.
+- SITE-HARMONIZE (owner: one design across the site, California unfrozen): plan `docs/SITE_HARMONIZE_PLAN.md` (35 slices); slice 1 (fonts) running with Codex Luna in `C:\codexws\atlas2`.
 
 ## State of the repo
 
-- Verified: routes --check, batch --check, Framework build, assembly, GP-1 passed, region links 132 pages / 8,664 links / 0 problems, Chromium 1440/390 (Thailand 9/9 abstracts with 1 request, California 0 requests, blocked-eligibility message), CCEW and ABN links live, full gate (2 known local-only failures).
+- Codex runs everything from worktrees outside the profile: `C:\codexws\atlas` (stale; reset blocked by a permission rule, safe to remove after review) and `C:\codexws\atlas2` (branch codex-ws2, in use). Recipe in CLAUDE.md "Worker routing".
+- Verified this round: routes --check, batch, build, assembly, GP-1 passed, region links 132/8,664/0, Chromium Thailand drawer stats at 1440/390, Worker 268/268, node ambassador suites, full gate.
 
 ## Next task (suggested)
 
-- GP-SCALE-6 slice 3 (region drawer wording and blank stats; `ca_led`/`plastic_related` semantics). AMB-MAIL-STYLE waits for H67. GP-SCALE-3 needs GX-3 and H65 step 2.
+- SITE-HARMONIZE slices in plan order (2, 7, 8, 9 shared; then pages in parallel); slice 35 needs owner sign-off of California visuals.
+- GX-2 (global author records, generalise `fetch_region_author_metrics.py`), then GX-3 / GP-SCALE-3 (needs H65 step 2).
 
 ## Gotchas the next agent must know
 
-- Luna diffs: always review caching scope, duplication and failure paths before committing.
-- `build_group_register_suggestions.py --check` needs all three register caches or none locally.
+- Review every Codex diff (caching scope, duplication, failure paths); carry with `git diff --binary | git apply`, gate in the main repo.
+- `build_region_batch.py` rewrites `generated_at`: revert timestamp-only files (one `git show` per file; slow on 4k files).
 - Two local-only pytest failures (`test_ambassador_data`, `test_bq24_denominators` `--check`).
 
 ## Needs owner input
 
-- H67 Worker deploy (styled mails). H65 step 2 at GP-SCALE-3. Existing: H39, H28, optional H58; H64 deferred.
+- H68 (deploy auth fix), H69 (alerts design review), H65 step 2 at GP-SCALE-3, slice 35 visual sign-off later. Existing: H39, H28, H42, optional H58; H64 deferred.
