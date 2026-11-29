@@ -3,7 +3,6 @@ title: Topics
 ---
 
 <header class="atlas-page-head">
-<p class="atlas-page-head__eyebrow"><svg class="icon" viewBox="0 0 24 24" focusable="false" aria-hidden="true"><use href="#i-info"></use></svg> Data</p>
 <h1>Topic evolution in Norway</h1>
 <p class="atlas-page-head__lead">Yearly counts and shares for provisional topic tags on unscreened Norway works. These are OpenAlex query hits, not a screened or ranked set of research from Norway.</p>
 </header>
@@ -20,7 +19,7 @@ title: Topics
 
 Accuracy states are indicative only: no Norway gold labels are available. Fewer than 10 works in complete years is marked insufficient data; other tags are experimental.
 
-<section class="atlas-notice" aria-label="Status">
+<section class="tp-content" aria-label="Topic data">
 <div id="topics-root" class="tp">
 <p class="tp-status">Loading the topic series.</p>
 </div>

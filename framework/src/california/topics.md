@@ -3,7 +3,6 @@ title: Topics
 ---
 
 <header class="atlas-page-head">
-<p class="atlas-page-head__eyebrow"><svg class="icon" viewBox="0 0 24 24" focusable="false" aria-hidden="true"><use href="#i-info"></use></svg> Data</p>
 <h1>Topic evolution in California</h1>
 <p class="atlas-page-head__lead">How the rule-based topic labels on California plastics research change by year, which topics tend to appear together, and which show a rising share.</p>
 </header>
@@ -19,7 +18,7 @@ title: Topics
 
 Accuracy states: **validated** needs a per-topic F1 score from gold labels (none exist yet); **insufficient data** means fewer than 10 works in complete years, or no labels yet; **experimental** is everything else.
 
-<section class="atlas-notice" aria-label="Status">
+<section class="tp-content" aria-label="Topic data">
 <div id="topics-root" class="tp">
 <p class="tp-status">Loading the topic series.</p>
 </div>
