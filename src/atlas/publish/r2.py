@@ -191,7 +191,10 @@ class R2Client:
                 if attempt == 3 or (status != 429 and not 500 <= status <= 599):
                     raise PublishError(f"R2 {method} failed with HTTP {status}.") from None
             except (OSError, HTTPException):
-                raise PublishError(f"R2 {method} failed during transport.") from None
+                # A dropped connection is retried like a 5xx: a PUT of the same key and bytes
+                # is idempotent, so a repeat cannot corrupt the object.
+                if attempt == 3:
+                    raise PublishError(f"R2 {method} failed during transport.") from None
             self._sleep(2**attempt)
         raise AssertionError("request retry loop exhausted")
 

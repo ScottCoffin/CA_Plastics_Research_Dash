@@ -45,12 +45,44 @@ def _transport(monkeypatch, responses):
     def open_request(request, *, timeout):
         requests.append(request)
         result = next(responses)
+        if isinstance(result, BaseException):
+            raise result
         if isinstance(result, int):
             raise HTTPError(request.full_url, result, VALUES[2], {}, io.BytesIO(VALUES[2].encode()))
         return io.BytesIO(result)
 
     monkeypatch.setattr(r2, "build_opener", lambda *args: SimpleNamespace(open=open_request))
     return requests
+
+
+def test_dropped_connection_is_retried_then_succeeds(tmp_path, monkeypatch):
+    folder = tmp_path / "shards"
+    _manifest(folder, {FIRST: b"{}", SECOND: b"[]"})
+    sleeps = []
+    requests = _transport(monkeypatch, [404, ConnectionResetError(), b"", b"", b""])
+    plan = r2.publish(
+        folder, tmp_path / "counter.json", client=_client(sleeps), apply=True, clock=lambda: NOW
+    )
+    assert plan.shards == (FIRST, SECOND)
+    assert [(request.method, _key(request)) for request in requests] == [
+        ("GET", MANIFEST),
+        ("PUT", FIRST),
+        ("PUT", FIRST),
+        ("PUT", SECOND),
+        ("PUT", MANIFEST),
+    ]
+    assert sleeps == [1]
+
+
+def test_transport_failure_stops_after_four_attempts(tmp_path, monkeypatch):
+    folder = tmp_path / "shards"
+    _manifest(folder, {FIRST: b"{}", SECOND: b"[]"})
+    requests = _transport(monkeypatch, [404, *[ConnectionResetError()] * 4])
+    with pytest.raises(r2.PublishError, match="failed during transport"):
+        r2.publish(
+            folder, tmp_path / "counter.json", client=_client(), apply=True, clock=lambda: NOW
+        )
+    assert [request.method for request in requests] == ["GET", "PUT", "PUT", "PUT", "PUT"]
 
 
 def _client(sleeps=None):
