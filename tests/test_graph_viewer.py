@@ -31,7 +31,7 @@ def test_runtime_helpers_under_node() -> None:
         [node, str(RUNTIME_CHECK)], cwd=ROOT, capture_output=True, text=True, check=False
     )
     assert result.returncode == 0, result.stderr[-2000:]
-    assert "32 checks passed" in result.stdout
+    assert "36 checks passed" in result.stdout
 
 
 def test_component_uses_the_shared_contract() -> None:
@@ -103,6 +103,21 @@ def test_motion_gate_and_wheel_rule() -> None:
     assert "stopImmediatePropagation" in text
     assert "{capture: true" in text
     assert "clickNode" in text
+
+
+def test_selection_rules_fit_neighbourhood_and_sync_panel_hover() -> None:
+    text = COMPONENT.read_text(encoding="utf-8")
+    model = MODEL.read_text(encoding="utf-8")
+    assert 'selectionNodeStyle(data, "distant")' in text
+    assert "{forceLabel: labelledNeighbourIds.has(id)}" in text
+    assert "color: CHROME.text, size: selectedEdgeSize(data.weight, activeMaxWeight)" in text
+    assert "fitCameraToPoints(points, ui.stage.clientWidth, ui.stage.clientHeight)" in text
+    assert 'renderer.on("enterNode"' in text and 'renderer.on("leaveNode"' in text
+    assert 'button.addEventListener("pointerenter", () => highlightHover(other.id)' in text
+    assert 'button.addEventListener("focus", () => highlightHover(other.id)' in text
+    assert "distantOpacity: 0.1" in model and "distantSize: 0.5" in model
+    assert "cameraPadding: 0.15" in model
+    assert "prefers-reduced-motion: reduce" in text
 
 
 def test_no_literal_data_paths_in_the_viewer() -> None:

@@ -35,10 +35,8 @@ import {
   topCoauthors,
   yearBounds
 } from "./network_model.js";
+import {fitCameraToPoints, selectedEdgeSize, selectionNodeStyle, strongestNeighbourIds} from "./graph_viewer_model.js";
 
-const DIM_NODE_COLOUR = CHROME.sunken;
-const DIM_EDGE_COLOUR = CHROME.page;
-const FOCUS_EDGE_COLOUR = CHROME.text;
 const GRAPH_BUTTONS = ["zoomIn", "zoomOut", "resetView", "fullscreen", "layout", "restore"];
 const GRAPH_BUTTON_ICONS = {
   zoomIn: "search",
@@ -250,6 +248,8 @@ export async function mountNetwork() {
   let hoveredId = null;
   let activeId = null;
   let activeSet = null;
+  let activeMaxWeight = 0;
+  let labelledIds = new Set();
   let dragId = null;
   let layoutRunning = false;
   let layoutFrame = 0;
@@ -268,7 +268,7 @@ export async function mountNetwork() {
   // Places each of the largest labelled clusters at the centre of its visible experts, skipping any
   // name that would overlap a name already placed. Runs after every sigma render (afterRender).
   function updateClusterLabels() {
-    if (!renderer || colourMode !== "cluster") {
+    if (!renderer || colourMode !== "cluster" || activeId !== null) {
       labelLayer.hidden = true;
       return;
     }
@@ -333,28 +333,35 @@ export async function mountNetwork() {
     const candidate = hoveredId ?? selectedId;
     activeId = candidate !== null && graph.hasNode(candidate) ? candidate : null;
     activeSet = activeId === null ? null : new Set([activeId, ...graph.neighbors(activeId)]);
+    activeMaxWeight = activeId === null
+      ? 0
+      : graph.edges(activeId).reduce(
+          (max, edge) => Math.max(max, Number(graph.getEdgeAttribute(edge, "weight")) || 0),
+          0
+        );
+    labelledIds = activeId === null
+      ? new Set()
+      : strongestNeighbourIds(graph.edges(activeId).map((edge) => ({
+          id: graph.opposite(activeId, edge),
+          weight: graph.getEdgeAttribute(edge, "weight")
+        })));
     if (renderer) renderer.refresh();
   }
 
   const nodeReducer = (key, data) => {
-    const res = {...data};
-    if (key === activeId) {
-      res.highlighted = true;
-      res.forceLabel = true;
-    } else if (activeSet && !activeSet.has(key)) {
-      res.color = DIM_NODE_COLOUR;
-      res.label = null;
-    }
-    if (key === selectedId) res.highlighted = true;
-    return res;
+    if (activeId === null) return data;
+    if (key === activeId) return selectionNodeStyle(data, "selected");
+    if (activeSet.has(key)) return selectionNodeStyle(data, "neighbour", {forceLabel: labelledIds.has(key)});
+    return selectionNodeStyle(data, "distant");
   };
 
   const edgeReducer = (key, data) => {
     const res = {...data};
     if (activeId !== null) {
       const [a, b] = graph.extremities(key);
-      if (a === activeId || b === activeId) res.color = FOCUS_EDGE_COLOUR;
-      else res.color = DIM_EDGE_COLOUR;
+      if (a !== activeId && b !== activeId) return {...res, hidden: true};
+      res.color = CHROME.text;
+      res.size = selectedEdgeSize(data.weight, activeMaxWeight);
     }
     return res;
   };
@@ -426,7 +433,23 @@ export async function mountNetwork() {
         const item = document.createElement("li");
         const button = textEl("button", `${other ? other.name : id} (${sharedWorksText(weight)})`, "net-link-button");
         button.type = "button";
-        button.addEventListener("click", () => select(id, {pan: true}));
+        button.addEventListener("click", () => select(id));
+        button.addEventListener("pointerenter", () => {
+          hoveredId = id;
+          refreshHighlight();
+        });
+        button.addEventListener("pointerleave", () => {
+          hoveredId = null;
+          refreshHighlight();
+        });
+        button.addEventListener("focus", () => {
+          hoveredId = id;
+          refreshHighlight();
+        });
+        button.addEventListener("blur", () => {
+          hoveredId = null;
+          refreshHighlight();
+        });
         item.append(button);
         list.append(item);
       }
@@ -439,16 +462,24 @@ export async function mountNetwork() {
 
   function panTo(id) {
     if (!renderer || !graph.hasNode(id)) return;
-    const point = renderer.getNodeDisplayData(id);
-    if (point) renderer.getCamera().animate({x: point.x, y: point.y, ratio: 0.25}, {duration: 600});
+    const points = [id, ...graph.neighbors(id)]
+      .map((key) => renderer.getNodeDisplayData(key))
+      .filter(Boolean);
+    const fit = fitCameraToPoints(points, stage.clientWidth, stage.clientHeight);
+    if (!fit) return;
+    const camera = renderer.getCamera();
+    const target = {...fit, angle: camera.getState().angle};
+    if (window.matchMedia?.("(prefers-reduced-motion: reduce)").matches) camera.setState(target);
+    else camera.animate(target, {duration: 350});
   }
 
-  function select(id, {pan = false} = {}) {
+  function select(id) {
     selectedId = id !== null && byId.has(id) ? id : null;
+    hoveredId = null;
     setPanelOpen(selectedId !== null);
     refreshHighlight();
     renderPanel();
-    if (pan && selectedId !== null) panTo(selectedId);
+    if (selectedId !== null) panTo(selectedId);
   }
 
   // VD-28: the chart carries net-chart--selected while an expert is chosen. In full screen the CSS
@@ -534,7 +565,7 @@ export async function mountNetwork() {
     pickedId = id;
     search.value = node.name;
     closeNameSearch();
-    select(id, {pan: true});
+    select(id);
   }
 
   search.addEventListener("input", () => {

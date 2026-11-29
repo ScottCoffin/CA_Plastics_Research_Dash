@@ -7,6 +7,7 @@ import {
   colourOf,
   decodeLayout,
   edgesFromRows,
+  fitCameraToPoints,
   exportFiles,
   formatGraphHash,
   formatWorks,
@@ -17,6 +18,7 @@ import {
   manifestNoteFor,
   manifestPathFor,
   matchNodes,
+  mixColour,
   maxWorks,
   nodeSize,
   nodesFromRows,
@@ -25,6 +27,9 @@ import {
   parseGraphHash,
   sizeValue,
   sortNodes,
+  selectedEdgeSize,
+  selectionNodeStyle,
+  strongestNeighbourIds,
   formatWorksFilter,
   normaliseWorksFilter,
   parseWorksFilter,
@@ -150,6 +155,42 @@ check("node size scales with the square root of works", () => {
   const half = nodeSize(25, 100);
   assert.ok(Math.abs(half - (2.5 + 13.5 * 0.5)) < 1e-9);
   assert.equal(nodeSize(5, 0), 2.5);
+});
+
+check("selection rules keep neighbours strong and fade, shrink, and unlabeled distant nodes", () => {
+  const base = {color: "#0072B2", size: 10, label: "Author"};
+  assert.deepEqual(selectionNodeStyle(base, "neighbour"), {...base, forceLabel: true, zIndex: 1.5});
+  assert.deepEqual(selectionNodeStyle(base, "neighbour", {forceLabel: false}), {...base, forceLabel: false, zIndex: 1});
+  assert.deepEqual(selectionNodeStyle(base, "selected"), {...base, highlighted: true, forceLabel: true, zIndex: 2});
+  // Nodes outside the build-time label set carry only a name; selection labels them from it.
+  const unnamed = {color: "#0072B2", size: 10, name: "Co-author"};
+  assert.equal(selectionNodeStyle(unnamed, "neighbour").label, "Co-author");
+  assert.equal(selectionNodeStyle(unnamed, "selected").label, "Co-author");
+  assert.deepEqual(selectionNodeStyle(base, "distant"), {
+    color: "#ddebf2", size: 5, label: null, forceLabel: false, zIndex: 0
+  });
+  assert.equal(mixColour("#000000", "#ffffff", 0.1), "#e6e6e6");
+});
+
+check("only the strongest neighbours get forced labels", () => {
+  const weighted = Array.from({length: 15}, (_, i) => ({id: `n${i}`, weight: i}));
+  const top = strongestNeighbourIds(weighted, 3);
+  assert.deepEqual([...top], ["n14", "n13", "n12"]);
+  assert.equal(strongestNeighbourIds(weighted).size, 12);
+  assert.equal(strongestNeighbourIds([]).size, 0);
+});
+
+check("selected links scale from 1.5 to 5 pixels by relative weight", () => {
+  assert.equal(selectedEdgeSize(0, 10), 1.5);
+  assert.equal(selectedEdgeSize(10, 10), 5);
+  assert.ok(Math.abs(selectedEdgeSize(2.5, 10) - 3.25) < 1e-9);
+});
+
+check("camera fitting centres the neighbourhood with 15 percent padding", () => {
+  const fit = fitCameraToPoints([{x: 0.2, y: 0.25}, {x: 0.8, y: 0.75}], 1000, 500);
+  assert.deepEqual(fit, {x: 0.5, y: 0.5, ratio: 0.7142857142857143});
+  assert.ok(fitCameraToPoints([{x: 0.5, y: 0.5}], 1000, 500).ratio < 0.1);
+  assert.equal(fitCameraToPoints([], 1000, 500), null);
 });
 
 check("labels go to the top-N nodes by works, ties by index", () => {

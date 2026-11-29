@@ -106,6 +106,19 @@ def test_view_keeps_filters_hash_and_table() -> None:
     assert "aria-pressed" in text
 
 
+def test_selection_rules_fit_neighbourhood_and_sync_panel_hover() -> None:
+    text = VIEW.read_text(encoding="utf-8")
+    assert 'selectionNodeStyle(data, "distant")' in text
+    assert 'selectionNodeStyle(data, "neighbour", {forceLabel: labelledIds.has(key)})' in text
+    assert "return {...res, hidden: true};" in text
+    assert "res.color = CHROME.text;" in text
+    assert "res.size = selectedEdgeSize(data.weight, activeMaxWeight);" in text
+    assert "fitCameraToPoints(points, stage.clientWidth, stage.clientHeight)" in text
+    assert 'button.addEventListener("pointerenter"' in text
+    assert 'button.addEventListener("focus"' in text
+    assert "prefers-reduced-motion: reduce" in text
+
+
 def test_page_loads_network_component() -> None:
     text = PAGE.read_text(encoding="utf-8")
     assert '<link rel="stylesheet" href="../components/network.css">' in text

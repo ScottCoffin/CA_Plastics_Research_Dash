@@ -28,6 +28,7 @@ import {
   maxWorks,
   matchNodes,
   decodeLayout,
+  fitCameraToPoints,
   nodeSize,
   nodesFromRows,
   normaliseWorksFilter,
@@ -36,6 +37,9 @@ import {
   parseWorksFilter,
   sizeValue,
   sortNodes,
+  selectedEdgeSize,
+  selectionNodeStyle,
+  strongestNeighbourIds,
   SEARCH_LIMIT,
   TABLE_LIMIT,
   topNeighbours,
@@ -43,7 +47,6 @@ import {
   usePhone,
   visibleWorks,
   worksFilterDefaults,
-  ZOOM_TO_NODE
 } from "./graph_viewer_model.js";
 
 const HOME_VIEW = Object.freeze({x: 0.5, y: 0.5, ratio: 1, angle: 0});
@@ -192,7 +195,10 @@ export function mountGraph(root, options = {}) {
   let colours = null;
   let labelSet = new Set();
   let selectedId = null;
-  let neighbourIds = new Set();
+  let hoveredId = null;
+  let activeNeighbourIds = new Set();
+  let activeMaxWeight = 0;
+  let labelledNeighbourIds = new Set();
   let sortKey = name === "works" ? "cited" : "works";
   let sortDir = "desc";
   let tableShown = false;
@@ -277,22 +283,44 @@ export function mountGraph(root, options = {}) {
 
   // focus: move focus to the details heading (keyboard and search selections); pointer clicks on the
   // canvas leave focus where it is. The live region announces each change of selection.
-  function select(id, {pan = false, zoom = ZOOM_TO_NODE, focus = false} = {}) {
+  function updateActiveNode(id) {
+    activeNeighbourIds = id === null || !graph?.hasNode(id) ? new Set() : new Set(graph.neighbors(id));
+    activeMaxWeight = id === null
+      ? 0
+      : (adjacency[byId.get(id)?.index] || []).reduce((max, edge) => Math.max(max, edge.weight), 0);
+    labelledNeighbourIds = id === null
+      ? new Set()
+      : strongestNeighbourIds((adjacency[byId.get(id)?.index] || []).map((edge) => ({id: nodes[edge.index]?.id, weight: edge.weight})));
+    renderer?.refresh();
+  }
+
+  function fitSelection(id) {
+    if (!renderer || id === null || !graph.hasNode(id)) return;
+    const points = [id, ...graph.neighbors(id)]
+      .map((key) => renderer.getNodeDisplayData(key))
+      .filter(Boolean);
+    const fit = fitCameraToPoints(points, ui.stage.clientWidth, ui.stage.clientHeight);
+    if (fit) moveCamera({...fit, angle: camera.getState().angle});
+  }
+
+  function highlightHover(id) {
+    hoveredId = id;
+    updateActiveNode(hoveredId ?? selectedId);
+  }
+
+  function select(id, {focus = false, fit = true} = {}) {
     if (id !== null && !(graph && graph.hasNode(id))) return false;
     const changed = id !== selectedId;
     selectedId = id;
-    neighbourIds = id === null ? new Set() : new Set(graph.neighbors(id));
-    renderer?.refresh();
+    hoveredId = null;
+    updateActiveNode(selectedId);
     renderDetails();
     renderTableRows();
     if (changed) {
       const node = id === null ? null : byId.get(id);
       ui.announce.textContent = node ? `Selected ${node.name}${name === "works" ? "." : `, ${formatWorks(node.works)}.`}` : "Selection cleared.";
     }
-    if (id !== null && pan && renderer) {
-      const point = renderer.getNodeDisplayData(id);
-      if (point) moveCamera({x: point.x, y: point.y, ratio: zoom, angle: camera.getState().angle});
-    }
+    if (id !== null && fit && renderer) fitSelection(id);
     if (focus && id !== null) ui.detailsTitle.focus();
     scheduleHash();
     return true;
@@ -336,19 +364,21 @@ export function mountGraph(root, options = {}) {
 
   function nodeReducer(id, data) {
     if (hiddenIds.has(id)) return {...data, hidden: true};
-    if (selectedId === null) return data;
-    if (id === selectedId) return {...data, highlighted: true, zIndex: 2};
-    if (neighbourIds.has(id)) return {...data, zIndex: 1};
-    return {...data, color: CHROME.sunken, label: null, zIndex: 0};
+    const activeId = hoveredId ?? selectedId;
+    if (activeId === null) return data;
+    if (id === activeId) return selectionNodeStyle(data, "selected");
+    if (activeNeighbourIds.has(id)) return selectionNodeStyle(data, "neighbour", {forceLabel: labelledNeighbourIds.has(id)});
+    return selectionNodeStyle(data, "distant");
   }
 
   function edgeReducer(id, data) {
-    if (!hiddenIds.size && selectedId === null) return data;
+    if (!hiddenIds.size && selectedId === null && hoveredId === null) return data;
     const [a, b] = graph.extremities(id);
     if (hiddenIds.has(a) || hiddenIds.has(b)) return {...data, hidden: true};
-    if (selectedId === null) return data;
-    if (a === selectedId || b === selectedId) return {...data, color: CHROME.axis};
-    return {...data, color: CHROME.page};
+    const activeId = hoveredId ?? selectedId;
+    if (activeId === null) return data;
+    if (a !== activeId && b !== activeId) return {...data, hidden: true};
+    return {...data, color: CHROME.text, size: selectedEdgeSize(data.weight, activeMaxWeight)};
   }
 
   // Works view: the nodes the Show controls leave out. The table, search and neighbour lists use these.
@@ -535,7 +565,11 @@ export function mountGraph(root, options = {}) {
       const other = nodes[index];
       const li = el("li");
       const button = el("button", {class: "gv-link", type: "button"}, other.name);
-      button.addEventListener("click", () => { returnFocus = button; select(other.id, {pan: true, focus: true}); }, {signal});
+      button.addEventListener("click", () => { returnFocus = button; select(other.id, {focus: true}); }, {signal});
+      button.addEventListener("pointerenter", () => highlightHover(other.id), {signal});
+      button.addEventListener("pointerleave", () => highlightHover(null), {signal});
+      button.addEventListener("focus", () => highlightHover(other.id), {signal});
+      button.addEventListener("blur", () => highlightHover(null), {signal});
       // Works edges weigh the similarity of the two titles and abstracts (0 to 1), shown as a percentage.
       const label = name === "works" ? `${Math.round(weight * 100)}% similar` : `${formatCount(weight)} shared`;
       li.append(button, el("span", {class: "gv-muted"}, ` ${label}`));
@@ -578,7 +612,7 @@ export function mountGraph(root, options = {}) {
       const tr = el("tr", {class: node.id === selectedId ? "gv-row gv-row--selected" : "gv-row"});
       const nameCell = el("th", {scope: "row"});
       const button = el("button", {class: "gv-link", type: "button"}, node.name);
-      button.addEventListener("click", () => { returnFocus = button; select(node.id, {pan: true, focus: true}); }, {signal});
+      button.addEventListener("click", () => { returnFocus = button; select(node.id, {focus: true}); }, {signal});
       nameCell.append(button);
       let kind;
       if (name === "works") kind = node.year ?? "Not recorded";
@@ -627,7 +661,7 @@ export function mountGraph(root, options = {}) {
   function chooseFromSearch(id) {
     ui.results.hidden = true;
     returnFocus = ui.search;
-    select(id, {pan: true, focus: true});
+    select(id, {focus: true});
   }
 
   function bindControls() {
@@ -693,7 +727,7 @@ export function mountGraph(root, options = {}) {
         }
       }
       const node = next.node && !hiddenIds.has(next.node) ? next.node : null;
-      if (node !== selectedId) select(node, {pan: next.zoom === undefined && node !== null});
+      if (node !== selectedId) select(node, {fit: node !== null && next.zoom === undefined && next.x === undefined && next.y === undefined});
       if (camera && (next.zoom !== undefined || next.x !== undefined)) {
         moveCamera({x: next.x ?? HOME_VIEW.x, y: next.y ?? HOME_VIEW.y, ratio: next.zoom ?? HOME_VIEW.ratio, angle: 0}, 0);
       }
@@ -746,13 +780,14 @@ export function mountGraph(root, options = {}) {
         y: layout[2 * node.index + 1],
         size: nodeSize(sizeValue(node, name), top),
         color: nodeColour(node),
+        name: node.name,
         label: labelSet.has(node.index) ? node.name : undefined
       });
     }
-    for (const {source, target} of edges) {
+    for (const {source, target, weight} of edges) {
       const a = nodes[source].id;
       const b = nodes[target].id;
-      if (!graph.hasEdge(a, b)) graph.addEdge(a, b, {size: 0.6, color: CHROME.grid});
+      if (!graph.hasEdge(a, b)) graph.addEdge(a, b, {size: 0.6, color: CHROME.grid, weight});
     }
   }
 
@@ -771,7 +806,9 @@ export function mountGraph(root, options = {}) {
     });
     camera = renderer.getCamera();
     ui.stage.querySelectorAll("canvas").forEach((canvas) => canvas.setAttribute("aria-hidden", "true"));
-    renderer.on("clickNode", ({node}) => select(node, {pan: false}));
+    renderer.on("clickNode", ({node}) => select(node));
+    renderer.on("enterNode", ({node}) => highlightHover(node));
+    renderer.on("leaveNode", () => highlightHover(null));
     renderer.on("clickStage", () => select(null));
     camera.on("updated", scheduleHash);
   }
@@ -803,7 +840,7 @@ export function mountGraph(root, options = {}) {
       camera.setState({x: at.x ?? HOME_VIEW.x, y: at.y ?? HOME_VIEW.y, ratio: at.zoom ?? HOME_VIEW.ratio, angle: 0});
     }
     if (ownsHash && at.node !== undefined && graph.hasNode(at.node) && !hiddenIds.has(at.node)) {
-      select(at.node, {pan: at.zoom === undefined && at.x === undefined});
+      select(at.node, {fit: at.zoom === undefined && at.x === undefined && at.y === undefined});
     }
     renderLegend();
     renderSortHeaders();

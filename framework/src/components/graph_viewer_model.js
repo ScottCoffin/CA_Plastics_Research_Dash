@@ -2,7 +2,7 @@
 // imports, so tests/framework_graph_viewer_runtime.mjs can load this file under Node.
 // Data: site/data/global/graphs/ (docs/NETWORK_BUILD.md §16 and §16b). Node rows follow the JSON
 // `nodes.fields`; edge rows are [source, target, weight] with node indices.
-import {OTHER, SECONDARY_ALL_PAIRS} from "./shared/palette.js";
+import {CHROME, OTHER, SECONDARY_ALL_PAIRS} from "./shared/palette.js";
 
 export const GRAPHS = Object.freeze(["institutions", "authors", "works"]);
 export const PHONE_MAX_WIDTH = 860;
@@ -11,6 +11,86 @@ export const LABEL_COUNT = Object.freeze({desktop: 40, phone: 20});
 export const SEARCH_LIMIT = 8;
 export const TABLE_LIMIT = 200;
 export const ZOOM_TO_NODE = 0.25;
+
+export const SELECTION_STYLE = Object.freeze({
+  distantOpacity: 0.1,
+  distantSize: 0.5,
+  cameraPadding: 0.15,
+  edgeMinSize: 1.5,
+  edgeMaxSize: 5,
+  labelledNeighbours: 12
+});
+
+// The strongest neighbours get forced labels; the rest label only where sigma's grid has room, so a
+// dense neighbourhood (California's core authors) does not pile names on top of each other.
+export function strongestNeighbourIds(weighted, limit = SELECTION_STYLE.labelledNeighbours) {
+  return new Set((weighted || [])
+    .filter((entry) => entry && entry.id !== undefined)
+    .sort((a, b) => (Number(b.weight) || 0) - (Number(a.weight) || 0) || String(a.id).localeCompare(String(b.id)))
+    .slice(0, Math.max(0, limit))
+    .map((entry) => entry.id));
+}
+
+function colourChannels(value) {
+  const match = /^#([\da-f]{6})$/i.exec(String(value ?? ""));
+  if (!match) return [67, 100, 135];
+  const hex = match[1];
+  return [0, 2, 4].map((offset) => Number.parseInt(hex.slice(offset, offset + 2), 16));
+}
+
+export function mixColour(foreground, background = CHROME.page, foregroundShare = SELECTION_STYLE.distantOpacity) {
+  const share = Math.max(0, Math.min(1, Number(foregroundShare) || 0));
+  const front = colourChannels(foreground);
+  const back = colourChannels(background);
+  return `#${front.map((value, i) => Math.round(back[i] + (value - back[i]) * share)
+    .toString(16).padStart(2, "0")).join("")}`;
+}
+
+export function selectionNodeStyle(data, role, {forceLabel = true} = {}) {
+  const label = data.label ?? data.name ?? null;
+  if (role === "selected") return {...data, label, highlighted: true, forceLabel: true, zIndex: 2};
+  if (role === "neighbour") return {...data, label, forceLabel: Boolean(forceLabel), zIndex: forceLabel ? 1.5 : 1};
+  if (role === "distant") {
+    return {
+      ...data,
+      color: mixColour(data.color),
+      size: (Number(data.size) || 0) * SELECTION_STYLE.distantSize,
+      label: null,
+      forceLabel: false,
+      zIndex: 0
+    };
+  }
+  return data;
+}
+
+export function selectedEdgeSize(weight, maxWeight) {
+  const max = Math.max(0, Number(maxWeight) || 0);
+  const value = Math.max(0, Number(weight) || 0);
+  const share = max > 0 ? Math.sqrt(Math.min(1, value / max)) : 0;
+  return SELECTION_STYLE.edgeMinSize + (SELECTION_STYLE.edgeMaxSize - SELECTION_STYLE.edgeMinSize) * share;
+}
+
+// Sigma camera coordinates are graph units. Convert the padded graph bounds to its shorter
+// viewport dimension, which keeps the entire neighbourhood visible on landscape and phone stages.
+export function fitCameraToPoints(points, width, height, padding = SELECTION_STYLE.cameraPadding) {
+  const valid = (points || []).filter((point) => Number.isFinite(point?.x) && Number.isFinite(point?.y));
+  const w = Math.max(1, Number(width) || 1);
+  const h = Math.max(1, Number(height) || 1);
+  if (!valid.length) return null;
+  const bounds = valid.reduce((box, point) => ({
+    minX: Math.min(box.minX, point.x), maxX: Math.max(box.maxX, point.x),
+    minY: Math.min(box.minY, point.y), maxY: Math.max(box.maxY, point.y)
+  }), {minX: Infinity, maxX: -Infinity, minY: Infinity, maxY: -Infinity});
+  const x = (bounds.minX + bounds.maxX) / 2;
+  const y = (bounds.minY + bounds.maxY) / 2;
+  const usable = Math.max(0.1, 1 - 2 * Math.max(0, Math.min(0.45, Number(padding) || 0)));
+  const unit = Math.min(w, h);
+  let spanX = bounds.maxX - bounds.minX;
+  let spanY = bounds.maxY - bounds.minY;
+  if (spanX === 0 && spanY === 0) spanX = spanY = 0.05;
+  const ratio = Math.max(0.02, spanX * unit / (w * usable), spanY * unit / (h * usable));
+  return {x, y, ratio};
+}
 
 export function graphName(value, fallback = "institutions") {
   return GRAPHS.includes(value) ? value : fallback;
