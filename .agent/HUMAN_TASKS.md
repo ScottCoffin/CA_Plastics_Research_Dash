@@ -24,13 +24,6 @@ Last updated: 2026-11-26.
 
 ### H43 is done (2026-11-25): OpenAlex keys added to this machine's `.env`; `gh auth login` done.
 
-### H67. Deploy the ambassador Worker with the styled emails (about 5 minutes)
-Ambassador emails (welcome, reminders, sign-in and sign-up confirmation) now use the Plastiverse Live look; the text version is unchanged. 248 Worker tests pass. No database change.
-1. Pull the latest `main`.
-2. In Git Bash, from the repo folder: `cd worker && npx wrangler deploy`
-   (or reply **"H67 approved"** and the agent runs it for you).
-3. Optional: sign in once at https://plastiverse.live/ambassadors to see the new sign-in email.
-
 ### H64. Decide on the LLM tagging pilot (deferred by the owner 2026-11-26: no budget yet; ask again when a budget exists)
 You asked what it would cost for an inexpensive LLM with web search to fill in the community groups. Findings: `docs/GROUP_LLM_ENRICHMENT.md` (all 2,673 groups about $60-$130; a 100-group pilot about $10-$25). The pilot can only start once ambassadors have tagged about 100 groups, but the decisions can be made now. Reply in one line, for example **"H64: pilot OK, $50 cap, Gemini paid tier, suggestions only, ambassadors check quotes, gold 100"**, or change any part:
 1. Spend cap for the pilot (suggested $50) and the provider to test first (suggested Gemini Flash-Lite on the paid tier, so prompts are not used for Google training).
@@ -257,6 +250,8 @@ leak-check works wait for S5.7.
 ---
 
 ## Done
+
+- H67 (2026-11-28): owner approved; after a Sol review and one Outlook preheader fix, the lead deployed Worker 83954fa0-7eab-4467-923e-92a08ab547f1 with the styled ambassador emails.
 
 - H66 (2026-11-28): owner approved; the lead deployed Worker 1f02591c-ec6c-4973-be88-2b7a0a8dbf06 (13 regions from the registry). The ambassadors page offers all 13 (GP-SCALE-4d).
 

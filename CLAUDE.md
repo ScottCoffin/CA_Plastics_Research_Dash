@@ -10,13 +10,17 @@ them here.
 - Delegation: use the `codex` skill (`/codex`) by default for bounded work,
   workers, second opinions and reviews in this repo. Do not wait for the owner
   to name it.
-- Worker routing (owner standing rule, 2026-11-28; memory `route-workers-by-runtime`): Python
-  work and anything checked with `py` goes to `haiku-developer`; JS/Framework/CSS/Worker TS checked
-  with node goes to Codex `gpt-6-luna` (owner: maximise Luna, up to 3 workers; review every Luna diff
-  before committing; Terra/Sol only for escalations). Luna briefs carry the sandbox recipe: `npm.cmd`/
-  `npx.cmd` (not `npm`), and pytest as `& "<python.exe>" -m pytest -q -p no:cacheprovider
-  --basetemp=scratch/<dir>` with the path `py -3.14 -c "import sys;print(sys.executable)"` prints (the
-  `py` alias fails). Discovery before a brief goes to an Explore/Haiku scout, not the lead.
+- Worker routing (owner standing rule, 2026-11-28; memory `route-workers-by-runtime`): delegate to
+  Codex as much as possible. Default `gpt-6-luna` for Python, JS, CSS and Worker TS; Codex Sol (config
+  default) for auth/security/data-rights work and pre-deploy reviews; `haiku-developer` only for steps
+  that need network or ignored local data (the Codex sandbox is offline). Up to 3 workers on disjoint
+  files; review every Codex diff before committing. Codex runs from the worktree `C:\codexws\atlas`
+  (branch `codex-ws`, outside the profile so esbuild can build): `codex exec --sandbox workspace-write
+  -m gpt-6-luna -C 'C:\codexws\atlas'`. Briefs say: PowerShell, `$env:PYTHONPATH="C:\codexws\atlas\src"`,
+  Python as `& "<python.exe>"` (path from `py -3.14 -c "import sys;print(sys.executable)"`; the `py`
+  alias fails), `npm.cmd`/`npx.cmd`, `--basetemp=scratch/<dir>`. Reset the worktree with
+  `git -C C:/codexws/atlas checkout -B codex-ws main` before a dispatch; carry its diff back with
+  `git diff --binary | git apply` and gate in the main repo. Discovery goes to a scout, not the lead.
 - Voice: caveman mode is on by default for every reply. Stop only when the owner
   says "stop caveman", "normal mode", "talk normal" or "drop caveman".
 - Code, commits, `.agent/*` and tool calls stay normal. Caveman applies to prose.
