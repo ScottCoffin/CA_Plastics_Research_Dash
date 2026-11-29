@@ -1,19 +1,70 @@
+.glossary {
+  display: grid;
+  grid-template-columns: minmax(12rem, 0.34fr) minmax(0, 1fr);
+  max-width: none;
+  margin: var(--atlas-space-8) 0 0;
+  border-top: 1px solid var(--pv-line);
+}
+
+.glossary dt,
+.glossary dd {
+  min-width: 0;
+  margin: 0;
+  padding: var(--atlas-space-5) var(--atlas-space-4);
+  border-bottom: 1px solid var(--pv-line);
+  background: var(--pv-paper);
+}
+
 .glossary dt {
-  margin: 0.75rem 0 0;
-  padding: 0.35rem 0.6rem;
-  border-radius: var(--atlas-radius-control);
-  font-family: var(--atlas-font-display);
-  font-stretch: 88%;
-  font-size: 1.1rem;
-  font-weight: 600;
+  display: flex;
+  align-items: flex-start;
+  font-family: var(--pv-sans);
+  font-size: 1.05rem;
+  font-weight: 650;
+  line-height: 1.35;
+  scroll-margin-top: 5rem;
 }
 
 .glossary-term-link {
   display: inline-flex;
   min-height: 24px;
   align-items: center;
-  color: inherit;
+  color: var(--pv-ink);
   text-decoration: none;
+}
+
+body:has(.pv-region-header) #observablehq-main .glossary-term-link {
+  color: var(--pv-ink);
+}
+
+.glossary-term-link:hover {
+  color: var(--pv-coral-ink);
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+body:has(.pv-region-header) #observablehq-main .glossary-term-link:hover {
+  color: var(--pv-coral-ink);
+}
+
+.glossary-term-link:focus-visible {
+  outline: 2px solid var(--pv-coral-ink);
+  outline-offset: 3px;
+}
+
+.glossary dd > :first-child {
+  margin-top: 0;
+}
+
+.glossary dd > :last-child {
+  margin-bottom: 0;
+}
+
+.glossary dd small {
+  display: block;
+  margin-top: var(--atlas-space-3);
+  color: var(--pv-ink-2);
+  font-size: var(--atlas-type-caption-size);
 }
 
 .glossary dd a {
@@ -23,41 +74,40 @@
   vertical-align: middle;
 }
 
-.glossary-term-link:focus-visible {
-  outline: 3px solid var(--theme-foreground-focus);
-  outline-offset: 2px;
-}
-
 /* Observable's link pseudo-class has greater specificity than the shared shell rule. */
 .atlas-skip-link:link,
 .atlas-skip-link:visited,
 .atlas-skip-link:hover,
 .atlas-skip-link:focus,
 .atlas-skip-link:active {
-  color: var(--atlas-on-brand);
+  color: var(--pv-paper);
 }
 
 .glossary dt:target,
 .glossary dt:target + dd {
-  background: var(--atlas-brand-wash);
-  border-left: 1px solid var(--atlas-plane-ink);
+  background: var(--pv-ground);
 }
 
-/* The targeted term keeps a small square plane at its top-left corner. The Glossary has no task colour. */
 .glossary dt:target {
-  position: relative;
+  box-shadow: inset 4px 0 var(--pv-coral-ink);
 }
 
-.glossary dt:target::before {
-  position: absolute;
-  top: 0;
-  left: -1px;
-  width: 0.5rem;
-  height: 0.5rem;
-  background: var(--atlas-plane-ink);
-  content: "";
-}
+@media (max-width: 42rem) {
+  .glossary {
+    grid-template-columns: minmax(0, 1fr);
+  }
 
-.glossary dt:target + dd {
-  padding: 0.35rem 0.75rem 0.75rem;
+  .glossary dt {
+    padding-bottom: var(--atlas-space-2);
+    border-bottom: 0;
+    background: var(--pv-ground);
+  }
+
+  .glossary dd {
+    padding-top: var(--atlas-space-2);
+  }
+
+  .glossary dt:target + dd {
+    border-bottom: 1px solid var(--pv-line);
+  }
 }

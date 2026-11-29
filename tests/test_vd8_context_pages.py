@@ -52,24 +52,44 @@ def test_about_citation_doi_is_monospace_and_limitations_remain_visible() -> Non
 
 
 def test_glossary_terms_link_to_preserved_hash_targets_and_highlight() -> None:
-    page = (SRC / "california" / "glossary.md").read_text(encoding="utf-8")
+    pages = {
+        "California": SRC / "california" / "glossary.md",
+        "Thailand": SRC / "thailand" / "glossary.md",
+    }
     styles = (COMPONENTS / "glossary.css").read_text(encoding="utf-8")
-    ids = re.findall(r'<dt id="([^"]+)">', page)
-    links = re.findall(r'<a class="glossary-term-link" href="#([^"]+)">', page)
 
-    assert 'href="../components/glossary.css"' in page
-    assert len(ids) == 34
-    assert len(links) == 34
-    assert links == ids
+    for scope, page_path in pages.items():
+        page = page_path.read_text(encoding="utf-8")
+        ids = re.findall(r'<dt id="([^"]+)">', page)
+        links = re.findall(r'<a class="glossary-term-link" href="#([^"]+)">', page)
+        internal_links = re.findall(r'<a\b[^>]*href="#([^"]+)"', page)
+        author = re.search(r'<dt id="author">.*?</dt>\s*<dd>(.*?)</dd>', page, re.DOTALL)
+
+        assert 'href="../components/glossary.css"' in page, scope
+        assert ids and len(ids) == len(set(ids)), scope
+        assert links == ids, scope
+        assert set(internal_links) <= set(ids), scope
+        assert author and "A person listed on one or more works in the corpus" in author.group(1), (
+            scope
+        )
+
+        context_paths = list(page_path.parent.glob("*.md"))
+        for context_path in context_paths:
+            context = context_path.read_text(encoding="utf-8")
+            contextual_targets = re.findall(r'href="\./glossary#([^\"]+)"', context)
+            assert set(contextual_targets) <= set(ids), f"{scope}: {context_path.name}"
+
     assert ".glossary-term-link" in styles
     assert ".glossary dd a" in styles
     assert "min-height: 24px" in styles
     for state in (":link", ":visited", ":hover", ":focus", ":active"):
         assert f".atlas-skip-link{state}" in styles
-    assert ".atlas-skip-link:visited" in styles
-    assert "color: var(--atlas-on-brand)" in styles
     assert ".glossary dt:target" in styles
-    assert "var(--atlas-brand-wash)" in styles
-    # VD-25a: the glossary uses Archivo, through the display token or its own @font-face.
+    assert "var(--pv-ground)" in styles
+    assert "grid-template-columns: minmax(12rem, 0.34fr) minmax(0, 1fr)" in styles
+    assert "grid-template-columns: minmax(0, 1fr)" in styles
+    assert "var(--atlas-radius-control)" not in styles
+    assert "var(--atlas-font-display)" not in styles
+    # Glossary terms use the shared Plastiverse sans face without a compressed display style.
     assert "Barlow Semi Condensed" not in styles
-    assert "var(--atlas-font-display)" in styles or 'font-family: "Archivo"' in styles
+    assert "var(--pv-sans)" in styles
