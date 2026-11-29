@@ -353,7 +353,7 @@ A cool navy-and-slate palette taken from the logo, lit by one warm coral and a s
 
 **Character:** A sober news grotesk set at regular weight and tight tracking, so large statements stay calm; a narrow, slightly condensed mono marks the places where the page cites a count or a source.
 
-Both faces are self-hosted latin woff2 subsets under `site/assets/fonts/` with their OFL texts and `PROVENANCE.md`. On the landing they are declared by `@font-face` in the page's front-matter `head`; a platform-wide rollout should declare them once in `framework/observablehq.config.js`, as the build spec intended.
+Both faces are self-hosted latin woff2 subsets under `site/assets/fonts/` with their OFL texts and `PROVENANCE.md`. Framework routes receive the shared declarations and preload from `framework/observablehq.config.js`; standalone pages use the shared declarations from `site/assets/region_shell.css`.
 
 ### Hierarchy
 - **Display** (400, clamp 40 to 80 px, 1.03, -0.03em): the story's opening statement. The very first caption runs one step smaller (clamp 36 to 72 px).
@@ -409,6 +409,15 @@ In the app, two inset rings are state, not depth: the selected tab's 2 px ink un
 Every corner is square (`rounded.none`): buttons, the picker, table cells, swatches, map pixels and pictogram bars. The form language is rectilinear and ruled: 1 px borders, a 24 px background grid, a pixel-grid world map, hatched 45-degree stripes for missing evidence and dashed outlines for regions in preparation. The only curves are data marks (dots, network nodes) and the sunburst mark's disc and rays. The favicon is the one rounded tile (5 px on 26 px), as an app-icon convention.
 
 ## Components
+
+### Canonical implementation map
+
+- `framework/src/design/tokens.css` is the source for `--pv-*` colors, typography, and shared scales. `framework/src/style.css` adapts those tokens and keeps Framework-wide wrapping, drawer stacking, and reduced-motion behavior.
+- `site/assets/region_shell.css` owns the shared header and footer, their responsive layout, focus treatment, and local font faces for standalone pages. Framework pages use the same shell markup contract; their global shell asset and font preload are wired through `framework/observablehq.config.js` and `framework/scripts/postbuild.mjs`.
+- `framework/src/design/components.css` owns the shared page head, buttons, pills, form controls, filters, notices, badges, tables, disclosures, loading skeletons, and drawer primitives. Their existing `atlas-*` selectors are implementation hooks; the Plastiverse tokens define their appearance.
+- `framework/src/components/shared/icons.js` supplies the inline SVG icon set. `framework/src/components/shared/topics.js` supplies shared topic chip styles and behavior.
+- Feature layout and presentation stay in the relevant `framework/src/components/*.css` and JavaScript modules. California's region overview uses `region_page.css` and `region_page.js`; its task links and linked map are feature content, while the decorative entrance and plane bands are not shared components.
+- `framework/src/california/styleguide.md` is the living visual reference. Its examples are illustrative and intentionally do not claim to run live filters or alter research data. Public-facing people labels use Author/Authors; compatibility identifiers may retain legacy expert names.
 
 ### Header (platform-wide)
 Fixed, 60 px, full width, ground with a line hairline below. Left: the sunburst mark (a 5 px disc plus 16 alternating rays, 26 px box, 1.4 px round-capped strokes) in gold, then the wordmark with "LIVE" in coral-ink. Right: text links at 15 px with underline on hover, the Regions disclosure as an outline button with an inline SVG chevron, and "Get updates" as a solid button. On the black ground (`.on-dark`, landing-only) it turns night with on-dark text, the mark turns sun, "LIVE" turns coral, and buttons invert; colour changes ease over 0.3 s.

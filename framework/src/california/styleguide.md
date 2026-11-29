@@ -12,15 +12,28 @@ import "../components/shared/topics.js";
   <span class="motif" aria-hidden="true"></span>
   <p class="atlas-page-head__eyebrow">${icon("grid")} Reference</p>
   <h1>Shared components</h1>
-  <p class="atlas-page-head__lead">A living reference for the visual pieces used across the CA Plastics Research Atlas. Examples use the Atlas snapshot and remain separate from the research views.</p>
+  <p class="atlas-page-head__lead">A living reference for the shared Plastiverse Live interface. Examples use the California snapshot and remain separate from the research views.</p>
   <div class="atlas-page-head__meta">
     <span class="atlas-pill atlas-pill--brand">${icon("check")} <strong>15</strong> components</span>
     <span class="atlas-pill">${icon("calendar")} Snapshot: 13 November 2026</span>
-    <a class="atlas-pill" href="./glossary">${icon("book")} Atlas glossary</a>
+    <a class="atlas-pill" href="./glossary">${icon("book")} Glossary</a>
   </div>
 </div>
 
-<p class="atlas-callout atlas-callout--info">${icon("info")} <span><strong>Reference page.</strong> Controls below show their appearance and labels; they do not filter, submit, or change Atlas data.</span></p>
+<p class="atlas-callout atlas-callout--info">${icon("info")} <span><strong>Reference page.</strong> Controls below show their appearance and labels; they do not filter, submit, or change research data. Shared components use PV tokens and the canonical owners below.</span></p>
+
+<details class="atlas-disclosure">
+  <summary>${icon("grid")} Where shared components live</summary>
+  <div class="atlas-disclosure__body">
+    <ul>
+      <li><strong>Shell and fonts:</strong> the standalone regional shell stylesheet; Framework setup in <code>framework/observablehq.config.js</code> and <code>framework/scripts/postbuild.mjs</code>.</li>
+      <li><strong>Tokens:</strong> <code>framework/src/design/tokens.css</code> defines the <code>--pv-*</code> palette, typography, and shared scales.</li>
+      <li><strong>Shared interface:</strong> <code>framework/src/design/components.css</code> owns page heads, buttons, pills, fields, filters, notices, badges, tables, disclosures, skeletons, and drawer primitives. Existing <code>atlas-*</code> class names remain implementation hooks.</li>
+      <li><strong>Icons and topics:</strong> <code>framework/src/components/shared/icons.js</code> and <code>framework/src/components/shared/topics.js</code>.</li>
+      <li><strong>Feature layouts:</strong> each feature's stylesheet and JavaScript stay in <code>framework/src/components/</code>. California's overview uses <code>region_page.css</code> and <code>region_page.js</code>; the linked task map is part of that feature, while the decorative entrance and plane bands are not shared components.</li>
+    </ul>
+  </div>
+</details>
 
 ## Pills and buttons
 
@@ -30,7 +43,7 @@ import "../components/shared/topics.js";
     <button class="atlas-btn atlas-btn--primary" type="button">${icon("search")} Browse authors</button>
     <button class="atlas-btn atlas-btn--secondary" type="button">${icon("download")} Download table</button>
     <button class="atlas-btn atlas-btn--ghost" type="button">View methods</button>
-    <button class="atlas-btn atlas-btn--secondary atlas-btn--icon" type="button" aria-label="Open Atlas help">${icon("info")}</button>
+    <button class="atlas-btn atlas-btn--secondary atlas-btn--icon" type="button" aria-label="Open Plastiverse Live help">${icon("info")}</button>
   </div>
 </div>
 
@@ -47,7 +60,7 @@ import "../components/shared/topics.js";
       <label class="atlas-field">
         <span class="atlas-label">Topic</span>
         <span class="atlas-search">${icon("search")}<input type="search" value="microplastics" aria-label="Search topics"></span>
-        <span class="atlas-hint">Search the Atlas topic vocabulary.</span>
+        <span class="atlas-hint">Search the shared topic vocabulary.</span>
       </label>
       <label class="atlas-field">
         <span class="atlas-label">Institution</span>
@@ -85,7 +98,7 @@ import "../components/shared/topics.js";
 
 <p class="atlas-callout atlas-callout--info">${icon("info")} <span><strong>Volume note.</strong> Counts describe indexed works in the current public snapshot.</span></p>
 <p class="atlas-callout atlas-callout--caution">${icon("alert")} <span><strong>Interpret with care.</strong> Topic labels are screening metadata, not a validated ranking of pollution or research quality.</span></p>
-<p class="atlas-callout atlas-callout--new">${icon("spark")} <span><strong>Recently refreshed.</strong> New records are incorporated through the Atlas review and release process.</span></p>
+<p class="atlas-callout atlas-callout--new">${icon("spark")} <span><strong>Recently refreshed.</strong> New records are incorporated through the Plastiverse Live review and release process.</span></p>
 <p class="atlas-callout atlas-callout--dev">${icon("tools")} <span><strong>In development.</strong> This area is being prepared for a later release.</span></p>
 
 ## Badges and topic chips
@@ -98,8 +111,8 @@ import "../components/shared/topics.js";
 
 ## Stat tiles
 
-<dl class="atlas-kpis" aria-label="Atlas snapshot statistics">
-  <div class="atlas-kpi"><dt class="atlas-kpi__label">${icon("person")} Authors</dt><dd class="atlas-kpi__value">2,614</dd><dd class="atlas-kpi__note">California-connected researchers</dd></div>
+<dl class="atlas-kpis" aria-label="California snapshot statistics">
+  <div class="atlas-kpi"><dt class="atlas-kpi__label">${icon("person")} Authors</dt><dd class="atlas-kpi__value">2,614</dd><dd class="atlas-kpi__note">Authors connected to California research</dd></div>
   <div class="atlas-kpi"><dt class="atlas-kpi__label">${icon("book")} Works</dt><dd class="atlas-kpi__value">18,420</dd><dd class="atlas-kpi__note">Indexed publication records</dd></div>
   <div class="atlas-kpi atlas-kpi--loading" aria-hidden="true"><dt class="atlas-kpi__label">Loading</dt><dd class="atlas-kpi__value">&mdash;</dd><dd class="atlas-kpi__note">Reserved space</dd></div>
 </dl>
@@ -109,7 +122,7 @@ import "../components/shared/topics.js";
 <div class="atlas-demo-cards">
   <a class="atlas-entry" href="./authors">
     <span class="atlas-entry__icon">${icon("person")}</span>
-    <span class="atlas-entry__body"><span class="atlas-entry__title">Explore authors</span><span class="atlas-entry__text">Browse researchers connected to California plastics work and open an author profile.</span><span class="atlas-entry__meta">2,614 researchers</span></span>
+    <span class="atlas-entry__body"><span class="atlas-entry__title">Explore authors</span><span class="atlas-entry__text">Browse authors connected to California plastics research and open an author profile.</span><span class="atlas-entry__meta">2,614 authors</span></span>
   </a>
   <a class="atlas-task" href="./evidence">
     <span class="atlas-entry__icon">${icon("grid")}</span>
@@ -132,7 +145,7 @@ import "../components/shared/topics.js";
 
 <section class="atlas-chart" aria-labelledby="styleguide-chart-title">
   <div class="atlas-chart__head">
-    <div><h2 id="styleguide-chart-title">Works by publication year</h2><p class="atlas-chart__source">Source: public OpenAlex records in this Atlas snapshot.</p></div>
+    <div><h2 id="styleguide-chart-title">Works by publication year</h2><p class="atlas-chart__source">Source: public OpenAlex records in this California snapshot.</p></div>
     <div class="atlas-segmented" role="group" aria-label="Chart display mode"><button type="button" aria-pressed="true">Chart</button><button type="button" aria-pressed="false">Table</button></div>
   </div>
   <div class="atlas-chart__body">
@@ -153,7 +166,7 @@ import "../components/shared/topics.js";
 
 <details class="atlas-disclosure">
   <summary>${icon("chevron")} About this page</summary>
-  <div class="atlas-disclosure__body"><p>This Atlas view combines public bibliographic records with California institution resolution. Read the <a href="./about">method and limitations</a> before interpreting counts.</p></div>
+  <div class="atlas-disclosure__body"><p>This view combines public bibliographic records with California institution resolution. Read the <a href="./about">method and limitations</a> before interpreting counts.</p></div>
 </details>
 
 <div class="atlas-card">
