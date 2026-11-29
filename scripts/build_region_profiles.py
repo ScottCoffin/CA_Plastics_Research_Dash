@@ -110,9 +110,8 @@ def render(source: str, slug: str, tier: HostingTier = "pages") -> str:
 
 def render_token_css(tokens: str) -> str:
     """Build the standalone profile token and font asset from canonical tokens."""
-    marker = "/* PLAT-2 (2026-11-17"
-    start = tokens.index(marker)
-    root_start = tokens.index(":root {", start)
+    # Anchor on the canonical palette itself, not on a comment that may be reworded.
+    root_start = tokens.rindex(":root {", 0, tokens.index("--pv-ground:"))
     root_end = tokens.index("\n}", root_start) + 2
     token_block = tokens[root_start:root_end]
     if "--pv-sans:" not in token_block or "--pv-mono:" not in token_block:
