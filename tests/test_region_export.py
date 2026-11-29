@@ -127,9 +127,15 @@ def _region_inputs() -> rx.RegionInputs:
     return rx.RegionInputs(works, work_regions, authorships, institutions)
 
 
-def _export(inputs: rx.RegionInputs | None = None) -> rx.RegionExport:
+def _export(
+    inputs: rx.RegionInputs | None = None, *, metrics_path: Path | None = None
+) -> rx.RegionExport:
     return rx.build_region_export(
-        "norway", "NO", inputs or _region_inputs(), "2026-11-26T00:00:00+00:00"
+        "norway",
+        "NO",
+        inputs or _region_inputs(),
+        "2026-11-26T00:00:00+00:00",
+        **({"metrics_path": metrics_path} if metrics_path is not None else {}),
     )
 
 
@@ -215,6 +221,54 @@ def test_author_files_follow_the_california_layout():
         for work in payload["works"]:
             assert rx.AUTHOR_FILE_WORK_REQUIRED_KEYS <= set(work) <= rx.AUTHOR_FILE_WORK_KEYS
             assert author_id in [a["id"] for a in work["authors"]]
+
+
+def test_region_author_metrics_and_work_based_plastics_counts(tmp_path):
+    metrics_path = tmp_path / "region_author_metrics.json"
+    metrics_path.write_text(
+        json.dumps(
+            {
+                "schema": "region-author-metrics-v1",
+                "fetched_at": "2026-11-28",
+                "authors": {
+                    "A1": {"h_index": 8, "cited_by_count": 91, "fetched_at": "2026-11-28"},
+                },
+            }
+        ),
+        encoding="utf-8",
+    )
+    export = _export(metrics_path=metrics_path)
+    indexed = {author["author_id"]: author for author in export.index["authors"]}
+    assert indexed["A1"]["h_index"] == 8
+    assert indexed["A1"]["cited_by_count"] == 91
+    assert indexed["A1"]["plastic_works_count"] == 2
+    assert indexed["A1"]["plastic_citations"] == 6
+    assert indexed["A1"]["m_quotient"] is None
+    assert indexed["A1"]["rising_pct"] is None
+    file_author = export.author_files["A1"]["author"]
+    assert file_author["h_index"] == 8 and file_author["cited_by_count"] == 91
+    assert file_author["plastic_works_count"] == 2 and file_author["plastic_citations"] == 6
+    assert file_author["citations_by_year"] == []
+
+
+def test_region_author_plastic_citations_ignore_null_work_counts(tmp_path):
+    inputs = _region_inputs()
+    inputs.works[0]["cited_by_count"] = None
+    export = _export(inputs)
+    indexed = {author["author_id"]: author for author in export.index["authors"]}
+    assert indexed["A1"]["plastic_citations"] == 3
+
+
+def test_missing_metrics_cache_keeps_null_career_values_and_validates(tmp_path):
+    metrics_path = tmp_path / "missing.json"
+    export = _export(metrics_path=metrics_path)
+    indexed = {author["author_id"]: author for author in export.index["authors"]}
+    assert indexed["A1"]["h_index"] is None
+    assert indexed["A1"]["cited_by_count"] is None
+    out = tmp_path / "norway"
+    rx.write_export(out, export)
+    rx.write_bundle(out, export.index["generated_at"])
+    assert rx.validate_structure(out) == []
 
 
 def test_author_file_key_sets_match_california_fixture():

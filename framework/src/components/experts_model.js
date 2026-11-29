@@ -318,12 +318,18 @@ export function drawerStatsHtml(author, works, coauthorCount, {isCalifornia = tr
   const first = readMetric(author.first_year);
   const last = readMetric(author.last_year);
   const activeYears = first === null && last === null ? missing : `${first ?? "—"}–${last ?? "—"}`;
-  const plasticNote = [`${share === null ? "—" : share}% of total`, corpusOnly ? "(CA corpus only)" : ""].filter(Boolean).join(" ");
+  const hasCitationTotal = typeof author.cited_by_count === "number" && Number.isFinite(author.cited_by_count);
+  const plasticNote = [
+    ...(!isCalifornia && !hasCitationTotal ? [] : [`${share === null ? "—" : share}% of total`]),
+    corpusOnly ? "(CA corpus only)" : ""
+  ].filter(Boolean).join(" ");
+  const plasticsWorksLabel = isCalifornia ? "Plastics works" : "Works matching the plastics query";
+  const plasticsCitationsLabel = isCalifornia ? "Plastics citations" : "Citations of those works";
   const tiles = [
     ["h-index", formatStat(author.h_index)],
     ["Total citations", formatStat(author.cited_by_count)],
-    ["Plastics citations", formatStat(author.plastic_citations), plasticNote],
-    ["Plastics works", formatStat(author.plastic_works_count)],
+    [plasticsCitationsLabel, formatStat(author.plastic_citations), plasticNote],
+    [plasticsWorksLabel, formatStat(author.plastic_works_count)],
     ...(isCalifornia ? [["CA-affiliated works", metricNumber(author.ca_works_count)]] : []),
     ["m-quotient", formatStat(author.m_quotient, String), author.first_pub_year ? `first paper ${author.first_pub_year}` : ""],
     ["Rising (percentile)", formatStat(author.rising_pct, (value) => `${value}th`)],

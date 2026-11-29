@@ -1,4 +1,4 @@
-"""GP-5: reference-schema institution payloads for a non-default registry region (offline).
+"""Build reference-schema payloads for a non-default registry region (offline).
 
 Reads the ignored global partition (PLAT-4b) and builds, for one registry region with a single
 country code, the files the reference institution pages read:
@@ -15,7 +15,10 @@ Differences, all recorded in the ``method`` note:
 - Works are region works (``work_regions`` rows of kind ``country`` with the region's ISO code).
   Every work carries ``screening_status: "unscreened_query_hit"``; ``plastic_related`` is null
   because no relevance review exists outside the reference region.
-- Reference-only fields (labels, paid author metrics, reference connection) are null.
+- Region screening is unavailable: every work is an unscreened query hit and
+  ``plastic_related`` remains null. Paid author career metrics are read from the optional
+  ``data/interim/region_author_metrics.json`` cache; work-based plastics counts are computed
+  from the region's query-hit works.
   ``journal``, ``is_oa`` and ``oa_url`` come from the latest raw page, with the rules of
   ``atlas.ingest.normalize`` (GP-SCALE-6); no other OpenAlex field is copied beyond the reference.
   ``domain_tags`` and ``facet_tags`` come from the reference rule labeller (``atlas.nlp.labels``)
@@ -72,6 +75,8 @@ REGION_BUDGET_BYTES = 20_000_000
 OTHER_ATLAS_TYPE = "other"
 REPO_ROOT = Path(__file__).resolve().parents[3]
 DEFAULT_RAW_DIR = REPO_ROOT / "data" / "raw" / "openalex_global"
+# Optional career metrics for region authors (scripts/fetch_region_author_metrics.py; ignored).
+DEFAULT_AUTHOR_METRICS = REPO_ROOT / "data" / "interim" / "region_author_metrics.json"
 DEFAULT_CONFIG_DIR = REPO_ROOT / "config"
 
 # OpenAlex institution ``type`` -> reference atlas_type. The nonprofit/NGO group matches the ROR
@@ -477,9 +482,14 @@ def _ordered(rows: Iterable[Mapping[str, Any]]) -> list[Mapping[str, Any]]:
 
 
 def build_region_export(
-    slug: str, iso: str, inputs: RegionInputs, generated_at: str
+    slug: str,
+    iso: str,
+    inputs: RegionInputs,
+    generated_at: str,
+    *,
+    metrics_path: str | Path = DEFAULT_AUTHOR_METRICS,
 ) -> RegionExport:
-    """Build the region payloads from partition rows. Pure: no I/O."""
+    """Build region payloads from partition rows and the optional author metrics cache."""
     code = iso.upper()
     region_ids = {
         w for w, codes in read_work_countries(inputs.work_regions).items() if code in codes
@@ -586,7 +596,10 @@ def build_region_export(
         assert set(full) == FULL_WORK_KEYS, "full work keys drifted from FULL_WORK_KEYS"
         full_work[wid] = full
 
-    author_rows = _index_authors(included, works_by_id, names, rows_by_work)
+    author_metrics = _read_region_author_metrics(metrics_path)
+    author_rows = _index_authors(
+        included, works_by_id, names, rows_by_work, author_metrics=author_metrics
+    )
     indexed = {a["author_id"] for a in author_rows if a["work_count"] >= MIN_AUTHOR_WORKS}
     authors = [a for a in author_rows if a["author_id"] in indexed]
     for row in authors:
@@ -840,6 +853,8 @@ def _index_authors(
     works_by_id: Mapping[str, Mapping[str, Any]],
     names: Mapping[str, str],
     rows_by_work: Mapping[str, list[Mapping[str, Any]]],
+    *,
+    author_metrics: Mapping[str, Mapping[str, Any]] | None = None,
 ) -> list[dict[str, Any]]:
     """Every author on an included work, with the works and institutions the payload references."""
     work_ids: defaultdict[str, set[str]] = defaultdict(set)
@@ -862,21 +877,29 @@ def _index_authors(
             for aid in {_text(r.get("author_id")) for r in rows_by_work[wid]} - {None}:
                 years[aid].append(year)
     authors = []
+    author_metrics = author_metrics or {}
     for aid in sorted(work_ids):
         ys = years.get(aid, [])
         first = min(ys) if ys else None
+        citation_counts = [works_by_id[wid].get("cited_by_count") for wid in work_ids[aid]]
+        plastic_citations = sum(
+            value
+            for value in citation_counts
+            if isinstance(value, int) and not isinstance(value, bool)
+        )
+        metrics = author_metrics.get(aid, {})
         authors.append(
             {
                 "author_id": aid,
                 "ca_plastic_works_count": None,
                 "ca_works_count": None,
-                "cited_by_count": None,
+                "cited_by_count": metrics.get("cited_by_count"),
                 "current_in_ca": None,
                 "domain_tags": [],
                 "early_career": None,
                 "first_pub_year": first,
                 "first_year": first,
-                "h_index": None,
+                "h_index": metrics.get("h_index"),
                 "institution_ids": sorted(inst_ids.get(aid, set())),
                 "last_ca_year": None,
                 "last_year": max(ys) if ys else None,
@@ -884,8 +907,8 @@ def _index_authors(
                 "name": names.get(aid, ""),
                 "orcid": orcid.get(aid),
                 "plastic_basis": None,
-                "plastic_citations": None,
-                "plastic_works_count": None,
+                "plastic_citations": plastic_citations,
+                "plastic_works_count": len(work_ids[aid]),
                 "primary_affiliations": None,
                 "rising_pct": None,
                 "rising_score": None,
@@ -894,6 +917,34 @@ def _index_authors(
             }
         )
     return authors
+
+
+def _read_region_author_metrics(path: str | Path) -> dict[str, dict[str, Any]]:
+    """Read valid author metric rows; an absent cache leaves career metrics null."""
+    source = Path(path)
+    if not source.is_file():
+        return {}
+    try:
+        payload = json.loads(source.read_text(encoding="utf-8"))
+    except (OSError, UnicodeDecodeError, json.JSONDecodeError):
+        return {}
+    if not isinstance(payload, Mapping) or payload.get("schema") != "region-author-metrics-v1":
+        return {}
+    authors = payload.get("authors")
+    if not isinstance(authors, Mapping):
+        return {}
+    valid: dict[str, dict[str, Any]] = {}
+    for author_id, row in authors.items():
+        if not isinstance(author_id, str) or not isinstance(row, Mapping):
+            continue
+        valid[author_id] = {
+            key: value if isinstance(value, int) and not isinstance(value, bool) else None
+            for key, value in (
+                ("h_index", row.get("h_index")),
+                ("cited_by_count", row.get("cited_by_count")),
+            )
+        }
+    return valid
 
 
 def write_export(out_dir: str | Path, export: RegionExport) -> dict[str, int]:

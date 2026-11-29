@@ -27,7 +27,7 @@ const thailandHtml = drawerContentHtml({
     cited_by_count: 10,
     plastic_citations: 0,
     plastic_basis: "atlas_corpus",
-    plastic_works_count: Number.NaN,
+    plastic_works_count: 4,
     ca_works_count: 0,
     m_quotient: "",
     rising_pct: 90,
@@ -51,7 +51,10 @@ assert.match(thailandHtml, /<p>2024 · Journal<\/p>/, "work line omits its Calif
 assert.doesNotMatch(thailandHtml, /affiliated works/i, "regional stats omit the California affiliation count, even when set to zero");
 assert.doesNotMatch(thailandHtml, /corpus only/, "the California corpus note does not appear on regional stats");
 const statRows = [...thailandHtml.matchAll(/<div class="drawer-stat"><dt>(.*?)<\/dt><dd>(.*?)<\/dd><\/div>/g)];
-assert.ok(statRows.some(([, label, value]) => label === "Plastics citations" && value.startsWith('0<span')), "valid zero metrics remain visible");
+assert.ok(statRows.some(([, label, value]) => label === "Citations of those works" && value.startsWith('0<span')), "valid zero metrics remain visible");
+assert.ok(statRows.some(([, label]) => label === "Works matching the plastics query"), "regional work counts explain their query basis");
+assert.ok(statRows.some(([, label]) => label === "Citations of those works"), "regional citation counts explain which works they cover");
+assert.ok(statRows.some(([, label, value]) => label === "Citations of those works" && value.includes("% of total")), "citation share is shown when the total is known");
 assert.ok(statRows.length > 0, "the available recent-work and co-author stats remain visible");
 assert.ok(thailandHtml.includes("Years active") && thailandHtml.includes("2010"), "valid date ranges remain visible");
 assert.ok(thailandHtml.includes("Rising (percentile)") && thailandHtml.includes("90th"), "valid percentiles remain visible");
@@ -64,5 +67,16 @@ const noStatsHtml = drawerContentHtml({
   regionSlug: "thailand", regionName: thailand
 });
 assert.ok(!noStatsHtml.includes('class="drawer-stats"'), "empty metrics omit the table");
+
+const noCitationTotalHtml = drawerContentHtml({
+  author: {author_id: "A-NO-TOTAL", name: "No Total Researcher", plastic_citations: 5},
+  works: [], authorId: "A-NO-TOTAL", profile: null,
+  expertsById: new Map(), institutionsById: new Map(),
+  regionSlug: "thailand", regionName: thailand
+});
+const noTotalRow = [...noCitationTotalHtml.matchAll(/<div class="drawer-stat"><dt>(.*?)<\/dt><dd>(.*?)<\/dd><\/div>/g)]
+  .find(([, label]) => label === "Citations of those works");
+assert.ok(noTotalRow, "regional plastics citations remain visible without career citations");
+assert.ok(!noTotalRow[2].includes("% of total"), "citation share is omitted when the total is unknown");
 
 console.log("framework_region_drawer_runtime: all assertions passed");
