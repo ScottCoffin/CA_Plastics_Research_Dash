@@ -31,7 +31,7 @@ def test_runtime_helpers_under_node() -> None:
         [node, str(RUNTIME_CHECK)], cwd=ROOT, capture_output=True, text=True, check=False
     )
     assert result.returncode == 0, result.stderr[-2000:]
-    assert "52 checks passed" in result.stdout
+    assert "61 checks passed" in result.stdout
 
 
 def test_component_uses_the_shared_contract() -> None:
@@ -115,9 +115,35 @@ def test_selection_rules_fit_neighbourhood_and_sync_panel_hover() -> None:
     assert 'renderer.on("enterNode"' in text and 'renderer.on("leaveNode"' in text
     assert 'button.addEventListener("pointerenter", () => highlightHover(other.id)' in text
     assert 'button.addEventListener("focus", () => highlightHover(other.id)' in text
-    assert "distantOpacity: 0.1" in model and "distantSize: 0.5" in model
+    assert "distantOpacity: 0.06" in model and "distantSize: 0.35" in model
     assert "cameraPadding: 0.15" in model
     assert "prefers-reduced-motion: reduce" in text
+
+
+def test_layout_tools_overplotting_and_author_on_map() -> None:
+    text = COMPONENT.read_text(encoding="utf-8")
+    layout = (ROOT / "framework/src/components/graph_layout.js").read_text(encoding="utf-8")
+    style = STYLE.read_text(encoding="utf-8")
+    # Sigma ignores zIndex without the setting (greyed dots covered the highlighted ones).
+    assert "zIndex: true" in text
+    network = (ROOT / "framework/src/components/network.js").read_text(encoding="utf-8")
+    assert "zIndex: true" in network
+    # Re-draw, restore and full screen: labelled buttons and the Fullscreen API on the viewer.
+    for key in ("redraw", "restore", "fullscreen"):
+        assert f'data-gv="{key}"' in text
+    assert "root.requestFullscreen()" in text and "document.exitFullscreen()" in text
+    assert 'document.addEventListener("fullscreenchange", onFullscreenChange' in text
+    assert "animate: !motionOff" in text
+    assert "forceAtlas2.assign(sub" in layout and "requestAnimationFrame" in layout
+    assert ".gv:fullscreen" in style
+    # Drag: the dot follows the pointer, neighbours follow on a rope, no click selects.
+    assert 'renderer.on("downNode"' in text and '"mousemovebody"' in text and "ropeStep(" in text
+    assert "if (dragMoved)" in text
+    # Communities search shows the author on the map, not Focus; Focus colours by community.
+    assert "showAuthorOnMap(id)" in text and 'data-gv": "open-focus-author"' in text
+    assert "communityShareSentence(" in text and "authorCommunityLinks(" in text
+    assert 'focus: [["community", "Collaboration community"]' in text
+    assert "gv-sharebar" in style
 
 
 def test_no_literal_data_paths_in_the_viewer() -> None:

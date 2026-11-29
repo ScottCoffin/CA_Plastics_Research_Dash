@@ -3,6 +3,15 @@
 import assert from "node:assert/strict";
 import {
   BRIDGES,
+  authorCommunityLinks,
+  authorCommunityShare,
+  communityShareSentence,
+  communityShortLabel,
+  fitPointsToBox,
+  layoutSubset,
+  pointsBox,
+  ropeStep,
+  shareSegments,
   bridgeScale,
   continentLayout,
   blendColour,
@@ -59,6 +68,7 @@ import {
   sortNodes,
   selectedEdgeSize,
   selectionNodeStyle,
+  SELECTION_STYLE,
   strongestNeighbourIds,
   formatWorksFilter,
   normaliseWorksFilter,
@@ -197,7 +207,7 @@ check("selection rules keep neighbours strong and fade, shrink, and unlabeled di
   assert.equal(selectionNodeStyle(unnamed, "neighbour").label, "Co-author");
   assert.equal(selectionNodeStyle(unnamed, "selected").label, "Co-author");
   assert.deepEqual(selectionNodeStyle(base, "distant"), {
-    color: "#ddebf2", size: 5, label: null, forceLabel: false, zIndex: 0
+    color: "#e7f0f5", size: 3.5, label: null, forceLabel: false, zIndex: 0
   });
   assert.equal(mixColour("#000000", "#ffffff", 0.1), "#e6e6e6");
 });
@@ -694,6 +704,110 @@ check("communities: continent layout clumps each continent around its own anchor
   assert.ok(near(3, europe) > 3);  // CN is not near Europe
   const wide = continentLayout(communities, 2.4).anchors.find((x) => x.name === "Asia").x;
   assert.ok(wide > asia.x);  // a wider stage spreads the anchors
+});
+
+
+// Author among the communities: community ids are opaque (numbers here, strings in one check).
+const ringNodes = (communities) => communities.map((community, index) => ({index, id: `A${index}`, name: `Author ${index}`, community, works: 1, country: "US"}));
+const ringAdjacency = (count, edges) => buildAdjacency(edges.map(([source, target, weight]) => ({source, target, weight})), count);
+
+check("authorCommunityShare splits shared works by co-author community", () => {
+  const nodes = ringNodes([0, 0, 1, 1, 2, null]);
+  const adjacency = ringAdjacency(6, [[0, 1, 6], [0, 2, 3], [0, 3, 1], [0, 4, 1], [0, 5, 1]]);
+  const share = authorCommunityShare(nodes, adjacency, 0);
+  assert.equal(share.total, 12);
+  assert.equal(share.unassigned, 1);
+  assert.deepEqual(share.shares.map((x) => [x.community, x.weight, x.authors]), [[0, 6, 1], [1, 4, 2], [2, 1, 1]]);
+  assert.equal(share.own.community, 0);
+  assert.equal(share.own.share, 0.5);
+  assert.equal(authorCommunityShare(nodes, adjacency, 2).own.weight, 0, "no co-author in their own community");
+  assert.equal(authorCommunityShare(nodes, ringAdjacency(6, []), 0).total, 0);
+});
+
+check("authorCommunityLinks keeps drawn partner communities and sums the rest", () => {
+  const nodes = ringNodes([0, 0, 1, 1, 2, 3]);
+  const adjacency = ringAdjacency(6, [[0, 1, 6], [0, 2, 3], [0, 3, 1], [0, 4, 2], [0, 5, 4]]);
+  const share = authorCommunityShare(nodes, adjacency, 0);
+  const rankOf = new Map([[0, 0], [1, 1], [3, 2]]);  // community 2 is not drawn
+  const out = authorCommunityLinks(share, rankOf);
+  assert.equal(out.from, 0);
+  assert.deepEqual(out.links.map((x) => [x.community, x.rank, x.weight]), [[1, 1, 4], [3, 2, 4]]);
+  assert.deepEqual(out.undrawn, {communities: 1, weight: 2});
+  assert.equal(authorCommunityLinks(share, new Map([[1, 0]])).from, null);
+});
+
+check("communityShareSentence names the home community and the ties, in plain words", () => {
+  const nodes = ringNodes([0, 0, 1, 2, 3, 4, 5]);
+  const inside = authorCommunityShare(nodes, ringAdjacency(7, [[0, 1, 8], [0, 2, 2]]), 0);
+  const label = (id) => `C${id}`;
+  assert.equal(communityShareSentence(inside, label), "Works mostly inside C0 (80%), with ties to C1 (20%).");
+  const spread = authorCommunityShare(nodes, ringAdjacency(7, [[0, 1, 2], [0, 2, 3], [0, 3, 3], [0, 4, 3], [0, 5, 3], [0, 6, 1]]), 0);
+  const text = communityShareSentence(spread, label, {limit: 2});
+  assert.ok(text.startsWith("Works mostly outside C0: 13% of shared works are inside it, with ties to C1"), text);
+  assert.ok(text.endsWith("and 3 more."), text);
+  assert.equal(communityShareSentence(authorCommunityShare(nodes, ringAdjacency(7, []), 0), label),
+    "No co-authors in this graph, so there is no community to compare.");
+  const only = authorCommunityShare(nodes, ringAdjacency(7, [[0, 1, 4]]), 0);
+  assert.equal(communityShareSentence(only, label), "Works mostly inside C0 (100%), with no ties to other communities.");
+});
+
+check("communityShortLabel drops the size and works with string community ids", () => {
+  assert.equal(communityShortLabel({id: 3, hubName: "Chelsea M. Rochman", country: "CA"}), "Rochman · CA");
+  assert.equal(communityShortLabel({id: 3, hubName: "", country: null}), "Community 4");
+  const nodes = ringNodes(["x", "x", "y"]);
+  const share = authorCommunityShare(nodes, ringAdjacency(3, [[0, 1, 1], [0, 2, 1]]), 0);
+  assert.deepEqual(share.shares.map((x) => x.community), ["x", "y"]);
+  assert.equal(authorCommunityLinks(share, new Map([["x", 0], ["y", 1]])).links[0].community, "y");
+});
+
+check("shareSegments sums to one and folds the tail into one segment", () => {
+  const nodes = ringNodes([0, 1, 2, 3, 4, null]);
+  const share = authorCommunityShare(nodes, ringAdjacency(6, [[0, 1, 5], [0, 2, 4], [0, 3, 3], [0, 4, 2], [0, 5, 1]]), 0);
+  const segments = shareSegments(share, 2);
+  assert.deepEqual(segments.map((x) => x.community), [1, 2, null]);
+  assert.ok(Math.abs(segments.reduce((sum, x) => sum + x.share, 0) - 1) < 1e-9);
+  assert.deepEqual(shareSegments(authorCommunityShare(nodes, ringAdjacency(6, []), 0)), []);
+});
+
+check("ropeStep pulls only stretched neighbours back to their starting distance", () => {
+  const points = new Map([["a", {x: 10, y: 0}], ["n1", {x: 0, y: 0}], ["n2", {x: 9.5, y: 0}]]);
+  const links = [{key: "n1", rest: 4}, {key: "n2", rest: 4}];
+  const first = ropeStep(points, "a", links, 0.5);
+  assert.equal(first, 3);  // n1 is 10 away, 6 too far, half of it is 3
+  assert.deepEqual(points.get("n1"), {x: 3, y: 0});
+  assert.deepEqual(points.get("n2"), {x: 9.5, y: 0}, "a close neighbour does not move");
+  for (let i = 0; i < 60; i += 1) ropeStep(points, "a", links, 0.5);
+  assert.ok(Math.abs(points.get("n1").x - 6) < 1e-6, "settles at the rest distance");
+  assert.equal(ropeStep(points, "missing", links), 0);
+});
+
+check("fitPointsToBox keeps a re-drawn subset inside the box it filled before", () => {
+  const box = {minX: 10, maxX: 20, minY: 0, maxY: 5};
+  const out = fitPointsToBox([{x: -100, y: -100}, {x: 100, y: -90}, {x: 0, y: 100}], box);
+  const fitted = pointsBox(out);
+  assert.ok(fitted.minX >= 10 - 1e-9 && fitted.maxX <= 20 + 1e-9 && fitted.minY >= -1e-9 && fitted.maxY <= 5 + 1e-9);
+  assert.ok(Math.abs((fitted.minX + fitted.maxX) / 2 - 15) < 1e-9 && Math.abs((fitted.minY + fitted.maxY) / 2 - 2.5) < 1e-9);
+  assert.deepEqual(fitPointsToBox([{x: 3, y: 3}], box), [{x: 15, y: 2.5}]);
+  assert.deepEqual(fitPointsToBox([], box), []);
+});
+
+check("layoutSubset takes what is in view, falls back to all, and caps by size", () => {
+  const pts = [{key: "a", x: 10, y: 10, size: 1}, {key: "b", x: 50, y: 50, size: 5}, {key: "c", x: 60, y: 20, size: 3},
+    {key: "d", x: 900, y: 10, size: 9}];
+  const inView = layoutSubset(pts, 100, 100);
+  assert.deepEqual(inView.keys, ["b", "c", "a"]);
+  assert.equal(inView.inViewport, true);
+  assert.equal(layoutSubset(pts, 100, 100, {cap: 2}).capped, true);
+  assert.deepEqual(layoutSubset(pts, 100, 100, {cap: 2}).keys, ["b", "c"]);
+  const few = layoutSubset(pts, 20, 20);
+  assert.equal(few.inViewport, false);
+  assert.deepEqual(few.keys, ["d", "b", "c", "a"]);
+});
+
+check("selection styling greys distant nodes lighter and smaller than before", () => {
+  assert.ok(SELECTION_STYLE.distantOpacity <= 0.06 && SELECTION_STYLE.distantSize <= 0.35);
+  assert.equal(selectionNodeStyle({color: "#0072B2", size: 10}, "distant").zIndex, 0);
+  assert.ok(selectionNodeStyle({color: "#0072B2", size: 10}, "neighbour", {forceLabel: false}).zIndex > 0);
 });
 
 

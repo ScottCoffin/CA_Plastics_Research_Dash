@@ -10,6 +10,7 @@ import Graph from "npm:graphology@0.26.0";
 import Sigma from "npm:sigma@3.0.3";
 import forceAtlas2 from "npm:graphology-layout-forceatlas2@0.10.1";
 import {formatCount, globalDataUrl} from "./atlas.js";
+import {layoutSettings, runLayout, subgraphOf} from "./graph_layout.js";
 import {CHROME, OTHER, SECONDARY} from "./shared/palette.js";
 import {
   bridgeAll,
@@ -19,7 +20,16 @@ import {
   BRIDGES,
   bridgeSentence,
   continentLayout,
+  authorCommunityLinks,
+  authorCommunityShare,
   buildAdjacency,
+  communityShareSentence,
+  communityShortLabel,
+  fitPointsToBox,
+  layoutSubset,
+  pointsBox,
+  ropeStep,
+  shareSegments,
   COMMUNITIES,
   communityPartners,
   continentColour,
@@ -153,6 +163,9 @@ ${name === "authors" ? '<section class="gv-summary" data-gv="summary" aria-label
     <button class="gv-button" type="button" data-gv="zoom-in">Zoom in</button>
     <button class="gv-button" type="button" data-gv="zoom-out">Zoom out</button>
     <button class="gv-button" type="button" data-gv="reset">Reset view</button>
+    <button class="gv-button" type="button" data-gv="redraw" aria-pressed="false" aria-describedby="${id}-redraw-help" disabled>Re-draw on this view</button>
+    <button class="gv-button" type="button" data-gv="restore" disabled>Restore layout</button>
+    <button class="gv-button" type="button" data-gv="fullscreen" aria-pressed="false">Full screen</button>
     <button class="gv-button" type="button" data-gv="table-toggle" aria-expanded="false" aria-controls="${id}-table">Show as table</button>
   </div>
 </div>
@@ -161,6 +174,7 @@ ${name === "works" ? showMarkup(id) : ""}
 <div class="gv-main">
   <div class="gv-figure">
     <div class="gv-stage" data-gv="stage" role="application" tabindex="0" aria-label="Network graph loading." aria-describedby="${id}-keys"></div>
+    <p class="gv-sr" id="${id}-redraw-help">Re-draw runs the layout again on the authors, institutions or works now in view, so crowded groups spread out. Stop ends it early. Restore layout returns to the original positions. Dragging a dot moves it and pulls its neighbours along.</p>
     <p class="gv-sr" id="${id}-keys">Keys when the graph has focus: plus and minus zoom, arrow keys move the view, 0 resets the view, Escape clears the selection. Use the Show as table button to read every node as a list.</p>
     <p class="gv-hint" data-gv="hint" aria-hidden="true" hidden></p>
     <div class="gv-focus-prompt" data-gv="focus-prompt" hidden>
@@ -223,7 +237,8 @@ export function mountGraph(root, options = {}) {
     showReset: q("show-reset"), showSummary: q("show-summary"),
     modeFocus: q("mode-focus"), modeWhole: q("mode-whole"), modeCommunities: q("mode-communities"),
     prompt: q("focus-prompt"), starts: q("focus-starts"), focusNote: q("focus-note"),
-    filterNote: q("filter-note"), communityList: q("community-list"), summary: q("summary")
+    filterNote: q("filter-note"), communityList: q("community-list"), summary: q("summary"),
+    redraw: q("redraw"), restore: q("restore"), fullscreen: q("fullscreen")
   };
   const initial = parseGraphHash(window.location.hash, prefix);
   // The hash belongs to a viewer whose graph matches it (or to a page with no graph named).
@@ -239,10 +254,18 @@ export function mountGraph(root, options = {}) {
   let expandedIds = [];  // authors whose co-authors were added with Expand, in order
   let communityData = null;  // communityAggregate result, built on first use (authors only)
   let communityGraph = null;
+  let communityLookup = null;  // community id -> aggregate entry, built with communityData
   let communityFilter = null;  // community id shown alone in the whole network, or null
   let bridgeSort = "abroad";  // "Bridge authors" ranking: "abroad" or "spread"
   let bridgeRef = null;  // shared works abroad that earns the full accent in Colour by Bridging
   let bridgeData = null;  // bridgeAll result per node index, built on first use (authors only)
+  let focusColours = null;  // colourGroups of the communities in the focus graph (Focus colours by community)
+  let communityAuthor = null;  // Communities view: {id, share, links} for the author found by search
+  let overlayEdges = [];  // keys of the temporary author-to-community links on the community map
+  let layoutRun = null;  // the running re-draw: {controller, keys, sub}
+  const baseLayouts = new WeakMap();  // sigma graph -> Map(key -> {x, y}): positions before any re-draw or drag
+  let drag = null;  // {id, links, moved, frame}
+  let dragMoved = false;  // true after a drag, so the click that ends it does not select
   let focusStrong = new Set();  // the focus author's strongest co-authors: always labelled
   let renderer = null;
   let camera = null;
@@ -292,6 +315,10 @@ export function mountGraph(root, options = {}) {
     cancelAnimationFrame(hashFrame);
     clearTimeout(hintTimer);
     clearTimeout(filterTimer);
+    stopRedraw({silent: true});
+    cancelAnimationFrame(drag?.frame ?? 0);
+    drag = null;
+    if (document.fullscreenElement === root) document.exitFullscreen?.().catch(() => {});
     renderer?.kill();
     renderer = null;
     camera = null;
@@ -349,8 +376,14 @@ export function mountGraph(root, options = {}) {
   function updateActiveNode(id) {
     if (mode === "communities") {
       const known = id !== null && view?.hasNode(id);
-      activeNeighbourIds = known ? new Set(view.neighbors(id)) : new Set();
-      activeMaxWeight = known ? view.edges(id).reduce((max, edge) => Math.max(max, view.getEdgeAttribute(edge, "raw")), 0) : 0;
+      if (known && communityAuthor && id === communityAuthor.key) {
+        // The author's own community: its partners are the communities where the author has co-authors.
+        activeNeighbourIds = new Set(communityAuthor.result.links.map((link) => `c${link.community}`));
+        activeMaxWeight = communityAuthor.result.links.reduce((max, link) => Math.max(max, link.weight), 0);
+      } else {
+        activeNeighbourIds = known ? new Set(view.neighbors(id)) : new Set();
+        activeMaxWeight = known ? view.edges(id).reduce((max, edge) => (view.getEdgeAttribute(edge, "overlay") ? max : Math.max(max, view.getEdgeAttribute(edge, "raw"))), 0) : 0;
+      }
       labelledNeighbourIds = new Set(activeNeighbourIds);
       renderer?.refresh();
       return;
@@ -464,6 +497,10 @@ export function mountGraph(root, options = {}) {
   function edgeReducer(id, data) {
     if (mode === "communities") {
       const active = hoveredId ?? selectedId;
+      const authorActive = communityAuthor !== null && active === communityAuthor.key;
+      // The author's links show only while their community is the active one; other links give way to them.
+      if (data.overlay) return authorActive ? {...data, size: selectedEdgeSize(data.raw, activeMaxWeight) + 0.5, zIndex: 2} : {...data, hidden: true};
+      if (authorActive) return {...data, hidden: true};
       if (active === null) return data;
       if (!view.extremities(id).includes(active)) return {...data, hidden: true};
       return {...data, color: CHROME.text, size: selectedEdgeSize(data.raw, activeMaxWeight), zIndex: 1};
@@ -479,7 +516,7 @@ export function mountGraph(root, options = {}) {
     const activeId = hoveredId ?? selectedId;
     if (activeId === null) return data;
     if (a !== activeId && b !== activeId) return {...data, hidden: true};
-    return {...data, color: CHROME.text, size: selectedEdgeSize(data.weight, activeMaxWeight)};
+    return {...data, color: CHROME.text, size: selectedEdgeSize(data.weight, activeMaxWeight), zIndex: 1};
   }
 
   // Works view: the nodes the Show controls leave out. The table, search and neighbour lists use these.
@@ -569,7 +606,7 @@ export function mountGraph(root, options = {}) {
   // "Colour by" choices per view (authors). The first entry is the default for that view.
   const COLOUR_CHOICES = {
     communities: [["continent", "Continent of main country"], ["country", "Main country"]],
-    focus: [["reach", "Same or other country"], ["community", "Collaboration community"], ["country", "Primary country"]],
+    focus: [["community", "Collaboration community"], ["reach", "Same or other country"], ["country", "Primary country"]],
     whole: [["community", "Collaboration community"], ["country", "Primary country"], ["bridging", "Bridging"]]
   };
 
@@ -590,7 +627,8 @@ export function mountGraph(root, options = {}) {
       if (!node.country || !own) return OTHER;
       return node.country === own ? SECONDARY[0] : SECONDARY[1];
     }
-    return colourOf(colours.colours, node.community);
+    // Focus colours the co-authors by their community, grouped among the authors shown.
+    return colourOf(mode === "focus" && focusColours ? focusColours.colours : colours.colours, node.community);
   }
 
   // A community dot takes its continent (or main country) colour, faded toward the page when few of its
@@ -653,10 +691,56 @@ export function mountGraph(root, options = {}) {
   function renderLegend() {
     if (name === "authors" && mode === "communities" && communityData) return renderCommunityLegend();
     if (name === "authors" && colourMode === "bridging") return renderBridgeLegend();
-    if (name === "authors" && mode === "focus" && colourMode === "reach") return renderReachLegend();
-    renderStandardLegend();
+    if (name === "authors" && mode === "focus" && colourMode === "reach") renderReachLegend();
+    else if (name === "authors" && mode === "focus" && colourMode === "community" && focusColours) renderFocusCommunityLegend();
+    else renderStandardLegend();
+    if (name === "authors" && mode === "focus" && focusId !== null) ui.legend.append(...focusShareBar());
   }
 
+  const communityIndex = () => {
+    ensureCommunityData();
+    return (communityLookup ??= new Map(communityData.communities.map((c) => [c.id, c])));
+  };
+
+  // A community's short name ("Rochman · CA"); communities outside the top list are numbered.
+  function communityName(id) {
+    const entry = communityIndex().get(id);
+    return entry ? communityShortLabel(entry) : `Community ${typeof id === "number" ? id + 1 : id}`;
+  }
+
+  function renderFocusCommunityLegend() {
+    const top = maxWorks(nodes, name);
+    const rows = focusColours.legend.map((row) => [row.colour, `${communityName(row.key)} (${formatCount(row.count)})`]);
+    if (focusColours.otherCount > 0) rows.push([OTHER, `Other communities (${formatCount(focusColours.otherCount)})`]);
+    ui.legend.replaceChildren(
+      ...legendSwatches("Collaboration community of each author shown", rows),
+      el("p", {class: "gv-legend__title"}, "Lines"),
+      el("p", {class: "gv-muted"}, "Orange lines join authors in different countries; grey lines join authors in the same country."),
+      ...dotSizeKey("Dot size: works", [1, Math.max(1, Math.round(top / 10)), top], top, formatWorks));
+  }
+
+  // A bar of the focus author's shared works by co-author community, with the same numbers as a list.
+  function focusShareBar() {
+    const node = byId.get(focusId);
+    if (!node) return [];
+    const share = authorCommunityShare(nodes, adjacency, node.index);
+    const segments = shareSegments(share);
+    if (!segments.length) return [];
+    const pct = (value) => `${Math.round(value * 100)}%`;
+    const colourFor = (community) => (community === null || !focusColours ? OTHER : colourOf(focusColours.colours, community));
+    const bar = el("div", {class: "gv-sharebar", "aria-hidden": "true"});
+    const rows = [];
+    for (const segment of segments) {
+      const part = el("span", {class: "gv-sharebar__part"});
+      part.style.flexGrow = String(Math.max(segment.share, 0.005));
+      part.style.background = colourFor(segment.community);
+      bar.append(part);
+      rows.push([colourFor(segment.community),
+        `${segment.community === null ? "All other communities" : communityName(segment.community)} ${pct(segment.share)}`]);
+    }
+    const [title, list] = legendSwatches(`Co-authors of ${node.name} by community (share of shared works)`, rows);
+    return [title, bar, list];
+  }
   function renderCommunityLegend() {
     const cs = communityData.communities;
     let rows;
@@ -931,7 +1015,7 @@ export function mountGraph(root, options = {}) {
   function chooseFromSearch(id) {
     ui.results.hidden = true;
     returnFocus = ui.search;
-    if (mode === "communities") { openFocusOn(id); return; }
+    if (mode === "communities") { showAuthorOnMap(id); return; }
     if (mode === "focus") setFocus(id);
     select(id, {focus: true});
   }
@@ -940,6 +1024,7 @@ export function mountGraph(root, options = {}) {
   // strongest co-authors and the links among them are drawn as a small graph of their own, laid out
   // in the browser from the already loaded edges. The whole graph is untouched underneath.
   function applyView(next) {
+    stopRedraw({silent: true});
     view = next;
     renderer?.setGraph(view);
     // The focus graph is small, so sigma's label grid can be gentler than for the whole network.
@@ -949,11 +1034,13 @@ export function mountGraph(root, options = {}) {
       renderer.setSetting("labelGridCellSize", mode === "communities" ? 110 : small ? 85 : 70);
       renderer.setSetting("labelRenderedSizeThreshold", small ? 0 : 6);
     }
+    syncLayoutButtons();
   }
 
   function buildFocusGraph(indices, prior = null, parentId = null) {
     const g = new Graph({type: "undirected", multi: false, allowSelfLoops: false});
     const top = maxWorks(nodes, name);
+    focusColours = colourGroups(indices.map((i) => nodes[i].community));
     const starts = startPositions(indices.length);
     const edges = focusEdges(adjacency, indices);
     const heaviest = edges.reduce((max, edge) => Math.max(max, edge[2]), 0);
@@ -999,6 +1086,7 @@ export function mountGraph(root, options = {}) {
   }
 
   function showFocusGraph(g) {
+    stopRedraw({silent: true});
     focusGraph = g;
     if (mode === "focus") applyView(g);
   }
@@ -1036,7 +1124,7 @@ export function mountGraph(root, options = {}) {
     showFocusGraph(buildFocusGraph(focusIndices));
     updatePrompt();
     updateFocusNote();
-    if (renderer && colourMode === "reach") renderLegend();
+    if (renderer) renderLegend();
     fitFocus();
     return true;
   }
@@ -1057,6 +1145,7 @@ export function mountGraph(root, options = {}) {
       if (!expandedIds.includes(id)) expandedIds = [...expandedIds, id];
       focusFull = result.capped || focusIndices.length >= FOCUS.cap;
       showFocusGraph(buildFocusGraph(focusIndices, prior, id));
+      renderLegend();
       fitFocus();
       ui.announce.textContent = `Added ${result.added.length} co-authors of ${node.name}. ${focusIndices.length} authors shown.${focusFull ? ` The focus view is full at ${FOCUS.cap} authors.` : ""}`;
     }
@@ -1079,11 +1168,16 @@ export function mountGraph(root, options = {}) {
   // Community map (docs/EVIDENCE_MAP_IA.md section 10, item 2), authors only. One dot per community
   // (top 150 by authors), linked by the summed shared works between communities; each community keeps
   // its strongest three links. Laid out with forceAtlas2 in the browser from a deterministic spiral.
+  function ensureCommunityData() {
+    if (!communityData) communityData = communityAggregate(nodes, adjacency);
+    return communityData;
+  }
+
   function ensureCommunityGraph() {
     if (communityGraph) return communityGraph;
-    communityData = communityAggregate(nodes, adjacency);
+    ensureCommunityData();
     const {communities, links} = communityData;
-    const g = new Graph({type: "undirected", multi: false, allowSelfLoops: false});
+    const g = new Graph({type: "undirected", multi: true, allowSelfLoops: false});  // multi: an author's link may run beside the community link between the same two dots
     const biggest = communities.reduce((max, c) => Math.max(max, c.size), 0);
     const aspect = (ui.stage.clientWidth || 1) / (ui.stage.clientHeight || 1);
     const {positions, anchors} = continentLayout(communities, aspect);
@@ -1115,6 +1209,7 @@ export function mountGraph(root, options = {}) {
   function selectCommunity(key, {focus = false} = {}) {
     if (key !== null && !(communityGraph && communityGraph.hasNode(key) && !communityGraph.getNodeAttribute(key, "anchor"))) return false;
     const changed = key !== selectedId;
+    if (communityAuthor && (key === null || key !== communityAuthor.key)) clearAuthorOverlay();
     selectedId = key;
     hoveredId = null;
     updateActiveNode(selectedId);
@@ -1204,6 +1299,71 @@ export function mountGraph(root, options = {}) {
     ui.filterNote.append(el("span", {}, `Showing only this community: ${label}. `), button);
   }
 
+  function clearAuthorOverlay() {
+    for (const key of overlayEdges) if (communityGraph?.hasEdge(key)) communityGraph.dropEdge(key);
+    overlayEdges = [];
+    communityAuthor = null;
+  }
+
+  // Authors only, Communities view: where one author sits. Their community is selected, a link runs from it
+  // to every drawn community where they have co-authors (width: shared works), and the panel says how siloed
+  // they are. The text is the source; the highlighted map repeats it.
+  function showAuthorOnMap(id) {
+    const node = byId.get(id);
+    if (!node || mode !== "communities" || !communityGraph) return false;
+    clearAuthorOverlay();
+    ensureCommunityData();
+    const share = authorCommunityShare(nodes, adjacency, node.index);
+    const result = authorCommunityLinks(share, new Map(communityData.communities.map((c) => [c.id, c.rank])));
+    const key = result.from === null ? null : `c${communityData.communities[result.from].id}`;
+    selectCommunity(key);
+    communityAuthor = {id, node, share, result, key};
+    if (key !== null) {
+      const heaviest = result.links.reduce((max, link) => Math.max(max, link.weight), 0);
+      for (const link of result.links) {
+        const edge = `ov:${key}:${link.community}`;
+        communityGraph.addEdgeWithKey(edge, key, `c${link.community}`,
+          {size: selectedEdgeSize(link.weight, heaviest), color: SECONDARY[1], weight: Math.log1p(link.weight), raw: link.weight, overlay: true});
+        overlayEdges.push(edge);
+      }
+    }
+    updateActiveNode(selectedId);
+    renderDetails();
+    const text = communityShareSentence(share, communityName);
+    ui.announce.textContent = `${node.name}. ${text}`;
+    if (key !== null && !ui.stage.hidden) fitKeys([key, ...result.links.map((link) => `c${link.community}`)], 0.2);
+    scheduleHash();
+    return true;
+  }
+
+  function renderAuthorOnMap(body) {
+    const {node, share, result} = communityAuthor;
+    const box = el("section", {class: "gv-author-map", "aria-label": `${node.name} on the community map`});
+    box.append(el("h3", {class: "gv-subhead"}, `${node.name} among the communities`));
+    box.append(el("p", {"data-gv": "author-sentence"}, communityShareSentence(share, communityName)));
+    if (result.from === null && share.community !== null) {
+      box.append(el("p", {class: "gv-muted"}, "Their own community is too small to be drawn on the map, so no community is highlighted."));
+    }
+    if (result.undrawn.communities) {
+      box.append(el("p", {class: "gv-muted"}, `${formatCount(result.undrawn.communities)} smaller ${result.undrawn.communities === 1 ? "community" : "communities"} with ${formatCount(result.undrawn.weight)} shared works are not drawn.`));
+    }
+    const m = bridges()[node.index];
+    const dl = el("dl", {class: "gv-facts"});
+    detailRow(dl, "Reach", bridgeSentence(m));
+    detailRow(dl, "Co-author communities", String(m.communities));
+    detailRow(dl, "Shared works abroad", formatCount(m.abroad));
+    detailRow(dl, "Spread over communities", `${m.participation.toFixed(2)} (0 = all co-authors in one community)`);
+    box.append(dl);
+    const actions = el("div", {class: "gv-focus-actions"});
+    const open = el("button", {class: "gv-button", type: "button", "data-gv": "open-focus-author"}, `Open Focus for ${node.name}`);
+    open.addEventListener("click", () => openFocusOn(node.id), {signal});
+    const clear = el("button", {class: "gv-button", type: "button", "data-gv": "clear-author"}, "Clear author");
+    clear.addEventListener("click", () => { returnFocus = ui.search; select(null); ui.search.focus({preventScroll: true}); }, {signal});
+    actions.append(open, clear);
+    box.append(actions);
+    body.append(box);
+  }
+
   // Authors only: leave the community map and open one author's Focus view.
   function openFocusOn(id) {
     if (!byId.has(id)) return;
@@ -1243,8 +1403,9 @@ export function mountGraph(root, options = {}) {
     const body = ui.detailsBody;
     const heading = ui.detailsTitle;
     const community = selectedCommunity();
+    if (communityAuthor) renderAuthorOnMap(body);
     if (!community) {
-      heading.textContent = "Communities";
+      heading.textContent = communityAuthor ? communityAuthor.node.name : "Communities";
       body.append(el("p", {}, `Each dot is one collaboration community, sized by authors. A line joins communities whose authors share the most works. Select a community to see its authors.`));
       const {rest, communities} = communityData;
       if (rest.communities) {
@@ -1364,6 +1525,214 @@ export function mountGraph(root, options = {}) {
     return box;
   }
 
+  // ---- Layout tools: re-draw on the current view, restore, drag with the neighbours following, full screen ----
+  const REDRAW = Object.freeze({iterations: 300, cap: 3000, settle: 24, stiffness: 0.3, followers: 400});
+
+  // Fits the camera to the named nodes of the current view.
+  function fitKeys(keys, padding = 0.15) {
+    if (!renderer || !camera || !keys.length) return;
+    renderer.refresh();
+    const points = keys.map((key) => (view.hasNode(key) ? renderer.getNodeDisplayData(key) : null)).filter(Boolean);
+    const fit = fitCameraToPoints(points, ui.stage.clientWidth, ui.stage.clientHeight, padding);
+    if (fit) moveCamera({...fit, angle: camera.getState().angle});
+  }
+
+  // The positions a view had before the first re-draw or drag (the precomputed layout), kept per sigma graph.
+  function baseOf(g) {
+    let base = baseLayouts.get(g);
+    if (!base) {
+      base = new Map();
+      g.forEachNode((key, attributes) => base.set(key, {x: attributes.x, y: attributes.y}));
+      baseLayouts.set(g, base);
+    }
+    return base;
+  }
+
+  function syncLayoutButtons() {
+    const ready = Boolean(renderer && view && view.order > 1) && !ui.stage.hidden;
+    ui.redraw.disabled = !ready;
+    ui.restore.disabled = !(ready && view && baseLayouts.has(view));
+    const running = layoutRun !== null;
+    ui.redraw.setAttribute("aria-pressed", String(running));
+    ui.redraw.textContent = running ? "Stop re-drawing" : "Re-draw on this view";
+  }
+
+  function stopRedraw({silent = false} = {}) {
+    const run = layoutRun;
+    if (!run) return;
+    run.silent = silent;
+    run.controller?.stop();
+    if (layoutRun === run) { layoutRun = null; syncLayoutButtons(); }
+  }
+
+  // Lays out a copy of the nodes now in view (or all of them when under three are in view), in short bursts,
+  // then fits the camera. The copy is rescaled into the box those nodes already filled, so the rest of the
+  // graph is not overlapped. Reduced motion: every pass runs at once.
+  function startRedraw() {
+    if (!renderer || !view || view.order < 2 || ui.stage.hidden) return;
+    stopRedraw({silent: true});
+    const points = [];
+    view.forEachNode((key, attributes) => {
+      if (attributes.anchor || hiddenIds.has(key)) return;
+      const at = renderer.graphToViewport({x: attributes.x, y: attributes.y});
+      points.push({key, x: at.x, y: at.y, size: attributes.size});
+    });
+    const subset = layoutSubset(points, ui.stage.clientWidth, ui.stage.clientHeight, {cap: REDRAW.cap});
+    if (subset.keys.length < 2) { ui.announce.textContent = "Too few nodes in view to re-draw."; return; }
+    const target = view;
+    baseOf(target);
+    const box = pointsBox(subset.keys.map((key) => target.getNodeAttributes(key)));
+    const sub = subgraphOf(target, subset.keys);
+    const settings = layoutSettings(sub, {small: target !== graph});
+    const burst = sub.order > 1500 ? 4 : sub.order > 400 ? 2 : 3;
+    const iterations = motionOff ? Math.max(60, Math.min(REDRAW.iterations, Math.round(400000 / sub.order))) : (sub.order > 1500 ? 160 : REDRAW.iterations);
+    const run = {controller: null, silent: false};
+    let frames = 0;
+    layoutRun = run;
+    const note = subset.capped
+      ? `the ${formatCount(subset.keys.length)} largest of ${formatCount(subset.total)} ${subset.inViewport ? "in view" : "shown"}`
+      : `${formatCount(subset.keys.length)} ${subset.inViewport ? "in view" : "shown"}`;
+    ui.announce.textContent = `Re-drawing ${note}.`;
+    syncLayoutButtons();
+    run.controller = runLayout(sub, {
+      iterations, burst, animate: !motionOff, settings,
+      onFrame: (g) => {
+        if (view !== target || disposed || !renderer) return;
+        const keys = g.nodes();
+        const mapped = fitPointsToBox(keys.map((key) => g.getNodeAttributes(key)), box);
+        keys.forEach((key, i) => target.mergeNodeAttributes(key, {x: mapped[i].x, y: mapped[i].y}));
+        // A full redraw of a big graph is the costly part, so large sets draw every third frame.
+        frames += 1;
+        if (sub.order <= 1500 || frames % 3 === 0) renderer.refresh();
+      },
+      onDone: (stopped) => {
+        if (layoutRun === run) layoutRun = null;
+        syncLayoutButtons();
+        if (run.silent || disposed || view !== target) return;
+        fitKeys(subset.keys);
+        ui.announce.textContent = `${stopped ? "Stopped. " : ""}Re-drawn: ${note}. Restore layout returns the original positions.`;
+        scheduleHash();
+      }
+    });
+  }
+
+  function restoreLayout() {
+    if (!view) return;
+    stopRedraw({silent: true});
+    const base = baseLayouts.get(view);
+    if (!base) return;
+    view.forEachNode((key) => {
+      const at = base.get(key);
+      if (at) view.mergeNodeAttributes(key, {x: at.x, y: at.y});
+    });
+    baseLayouts.delete(view);
+    renderer?.refresh();
+    if (mode === "focus") fitFocus();
+    else if (mode === "communities") fitCommunities();
+    else if (communityFilter !== null) fitCommunityMembers();
+    else if (selectedId !== null) fitSelection(selectedId);
+    else moveCamera({...HOME_VIEW}, 300);
+    syncLayoutButtons();
+    ui.announce.textContent = "Original layout restored.";
+  }
+
+  // Drag a dot: it follows the pointer and its neighbours follow on a rope (they stay put while within
+  // their starting distance, then trail behind and settle for a few frames after release).
+  function beginDrag(id) {
+    dragMoved = false;
+    if (!renderer || !view?.hasNode(id) || mode === "communities" || hiddenIds.has(id) || view.getNodeAttribute(id, "anchor")) return;
+    stopRedraw({silent: true});
+    baseOf(view);
+    const here = view.getNodeAttributes(id);
+    const links = view.edges(id)
+      .map((edge) => ({key: view.opposite(id, edge), weight: Number(view.getEdgeAttribute(edge, "weight")) || 0}))
+      .filter((link) => !hiddenIds.has(link.key))
+      .sort((a, b) => b.weight - a.weight)
+      .slice(0, REDRAW.followers)
+      .map((link) => {
+        const at = view.getNodeAttributes(link.key);
+        return {key: link.key, rest: Math.hypot(at.x - here.x, at.y - here.y)};
+      });
+    const points = new Map([[id, {x: here.x, y: here.y}]]);
+    for (const link of links) points.set(link.key, {x: view.getNodeAttribute(link.key, "x"), y: view.getNodeAttribute(link.key, "y")});
+    cancelAnimationFrame(drag?.frame ?? 0);
+    drag = {id, links, points, moved: false, released: false, frame: 0, settle: 0};
+  }
+
+  function pullFollowers(stiffness) {
+    if (!drag) return 0;
+    const largest = ropeStep(drag.points, drag.id, drag.links, stiffness);
+    if (largest > 0) {
+      for (const {key} of drag.links) {
+        const at = drag.points.get(key);
+        if (view.hasNode(key)) view.mergeNodeAttributes(key, {x: at.x, y: at.y});
+      }
+    }
+    renderer?.refresh();
+    return largest;
+  }
+
+  function moveDrag(event) {
+    const d = drag;
+    if (!d || d.released || !view.hasNode(d.id)) return;
+    const at = renderer.viewportToGraph(event);
+    d.moved = true;
+    dragMoved = true;
+    view.mergeNodeAttributes(d.id, {x: at.x, y: at.y});
+    d.points.set(d.id, {x: at.x, y: at.y});
+    if (motionOff) pullFollowers(1);
+    else if (!d.frame) d.frame = requestAnimationFrame(() => dragTick(d));
+    event.preventSigmaDefault();
+    event.original.preventDefault();
+    event.original.stopPropagation();
+  }
+
+  // One animation frame of the rope; runs while the dot is held and for a few frames after release.
+  function dragTick(d) {
+    d.frame = 0;
+    if (drag !== d || disposed || !renderer) return;
+    const largest = pullFollowers(REDRAW.stiffness);
+    if (!d.released) { if (largest > 1e-5) d.frame = requestAnimationFrame(() => dragTick(d)); return; }
+    d.settle += 1;
+    if (largest > 1e-5 && d.settle < REDRAW.settle) d.frame = requestAnimationFrame(() => dragTick(d));
+    else { drag = null; syncLayoutButtons(); }
+  }
+
+  function endDrag() {
+    const d = drag;
+    if (!d || d.released) return;
+    d.released = true;
+    if (!d.moved) { cancelAnimationFrame(d.frame); drag = null; return; }
+    syncLayoutButtons();
+    scheduleHash();
+    if (motionOff) { drag = null; return; }
+    if (!d.frame) d.frame = requestAnimationFrame(() => dragTick(d));
+  }
+
+  async function toggleFullscreen() {
+    try {
+      if (document.fullscreenElement === root) await document.exitFullscreen();
+      else await root.requestFullscreen();
+    } catch {
+      setStatus("Full screen is not available in this browser.");
+    }
+  }
+
+  function onFullscreenChange() {
+    const on = document.fullscreenElement === root;
+    ui.fullscreen.textContent = on ? "Exit full screen" : "Full screen";
+    ui.fullscreen.setAttribute("aria-pressed", String(on));
+    ui.announce.textContent = on ? "Full screen. Press Escape to leave." : "Left full screen.";
+    // Sigma measures its container when it draws, so redraw once the layout has settled.
+    requestAnimationFrame(() => {
+      if (disposed || !renderer) return;
+      renderer.resize();
+      renderer.refresh();
+      if (mode === "focus") fitFocus();
+      else if (mode === "communities") fitCommunities();
+    });
+  }
+
   function bindControls() {
     ui.search.addEventListener("input", renderResults, {signal});
     ui.search.addEventListener("keydown", (event) => {
@@ -1400,6 +1769,11 @@ export function mountGraph(root, options = {}) {
     ui.zoomIn.addEventListener("click", () => zoomBy(1.5), {signal});
     ui.zoomOut.addEventListener("click", () => zoomBy(1 / 1.5), {signal});
     ui.reset.addEventListener("click", resetView, {signal});
+    ui.redraw.addEventListener("click", () => { if (layoutRun) stopRedraw(); else startRedraw(); }, {signal});
+    ui.restore.addEventListener("click", restoreLayout, {signal});
+    if (!root.requestFullscreen) ui.fullscreen.hidden = true;
+    ui.fullscreen.addEventListener("click", toggleFullscreen, {signal});
+    document.addEventListener("fullscreenchange", onFullscreenChange, {signal});
     ui.tableToggle.addEventListener("click", () => setTable(!tableShown), {signal});
     ui.modeFocus?.addEventListener("click", () => setMode("focus"), {signal});
     ui.modeCommunities?.addEventListener("click", () => setMode("communities"), {signal});
@@ -1512,6 +1886,7 @@ export function mountGraph(root, options = {}) {
       labelDensity: 0.07,
       labelGridCellSize: 70,
       labelRenderedSizeThreshold: 6,
+      zIndex: true,  // sigma ignores node and edge zIndex without this: greyed dots would cover highlighted ones
       minCameraRatio: 0.02,
       maxCameraRatio: 5,
       defaultNodeColor: CHROME.axis,
@@ -1521,7 +1896,14 @@ export function mountGraph(root, options = {}) {
     });
     camera = renderer.getCamera();
     ui.stage.querySelectorAll("canvas").forEach((canvas) => canvas.setAttribute("aria-hidden", "true"));
-    renderer.on("clickNode", ({node}) => select(node));
+    renderer.on("clickNode", ({node}) => {
+      if (dragMoved) { dragMoved = false; return; }  // the click that ends a drag is not a selection
+      select(node);
+    });
+    renderer.on("downNode", ({node}) => beginDrag(node));
+    const captor = renderer.getMouseCaptor();
+    captor.on("mousemovebody", moveDrag);
+    captor.on("mouseup", endDrag);
     renderer.on("enterNode", ({node}) => highlightHover(node));
     renderer.on("leaveNode", () => highlightHover(null));
     renderer.on("clickStage", () => select(null));
@@ -1593,6 +1975,7 @@ export function mountGraph(root, options = {}) {
     renderSortHeaders();
     ui.stage.setAttribute("aria-label", `${GRAPH_TITLES[name]} network graph: ${formatCount(nodes.length)} nodes and ${formatCount(graph.size)} links. The same nodes are listed in the table; use the Show as table button.`);
     root.dataset.state = "ready";
+    syncLayoutButtons();
     root.dataset.readyMs = String(Math.round(performance.now()));
     if (name === "works") {
       const summary = worksSummary();

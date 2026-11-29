@@ -426,3 +426,28 @@
 .gv-bridge-list li { margin: 4px 0; }
 .gv-bridge-sort { display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0 8px; }
 .gv-bridge-sort .gv-button[aria-pressed="true"] { background: var(--pv-ink); color: var(--pv-paper); }
+
+/* Layout tools (re-draw, restore, full screen) and the author-in-communities and share-bar blocks. */
+.gv-button:disabled { opacity: 0.55; cursor: not-allowed; }
+.gv-button[aria-pressed="true"][data-gv="redraw"],
+.gv-button[aria-pressed="true"][data-gv="fullscreen"] {
+  background: var(--pv-ink);
+  color: var(--pv-paper);
+}
+.gv:fullscreen {
+  background: var(--pv-paper);
+  padding: 16px;
+  box-sizing: border-box;
+  overflow: auto;
+  align-content: start;
+}
+.gv:fullscreen .gv-stage { height: calc(100vh - 17rem); min-height: 20rem; }
+.gv-sharebar {
+  display: flex;
+  height: 0.9rem;
+  gap: 1px;
+  border: 1px solid var(--pv-line);
+  background: var(--pv-paper);
+}
+.gv-sharebar__part { display: block; flex-basis: 0; min-width: 2px; }
+.gv-author-map { margin: 0 0 16px; padding-bottom: 12px; border-bottom: 1px solid var(--pv-line); }

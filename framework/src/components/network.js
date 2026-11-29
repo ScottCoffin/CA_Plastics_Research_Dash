@@ -745,6 +745,7 @@ export async function mountNetwork() {
       labelDensity: 0.07,
       labelGridCellSize: 70,
       labelRenderedSizeThreshold: 8,
+      zIndex: true,  // sigma draws nodes and edges by zIndex only with this set
       minCameraRatio: 0.02,
       maxCameraRatio: 5,
       nodeReducer,

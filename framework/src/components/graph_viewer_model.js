@@ -13,8 +13,8 @@ export const TABLE_LIMIT = 200;
 export const ZOOM_TO_NODE = 0.25;
 
 export const SELECTION_STYLE = Object.freeze({
-  distantOpacity: 0.1,
-  distantSize: 0.5,
+  distantOpacity: 0.06,
+  distantSize: 0.35,
   cameraPadding: 0.15,
   edgeMinSize: 1.5,
   edgeMaxSize: 5,
@@ -913,4 +913,149 @@ export function continentLayout(communities, aspect = 1.6, spacing = 0.16) {
     anchors.push({name, x: cx, y: cy - spacing * Math.sqrt(members.length + 0.5) - 0.3, count: members.length});
   }
   return {positions, anchors};
+}
+
+// ---------------------------------------------------------------------------------------------
+// Where one author sits among the communities (owner 2026-11-29). Community ids are opaque keys: the
+// functions read node.community as given, so a re-computed partition (other ids, other counts) works.
+
+// The author's shared works by co-author community: {community, total, unassigned, own, shares}. `shares`
+// lists every community the co-authors belong to, heaviest first (ties: smaller id); `own` is the author's
+// own community's entry ({weight: 0, share: 0} when no co-author is inside it). Co-authors with no
+// community are counted in `unassigned`.
+export function authorCommunityShare(nodes, adjacency, index) {
+  const node = nodes[index];
+  const byCommunity = new Map();
+  let total = 0;
+  let unassigned = 0;
+  for (const {index: j, weight} of adjacency[index] ?? []) {
+    const co = nodes[j];
+    total += weight;
+    if (co.community === null || co.community === undefined) { unassigned += weight; continue; }
+    const entry = byCommunity.get(co.community) ?? {community: co.community, weight: 0, authors: 0};
+    entry.weight += weight;
+    entry.authors += 1;
+    byCommunity.set(co.community, entry);
+  }
+  const shares = [...byCommunity.values()]
+    .map((entry) => ({...entry, share: total > 0 ? entry.weight / total : 0}))
+    .sort((a, b) => (b.weight - a.weight) || compareKeys(a.community, b.community));
+  const own = shares.find((entry) => entry.community === node?.community)
+    ?? {community: node?.community ?? null, weight: 0, authors: 0, share: 0};
+  return {community: node?.community ?? null, total, unassigned, own, shares};
+}
+
+// Links on the community map for one author: from the author's own community to every other drawn
+// community where they have co-authors. `rankOf` maps a community id to its position among the drawn
+// communities (a Map). Width is the author's shared works with that community. Communities that are not
+// drawn are summed in `undrawn`.
+export function authorCommunityLinks(share, rankOf) {
+  const links = [];
+  const undrawn = {communities: 0, weight: 0};
+  for (const entry of share.shares) {
+    if (entry.community === share.community) continue;
+    if (rankOf.has(entry.community)) links.push({community: entry.community, rank: rankOf.get(entry.community), weight: entry.weight});
+    else { undrawn.communities += 1; undrawn.weight += entry.weight; }
+  }
+  return {from: rankOf.has(share.community) ? rankOf.get(share.community) : null, links, undrawn};
+}
+
+// "Works mostly inside Rochman · CA (62%), with ties to Smith · US (20%), Lee · CN (9%) and 3 more."
+// `labelOf(communityId)` gives the short name. The wording turns to "outside" when under half is inside.
+export function communityShareSentence(share, labelOf, {limit = 4} = {}) {
+  if (!share.total || !share.shares.length) return "No co-authors in this graph, so there is no community to compare.";
+  const pctOf = (value) => `${Math.round(value * 100)}%`;
+  const ownName = share.community === null ? "no community" : labelOf(share.community);
+  const head = share.community === null ? "Not assigned to a community"
+    : share.own.share >= 0.5 ? `Works mostly inside ${ownName} (${pctOf(share.own.share)})`
+      : `Works mostly outside ${ownName}: ${pctOf(share.own.share)} of shared works are inside it`;
+  const others = share.shares.filter((entry) => entry.community !== share.community);
+  if (!others.length) return `${head}, with no ties to other communities.`;
+  const shown = others.slice(0, limit).map((entry) => `${labelOf(entry.community)} (${pctOf(entry.share)})`);
+  const more = others.length - shown.length;
+  return `${head}, with ties to ${shown.join(", ")}${more > 0 ? ` and ${more} more` : ""}.`;
+}
+
+// "Rochman · CA": a community's name without its size, for legends and sentences.
+export function communityShortLabel(community) {
+  return [communitySurname(community.hubName), community.country].filter(Boolean).join(" · ")
+    || `Community ${Number(community.id) + 1}`;
+}
+
+// Rope model for dragging a node: each neighbour keeps within `rest` (its distance at the start of the
+// drag) of the dragged node, and is pulled toward that distance by `stiffness` (0 to 1) of the excess per
+// call. A neighbour already close enough does not move. `points` is a Map key -> {x, y}; it is changed in
+// place. Returns the largest move made, so a caller can stop when it is under a threshold.
+export function ropeStep(points, anchorKey, links, stiffness = 0.25) {
+  const anchor = points.get(anchorKey);
+  if (!anchor) return 0;
+  let largest = 0;
+  for (const {key, rest} of links) {
+    const p = points.get(key);
+    if (!p) continue;
+    const dx = p.x - anchor.x;
+    const dy = p.y - anchor.y;
+    const dist = Math.hypot(dx, dy);
+    if (!(dist > rest) || dist === 0) continue;
+    const pull = (dist - rest) * Math.max(0, Math.min(1, stiffness));
+    p.x -= (dx / dist) * pull;
+    p.y -= (dy / dist) * pull;
+    largest = Math.max(largest, pull);
+  }
+  return largest;
+}
+
+export function pointsBox(points) {
+  return (points || []).reduce((b, p) => ({
+    minX: Math.min(b.minX, p.x), maxX: Math.max(b.maxX, p.x),
+    minY: Math.min(b.minY, p.y), maxY: Math.max(b.maxY, p.y)
+  }), {minX: Infinity, maxX: -Infinity, minY: Infinity, maxY: -Infinity});
+}
+
+// Maps a set of points into the bounding box `box` ({minX, maxX, minY, maxY}) with one uniform scale,
+// centred. A re-drawn subset therefore keeps the footprint it had, and the rest of the graph is not
+// overlapped by a layout that came out at a different scale. Returns new {x, y} points.
+export function fitPointsToBox(points, box) {
+  const list = points || [];
+  if (!list.length) return [];
+  const cur = pointsBox(list);
+  const cw = cur.maxX - cur.minX;
+  const ch = cur.maxY - cur.minY;
+  const bw = box.maxX - box.minX;
+  const bh = box.maxY - box.minY;
+  const scales = [];
+  if (cw > 0 && bw > 0) scales.push(bw / cw);
+  if (ch > 0 && bh > 0) scales.push(bh / ch);
+  const scale = scales.length ? Math.min(...scales) : 1;
+  const cx = (cur.minX + cur.maxX) / 2;
+  const cy = (cur.minY + cur.maxY) / 2;
+  const tx = (box.minX + box.maxX) / 2;
+  const ty = (box.minY + box.maxY) / 2;
+  return list.map((p) => ({x: tx + (p.x - cx) * scale, y: ty + (p.y - cy) * scale}));
+}
+
+// The keys to re-draw: those whose viewport position (`points`: [{key, x, y, size}]) lies inside the
+// width x height rectangle. Fewer than `minimum` there means the view shows too little to lay out, so every
+// point is used. At most `cap` keys are kept (largest `size` first; ties: input order) so a huge view stays
+// responsive. Returns {keys, inViewport, capped, total}.
+export function layoutSubset(points, width, height, {minimum = 3, cap = 3000} = {}) {
+  const all = points || [];
+  const inside = all.filter((p) => p.x >= 0 && p.y >= 0 && p.x <= width && p.y <= height);
+  const useInside = inside.length >= minimum;
+  const pool = useInside ? inside : all;
+  const ordered = pool.map((p, order) => ({...p, order}))
+    .sort((a, b) => ((b.size ?? 0) - (a.size ?? 0)) || (a.order - b.order));
+  const kept = ordered.slice(0, Math.max(0, cap));
+  return {keys: kept.map((p) => p.key), inViewport: useInside, capped: kept.length < pool.length, total: pool.length};
+}
+
+// Share bar for the Focus view: the author's co-author shares by community as segments, largest first.
+// Communities past `limit` (and co-authors with no community) fold into one segment with community null.
+export function shareSegments(share, limit = 6) {
+  const head = share.shares.slice(0, Math.max(0, limit));
+  const rest = share.shares.slice(head.length);
+  const segments = head.map((entry) => ({community: entry.community, share: entry.share, weight: entry.weight}));
+  const tail = rest.reduce((sum, entry) => sum + entry.weight, 0) + share.unassigned;
+  if (tail > 0 && share.total > 0) segments.push({community: null, share: tail / share.total, weight: tail});
+  return segments;
 }
