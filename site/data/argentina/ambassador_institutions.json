@@ -1,0 +1,788 @@
+{
+  "schema": "amb-v1",
+  "generated_at": "2026-11-29T07:47:18Z",
+  "region": "argentina",
+  "rule": "An institution is eligible when at least 3 plastics works in this region's corpus have an author at it, and its OpenAlex type is education, government, nonprofit or facility. Domains come from the institution's homepage and ROR website, reduced to the registrable domain (the last two labels, or three under a two-level suffix such as ca.gov); subdomains are accepted. Free-mail and generic domains are never listed. Owner overrides add or remove domains. An institution with no known domain is listed with needs_domain true. An institution an owner or region lead approved as a proposal is listed with its domain, without the works minimum (source approved_proposal).",
+  "min_works": 3,
+  "eligible_types": [
+    "education",
+    "government",
+    "nonprofit",
+    "facility"
+  ],
+  "trusted_email_suffixes": [],
+  "institutions": [
+    {
+      "id": "I151201029",
+      "name": "Consejo Nacional de Investigaciones Científicas y Técnicas",
+      "type": "government",
+      "works": 416,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03cqe8w59",
+      "acronyms": [
+        "CONICET"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I56858762",
+      "name": "Universidad Nacional del Sur",
+      "type": "education",
+      "works": 90,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/028crwz56",
+      "acronyms": [
+        "UNS"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210125789",
+      "name": "Centro Científico Tecnológico - Bahía Blanca",
+      "type": "facility",
+      "works": 88,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03efzvv60",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I189075073",
+      "name": "National University of Mar del Plata",
+      "type": "education",
+      "works": 67,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/055eqsb67",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I166401450",
+      "name": "Universidad Nacional de Córdoba",
+      "type": "education",
+      "works": 64,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/056tb7j80",
+      "acronyms": [
+        "UNC"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210135039",
+      "name": "Institute of Marine and Coastal Research",
+      "type": "facility",
+      "works": 50,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03h0e2s88",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I24354313",
+      "name": "Universidad de Buenos Aires",
+      "type": "education",
+      "works": 50,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0081fs513",
+      "acronyms": [
+        "UBA"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210129969",
+      "name": "Instituto de Investigaciones en Ciencia y Tecnología de Materiales",
+      "type": "government",
+      "works": 37,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/034s8ev31",
+      "acronyms": [
+        "INTEMA"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I3121987637",
+      "name": "Universidad Nacional del Litoral",
+      "type": "education",
+      "works": 37,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00pt8r998",
+      "acronyms": [
+        "UNL"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I874386039",
+      "name": "Universidad Nacional de La Plata",
+      "type": "education",
+      "works": 36,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01tjs6929",
+      "acronyms": [
+        "UNLP"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210133753",
+      "name": "Instituto Nacional de Limnología",
+      "type": "facility",
+      "works": 28,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/042765079",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I128590013",
+      "name": "National Technological University",
+      "type": "education",
+      "works": 27,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04t730v47",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I70368782",
+      "name": "Universidad Nacional del Comahue",
+      "type": "education",
+      "works": 18,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02zvkba47",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210122970",
+      "name": "Comisión de Investigaciones Científicas",
+      "type": "government",
+      "works": 16,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02s7sax82",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210125239",
+      "name": "Argentine Antarctic Institute",
+      "type": "government",
+      "works": 14,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02vyk6z19",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210143553",
+      "name": "Instituto Nacional de Investigacion y Desarrollo Pesquero",
+      "type": "facility",
+      "works": 14,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/049b2cm85",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405287184",
+      "name": "Centro Austral de Investigaciones Científicas",
+      "type": "government",
+      "works": 13,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04bpvs643",
+      "acronyms": [
+        "CADIC"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210142366",
+      "name": "Centro Científico Tecnológico Patagónico",
+      "type": "facility",
+      "works": 13,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/049xnr573",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4387156258",
+      "name": "Instituto de Biodiversidad y Biología Experimental y Aplicada",
+      "type": "facility",
+      "works": 13,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05de0bv95",
+      "acronyms": [
+        "IBBEA"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I15881080",
+      "name": "Universidad Nacional de Cuyo",
+      "type": "education",
+      "works": 13,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05sn8wf81",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405256283",
+      "name": "Instituto de Biología de Organismos Marinos",
+      "type": "education",
+      "works": 12,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03zt5y861",
+      "acronyms": [
+        "IBIOMAR"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405288955",
+      "name": "Centro para el Estudio de Sistemas Marinos",
+      "type": "facility",
+      "works": 11,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/019967s67",
+      "acronyms": [
+        "CESIMAR"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210157473",
+      "name": "Instituto de Medicina y Biología Experimental de Cuyo",
+      "type": "facility",
+      "works": 11,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05q52xn14",
+      "acronyms": [
+        "IMBECU"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405265241",
+      "name": "Centro Experimental de la Vivienda Económica",
+      "type": "education",
+      "works": 10,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/048p06a75",
+      "acronyms": [
+        "CEVE"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I168807105",
+      "name": "National University of Luján",
+      "type": "education",
+      "works": 9,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01yjy8p80",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210138160",
+      "name": "Centro Científico Tecnológico - La Plata",
+      "type": "facility",
+      "works": 8,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03qan4b12",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I127019355",
+      "name": "National University of Tucumán",
+      "type": "education",
+      "works": 8,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04chzd762",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210105960",
+      "name": "Universidad Maimónides",
+      "type": "education",
+      "works": 8,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01tkmq646",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I3130805194",
+      "name": "Universidad Nacional del Centro de la Provincia de Buenos Aires",
+      "type": "education",
+      "works": 8,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/011gakh74",
+      "acronyms": [
+        "UNCPBA"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210093368",
+      "name": "Wildlife Conservation Society Argentina",
+      "type": "nonprofit",
+      "works": 8,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00mcgvm89",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210087694",
+      "name": "Centro Científico Tecnológico - Santa Fe",
+      "type": "facility",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/003vet424",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210163267",
+      "name": "Centro Científico Tecnológico Mar del Plata",
+      "type": "facility",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05yqfsf29",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I9340077",
+      "name": "Comisión Nacional de Energía Atómica",
+      "type": "government",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01xz39a70",
+      "acronyms": [
+        "CNEA"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4141589",
+      "name": "National University of Rosario",
+      "type": "education",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02tphfq59",
+      "acronyms": [
+        "UNR"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I3131897482",
+      "name": "National University of Río Negro",
+      "type": "education",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/048zgak80",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I3129902936",
+      "name": "National University of Tierra del Fuego",
+      "type": "education",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/021wj5r76",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210097725",
+      "name": "Planta Piloto de Ingeniería Química",
+      "type": "facility",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00xpayr72",
+      "acronyms": [
+        "PLAPIQUI"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210163949",
+      "name": "National Food Safety and Quality Service",
+      "type": "government",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0574mcz98",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I228664971",
+      "name": "National University of General San Martín",
+      "type": "education",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00v29jp57",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I17994240",
+      "name": "National University of Misiones",
+      "type": "education",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03kr8x191",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I3129709771",
+      "name": "National University of Patagonia San Juan Bosco",
+      "type": "education",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/022g6pv04",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210133091",
+      "name": "Universidad Fraternidad de Agrupaciones Santo Tomás de Aquino",
+      "type": "education",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03hf0wx76",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210104225",
+      "name": "Centro Científico Tecnológico - Tandil",
+      "type": "facility",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00veegj02",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I71650599",
+      "name": "Experimental Medicine and Biology Institute",
+      "type": "facility",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03hnwy706",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405254117",
+      "name": "Instituto de Ciencias",
+      "type": "facility",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01ebs6k31",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4387155243",
+      "name": "Instituto de Física de Buenos Aires",
+      "type": "facility",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00822yn93",
+      "acronyms": [
+        "IFIBA"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210152832",
+      "name": "Instituto Franco-Argentino sobre Estudios de Clima y sus Impactos",
+      "type": "facility",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05k07f122",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210153948",
+      "name": "National Agricultural Technology Institute",
+      "type": "government",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04wm52x94",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I35953669",
+      "name": "National University of General Sarmiento",
+      "type": "education",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01k6h2m87",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I73822459",
+      "name": "National University of San Luis",
+      "type": "education",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00mczdx43",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I3017690349",
+      "name": "National University of the Northeast",
+      "type": "education",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/057ecva72",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210137987",
+      "name": "Fundación Miguel Lillo",
+      "type": "nonprofit",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04krkan79",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210102755",
+      "name": "Instituto de Desarrollo Tecnológico para la Industria Química",
+      "type": "facility",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01kwwh635",
+      "acronyms": [
+        "INTEC"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210094172",
+      "name": "Instituto de Física del Sur",
+      "type": "facility",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00g04a530",
+      "acronyms": [
+        "IFISUR"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4387152736",
+      "name": "Instituto de Investigación y Desarrollo en Bioingeniería y Bioinformática",
+      "type": "facility",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04ssjv946",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I2800852108",
+      "name": "Universidad Abierta Interamericana",
+      "type": "education",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02xm06c56",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I197025333",
+      "name": "Universidad Nacional de La Pampa",
+      "type": "education",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02c21vy68",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210152303",
+      "name": "Centro Científico Tecnológico - Mendoza",
+      "type": "facility",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/055wmc747",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4387153440",
+      "name": "Instituto de Investigaciones Bioquímicas de Bahía Blanca, CONICET-UNS",
+      "type": "facility",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/021rr7t48",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I41147313",
+      "name": "National Institute of Industrial Technology",
+      "type": "government",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/046denk61",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I138504249",
+      "name": "National University of Quilmes",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01r53hz59",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    }
+  ]
+}

@@ -45,7 +45,7 @@
 .groups-composition__empty {
   color: var(--pv-ink-2);
   background: var(--pv-ground);
-  border-left: 3px solid var(--pv-line);
+  border: 1px solid var(--pv-line);
   padding: 0.6rem 0.8rem;
   margin: 0;
 }

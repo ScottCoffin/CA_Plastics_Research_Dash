@@ -1,0 +1,648 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "armenia",
+  "name": "Armenia",
+  "iso": "AM",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 21,
+    "first_year": 2017,
+    "last_complete_year": 2025,
+    "works_with_pmid": 10
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1971,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1972,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1973,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1974,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1975,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1976,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1977,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1978,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1979,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1980,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1981,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1982,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1983,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1984,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1985,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1986,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1987,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1988,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1989,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1990,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1991,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1992,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1993,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1994,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1995,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1996,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1997,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1998,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1999,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2000,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2001,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2002,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2003,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2004,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2005,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2006,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2007,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2008,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2009,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2010,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2011,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2012,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2013,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2014,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2015,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2016,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2017,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2018,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2019,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2020,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2021,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2022,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2023,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2024,
+      "count": 6,
+      "partial": false
+    },
+    {
+      "year": 2025,
+      "count": 8,
+      "partial": false
+    },
+    {
+      "year": 2026,
+      "count": 3,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 8
+    },
+    {
+      "id": "T10141",
+      "name": "Probiotics and Fermented Foods",
+      "count": 2
+    },
+    {
+      "id": "T10661",
+      "name": "biodegradable polymer synthesis and properties",
+      "count": 2
+    },
+    {
+      "id": "T10023",
+      "name": "Schizophrenia research and treatment",
+      "count": 1
+    },
+    {
+      "id": "T10088",
+      "name": "Thermochemical Biomass Conversion Processes",
+      "count": 1
+    },
+    {
+      "id": "T10447",
+      "name": "Environmental Toxicology and Ecotoxicology",
+      "count": 1
+    },
+    {
+      "id": "T10488",
+      "name": "Nanocomposite Films for Food Packaging",
+      "count": 1
+    },
+    {
+      "id": "T11033",
+      "name": "Contact Dermatitis and Allergies",
+      "count": 1
+    },
+    {
+      "id": "T11617",
+      "name": "Enzyme Production and Characterization",
+      "count": 1
+    },
+    {
+      "id": "T11907",
+      "name": "Copper-based nanomaterials and applications",
+      "count": 1
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I196551433",
+      "name": "Yerevan State University",
+      "ror": "https://ror.org/00s8vne50",
+      "type": "education",
+      "works": 6
+    },
+    {
+      "id": "I99064381",
+      "name": "National Academy of Sciences of Armenia",
+      "ror": "https://ror.org/04mczx267",
+      "type": "government",
+      "works": 5
+    },
+    {
+      "id": "I211497874",
+      "name": "Armenian National Agrarian University",
+      "ror": "https://ror.org/05xvhyj32",
+      "type": "education",
+      "works": 3
+    },
+    {
+      "id": "I4210094371",
+      "name": "Scientific Center of Zoology and Hydroecology",
+      "ror": "https://ror.org/00t5ymp38",
+      "type": "facility",
+      "works": 3
+    },
+    {
+      "id": "I6240851",
+      "name": "Yerevan State Medical University",
+      "ror": "https://ror.org/01vkzj587",
+      "type": "education",
+      "works": 3
+    },
+    {
+      "id": "I187562900",
+      "name": "American University of Armenia",
+      "ror": "https://ror.org/04dngzj56",
+      "type": "education",
+      "works": 1
+    },
+    {
+      "id": "I188529364",
+      "name": "Russian-Armenian University",
+      "ror": "https://ror.org/01v4e7289",
+      "type": "education",
+      "works": 1
+    },
+    {
+      "id": "I191043459",
+      "name": "National Polytechnic University of Armenia",
+      "ror": "https://ror.org/007b9cn27",
+      "type": "education",
+      "works": 1
+    },
+    {
+      "id": "I260099557",
+      "name": "Armenian State University of Economics",
+      "ror": "https://ror.org/01e6gz331",
+      "type": "education",
+      "works": 1
+    },
+    {
+      "id": "I2800940057",
+      "name": "Center for the Advancement of Natural Discoveries using Light Emission",
+      "ror": "https://ror.org/017jh6627",
+      "type": "facility",
+      "works": 1
+    },
+    {
+      "id": "I4210087551",
+      "name": "A. Mnjoyan Institute of Fine Organic Chemistry",
+      "ror": "https://ror.org/00588h422",
+      "type": "facility",
+      "works": 1
+    },
+    {
+      "id": "I4210133976",
+      "name": "Institute of Molecular Biology",
+      "ror": "https://ror.org/03t8mqd25",
+      "type": "facility",
+      "works": 1
+    },
+    {
+      "id": "I4210167104",
+      "name": "Institute of Botany",
+      "ror": "https://ror.org/05mpgew40",
+      "type": "facility",
+      "works": 1
+    },
+    {
+      "id": "I4405279534",
+      "name": "Scientific Technological Center of Organic and Pharmaceutical Chemistry",
+      "ror": "https://ror.org/01mepsb32",
+      "type": "facility",
+      "works": 1
+    },
+    {
+      "id": "I4405285697",
+      "name": "Scientific and Production Center “Armbiotechnology” NAS RA",
+      "ror": "https://ror.org/05y8qwa75",
+      "type": "government",
+      "works": 1
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5026262570",
+      "name": "Bardukh K. Gabrielyan",
+      "works": 3
+    },
+    {
+      "id": "A5010468108",
+      "name": "Astghik Pepoyan",
+      "works": 2
+    },
+    {
+      "id": "A5026576069",
+      "name": "Hovik Panosyan",
+      "works": 2
+    },
+    {
+      "id": "A5041039128",
+      "name": "Abhishek Singh",
+      "works": 2
+    },
+    {
+      "id": "A5071881618",
+      "name": "Diana Ghevondyan",
+      "works": 2
+    },
+    {
+      "id": "A5073939687",
+      "name": "Armine Margaryan",
+      "works": 2
+    },
+    {
+      "id": "A5002374099",
+      "name": "Mariam D. Karapetyan",
+      "works": 1
+    },
+    {
+      "id": "A5002878929",
+      "name": "Ani Paloyan",
+      "works": 1
+    },
+    {
+      "id": "A5007828012",
+      "name": "Artak G. Heboyan",
+      "works": 1
+    },
+    {
+      "id": "A5010379659",
+      "name": "Margarita Beglaryan",
+      "works": 1
+    },
+    {
+      "id": "A5011532211",
+      "name": "Armen A. Hovhannisyan",
+      "works": 1
+    },
+    {
+      "id": "A5033578682",
+      "name": "Vardan L. Asatryan",
+      "works": 1
+    },
+    {
+      "id": "A5037901576",
+      "name": "Laya Anjo",
+      "works": 1
+    },
+    {
+      "id": "A5037983218",
+      "name": "Sofi Atshemyan",
+      "works": 1
+    },
+    {
+      "id": "A5039391101",
+      "name": "Gagik Aghajanyan",
+      "works": 1
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "EE",
+      "name": "Estonia",
+      "works": 3
+    },
+    {
+      "iso": "IN",
+      "name": "India",
+      "works": 3
+    },
+    {
+      "iso": "GR",
+      "name": "Greece",
+      "works": 2
+    },
+    {
+      "iso": "AL",
+      "name": "Albania",
+      "works": 1
+    },
+    {
+      "iso": "DE",
+      "name": "Germany",
+      "works": 1
+    },
+    {
+      "iso": "ES",
+      "name": "Spain",
+      "works": 1
+    },
+    {
+      "iso": "GE",
+      "name": "Georgia",
+      "works": 1
+    },
+    {
+      "iso": "ID",
+      "name": "Indonesia",
+      "works": 1
+    },
+    {
+      "iso": "IL",
+      "name": "Israel",
+      "works": 1
+    },
+    {
+      "iso": "IR",
+      "name": "Iran",
+      "works": 1
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in Armenia.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Armenia can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in Armenia.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Armenia can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in Armenia.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Armenia can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in Armenia.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Armenia can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from Armenia beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Armenia can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in Armenia.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Armenia can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}

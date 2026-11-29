@@ -1,0 +1,67 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-11-29T08:15:02Z",
+  "region": "bosnia-and-herzegovina",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 2,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 2,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-b7eaae7ae7bc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bosnia and Herzegovina?",
+      "evidence": {
+        "institution_id": "I137479271",
+        "institution_name": "Helmholtz Centre for Environmental Research",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Bosnia and Herzegovina\"",
+          "author country BA"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8433d3109207",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bosnia and Herzegovina?",
+      "evidence": {
+        "institution_id": "I36128562",
+        "institution_name": "Pan-European University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Bosnia and Herzegovina\""
+        ],
+        "affiliation_examples": [
+          "Faculty of Health Sciences, Pan-European University Apeiron, Banja Luka, Bosnia and Herzegovina"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1602 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-11-29T07:47:18Z",
+  "region": "argentina",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 53,
+    "institution_type": 1,
+    "local_language_relevance": 18,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 53,
+    "institution_type": 1,
+    "local_language_relevance": 18,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-752c1593dbea",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Argentina?",
+      "evidence": {
+        "institution_id": "I1294671590",
+        "institution_name": "Centre National de la Recherche Scientifique",
+        "works": 24,
+        "signals": [
+          "affiliation mentions \"Argentina\"",
+          "author country AR"
+        ],
+        "affiliation_examples": [
+          "Centro de Investigaciones del Mar y la Atmósfera (CIMA). CONICET-UBA. Instituto Franco-Argentino de Estudios sobre el Clima y sus Impactos (IFAECI)-IRL 3351-CNR",
+          "Department of Atmospheric and Ocean Sciences (DCAO), Faculty of Exact and Natural Sciences, CONICET—Centro de Investigaciones del Mar y la Atmósfera (CIMA), Ins",
+          "IFAECI - Instituto Franco-Argentino sobre Estudios de Clima y sus Impactos [Buenos Aires] (Intendente Güiraldes 2160 Ciudad Universitaria Pabellón II - 2do. pis"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-48912f40f7a7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Argentina?",
+      "evidence": {
+        "institution_id": "I134820265",
+        "institution_name": "Consejo Superior de Investigaciones Científicas",
+        "works": 15,
+        "signals": [
+          "affiliation mentions \"Argentina\"",
+          "author country AR"
+        ],
+        "affiliation_examples": [
+          "Universidad de Buenos Aires, Facultad de Ciencias Exactas y Naturales, Departamento de Física, Laboratorio de Polímeros y Materiales Compuestos, Buenos Aires, A"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5ecc3570c660",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Argentina?",
+      "evidence": {
+        "institution_id": "I63634437",
+        "institution_name": "Universidad Autónoma de Madrid",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Argentina\"",
+          "author country AR"
+        ],
+        "affiliation_examples": [
+          "Departamento de Ingeniería Química y en Alimentos, Facultad de Ingeniería Química, Universidad Nacional de Mar del Plata, Av. Juan B. Justo 4302, Mar del Plata",
+          "Departamento de Ingeniería Química, Universidad Autónoma de Madrid, Ciudad Universitaria de Cantoblanco, 28049, Madrid, Spain",
+          "Departamento de Ingeniería Química, Universidad Autónoma de Madrid, Ctra. Colmenar km 15 (28049), Madrid, Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-53e68d827518",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Argentina?",
+      "evidence": {
+        "institution_id": "I84218800",
+        "institution_name": "University of California, Davis",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Argentina\"",
+          "author country AR"
+        ],
+        "affiliation_examples": [
+          "Centro Nacional de Pesquisa e Conservação de Aves Silvestres, Instituto Chico Mendes de Conservação da Biodiversidade, Florianópolis, Santa Catarina, 88053-700,",
+          "Centro Nacional de Pesquisa e Conservação de Aves Silvestres, Instituto Chico Mendes de Conservação da Biodiversidade, Rodovia Maurício Sirotski Sobrinho SC 402",
+          "Coordinación Regional de Inocuidad y Calidad Agroalimentaria, Regional Patagonia Sur, Coordinación Regional de Inocuidad y Calidad Agroalimentaria (SENASA), Pue"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-462ca6f5013d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Argentina?",
+      "evidence": {
+        "institution_id": "I135598925",
+        "institution_name": "Kyushu University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Argentina\"",
+          "author country AR"
+        ],
+        "affiliation_examples": [
+          "Instituto Argentino de Oceanografía (IADO), Universidad Nacional del Sur (UNS)-CONICET, Florida 8000, Complejo CCT CONICET Bahía Blanca, Edificio E1, B8000BFW B",
+          "Instituto Argentino de Oceanografía (IADO), Universidad Nacional del Sur (UNS)-CONICET, Florida, 8000, Complejo CCT CONICET Bahía Blanca, Edificio E1, B8000BFW,",
+          "Research Institute for Applied Mechanics, Kyushu University, 6-1 Kasuga-Koen, Kasuga 816-8580, Japan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e1a473acfc01",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Argentina?",
+      "evidence": {
+        "institution_id": "I3130590570",
+        "institution_name": "Universidad Nacional de San Agustin de Arequipa",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Argentina\"",
+          "author country AR"
+        ],
+        "affiliation_examples": [
+          "Grupo de Investigaciones en Biología de la Conservación, Laboratorio Ecotono, INIBIOMA, Universidad Nacional del Comahue - CONICET, Quintral 1250, R8400FRF, San",
+          "Área de Ornitología, Colección Científica, Museo de Historia Natural (MUSA), Universidad Nacional de San Agustín de Arequipa, Av. Alcides Carrión s/n, Arequipa,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-aef09356e2b7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Argentina?",
+      "evidence": {
+        "institution_id": "I4210166444",
+        "institution_name": "Institut de Recherche pour le Développement",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Argentina\"",
+          "author country AR"
+        ],
+        "affiliation_examples": [
+          "Centro de Investigaciones del Mar y la Atmósfera (CIMA). CONICET-UBA. Instituto Franco-Argentino de Estudios sobre el Clima y sus Impactos (IFAECI)-IRL 3351-CNR",
+          "Department of Atmospheric and Ocean Sciences (DCAO), Faculty of Exact and Natural Sciences, CONICET—Centro de Investigaciones del Mar y la Atmósfera (CIMA), Ins",
+          "IFAECI - Instituto Franco-Argentino sobre Estudios de Clima y sus Impactos [Buenos Aires] (Intendente Güiraldes 2160 Ciudad Universitaria Pabellón II - 2do. pis"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5ff6f4d61d78",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Argentina?",
+      "evidence": {
+        "institution_id": "I4405285738",
+        "institution_name": "Research Institute for Applied Mechanics, Kyushu University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Argentina\"",
+          "author country AR"
+        ],
+        "affiliation_examples": [
+          "Instituto Argentino de Oceanografía (IADO), Universidad Nacional del Sur (UNS)-CONICET, Florida 8000, Complejo CCT CONICET Bahía Blanca, Edificio E1, B8000BFW B",
+          "Instituto Argentino de Oceanografía (IADO), Universidad Nacional del Sur (UNS)-CONICET, Florida, 8000, Complejo CCT CONICET Bahía Blanca, Edificio E1, B8000BFW,",
+          "Research Institute for Applied Mechanics, Kyushu University, 6-1 Kasuga-Koen, Kasuga 816-8580, Japan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dba234ff3427",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Argentina?",
+      "evidence": {
+        "institution_id": "I126460647",
+        "institution_name": "Universidade Federal do Rio Grande",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Argentina\"",
+          "author country AR"
+        ],
+        "affiliation_examples": [
+          "CONICET, Instituto de Química y Metabolismo del Fármaco (IQUIMEFA), Facultad de Farmacia y Bioquímica Universidad de Buenos Aires (UBA) Buenos Aires Argentina",
+          "Physiological Sciences Post Graduation Program Federal University of Rio Grande – FURG Rio Grande Brazil"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1ab32ed463b8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Argentina?",
+      "evidence": {
+        "institution_id": "I51235708",
+        "institution_name": "Universidade Federal do Espírito Santo",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Argentina\"",
+          "author country AR"
+        ],
+        "affiliation_examples": [
+          "Departamento de Biodiversidad y Biología Experimental (DBBE), Facultad de Ciencias Exactas y Naturales, Universidad de Buenos Aires, CABA, Argentina; Instituto",
+          "Institute of Biodiversity and Applied Experimental Biology (CONICET-UBA), Buenos Aires University, Argentina",
+          "Institute of Biodiversity and Applied Experimental Biology, Buenos Aires University, Argentina"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-34ff4f6d21ff",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Argentina?",
+      "evidence": {
+        "institution_id": "I130442723",
+        "institution_name": "Universidade Federal do Rio Grande do Sul",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Argentina\""
+        ],
+        "affiliation_examples": [
+          "Research Assistant, Dept. of Production Engineering, Federal Univ. of Rio Grande do Sul, Praça, Argentina, 9, Sala 402, 90040-020, Porto Alegre, Rio Grande do S"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fb6e73f6953a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Argentina?",
+      "evidence": {
+        "institution_id": "I169108374",
+        "institution_name": "University of the Basque Country",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Argentina\"",
+          "author country AR"
+        ],
+        "affiliation_examples": [
+          "Instituto de Investigaciones en Catálisis y PetroquímicaINCAPE (FIQ,UNL-CONICET), Santiago del Estero 2654, 3000 Santa Fe, Argentina, and Departamento de Ingeni",
+          "Laboratorio de Ecosistemas Marinos (LEMar), División de Invertebrados, Museo Argentino de Ciencias Naturales \"Bernardino Rivadavia\" (MACNBR-CONICET), Buenos Air",
+          "Universidad de Buenos Aires, Facultad de Ciencias Exactas y Naturales, Departamento de Física, Laboratorio de Polímeros y Materiales Compuestos, Buenos Aires, A"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-397b30d9c3a9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Argentina?",
+      "evidence": {
+        "institution_id": "I4210139426",
+        "institution_name": "Instituto Chico Mendes de Conservação da Biodiversidade",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Argentina\"",
+          "author country AR"
+        ],
+        "affiliation_examples": [
+          "Centro Nacional de Pesquisa e Conservação de Aves Silvestres, Instituto Chico Mendes de Conservação da Biodiversidade, Florianópolis, Santa Catarina, 88053-700,",
+          "Centro Nacional de Pesquisa e Conservação de Aves Silvestres, Instituto Chico Mendes de Conservação da Biodiversidade, Rodovia Maurício Sirotski Sobrinho SC 402",
+          "Coordinación Regional de Inocuidad y Calidad Agroalimentaria, Regional Patagonia Sur, Coordinación Regional de Inocuidad y Calidad Agroalimentaria (SENASA), Pue"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b53f06cb3ffc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Argentina?",
+      "evidence": {
+        "institution_id": "I164790352",
+        "institution_name": "Universidade do Estado de Santa Catarina",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Argentina\"",
+          "author country AR"
+        ],
+        "affiliation_examples": [
+          "Chemical Research and Technology Center UTN-CONICET, Córdoba, Argentina",
+          "Santa Catarina State University, Ibirama, Brazil"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-413d0b9e445a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Argentina?",
+      "evidence": {
+        "institution_id": "I4104125",
+        "institution_name": "Universidade Federal de Santa Catarina",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Argentina\"",
+          "author country AR"
+        ],
+        "affiliation_examples": [
+          "Centro Nacional de Pesquisa e Conservação de Aves Silvestres, Instituto Chico Mendes de Conservação da Biodiversidade, Florianópolis, Santa Catarina, 88053-700,",
+          "Centro Nacional de Pesquisa e Conservação de Aves Silvestres, Instituto Chico Mendes de Conservação da Biodiversidade, Rodovia Maurício Sirotski Sobrinho SC 402",
+          "Coordinación Regional de Inocuidad y Calidad Agroalimentaria, Regional Patagonia Sur, Coordinación Regional de Inocuidad y Calidad Agroalimentaria (SENASA), Pue"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3db424c15f49",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Argentina?",
+      "evidence": {
+        "institution_id": "I60053951",
+        "institution_name": "Universitat Politècnica de València",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Argentina\"",
+          "author country AR"
+        ],
+        "affiliation_examples": [
+          "Faculty of Agricultural Science, Catholic University of Cordoba, Córdoba, Argentina",
+          "Instituto de Tecnología de Materiales, Universitat Politècnica de València, Alcoy, Alicante, Spain",
+          "Instituto de Tecnología de Materiales, Universitat Politècnica de València, Alcoy, Alicante, Spain; Faculty of Agricultural Science, Catholic University of Cord"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6fe53f3cda2f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Argentina?",
+      "evidence": {
+        "institution_id": "I82497590",
+        "institution_name": "Auburn University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Argentina\"",
+          "author country AR"
+        ],
+        "affiliation_examples": [
+          "The National Institute of Limnology (INALI; CONICET-UNL), Ciudad Universitaria, 3000 Santa Fe, Argentina"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-83089125195a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Argentina?",
+      "evidence": {
+        "institution_id": "I1281029379",
+        "institution_name": "International Atomic Energy Agency",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Argentina\"",
+          "author country AR"
+        ],
+        "affiliation_examples": [
+          "Cátedra de Biotecnología, Departamento de Microbiología, Inmunología y Biotecnología, Facultad de Farmacia y Bioquímica, Universidad de Buenos Aires, Junín 956,",
+          "IAEA Marine Environment Laboratories, Department of Nuclear Sciences and Applications, International Atomic Energy Agency, 98000 Monaco, Monaco",
+          "Instituto de Nanobiotecnología (NANOBIOTEC), Consejo Nacional de Investigaciones Científicas y Técnicas (CONICET), Universidad de Buenos Aires (UBA), Junín 956,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8e1530e78c4d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Argentina?",
+      "evidence": {
+        "institution_id": "I129043915",
+        "institution_name": "University of Udine",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Argentina\"",
+          "author country AR"
+        ],
+        "affiliation_examples": [
+          "Laboratory of Biosensors and Bioanalysis (LABB), Department of Biological Chemistry, IQUIBICEN, University of Buenos Aires and CONICET, CABA, Argentina; Basic S"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-349cc7753ffc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Argentina?",
+      "evidence": {
+        "institution_id": "I134113660",
+        "institution_name": "University of Nevada, Reno",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Argentina\"",
+          "author country AR"
+        ],
+        "affiliation_examples": [
+          "Departamento de Geografía y Turismo, Universidad Nacional del Sur, 12 de Octubre 1198 4° Piso, B8000CTX Bahía Blanca, Argentina",
+          "Global Water Center, Department of Biology, University of Nevada, 1664 N. Virginia Street, Reno, NV 89557, United States",
+          "Instituto Argentino de Oceanografía (IADO), Universidad Nacional del Sur (UNS)-CONICET, Florida 8000, Complejo CCT CONICET Bahía Blanca, Edificio E1, B8000BFW B"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-03fa32c28fa0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Argentina?",
+      "evidence": {
+        "institution_id": "I16097986",
+        "institution_name": "Universitat de València",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Argentina\"",
+          "author country AR"
+        ],
+        "affiliation_examples": [
+          "Instituto de Investigaciones Marinas y Costeras, Facultad de Ciencias Exactas y Naturales, Universidad Nacional de Mar del Plata, Conicet, C 7600 Mar del Plata,",
+          "Marine Zoology Unit, Cavanilles Institute of Biodiversity and Evolutive Biology, University of Valencia, Aptdo. 22085, 46071, Valencia, Spain",
+          "Marine Zoology Unit, Cavanilles Institute of Biodiversity and Evolutive Biology, University of Valencia, Aptdo. 22085, 46071, Valencia, Spain; Instituto de Inve"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f47c17ea708a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Argentina?",
+      "evidence": {
+        "institution_id": "I186143895",
+        "institution_name": "Lehigh University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Argentina\""
+        ],
+        "affiliation_examples": [
+          "Grupo de Estudios del Mar Profundo de Argentina (GEMPA)",
+          "Grupo de Estudios del Mar Profundo de Argentina (GEMPA), Argentina",
+          "Lehigh University, Oceans Research Center, Bethlehem, United States"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6681e8c2624e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Argentina?",
+      "evidence": {
+        "institution_id": "I2802939387",
+        "institution_name": "Norwegian Institute for Water Research",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Argentina\"",
+          "author country AR"
+        ],
+        "affiliation_examples": [
+          "Norwegian Institute for Water Research (NIVA), Oslo, Norway"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-36b7df767469",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Argentina?",
+      "evidence": {
+        "institution_id": "I3132284232",
+        "institution_name": "Universidad Espíritu Santo",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Argentina\"",
+          "author country AR"
+        ],
+        "affiliation_examples": [
+          "Grupo de Estudios del Mar Profundo de Argentina (GEMPA)",
+          "Grupo de Estudios del Mar Profundo de Argentina (GEMPA), Argentina",
+          "Instituto de Biología de Organismos Marinos (IBIOMAR, CCT-CONICET CENPAT), Puerto Madryn, Argentina"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-928c6cb107d9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Argentina?",
+      "evidence": {
+        "institution_id": "I32725510",
+        "institution_name": "Universidade Federal de Mato Grosso",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Argentina\"",
+          "author country AR"
+        ],
+        "affiliation_examples": [
+          "Botany and Ecology Department, Federal University of Mato Grosso (UFMT), Cuiabá, Brazil",
+          "The National Institute of Limnology (INALI; CONICET-UNL), Ciudad Universitaria, 3000 Santa Fe, Argentina"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-62ff2dad5e98",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Argentina?",
+      "evidence": {
+        "institution_id": "I4210099501",
+        "institution_name": "International Atomic Energy Agency",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Argentina\"",
+          "author country AR"
+        ],
+        "affiliation_examples": [
+          "Cátedra de Biotecnología, Departamento de Microbiología, Inmunología y Biotecnología, Facultad de Farmacia y Bioquímica, Universidad de Buenos Aires, Junín 956,",
+          "IAEA Marine Environment Laboratories, Department of Nuclear Sciences and Applications, International Atomic Energy Agency, 98000 Monaco, Monaco",
+          "Instituto de Nanobiotecnología (NANOBIOTEC), Consejo Nacional de Investigaciones Científicas y Técnicas (CONICET), Universidad de Buenos Aires (UBA), Junín 956,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4fb66063aa2c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Argentina?",
+      "evidence": {
+        "institution_id": "I4210102559",
+        "institution_name": "Karumbé",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Argentina\"",
+          "author country AR"
+        ],
+        "affiliation_examples": [
+          "Karumbé NGO, Av Rivera 3245, Montevideo 11300, Uruguay",
+          "Universidad Nacional de Rosario, Bv. Ovidio Lagos 1000, Casilda S2170, Argentina"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a4ae7f33aff0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Argentina?",
+      "evidence": {
+        "institution_id": "I4210116314",
+        "institution_name": "Leibniz Institute of Freshwater Ecology and Inland Fisheries",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Argentina\"",
+          "author country AR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-eb5d42801c2e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Argentina?",
+      "evidence": {
+        "institution_id": "I68106152",
+        "institution_name": "Universidade Federal de Goiás",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Argentina\"",
+          "author country AR"
+        ],
+        "affiliation_examples": [
+          "Chemistry Institute, Federal University of Goias, Campus Samambaia, Goiania, Brazil",
+          "Laboratory of Biosensors and Bioanalysis (LABB), Department of Biological Chemistry and IQUIBICEN, Faculty of Sciences, University of Buenos Aires and CONICET,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-49971d5df619",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Argentina?",
+      "evidence": {
+        "institution_id": "I71999127",
+        "institution_name": "Universitat de Barcelona",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Argentina\"",
+          "author country AR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1d75632f5d2d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Argentina?",
+      "evidence": {
+        "institution_id": "I129801699",
+        "institution_name": "University of Tasmania",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Argentina\"",
+          "author country AR"
+        ],
+        "affiliation_examples": [
+          "Centro Para el Estudio de Sistemas Marinos (CESIMAR – CENPAT- CONICET), Bv. Almirante Brown 2915 U9120ACD, Puerto Madryn, Argentina",
+          "School of Natural Sciences and Institute for Marine and Antarctic Studies (IMAS), College of Sciences and Engineering, University of Tasmania, Hobart, Tasmania,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0648f0b682da",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Argentina?",
+      "evidence": {
+        "institution_id": "I1332460256",
+        "institution_name": "Wildlife Conservation Society",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Argentina\"",
+          "author country AR"
+        ],
+        "affiliation_examples": [
+          "CONICET, Puerto Madryn, Argentina",
+          "CONICET, Ushuaia, Argentina",
+          "Centro Nacional Patagónico (CONICET). Boulevard Brown 3500, U9120ACV Puerto Madryn, Chubut, Argentina. | Wildlife Conservation Society. 2300 Southern Boulevard,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d3db6631ad84",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Argentina?",
+      "evidence": {
+        "institution_id": "I169381384",
+        "institution_name": "University of Groningen",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Argentina\"",
+          "author country AR"
+        ],
+        "affiliation_examples": [
+          "Green Chemical Reaction Engineering, Engineering and Technology Institute Groningen (ENTEG), University of Groningen, Nijenborgh 4, Groningen 9747 AG, The Nethe",
+          "Instituto Interdisciplinario de Ciencias Básicas (ICB, UNCuyo-CONICET), Padre Jorge Contreras 1300, Mendoza 5500, Argentina",
+          "Instituto de Investigaciones en Tecnología Química (INTEQUI), FQByF, Universidad Nacional de San Luis, CONICET, Almirante Brown 1455, San Luis 5700, Argentina"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-26905d3d1aac",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Argentina?",
+      "evidence": {
+        "institution_id": "I173304897",
+        "institution_name": "Universidad de Granada",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Argentina\"",
+          "author country AR"
+        ],
+        "affiliation_examples": [
+          "Departamento de Ecología, Universidad de Granada, Granada, Spain",
+          "Department of Ecology & Institute of Water Research, University of Granada, Campus Fuentenueva s/n, Granada, 18071 Spain",
+          "Estación de Fotobiología Playa Unión casilla de correos 15 Rawson Chubut 9103 Argentina"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6b47841d7e54",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Argentina?",
+      "evidence": {
+        "institution_id": "I4210133958",
+        "institution_name": "Universidad Técnica de Manabí",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Argentina\"",
+          "author country AR"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Processes, Food, and Biotechnology, Faculty of Engineering and Applied Sciences, Technical University of Manabí, Portoviejo 130104, Ecuad",
+          "Doctorado en Ingeniería Industrial, Universidad Nacional de Cuyo, Mendoza, Argentina",
+          "Facultad de Ciencias Matemáticas, Físicas y Químicas, Departamento de Procesos Químicos, Alimentos y Biotecnología. Universidad Técnica de Manabí, Portoviejo, E"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ef4059620fa3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Argentina?",
+      "evidence": {
+        "institution_id": "I4389425315",
+        "institution_name": "Institut de Recerca de la Biodiversitat de la Universitat de Barcelona",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Argentina\"",
+          "author country AR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0f0e0c101b63",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Argentina?",
+      "evidence": {
+        "institution_id": "I4394709165",
+        "institution_name": "Institute for Marine and Antarctic Studies",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Argentina\"",
+          "author country AR"
+        ],
+        "affiliation_examples": [
+          "Centro Para el Estudio de Sistemas Marinos (CESIMAR – CENPAT- CONICET), Bv. Almirante Brown 2915 U9120ACD, Puerto Madryn, Argentina",
+          "School of Natural Sciences and Institute for Marine and Antarctic Studies (IMAS), College of Sciences and Engineering, University of Tasmania, Hobart, Tasmania,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-05fc46027fed",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Argentina?",
+      "evidence": {
+        "institution_id": "I79238269",
+        "institution_name": "Universidad de Sevilla",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Argentina\"",
+          "author country AR"
+        ],
+        "affiliation_examples": [
+          "Departamento de Ingeniería Química, Escuela Politécnica Superior, Universidad de Sevilla, Sevilla, España",
+          "Laboratorio de Investigación en Hidrocoloides y Matrices Alimentarias Saludables (LIHMAS), Centro de Investigación y Desarrollo en Ciencia y Tecnología de los A"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-47644fb6f04e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Argentina?",
+      "evidence": {
+        "institution_id": "I111262870",
+        "institution_name": "Universitat de Miguel Hernández d'Elx",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Argentina\"",
+          "author country AR"
+        ],
+        "affiliation_examples": [
+          "Centro de Investigación e Innovación Agroalimentaria y Agroambiental (CIAGRO-UMH), Universidad Miguel Hernández, Ctra. de Beniel Km 3,2, Orihuela, Alicante, 033",
+          "Estación Experimental Agropecuaria INTA Ascasubi (EEA INTA Ascasubi), Ruta 3 Km 794, 8142, Hilario Ascasubi, Buenos Aires, Argentina"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6b09dfaa3f74",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Argentina?",
+      "evidence": {
+        "institution_id": "I114112103",
+        "institution_name": "Leibniz University Hannover",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Argentina\"",
+          "author country AR"
+        ],
+        "affiliation_examples": [
+          "Institute of Soil Science, Leibniz Universität Hannover, Herrenhäuser Straße 2, D-30419 Hannover, Germany",
+          "Instituto de Investigación e Ingeniería Ambiental (IIIA), CONICET-UNSAM, Escuela de Hábitat y Sostenibilidad (EHyS), Universidad Nacional de San Martín, San Mar"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f462b78a24a8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Argentina?",
+      "evidence": {
+        "institution_id": "I1317621060",
+        "institution_name": "Indian Institute of Technology Guwahati",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Argentina\"",
+          "author country AR"
+        ],
+        "affiliation_examples": [
+          "Department of Biosciences and Bioengineering, Indian Institute of Technology at Guwahati, Assam, India",
+          "Laboratory of Biosensors and Bioanalysis (LABB), Department of Biological Chemistry and IQUIBICEN, Faculty of Sciences, University of Buenos Aires and CONICET,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f8428d62f756",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Argentina?",
+      "evidence": {
+        "institution_id": "I223532165",
+        "institution_name": "University of Utah",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Argentina\""
+        ],
+        "affiliation_examples": [
+          "Instituto de Conservación de Ballenas, Ciudad Autónoma de Buenos Aires 1429, Argentina",
+          "Ocean Alliance, MA 01930, USA",
+          "School of Biological Sciences, University of Utah, UT 84112, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cf65b6cb90da",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Argentina?",
+      "evidence": {
+        "institution_id": "I2799719156",
+        "institution_name": "BirdLife International",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Argentina\""
+        ],
+        "affiliation_examples": [
+          "Programa Marino, Aves Argentinas and BirdLife International, Buenos Aires, Argentina"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d0bea6e9ea80",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Argentina?",
+      "evidence": {
+        "institution_id": "I2800102766",
+        "institution_name": "Idaho National Laboratory",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Argentina\"",
+          "author country AR"
+        ],
+        "affiliation_examples": [
+          "Facultad de Ingeniería, Universidad Nacional de Misiones (UNaM), Oberá, Misiones, Argentina",
+          "Idaho National Laboratory, 2525 Fremont Avenue, Idaho Falls, ID, 83415, United States",
+          "Programa de Celulosa y Papel (PROCYP), Instituto de Materiales de Misiones (Universidad Nacional de Misiones, UNaM - Consejo Nacional de Investigaciones Científ"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6e60423cbe6e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Argentina?",
+      "evidence": {
+        "institution_id": "I4210131160",
+        "institution_name": "Material Physics Center",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Argentina\"",
+          "author country AR"
+        ],
+        "affiliation_examples": [
+          "Universidad de Buenos Aires, Facultad de Ciencias Exactas y Naturales, Departamento de Física, Laboratorio de Polímeros y Materiales Compuestos, Buenos Aires, A"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9f089e33882c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Argentina?",
+      "evidence": {
+        "institution_id": "I4210150156",
+        "institution_name": "Global Flyway Network",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Argentina\""
+        ],
+        "affiliation_examples": [
+          "Global Flyway Network Sudamérica & Programa Humedales Fundación Inalafquen Pedro Morón 385 San Antonio Oeste 8520 Río Negro Argentina"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e885d378ac8a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Argentina?",
+      "evidence": {
+        "institution_id": "I4387153267",
+        "institution_name": "Instituto Nacional de Innovación Agraria",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Argentina\"",
+          "author country AR"
+        ],
+        "affiliation_examples": [
+          "Facultad de Ciencias Veterinarias, Universidad Nacional de La Pampa. General Pico, LP, Argentina",
+          "Instituto Nacional de Innovación Agraria de Perú"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9432adca699f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Argentina?",
+      "evidence": {
+        "institution_id": "I4405262879",
+        "institution_name": "Ocean Alliance",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Argentina\""
+        ],
+        "affiliation_examples": [
+          "Instituto de Conservación de Ballenas, Ciudad Autónoma de Buenos Aires 1429, Argentina",
+          "Ocean Alliance, MA 01930, USA",
+          "School of Biological Sciences, University of Utah, UT 84112, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4acc88892274",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Argentina?",
+      "evidence": {
+        "institution_id": "I47686490",
+        "institution_name": "Donostia International Physics Center",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Argentina\"",
+          "author country AR"
+        ],
+        "affiliation_examples": [
+          "Universidad de Buenos Aires, Facultad de Ciencias Exactas y Naturales, Departamento de Física, Laboratorio de Polímeros y Materiales Compuestos, Buenos Aires, A"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6d10e4b1aa3e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Argentina?",
+      "evidence": {
+        "institution_id": "I50441567",
+        "institution_name": "Universitat de les Illes Balears",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Argentina\"",
+          "author country AR"
+        ],
+        "affiliation_examples": [
+          "CIMAS (CONICET, UnComa, Rio Negro), Güemes 1030, San Antonio Oeste, Rio Negro, Argentina",
+          "FI-TRACE group, Department of Chemistry, University of the Balearic Islands, Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7f968526f317",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Argentina?",
+      "evidence": {
+        "institution_id": "I82951845",
+        "institution_name": "RMIT University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Argentina\""
+        ],
+        "affiliation_examples": [
+          "Canada Argentina Brazil Chile Colombia Peru Atlantic Ocean USA South Africa Japan Italy Australia Spain Portugal Croatia Slovenia",
+          "Global Artificial Mussel Pollution Watch Program, Australia",
+          "Nigeria Moorea Hawaii Rapa Nui Ecuador Galapagos Ethiopia Tanzania Tunisia Iran Antarctic Ocean France Belgium Poland Saudi Arabia Sweden Thailand Fiji Vanuatu"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-584be1e49559",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Argentina?",
+      "evidence": {
+        "institution_id": "I87216513",
+        "institution_name": "Michigan State University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Argentina\"",
+          "author country AR"
+        ],
+        "affiliation_examples": [
+          "Instituto de Materiales de Misiones, CONICET-UNaM, Posadas 3300, Misiones, Argentina",
+          "School of Packaging, Michigan State University, East Lansing, MI 48824, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0e7d5e031963",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Argentina?",
+      "evidence": {
+        "institution_id": "I177909021",
+        "institution_name": "Universidade Federal de São Carlos",
+        "works": 4,
+        "signals": [
+          "author country AR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4f8e3eb4bf72",
+      "kind": "institution_type",
+      "question": "Is this institution's type right?",
+      "evidence": {
+        "institution_id": "I4387152939",
+        "institution_name": "Academia Nacional de Ciencias Exactas Físicas y Naturales",
+        "works": 4
+      },
+      "current_value": "other",
+      "options": [
+        "education",
+        "government",
+        "nonprofit",
+        "facility",
+        "company",
+        "healthcare",
+        "archive",
+        "other",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bd4f21d01d9d",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W1523161301",
+        "title": "Estado poblacional, ecología y conservación del Petrel Gigante del Sur (Macronectes giganteus) en Argentina",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-29685b45e59d",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2124544621",
+        "title": "The use of recycled plastic in concrete: An alternative to reduce the ecological footprint",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-842cdd3a0629",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3015302438",
+        "title": "¿Qué estudiamos los ecólogos cuando investigamos los residuos plásticos en ambientes terrestres y dulceacuícolas de la Argentina?",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a46581fd56c3",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3041698067",
+        "title": "Mar del Plástico: una revisión del plástico en el mar",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-235a4d072e40",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3173124630",
+        "title": "Garbage Dump Use, Mortality, and Microplastic Exposure of Raptors in Ushuaia, Tierra Del Fuego Province, Southern Argentina",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-53d81da29baa",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3198192207",
+        "title": "Uso sostenible de materiales plásticos provenientes de residuos de aparatos eléctricos y electrónicos",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9dfd22266bbf",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4200325225",
+        "title": "Métodos para avaliação da exposição a poluentes plásticos em procellariiformes: revisão e padronização de protocolos",
+        "language": "pt"
+      },
+      "current_value": "language pt",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3faafdb65908",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4232069525",
+        "title": "Garbage Dump Use, Mortality, and Microplastic Exposure of Raptors in Ushuaia, Tierra Del Fuego Province, Southern Argentina",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-47a57642eacd",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4281751716",
+        "title": "Beneficios ambientales del reciclaje de residuos plásticos posconsumo para la producción de postes en Mendoza, Argentina",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-80c8ac1b18fa",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4320179952",
+        "title": "Producción de restos vegetales y descomposición de hojarasca foliar bajo distintas intensidades de corta en fajas en matorrales",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a978c2c746ea",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4405862592",
+        "title": "Aplicación de componentes constructivos en base a residuos reciclados. Caso: Arroyito, Córdoba.",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b5c083740210",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7117477368",
+        "title": "Residuos antropogénicos en uno de los principales pesqueros recreacionales marinos de la costa argentina: una aproximación socio-ecológica para su manejo",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fa075fff30d7",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7122509114",
+        "title": "On encrusted soil and mud: a preliminary phylogenetic analysis of the mud spider family Paratropididae Simon, 1889 (Araneae: Mygalomorphae) brings to light new species and genera",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f2b9a2c23d03",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7128682598",
+        "title": "Microplásticos y nanoplásticos en ateromas: ¿un nuevo factor de riesgo cardiovascular?",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-517706044c44",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7167659875",
+        "title": "Evaluación de propiedades mecánicas y térmicas en baldosas de hormigón con agregados de residuos plásticos (EPS y PEBD) ; Evaluation of mechanical and thermal properties of concrete tiles with recycled plastic aggregates (EPS and LDPE)",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-71f5ed86ab2a",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7217005931",
+        "title": "Utilización de Zeolitas Microporosas ZSM en el Reciclado Químico de Residuos Plásticos",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c8a691f94e2f",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7217305461",
+        "title": "BUENAS PRÁCTICAS DE CONSUMO SOSTENIBLE A NIVEL RESIDENCIAL: UN ENFOQUE EN LA REDUCCIÓN DE LAS EMISIONES DE CO2 Y GESTIÓN DE RESIDUOS PLÁSTICOS EN ARGENTINA",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8dadb07a4b95",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7218315629",
+        "title": "Morteros con adición de fibras recicladas: Evaluación del comportamiento",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

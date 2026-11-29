@@ -44,9 +44,6 @@ html:has(.gx) { scroll-padding-top: calc(60px + 52px + 12px); } /* header 60px, 
 /* Header (the landing's, on light) */
 .gx .top { position: sticky; top: 0; z-index: 30; height: 60px; display: flex; align-items: center; justify-content: space-between; gap: 16px;
   padding: 0 var(--pv-gut); padding-top: env(safe-area-inset-top, 0px); background: var(--pv-ground); border-bottom: 1px solid var(--pv-line); }
-.gx .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; white-space: nowrap; }
-.gx .brand circle { fill: var(--pv-gold); } .gx .brand line { stroke: var(--pv-gold); stroke-width: 1.4; stroke-linecap: round; }
-.gx .wm { font-weight: 700; letter-spacing: .09em; font-size: 18px; } .gx .wm b { color: var(--pv-coral-ink); }
 .gx .nav { display: flex; gap: 28px; align-items: center; }
 .gx .nav > a { text-decoration: none; display: inline-flex; align-items: center; min-height: 24px; } .gx .nav > a:hover { text-decoration: underline; }
 .gx .nav > a[aria-current] { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; }

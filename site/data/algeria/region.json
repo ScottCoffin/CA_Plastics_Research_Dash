@@ -1,0 +1,648 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "algeria",
+  "name": "Algeria",
+  "iso": "DZ",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 222,
+    "first_year": 2005,
+    "last_complete_year": 2025,
+    "works_with_pmid": 33
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1971,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1972,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1973,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1974,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1975,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1976,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1977,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1978,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1979,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1980,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1981,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1982,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1983,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1984,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1985,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1986,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1987,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1988,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1989,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1990,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1991,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1992,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1993,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1994,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1995,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1996,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1997,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1998,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1999,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2000,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2001,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2002,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2003,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2004,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2005,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2006,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2007,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2008,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2009,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2010,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2011,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2012,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2013,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2014,
+      "count": 5,
+      "partial": false
+    },
+    {
+      "year": 2015,
+      "count": 5,
+      "partial": false
+    },
+    {
+      "year": 2016,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2017,
+      "count": 6,
+      "partial": false
+    },
+    {
+      "year": 2018,
+      "count": 4,
+      "partial": false
+    },
+    {
+      "year": 2019,
+      "count": 7,
+      "partial": false
+    },
+    {
+      "year": 2020,
+      "count": 11,
+      "partial": false
+    },
+    {
+      "year": 2021,
+      "count": 16,
+      "partial": false
+    },
+    {
+      "year": 2022,
+      "count": 17,
+      "partial": false
+    },
+    {
+      "year": 2023,
+      "count": 26,
+      "partial": false
+    },
+    {
+      "year": 2024,
+      "count": 35,
+      "partial": false
+    },
+    {
+      "year": 2025,
+      "count": 40,
+      "partial": false
+    },
+    {
+      "year": 2026,
+      "count": 39,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 46
+    },
+    {
+      "id": "T12017",
+      "name": "Recycling and Waste Management Techniques",
+      "count": 19
+    },
+    {
+      "id": "T11847",
+      "name": "Recycled Aggregate Concrete Performance",
+      "count": 15
+    },
+    {
+      "id": "T12163",
+      "name": "Aerosol Filtration and Electrostatic Precipitation",
+      "count": 14
+    },
+    {
+      "id": "T10488",
+      "name": "Nanocomposite Films for Food Packaging",
+      "count": 12
+    },
+    {
+      "id": "T10687",
+      "name": "Innovative concrete reinforcement materials",
+      "count": 11
+    },
+    {
+      "id": "T10513",
+      "name": "Natural Fiber Reinforced Composites",
+      "count": 10
+    },
+    {
+      "id": "T10661",
+      "name": "biodegradable polymer synthesis and properties",
+      "count": 8
+    },
+    {
+      "id": "T10264",
+      "name": "Asphalt Pavement Performance Evaluation",
+      "count": 7
+    },
+    {
+      "id": "T11375",
+      "name": "Geotechnical Engineering and Soil Stabilization",
+      "count": 7
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I4210125514",
+      "name": "Université Djilali de Sidi Bel Abbès",
+      "ror": "https://ror.org/0378szg41",
+      "type": "education",
+      "works": 46
+    },
+    {
+      "id": "I187560010",
+      "name": "University of Béjaïa",
+      "ror": "https://ror.org/03yb2hp88",
+      "type": "education",
+      "works": 19
+    },
+    {
+      "id": "I98962006",
+      "name": "University of Skikda",
+      "ror": "https://ror.org/02571vj15",
+      "type": "education",
+      "works": 19
+    },
+    {
+      "id": "I157169809",
+      "name": "University of Sciences and Technology Houari Boumediene",
+      "ror": "https://ror.org/02kb89c09",
+      "type": "education",
+      "works": 17
+    },
+    {
+      "id": "I4210124230",
+      "name": "Université Mustapha Stambouli de Mascara",
+      "ror": "https://ror.org/02vqddp65",
+      "type": "education",
+      "works": 16
+    },
+    {
+      "id": "I108754898",
+      "name": "Badji Mokhtar-Annaba University",
+      "ror": "https://ror.org/03sf55932",
+      "type": "education",
+      "works": 14
+    },
+    {
+      "id": "I3124969661",
+      "name": "Université des Sciences et de la Technologie d'Oran Mohamed Boudiaf",
+      "ror": "https://ror.org/02nbj1r55",
+      "type": "education",
+      "works": 12
+    },
+    {
+      "id": "I40193446",
+      "name": "University Ferhat Abbas of Setif",
+      "ror": "https://ror.org/02rzqza52",
+      "type": "education",
+      "works": 11
+    },
+    {
+      "id": "I137407579",
+      "name": "Université Oran 1 Ahmed Ben Bella",
+      "ror": "https://ror.org/059et2b68",
+      "type": "education",
+      "works": 10
+    },
+    {
+      "id": "I233209018",
+      "name": "University of Abou Bekr Belkaïd",
+      "ror": "https://ror.org/00jsjm362",
+      "type": "education",
+      "works": 10
+    },
+    {
+      "id": "I125485651",
+      "name": "University Frères Mentouri Constantine 1",
+      "ror": "https://ror.org/017wv6808",
+      "type": "education",
+      "works": 9
+    },
+    {
+      "id": "I3121272148",
+      "name": "University of Boumerdes",
+      "ror": "https://ror.org/02dveg925",
+      "type": "education",
+      "works": 9
+    },
+    {
+      "id": "I4210110082",
+      "name": "École Nationale Polytechnique d'Oran",
+      "ror": "https://ror.org/02p97w646",
+      "type": "education",
+      "works": 9
+    },
+    {
+      "id": "I206961696",
+      "name": "University of Biskra",
+      "ror": "https://ror.org/05fr5y859",
+      "type": "education",
+      "works": 8
+    },
+    {
+      "id": "I4387153399",
+      "name": "University of Batna 2",
+      "ror": "https://ror.org/02yvp6477",
+      "type": "education",
+      "works": 8
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5057604581",
+      "name": "Amar Encadreur Tilmatine",
+      "works": 31
+    },
+    {
+      "id": "A5111613229",
+      "name": "Karim Medles",
+      "works": 12
+    },
+    {
+      "id": "A5072215476",
+      "name": "Seddik Touhami",
+      "works": 10
+    },
+    {
+      "id": "A5056741879",
+      "name": "Amel Gacem",
+      "works": 8
+    },
+    {
+      "id": "A5038741013",
+      "name": "Ahmed Soufiane Benosman",
+      "works": 7
+    },
+    {
+      "id": "A5070349686",
+      "name": "Wessim Aksa",
+      "works": 6
+    },
+    {
+      "id": "A5102393773",
+      "name": "Mohamed Mouli",
+      "works": 6
+    },
+    {
+      "id": "A5046505602",
+      "name": "Abdelber Bendaoud",
+      "works": 5
+    },
+    {
+      "id": "A5048302590",
+      "name": "Y. Senhadji",
+      "works": 5
+    },
+    {
+      "id": "A5063060023",
+      "name": "Mohamed Elmouloud Zelmat",
+      "works": 5
+    },
+    {
+      "id": "A5102984234",
+      "name": "Mohamed Miloudi",
+      "works": 5
+    },
+    {
+      "id": "A5002656893",
+      "name": "Noureddine Mahmoudi",
+      "works": 4
+    },
+    {
+      "id": "A5019096608",
+      "name": "Mohammed El-Mouloud Zelmat",
+      "works": 4
+    },
+    {
+      "id": "A5033985926",
+      "name": "Aicha Hadj Ali",
+      "works": 4
+    },
+    {
+      "id": "A5038117317",
+      "name": "Rabah Ouiddir",
+      "works": 4
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "FR",
+      "name": "France",
+      "works": 52
+    },
+    {
+      "iso": "SA",
+      "name": "Saudi Arabia",
+      "works": 15
+    },
+    {
+      "iso": "IT",
+      "name": "Italy",
+      "works": 11
+    },
+    {
+      "iso": "TN",
+      "name": "Tunisia",
+      "works": 11
+    },
+    {
+      "iso": "IN",
+      "name": "India",
+      "works": 9
+    },
+    {
+      "iso": "IQ",
+      "name": "Iraq",
+      "works": 9
+    },
+    {
+      "iso": "TR",
+      "name": "Türkiye",
+      "works": 8
+    },
+    {
+      "iso": "ES",
+      "name": "Spain",
+      "works": 7
+    },
+    {
+      "iso": "CN",
+      "name": "China",
+      "works": 5
+    },
+    {
+      "iso": "PT",
+      "name": "Portugal",
+      "works": 4
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in Algeria.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Algeria can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in Algeria.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Algeria can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in Algeria.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Algeria can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in Algeria.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Algeria can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from Algeria beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Algeria can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in Algeria.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Algeria can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}

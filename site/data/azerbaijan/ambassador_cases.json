@@ -1,0 +1,964 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-11-29T07:58:13Z",
+  "region": "azerbaijan",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 39,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 39,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-359b20895d66",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Azerbaijan?",
+      "evidence": {
+        "institution_id": "I137479271",
+        "institution_name": "Helmholtz Centre for Environmental Research",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Azerbaijan\"",
+          "author country AZ"
+        ],
+        "affiliation_examples": [
+          "Department of Biology, Leipzig University, 04103 Leipzig, Germany",
+          "Department of Biology, University of Leipzig, 04103 Leipzig, Germany",
+          "Department of Soil Ecology, UFZ-Helmholtz Centre for Environmental Research, 06120 Halle (Saale), Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3648b1a5e936",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Azerbaijan?",
+      "evidence": {
+        "institution_id": "I174731842",
+        "institution_name": "Islamia University of Bahawalpur",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Azerbaijan\"",
+          "author country AZ"
+        ],
+        "affiliation_examples": [
+          "Department of Agronomy, Faculty of Agriculture and Environment, The Islamia University of Bahawalpur, Bahawalpur, Pakistan",
+          "HDepartment of Agronomy, Faculty of Agriculture and Environment, The Islamia University of Bahawalpur, Bahawalpur, Punjab 63100, Pakistan",
+          "IDepartment of Life Sciences, Western Caspian University, Baku, Baku, Azerbaijan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-783139302747",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Azerbaijan?",
+      "evidence": {
+        "institution_id": "I926574661",
+        "institution_name": "Leipzig University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Azerbaijan\"",
+          "author country AZ"
+        ],
+        "affiliation_examples": [
+          "Department of Biology, Leipzig University, 04103 Leipzig, Germany",
+          "Department of Biology, University of Leipzig, 04103 Leipzig, Germany",
+          "Department of Soil Ecology, UFZ-Helmholtz Centre for Environmental Research, 06120 Halle (Saale), Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f6c9febe63bf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Azerbaijan?",
+      "evidence": {
+        "institution_id": "I103703290",
+        "institution_name": "Sakarya University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Azerbaijan\"",
+          "author country AZ"
+        ],
+        "affiliation_examples": [
+          "Faculty of Political Sciences, Department of Econometrics, Sakarya University, Esentepe Campus, Serdivan/Sakarya, Turkey",
+          "Faculty of Political Sciences, Department of Public Finance, Sakarya University, Esentepe Campus, Serdivan/Sakarya, Turkey",
+          "UNEC Research Methods Application Center, Azerbaijan State University of Economics (UNEC), Istiqlaliyyat Str. 6, Baku 1001, Azerbaijan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9789f9416bb9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Azerbaijan?",
+      "evidence": {
+        "institution_id": "I197347611",
+        "institution_name": "Korea University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Azerbaijan\"",
+          "author country AZ"
+        ],
+        "affiliation_examples": [
+          "Department of Mathematics, College of Science, Korea University, 145 Anam-ro, Seongbuk-gu, Seoul, 02841, South Korea",
+          "Department of Mathematics, Faculty of Science, Islamic University of Madinah, Madinah, 42351, Saudi Arabia",
+          "Engineered Biomaterials Research Center, Khazar University, Baku, Azerbaijan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7f293dd6388b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Azerbaijan?",
+      "evidence": {
+        "institution_id": "I38476204",
+        "institution_name": "Urmia University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Azerbaijan\""
+        ],
+        "affiliation_examples": [
+          "Department of Food Hygiene and Quality Control, Faculty of Veterinary Medicine, Urmia University, Urmia, West Azerbaijan, Iran"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c42e6844636d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Azerbaijan?",
+      "evidence": {
+        "institution_id": "I41832843",
+        "institution_name": "University of Tabriz",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Azerbaijan\""
+        ],
+        "affiliation_examples": [
+          "University of Tabriz, East Azerbaijan, Iran"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6c03b1d8bb6a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Azerbaijan?",
+      "evidence": {
+        "institution_id": "I5400463",
+        "institution_name": "Ghulam Ishaq Khan Institute of Engineering Sciences and Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Azerbaijan\"",
+          "author country AZ"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, Ghulam Ishaq Khan Institute of Engineering Sciences and Technology , Topi , Pakistan",
+          "Department of Civil Engineering, Ghulam Ishaq Khan Institute of Engineering Sciences and Technology, Topi, Pakistan",
+          "Western Caspian University , Baku , Azerbaijan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0c56bc43f756",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Azerbaijan?",
+      "evidence": {
+        "institution_id": "I79189158",
+        "institution_name": "University of Castilla-La Mancha",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Azerbaijan\"",
+          "author country AZ"
+        ],
+        "affiliation_examples": [
+          "Department of Applied Economics I, Universidad de Castilla-La Mancha, Ciudad Real, Castile-La Mancha, Spain",
+          "Department of Applied Economics, University of Castilla-La Mancha, Spain",
+          "Department of Digital technologies and Applied Informatics, Azerbaijan State University of Economics (UNEC), Baku, Azerbaijan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0f62f3a0a34e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Azerbaijan?",
+      "evidence": {
+        "institution_id": "I85461943",
+        "institution_name": "Saveetha University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Azerbaijan\"",
+          "author country AZ"
+        ],
+        "affiliation_examples": [
+          "Center for Global Health Research, Saveetha Medical College and Hospital, Saveetha Institute of Medical and Technical Sciences (SIMATS), Thandalam, Chennai, Tam",
+          "Department of Computer Science and Engineering, Faculty of Science and Information Technology, Daffodil International University, Daffodil Smart City, Birulia,",
+          "Department of Technical Sciences, Western Caspian University, AZ 1075, Baku, Azerbaijan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dbc4429493c8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Azerbaijan?",
+      "evidence": {
+        "institution_id": "I87673952",
+        "institution_name": "Erciyes University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Azerbaijan\"",
+          "author country AZ"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Faculty of Sciences, Erciyes University, Kayseri, Turkey",
+          "Nano BioAnalytical Chemistry Center (NBAC), Khazar University, Baku, Azerbaijan",
+          "Technology Research and Application Center (ERU-TAUM), Erciyes University, Kayseri, Turkey"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bc81cca435e0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Azerbaijan?",
+      "evidence": {
+        "institution_id": "I101840525",
+        "institution_name": "Piri Reis University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Azerbaijan\"",
+          "author country AZ"
+        ],
+        "affiliation_examples": [
+          "Faculty of Engineering and Natural Sciences, Bahcesehir University, Istanbul, Turkey",
+          "Faculty of Engineering and Natural Sciences, Istanbul Okan University, Istanbul, Turkey",
+          "Faculty of Science and Letters, Piri Reis University, Tuzla, Istanbul, Turkey"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-62fb1cce4810",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Azerbaijan?",
+      "evidence": {
+        "institution_id": "I107853901",
+        "institution_name": "Sahand University of Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Azerbaijan\""
+        ],
+        "affiliation_examples": [
+          "Biotechnology Research Center, Sahand University of Technology, Sahand New Town, Iran",
+          "Faculty of Chemical Engineering, Sahand University of Technology, P.O. Box: 51335-1996, Sahand New Town, East Azerbaijan, Iran"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9b12790c4124",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Azerbaijan?",
+      "evidence": {
+        "institution_id": "I128277893",
+        "institution_name": "Bahçeşehir University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Azerbaijan\"",
+          "author country AZ"
+        ],
+        "affiliation_examples": [
+          "Faculty of Engineering and Natural Sciences, Bahcesehir University, Istanbul, Turkey",
+          "Faculty of Engineering and Natural Sciences, Istanbul Okan University, Istanbul, Turkey",
+          "Faculty of Science and Letters, Piri Reis University, Tuzla, Istanbul, Turkey"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-42a1e420ffb7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Azerbaijan?",
+      "evidence": {
+        "institution_id": "I1293555014",
+        "institution_name": "Islamic Azad University of Tabriz",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Azerbaijan\""
+        ],
+        "affiliation_examples": [
+          "M.Sc. Department of Civil Engineering, East Azerbaijan Science and Research Branch, Islamic Azad University, Tabriz Branch, Tabriz, Iran"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7162b467ea7d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Azerbaijan?",
+      "evidence": {
+        "institution_id": "I130823665",
+        "institution_name": "Ural Federal University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Azerbaijan\"",
+          "author country AZ"
+        ],
+        "affiliation_examples": [
+          "Department of Nuclear and Renewable Energy, Ural Federal University Named after the First President of Russia Boris Yeltsin, Ekaterinburg, 620002, Russia",
+          "Department of Technical Sciences, Western Caspian University, Baku, AZ1033, Azerbaijan",
+          "Refrigeration &Air-condition Department, Technical Engineering College, The Islamic University, Najaf, Iraq"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c56e619b8185",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Azerbaijan?",
+      "evidence": {
+        "institution_id": "I137265801",
+        "institution_name": "Osmaniye Korkut Ata University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Azerbaijan\"",
+          "author country AZ"
+        ],
+        "affiliation_examples": [
+          "Osmaniye Korkut Ata University, Kadirli Vocational School, Department of Accounting and Taxation, Osmaniye, Turkey",
+          "UNEC Research Methods Application Center, Azerbaijan State University of Economics (UNEC), Istiqlaliyyat Str. 6, Baku 1001, Azerbaijan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bce586316e90",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Azerbaijan?",
+      "evidence": {
+        "institution_id": "I163205636",
+        "institution_name": "Tabriz University of Medical Sciences",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Azerbaijan\"",
+          "author country AZ"
+        ],
+        "affiliation_examples": [
+          "Food and Drug Safety Research Center, Tabriz University of Medical Sciences, Tabriz, Iran",
+          "Pharmaceutical Analysis Research Center, Tabriz University of Medical Sciences, Tabriz, Iran",
+          "Research Center of New Material and Green Chemistry, Khazar University, 41 Mehseti Street, Baku AZ1096, Azerbaijan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8e29c084247b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Azerbaijan?",
+      "evidence": {
+        "institution_id": "I200606013",
+        "institution_name": "Daffodil International University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Azerbaijan\"",
+          "author country AZ"
+        ],
+        "affiliation_examples": [
+          "Center for Global Health Research, Saveetha Medical College and Hospital, Saveetha Institute of Medical and Technical Sciences (SIMATS), Thandalam, Chennai, Tam",
+          "Department of Computer Science and Engineering, Faculty of Science and Information Technology, Daffodil International University, Daffodil Smart City, Birulia,",
+          "Department of Technical Sciences, Western Caspian University, AZ 1075, Baku, Azerbaijan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-25a0cfb7b6e9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Azerbaijan?",
+      "evidence": {
+        "institution_id": "I250383648",
+        "institution_name": "Izmir Kâtip Çelebi University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Azerbaijan\"",
+          "author country AZ"
+        ],
+        "affiliation_examples": [
+          "Faculty of Chemistry, Baku State University, Baku, Azerbaijan",
+          "Laboratory Chief, Laboratory, SOCAR, STAR Refinery, Izmir, Türkiye",
+          "Nanoscience and Nanotechnology Program, Institute of Natural Sciences, Izmir Katip Çelebi University, Izmir, Türkiye"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f50a20b80155",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Azerbaijan?",
+      "evidence": {
+        "institution_id": "I376670",
+        "institution_name": "Turkish Academy of Sciences",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Azerbaijan\"",
+          "author country AZ"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Faculty of Sciences, Erciyes University, Kayseri, Turkey",
+          "Nano BioAnalytical Chemistry Center (NBAC), Khazar University, Baku, Azerbaijan",
+          "Technology Research and Application Center (ERU-TAUM), Erciyes University, Kayseri, Turkey"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-32482a017c1e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Azerbaijan?",
+      "evidence": {
+        "institution_id": "I4068193",
+        "institution_name": "University of Belgrade",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Azerbaijan\"",
+          "author country AZ"
+        ],
+        "affiliation_examples": [
+          "College of Engineering, Yuan Ze University, Taoyuan, Taiwan",
+          "Department of Mechanics and Mathematics, Western Caspian University, Baku, Azerbaijan",
+          "Department of Operations Research and Statistics, Faculty of Organizational Sciences, University of Belgrade, Belgrade, Serbia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9d0918d333df",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Azerbaijan?",
+      "evidence": {
+        "institution_id": "I4210092610",
+        "institution_name": "VIZJA University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Azerbaijan\"",
+          "author country AZ"
+        ],
+        "affiliation_examples": [
+          "Department of Mathematics, College of Science, Korea University, 145 Anam-ro, Seongbuk-gu, Seoul, 02841, South Korea",
+          "Department of Mathematics, Faculty of Science, Islamic University of Madinah, Madinah, 42351, Saudi Arabia",
+          "Engineered Biomaterials Research Center, Khazar University, Baku, Azerbaijan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e4e7dadf0bf5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Azerbaijan?",
+      "evidence": {
+        "institution_id": "I4210141827",
+        "institution_name": "Universidad Ecotec",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Azerbaijan\"",
+          "author country AZ"
+        ],
+        "affiliation_examples": [
+          "Department of Applied Economics I, Universidad de Castilla-La Mancha, Ciudad Real, Castile-La Mancha, Spain",
+          "Department of Digital technologies and Applied Informatics, Azerbaijan State University of Economics (UNEC), Baku, Azerbaijan",
+          "Universidad Ecotec, Km. 13.5 Samborondón, Samborondón, Ecuador"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e17b3a8fd73d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Azerbaijan?",
+      "evidence": {
+        "institution_id": "I4210151290",
+        "institution_name": "Islamic University of Madinah",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Azerbaijan\"",
+          "author country AZ"
+        ],
+        "affiliation_examples": [
+          "Department of Mathematics, College of Science, Korea University, 145 Anam-ro, Seongbuk-gu, Seoul, 02841, South Korea",
+          "Department of Mathematics, Faculty of Science, Islamic University of Madinah, Madinah, 42351, Saudi Arabia",
+          "Engineered Biomaterials Research Center, Khazar University, Baku, Azerbaijan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ea6100629c13",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Azerbaijan?",
+      "evidence": {
+        "institution_id": "I4387152888",
+        "institution_name": "Arkın Yaratıcı Sanatlar ve Tasarım Üniversitesi",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Azerbaijan\"",
+          "author country AZ"
+        ],
+        "affiliation_examples": [
+          "ARUCAD Research Centre, Arkin University of Creative Arts and Design Northern Cyprus, Mersin 10 Turkey",
+          "National University of Science and Technology Politehnica Bucharest Pitesti Romania",
+          "UNEC Research Methods Application Center, Azerbaijan State University of Economics (UNEC) Baku Azerbaijan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-86e74d569645",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Azerbaijan?",
+      "evidence": {
+        "institution_id": "I4405259362",
+        "institution_name": "Islamic University of Najaf",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Azerbaijan\"",
+          "author country AZ"
+        ],
+        "affiliation_examples": [
+          "Department of Nuclear and Renewable Energy, Ural Federal University Named after the First President of Russia Boris Yeltsin, Ekaterinburg, 620002, Russia",
+          "Department of Technical Sciences, Western Caspian University, Baku, AZ1033, Azerbaijan",
+          "Refrigeration &Air-condition Department, Technical Engineering College, The Islamic University, Najaf, Iraq"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-aedc49f9d64d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Azerbaijan?",
+      "evidence": {
+        "institution_id": "I59738393",
+        "institution_name": "Gaziantep University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Azerbaijan\"",
+          "author country AZ"
+        ],
+        "affiliation_examples": [
+          "Department of Industrial Engineering, Gaziantep University, Gaziantep 27310, Türkiye",
+          "Department of Technical Sciences, Western Caspian University, Baku 1001, Azerbaijan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-97d585570f9a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Azerbaijan?",
+      "evidence": {
+        "institution_id": "I61641377",
+        "institution_name": "Universitatea Națională de Știință și Tehnologie Politehnica București",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Azerbaijan\"",
+          "author country AZ"
+        ],
+        "affiliation_examples": [
+          "ARUCAD Research Centre, Arkin University of Creative Arts and Design Northern Cyprus, Mersin 10 Turkey",
+          "National University of Science and Technology Politehnica Bucharest Pitesti Romania",
+          "UNEC Research Methods Application Center, Azerbaijan State University of Economics (UNEC) Baku Azerbaijan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3b44c411e3bd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Azerbaijan?",
+      "evidence": {
+        "institution_id": "I63072094",
+        "institution_name": "University of Portsmouth",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Azerbaijan\"",
+          "author country AZ"
+        ],
+        "affiliation_examples": [
+          "Azerbaijan State University of Economics (UNEC), Istiglaliyyat street 6, Istiglaliyyet 8, Baku, AZ Az1001, Azerbaijan",
+          "University of Portsmouth, University House, Winston Churchhill Avenue, Portsmouth, Hampshire PO1 2UP, United Kingdom"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f4c387aea26e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Azerbaijan?",
+      "evidence": {
+        "institution_id": "I65079550",
+        "institution_name": "Universiti Malaysia Perlis",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Azerbaijan\"",
+          "author country AZ"
+        ],
+        "affiliation_examples": [
+          "Center for Global Health Research, Saveetha Medical College and Hospital, Saveetha Institute of Medical and Technical Sciences (SIMATS), Thandalam, Chennai, Tam",
+          "Department of Computer Science and Engineering, Faculty of Science and Information Technology, Daffodil International University, Daffodil Smart City, Birulia,",
+          "Department of Technical Sciences, Western Caspian University, AZ 1075, Baku, Azerbaijan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7fd3b6ea72e7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Azerbaijan?",
+      "evidence": {
+        "institution_id": "I69050122",
+        "institution_name": "Near East University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Azerbaijan\"",
+          "author country AZ"
+        ],
+        "affiliation_examples": [
+          "Department of Mathematics, College of Science, Korea University, 145 Anam-ro, Seongbuk-gu, Seoul, 02841, South Korea",
+          "Department of Mathematics, Faculty of Science, Islamic University of Madinah, Madinah, 42351, Saudi Arabia",
+          "Engineered Biomaterials Research Center, Khazar University, Baku, Azerbaijan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3d7a35fc03cc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Azerbaijan?",
+      "evidence": {
+        "institution_id": "I95457486",
+        "institution_name": "University of California, Berkeley",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Azerbaijan\"",
+          "author country AZ"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, Azerbaijan State Oil and Industry University, Baku, Azerbaijan",
+          "Department of Chemical and Biomolecular Engineering, University of California Berkeley, Berkeley, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8b2813ee02d8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Azerbaijan?",
+      "evidence": {
+        "institution_id": "I96268669",
+        "institution_name": "Okan University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Azerbaijan\"",
+          "author country AZ"
+        ],
+        "affiliation_examples": [
+          "Faculty of Engineering and Natural Sciences, Bahcesehir University, Istanbul, Turkey",
+          "Faculty of Engineering and Natural Sciences, Istanbul Okan University, Istanbul, Turkey",
+          "Faculty of Science and Letters, Piri Reis University, Tuzla, Istanbul, Turkey"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-65389692e58c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Azerbaijan?",
+      "evidence": {
+        "institution_id": "I99908691",
+        "institution_name": "Yuan Ze University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Azerbaijan\"",
+          "author country AZ"
+        ],
+        "affiliation_examples": [
+          "College of Engineering, Yuan Ze University, Taoyuan, Taiwan",
+          "Department of Mechanics and Mathematics, Western Caspian University, Baku, Azerbaijan",
+          "Department of Operations Research and Statistics, Faculty of Organizational Sciences, University of Belgrade, Belgrade, Serbia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7fed90af0ca9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Azerbaijan?",
+      "evidence": {
+        "institution_id": "I204778367",
+        "institution_name": "Norwegian University of Science and Technology",
+        "works": 1,
+        "signals": [
+          "author country AZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4431a013db66",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Azerbaijan?",
+      "evidence": {
+        "institution_id": "I3132042963",
+        "institution_name": "Khujand State University",
+        "works": 1,
+        "signals": [
+          "author country AZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8383c0651dfa",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Azerbaijan?",
+      "evidence": {
+        "institution_id": "I4210097246",
+        "institution_name": "Rudny Industrial Institute",
+        "works": 1,
+        "signals": [
+          "author country AZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0f621b145a49",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Azerbaijan?",
+      "evidence": {
+        "institution_id": "I4405271395",
+        "institution_name": "Bukhara University of Innovations",
+        "works": 1,
+        "signals": [
+          "author country AZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,641 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "albania",
+  "name": "Albania",
+  "iso": "AL",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 40,
+    "first_year": 2017,
+    "last_complete_year": 2025,
+    "works_with_pmid": 7
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1971,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1972,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1973,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1974,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1975,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1976,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1977,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1978,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1979,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1980,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1981,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1982,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1983,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1984,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1985,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1986,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1987,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1988,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1989,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1990,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1991,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1992,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1993,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1994,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1995,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1996,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1997,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1998,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1999,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2000,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2001,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2002,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2003,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2004,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2005,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2006,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2007,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2008,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2009,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2010,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2011,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2012,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2013,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2014,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2015,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2016,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2017,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2018,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2019,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2020,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2021,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2022,
+      "count": 6,
+      "partial": false
+    },
+    {
+      "year": 2023,
+      "count": 5,
+      "partial": false
+    },
+    {
+      "year": 2024,
+      "count": 10,
+      "partial": false
+    },
+    {
+      "year": 2025,
+      "count": 8,
+      "partial": false
+    },
+    {
+      "year": 2026,
+      "count": 2,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 27
+    },
+    {
+      "id": "T12414",
+      "name": "Coastal and Marine Management",
+      "count": 2
+    },
+    {
+      "id": "T10171",
+      "name": "Biofuel production and bioconversion",
+      "count": 1
+    },
+    {
+      "id": "T10389",
+      "name": "Polymer crystallization and properties",
+      "count": 1
+    },
+    {
+      "id": "T10539",
+      "name": "Sustainable Supply Chain Management",
+      "count": 1
+    },
+    {
+      "id": "T10686",
+      "name": "Effects and risks of endocrine disrupting chemicals",
+      "count": 1
+    },
+    {
+      "id": "T10880",
+      "name": "Environmental Sustainability in Business",
+      "count": 1
+    },
+    {
+      "id": "T11528",
+      "name": "Lichen and fungal ecology",
+      "count": 1
+    },
+    {
+      "id": "T11585",
+      "name": "Exercise and Physiological Responses",
+      "count": 1
+    },
+    {
+      "id": "T11672",
+      "name": "Recycling and utilization of industrial and municipal waste in materials production",
+      "count": 1
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I68784830",
+      "name": "University of Tirana",
+      "ror": "https://ror.org/03g9v2404",
+      "type": "education",
+      "works": 23
+    },
+    {
+      "id": "I10017102",
+      "name": "Agricultural University of Tirana",
+      "ror": "https://ror.org/03k793y62",
+      "type": "education",
+      "works": 13
+    },
+    {
+      "id": "I273442994",
+      "name": "Aleksandër Moisiu University",
+      "ror": "https://ror.org/023p15505",
+      "type": "education",
+      "works": 8
+    },
+    {
+      "id": "I193184871",
+      "name": "Polytechnic University of Tirana",
+      "ror": "https://ror.org/05aec4025",
+      "type": "education",
+      "works": 6
+    },
+    {
+      "id": "I3130420675",
+      "name": "University of Vlora \"Ismail Qemali\"",
+      "ror": "https://ror.org/05ger6s34",
+      "type": "education",
+      "works": 3
+    },
+    {
+      "id": "I109705148",
+      "name": "European University of Tirana",
+      "ror": "https://ror.org/05r7c5x85",
+      "type": "education",
+      "works": 2
+    },
+    {
+      "id": "I3130488391",
+      "name": "University of Elbasan",
+      "ror": "https://ror.org/03c19jm06",
+      "type": "education",
+      "works": 2
+    },
+    {
+      "id": "I1283489935",
+      "name": "University of Medicine Tirana",
+      "ror": "https://ror.org/03y2x8717",
+      "type": "education",
+      "works": 1
+    },
+    {
+      "id": "I19990685",
+      "name": "Academy of Sciences of Albania",
+      "ror": "https://ror.org/016sx0y50",
+      "type": "facility",
+      "works": 1
+    },
+    {
+      "id": "I3129973386",
+      "name": "Fan Noli University",
+      "ror": "https://ror.org/03dy9v459",
+      "type": "education",
+      "works": 1
+    },
+    {
+      "id": "I4210145512",
+      "name": "Sports University of Tirana",
+      "ror": "https://ror.org/0563xp259",
+      "type": "education",
+      "works": 1
+    },
+    {
+      "id": "I4210156957",
+      "name": "University of Shkodra \"Luigj Gurakuqi\"",
+      "ror": "https://ror.org/05jsntm46",
+      "type": "education",
+      "works": 1
+    },
+    {
+      "id": "I4405271426",
+      "name": "Aldent University",
+      "ror": "https://ror.org/02dt6ta13",
+      "type": "education",
+      "works": 1
+    },
+    {
+      "id": "I6465868",
+      "name": "Canadian Institute of Technology",
+      "ror": "https://ror.org/007zp0p53",
+      "type": "education",
+      "works": 1
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5045450934",
+      "name": "Jerina Kolitari",
+      "works": 7
+    },
+    {
+      "id": "A5088492392",
+      "name": "Laura Gjyli",
+      "works": 7
+    },
+    {
+      "id": "A5023970838",
+      "name": "Valbona Aliko",
+      "works": 5
+    },
+    {
+      "id": "A5035556378",
+      "name": "Fundime Miri",
+      "works": 5
+    },
+    {
+      "id": "A5000890174",
+      "name": "Indrit Vozga",
+      "works": 2
+    },
+    {
+      "id": "A5004577579",
+      "name": "Flora Qarri",
+      "works": 2
+    },
+    {
+      "id": "A5027887644",
+      "name": "Arjana Ylli",
+      "works": 2
+    },
+    {
+      "id": "A5030850622",
+      "name": "Olta Çakaj",
+      "works": 2
+    },
+    {
+      "id": "A5034901484",
+      "name": "Mihallaq Qirjo",
+      "works": 2
+    },
+    {
+      "id": "A5050183076",
+      "name": "Ardian Maçi",
+      "works": 2
+    },
+    {
+      "id": "A5050643751",
+      "name": "Alda Osmeni",
+      "works": 2
+    },
+    {
+      "id": "A5053042275",
+      "name": "Pranvera Lazo",
+      "works": 2
+    },
+    {
+      "id": "A5058424210",
+      "name": "Rigers Bakiu",
+      "works": 2
+    },
+    {
+      "id": "A5075277341",
+      "name": "Vladimir Kasemi",
+      "works": 2
+    },
+    {
+      "id": "A5000655306",
+      "name": "Ferdinand Bego",
+      "works": 1
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "IT",
+      "name": "Italy",
+      "works": 9
+    },
+    {
+      "iso": "DE",
+      "name": "Germany",
+      "works": 6
+    },
+    {
+      "iso": "ES",
+      "name": "Spain",
+      "works": 4
+    },
+    {
+      "iso": "GR",
+      "name": "Greece",
+      "works": 3
+    },
+    {
+      "iso": "IN",
+      "name": "India",
+      "works": 3
+    },
+    {
+      "iso": "AT",
+      "name": "Austria",
+      "works": 2
+    },
+    {
+      "iso": "IR",
+      "name": "Iran",
+      "works": 2
+    },
+    {
+      "iso": "ME",
+      "name": "Montenegro",
+      "works": 2
+    },
+    {
+      "iso": "MK",
+      "name": "Macedonia",
+      "works": 2
+    },
+    {
+      "iso": "MX",
+      "name": "Mexico",
+      "works": 2
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in Albania.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Albania can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in Albania.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Albania can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in Albania.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Albania can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in Albania.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Albania can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from Albania beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Albania can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in Albania.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Albania can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}

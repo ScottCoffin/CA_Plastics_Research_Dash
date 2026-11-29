@@ -1,0 +1,136 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-11-29T07:44:58Z",
+  "region": "antigua-and-barbuda",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 5,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 5,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-7b5c62bfb79f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Antigua and Barbuda?",
+      "evidence": {
+        "institution_id": "I139559945",
+        "institution_name": "World Maritime University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Antigua and Barbuda\""
+        ],
+        "affiliation_examples": [
+          "Fisheries Division, Ministry of Agriculture, Fisheries and Barbuda Affairs St. John Antigua and Barbuda",
+          "Fisheries Division, Ministry of Foreign Affairs, Agriculture, Trade and Barbuda Affairs, St. John, Antigua and Barbuda",
+          "WMU-Sasakawa Global Ocean Institute, World Maritime University Malmö Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6d92729630bf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Antigua and Barbuda?",
+      "evidence": {
+        "institution_id": "I1308126019",
+        "institution_name": "National Oceanic and Atmospheric Administration",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Antigua and Barbuda\""
+        ],
+        "affiliation_examples": [
+          "Jumby Bay Hawksbill Project, Antigua, Antigua and Barbuda; National Research Council, Washington, DC, USA; NOAA Southwest Fisheries Science Center, La Jolla, Ca"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-078415622532",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Antigua and Barbuda?",
+      "evidence": {
+        "institution_id": "I197604219",
+        "institution_name": "National Academies of Sciences, Engineering, and Medicine",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Antigua and Barbuda\""
+        ],
+        "affiliation_examples": [
+          "Jumby Bay Hawksbill Project, Antigua, Antigua and Barbuda; National Research Council, Washington, DC, USA; NOAA Southwest Fisheries Science Center, La Jolla, Ca"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0efecbe608f8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Antigua and Barbuda?",
+      "evidence": {
+        "institution_id": "I33213144",
+        "institution_name": "University of Florida",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Antigua and Barbuda\""
+        ],
+        "affiliation_examples": [
+          "Jumby Bay Hawksbill Project, Antigua, Antigua and Barbuda; Department of Physiological Sciences, University of Florida, Gainesville, FL, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7eecbea82bef",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Antigua and Barbuda?",
+      "evidence": {
+        "institution_id": "I4210109599",
+        "institution_name": "NOAA National Marine Fisheries Service Southwest Fisheries Science Center",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Antigua and Barbuda\""
+        ],
+        "affiliation_examples": [
+          "Jumby Bay Hawksbill Project, Antigua, Antigua and Barbuda; National Research Council, Washington, DC, USA; NOAA Southwest Fisheries Science Center, La Jolla, Ca"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

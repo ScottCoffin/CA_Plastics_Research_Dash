@@ -1,0 +1,98 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-11-29T08:07:43Z",
+  "region": "belize",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 3,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 3,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-b394dec88ad5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Belize?",
+      "evidence": {
+        "institution_id": "I48840829",
+        "institution_name": "Tokyo University of Marine Science and Technology",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Belize\"",
+          "author country BZ"
+        ],
+        "affiliation_examples": [
+          "Department of Marine Biosciences, Tokyo University of Marine Science and Technology, 4 5-7, Konan, Minato-Ku, Tokyo, 108-8477, Japan",
+          "Faculty of Science and Technology, University of Belize, Hummingbird Avenue, Belmopan City, Belize",
+          "Science Department, Faculty of Science and Technology, University of Belize, Belmopan, Belize"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0c0595350dfb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Belize?",
+      "evidence": {
+        "institution_id": "I4210129319",
+        "institution_name": "University of the West Indies",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Belize\"",
+          "author country BZ"
+        ],
+        "affiliation_examples": [
+          "Basic Medical Sciences, Faculty of Medical Sciences University of the West Indies Mona Mona Jamaica",
+          "School of Medicine, University of Belize Belmopan Belize"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f49157611b97",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Belize?",
+      "evidence": {
+        "institution_id": "I44666525",
+        "institution_name": "University of the South Pacific",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Belize\"",
+          "author country BZ"
+        ],
+        "affiliation_examples": [
+          "ASchool of Agriculture, Geography, Environment, Oceans and Natural Sciences, The University of the South Pacific, Laucala Bay, Suva, Fiji",
+          "BScience Department, Faculty of Science & Technology, University of Belize, Central Campus, Belmopan, Belize",
+          "School of Agriculture, Geography, Environment, Oceans and Natural Sciences, The University of the South Pacific, Laucala Bay, Suva, Fiji"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

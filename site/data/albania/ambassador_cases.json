@@ -1,0 +1,169 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-11-29T07:38:25Z",
+  "region": "albania",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 6,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 6,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-f24bc82bc3f5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Albania?",
+      "evidence": {
+        "institution_id": "I92869138",
+        "institution_name": "BOKU University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Albania\"",
+          "author country AL"
+        ],
+        "affiliation_examples": [
+          "Department of Applied and Natural Sciences, Aleksander Moisiu University of Durres, Durres, Albania",
+          "Department of Aquaculture and Fishery, Laboratory of Fisheries and Aquaculture, Durres, Agricultural University of Tirana, Tirana, Albania",
+          "Department of Biology, University of Tirana, Tirana, Albania"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d0781f468d21",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Albania?",
+      "evidence": {
+        "institution_id": "I124793430",
+        "institution_name": "State University of Tetova",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Albania\"",
+          "author country AL"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Faculty of Natural Sciences and Mathematics, University of Tetovo, Macedonia",
+          "Department of Chemistry, Faculty of Natural Sciences and Mathematics, University of Tetovo, Macedonia; Department of Materials Science and Engineering Missouri",
+          "Department of Materials Science and Engineering Missouri University of Science and Technology Rolla Missouri USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-496531eb794d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Albania?",
+      "evidence": {
+        "institution_id": "I173304897",
+        "institution_name": "Universidad de Granada",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Albania\"",
+          "author country AL"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, University of Tirana, St. Bulevardi \"Zogu I\", 1001 Tirana, Albania",
+          "Research Group of Analytical Chemistry and Life Sciences, Department of Analytical Chemistry, Campus of Fuentenueva, University of Granada, E-18071 Granada, Spa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1e5cbc4c4f61",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Albania?",
+      "evidence": {
+        "institution_id": "I200763008",
+        "institution_name": "Justus-Liebig-Universität Gießen",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Albania\"",
+          "author country AL"
+        ],
+        "affiliation_examples": [
+          "Institute of Soil Science and Soil Conservation, Research Center for Biosystems, Land Use and Nutrition, Justus Liebig University, Giessen, Germany",
+          "Institute of Soil Science and Soil Conservation, Research Center for Biosystems, Land Use and Nutrition, Justus Liebig University, Giessen, Germany; Faculty of"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-01ff0aea3ff6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Albania?",
+      "evidence": {
+        "institution_id": "I20382870",
+        "institution_name": "Missouri University of Science and Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Albania\"",
+          "author country AL"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Faculty of Natural Sciences and Mathematics, University of Tetovo, Macedonia",
+          "Department of Chemistry, Faculty of Natural Sciences and Mathematics, University of Tetovo, Macedonia; Department of Materials Science and Engineering Missouri",
+          "Department of Materials Science and Engineering Missouri University of Science and Technology Rolla Missouri USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6dc6cdc7cd0e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Albania?",
+      "evidence": {
+        "institution_id": "I78768387",
+        "institution_name": "University of Prishtina",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Albania\""
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Engineering, Faculty of Civil Engineering, University of Prishtina, Prishtina, Albania"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

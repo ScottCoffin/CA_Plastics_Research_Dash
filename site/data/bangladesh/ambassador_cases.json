@@ -1,0 +1,3896 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-11-29T08:04:04Z",
+  "region": "bangladesh",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 162,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 162,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-477f66155d38",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I11701301",
+        "institution_name": "Griffith University",
+        "works": 35,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Department of Fisheries and Marine Science, Faculty of Science, Noakhali Science and Technology University, Noakhali, Bangladesh",
+          "Department of Fisheries and Marine Science, Noakhali Science and Technology University, Noakhali 3814, Bangladesh",
+          "Department of Fisheries and Marine Science, Noakhali Science and Technology University, Noakhali, 3814, Bangladesh"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b8494b73c146",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I189462010",
+        "institution_name": "Universiti Brunei Darussalam",
+        "works": 33,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Department of Fisheries and Marine Science, Faculty of Science, Noakhali Science and Technology University, Noakhali, Bangladesh",
+          "Department of Fisheries and Marine Science, Noakhali Science and Technology University, Noakhali-3814, Bangladesh",
+          "East Coast Environmental Research Institute, Universiti Sultan Zainal Abidin, Gong Badak Campus, 21300, Kuala Nerus, Terengganu Darul Iman, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-908f4f1925e4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I82951845",
+        "institution_name": "RMIT University",
+        "works": 19,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Canada Argentina Brazil Chile Colombia Peru Atlantic Ocean USA South Africa Japan Italy Australia Spain Portugal Croatia Slovenia",
+          "Department of Leather Engineering, Faculty of Mechanical Engineering, Khulna University of Engineering and Technology, Khulna, Bangladesh",
+          "Department of Mechanical Engineering, Rajshahi University of Engineering and Technology (RUET), Rajshahi, 6204 Bangladesh"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-965beb4a9793",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I72253084",
+        "institution_name": "Saitama University",
+        "works": 16,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Bangladesh Institute of Nuclear Agriculture (BINA), BAU Campus, Mymensingh 2202, Bangladesh",
+          "Department of Agricultural Chemistry, Faculty of Agriculture, Sher-e-Bangla Agricultural University, Dhaka 1207, Bangladesh",
+          "Department of Agricultural Chemistry, Sher-e-Bangla Agricultural University, Dhaka, Bangladesh"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-334903a6656c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I3124161356",
+        "institution_name": "University of South Bohemia in České Budějovice",
+        "works": 15,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Department of Aquatic Environment and Resource Management, Faculty of Fisheries and Marine Science, Sher-e-Bangla Agricultural University, Dhaka 1207, Banglades",
+          "Department of Biotechnology and Genetic Engineering, Noakhali Science and Technology University, Nokhali, 3814, Bangladesh",
+          "Department of Biotechnology and Genetic Engineering, Noakhali Science and Technology University, Nokhali, 3814, Bangladesh; University of South Bohemia in Ceske"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-88212fef0fa9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I19820366",
+        "institution_name": "Chinese Academy of Sciences",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Department of Agroforestry and Environmental Science, Sher-e-Bangla Agricultural University (SAU), Sher-e-Bangla nagar, Dhaka 1207, Bangladesh",
+          "Department of Aquaculture, Sylhet Agricultural University, Sylhet, 3100, Bangladesh",
+          "Department of Fisheries, Jamalpur Science and Technology University, Jamalpur 2012, Bangladesh"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ce51c246ca04",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I4210152558",
+        "institution_name": "South Bohemia research center of aquaculture and biodiversity of hydrocenoses",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Department of Aquatic Environment and Resource Management, Faculty of Fisheries and Marine Science, Sher-e-Bangla Agricultural University, Dhaka 1207, Banglades",
+          "Department of Oceanography, Noakhali Science and Technology University, Noakhali 3814, Bangladesh",
+          "Department of Oceanography, Noakhali Science and Technology University, Noakhali, 3814, Bangladesh"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5977b98b2878",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I51569856",
+        "institution_name": "Sultan Zainal Abidin University",
+        "works": 13,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Department of Fisheries and Marine Science, Faculty of Science, Noakhali Science and Technology University, Noakhali, Bangladesh",
+          "Department of Fisheries and Marine Science, Noakhali Science and Technology University, Noakhali 3814, Bangladesh",
+          "Department of Fisheries and Marine Science, Noakhali Science and Technology University, Noakhali, 3814, Bangladesh"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-536bbde0b4a2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I114017466",
+        "institution_name": "University of Technology Sydney",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Centre for Green Technology, School of Civil and Environmental Engineering, University of Technology Sydney, 15 Broadway, Sydney, NSW 2007, Australia",
+          "Department of Applied Chemistry and Chemical Engineering, University of Rajshahi, Rajshahi 6205, Bangladesh",
+          "Department of Mathematics, University of Dhaka, Dhaka 1000, Bangladesh"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d3e65520defe",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I4210165038",
+        "institution_name": "University of Chinese Academy of Sciences",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Center of Materials Science and Optoelectronics Engineering, University of Chinese Academy of Sciences, Beijing, 100039, China",
+          "Department of Agroforestry and Environmental Science, Sher-e-Bangla Agricultural University (SAU), Sher-e-Bangla nagar, Dhaka 1207, Bangladesh",
+          "Department of Aquaculture, Sylhet Agricultural University, Sylhet, 3100, Bangladesh"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-462faeb7e875",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I78757542",
+        "institution_name": "University of Newcastle Australia",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Department of Agricultural Chemistry, Dhaka, Bangladesh",
+          "Department of Agricultural Chemistry, Sher-e-Bangla Agricultural University, Dhaka, 1207, Bangladesh",
+          "Department of Applied Chemistry and Chemical Engineering, Islamic University, Kushtia 7003, Bangladesh"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d1714cb861e6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I82497590",
+        "institution_name": "Auburn University",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Auburn University, Auburn, USA",
+          "Department of Geology, University of Dhaka, Dhaka 1000, Bangladesh",
+          "Department of Geology, University of Dhaka, Dhaka, Bangladesh"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-08dc5c882262",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I165733156",
+        "institution_name": "University of Georgia",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Department of Agricultural and Applied Economics, University of Georgia, Athens, GA 30602, United States of America",
+          "Department of Economics, University of Barishal, Barishal-8254, Bangladesh",
+          "Department of Textile Engineering, Dhaka University of Engineering and Technology, Gazipur, Bangladesh"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-39bb942d7459",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I84339108",
+        "institution_name": "Sunway University",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Centre for Applied Physics and Radiation Technologies, School of Engineering and Technology, Sunway University, 47500 Bandar Sunway, Selangor, Malaysia",
+          "Centre for Applied Physics and Radiation Technologies, School of Engineering and Technology, Sunway University, 47500 Bandar Sunway, Selangor, Malaysia; Departm",
+          "Department of General Educational Development, Faculty of Science and Information Technology, Daffodil International University, DIU Rd, Dhaka 1341, Bangladesh"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-acbf564e7f04",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I102913810",
+        "institution_name": "Universiti Malaysia Pahang Al-Sultan Abdullah",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Faculty of Civil Engineering Technology, Universiti Malaysia Pahang Al-Sultan Abdullah (UMPSA), 26300 Kuantan, Pahang, Malaysia",
+          "Institute of River, Harbor and Environmental Science, Chittagong University of Engineering and Technology (CUET), 4349 Chattogram, Bangladesh"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6ec2f790a4fd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I130343225",
+        "institution_name": "Universiti Putra Malaysia",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Advanced Engineering Materials and Composite Research Centre (AEMC), Department of Mechanical and Manufacturing Engineering, Universiti Putra Malaysia, UPM Serd",
+          "Department of Bioprocess Technology, Faculty of Biotechnology and Biomolecular Sciences, Universiti Putra Malaysia, 43400 Serdang, Selangor, Malaysia",
+          "Microbiology and Industrial Irradiation Division, Institute of Food and Radiation Biology, Bangladesh Atomic Energy Commission, Dhaka 1000, Bangladesh"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6c1e6fa47f96",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I189196454",
+        "institution_name": "The University of Texas at Arlington",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Assistant Professor, Dept. of Civil Engineering, Bangladesh Univ. of Engineering and Technology, Dhaka, Bangladesh",
+          "Bangladesh Univ. of Engineering and Technology",
+          "Department of Civil Engineering, Bangladesh University of Engineering and Technology (BUET), Dhaka, Bangladesh"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-77e78b4cd1ab",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I191208505",
+        "institution_name": "Xiamen University",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Coastal and Ocean Management Institute, Xiamen University, Xiamen 361102, China; State Key Laboratory of Marine Environmental Science, Xiamen University, Xiamen",
+          "Coastal and Ocean Management Institute, Xiamen University, Xiamen, 361102, China",
+          "College of Environment and Ecology, Xiamen University, Xiamen, 361102, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-36d794a200f2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I85461943",
+        "institution_name": "Saveetha University",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Center for Global Health Research, Saveetha Medical College and Hospital, Saveetha Institute of Medical and Technical Sciences (SIMATS), Thandalam, Chennai, Tam",
+          "Department of Computer Science and Engineering, Faculty of Science and Information Technology, Daffodil International University, Daffodil Smart City, Birulia,",
+          "Department of Technical Sciences, Western Caspian University, AZ 1075, Baku, Azerbaijan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0d0569b4339d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I157696592",
+        "institution_name": "Universiti Malaysia Terengganu",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Centre for Environment and Sustainability, Presidency Education, Chittagong, 420, Bangladesh",
+          "Faculty of Fisheries and Food Science, Universiti Malaysia Terengganu, Terengganu, 21030, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2957fbc5ccb7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I166934088",
+        "institution_name": "Imo State University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Imo State University (IMSU), Imo State, Nigeria",
+          "Department of Environmental Technology, School of Environmental Science, Federal University of Technology, Owerri, P.M.B.1526, Imo State, Nigeria",
+          "Dept. of Agricultural Chemistry, Bangladesh Agricultural University, Mymensingh-2202, Bangladesh"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a6cd0cccf905",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I4576418",
+        "institution_name": "University of Technology Malaysia",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Centre for River and Coastal Engineering (CRCE), Universiti Teknologi Malaysia (UTM), 81310 Johor Bahru, Malaysia",
+          "Department of Soil Science, Patuakhali Science and Technology University, Dumki, Patuakhali 8602, Bangladesh",
+          "Environmental Assessment and Technology for Hazardous Waste Management Research Center, Faculty of Environmental Management, Prince of Songkla University, Songk"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b617e9c6dc4f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I131868736",
+        "institution_name": "Prince of Songkla University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Centre for River and Coastal Engineering (CRCE), Universiti Teknologi Malaysia (UTM), 81310 Johor Bahru, Malaysia",
+          "Department of Soil Science, Patuakhali Science and Technology University, Dumki, Patuakhali 8602, Bangladesh",
+          "Environmental Assessment and Technology for Hazardous Waste Management Research Center, Faculty of Environmental Management, Prince of Songkla University, Songk"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9d625b81d9e1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I137902535",
+        "institution_name": "North Carolina State University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Applied Chemistry and Chemical Engineering, University of Dhaka, Dhaka, Bangladesh",
+          "Bangladesh University of Engineering and Technology, Dhaka, Bangladesh",
+          "Department of Applied Chemistry and Chemical Engineering, University of Dhaka, Dhaka-1000, Bangladesh and Department of Biological and Agricultural Engineering,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7e7908219ce7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I158708052",
+        "institution_name": "Chulalongkorn University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Department of Marine Science, Faculty of Science, Chulalongkorn University, Bangkok, 10330, Thailand; Department of Oceanography, School of Physical Sciences, S",
+          "Department of Marine Sciences, Chulalongkorn University, Bangkok, 10330, Thailand; Department of Oceanography, Shahjalal University of Science & Technology, Syl"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b764bad4233e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I197347611",
+        "institution_name": "Korea University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "ABEx Bio-Research Center, Dhaka, Bangladesh",
+          "Begum Rokeya University, Rangpur, Bangladesh",
+          "Daffodil International University, Dhaka, Bangladesh"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-51dc2de0669e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I28407311",
+        "institution_name": "University of Manchester",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Department of Fabric Engineering, Faculty of Textile Engineering, Bangladesh University of Textiles (BUTEX), Dhaka 1208, Bangladesh",
+          "Department of Materials, The University of Manchester, Oxford Rd., Manchester M13 9PL, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-033d77585f83",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I4391767883",
+        "institution_name": "State Key Laboratory of Marine Environmental Science",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Coastal and Ocean Management Institute, Xiamen University, Xiamen 361102, China; State Key Laboratory of Marine Environmental Science, Xiamen University, Xiamen",
+          "Coastal and Ocean Management Institute, Xiamen University, Xiamen, 361102, China",
+          "College of Environment and Ecology, Xiamen University, Xiamen, 361102, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d8d768444e6b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I48840829",
+        "institution_name": "Tokyo University of Marine Science and Technology",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Department of Marine Biosciences, Tokyo University of Marine Science and Technology, 4-5-7 Konan, Minato-Ku, Tokyo, 108-8477, Japan",
+          "Fisheries and Marine Resource Technology Discipline, Khulna University, Khulna, 9208, Bangladesh",
+          "Fisheries and Marine Resource Technology Discipline, Khulna University, Sher-E-Bangla Road, Khulna, 9208, Bangladesh"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-45a9cb667aab",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I66867065",
+        "institution_name": "East China Normal University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "State Key Laboratory of Estuarine and Coastal Research, East China Normal University, Shanghai 200241, China; Institute of Marine Sciences, University of Chitta"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1f899fb5b285",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I74899385",
+        "institution_name": "Central Queensland University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Coastal Marine Ecosystem Research Centre, Central Queensland University, Gladstone, QLD 4680, Australia",
+          "Coastal Marine Ecosystems Research Centre (CMERC), Central Queensland University, QLD 4680, Australia",
+          "Laboratory of Aquatic Biodiversity and Ecophysiology, Department of Fish Biology and Genetics, Sylhet Agricultural University, Sylhet 3100, Bangladesh"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0bc4684e8ac3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I86987016",
+        "institution_name": "KTH Royal Institute of Technology",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Department of Civil and Environmental Engineering (CEE), Islamic University of Technology (IUT), Gazipur, Bangladesh",
+          "Department of Civil and Environmental Engineering (CEE), Islamic University of Technology, Gazipur 1704, Dhaka, Bangladesh",
+          "Department of Sustainable Development, Environmental Science and Engineering (SEED), School of Architecture and Built Environment, KTH Royal Institute of Techno"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-92acc51cc57d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I155781252",
+        "institution_name": "University of South Carolina",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Center for Environmental Nanoscience and Risk, Department of Environmental Health Sciences, Arnold School of Public Health, University of South Carolina, Columb",
+          "Department of Environmental Health Sciences, Arnold School of Public Health, University of South Carolina, Columbia, SC, 29208, USA",
+          "Department of Environmental Health Sciences, Arnold School of Public Health, University of South Carolina, Columbia, SC, United States"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-20032fc35bb8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I20231570",
+        "institution_name": "Peking University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "College of Urban and Environmental Sciences, Peking University, Beijing, China",
+          "Department of Agricultural Construction and Environmental Engineering, Sylhet Agricultural University, Sylhet, 3100, Bangladesh",
+          "Institute of Ocean Research, Peking University, Beijing 100871, China; College of Urban and Environmental Sciences, Peking University, Beijing 100871, China; De"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cbcebb6f3165",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I32625721",
+        "institution_name": "University of Saskatchewan",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Department of Biology, University of Saskatchewan, Saskatoon, SK, S7N 5E2, Canada; Department of Fisheries Management, Bangladesh Agricultural University, Mymen"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-486b956f6b54",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I4391768061",
+        "institution_name": "State Key Laboratory of Estuarine and Coastal Research",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "State Key Laboratory of Estuarine and Coastal Research, East China Normal University, Shanghai 200241, China; Institute of Marine Sciences, University of Chitta"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3e98ee792839",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I75881417",
+        "institution_name": "WorldFish",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Bangladesh\""
+        ],
+        "affiliation_examples": [
+          "Aquatic Food Biosciences, WorldFish, Dhaka, 1212, Bangladesh",
+          "Aquatic Food System, WorldFish, Dhaka, 1212, Bangladesh",
+          "Bioscience, WorldFish, Dhaka, 1212, Bangladesh"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-76d956a8ab26",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I101407740",
+        "institution_name": "Chandigarh University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Bangladesh\""
+        ],
+        "affiliation_examples": [
+          "Banophool Adibashi Green Heart College, Mirpur, Dhaka, Bangladesh",
+          "University Institute of Biotechnology, Chandigarh University, Mohali, Punjab, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8ecfd55b0ee8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I129604602",
+        "institution_name": "The University of Sydney",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Department of Geology, University of Dhaka, Dhaka-1000, Bangladesh",
+          "School of Geosciences, Faculty of Science, University of Sydney, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-00dc6b540b22",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I175532246",
+        "institution_name": "University of Eastern Finland",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "University of Chittagong, Institute of Forestry and Environmental Sciences, Chittagong, Bangladesh",
+          "University of Eastern Finland, Faculty of Science and Forestry, School of Forest Sciences, P.O. Box 111, FI-80101 Joensuu, Finland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ddd88571b0af",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I251424209",
+        "institution_name": "Universitat de Girona",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Bangladesh\""
+        ],
+        "affiliation_examples": [
+          "Bengal Institute - Architecture, Landscapes and Settlements, Dhaka, Bangladesh",
+          "Landscape Analysis and Management Laboratory, Department of Geography, University of Girona, Girona, Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-aa286b836544",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I31419693",
+        "institution_name": "Kyungpook National University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Bangladesh\""
+        ],
+        "affiliation_examples": [
+          "Bangladesh Academy for Rural Development (BARD), Kotbari, Cumilla, Bangladesh",
+          "Department of Soil Science, EXIM Bank Agricultural University Bangladesh (EBAUB), Chapinawabganj, Bangladesh",
+          "Department of Soil Science, EXIM Bank Agricultural University, Bangladesh (EBAUB), Chapainawabganj, Bangladesh"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a8051bbc92aa",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I31746571",
+        "institution_name": "UNSW Sydney",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Biosecurity Program, Kirby Institute, University of New South Wales, Sydney, NSW, 2052, Australia",
+          "Biosecurity Program, Kirby Institute, University of New South Wales, Sydney, NSW, 2052, Australia; Department of Applied Chemistry and Chemical Engineering, Noa",
+          "Centre for Sustainable Materials Research and Technology, UNSW, Sydney, NSW, 2052, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fe0327ab7848",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I55931168",
+        "institution_name": "Cukurova University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Bangladesh University of Textiles Department of Textile Engineering Management, Dhaka, Bangladesh",
+          "Cukurova University Department of Textile Engineering, Adana, Turkey",
+          "Department of Textile Engineering Cukurova University Adana Turkey cu.edu.tr"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2150e4b3b9d2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I67900169",
+        "institution_name": "Chung-Ang University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Bangladesh Fisheries Research Institute, Mymensingh 2201, Bangladesh",
+          "Bangladesh Fisheries Research Institute, Mymensingh, Bangladesh",
+          "Department of Fisheries and Marine Bioscience, Gopalganj Science and Technology University, Gopalganj, Bangladesh"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-beb3ea67f417",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I86467917",
+        "institution_name": "James Cook University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fc94ae247334",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I8991828",
+        "institution_name": "Pukyong National University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Bangladesh Fisheries Research Institute, Mymensingh 2201, Bangladesh",
+          "Department of Marine Bio-materials and Aquaculture, Pukyong National University, Busan, Republic of Korea"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d18acf756d39",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I96413208",
+        "institution_name": "Swinburne University of Technology Sarawak Campus",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Faculty of Engineering, Computing and Science, Swinburne University of Technology, Sarawak Campus, 93350 Kuching, Sarawak, Malaysia",
+          "Faculty of Engineering, Computing and Science, Swinburne University of Technology, Sarawak Campus, 93350 Kuching, Sarawak, Malaysia; International University of",
+          "International University of Business, Agriculture and Technology (IUBAT), Uttara, Dhaka 1230, Bangladesh"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f71a4d0b0835",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I108108428",
+        "institution_name": "Thammasat University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Begum Rokeya University, Rangpur, Bangladesh",
+          "Thammasat University, Pathum Thani, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ae6869eaf932",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I12315562",
+        "institution_name": "Texas Tech University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Department of Biological Science Texas Tech University Lubbock 79409 Texas USA ttu.edu",
+          "Department of Mathematics and Statistics, Texas Tech University, Lubbock, TX 79409, USA",
+          "Department of Mathematics, University of Dhaka, Dhaka 1000, Bangladesh"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ea65392c0d49",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I12832649",
+        "institution_name": "Gachon University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Shahjalal University of Science and Technology, Sylhet 3114, Bangladesh; Research Center for Green Energy Systems, Department of Mechan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f62f0e7dffe2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I128956969",
+        "institution_name": "Texas Christian University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental & Sustainability Sciences, Texas Christian University, TCU Box 298835, Fort Worth, TX, 76129, USA",
+          "Department of Environmental Science and Technology, Jashore University of Science and Technology, Jashore, 7408, Bangladesh",
+          "Department of Environmental Science and Technology, Jashore University of Science and Technology, Jashore, 7408, Bangladesh; Department of Environmental & Susta"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6b296723c0ef",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I129801699",
+        "institution_name": "University of Tasmania",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Bangladesh\""
+        ],
+        "affiliation_examples": [
+          "Bioscience, WorldFish, Dhaka, 1212, Bangladesh",
+          "Institute for Marine and Antarctic Studies, University of Tasmania, Hobart, 7053, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-88fa0149c26b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I132735039",
+        "institution_name": "University of Debrecen",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Department of Botany, University of Dhaka, Dhaka 1000, Bangladesh",
+          "Department of Ecology, University of Debrecen, Egyetem tér 1, 4032 Debrecen, Hungary",
+          "Department of Environmental Science and Management, North South University, Dhaka 1229, Bangladesh"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2def2994134b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I1334329717",
+        "institution_name": "World Bank",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Bangladesh\""
+        ],
+        "affiliation_examples": [
+          "Isabela Foundation, House-13, Road-15 (new) 28 (old), Dhanmondi R/A, Dhaka 1209, Bangladesh",
+          "Isabela Foundation, House-13, Road-15 (new) 28 (old), Dhanmondi R/A, Dhaka 1209, Bangladesh; The World Bank, Plot # E-32 Agargaon, Sher-e-Bangla Nagar, Dhaka 12",
+          "Isabella Foundation, House- 13, Road- 15 (new) 28 (old), Dhanmondi R/A, Dhaka 1209, Bangladesh"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0f1bf6f8e84c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I16443873",
+        "institution_name": "Federal University of Technology Owerri",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Imo State University (IMSU), Imo State, Nigeria",
+          "Department of Environmental Technology, School of Environmental Science, Federal University of Technology, Owerri, P.M.B.1526, Imo State, Nigeria",
+          "Dept. of Agricultural Chemistry, Bangladesh Agricultural University, Mymensingh-2202, Bangladesh"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-851eec9c0424",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I181326427",
+        "institution_name": "Donghua University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "College of Textiles, Donghua University, Shanghai 201620, China",
+          "College of Textiles, Donghua University, Shanghai, 201620, China",
+          "Department of Fabric Engineering, Bangladesh University of Textiles, Dhaka 1208, Bangladesh"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f17a7e6907cb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I185261750",
+        "institution_name": "University of Toronto",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Bangladesh\""
+        ],
+        "affiliation_examples": [
+          "Center for Research in Environment, iGen and Livelihood (CREGL), Sylhet, Bangladesh",
+          "Institute of Forestry and Conservation, John H Daniels Faculty of Architecture Landscape and Design, University of Toronto, Toronto, ON, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bcb2b3c1974e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I38538140",
+        "institution_name": "Asian Institute of Technology",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Department of Mechanical Engineering, Rajshahi University of Engineering & Technology, Rajshahi 6204, Bangladesh",
+          "Department of Mechanical Engineering, Rajshahi University of Engineering and Technology, Rajshahi 6204, Bangladesh",
+          "Energy Field of Study, School of Environment, Resources and Development, Asian Institute of Technology, Pathumthani 12120, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3c95aafe0f2d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I47508984",
+        "institution_name": "Imperial College London",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Department of Biochemistry and Molecular Biology, Shahjalal University of Science and Technology, Sylhet, 3114, Bangladesh",
+          "National Heart and Lung Institute, Imperial College London, Sir Alexander Fleming Building, London, SW7 2AZ, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3dd8fb6568ae",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I63072094",
+        "institution_name": "University of Portsmouth",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-47dc3b18705f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I7882870",
+        "institution_name": "University of Glasgow",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Department of Fisheries, Bangladesh",
+          "School of Biodiversity, One Health and Veterinary Medicine, University of Glasgow, Glasgow, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fc7fa56341db",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I84218800",
+        "institution_name": "University of California, Davis",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Fish Conservation and Culture Lab, Biological & Agricultural Engineering, University of California, Davis, CA, USA",
+          "Fish Conservation and Culture Lab, Biological & Agricultural Engineering, University of California, Davis, USA",
+          "Fisheries and Marine Resource Technology Discipline, Khulna University, Khulna, 9208, Bangladesh"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-835b096d9bc8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I885383172",
+        "institution_name": "National University of Malaysia",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Institute of Radiation and Polymer Technology, AERE, Bangladesh Atomic Energy Commission (BAEC)",
+          "Space Science Centre (ANGKASA), Universiti Kebangsaan Malaysia, 43600 Bangi, Selangor Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-32965c41f683",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I103635307",
+        "institution_name": "University of California, Riverside",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, Bangladesh University of Engineering and Technology, Dhaka-1000, Bangladesh",
+          "Department of Chemical and Environmental Engineering, University of California, Riverside, CA 92507, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3ebd3bf67d8d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I111277659",
+        "institution_name": "Chonnam National University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Department of Food Processing and Preservation, Hajee Mohammad Danesh Science and Technology University, Dinajpur, Bangladesh",
+          "Department of Integrative Food, Bioscience and Biotechnology, College of Agriculture and Life Sciences, Chonnam National University, Gwangju, Republic of Korea"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-54188d2a1bed",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I117942362",
+        "institution_name": "Western Illinois University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Department of Biological Sciences, Western Illinois University, Macomb, Illinois, USA",
+          "Laboratory of Fish Ecophysiology, Department of Fisheries Management, Bangladesh Agricultural University, Mymensingh 2202, Bangladesh"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1074658fb5b8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I1285399213",
+        "institution_name": "Oxfam",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Bangladesh\""
+        ],
+        "affiliation_examples": [
+          "Oxfam in Bangladesh, Dhaka 1213, Bangladesh"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4e74bdf0aec2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I1295614966",
+        "institution_name": "Helen Keller International",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Bangladesh\""
+        ],
+        "affiliation_examples": [
+          "Helen Keller International, Dhaka 1212, Bangladesh",
+          "Helen Keller International, Dhaka, 1212, Bangladesh"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-eecc4da8f5e9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I1315501941",
+        "institution_name": "International Organization for Migration",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Bangladesh\""
+        ],
+        "affiliation_examples": [
+          "International Organization for Migration (IOM), Regional Office, Cox’sBazar 4700, Bangladesh"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f9c148885cc5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I1327163397",
+        "institution_name": "State University of New York",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, State University of New York College of Environmental Science and Forestry, USA",
+          "Laboratory of Fish Ecophysiology, Department of Fisheries Management, Bangladesh Agricultural University, Mymensingh 2202, Bangladesh"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f5f0c0b725f7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I138925566",
+        "institution_name": "Ewha Womans University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "ABEx Bio-Research Center, Dhaka, Bangladesh",
+          "ABEx Bio-Research Center, East Azampur, Dhaka, 1230, Bangladesh",
+          "ABEx Bio-Research Center, East Azampur, Dhaka, 1230, Bangladesh; Graduate School of Pharmaceutical Sciences, College of Pharmacy, Ewha Womans University, Seoul,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a94f4e96ef9c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I143593769",
+        "institution_name": "East China University of Science and Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Department of Soil Science, University of Chittagong, Chittagong 4331, Bangladesh",
+          "State Environmental Protection Key Laboratory of Environmental Risk Assessment and Control on Chemical Process, East China University of Science and Technology,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b62da92cc8c8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I146399215",
+        "institution_name": "University of Tsukuba",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Directorate of Secondary and Higher Education (DSHE), Ministry of Education, Dhaka 1000, Bangladesh",
+          "Graduate School of Science and Technology, University of Tsukuba, Tsukuba 305-8572, Japan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dab9769babb1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I146429904",
+        "institution_name": "Incheon National University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "ABEx Bio-Research Center, East Azampur, Dhaka, 1230, Bangladesh",
+          "Department of Marine Science, College of Natural Sciences & Research Institute of Basic Sciences, Incheon National University, Incheon, 22012, Republic of Korea"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5e8ad8a13917",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I154425047",
+        "institution_name": "University of Alberta",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Alma Mater Department of Economics, University of Dhaka, Dhaka, Bangladesh",
+          "Department of Resource Economics and Environmental Sociology, University of Alberta, Edmonton, AB, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c456675890e7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I155093810",
+        "institution_name": "University of Idaho",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Science and Disaster Management, Noakhali Science and Technology University, Noakhali 3814, Bangladesh",
+          "Department of Environmental Science and Disaster Management, Noakhali Science and Technology University, Noakhali 3814, Bangladesh; Department of Natural Resour",
+          "Department of Natural Resource and Society, University of Idaho, Moscow, ID 83844, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-57da103059d8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I157349981",
+        "institution_name": "SUNY College of Environmental Science and Forestry",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, State University of New York College of Environmental Science and Forestry, USA",
+          "Laboratory of Fish Ecophysiology, Department of Fisheries Management, Bangladesh Agricultural University, Mymensingh 2202, Bangladesh"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-edea48823735",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I1629065",
+        "institution_name": "Central Michigan University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Bangladesh University of Professionals 2 , BRAC University 3 , Central Michigan University"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ee1bf4187522",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I165143802",
+        "institution_name": "The University of Queensland",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          ". Environmental Health and WASH, Health System and Population Studies Division, icddr,b, Dhaka 1212, Bangladesh",
+          "Bangladesh Council of Scientific and Industrial Research (BCSIR), Dhaka, Bangladesh",
+          "Children's Health and Environment Program, Child Health Research Centre University of Queensland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-916a555610a6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I174025329",
+        "institution_name": "University of the Sunshine Coast",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Centre for Bioinnovation, University of the Sunshine Coast, Sunshine Coast, QLD 4556, Australia",
+          "Centre for Bioinnovation, University of the Sunshine Coast, Sunshine Coast, QLD, Australia",
+          "Laboratory of Aquatic Biodiversity and Ecophysiology, Department of Fish Biology and Genetics, Sylhet Agricultural University, Sylhet, Bangladesh"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8fd914ccf349",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I176790772",
+        "institution_name": "Murdoch University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Algae Innovation Hub, School of Environmental and Conservation Sciences, Murdoch University, Perth, Australia",
+          "Department of Aquaculture, Chattogram Veterinary and Animal Sciences University, Chattogram, Bangladesh"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8c658601e7d4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I192398990",
+        "institution_name": "Zagazig University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Academy Seamen's Training School",
+          "Department of Oceanography, University of Chittagong, Chattogram, Bangladesh",
+          "Professor of Soil Chemistry, Fac-ulty of Agriculture, Benha University, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-55988b64fc37",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I205349734",
+        "institution_name": "Hokkaido University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Hokkaido University, Japan",
+          "Laboratory of Environmental Health and Ecotoxicology, Department of Environmental Sciences, Jahangirnagar University, Dhaka, Bangladesh"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4702af7816c0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I32021983",
+        "institution_name": "Christian-Albrechts-Universität zu Kiel",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Department of Agroforestry & Environmental Science Sylhet Agricultural University Sylhet Bangladesh",
+          "Institute of Plant Nutrition and Soil Science Kiel University Kiel Germany",
+          "Institute of Plant Nutrition and Soil Science, Christian-Albrechts-Universität zu Kiel, 24118, Kiel, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b8aa663d2908",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I32597200",
+        "institution_name": "Ghent University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Flemish Institute for Technological Research (VITO), Business Unit Separation and Conversion Technology, Boeretang 200, 2400 Mol, Belgium",
+          "Ghent University, Department of Biosystems Engineering, Coupure Links 653, 9000 Gent, Belgium",
+          "Shahjalal University of Science and Technology, Department of Chemical Engineering and Polymer Science, Sylhet 3114, Bangladesh"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-67b3fc4072e5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I33821262",
+        "institution_name": "Lincoln University - Pennsylvania",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Department of Textile Engineering Faculty of Engineering Daffodil International University Dhaka People’s Republic of Bangladesh",
+          "Department of Textile Engineering, Faculty of Engineering, Daffodil International University, Dhaka 1216, Bangladesh",
+          "Ivory V. Nelson Center for the Sciences Department of Chemistry and Physics Lincoln University Oxford Pennsylvania USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f62856b39bc4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I4210103685",
+        "institution_name": "South China Sea Institute Of Oceanology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Department of Aquaculture, Sylhet Agricultural University, Sylhet, 3100, Bangladesh",
+          "Key Laboratory of Tropical Marine Biological Resources and Ecology, South China Sea Institute of Oceanology, Chinese Academy of Sciences, Guangzhou, 510301, Chi",
+          "University of Chinese Academy of Science, Beijing, 100049, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-455c63a137fe",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I4210119942",
+        "institution_name": "Wuhan Textile University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "State Key Laboratory of New Textile Materials and Advanced Processing Technologies, School of Textile Science and Engineering, Wuhan Textile University, Wuhan 4"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-694b61a4e1da",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I4210133958",
+        "institution_name": "Universidad Técnica de Manabí",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Department of Geography and Environment, Jahangirnagar University, Savar, Dhaka-1342, Bangladesh",
+          "Universidad Técnica de Manabí. Facultad de Ciencias Veterinarias. Departamento de Acuicultura, Pesca y Recursos Naturales Renovables. Grupo de Investigación en"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7d27b4b8f5f5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I4394709165",
+        "institution_name": "Institute for Marine and Antarctic Studies",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Bangladesh\""
+        ],
+        "affiliation_examples": [
+          "Bioscience, WorldFish, Dhaka, 1212, Bangladesh",
+          "Institute for Marine and Antarctic Studies, University of Tasmania, Hobart, 7053, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ee7320f5e3ea",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I4405291642",
+        "institution_name": "Centre for Bioinnovation",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Centre for Bioinnovation, University of the Sunshine Coast, Sunshine Coast, QLD 4556, Australia",
+          "Centre for Bioinnovation, University of the Sunshine Coast, Sunshine Coast, QLD, Australia",
+          "Laboratory of Aquatic Biodiversity and Ecophysiology, Department of Fish Biology and Genetics, Sylhet Agricultural University, Sylhet, Bangladesh"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4bfb70a4af52",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I4528857",
+        "institution_name": "University of Kuala Lumpur",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Army Institute of Business Administration (Army IBA) , Savar Cantonment College , N5 , Savar Cantonment , Dhaka -Aricha Hwy , Savar 1344 , Bangladesh",
+          "Department of Business Administration , Infrastructure University of Kuala Lumpur , Jalan Ikram , Kajang , 43000 , Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3ac868d5ba13",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I47818738",
+        "institution_name": "Sultan Qaboos University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Department of Fisheries, Jamalpur Science and Technology University, Melandah, Jamalpur 2012, Bangladesh",
+          "Department of Marine Science and Fisheries, College of Agricultural and Marine Sciences, Sultan Qaboos University, Al-Khod, Muscat 123, Oman"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c869b9dfd826",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I52099693",
+        "institution_name": "University of York",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Department of Soil, Water and Environment, University of Dhaka, Dhaka 1000, Bangladesh",
+          "Economics, University of Dhaka, Dhaka, Bangladesh",
+          "Environment and Geography Department, University of York, York, YO10 5NG, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b6d93a11a540",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I54383971",
+        "institution_name": "EcoHealth Alliance",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "EcoHealth Alliance, New York, NY 10001-2320, USA",
+          "EcoHealth Alliance, New York, NY, 10001-2320, USA",
+          "Institute of Epidemiology, Disease Control and Research (IEDCR), Dhaka 1212, Bangladesh"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-21057b2559d4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I55240360",
+        "institution_name": "Yeungnam University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Department of Biotechnology, Yeungnam University, Gyeongsan 38541, Republic of Korea",
+          "Department of Genetic Engineering and Biotechnology, University of Rajshahi, Rajshahi 6205, Bangladesh"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-04b9b5682f6e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I74656192",
+        "institution_name": "University of Göttingen",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Bangladesh\""
+        ],
+        "affiliation_examples": [
+          "Center for Research in Environment, iGen and Livelihood (CREGL), Sylhet, Bangladesh",
+          "Department of Tropical and International Forestry, Faculty of Forest Sciences and Forest Ecology, Georg-August-University Göttingen, Göttingen, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5b99b64d8c52",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I76130692",
+        "institution_name": "Zhejiang University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Faculty of Agricultural Sciences, Bangabondhu Sheikh Mujibur Rahman Science and Technology University, Gopalga, Bangladesh",
+          "Ministry of Education (MOE) Key Laboratory of Environmental Remediation and Ecosystem Health, College of Environmental and Resources Science, Zhejiang Universit"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-db98eb2e7597",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I8692664",
+        "institution_name": "University of Oklahoma",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry and Biochemistry, The University of Oklahoma, Norman, OK, 73019, USA",
+          "Department of Microbiology and Hygiene, Faculty of Veterinary Science, Bangladesh Agricultural University, Mymensingh, 2202, Bangladesh",
+          "Stephenson Life Sciences Research Center, The University of Oklahoma, Norman, OK, 73019, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8d28c265f092",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I112862951",
+        "institution_name": "University of Messina",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Academy Seamen's Training School",
+          "Department of Oceanography, University of Chittagong, Chattogram, Bangladesh",
+          "Professor of Soil Chemistry, Fac-ulty of Agriculture, Benha University, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9379cac9fd28",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I123387679",
+        "institution_name": "Uppsala University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          ". Environmental Health and WASH, Health System and Population Studies Division, icddr,b, Dhaka 1212, Bangladesh",
+          "Environmental Health and WASH Health System and Population Studies Division icddr,",
+          "Global Health and Migration Unit, Department of Women's and Children's Health, Uppsala University, Uppsala, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fc06104a7a3a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I125749732",
+        "institution_name": "Western University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Bangladesh\""
+        ],
+        "affiliation_examples": [
+          "Department of Epidemiology and Biostatistics, Western University, London, N6G 2M1, Canada",
+          "Environment and Sustainability Research Initiative, Khulna, 9208, Bangladesh"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-220674257ccd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I1294671590",
+        "institution_name": "Centre National de la Recherche Scientifique",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "International Center for Ocean Governance (ICOG), University of Dhaka, Bangladesh",
+          "Université de Toulouse, LEGOS (IRD/CNES/CNRS/UT), Toulouse, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1b9bf10ed3f9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I141568987",
+        "institution_name": "Hong Kong Baptist University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "David C Lam Institute for East-West Studies, Hong Kong Baptist University, Kowloon, Hong Kong",
+          "Department of Development Studies, Daffodil International University, Dhaka 1216, Bangladesh",
+          "Department of Geography, Hong Kong Baptist University, Kowloon, Hong Kong"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9431f116d26d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I143923087",
+        "institution_name": "Sultan Idris Education University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Department of Development Studies, Daffodil International University, Dhaka, 1216, Bangladesh",
+          "Department of Geography and Environment, Faculty of Human Science, Sultan Idris Education University, Tanjong Malim, 35900, Perak, Malaysia",
+          "Sultan Idris Education University"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-15a3f219d255",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I161057412",
+        "institution_name": "University of New Hampshire",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Bangladesh Institute of Nuclear Agriculture (BINA), BAU Campus, Mymensingh-2202, Bangladesh",
+          "Department of Agricultural Construction and Environmental Engineering, Sylhet Agricultural University, Sylhet-3100, Bangladesh",
+          "Department of Agriculture, Nutrition, and Food Systems, University of New Hampshire, 129 Main Street, Durham, NH, 03824, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f6b295934597",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I16471300",
+        "institution_name": "Manipur University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Department of Biochemistry, Manipur University Canchipur, Imphal 795003, India",
+          "Department of Biochemistry, Manipur University, Imphal 795003, India",
+          "Edited by Dr. Md. Fakruddin, North South University, Bangladesh,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ce3badfa56b7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I167383011",
+        "institution_name": "Henan University of Science and Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Department of Agricultural Chemistry, Sylhet Agricultural University, Sylhet-3100, Bangladesh",
+          "Key Laboratory of Integrated Research in Food and Agriculture (IRFA), Sylhet Agricultural University, Sylhet-3100, Bangladesh"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-eef9d1738555",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I201448701",
+        "institution_name": "University of Washington",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Department of Fish Biology and Genetics, Bangladesh Agricultural University, Mymesningh, Bangladesh",
+          "School of Aquatic and Fishery Sciences, University of Washington, Seattle, Washington, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-900f87677ae6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I207547235",
+        "institution_name": "Benha University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Academy Seamen's Training School",
+          "Department of Oceanography, University of Chittagong, Chattogram, Bangladesh",
+          "Professor of Soil Chemistry, Fac-ulty of Agriculture, Benha University, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2066ebde4e58",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I219193219",
+        "institution_name": "Purdue University West Lafayette",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Department of Agricultural & Biological Engineering, Purdue University, West Lafayette, IN 47907, USA",
+          "Department of Fisheries Management, Bangladesh Agricultural University, Mymensingh 2202, Bangladesh"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5bafe9c1e122",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I2799850029",
+        "institution_name": "Dongguan University of Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Department of Agricultural Construction and Environmental Engineering, Sylhet Agricultural University, Sylhet, 3100, Bangladesh",
+          "MOE Laboratory for Earth Surface Processes, College of Urban and Environmental Sciences, Peking University, Beijing, China",
+          "School of Environment and Civil Engineering, Dongguan University of Technology, Dongguan, Guangdong, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2fd78815898c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I2802326326",
+        "institution_name": "The University of Texas Rio Grande Valley",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Science and Management, North South University, Bashundhara, Dhaka 1229, Bangladesh",
+          "Department of Environmental Science and Management, North South University, Bashundhara, Dhaka 1229, Bangladesh; School of Earth, Environmental and Marine Scien",
+          "School of Earth, Environmental and Marine Sciences, University of Texas – Rio Grande Valley, Brownsville, TX 78520, United States"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a11099030378",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I29894533",
+        "institution_name": "Charles Darwin University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Science, Bangladesh University of Professionals (BUP), Dhaka, Bangladesh",
+          "Department of Project Management, Charles Darwin University, Sydney, NSW, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-39a5233c8e78",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I3130874397",
+        "institution_name": "Western Caspian University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Center for Global Health Research, Saveetha Medical College and Hospital, Saveetha Institute of Medical and Technical Sciences (SIMATS), Thandalam, Chennai, Tam",
+          "Department of Computer Science and Engineering, Faculty of Science and Information Technology, Daffodil International University, Daffodil Smart City, Birulia,",
+          "Department of Technical Sciences, Western Caspian University, AZ 1075, Baku, Azerbaijan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-04453b93c3da",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I35928602",
+        "institution_name": "Kyung Hee University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Department of Agronomy, Faculty of Agriculture, Sher-e-Bangla Agricultural University, Sher-e-Bangla Nagar, Dhaka 1207, Bangladesh",
+          "Kyung Hee University, 26 Kyungheedae-ro, Dongdaemun-gu, Seoul 02447, Republic of Korea"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-830015646254",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I39534123",
+        "institution_name": "Gwangju Institute of Science and Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Centre for Green Technology, School of Civil and Environmental Engineering, University of Technology Sydney, 15 Broadway, Sydney, NSW 2007, Australia",
+          "Department of Applied Chemistry and Chemical Engineering, University of Rajshahi, Rajshahi 6205, Bangladesh",
+          "School of Material Science and Engineering, Gwangju Institute of Science and Technology, Gwangju 61005, Republic of Korea"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-957fbe72bc5a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I40120149",
+        "institution_name": "University of Oxford",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Department of Zoology, University of Dhaka, Dhaka 1000, Bangladesh",
+          "Department of Zoology, University of Dhaka, Dhaka 1000, Bangladesh; Nature-based Solutions Initiative, Department of Zoology, University of Oxford, Oxford OX1 3",
+          "Nature-based Solutions Initiative, Department of Zoology, University of Oxford, Oxford OX1 3SZ, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3646529b6923",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I4210089584",
+        "institution_name": "Institute of Hydrobiology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Department of Fisheries, Jamalpur Science and Technology University, Jamalpur 2012, Bangladesh",
+          "The State Key Laboratory of Freshwater Ecology and Biotechnology, The Key Laboratory of Aquatic Biodiversity and Conservation of Chinese Academy of Sciences, In",
+          "University of Chinese Academy of Sciences, Beijing 100049, PR China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a032e367b257",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I4210112630",
+        "institution_name": "Laboratoire d’Études en Géophysique et Océanographie Spatiales",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "International Center for Ocean Governance (ICOG), University of Dhaka, Bangladesh",
+          "Université de Toulouse, LEGOS (IRD/CNES/CNRS/UT), Toulouse, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4f0353725026",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I4210125267",
+        "institution_name": "Kuala Lumpur University of Science & Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Army Institute of Business Administration (Army IBA) , Savar Cantonment College , N5 , Savar Cantonment , Dhaka -Aricha Hwy , Savar 1344 , Bangladesh",
+          "Department of Business Administration , Infrastructure University of Kuala Lumpur , Jalan Ikram , Kajang , 43000 , Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-76e7afc8fa68",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I4210129130",
+        "institution_name": "Asian Development Bank",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Bangladesh\""
+        ],
+        "affiliation_examples": [
+          "Asian Development Bank, Bangladesh Resident Mission, Sher-e-Bangla Nagar, Dhaka, 1207, Bangladesh"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c4dd3e2bef38",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I4210138982",
+        "institution_name": null,
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Bangladesh\""
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f4e6889de0ce",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I4210143074",
+        "institution_name": "National Space Agency",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Institute of Radiation and Polymer Technology, AERE, Bangladesh Atomic Energy Commission (BAEC)",
+          "Space Science Centre (ANGKASA), Universiti Kebangsaan Malaysia, 43600 Bangi, Selangor Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-04d944b6641b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I4210155611",
+        "institution_name": "Ministry of Water Resources of the People's Republic of China",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Bangladesh\""
+        ],
+        "affiliation_examples": [
+          "Assistant Engineer, Water Resources Planning Organization (WARPO), Ministry of water resources, People’s Republic of Bangladesh"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9b8667fdf038",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I4210165448",
+        "institution_name": "Agricultural Research Center",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Academy Seamen's Training School",
+          "Department of Oceanography, University of Chittagong, Chattogram, Bangladesh",
+          "Professor of Soil Chemistry, Fac-ulty of Agriculture, Benha University, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fd6350773474",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I4210165559",
+        "institution_name": "Institute of Soil Science",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Department of Agroforestry and Environmental Science, Sher-e-Bangla Agricultural University (SAU), Sher-e-Bangla nagar, Dhaka 1207, Bangladesh",
+          "State Key Laboratory of Soil and Sustainable Agriculture, Institute of Soil Science, Chinese Academy of Sciences, Nanjing 210008, China",
+          "University of Chinese Academy of Sciences, Beijing 100049, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fcef36d88fcc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I4387152754",
+        "institution_name": "State Key Laboratory of Freshwater Ecology and Biotechnology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Department of Fisheries, Jamalpur Science and Technology University, Jamalpur 2012, Bangladesh",
+          "The State Key Laboratory of Freshwater Ecology and Biotechnology, The Key Laboratory of Aquatic Biodiversity and Conservation of Chinese Academy of Sciences, In",
+          "University of Chinese Academy of Sciences, Beijing 100049, PR China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fe44f1816b40",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I4387155039",
+        "institution_name": "New Valley University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Academy Seamen's Training School",
+          "Department of Oceanography, University of Chittagong, Chattogram, Bangladesh",
+          "Professor of Soil Chemistry, Fac-ulty of Agriculture, Benha University, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-70b6856e4b32",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I4391767712",
+        "institution_name": "State Key Laboratory of Soil and Sustainable Agriculture",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Department of Agroforestry and Environmental Science, Sher-e-Bangla Agricultural University (SAU), Sher-e-Bangla nagar, Dhaka 1207, Bangladesh",
+          "State Key Laboratory of Soil and Sustainable Agriculture, Institute of Soil Science, Chinese Academy of Sciences, Nanjing 210008, China",
+          "University of Chinese Academy of Sciences, Beijing 100049, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fd356bbe8a21",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I4394709116",
+        "institution_name": "UNSW Canberra",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Department of Mechanical and Production Engineering, Ahsanullah University of Science and Technology, Dhaka 1208, Bangladesh",
+          "School of Systems and Computing, University of New South Wales, Canberra, ACT 2610, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-23b751f4009b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I43968019",
+        "institution_name": "Karlstad University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Center for Societal Risk Research (CSR), Karlstad University, Sweden",
+          "Environmental Science Discipline, Khulna University, Khulna-9208, Bangladesh"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-47ecd92cce56",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I4405258862",
+        "institution_name": "Université de Toulouse",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "International Center for Ocean Governance (ICOG), University of Dhaka, Bangladesh",
+          "Université de Toulouse, LEGOS (IRD/CNES/CNRS/UT), Toulouse, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-501d7ec37ccb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I4405258879",
+        "institution_name": "Kirby Institute",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Biosecurity Program, Kirby Institute, University of New South Wales, Sydney, NSW, 2052, Australia",
+          "Biosecurity Program, Kirby Institute, University of New South Wales, Sydney, NSW, 2052, Australia; Department of Applied Chemistry and Chemical Engineering, Noa",
+          "Department of Applied Chemistry and Chemical Engineering, Noakhali Science and Technology University, Noakhali, 3814, Bangladesh"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dfefa94100c1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I44461941",
+        "institution_name": "University of Houston",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Faculty of Science, University of Dhaka, Dhaka, 1000, Bangladesh",
+          "Department of Earth & Atmospheric Sciences, University of Houston, 4800 Calhoun Road, Houston, TX, 77204, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6854f5ecf859",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I44854399",
+        "institution_name": "University of Southern Mississippi",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Environment and Sustainability Research Initiative, Khulna, 9208, Bangladesh",
+          "Environmental Science Discipline, Life Science School, Khulna University, Khulna, 9208, Bangladesh",
+          "School of Ocean Science and Engineering, The University of Southern Mississippi, Mississippi, 39564, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-004a13d8f692",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I5681781",
+        "institution_name": "The University of Adelaide",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Department of Oceanography, Noakhali Science and Technology University, Noakhali, 3814, Bangladesh",
+          "School of Physics, Chemistry and Earth Sciences, Faculty of Sciences, Engineering and Technology, The University of Adelaide, Adelaide, SA, 5005, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5b754513f887",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I63772739",
+        "institution_name": "Florida Atlantic University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering , Bangladesh University of Engineering and Technology , Bangladesh",
+          "Department of Civil, Environmental and Geomatics Engineering , Florida Atlantic University , 777 Glades Road , SU 80 , Boca Raton , FL 33431-0991 , USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3dafd35d7ad4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I65079550",
+        "institution_name": "Universiti Malaysia Perlis",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Center for Global Health Research, Saveetha Medical College and Hospital, Saveetha Institute of Medical and Technical Sciences (SIMATS), Thandalam, Chennai, Tam",
+          "Department of Computer Science and Engineering, Faculty of Science and Information Technology, Daffodil International University, Daffodil Smart City, Birulia,",
+          "Department of Technical Sciences, Western Caspian University, AZ 1075, Baku, Azerbaijan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4fb003cb3794",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I68522396",
+        "institution_name": "Flemish Institute for Technological Research",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Flemish Institute for Technological Research (VITO), Business Unit Separation and Conversion Technology, Boeretang 200, 2400 Mol, Belgium",
+          "Ghent University, Department of Biosystems Engineering, Coupure Links 653, 9000 Gent, Belgium",
+          "Shahjalal University of Science and Technology, Department of Chemical Engineering and Polymer Science, Sylhet 3114, Bangladesh"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4f3036fcd302",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I75027704",
+        "institution_name": "University of Tennessee at Knoxville",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Science, Bangladesh University of Professionals (BUP), Dhaka, Bangladesh",
+          "Department of Geography and Sustainability, University of Tennessee, Knoxville, TN, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-77448e695e07",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I79156528",
+        "institution_name": "Universiti Tenaga Nasional",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "College of Graduate Studies , Universiti Tenaga Nasional (UNITEN) , Jalan IKRAM-UNITEN , Kajang , 43000 , Selangor , Malaysia",
+          "Department of Business Administration , University of Asia Pacific , Green Road , Dhaka , Bangladesh"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9e1be14173bb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I82880672",
+        "institution_name": "Beihang University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Department of Agricultural Construction and Environmental Engineering, Faculty of Agricultural Engineering and Technology Sylhet Agricultural University Sylhet",
+          "Hangzhou International Innovation Institute Beihang University Hangzhou China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-560f9cbeca10",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I859038795",
+        "institution_name": "Virginia Tech",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Department of Applied Chemistry and Chemical Engineering, Faculty of Engineering, Bangabandhu Sheikh Mujibur Rahman Science and Technology University, Gopalganj",
+          "Department of Chemistry, Virginia Polytechnic Institute and State University, Blacksburg, Virginia 24061, United States"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-65986acc31cd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I87482320",
+        "institution_name": "University of Management and Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Department of Textile Engineering, Daffodil International University (DIU), Daffodil Smart City, Birulia 1216, Dhaka, Bangladesh",
+          "Department of Textile Engineering, Daffodil International University (DIU), Daffodil Smart City, Birulia, Dhaka 1216, Bangladesh",
+          "Department of Textile and Apparel Science, University of Management and Technology, Lahore 54770, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3b4f1df164d3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I90871651",
+        "institution_name": "University of Toledo",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Bangladesh\"",
+          "author country BD"
+        ],
+        "affiliation_examples": [
+          "Department of Geography and Planning, The University of Toledo, Toledo, OH, 43606 USA",
+          "Department of Oceanography, University of Dhaka, Dhaka, Bangladesh, 1000"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c67a6ddce020",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I82952536",
+        "institution_name": "King Khalid University",
+        "works": 29,
+        "signals": [
+          "author country BD"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-50ddbf0426b4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I131155284",
+        "institution_name": "Alagappa University",
+        "works": 9,
+        "signals": [
+          "author country BD"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8a283c83dafb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I204722609",
+        "institution_name": "Queen's University",
+        "works": 6,
+        "signals": [
+          "author country BD"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f169a10b89b5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I335036346",
+        "institution_name": "Hemchandracharya North Gujarat University",
+        "works": 5,
+        "signals": [
+          "author country BD"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c06566d2797a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I124055696",
+        "institution_name": "University of Copenhagen",
+        "works": 3,
+        "signals": [
+          "author country BD"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5bc395e9ef98",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I14243506",
+        "institution_name": "Hong Kong Polytechnic University",
+        "works": 3,
+        "signals": [
+          "author country BD"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-50c2c996780e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I150263970",
+        "institution_name": "Jagannath University",
+        "works": 2,
+        "signals": [
+          "author country BD"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b4c77ee67918",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I905180023",
+        "institution_name": "Eastern University",
+        "works": 2,
+        "signals": [
+          "author country BD"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-727698038da0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I4210108695",
+        "institution_name": "Gheorghe Asachi Technical University of Iași",
+        "works": 1,
+        "signals": [
+          "author country BD"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dd257eaaa5cb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I4210119068",
+        "institution_name": "University of South Asia",
+        "works": 1,
+        "signals": [
+          "author country BD"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-299cafe4503c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I4210135468",
+        "institution_name": "East–West University",
+        "works": 1,
+        "signals": [
+          "author country BD"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2bb67893f976",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I4210149706",
+        "institution_name": "New College",
+        "works": 1,
+        "signals": [
+          "author country BD"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e5253ac0c221",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I4210159891",
+        "institution_name": "Institute of Biomedical and Genetic Engineering",
+        "works": 1,
+        "signals": [
+          "author country BD"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8871dd331507",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I76569877",
+        "institution_name": "Southeast University",
+        "works": 1,
+        "signals": [
+          "author country BD"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-143083293220",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bangladesh?",
+      "evidence": {
+        "institution_id": "I96908189",
+        "institution_name": "Xinjiang University",
+        "works": 1,
+        "signals": [
+          "author country BD"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

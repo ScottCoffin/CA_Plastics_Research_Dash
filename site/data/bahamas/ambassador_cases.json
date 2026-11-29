@@ -1,0 +1,115 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-11-29T08:00:02Z",
+  "region": "bahamas",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 4,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 4,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-f1bf8b46107b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bahamas?",
+      "evidence": {
+        "institution_id": "I129902397",
+        "institution_name": "Dalhousie University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Bahamas\""
+        ],
+        "affiliation_examples": [
+          "Bahamas Plastic Movement, Eleuthera, The Bahamas",
+          "Marine Affairs Program, Dalhousie University, Halifax, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-38dd99874248",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bahamas?",
+      "evidence": {
+        "institution_id": "I139559945",
+        "institution_name": "World Maritime University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Bahamas\""
+        ],
+        "affiliation_examples": [
+          "Bahamas Plastic Movement, Eleuthera, The Bahamas",
+          "Closing the Circle: Marine Debris, Sargassum and Marine Spatial Planning Programme, World Maritime University, Malmö, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-543c46227585",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bahamas?",
+      "evidence": {
+        "institution_id": "I52418104",
+        "institution_name": "Universidade Federal do Paraná",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Bahamas\"",
+          "author country BS"
+        ],
+        "affiliation_examples": [
+          "Associação MarBrasil, Pontal do Paraná, Brazil",
+          "Programa de Pós-graduação em Zoologia, Universidade Federal do Paraná, Curitiba, Brazil",
+          "The Cape Eleuthera Institute, Eleuthera, Bahamas"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-588c5844ed5d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bahamas?",
+      "evidence": {
+        "institution_id": "I4210088717",
+        "institution_name": "University of the West Indies",
+        "works": 1,
+        "signals": [
+          "author country BS"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

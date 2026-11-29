@@ -34,17 +34,10 @@ html:has(.plv) { scroll-behavior: smooth; }
   transition: background .3s, color .3s, border-color .3s;
 }
 .plv-top.on-dark { background: var(--pv-night); color: var(--pv-on-dark); border-color: var(--pv-on-dark-line); }
-.plv-brand { display: flex; align-items: center; gap: 10px; text-decoration: none; white-space: nowrap; }
-.plv-mark circle { fill: var(--pv-gold); }
-.plv-mark line { stroke: var(--pv-gold); stroke-width: 1.4; stroke-linecap: round; }
 .plv-top.on-dark .plv-mark circle { fill: var(--pv-sun); }
 .plv-top.on-dark .plv-mark line { stroke: var(--pv-sun); }
-.plv-wm { font-weight: 700; letter-spacing: .09em; font-size: 18px; }
-.plv-wm b { font-weight: 700; color: var(--pv-coral-ink); }
 .plv-top.on-dark .plv-wm b { color: var(--pv-coral); }
 .plv-nav { display: flex; gap: 28px; align-items: center; font-size: 15px; }
-.plv-nav a { text-decoration: none; }
-.plv-nav a:hover { text-decoration: underline; }
 .plv-btn {
   font: inherit; font-size: 15px; border: 1px solid var(--pv-ink); background: var(--pv-paper); color: var(--pv-ink);
   padding: 8px 14px; cursor: pointer; display: inline-flex; gap: 8px; align-items: center;

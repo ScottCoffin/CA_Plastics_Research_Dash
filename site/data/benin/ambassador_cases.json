@@ -1,0 +1,979 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-11-29T08:09:32Z",
+  "region": "benin",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 40,
+    "institution_type": 0,
+    "local_language_relevance": 2,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 40,
+    "institution_type": 0,
+    "local_language_relevance": 2,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-63b819131480",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Benin?",
+      "evidence": {
+        "institution_id": "I6406202",
+        "institution_name": "University of Benin",
+        "works": 41,
+        "signals": [
+          "affiliation mentions \"Benin\""
+        ],
+        "affiliation_examples": [
+          ". Delta University, Amassoma, Bayelsa State, Nigeria. 278p",
+          "Bioresources Valorization Laboratory, Department of Chemical Engineering, University of Benin, Benin City, Nigeria",
+          "College of Education, Mosogar"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-29e72bf96a95",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Benin?",
+      "evidence": {
+        "institution_id": "I19820366",
+        "institution_name": "Chinese Academy of Sciences",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Benin\"",
+          "author country BJ"
+        ],
+        "affiliation_examples": [
+          "CAS Key Laboratory of Urban Pollutant Conversion, Fujian Key Laboratory of Watershed Ecology, Institute of Urban Environment, Chinese Academy of Sciences, Xiame",
+          "CAS Key Laboratory of Urban Pollutant Conversion, Fujian Key Laboratory of WatershedEcology, Institute of Urban Environment, Chinese Academy of Sciences, Xiamen",
+          "CAS Key Laboratory of Urban Pollutant Conversion, Institute of Urban Environment, Chinese Academy of Sciences, Xiamen, 361021, China; Faculty of Sciences and Te"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3e7f371edf8c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Benin?",
+      "evidence": {
+        "institution_id": "I191208505",
+        "institution_name": "Xiamen University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Benin\"",
+          "author country BJ"
+        ],
+        "affiliation_examples": [
+          "College of the Environment & Ecology, Xiamen University, Xiamen 361102, China",
+          "College of the Environment & Ecology, Xiamen University, Xiamen, 361102, China",
+          "College of the Environment & Ecology, Xiamen University, Xiamen, 361102, China; Fujian Key Laboratory of Coastal Pollution Prevention and Control, Xiamen Univer"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-38aad4502835",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Benin?",
+      "evidence": {
+        "institution_id": "I4210119653",
+        "institution_name": "Institute of Urban Environment",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Benin\"",
+          "author country BJ"
+        ],
+        "affiliation_examples": [
+          "CAS Key Laboratory of Urban Pollutant Conversion, Fujian Key Laboratory of Watershed Ecology, Institute of Urban Environment, Chinese Academy of Sciences, Xiame",
+          "CAS Key Laboratory of Urban Pollutant Conversion, Fujian Key Laboratory of WatershedEcology, Institute of Urban Environment, Chinese Academy of Sciences, Xiamen",
+          "CAS Key Laboratory of Urban Pollutant Conversion, Institute of Urban Environment, Chinese Academy of Sciences, Xiamen, 361021, China; Faculty of Sciences and Te"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-92bb9b34b27d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Benin?",
+      "evidence": {
+        "institution_id": "I4210124140",
+        "institution_name": "CAS Key Laboratory of Urban Pollutant Conversion",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Benin\"",
+          "author country BJ"
+        ],
+        "affiliation_examples": [
+          "CAS Key Laboratory of Urban Pollutant Conversion, Fujian Key Laboratory of Watershed Ecology, Institute of Urban Environment, Chinese Academy of Sciences, Xiame",
+          "CAS Key Laboratory of Urban Pollutant Conversion, Fujian Key Laboratory of WatershedEcology, Institute of Urban Environment, Chinese Academy of Sciences, Xiamen",
+          "CAS Key Laboratory of Urban Pollutant Conversion, Institute of Urban Environment, Chinese Academy of Sciences, Xiamen, 361021, China; Faculty of Sciences and Te"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e34191a6ddae",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Benin?",
+      "evidence": {
+        "institution_id": "I4210165038",
+        "institution_name": "University of Chinese Academy of Sciences",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Benin\"",
+          "author country BJ"
+        ],
+        "affiliation_examples": [
+          "CAS Key Laboratory of Urban Pollutant Conversion, Fujian Key Laboratory of Watershed Ecology, Institute of Urban Environment, Chinese Academy of Sciences, Xiame",
+          "CAS Key Laboratory of Urban Pollutant Conversion, Fujian Key Laboratory of WatershedEcology, Institute of Urban Environment, Chinese Academy of Sciences, Xiamen",
+          "College of the Environment & Ecology, Xiamen University, Xiamen 361102, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fc6987dd2250",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Benin?",
+      "evidence": {
+        "institution_id": "I1293303778",
+        "institution_name": "Flanders Marine Institute",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Benin\""
+        ],
+        "affiliation_examples": [
+          "Flanders Marine Institute (VLIZ), Oostende, Belgium",
+          "Institut de Recherches Halieutiques et Oceanologiques du Benin (IRHOB), Cotonou, Benin"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6fefb74934d8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Benin?",
+      "evidence": {
+        "institution_id": "I171217772",
+        "institution_name": "Benson Idahosa University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Benin\""
+        ],
+        "affiliation_examples": [
+          "Department of Agricultural Economics and Extension Services, Benson Idahosa University, Benin City, Edo State, Nigeria",
+          "Department of Biological Sciences , College of Science and Computing , Wellspring University , Benin City , Nigeria",
+          "Department of Mechanical Engineering, Faculty of Engineering, Benson Idahosa University, Benin City, Edo State, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bcf13e23f6bd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Benin?",
+      "evidence": {
+        "institution_id": "I2799534737",
+        "institution_name": "Wellspring University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Benin\""
+        ],
+        "affiliation_examples": [
+          "Department of Biological Sciences , College of Science and Computing , Wellspring University , Benin City , Nigeria",
+          "Department of Biological Sciences, College of Science and Computing, Wellspring University, Benin City, Edo State, Nigeria",
+          "Department of Biological Sciences, College of Science and Computing, Wellspring University, Benin City, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-316690d4e30f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Benin?",
+      "evidence": {
+        "institution_id": "I100005738",
+        "institution_name": "Brigham Young University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Benin\""
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry and Biochemistry, Brigham Young University, Provo, USA",
+          "Department of Chemistry, University of Benin, Benin City, Nigeria",
+          "Department of Chemistry, University of Benin, Benin, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f892181e243a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Benin?",
+      "evidence": {
+        "institution_id": "I1294671590",
+        "institution_name": "Centre National de la Recherche Scientifique",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Benin\"",
+          "author country BJ"
+        ],
+        "affiliation_examples": [
+          "Laboratory Expertise and Research in Chemistry for Water and Environment, University of Abomey-Calavi, Cotonou, Benin",
+          "Laboratory Provence Chemistry, University Aix-Marseille/CNRS, Team Environment Chemistry Continental, Marseille Cedex 3, France;"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-26589696fe5b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Benin?",
+      "evidence": {
+        "institution_id": "I133771110",
+        "institution_name": "University of Cape Coast",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Benin\"",
+          "author country BJ"
+        ],
+        "affiliation_examples": [
+          "Centre for Coastal Management (Africa Centre of Excellence in Coastal Resilience, ACECoR), University of Cape Coast, Cape Coast, Ghana",
+          "Centre for Coastal Management (Africa Centre of Excellence in Coastal Resilience, ACECoR), University of Cape Coast, Cape Coast, Ghana; Research Laboratory in A",
+          "Research Laboratory in Aquaculture and Aquatic Ecotoxicology (LaRAEAq), Faculty of Agronomy, University of Parakou, Parakou, Benin"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-49cee4f86215",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Benin?",
+      "evidence": {
+        "institution_id": "I4400009034",
+        "institution_name": "University of Delta Agbor",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Benin\""
+        ],
+        "affiliation_examples": [
+          ". Delta University, Amassoma, Bayelsa State, Nigeria. 278p",
+          "Department of Environmental Management and Toxicology,",
+          "Department of Urban and Reginal planning,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6236a3526f30",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Benin?",
+      "evidence": {
+        "institution_id": "I111599522",
+        "institution_name": "Jiangnan University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Benin\"",
+          "author country BJ"
+        ],
+        "affiliation_examples": [
+          "Collaborative Innovation Center of Food Safety and Quality Control in Jiangsu Province, Jiangnan University",
+          "Department of Food Technology and Engineering, Polytechnic School of Abomey-Calavi, University of Abomey-Calavi, Republic of Benin",
+          "School of Food Science and Technology, Jiangnan University, Wuxi, Jiangsu Province, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7de956090bd0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Benin?",
+      "evidence": {
+        "institution_id": "I114499477",
+        "institution_name": "University of Fort Hare",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Benin\""
+        ],
+        "affiliation_examples": [
+          "Department of Microbiology, Faculty of Life Sciences University of Benin, Private Mail Bag 1154, Benin City, 300283, Nigeria",
+          "SAMRC Microbial Water Quality Monitoring Centre, University of Fort Hare, Alice, Eastern Cape, South Africa",
+          "SAMRC Microbial Water Quality Monitoring Centre, University of Fort Hare, Alice, Eastern Cape, South Africa; Department of Microbiology, Faculty of Life Science"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-108094d78d09",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Benin?",
+      "evidence": {
+        "institution_id": "I147765412",
+        "institution_name": "Niger Delta University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Benin\""
+        ],
+        "affiliation_examples": [
+          ". Delta University, Amassoma, Bayelsa State, Nigeria. 278p",
+          "Department of Environmental Management and Toxicology,",
+          "Department of Urban and Reginal planning,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ae122dcc29b1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Benin?",
+      "evidence": {
+        "institution_id": "I1629065",
+        "institution_name": "Central Michigan University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Benin\""
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry and Biochemistry, Central Michigan University, MI 48859 (USA)",
+          "Department of Medical Biochemistry, University of Benin, Benin-City 300001 (Nigeria)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1e9fad74e35a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Benin?",
+      "evidence": {
+        "institution_id": "I21491767",
+        "institution_name": "Aix-Marseille Université",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Benin\"",
+          "author country BJ"
+        ],
+        "affiliation_examples": [
+          "Laboratory Expertise and Research in Chemistry for Water and Environment, University of Abomey-Calavi, Cotonou, Benin",
+          "Laboratory Provence Chemistry, University Aix-Marseille/CNRS, Team Environment Chemistry Continental, Marseille Cedex 3, France;"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-849fab988021",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Benin?",
+      "evidence": {
+        "institution_id": "I4210088529",
+        "institution_name": "Society of Gynaecology and Obstetrics of Nigeria",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Benin\""
+        ],
+        "affiliation_examples": [
+          "Dept. of Plant Biology and Biotechnology , University of Benin , Benin City",
+          "Society for Underutilized Legumes , Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0d2e8c1f3ced",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Benin?",
+      "evidence": {
+        "institution_id": "I4210101590",
+        "institution_name": "Smile Train",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Benin\""
+        ],
+        "affiliation_examples": [
+          "Lifebox Foundation",
+          "Smile Train, Francophone West Africa (Benin, Togo, Burkina Faso)",
+          "The authors report no conflicts of interest"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-08e78fa8b124",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Benin?",
+      "evidence": {
+        "institution_id": "I4210103330",
+        "institution_name": "École Normale Supérieure",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Benin\""
+        ],
+        "affiliation_examples": [
+          "Ecole Normale Supérieure de Natitingou, Natitingou, Benin"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b9bc406f1e7a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Benin?",
+      "evidence": {
+        "institution_id": "I4210111180",
+        "institution_name": "Lifebox",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Benin\""
+        ],
+        "affiliation_examples": [
+          "Lifebox Foundation",
+          "Smile Train, Francophone West Africa (Benin, Togo, Burkina Faso)",
+          "The authors report no conflicts of interest"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-91a0b3daa668",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Benin?",
+      "evidence": {
+        "institution_id": "I4210124924",
+        "institution_name": "Université Catholique de Bukavu",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Benin\""
+        ],
+        "affiliation_examples": [
+          "Department of Gynaeco-Obstetrics of the Provincial General Referral Hospital of Bukavu/ Université Catholique de Bukavu",
+          "Kaybat Pharmacy and Stores, Benin, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f28eaf8c7a4c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Benin?",
+      "evidence": {
+        "institution_id": "I4210152154",
+        "institution_name": "State Key Laboratory of Food Science and Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Benin\"",
+          "author country BJ"
+        ],
+        "affiliation_examples": [
+          "Collaborative Innovation Center of Food Safety and Quality Control in Jiangsu Province, Jiangnan University",
+          "Department of Food Technology and Engineering, Polytechnic School of Abomey-Calavi, University of Abomey-Calavi, Republic of Benin",
+          "School of Food Science and Technology, Jiangnan University, Wuxi, Jiangsu Province, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2643627c653b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Benin?",
+      "evidence": {
+        "institution_id": "I4405259924",
+        "institution_name": "Delta State College of Education, Mosogar",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Benin\""
+        ],
+        "affiliation_examples": [
+          "College of Education, Mosogar",
+          "Department of Economics Education, Faculty of Education, University of Benin, Benin-city, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-91ae1787988f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Benin?",
+      "evidence": {
+        "institution_id": "I4405279373",
+        "institution_name": "Collaborative Innovation Center of Food Safety and Quality Control in Jiangsu Province",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Benin\"",
+          "author country BJ"
+        ],
+        "affiliation_examples": [
+          "Collaborative Innovation Center of Food Safety and Quality Control in Jiangsu Province, Jiangnan University",
+          "Department of Food Technology and Engineering, Polytechnic School of Abomey-Calavi, University of Abomey-Calavi, Republic of Benin",
+          "School of Food Science and Technology, Jiangnan University, Wuxi, Jiangsu Province, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d3bc898475fe",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Benin?",
+      "evidence": {
+        "institution_id": "I53110688",
+        "institution_name": "University of Córdoba",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Benin\"",
+          "author country BJ"
+        ],
+        "affiliation_examples": [
+          "Department of Botany, Ecology and Plant Physiology, Agrifood Campus of International Excellence CeiA3, Andalusian Inter-University Institute for Earth System II",
+          "Laboratoire de Botanique et Ecologie Végétale, Faculté des Sciences et Techniques, Universite d'Abomey-Calavi, Benin"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6de2b203ab14",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Benin?",
+      "evidence": {
+        "institution_id": "I74788687",
+        "institution_name": "Comenius University Bratislava",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Benin\"",
+          "author country BJ"
+        ],
+        "affiliation_examples": [
+          "Comenius University, Faculty of Natural Sciences, Department of Botany, Révová 39, 811 02 Bratislava, Slovakia",
+          "Laboratoire de Botanique et Ecologie Végétale, Faculté des Sciences et Techniques, Universite d'Abomey-Calavi, Benin"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fd6ca9130691",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Benin?",
+      "evidence": {
+        "institution_id": "I76903346",
+        "institution_name": "University of Coimbra",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Benin\"",
+          "author country BJ"
+        ],
+        "affiliation_examples": [
+          "Laboratoire de Botanique et Ecologie Végétale, Faculté des Sciences et Techniques, Universite d'Abomey-Calavi, Benin",
+          "University of Coimbra, Department of Life Sciences, Centre for Functional Ecology, 3000-456 Coimbra, Portugal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c5a119a9d2bf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Benin?",
+      "evidence": {
+        "institution_id": "I80611190",
+        "institution_name": "Jeonbuk National University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Benin\"",
+          "author country BJ"
+        ],
+        "affiliation_examples": [
+          "Department of Crop Science and Biotechnology, Jeonbuk National University, Jeonju, 54896, South Korea",
+          "Department of Crop Science and Biotechnology, Jeonbuk National University, Jeonju, 54896, South Korea; Department of Management of Environment, Polytechnic Scho",
+          "Department of Management of Environment, Polytechnic School of Abomey-Calavi, University of Abomey-Calavi, 01 POB 2009, Cotonou, Benin"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-73be0a1c27cd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Benin?",
+      "evidence": {
+        "institution_id": "I39804081",
+        "institution_name": "Sorbonne Université",
+        "works": 5,
+        "signals": [
+          "author country BJ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f930218c1d7a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Benin?",
+      "evidence": {
+        "institution_id": "I4210166444",
+        "institution_name": "Institut de Recherche pour le Développement",
+        "works": 4,
+        "signals": [
+          "author country BJ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5a685b56684d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Benin?",
+      "evidence": {
+        "institution_id": "I154202486",
+        "institution_name": "Ifremer",
+        "works": 1,
+        "signals": [
+          "author country BJ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ade6c5ffb563",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Benin?",
+      "evidence": {
+        "institution_id": "I19894307",
+        "institution_name": "Université de Montpellier",
+        "works": 1,
+        "signals": [
+          "author country BJ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ec0f65b0ad70",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Benin?",
+      "evidence": {
+        "institution_id": "I25112270",
+        "institution_name": "Universidade Federal de Pernambuco",
+        "works": 1,
+        "signals": [
+          "author country BJ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-baeecda2c5d6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Benin?",
+      "evidence": {
+        "institution_id": "I4210091584",
+        "institution_name": "Institut de Recherche pour le Développement",
+        "works": 1,
+        "signals": [
+          "author country BJ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f425c8c78154",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Benin?",
+      "evidence": {
+        "institution_id": "I4210107956",
+        "institution_name": "Institut de Recherche pour le Développement",
+        "works": 1,
+        "signals": [
+          "author country BJ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-244642a88066",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Benin?",
+      "evidence": {
+        "institution_id": "I4210108561",
+        "institution_name": "Institut de Recherche pour le Développement",
+        "works": 1,
+        "signals": [
+          "author country BJ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-63937770e7d5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Benin?",
+      "evidence": {
+        "institution_id": "I4210134548",
+        "institution_name": "Institut de Recherche pour le Développement",
+        "works": 1,
+        "signals": [
+          "author country BJ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7d226e5520ea",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Benin?",
+      "evidence": {
+        "institution_id": "I4210149887",
+        "institution_name": "Marine Biodiversity Exploitation and Conservation",
+        "works": 1,
+        "signals": [
+          "author country BJ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d8036cc0147e",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2982460640",
+        "title": "Impact des Décharges Sauvages des Déchets Solides sur les Sols à Cotonou",
+        "language": "fr"
+      },
+      "current_value": "language fr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6b32eafe7323",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4313440952",
+        "title": "Impact des Déchets Plastiques dans l’Alimentation des Ruminants Domestiques: cas de l’Élevage Urbain et Périurbain de la Ville de Dori, Région du Sahel",
+        "language": "fr"
+      },
+      "current_value": "language fr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

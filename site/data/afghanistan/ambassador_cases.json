@@ -1,0 +1,129 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-11-29T07:36:26Z",
+  "region": "afghanistan",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 3,
+    "institution_type": 0,
+    "local_language_relevance": 2,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 3,
+    "institution_type": 0,
+    "local_language_relevance": 2,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-4bc6cbf9be64",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Afghanistan?",
+      "evidence": {
+        "institution_id": "I116953780",
+        "institution_name": "Tongji University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Afghanistan\""
+        ],
+        "affiliation_examples": [
+          "College of Environmental Science and Engineering, Tongji University 1239 Siping Road, Shanghai 200092, China; UNEP- Tongji Institute of Environment and Sustaina",
+          "College of Environmental Science and Engineering, Tongji University 1239 Siping Road, Shanghai-200092, UNEP- Tongji Institute of Environment and Sustainable Dev",
+          "College of Environmental Science and Engineering, Tongji University, 1239 Siping Road, Shanghai 200092, UNEP- Tongji Institute of Environment and Sustainable De"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-60c80998a107",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Afghanistan?",
+      "evidence": {
+        "institution_id": "I158552681",
+        "institution_name": "University of Life Sciences in Lublin",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Afghanistan\"",
+          "author country AF"
+        ],
+        "affiliation_examples": [
+          "Department of Biology , Faculty of Education , Kandahar University , 3801 , Afghanistan",
+          "Department of Biology, Faculty of Education, Kandahar University, Kandahar 3801, Afghanistan",
+          "Department of Plant Production Technology and Commodities Science , University of Life Science in Lublin , Akademicka 13 , 20-950 Lublin , Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8923fdb92e62",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Afghanistan?",
+      "evidence": {
+        "institution_id": "I41641357",
+        "institution_name": "Ege University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Afghanistan\"",
+          "author country AF"
+        ],
+        "affiliation_examples": [
+          "Department of Agronomy , Faculty of Agriculture , Faryab University , Maymana 1805 , Afghanistan",
+          "Department of Soil Science and Plant Nutrition , Faculty of Agricultural , EGE University , İzmir 35040 , Turkey"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-02690d545ae1",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7140090447",
+        "title": "میکروپلاستیک‌های ناشی از تجزیه پلی‌اتیلین و پلی‌پروپیلین و تأثیر آن بر سلامت عمومی",
+        "language": "fa"
+      },
+      "current_value": "language fa",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7edccf41bd7a",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7154899205",
+        "title": "نقش دوگانه‌ی محیط و ویژگی‌های ذرات در تعیین سمیت و سرنوشت محیط‌زیستی نانوپلاستیک‌ها",
+        "language": "fa"
+      },
+      "current_value": "language fa",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

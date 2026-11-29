@@ -17,6 +17,7 @@ head: |
 
 <link rel="stylesheet" href="./components/explore.css">
 <link rel="stylesheet" href="./components/graph_viewer.css">
+<style>@import url("./assets/region_shell.css");</style>
 
 <div class="gx">
 <a class="skip" href="#main">Skip to the data</a>

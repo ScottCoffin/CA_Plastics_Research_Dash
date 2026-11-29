@@ -149,7 +149,7 @@ function regionHeader({title, path}) {
   const shell = regionShell(path);
   if (!shell) return atlasHeader({title, path});
   const {region, routeLinks, home, context, current, search} = shell;
-  return `<div class="pv-region-header">
+  return `<div class="pv-region-header pv-shell-header">
   <a class="pv-region-brand" href="./" aria-label="Plastiverse Live home"><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="5"/><g>${Array.from({length: 16}, (_, i) => { const a = i * Math.PI / 8; const x1 = (13 + Math.cos(a) * 7.6).toFixed(2); const y1 = (13 + Math.sin(a) * 7.6).toFixed(2); const x2 = (13 + Math.cos(a) * 10.4).toFixed(2); const y2 = (13 + Math.sin(a) * 10.4).toFixed(2); return `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}"/>`; }).join("")}</g></svg><span class="pv-region-wordmark">PLASTIVERSE <b>LIVE</b></span></a>
   <span class="pv-region-context"><a href="${home}">${context}</a><span aria-hidden="true">/</span><span aria-current="page">${current || title || "Overview"}</span></span>
   <details class="pv-region-menu"><summary>Menu</summary><nav aria-label="${search} header pages">${region ? `<ul><li><a href="${home}">${region.label} home</a></li>${routeLinks}</ul>` : ""}<ul${region ? ' class="pv-region-menu-main" aria-label="Main site"' : ""}><li><a href="./explore">Explore all regions</a></li><li><a href="./groups">Community groups</a></li><li><a href="./ambassadors">Ambassadors</a></li></ul></nav></details>

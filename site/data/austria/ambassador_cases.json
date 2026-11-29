@@ -1,0 +1,4629 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-11-29T07:56:22Z",
+  "region": "austria",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 176,
+    "institution_type": 5,
+    "local_language_relevance": 25,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 176,
+    "institution_type": 5,
+    "local_language_relevance": 25,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-50a879f6cf26",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I1294671590",
+        "institution_name": "Centre National de la Recherche Scientifique",
+        "works": 45,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Austrian Centre of Industrial Biotechnology (ACIB), Graz, Austria; Institute for Biotechnology and Biochemical Engineering, TU Graz, NAWI Graz, Graz, Austria; T",
+          "Institute for Biotechnology and Biochemical Engineering, TU Graz, NAWI Graz, Graz, Austria; TBI, Université de Toulouse, CNRS, INRAE, INSA, Toulouse, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-813353e24228",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I60587646",
+        "institution_name": "Brno University of Technology",
+        "works": 24,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Faculty of Mechanical Engineering (FME), Brno University of Technology, Technická 2896/2, 616 69 Brno, Czech Republic",
+          "Institute of Chemical Technologies and Analytics, TU Wien, Getreidemarkt 9/164-I2AC, Vienna 1060, Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-801456ec95b6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I897542642",
+        "institution_name": "University of Plymouth",
+        "works": 23,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Faculty of Psychology, Department of Cognition, Emotion and Methods, Environmental Psychology Group, University of Vienna, Wächtergasse 1, 1010, Vienna, Austria",
+          "Faculty of Psychology, Department of Cognition, Emotion and Methods, Environmental Psychology, University of Vienna, Vienna, Austria",
+          "International Marine Litter Research Unit, University of Plymouth, Drake Circus, Devon, PL4 8AA, Plymouth, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-44c7d29a2d89",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I193662353",
+        "institution_name": "Utrecht University",
+        "works": 21,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "1Department of Evolutionary Anthropology, University of Vienna, 1030 Vienna, Austria",
+          "7Department of History and Art History, Utrecht University, 3512 BS Utrecht, The Netherlands",
+          "A-1090 Vienna"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bfc51179e67d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I62916508",
+        "institution_name": "Technical University of Munich",
+        "works": 19,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Institute for Hydrochemistry, Technical University Munich, Marchioninistrasse 17, 81377 Munich, Germany",
+          "Institute of Water Chemistry, Department of Chemistry, Technical University of Munich, Munich 85748, Germany",
+          "Joint FAO/IAEA Centre of Nuclear Techniques in Food and Agriculture, Department of Nuclear Sciences and Applications, International Atomic Energy Agency, Vienna"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cad8c7ca73f1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I96673099",
+        "institution_name": "Technical University of Denmark",
+        "works": 19,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Chair of Waste Processing Technology and Waste Management (AVAW), Montanuniversitaet Leoben, Franz-Josef-Strasse 18, 8700 Leoben, Austria",
+          "Chair of Waste Processing Technology and Waste Management (AVAW), Montanuniversität Leoben (MUL), Leoben, Austria",
+          "Chair of Waste Processing Technology and Waste Management (AVAW), Montanuniversität Leoben, Franz-Josef-Strasse 18, 8700 Leoben, Austria; DTU SUSTAIN, Departmen"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a1cfed54c547",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I54009628",
+        "institution_name": "University of Bayreuth",
+        "works": 17,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Institute of Sports Science, University of Bayreuth, Bayreuth, Germany",
+          "Interdisciplinary Metabolic Medicine Trials Unit, Division of Endocrinology and Diabetology, Medical University of Graz, Graz, Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5dfa743adc48",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I204778367",
+        "institution_name": "Norwegian University of Science and Technology",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Department of Energy and Process Engineering, Norwegian University of Science and Technology (NTNU), 7034 Trondheim, Norway",
+          "Department of Process Technology and Environmental Protection, Montanuniversitaet Leoben, 8700 Leoben, Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9bd3e0bd1b60",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I32597200",
+        "institution_name": "Ghent University",
+        "works": 13,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Faculty of Bioscience Engineering, Ghent University, Coupure Links 653, 9000 Gent, Belgium",
+          "Faculty of Engineering and Architecture, Centre for Polymer and Material Technologies, Ghent University, Technologiepark Zwijnaarde 130 (Zone C3), 9052 Zwijnaar",
+          "Polymer Processing, Montanuniversitaet Leoben, Otto-Gloeckel-Straße 2, 8700 Leoben, Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9d3a6daec4b9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I887968799",
+        "institution_name": "RWTH Aachen University",
+        "works": 13,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "AVT-Thermische Verfahrenstechnik - RWTH Aachen, 52056 Aachen (Germany)",
+          "Institute of Chemical Engineering and Environmental Technology, TU Graz, Inffeldgasse 25, 8010 Graz (Austria)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5e60177aa2fe",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I19820366",
+        "institution_name": "Chinese Academy of Sciences",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "China",
+          "Institute of Botany , Chinese Academy of Sciences , 1 Austria",
+          "Institute of Botany, Chinese Academy of Sciences,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8a2e0f3037f0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I90267481",
+        "institution_name": "Umeå University",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "CBmed GmbH – Centre for Biomarker Research in Medicine, Graz, Styria, 8010, Austria",
+          "CBmed GmbH–Center for Biomarker Research in Medicine, Graz, Austria",
+          "CBmed GmbH─Center for Biomarker Research in Medicine, Graz, Styria, Austria, 8010"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7ffe104a01b3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I35440088",
+        "institution_name": "ETH Zurich",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Institute of Soil Physics and Rural Water Management BOKU University Vienna Austria",
+          "Physics of Soils and Terrestrial Ecosystems ETH Zurich Zurich Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-601b6b98cb78",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I47508984",
+        "institution_name": "Imperial College London",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, Imperial College London, London, UK",
+          "Institute of Material Chemistry and Research, Polymer and Composite Engineering (PaCE) Group, Faculty of Chemistry, University of Vienna, Vienna, Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-17edaeef407f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I67061984",
+        "institution_name": "NILU",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Department of Meteorology and Geophysics, University of Vienna, UZA II, Althanstraße 14, 1090 Vienna, Austria",
+          "Department of Meteorology and Geophysics, University of Vienna, UZA II, Althanstraße 14, 1090, Vienna, Austria",
+          "International Institute for Applied Systems Analysis (IIASA), 2361 Laxenburg, Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dfba535f0cb3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I83816512",
+        "institution_name": "University of Genoa",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Borealis Polyolefine GmbH, Innovation Headquarters, Linz, Austria",
+          "Department of Chemistry and Industrial Chemistry, University of Genova, 16146, Genoa, Italy",
+          "Dipartimento di Chimica e Chimica Industriale Università degli studi di Genova Genoa Italy"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dfe16d1c6141",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I169108374",
+        "institution_name": "University of the Basque Country",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Borealis Polyolefine GmbH, Innovation Headquarters, St. Peterstrasse 25, 4021, Linz, Austria",
+          "POLYMAT and Department of Advanced Polymers and Materials: Physics, Chemistry and Technology, Faculty of Chemistry, University of the Basque Country UPV/EHU, Pa",
+          "POLYMAT and Department of Polymers and Advanced Materials: Physics, Chemistry and Technology, Faculty of Chemistry, University of the Basque Country UPV/EHU, Pa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ee826eef1342",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I4210088668",
+        "institution_name": "Institut National de Recherche pour l'Agriculture, l'Alimentation et l'Environnement",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Austrian Centre of Industrial Biotechnology (ACIB), Graz, Austria; Institute for Biotechnology and Biochemical Engineering, TU Graz, NAWI Graz, Graz, Austria; T",
+          "Institute for Biotechnology and Biochemical Engineering, TU Graz, NAWI Graz, Graz, Austria; TBI, Université de Toulouse, CNRS, INRAE, INSA, Toulouse, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ad295b5ecf6a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I4210107087",
+        "institution_name": "BASF (Germany)",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "BASF SE, Carl-Bosch-Str. 38, 67056 Ludwigshafen, Germany",
+          "BASF SE, Carl-Bosch-Str. 38, 67056, Ludwigshafen, Germany",
+          "BASF SE, Carl-Bosch-Str. 38, Ludwigshafen 67056, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-95f789b14924",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I1330165540",
+        "institution_name": "Federal Institute For Materials Research and Testing",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Chair of Structural and Functional Ceramics, Department of Materials Science Montanuniversität Leoben Leoben Austria",
+          "Federal Institute for Materials Research and Testing (BAM) Berlin Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-60ca17755b41",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I165143802",
+        "institution_name": "The University of Queensland",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Australian Centre for Ecogenomics, School of Chemistry and Molecular Biosciences, The University of Queensland, St. Lucia, QLD, Australia",
+          "Department of Microbiology, The University of Innsbruck, 6020 Innsbruck, Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-44f7ac558380",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I179225836",
+        "institution_name": "University of Augsburg",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Chair of Resource and Chemical Engineering, Augsburg University, Am Technologiezentrum 8, 86159 Augsburg, Germany",
+          "Chair of Waste Processing Technology and Waste Management, Department of Environmental and Energy Process Engineering, Montanunigersitaet Leoben, Franz Josef St"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9052768b1b98",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I4391767994",
+        "institution_name": "Pak-Austria Fachhochschule: Institute of Applied Sciences and Technology",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Austria\""
+        ],
+        "affiliation_examples": [
+          "Center of excellence in Transportation/Railway Engineering (COETRE), Pak Austria Fachhochschule, Institute of applied Sciences and Technology, Haripur, Pakistan",
+          "Department of Biological and Health Sciences, Pak-Austria Fachhochschule: Institute of Applied Sciences and Technology, Khanpur Road Haripur 22621, Pakistan",
+          "Department of Mechanical and Manufacturing Engineering, Pak-Austria Fachhochschule Institute of Applied Sciences and Technology, Haripur, Khyber Pakhtunkhwa, Pa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0c5fe224673b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I99065089",
+        "institution_name": "Tsinghua University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, Tsinghua University, Beijing 100084, China",
+          "Department of Chemical Engineering, Tsinghua University, Beijing, China",
+          "Energy Program, International Institute for Applied Systems Analysis, A-2361 Laxenburg, Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5b39a1c65350",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I23923803",
+        "institution_name": "University of Exeter",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Cognitive Science HUB, University of Vienna, Vienna, Austria",
+          "European Centre for Environment and Human Health, University of Exeter Medical School, United Kingdom"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-20d294e623df",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I4210086468",
+        "institution_name": "The Ocean Cleanup",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "The Ocean Cleanup (TOC), ES Delft, Netherlands",
+          "University of Vienna, Vienna, Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9cb585e96a27",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I4210165038",
+        "institution_name": "University of Chinese Academy of Sciences",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Institute of Water Chemistry, Department of Chemistry, Technical University of Munich, Munich 85748, Germany",
+          "Joint FAO/IAEA Centre of Nuclear Techniques in Food and Agriculture, Department of Nuclear Sciences and Applications, International Atomic Energy Agency, Vienna",
+          "State Key Laboratory of Soil and Sustainable Agriculture, Institute of Soil Science, Chinese Academy of Sciences, Nanjing 211135, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4729b9e04bc9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I56081889",
+        "institution_name": "Mendel University in Brno",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Department of Wood Science and Technology, Faculty of Forestry and Wood Technology, Mendel University in Brno, Brno, Czech Republic",
+          "Forest Products Technology and Timber Constructions Department, Salzburg University of Applied Sciences, Kuchl, Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-038840f43283",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I75951250",
+        "institution_name": "Freie Universität Berlin",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Department of Ecology and Evolution, University of Salzburg, Hellbrunnerstrasse 34, 5020 Salzburg, Austria",
+          "Institute of Biology, Freie Universität Berlin, Königin-Luise-Str. 1-3, 14195 Berlin, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-02ad79ca812d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I13469542",
+        "institution_name": "Vrije Universiteit Brussel",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Department of Water and Climate, Vrije Universiteit Brussel (VUB), 1050 Brussel, Belgium",
+          "Water Security Research Group, Biodiversity and Natural Resources Program, International Institute for Applied Systems Analysis (IIASA), Schlossplatz 1, A-2361"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-117adcbd2e9f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I149213910",
+        "institution_name": "University of Antwerp",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Department of Biology, University of Antwerp, Groenenborgerlaan 171, 2020 Antwerp, 11 Belgium",
+          "Institute of Biology, University of Graz, Universitätsplatz 2, 8010 Graz, Austria",
+          "Institute of Biology, University of Graz, Universitätsplatz 2, 8010 Graz, Austria; Department of Biology, University of Antwerp, Groenenborgerlaan 171, 2020 Ant"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a9e929f7fa6f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I298625061",
+        "institution_name": "Swedish University of Agricultural Sciences",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Department of Aquatic Sciences and Assessment, Swedish University of Agricultural Sciences, Uppsala, Sweden",
+          "Department of Environment and Biodiversity, University of Salzburg, Salzburg, Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8e0b9fc6cdba",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I4210098496",
+        "institution_name": "Polymat",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Borealis Polyolefine GmbH, Innovation Headquarters, St. Peterstrasse 25, 4021, Linz, Austria",
+          "POLYMAT and Department of Advanced Polymers and Materials: Physics, Chemistry and Technology, Faculty of Chemistry, University of the Basque Country UPV/EHU, Pa",
+          "POLYMAT and Department of Polymers and Advanced Materials: Physics, Chemistry and Technology, Faculty of Chemistry, University of the Basque Country UPV/EHU, Pa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fd8153385be5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I4405258862",
+        "institution_name": "Université de Toulouse",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Austrian Centre of Industrial Biotechnology (ACIB), Graz, Austria; Institute for Biotechnology and Biochemical Engineering, TU Graz, NAWI Graz, Graz, Austria; T",
+          "Institute for Biotechnology and Biochemical Engineering, TU Graz, NAWI Graz, Graz, Austria; TBI, Université de Toulouse, CNRS, INRAE, INSA, Toulouse, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-761d1d27dc83",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I62318514",
+        "institution_name": "University of Duisburg-Essen",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Centre for Water and Environmental Research (ZWU), University of Duisburg-Essen, Universitätsstrasse 2, 45141, Essen, Germany",
+          "University of Vienna, Department of Environmental Geosciences, Environmental Science Research Network, and Research Platform \"Plastics in the Environment and So"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fcc1abc87c50",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I63664421",
+        "institution_name": "Swiss Federal Institute of Aquatic Science and Technology",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Biodiversity and Conservation Biology, WSL, Birmensdorf, Switzerland",
+          "Environmental Microbiology, EAWAG, Dübendorf, Switzerland",
+          "Institute of Hydraulic Engineering and River Research (IWA), University of Natural Resources and Life Sciences, Vienna, Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-68d992c3609e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I71920554",
+        "institution_name": "King Abdullah University of Science and Technology",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Biological and Environmental Science and Engineering Division King Abdullah University of Science and Technology Thuwal Kingdom of Saudi Arabia",
+          "International Institute for Applied Systems Analysis (IIASA) Laxenburg Austria",
+          "Red Sea Research Center (RSRC), King Abdullah University (KAUST), Thuwal, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fc454ad38a8d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I72227227",
+        "institution_name": "Makerere University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Department of Agricultural and Biosystems Engineering, Makerere University, P.O.Box 7062, Kampala, Uganda",
+          "Department of Chemistry, College of Natural Sciences, Makerere University, P.O. Box 7062, Kampala, Uganda",
+          "Institute of Chemistry of Renewable Resources, Department of Natural Sciences and Sustainable Resources, BOKU University, Konrad-Lorenz-Straße 24, 3430, Tulln,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-849477f00372",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I111112146",
+        "institution_name": "Tallinn University of Technology",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "CBCMT, School of Mechanical Engineering, Vellore Institute of Technology, Vellore, 632014, India",
+          "CBCMT, School of Mechanical Engineering, Vellore Institute of Technology, Vellore, India",
+          "Department of Mechanical and Industrial Engineering, Tallinn University of Technology, Ehitajate tee 5, 19086, Tallinn, Estonia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7bda880ac9ff",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I129043915",
+        "institution_name": "University of Udine",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "DPIA, University of Udine, 33100 Udine, Italy",
+          "Institute of Fluid Mechanics and Heat Transfer, TU Wien, 1060 Vienna, Austria",
+          "Institute of Fluid Mechanics and Heat Transfer, TU Wien, 1060 Wien, Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1ff7ee425a26",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I136199984",
+        "institution_name": "Harvard University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Department of Otolaryngology - Head and Neck Surgery, Harvard Medical School and Massachusetts Eye and Ear, Boston, MA, United States",
+          "Department of Otolaryngology - Head and Neck Surgery, Harvard Medical School and Massachusetts Eye and Ear, Boston, MA, United States; Program Department of Oto",
+          "Program Department of Otorhinolaryngology-Head and Neck Surgery, Paracelsus Medical University, Salzburg, Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-eb98127363e1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I143593769",
+        "institution_name": "East China University of Science and Technology",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "International Institute for Applied Systems Analysis (IIASA), Laxenburg, Austria",
+          "School of Business, East China University of Science and Technology, Shanghai, People’s Republic of China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2fa1c094c59c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I161127581",
+        "institution_name": "Universidade Federal Fluminense",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Fluminense Federal University (UFF), Laboratory of Radioecology and Environmental Change (LARA), Geochemistry Department, Niteroi, Brazil",
+          "Laboratory of Radioecology and Environmental Change, Fluminense Federal University, Niterói, Brazil",
+          "Laboratory of Radioecology and Environmental Change, Physics Institute, Fluminense Federal University, Niterói, RJ, Brazil"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-196c702400d8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I166843116",
+        "institution_name": "Institut Teknologi Sepuluh Nopember",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Department of Biology, Institut Teknologi Sepuluh Nopember, Surabaya, Indonesia",
+          "Division of Microbial Ecology, Centre for Microbiology and Environmental Systems Science, University of Vienna, Vienna, Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-79aa6295e282",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I171543936",
+        "institution_name": "Free University of Bozen-Bolzano",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Department of Microbiology, University of Innsbruck, Innsbruck, Austria",
+          "Faculty of Agricultural, Environmental and Food Sciences, Free University of Bozen-Bolzano, Bolzano, Italy"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5bc850643bbb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I187531555",
+        "institution_name": "Lund University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Johannes Kepler University Linz, Austria",
+          "Lund University School of Economics and Management, Lund"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7989145bed17",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I4210165559",
+        "institution_name": "Institute of Soil Science",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Institute of Water Chemistry, Department of Chemistry, Technical University of Munich, Munich 85748, Germany",
+          "Joint FAO/IAEA Centre of Nuclear Techniques in Food and Agriculture, Department of Nuclear Sciences and Applications, International Atomic Energy Agency, Vienna",
+          "Joint FAO/IAEA Centre of Nuclear Techniques in Food and Agriculture, International Atomic Energy Agency, Vienna, 1400, Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c181c671359b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I4391767712",
+        "institution_name": "State Key Laboratory of Soil and Sustainable Agriculture",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Institute of Water Chemistry, Department of Chemistry, Technical University of Munich, Munich 85748, Germany",
+          "Joint FAO/IAEA Centre of Nuclear Techniques in Food and Agriculture, Department of Nuclear Sciences and Applications, International Atomic Energy Agency, Vienna",
+          "Joint FAO/IAEA Centre of Nuclear Techniques in Food and Agriculture, International Atomic Energy Agency, Vienna, 1400, Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6728d6ca0327",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I5023651",
+        "institution_name": "McGill University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "McGill University, Department of Civil Engineering, 817 Sherbrooke Street West, Montreal, Quebec, H3A 0C3, Canada",
+          "University of Vienna, Centre for Microbiology and Environmental Systems Science, Department for Environmental Geosciences, Josef-Holaubek-Platz 2, 1090, Vienna,",
+          "University of Vienna, Doctoral School in Microbiology and Environmental Science, Djerassiplatz 1, 1030, Vienna, Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1000ba9142f0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I887064364",
+        "institution_name": "University of Amsterdam",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Department of Ecosystem & Landscape Dynamics, Institute for Biodiversity and Ecosystem Dynamics, University of Amsterdam, Science Park 904, 1098 XH Amsterdam, t",
+          "Department of Environmental Geosciences, Centre for Microbiology and Environmental Systems Science, University of Vienna, Josef-Holaubek-Platz 2, UZA II, 1090 V"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-929f5818f8b3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I162290304",
+        "institution_name": "Scuola Superiore Sant'Anna",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Department of Excellence in Robotics & AI Scuola Superiore Sant'Anna Piazza Martiri della Libertà 33 Pisa 56127 Italy",
+          "Institute of Solid State Physics, NAWI Graz, Graz University of Technology, Petersgasse 16, Graz, 8010 Austria",
+          "Interdisciplinary Center on Sustainability and Climate Scuola Superiore Sant'Anna Piazza Martiri della Libertà 33 Pisa 56127 Italy"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a8f336d4592a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I172446870",
+        "institution_name": "University of Cagliari",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical and Geological Sciences University of Cagliari Cagliari, Italy",
+          "Resources Innovation Center Leoben Montanuniversität Leoben Leoben, Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7afc910897e2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I182534213",
+        "institution_name": "Universidade do Porto",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "CIIMAR/CIMAR - Interdisciplinary Centre of Marine and Environmental Research, University of Porto, Terminal de Cruzeiros do Porto de Leixões, Avenida General No",
+          "University of Applied Sciences, FH Technikum Wien, Höchstädtplatz 6, 1200 Vienna, Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3abb6b74a5d4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I25112270",
+        "institution_name": "Universidade Federal de Pernambuco",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Austria\""
+        ],
+        "affiliation_examples": [
+          "PHORNANO Holding GmbH, 2100 Korneuburg, Austria",
+          "Programa de Pos-graduacao em Ciencia de Materiais, Departamento de Biofisica e Radiobiologia, Universidade Federal de Pernambuco-UFPE, Recife 50670-901, Brazil"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-95974d43e83e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I30849647",
+        "institution_name": "Tomsk Polytechnic University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Centre of electrochemical and surface technology, Viktor Kaplan Straße 2, 2700 Wiener Neustadt, Austria",
+          "Centre of electrochemical and surface technology, Viktor Kaplan Straße 2, Wiener Neustadt 2700, Austria",
+          "Institute of Applied Physics, Vienna University of Technology, 1040 Vienna, Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fb55d1321cbc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I3123573182",
+        "institution_name": "Transilvania University of Brașov",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Faculty of Furniture Design and Wood Engineering, Transilvania University of Brasov, Brasov, Romania",
+          "Forest Products Technology and Timber Construction Department, Salzburg University of Applied Sciences, Markt 136a, 5431, Kuchl, Austria",
+          "Forest Products Technology and Timber Constructions Department, Salzburg University of Applied Sciences, Kuchl, Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9804f70fd5a2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I37696226",
+        "institution_name": "University of Maribor",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Austria\""
+        ],
+        "affiliation_examples": [
+          "Institute of Engineering Materials and Design, 17, Smetanova Str., SI-2000 Maribor, Slovenia",
+          "University of Maribor, Faculty of Mechanical Engineering,",
+          "Zala Oberhollenzer, Hauptplatz 26/4, 8530 Deutschlandsberg, Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-486587bbe719",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I39995536",
+        "institution_name": "Shumen University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          ") Department of Biology, Faculty of natural sciences, Shumen University, Bul-garia",
+          ") Unit for Integrative Zoology, Department of Evolutionary Biology, Univer-sity of Vienna, Austria",
+          "Department of Biology , Faculty of natural sciences , Shumen University , Bulgaria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bb9ea584d067",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I4210107283",
+        "institution_name": "Royal Netherlands Institute for Sea Research",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "A-1090 Vienna",
+          "Austria",
+          "Department of Bio-Oceanography and Limnology"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-04e78e2fc9bc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I43439940",
+        "institution_name": "University of Southampton",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Institute of Environmental Biotechnology, Graz University of Technology, Graz, Austria",
+          "School of Biological Sciences, Faculty of Environmental and Life Sciences, University of Southampton, Southampton, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a156d7177d00",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I45204951",
+        "institution_name": "University of Calabria",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "University of Calabria, Department of Civil Engineering, Rende, Italy",
+          "University of Natural Resources and Life Sciences, Vienna, Department of Water, Atmosphere and Environment, Institute of Soil Physics and Rural Water Management"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-94ea531aa33c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I50441567",
+        "institution_name": "Universitat de les Illes Balears",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "FI-TRACE Group, Department of Chemistry, University of the Balearic Islands, Carretera de Valldemossa km 7.5, E-07122 Palma, Spain",
+          "FI-TRACE Group, Department of Chemistry, University of the Balearic Islands, Carretera de Valldemossa km 7.5, E-07122 Palma, Spain; University of Natural Resour",
+          "University of Natural Resources and Life Sciences (BOKU), Muthgasse 18, 1190 Vienna, Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-72490667518f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I5124864",
+        "institution_name": "École Polytechnique Fédérale de Lausanne",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "affiliation mentions \"austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Silicon Austria Labs GmbH, Villach, Austria",
+          "École Polytechnique Fédérale de Lausanne, Neuchâtel, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7710dbad2e4d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I74656192",
+        "institution_name": "University of Göttingen",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Department of General Microbiology, Institute of Microbiology and Genetics, Georg-August-University, 37077 Göttingen, Germany",
+          "Max F. Perutz Laboratories, Department of Microbiology, Immunobiology and Genetics, Center of Molecular Biology, University of Vienna, 1030 Vienna, Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a3e459c5fbbc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I76903346",
+        "institution_name": "University of Coimbra",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "1Department of Evolutionary Anthropology, University of Vienna, 1030 Vienna, Austria",
+          "2CIAS, Department of Life Sciences, University of Coimbra, 3000-456 Coimbra, Portugal",
+          "3Human Evolution and Archaeological Sciences Forschungsverbund, University of Vienna, 1030 Vienna, Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a4c08e857870",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I94624287",
+        "institution_name": "University of Twente",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Institute of Fluid Mechanics and Heat Transfer, TU Wien, 1060 Vienna, Austria",
+          "Institute of Fluid Mechanics and Heat Transfer, TU Wien, 1060 Wien, Austria",
+          "Physics of Fluids Group, University of Twente, 7500AE Enschede, Netherlands"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-151594ae70c7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I98677209",
+        "institution_name": "University of Edinburgh",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Division of Microbial Ecology, Department of Microbiology and Ecosystem Science, Research Network ‘Chemistry Meets Microbiology’, University of Vienna, 1090 Vie",
+          "UK Centre for Astrobiology, School of Physics and Astronomy, University of Edinburgh, Edinburgh EH3 9FD, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ad0cb00206cc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I100066346",
+        "institution_name": "University of Stuttgart",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "International Institute for Applied Systems Analysis (IIASA), Austria",
+          "Stuttgart Research Center for Systems Biology, University of Stuttgart, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-378d6b3afd89",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I10017102",
+        "institution_name": "Agricultural University of Tirana",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Department of Applied and Natural Sciences, Aleksander Moisiu University of Durres, Durres, Albania",
+          "Department of Aquaculture and Fishery, Laboratory of Fisheries and Aquaculture, Durres, Agricultural University of Tirana, Tirana, Albania",
+          "Department of Biology, University of Tirana, Tirana, Albania"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b10b2eb4df76",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I101202996",
+        "institution_name": "Semmelweis University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Department of Thoracic Surgery, Comprehensive Cancer Center, Medical University of Vienna, Vienna, Austria; Department of Thoracic Surgery, Semmelweis Universit"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-86b82bcdb4d9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I130217899",
+        "institution_name": "Åbo Akademi University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Institute of Chemistry of Renewable Resources, Department of Natural Sciences and Sustainable Resources, BOKU University, Konrad-Lorenz-Straße 24, 3430, Tulln,",
+          "Johan Gadolin Process Chemistry Centre, Åbo Akademi University, Porthansgatan 3, 20500, Åbo/Turku, Finland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-92cd414c94ec",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I138689650",
+        "institution_name": "University of Padua",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Department of Land, Environment, Agriculture & Forestry, University of Padua, Via dell´Universitá 16, 35020 Legnaro, Italy",
+          "Forest Products Technology & Timber Constructions Department, Salzburg University of Applied Sciences, Marktstraße 136a, 5431 Kuchl, Austria",
+          "Salzburg Center for Smart Materials, Jakob-Haringer-Strasse 2A, 5020 Salzburg, Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3e463c4cbd33",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I145311948",
+        "institution_name": "Johns Hopkins University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Altos Eye Physicians, Los Altos, CA",
+          "From the Altos Eye Physicians, Los Altos, California (Chang); Vienna Institute for Research in Ocular Surgery (VIROS), Hanusch Hospital, Vienna, Austria (Findl)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4138d6b18ffe",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I18014758",
+        "institution_name": "Simon Fraser University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Institute of Systems Sciences, Innovation and Sustainability Research, University of Graz, Graz, Austria",
+          "School of Resource and Environmental Management, Simon Fraser University, Burnaby, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9f81fdf0702d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I19880235",
+        "institution_name": "Lomonosov Moscow State University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Advancing Systems Analysis Program, International Institute for Applied Systems Analysis, Laxenburg, Austria",
+          "Faculty of Computational Mathematics and Cybernetics, Lomonosov Moscow State University, Moscow, Russia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-97025f4f0002",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I273442994",
+        "institution_name": "Aleksandër Moisiu University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Department of Applied and Natural Sciences, Aleksander Moisiu University of Durres, Durres, Albania",
+          "Department of Aquaculture and Fishery, Laboratory of Fisheries and Aquaculture, Durres, Agricultural University of Tirana, Tirana, Albania",
+          "Department of Biology, University of Tirana, Tirana, Albania"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-370b7a3ee797",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I2799853436",
+        "institution_name": "Johns Hopkins Medicine",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Altos Eye Physicians, Los Altos, CA",
+          "From the Altos Eye Physicians, Los Altos, California (Chang); Vienna Institute for Research in Ocular Surgery (VIROS), Hanusch Hospital, Vienna, Austria (Findl)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-46e86959421a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I2800262456",
+        "institution_name": "Swiss Federal Institute for Forest, Snow and Landscape Research",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Biodiversity and Conservation Biology, WSL, Birmensdorf, Switzerland",
+          "Environmental Microbiology, EAWAG, Dübendorf, Switzerland",
+          "Institute of Hydraulic Engineering and River Research (IWA), University of Natural Resources and Life Sciences, Vienna, Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9d02dc7f867b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I4210114429",
+        "institution_name": "Leibniz Institute for Catalysis",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Institute of Catalysis (INCA) Johannes Kepler University Linz Altenberger Strasse 69 4040 Linz Austria",
+          "Leibniz Institute for Catalysis (LIKAT) Albert-Einstein-Strasse 29a 18059 Rostock Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ae6e89a10f1d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I4210116649",
+        "institution_name": "University of Inland Norway",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "University College of Teacher Education Styria, Graz, Austria and Inland Norway University of Applied Sciences, Hamar, Norway"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8eebdc4f3fe2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I4210138270",
+        "institution_name": "Cologne Excellence Cluster on Cellular Stress Responses in Aging Associated Diseases",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Center of Physiology and Pharmacology, Department of Vascular Biology and Thrombosis Research, Medical University of Vienna, Vienna, Austria",
+          "Department of Vascular Biology and Thrombosis Research, Medical University of Vienna, Vienna, Austria",
+          "Institute for Genetics, Cologne Excellence Cluster of Cellular Stress Responses in Aging-Associated Diseases (CECAD), Cologne, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-54016f0273aa",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I4210151560",
+        "institution_name": "Institut de Ciències del Mar",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Department of Limnology and Bio-Oceanography, Center of Functional Ecology, University of Vienna, Althanstraße 14, 1090, Vienna, Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-47a5ea2f9a59",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I4405277486",
+        "institution_name": "Trường Đại học Khoa học và Công nghệ Hà Nội",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Department of Water-Atmosphere-Environmen, Institute of Waste Managementt, University of Natural Resources and Life Sciences, Muthgasse 107, 1190, Vienna, Austr",
+          "Vietnam Cleaner Production Centre, Rm. No. 228B, Ta Quang Buu E-Library, Hanoi University of Science and Technology, Hanoi, Vietnam"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-400a81c38bf2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I60138030",
+        "institution_name": "Desert Research Institute",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Desert Research Institute (Reno, United States of America)",
+          "Faculty of Physics , Aerosol Physics and Environmental Physics , University of Vienna , Vienna , Austria",
+          "University of Vienna (Vienna, Austria)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3ba37631b37f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I6289922",
+        "institution_name": "Universidade de Vigo",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "ECIMAT, Centro de Investigación Mariña (CIM), Universidade de Vigo, 36331, Vigo, Galicia, Spain; University of Applied Sciences Technikum Wien, Höchstädtpl. 6,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-227cde7eab39",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I68784830",
+        "institution_name": "University of Tirana",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Department of Applied and Natural Sciences, Aleksander Moisiu University of Durres, Durres, Albania",
+          "Department of Aquaculture and Fishery, Laboratory of Fisheries and Aquaculture, Durres, Agricultural University of Tirana, Tirana, Albania",
+          "Department of Biology, University of Tirana, Tirana, Albania"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4fa5ff8d04e8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I82951845",
+        "institution_name": "RMIT University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Institute of Material Chemistry and Research, Polymer and Composite Engineering (PaCE) Group, Faculty of Chemistry, University of Vienna, Vienna, Austria",
+          "School of Engineering, RMIT University, Bundoora, Victoria, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dca9c12b3754",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I861853513",
+        "institution_name": "Sapienza University of Rome",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "10Dipartimento di Biologia Ambientale, Sapienza Università di Roma, Rome 00185, Italy",
+          "1Department of Evolutionary Anthropology, University of Vienna, 1030 Vienna, Austria",
+          "3Human Evolution and Archaeological Sciences Forschungsverbund, University of Vienna, 1030 Vienna, Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c082fc8bbba5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I94518387",
+        "institution_name": "Hanoi University of Science and Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Department of Water-Atmosphere-Environmen, Institute of Waste Managementt, University of Natural Resources and Life Sciences, Muthgasse 107, 1190, Vienna, Austr",
+          "Vietnam Cleaner Production Centre, Rm. No. 228B, Ta Quang Buu E-Library, Hanoi University of Science and Technology, Hanoi, Vietnam"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3b750d572b05",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I9617848",
+        "institution_name": "Universitat Politècnica de Catalunya",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Chair of Waste Processing Technology and Waste Management, Montanuniversität Leoben, Franz-Josef-Strasse 18, 8700, Leoben, Austria",
+          "Department of Project and Construction Engineering, Universitat Politècnica de Catalunya, Avda. Diagonal, 647, 08028, Barcelona, Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-338272c237fe",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I113254221",
+        "institution_name": "University of Veterinary Sciences Brno",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Department of Anatomy, Histology and Embryology, Faculty of Veterinary Medicine, University of Veterinary Sciences, Brno, Czech Republic",
+          "Department of Anatomy, Histology and Embryology, Faculty of Veterinary Medicine, University of Veterinary Sciences, Brno, Czech Republic; Institute of Morpholog",
+          "Institute of Morphology, University of Veterinary Medicine, Vienna, Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-99c966c9b456",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I113456305",
+        "institution_name": "Leuphana University of Lüneburg",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "JKU - Johannes Kepler Universität = Johannes Kepler University (Altenberger Strasse 69, 4040 Linz - Austria)",
+          "Leuphana Universität Lüneburg (Scharnhorststraße 1, 21335 Lüneburg - Germany)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-de82411adf10",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I119454577",
+        "institution_name": "Nanjing Agricultural University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Institute of Chemical, Environmental & Bioscience Engineering (ICEBE), TU Wien, Austria",
+          "Key Laboratory of Plant Immunity, Fungal Genomics Laboratory (FungiG), Nanjing Agricultural University, Nanjing, China",
+          "Key Laboratory of Plant Immunity, Fungal Genomics Laboratory (FungiG), Nanjing Agricultural University, Nanjing, China; Institute of Chemical, Environmental & B"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ebe36b0897c3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I122411786",
+        "institution_name": "California Institute of Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Division of Chemistry and Chemical Engineering, California Institute of Technology , Pasadena, CA 91125, United States",
+          "Institute of Science and Technology Austria (ISTA) , Am Campus 1, 3400 Klosterneuburg ,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-438f6c84fd91",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I123185442",
+        "institution_name": "Reykjavík University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Department of Energy Technology, Energieinstitut an der Johannes Kepler Universität Linz, Linz, Austria",
+          "Department of Engineering, School of Technology, Reykjavik University, Reykjavik, Iceland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b8847fc43534",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I125219893",
+        "institution_name": "Saratov State University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Institute of Chemistry, Saratov State University, 410012 Saratov, Russia",
+          "Institute of Inorganic Chemistry, University of Vienna, 1090 Vienna, Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a9255dd190e6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I1287163989",
+        "institution_name": "Massachusetts Eye and Ear Infirmary",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Department of Otolaryngology - Head and Neck Surgery, Harvard Medical School and Massachusetts Eye and Ear, Boston, MA, United States",
+          "Department of Otolaryngology - Head and Neck Surgery, Harvard Medical School and Massachusetts Eye and Ear, Boston, MA, United States; Program Department of Oto",
+          "Program Department of Otorhinolaryngology-Head and Neck Surgery, Paracelsus Medical University, Salzburg, Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9cdb019d75aa",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I130009713",
+        "institution_name": "Suez University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Geology Department, Faculty of Science, Suez University, 43221, Suez, Egypt",
+          "Institute of Process Engineering, Johannes Kepler University Linz, Altenberger Stare 69, 4040 Linz, Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e96bbe3a9087",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I1303691731",
+        "institution_name": "European Molecular Biology Organization",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Archaea Biology and Ecogenomics Unit, Department of Functional and Evolutionary Ecology, Faculty of Life Sciences, University of Vienna, Djerassiplatz 1, 1030,",
+          "EMBO, Heidelberg, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a544a2d0b899",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I138938424",
+        "institution_name": "Università degli Studi della Tuscia",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "University of Vienna, IMGW, Vienna, Austria",
+          "Università della Tuscia, DAFNE, Viterbo, Italy"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-17ecd7ddec97",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I148283060",
+        "institution_name": "Lawrence Berkeley National Laboratory",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Advanced Systems Analysis Group, International Institute for Applied Systems Analysis, Schlossplatz 1, A-2361 Laxenburg, Austria",
+          "Biological Systems and Engineering Division, Lawrence Berkeley National Laboratory, Berkeley, California 94720, United States",
+          "Life-Cycle, Economics, and Agronomy Division, Joint BioEnergy Institute, 5885 Hollis Street, Emeryville, California 94608, United States"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8b0295cebfd7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I173212132",
+        "institution_name": "Vilnius University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Center for Biomarker Research in Medicine (CBmed), Graz, Austria; Division of Gastroenterology and Hepatology, Medical University of Graz, Graz, Austria; Life S",
+          "Division of Gastroenterology and Hepatology, Medical University of Graz, Graz, Austria; Center for Biomarker Research in Medicine (CBmed), Graz, Austria; Life S"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cd6fc081125b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I184942183",
+        "institution_name": "University of Oslo",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "CBmed GmbH – Centre for Biomarker Research in Medicine, Graz, Styria, 8010, Austria",
+          "Department of Pharmaceutical Science, University of Vienna, Vienna, 1090, Austria",
+          "Department of Pharmacy, University of Oslo, Sem Sælands vei 3, Oslo, 0371, Norway"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3d84347894d5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I189712700",
+        "institution_name": "University of Konstanz",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Ecology, Department of Biology University of Konstanz Constance Germany",
+          "Institute of Botany, Department of Ecosystem Management, Climate and Biodiversity BOKU University Vienna Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9fb7404b2bc7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I193223587",
+        "institution_name": "University of Trento",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "CDepartment of Environmental Geosciences, Centre for Microbiology and Environmental Systems Science, University of Vienna, Althanstrasse 14, 1090 Vienna, Austri",
+          "DResearch Platform Plastics in the Environment and Society (PLENTY), University of Vienna, Althanstrasse 14, 1090 Vienna, Austria",
+          "Department of Environmental Geosciences, Centre for Microbiology and Environmental Systems Science, University of Vienna, Althanstrasse 14, 1090 Vienna, Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e3a9d8ca981b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I196454796",
+        "institution_name": "Institut National des Sciences Appliquées de Toulouse",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Austrian Centre of Industrial Biotechnology (ACIB), Graz, Austria; Institute for Biotechnology and Biochemical Engineering, TU Graz, NAWI Graz, Graz, Austria; T",
+          "Institute for Biotechnology and Biochemical Engineering, TU Graz, NAWI Graz, Graz, Austria; TBI, Université de Toulouse, CNRS, INRAE, INSA, Toulouse, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-eb19846c4d5e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I205984670",
+        "institution_name": "Czech University of Life Sciences Prague",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Faculty of Forestry and Wood Sciences, Czech University of Life Sciences Prague, Prague, Czech Republic",
+          "Institute of Wood Technology and Renewable Materials, Department of Material Sciences and Process Engineering, University of Natural Resources and Life Sciences"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8a2967b47a0f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I22465464",
+        "institution_name": "University of Münster",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Institute of Inorganic and Analytical Chemistry, University of Münster, Münster, Germany",
+          "NanoMicroLab, Institute of Chemistry, University of Graz, Graz, Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-640000f3ed66",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I25355098",
+        "institution_name": "Chang'an University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "College of Geological Engineering and Geomatics, Chang’an University, Xi'an, Shanxi 710054, PR China",
+          "Institut für Geotechnik, Universität für Bodenkultur Wien, Feistmantelstrasse 4, 1180, Vienna, Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7e94b4587505",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I287756978",
+        "institution_name": "Busitema University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Blue Economy and Maritime Studies, Busitema University Institute, Namasagali, Uganda",
+          "Institute of Integrative Nature Conservation Research, BOKU University, Vienna, Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cbdd0bfcd4ef",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I36522303",
+        "institution_name": "Universität Greifswald",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Institute of Biochemistry, Department of Biotechnology & Enzyme Catalysis, University of Greifswald, Felix-Hausdorff-Straße 4, 17487 Greifswald, Germany",
+          "Institute of Molecular Biotechnology, TU Graz, Petersgasse 14, 8010 Graz, Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f4382ddb6ab3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I4210119946",
+        "institution_name": "Novita",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Austria\""
+        ],
+        "affiliation_examples": [
+          "M. Swarovski GmbH, 3363, Neufurth, Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f723d38a46f6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I4210119956",
+        "institution_name": "National Institute of Oncology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Department of Thoracic Surgery, Comprehensive Cancer Center, Medical University of Vienna, Vienna, Austria; Department of Thoracic Surgery, Semmelweis Universit"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-30a06ccc30ea",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I4210129390",
+        "institution_name": "OST - Ostschweizer Fachhochschule",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Institute for Microtechnology and Photonics, Hochschule OST (Eastern Switzerland University of Applied Sciences), Buchs SG, Switzerland",
+          "Institute of Materials Science and Technology, Faculty of Mechanical and Industrial Engineering, TU Wien, Vienna, Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-68571bcd2178",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I4210140349",
+        "institution_name": "Harvard Eye Associates",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Altos Eye Physicians, Los Altos, CA",
+          "From the Altos Eye Physicians, Los Altos, California (Chang); Vienna Institute for Research in Ocular Surgery (VIROS), Hanusch Hospital, Vienna, Austria (Findl)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d9ab9f554ca2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I4210141051",
+        "institution_name": "Twentieth Century Society",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Institute of Geography, University of Innsbruck, Innrain 52, 6020 Innsbruck, Austria",
+          "Institute of Geography, University of Innsbruck, Innrain 52, 6020 Innsbruck, Austria.; SYSTEMIQ, 69 Carter Lane, London EC4V 5EQ, UK",
+          "SYSTEMIQ, 69 Carter Lane, London EC4V 5EQ, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d28a87210ecd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I4210158097",
+        "institution_name": "Institute of Botany",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Austria\""
+        ],
+        "affiliation_examples": [
+          "China",
+          "Institute of Botany , Chinese Academy of Sciences , 1 Austria",
+          "Institute of Botany, Chinese Academy of Sciences,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0d821ed22193",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I4210158654",
+        "institution_name": "G. K. Skryabin Institute of Biochemistry and Physiology of Microorganisms",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Circe Biotechnologie GmbH, Austria",
+          "Circe Biotechnologie GmbH, Vienna, Austria",
+          "Institute of Biochemistry and Physiology of Microorganisms (RAS), Pushchino, Russia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3a68ec4d63bf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I4210160055",
+        "institution_name": "Institut Suisse de Spéléologie et de Karstologie",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Department of Landscape, Water and Infrastructure, BOKU University, 1190 Vienna, Austria",
+          "Swiss Institute for Speleology and Karst Studies, 2301 La Chaux-de-Fonds, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-044ce73e73ca",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I4210161504",
+        "institution_name": "International Union for Conservation of Nature",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Central Research Laboratories, Natural History Museum Vienna, Burgring 7, 1010, Vienna, Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8171f8743aa7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I4387153601",
+        "institution_name": "Centro Interdisciplinar de Investigação Marinha e Ambiental",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "CIIMAR/CIMAR - Interdisciplinary Centre of Marine and Environmental Research, University of Porto, Terminal de Cruzeiros do Porto de Leixões, Avenida General No",
+          "University of Applied Sciences, FH Technikum Wien, Höchstädtplatz 6, 1200 Vienna, Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-68f30d5ad6f8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I4400009020",
+        "institution_name": "Institute of Science Tokyo",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Department of Industrial Engineering and Economics, School of Engineering, Institute of Science Tokyo, Tokyo 152-8550, Japan",
+          "International Institute for Applied Systems Analysis (IIASA), Schlossplatz 1, A-2361 Laxenburg, Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fb71d4dc07a9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I4405257157",
+        "institution_name": "IUCN Species Survival Commission",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Central Research Laboratories, Natural History Museum Vienna, Burgring 7, 1010, Vienna, Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-96895007ddcc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I4405263023",
+        "institution_name": "Siemens Energy",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Austria\""
+        ],
+        "affiliation_examples": [
+          "Siemens Energy Austria GmbH, Elingasse 3, 8160 Weiz, Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4bfde7b2607f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I45084792",
+        "institution_name": "University of Florence",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Department of Civil and Environmental Engineering, University of Florence, Florence 50139, Italy",
+          "Department of Geodesy and Geoinformation, TU Wien, 1040 Vienna, Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-56e7472e72cb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I53012624",
+        "institution_name": "Joint BioEnergy Institute",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Advanced Systems Analysis Group, International Institute for Applied Systems Analysis, Schlossplatz 1, A-2361 Laxenburg, Austria",
+          "Biological Systems and Engineering Division, Lawrence Berkeley National Laboratory, Berkeley, California 94720, United States",
+          "Life-Cycle, Economics, and Agronomy Division, Joint BioEnergy Institute, 5885 Hollis Street, Emeryville, California 94608, United States"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1d86852cc7b2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I55783418",
+        "institution_name": "Poznań University of Life Sciences",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Department of Zoology, Poznań University of Life Sciences, Wojska Polskiego 71C, 60-625, Poznań, Poland",
+          "Konrad Lorenz Institute of Ethology, University of Veterinary Medicine Vienna, Savoyenstraβe 1a, 1160, Vienna, Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8c681e1fda95",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I56007636",
+        "institution_name": "Keele University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Research Unit Machine Learning, Department of Computer Science, TU Wien, Vienna, Austria",
+          "School of Computer Science and Mathematics, Keele University, Staffordshire, United Kingdom"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c96405a9e766",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I61641377",
+        "institution_name": "Universitatea Națională de Știință și Tehnologie Politehnica București",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Faculty of Applied Chemistry and Materials Science, Politehnica University of Bucharest, Bucharest, Romania",
+          "Institute of Chemical Technologies and Analytics, Vienna University of Technology, Vienna, Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c4c16b5a2683",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I67311998",
+        "institution_name": "European Organization for Nuclear Research",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Austria\""
+        ],
+        "affiliation_examples": [
+          "ARSCIENCIA and CERN Honorary Staff Member, Wien, Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0e4a23e64096",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I70983195",
+        "institution_name": "Syracuse University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Department of Cognition, Emotion and Methods, Environmental Psychology Group, Faculty of Psychology, University of Vienna, Wächtergasse 1, 1010 Vienna, Austria",
+          "Syracuse University, Center for Sustainable Community Solutions, 727 E. Washington St., Syracuse, NY 13210, United States",
+          "University of Vienna, Faculty of Psychology, Department of Cognition, Emotion and Methods, Environmental Psychology Group, Wächtergasse 1, 1010 Vienna, Austria;"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4299221f6c5e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I876193797",
+        "institution_name": "Vellore Institute of Technology University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "CBCMT, School of Mechanical Engineering, Vellore Institute of Technology, Vellore, 632014, India",
+          "CBCMT, School of Mechanical Engineering, Vellore Institute of Technology, Vellore, India",
+          "Department of Mechanical and Industrial Engineering, Tallinn University of Technology, Ehitajate tee 5, 19086, Tallinn, Estonia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3cc15ebec723",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I91041137",
+        "institution_name": "Assiut University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Department of Pathology, Faculty of Veterinary Medicine, Assiut University, Assiut 71526, Egypt",
+          "Division of Pharmacology and Toxicology, Department of Pharmaceutical Sciences, University of Vienna, 1090 Vienna, Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-844f47bde23f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I98435010",
+        "institution_name": "Lviv Polytechnic National University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Austria\"",
+          "author country AT"
+        ],
+        "affiliation_examples": [
+          "Johannes Kepler University Linz , Institute of Polymer Science , Altenberger Str. 69 , 4040 Linz , Austria",
+          "Lviv Polytechnic National University , St. George's Square 2 , 79013 Lviv , Ukraine"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-80b882534435",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I4210099501",
+        "institution_name": "International Atomic Energy Agency",
+        "works": 31,
+        "signals": [
+          "author country AT"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b29b2ee1e715",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I1310815967",
+        "institution_name": "Central European Institute of Technology",
+        "works": 16,
+        "signals": [
+          "author country AT"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6053eb7bddf2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I881427289",
+        "institution_name": "University of Gothenburg",
+        "works": 12,
+        "signals": [
+          "author country AT"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a3e630f0631b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I154202486",
+        "institution_name": "Ifremer",
+        "works": 10,
+        "signals": [
+          "author country AT"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6d4b922940e5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I11701301",
+        "institution_name": "Griffith University",
+        "works": 7,
+        "signals": [
+          "author country AT"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3d200ec95226",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I4405288260",
+        "institution_name": "Australian Rivers Institute",
+        "works": 7,
+        "signals": [
+          "author country AT"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-74081693d75e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I151201029",
+        "institution_name": "Consejo Nacional de Investigaciones Científicas y Técnicas",
+        "works": 6,
+        "signals": [
+          "author country AT"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b090b667b508",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I2746051580",
+        "institution_name": "Université Paris Sciences et Lettres",
+        "works": 6,
+        "signals": [
+          "author country AT"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6fad5d15b8e0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I34403800",
+        "institution_name": "GEOMAR Helmholtz Centre for Ocean Research Kiel",
+        "works": 6,
+        "signals": [
+          "author country AT"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e8c56ff9f5e5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I132053463",
+        "institution_name": "Université Libre de Bruxelles",
+        "works": 5,
+        "signals": [
+          "author country AT"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-75b86864ce76",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I159885104",
+        "institution_name": "École Pratique des Hautes Études",
+        "works": 5,
+        "signals": [
+          "author country AT"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2ddb079f8865",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I4210124574",
+        "institution_name": "Centre de Recherches Insulaires et Observatoire de l'Environnement",
+        "works": 5,
+        "signals": [
+          "author country AT"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7369c4c54b13",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I4210128716",
+        "institution_name": "German Environment Agency",
+        "works": 5,
+        "signals": [
+          "author country AT"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-13d724889490",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I172675005",
+        "institution_name": "Nanyang Technological University",
+        "works": 4,
+        "signals": [
+          "author country AT"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d3b29865e634",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I72951846",
+        "institution_name": "Washington State University",
+        "works": 4,
+        "signals": [
+          "author country AT"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8a8e882899f5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I12079687",
+        "institution_name": "Edith Cowan University",
+        "works": 3,
+        "signals": [
+          "author country AT"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-05d36b02450b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I1286329397",
+        "institution_name": "United States Geological Survey",
+        "works": 3,
+        "signals": [
+          "author country AT"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1520c6a5c8ec",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I2135383",
+        "institution_name": "Escuela Superior Politecnica del Litoral",
+        "works": 3,
+        "signals": [
+          "author country AT"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-32b7156f4a5b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I24354313",
+        "institution_name": "Universidad de Buenos Aires",
+        "works": 3,
+        "signals": [
+          "author country AT"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4f486231741f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I4392021110",
+        "institution_name": "Pacific Coastal and Marine Science Center",
+        "works": 3,
+        "signals": [
+          "author country AT"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4bf9a9ce2ee7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I45129253",
+        "institution_name": "University College London",
+        "works": 3,
+        "signals": [
+          "author country AT"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5b50ac0bf8ed",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I121820613",
+        "institution_name": "Louisiana State University",
+        "works": 2,
+        "signals": [
+          "author country AT"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f7a16f24af02",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I142208455",
+        "institution_name": "VSB - Technical University of Ostrava",
+        "works": 2,
+        "signals": [
+          "author country AT"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1fc2e384b1c6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I184693016",
+        "institution_name": "China Medical University",
+        "works": 2,
+        "signals": [
+          "author country AT"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-85d89b31878a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I39481719",
+        "institution_name": "Institut National de la Recherche Scientifique",
+        "works": 2,
+        "signals": [
+          "author country AT"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-937c584060c6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I4210144925",
+        "institution_name": "Technological University Dublin",
+        "works": 2,
+        "signals": [
+          "author country AT"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4de906e1b11b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I4210165487",
+        "institution_name": "Instituto Tecnológico de Toluca",
+        "works": 2,
+        "signals": [
+          "author country AT"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bcf47f5209e0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I123044942",
+        "institution_name": "Universitat Autònoma de Barcelona",
+        "works": 1,
+        "signals": [
+          "author country AT"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d2c25864913b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I126158947",
+        "institution_name": "Universidade Federal da Bahia",
+        "works": 1,
+        "signals": [
+          "author country AT"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-358b181cc678",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I126860399",
+        "institution_name": "Charles Darwin Foundation",
+        "works": 1,
+        "signals": [
+          "author country AT"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f287f77d20c4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I193775966",
+        "institution_name": "Yonsei University",
+        "works": 1,
+        "signals": [
+          "author country AT"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7203339d7051",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I3130401523",
+        "institution_name": "Universidad Yachay Tech",
+        "works": 1,
+        "signals": [
+          "author country AT"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c09c7f60c46d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I36053171",
+        "institution_name": "California State University, Chico",
+        "works": 1,
+        "signals": [
+          "author country AT"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-952d17d5d506",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I4210090124",
+        "institution_name": "Tecnológico Nacional de México",
+        "works": 1,
+        "signals": [
+          "author country AT"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1270d9a96be1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I4210096079",
+        "institution_name": "INC Research (United States)",
+        "works": 1,
+        "signals": [
+          "author country AT"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-747c84bbc261",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I4210114844",
+        "institution_name": "Voestalpine (Germany)",
+        "works": 1,
+        "signals": [
+          "author country AT"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-491ec2c66b23",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I4210126829",
+        "institution_name": "China Medical University Hospital",
+        "works": 1,
+        "signals": [
+          "author country AT"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ddbf7f3315b2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I4210149126",
+        "institution_name": "Ministère de l'Agriculture, des Pêcheries et de l'Alimentation",
+        "works": 1,
+        "signals": [
+          "author country AT"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d7845710f817",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I4405256082",
+        "institution_name": "Institut sur la nutrition et les aliments fonctionnels (INAF)",
+        "works": 1,
+        "signals": [
+          "author country AT"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-df7dd58cc0ba",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I4405287452",
+        "institution_name": "Centre Armand-Frappier Santé Biotechnologie",
+        "works": 1,
+        "signals": [
+          "author country AT"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1445f1babdb4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I84524832",
+        "institution_name": "Alexandria University",
+        "works": 1,
+        "signals": [
+          "author country AT"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-299d17745074",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Austria?",
+      "evidence": {
+        "institution_id": "I88170914",
+        "institution_name": "Scottish Association For Marine Science",
+        "works": 1,
+        "signals": [
+          "author country AT"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7ef18f97027a",
+      "kind": "institution_type",
+      "question": "Is this institution's type right?",
+      "evidence": {
+        "institution_id": "I4210162562",
+        "institution_name": "Borealis (Austria)",
+        "works": 19
+      },
+      "current_value": "company",
+      "options": [
+        "education",
+        "government",
+        "nonprofit",
+        "facility",
+        "company",
+        "healthcare",
+        "archive",
+        "other",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-766cceb9d364",
+      "kind": "institution_type",
+      "question": "Is this institution's type right?",
+      "evidence": {
+        "institution_id": "I4210131237",
+        "institution_name": "Polymer Competence Center Leoben (Austria)",
+        "works": 17
+      },
+      "current_value": "company",
+      "options": [
+        "education",
+        "government",
+        "nonprofit",
+        "facility",
+        "company",
+        "healthcare",
+        "archive",
+        "other",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8369ed5cbfb7",
+      "kind": "institution_type",
+      "question": "Is this institution's type right?",
+      "evidence": {
+        "institution_id": "I4210138243",
+        "institution_name": "Austrian Centre of Industrial Biotechnology (Austria)",
+        "works": 11
+      },
+      "current_value": "company",
+      "options": [
+        "education",
+        "government",
+        "nonprofit",
+        "facility",
+        "company",
+        "healthcare",
+        "archive",
+        "other",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4a04c2c7b87c",
+      "kind": "institution_type",
+      "question": "Is this institution's type right?",
+      "evidence": {
+        "institution_id": "I4405269161",
+        "institution_name": "Circe Biotechnologie GmbH",
+        "works": 11
+      },
+      "current_value": "company",
+      "options": [
+        "education",
+        "government",
+        "nonprofit",
+        "facility",
+        "company",
+        "healthcare",
+        "archive",
+        "other",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1d0612937054",
+      "kind": "institution_type",
+      "question": "Is this institution's type right?",
+      "evidence": {
+        "institution_id": "I4210165597",
+        "institution_name": "Austrian Agency for Health and Food Safety",
+        "works": 4
+      },
+      "current_value": "other",
+      "options": [
+        "education",
+        "government",
+        "nonprofit",
+        "facility",
+        "company",
+        "healthcare",
+        "archive",
+        "other",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-090cb0705a7b",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W1905667546",
+        "title": "Chemical recycling of plastic wastes",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3160cbae03d7",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2419291180",
+        "title": "27. Mammaaugmentation",
+        "language": "de"
+      },
+      "current_value": "language de",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-97b1cb54f2ee",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2511761578",
+        "title": "Benchmarking für die österreichische Abfallwirtschaft – Werden die Ziele der Abfallwirtschaft erreicht?",
+        "language": "de"
+      },
+      "current_value": "language de",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-555fdab56551",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2750581128",
+        "title": "Bestandsaufnahme und mögliche Perspektiven der nass-mechanischen Aufbereitung von Altkunststoffen für das rohstoffliche Recycling",
+        "language": "de"
+      },
+      "current_value": "language de",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-475459e422bc",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2751297673",
+        "title": "Industrielles Recycling automotiver Kunststoffe – wie entwickelt sich der Polymerwerkstoffkreislauf in der Automobilindustrie?",
+        "language": "de"
+      },
+      "current_value": "language de",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-26b971c518f8",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2897059080",
+        "title": "The Beachcomber’s Guide to Marine Debris",
+        "language": "de"
+      },
+      "current_value": "language de",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c60c4e4654b6",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2983620229",
+        "title": "Chemisches Recycling von gemischten Kunststoffabfällen als ergänzender Recyclingpfad zur Erhöhung der Recyclingquote",
+        "language": "de"
+      },
+      "current_value": "language de",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0b8ae54f9a6e",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3047258546",
+        "title": "Littering in Österreich als Beitrag für Mikro- und Makrokunststoffe in der Umwelt",
+        "language": "de"
+      },
+      "current_value": "language de",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2d66b340a247",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3048009047",
+        "title": "Makro- und Mikrokunststoffe in österreichischen Komposten",
+        "language": "de"
+      },
+      "current_value": "language de",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-58dcde69bdfc",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3105806170",
+        "title": "Einfluss verschiedener Blends auf die Langkettenverzweigungen von Polypropylen",
+        "language": "de"
+      },
+      "current_value": "language de",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4069f01bb6c9",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3107268426",
+        "title": "A comparison of machine learning techniques for the detection of microplastics",
+        "language": "de"
+      },
+      "current_value": "language de",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-24c043a442f4",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3139209817",
+        "title": "Tall Trees and Small Plastics. Using Random Forest Classification to Identify Microplastic Pollution in Surface Soil Samples",
+        "language": "de"
+      },
+      "current_value": "language de",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-874050c8f05c",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3174992031",
+        "title": "Microplastic in our environment: A review of the biggest perpetrators and possible solutions",
+        "language": "de"
+      },
+      "current_value": "language de",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8cd1762c1874",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3180863794",
+        "title": "Towards quantification of carbon in nanoplastic samples using TXRF : optimization and characterization of a low-Z spectrometer",
+        "language": "de"
+      },
+      "current_value": "language de",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4e47977b50d2",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3185027687",
+        "title": "Innovative upcycling of polypropylene",
+        "language": "de"
+      },
+      "current_value": "language de",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5494e9b3d852",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3188218864",
+        "title": "Using peroxides for direct (reactive-extrusion) and indirect (compounding) upcycling of Polypropylene",
+        "language": "de"
+      },
+      "current_value": "language de",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a0c1a82c03bc",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3212720084",
+        "title": "Weiterentwicklung einer nass-mechanischen Aufbereitungsanlage zur Gewinnung von hochreinen Polyolefinkonzentraten für ein chemisches und mechanisches Recycling",
+        "language": "de"
+      },
+      "current_value": "language de",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-817c7c69ae6f",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4241964130",
+        "title": "Editorial 2021",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-600f36d51248",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4383292994",
+        "title": "Spurenstoffe in Gewässern und bei der Abwasserreinigung: Vorschläge der Europäischen Kommission zur Aktualisierung der Umweltqualitätsnormenrichtlinie und der kommunalen Abwasserrichtlinie",
+        "language": "de"
+      },
+      "current_value": "language de",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a88ee89c0b00",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4405233735",
+        "title": "Einwegpfand in Österreich: Gestaltung und Herausforderungen im internationalen Vergleich",
+        "language": "de"
+      },
+      "current_value": "language de",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-af1cf5cd4c9e",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4407342323",
+        "title": "Dossier « L’évaluation des jeux sérieux sur les thématiques agro-environnementales, territoriales et alimentaires » – Willy Christian Kriz: Current trends and challenges in evaluating the use of games in research",
+        "language": "fr"
+      },
+      "current_value": "language fr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-10e9d92c3655",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7114894670",
+        "title": "Evaluierung von Maßnahmen zur Förderung des Kunststoffrecyclings mittels eines wirtschaftsmathematischen Modells",
+        "language": "de"
+      },
+      "current_value": "language de",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6f7f3e032741",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7125681141",
+        "title": "Alt oder wertvoll? – Detektion von gealtertem Polyethylen mittels NIR-Hyperspektraltechnik für hochwertiges Kunststoffrecycling",
+        "language": "de"
+      },
+      "current_value": "language de",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5526704a7447",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7142510896",
+        "title": "Transport von fragmentierten und kugelförmigen Mikroplastikpartikeln in gesättigtem Kies und Quarzsand",
+        "language": "de"
+      },
+      "current_value": "language de",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ef3ed668d961",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7163888301",
+        "title": "Microplastic-Microbiome Dynamics in MyBioScope Bioreactors: Integrated Taxonomic and Metabolic Responses to Environmentally Relevant Polymers",
+        "language": "de"
+      },
+      "current_value": "language de",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

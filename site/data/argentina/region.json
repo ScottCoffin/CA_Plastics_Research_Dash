@@ -1,0 +1,648 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "argentina",
+  "name": "Argentina",
+  "iso": "AR",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 491,
+    "first_year": 1997,
+    "last_complete_year": 2025,
+    "works_with_pmid": 234
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1971,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1972,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1973,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1974,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1975,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1976,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1977,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1978,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1979,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1980,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1981,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1982,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1983,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1984,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1985,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1986,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1987,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1988,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1989,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1990,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1991,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1992,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1993,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1994,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1995,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1996,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1997,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1998,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 1999,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2000,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2001,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2002,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2003,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2004,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2005,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2006,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2007,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2008,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2009,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2010,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2011,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2012,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2013,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2014,
+      "count": 6,
+      "partial": false
+    },
+    {
+      "year": 2015,
+      "count": 8,
+      "partial": false
+    },
+    {
+      "year": 2016,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2017,
+      "count": 8,
+      "partial": false
+    },
+    {
+      "year": 2018,
+      "count": 7,
+      "partial": false
+    },
+    {
+      "year": 2019,
+      "count": 16,
+      "partial": false
+    },
+    {
+      "year": 2020,
+      "count": 29,
+      "partial": false
+    },
+    {
+      "year": 2021,
+      "count": 41,
+      "partial": false
+    },
+    {
+      "year": 2022,
+      "count": 39,
+      "partial": false
+    },
+    {
+      "year": 2023,
+      "count": 68,
+      "partial": false
+    },
+    {
+      "year": 2024,
+      "count": 68,
+      "partial": false
+    },
+    {
+      "year": 2025,
+      "count": 86,
+      "partial": false
+    },
+    {
+      "year": 2026,
+      "count": 87,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 296
+    },
+    {
+      "id": "T10661",
+      "name": "biodegradable polymer synthesis and properties",
+      "count": 26
+    },
+    {
+      "id": "T10389",
+      "name": "Polymer crystallization and properties",
+      "count": 13
+    },
+    {
+      "id": "T10447",
+      "name": "Environmental Toxicology and Ecotoxicology",
+      "count": 10
+    },
+    {
+      "id": "T10488",
+      "name": "Nanocomposite Films for Food Packaging",
+      "count": 10
+    },
+    {
+      "id": "T11672",
+      "name": "Recycling and utilization of industrial and municipal waste in materials production",
+      "count": 9
+    },
+    {
+      "id": "T10210",
+      "name": "Advanced oxidation water treatment",
+      "count": 8
+    },
+    {
+      "id": "T11847",
+      "name": "Recycled Aggregate Concrete Performance",
+      "count": 7
+    },
+    {
+      "id": "T10513",
+      "name": "Natural Fiber Reinforced Composites",
+      "count": 6
+    },
+    {
+      "id": "T10659",
+      "name": "Marine animal studies overview",
+      "count": 5
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I151201029",
+      "name": "Consejo Nacional de Investigaciones Científicas y Técnicas",
+      "ror": "https://ror.org/03cqe8w59",
+      "type": "government",
+      "works": 416
+    },
+    {
+      "id": "I56858762",
+      "name": "Universidad Nacional del Sur",
+      "ror": "https://ror.org/028crwz56",
+      "type": "education",
+      "works": 90
+    },
+    {
+      "id": "I4210125789",
+      "name": "Centro Científico Tecnológico - Bahía Blanca",
+      "ror": "https://ror.org/03efzvv60",
+      "type": "facility",
+      "works": 88
+    },
+    {
+      "id": "I189075073",
+      "name": "National University of Mar del Plata",
+      "ror": "https://ror.org/055eqsb67",
+      "type": "education",
+      "works": 67
+    },
+    {
+      "id": "I166401450",
+      "name": "Universidad Nacional de Córdoba",
+      "ror": "https://ror.org/056tb7j80",
+      "type": "education",
+      "works": 64
+    },
+    {
+      "id": "I24354313",
+      "name": "Universidad de Buenos Aires",
+      "ror": "https://ror.org/0081fs513",
+      "type": "education",
+      "works": 50
+    },
+    {
+      "id": "I4210135039",
+      "name": "Institute of Marine and Coastal Research",
+      "ror": "https://ror.org/03h0e2s88",
+      "type": "facility",
+      "works": 50
+    },
+    {
+      "id": "I3121987637",
+      "name": "Universidad Nacional del Litoral",
+      "ror": "https://ror.org/00pt8r998",
+      "type": "education",
+      "works": 37
+    },
+    {
+      "id": "I4210129969",
+      "name": "Instituto de Investigaciones en Ciencia y Tecnología de Materiales",
+      "ror": "https://ror.org/034s8ev31",
+      "type": "government",
+      "works": 37
+    },
+    {
+      "id": "I874386039",
+      "name": "Universidad Nacional de La Plata",
+      "ror": "https://ror.org/01tjs6929",
+      "type": "education",
+      "works": 36
+    },
+    {
+      "id": "I4210133753",
+      "name": "Instituto Nacional de Limnología",
+      "ror": "https://ror.org/042765079",
+      "type": "facility",
+      "works": 28
+    },
+    {
+      "id": "I128590013",
+      "name": "National Technological University",
+      "ror": "https://ror.org/04t730v47",
+      "type": "education",
+      "works": 27
+    },
+    {
+      "id": "I70368782",
+      "name": "Universidad Nacional del Comahue",
+      "ror": "https://ror.org/02zvkba47",
+      "type": "education",
+      "works": 18
+    },
+    {
+      "id": "I4210122970",
+      "name": "Comisión de Investigaciones Científicas",
+      "ror": "https://ror.org/02s7sax82",
+      "type": "government",
+      "works": 16
+    },
+    {
+      "id": "I4210125239",
+      "name": "Argentine Antarctic Institute",
+      "ror": "https://ror.org/02vyk6z19",
+      "type": "government",
+      "works": 14
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5025391896",
+      "name": "Guido N. Rimondino",
+      "works": 37
+    },
+    {
+      "id": "A5064287739",
+      "name": "Ana D. Forero López",
+      "works": 37
+    },
+    {
+      "id": "A5069574957",
+      "name": "Andrés  Hugo Arias",
+      "works": 35
+    },
+    {
+      "id": "A5054138578",
+      "name": "Ana C. Ronda",
+      "works": 24
+    },
+    {
+      "id": "A5080953137",
+      "name": "Martín C. M. Blettler",
+      "works": 24
+    },
+    {
+      "id": "A5045442930",
+      "name": "Melisa D. Fernández Severini",
+      "works": 21
+    },
+    {
+      "id": "A5064502165",
+      "name": "Fabio E. Malanca",
+      "works": 20
+    },
+    {
+      "id": "A5073878094",
+      "name": "Natalia Sol Buzzi",
+      "works": 16
+    },
+    {
+      "id": "A5068197164",
+      "name": "Juan Pablo Seco Pon",
+      "works": 14
+    },
+    {
+      "id": "A5008186318",
+      "name": "Carolina Victoria Colombo",
+      "works": 13
+    },
+    {
+      "id": "A5046287405",
+      "name": "J. Pablo Tomba",
+      "works": 12
+    },
+    {
+      "id": "A5090953427",
+      "name": "Pablo E. Denuncio",
+      "works": 12
+    },
+    {
+      "id": "A5001463836",
+      "name": "Rocío S. Pazos",
+      "works": 10
+    },
+    {
+      "id": "A5018898998",
+      "name": "Rosana M. Romano",
+      "works": 10
+    },
+    {
+      "id": "A5039763784",
+      "name": "Juan Manuel Ríos",
+      "works": 10
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "ES",
+      "name": "Spain",
+      "works": 58
+    },
+    {
+      "iso": "BR",
+      "name": "Brazil",
+      "works": 50
+    },
+    {
+      "iso": "US",
+      "name": "United States",
+      "works": 49
+    },
+    {
+      "iso": "PE",
+      "name": "Peru",
+      "works": 33
+    },
+    {
+      "iso": "DE",
+      "name": "Germany",
+      "works": 29
+    },
+    {
+      "iso": "FR",
+      "name": "France",
+      "works": 28
+    },
+    {
+      "iso": "IT",
+      "name": "Italy",
+      "works": 22
+    },
+    {
+      "iso": "CL",
+      "name": "Chile",
+      "works": 20
+    },
+    {
+      "iso": "GB",
+      "name": "United Kingdom",
+      "works": 17
+    },
+    {
+      "iso": "AU",
+      "name": "Australia",
+      "works": 16
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in Argentina.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Argentina can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in Argentina.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Argentina can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in Argentina.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Argentina can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in Argentina.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Argentina can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from Argentina beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Argentina can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in Argentina.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Argentina can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}

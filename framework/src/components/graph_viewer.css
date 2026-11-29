@@ -1,26 +1,26 @@
 /* Global graph viewer (BQ-V.3). Tokens only (design/tokens.css); no colour literals here. */
 .gv {
   display: grid;
-  gap: var(--atlas-space-4);
-  color: var(--atlas-text);
-  font-family: var(--atlas-font-body);
-  font-size: var(--atlas-type-body-size);
+  gap: 16px;
+  color: var(--pv-ink);
+  font-family: var(--pv-sans);
+  font-size: 15px;
 }
 .gv [hidden] { display: none !important; }
 
 .gv-note {
   margin: 0;
-  color: var(--atlas-muted);
-  font-size: var(--atlas-type-small-size);
+  color: var(--pv-ink-2);
+  font-size: 14px;
   max-width: 72ch;
 }
 .gv-badge {
   display: inline-block;
-  padding: 0 var(--atlas-space-2);
-  border: 1px solid var(--atlas-caution-line);
-  border-radius: var(--atlas-radius-pill);
-  background: var(--atlas-caution-wash);
-  color: var(--atlas-caution-ink);
+  padding: 0 8px;
+  border: 1px solid var(--pv-gold);
+  border-radius: 0;
+  background: var(--pv-sun);
+  color: var(--pv-ink);
   font-weight: 600;
   white-space: nowrap;
 }
@@ -28,31 +28,31 @@
 .gv-toolbar {
   display: flex;
   flex-wrap: wrap;
-  gap: var(--atlas-space-3);
+  gap: 12px;
   align-items: flex-end;
 }
 .gv-search { position: relative; flex: 1 1 16rem; min-width: 0; }
 .gv-controls {
   display: flex;
   flex-wrap: wrap;
-  gap: var(--atlas-space-2);
+  gap: 8px;
   align-items: center;
 }
 .gv-label {
   display: block;
-  font-size: var(--atlas-type-small-size);
-  color: var(--atlas-muted);
-  margin-bottom: var(--atlas-space-1);
+  font-size: 14px;
+  color: var(--pv-ink-2);
+  margin-bottom: 4px;
 }
 .gv-controls .gv-label { display: inline; margin: 0; }
 .gv-input,
 .gv-select {
   font: inherit;
-  padding: var(--atlas-space-2) var(--atlas-space-3);
-  border: 1px solid var(--atlas-boundary);
-  border-radius: var(--atlas-radius-control);
-  background: var(--atlas-surface);
-  color: var(--atlas-text);
+  padding: 8px 12px;
+  border: 1px solid var(--pv-line);
+  border-radius: 0;
+  background: var(--pv-paper);
+  color: var(--pv-ink);
   min-height: 2.5rem;
   box-sizing: border-box;
   width: 100%;
@@ -61,14 +61,14 @@
 .gv-button {
   font: inherit;
   min-height: 2.5rem;
-  padding: var(--atlas-space-2) var(--atlas-space-3);
-  border: 1px solid var(--atlas-boundary);
-  border-radius: var(--atlas-radius-control);
-  background: var(--atlas-surface);
-  color: var(--atlas-text);
+  padding: 8px 12px;
+  border: 1px solid var(--pv-line);
+  border-radius: 0;
+  background: var(--pv-paper);
+  color: var(--pv-ink);
   cursor: pointer;
 }
-.gv-button:hover { border-color: var(--atlas-ink); }
+.gv-button:hover { border-color: var(--pv-ink); }
 .gv-stage:focus-visible,
 .gv-details__title:focus-visible,
 .gv-table-scroll:focus-visible,
@@ -79,14 +79,14 @@
 .gv-result:focus-visible,
 .gv-sort:focus-visible,
 .gv-links a:focus-visible {
-  outline: 3px solid var(--atlas-accent);
-  outline-offset: 2px;
+  outline: 2px solid var(--pv-coral-ink);
+  outline-offset: 3px;
 }
 
 /* Works view controls ("Show"): 44px targets; the focus ring matches the other controls. */
 .gv-show {
   display: grid;
-  gap: var(--atlas-space-2);
+  gap: 8px;
   margin: 0;
   padding: 0;
   border: 0;
@@ -94,13 +94,13 @@
 }
 .gv-show__legend {
   padding: 0;
-  margin-bottom: var(--atlas-space-1);
+  margin-bottom: 4px;
   font-weight: 600;
 }
 .gv-show__row {
   display: flex;
   flex-wrap: wrap;
-  gap: var(--atlas-space-3);
+  gap: 12px;
   align-items: flex-end;
 }
 .gv-show__top { flex: 1 1 18rem; min-width: 0; }
@@ -110,12 +110,12 @@
   width: 100%;
   min-height: 2.75rem;
   margin: 0;
-  accent-color: var(--atlas-accent);
+  accent-color: var(--pv-coral-ink);
 }
 .gv-show__years {
   display: flex;
   flex-wrap: wrap;
-  gap: var(--atlas-space-2);
+  gap: 8px;
   align-items: flex-end;
 }
 .gv-show__years .gv-label { margin: 0; }
@@ -123,14 +123,14 @@
 .gv-show .gv-button { min-height: 2.75rem; }
 .gv-show__summary {
   margin: 0;
-  color: var(--atlas-muted);
-  font-size: var(--atlas-type-small-size);
+  color: var(--pv-ink-2);
+  font-size: 14px;
 }
 .gv-range:focus-visible,
 .gv-year:focus-visible,
 .gv-show .gv-button:focus-visible {
-  outline: 3px solid var(--atlas-accent);
-  outline-offset: 2px;
+  outline: 2px solid var(--pv-coral-ink);
+  outline-offset: 3px;
 }
 
 .gv-results {
@@ -139,13 +139,13 @@
   left: 0;
   right: 0;
   top: 100%;
-  margin: var(--atlas-space-1) 0 0;
-  padding: var(--atlas-space-1) 0;
+  margin: 4px 0 0;
+  padding: 4px 0;
   list-style: none;
-  border: 1px solid var(--atlas-boundary);
-  border-radius: var(--atlas-radius-card);
-  background: var(--atlas-surface);
-  box-shadow: var(--atlas-shadow-float);
+  border: 1px solid var(--pv-line);
+  border-radius: 0;
+  background: var(--pv-paper);
+  box-shadow: none;
   max-height: 18rem;
   overflow: auto;
 }
@@ -154,24 +154,24 @@
   width: 100%;
   text-align: left;
   font: inherit;
-  padding: var(--atlas-space-2) var(--atlas-space-3);
+  padding: 8px 12px;
   border: 0;
   background: none;
-  color: var(--atlas-text);
+  color: var(--pv-ink);
   cursor: pointer;
 }
-.gv-result:hover { background: var(--atlas-sunken); }
+.gv-result:hover { background: var(--pv-wash); }
 
 .gv-status {
   margin: 0;
-  color: var(--atlas-muted);
-  font-size: var(--atlas-type-small-size);
+  color: var(--pv-ink-2);
+  font-size: 14px;
 }
 
 .gv-main {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(16rem, 22rem);
-  gap: var(--atlas-space-4);
+  gap: 16px;
   align-items: start;
 }
 .gv-figure { position: relative; min-width: 0; }
@@ -179,32 +179,32 @@
   position: relative;
   height: min(72vh, 42rem);
   min-height: 22rem;
-  border: 1px solid var(--atlas-line);
-  border-radius: var(--atlas-radius-card);
-  background: var(--atlas-page);
+  border: 1px solid var(--pv-line);
+  border-radius: 0;
+  background: var(--pv-ground);
   overflow: hidden;
   /* One finger scrolls the page; two fingers move the graph (the gate in graph_viewer.js). */
   touch-action: pan-y;
 }
 .gv-hint {
   position: absolute;
-  left: var(--atlas-space-3);
-  right: var(--atlas-space-3);
-  top: var(--atlas-space-3);
+  left: 12px;
+  right: 12px;
+  top: 12px;
   margin: 0;
-  padding: var(--atlas-space-2) var(--atlas-space-3);
-  border-radius: var(--atlas-radius-control);
-  background: var(--atlas-ink);
-  color: var(--atlas-on-brand);
-  font-size: var(--atlas-type-small-size);
+  padding: 8px 12px;
+  border-radius: 0;
+  background: var(--pv-ink);
+  color: var(--pv-paper);
+  font-size: 14px;
   pointer-events: none;
 }
 
 .gv-legend {
   display: grid;
-  gap: var(--atlas-space-2);
-  margin-top: var(--atlas-space-3);
-  font-size: var(--atlas-type-small-size);
+  gap: 8px;
+  margin-top: 12px;
+  font-size: 14px;
 }
 .gv-legend__title {
   margin: 0;
@@ -214,7 +214,7 @@
 .gv-size-key {
   display: flex;
   flex-wrap: wrap;
-  gap: var(--atlas-space-2) var(--atlas-space-4);
+  gap: 8px 16px;
   list-style: none;
   margin: 0;
   padding: 0;
@@ -223,7 +223,7 @@
 .gv-size-key__item {
   display: inline-flex;
   align-items: center;
-  gap: var(--atlas-space-1);
+  gap: 4px;
 }
 .gv-swatch {
   display: inline-block;
@@ -235,54 +235,54 @@
 .gv-size-key__dot {
   display: inline-block;
   border-radius: 50%;
-  border: 1px solid var(--atlas-ink);
-  background: var(--atlas-sunken);
+  border: 1px solid var(--pv-ink);
+  background: var(--pv-wash);
 }
 
 .gv-details {
-  border: 1px solid var(--atlas-line);
-  border-radius: var(--atlas-radius-card);
-  background: var(--atlas-surface);
-  padding: var(--atlas-space-4);
+  border: 1px solid var(--pv-line);
+  border-radius: 0;
+  background: var(--pv-paper);
+  padding: 16px;
   min-width: 0;
   overflow-wrap: anywhere;
 }
 .gv-details__title {
-  margin: 0 0 var(--atlas-space-2);
-  font-size: var(--atlas-type-subsection-size);
+  margin: 0 0 8px;
+  font-size: 20px;
 }
 .gv-facts {
   display: grid;
   grid-template-columns: auto 1fr;
-  gap: var(--atlas-space-1) var(--atlas-space-3);
+  gap: 4px 12px;
   margin: 0;
 }
-.gv-facts dt { color: var(--atlas-muted); }
+.gv-facts dt { color: var(--pv-ink-2); }
 .gv-facts dd { margin: 0; }
 .gv-subhead {
-  margin: var(--atlas-space-4) 0 var(--atlas-space-2);
-  font-size: var(--atlas-type-small-size);
+  margin: 16px 0 8px;
+  font-size: 14px;
   font-weight: 600;
 }
 .gv-links {
   display: flex;
   flex-wrap: wrap;
-  gap: var(--atlas-space-2) var(--atlas-space-3);
+  gap: 8px 12px;
   list-style: none;
   padding: 0;
-  margin: var(--atlas-space-3) 0 0;
+  margin: 12px 0 0;
 }
 .gv-links a {
-  color: var(--atlas-brand-action);
+  color: var(--pv-ink);
   display: inline-block;
   min-height: 1.5rem;
 }
 .gv-neighbours {
   margin: 0;
-  padding-left: var(--atlas-space-4);
+  padding-left: 16px;
 }
-.gv-neighbours li { margin-bottom: var(--atlas-space-1); }
-.gv-muted { color: var(--atlas-muted); font-size: var(--atlas-type-small-size); }
+.gv-neighbours li { margin-bottom: 4px; }
+.gv-muted { color: var(--pv-ink-2); font-size: 14px; }
 .gv-link {
   font: inherit;
   display: inline-block;
@@ -290,7 +290,7 @@
   padding: 0;
   border: 0;
   background: none;
-  color: var(--atlas-brand-action);
+  color: var(--pv-ink);
   text-align: left;
   text-decoration: underline;
   cursor: pointer;
@@ -298,50 +298,50 @@
 
 .gv-table-wrap {
   display: grid;
-  gap: var(--atlas-space-3);
+  gap: 12px;
 }
 .gv-table-title {
   margin: 0;
-  font-size: var(--atlas-type-subsection-size);
+  font-size: 20px;
 }
 .gv-table-tools {
   display: flex;
   flex-wrap: wrap;
-  gap: var(--atlas-space-3);
+  gap: 12px;
   align-items: flex-end;
 }
 .gv-table-tools .gv-label { margin: 0; }
 .gv-table-tools .gv-input { width: auto; min-width: 16rem; }
 .gv-table-count {
   margin: 0;
-  color: var(--atlas-muted);
-  font-size: var(--atlas-type-small-size);
+  color: var(--pv-ink-2);
+  font-size: 14px;
 }
 .gv-table-scroll {
   max-height: 32rem;
   overflow: auto;
-  border: 1px solid var(--atlas-line);
-  border-radius: var(--atlas-radius-card);
+  border: 1px solid var(--pv-line);
+  border-radius: 0;
 }
 .gv-table {
   width: 100%;
   border-collapse: collapse;
-  font-size: var(--atlas-type-table-size);
+  font-size: 14px;
 }
 .gv-table th,
 .gv-table td {
-  padding: var(--atlas-space-2) var(--atlas-space-3);
-  border-bottom: 1px solid var(--atlas-line);
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--pv-line);
   text-align: left;
   vertical-align: top;
 }
 .gv-table thead th {
   position: sticky;
   top: 0;
-  background: var(--atlas-surface);
+  background: var(--pv-paper);
 }
 .gv-table .gv-num { text-align: right; font-variant-numeric: tabular-nums; }
-.gv-row--selected { background: var(--atlas-accent-wash); }
+.gv-row--selected { background: color-mix(in srgb, var(--pv-slate) 10%, var(--pv-paper)); }
 .gv-sort {
   font: inherit;
   font-weight: 600;

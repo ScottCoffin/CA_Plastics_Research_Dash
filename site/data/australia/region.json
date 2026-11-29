@@ -1,0 +1,648 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "australia",
+  "name": "Australia",
+  "iso": "AU",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 3377,
+    "first_year": 1969,
+    "last_complete_year": 2025,
+    "works_with_pmid": 1430
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1971,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1972,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1973,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1974,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1975,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1976,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1977,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1978,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1979,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1980,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1981,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1982,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1983,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1984,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1985,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1986,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1987,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1988,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1989,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 1990,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1991,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 1992,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 1993,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 1994,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1995,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 1996,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 1997,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 1998,
+      "count": 7,
+      "partial": false
+    },
+    {
+      "year": 1999,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2000,
+      "count": 4,
+      "partial": false
+    },
+    {
+      "year": 2001,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2002,
+      "count": 4,
+      "partial": false
+    },
+    {
+      "year": 2003,
+      "count": 6,
+      "partial": false
+    },
+    {
+      "year": 2004,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2005,
+      "count": 5,
+      "partial": false
+    },
+    {
+      "year": 2006,
+      "count": 6,
+      "partial": false
+    },
+    {
+      "year": 2007,
+      "count": 6,
+      "partial": false
+    },
+    {
+      "year": 2008,
+      "count": 11,
+      "partial": false
+    },
+    {
+      "year": 2009,
+      "count": 12,
+      "partial": false
+    },
+    {
+      "year": 2010,
+      "count": 14,
+      "partial": false
+    },
+    {
+      "year": 2011,
+      "count": 16,
+      "partial": false
+    },
+    {
+      "year": 2012,
+      "count": 21,
+      "partial": false
+    },
+    {
+      "year": 2013,
+      "count": 24,
+      "partial": false
+    },
+    {
+      "year": 2014,
+      "count": 40,
+      "partial": false
+    },
+    {
+      "year": 2015,
+      "count": 40,
+      "partial": false
+    },
+    {
+      "year": 2016,
+      "count": 59,
+      "partial": false
+    },
+    {
+      "year": 2017,
+      "count": 69,
+      "partial": false
+    },
+    {
+      "year": 2018,
+      "count": 89,
+      "partial": false
+    },
+    {
+      "year": 2019,
+      "count": 140,
+      "partial": false
+    },
+    {
+      "year": 2020,
+      "count": 208,
+      "partial": false
+    },
+    {
+      "year": 2021,
+      "count": 292,
+      "partial": false
+    },
+    {
+      "year": 2022,
+      "count": 365,
+      "partial": false
+    },
+    {
+      "year": 2023,
+      "count": 350,
+      "partial": false
+    },
+    {
+      "year": 2024,
+      "count": 437,
+      "partial": false
+    },
+    {
+      "year": 2025,
+      "count": 529,
+      "partial": false
+    },
+    {
+      "year": 2026,
+      "count": 589,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 1789
+    },
+    {
+      "id": "T10661",
+      "name": "biodegradable polymer synthesis and properties",
+      "count": 112
+    },
+    {
+      "id": "T10435",
+      "name": "Environmental Impact and Sustainability",
+      "count": 62
+    },
+    {
+      "id": "T10088",
+      "name": "Thermochemical Biomass Conversion Processes",
+      "count": 57
+    },
+    {
+      "id": "T10264",
+      "name": "Asphalt Pavement Performance Evaluation",
+      "count": 42
+    },
+    {
+      "id": "T11108",
+      "name": "Municipal Solid Waste Management",
+      "count": 40
+    },
+    {
+      "id": "T10419",
+      "name": "Pharmaceutical and Antibiotic Environmental Impacts",
+      "count": 39
+    },
+    {
+      "id": "T10488",
+      "name": "Nanocomposite Films for Food Packaging",
+      "count": 39
+    },
+    {
+      "id": "T10197",
+      "name": "Membrane Separation Technologies",
+      "count": 38
+    },
+    {
+      "id": "T14179",
+      "name": "Waste Management and Recycling",
+      "count": 34
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I165143802",
+      "name": "The University of Queensland",
+      "ror": "https://ror.org/00rqy9422",
+      "type": "education",
+      "works": 351
+    },
+    {
+      "id": "I82951845",
+      "name": "RMIT University",
+      "ror": "https://ror.org/04ttjf776",
+      "type": "education",
+      "works": 307
+    },
+    {
+      "id": "I129801699",
+      "name": "University of Tasmania",
+      "ror": "https://ror.org/01nfmeh72",
+      "type": "education",
+      "works": 228
+    },
+    {
+      "id": "I31746571",
+      "name": "UNSW Sydney",
+      "ror": "https://ror.org/03r8z3t63",
+      "type": "education",
+      "works": 222
+    },
+    {
+      "id": "I177877127",
+      "name": "The University of Western Australia",
+      "ror": "https://ror.org/047272k79",
+      "type": "education",
+      "works": 196
+    },
+    {
+      "id": "I78757542",
+      "name": "University of Newcastle Australia",
+      "ror": "https://ror.org/00eae9z71",
+      "type": "education",
+      "works": 194
+    },
+    {
+      "id": "I114017466",
+      "name": "University of Technology Sydney",
+      "ror": "https://ror.org/03f0f6041",
+      "type": "education",
+      "works": 191
+    },
+    {
+      "id": "I1292875679",
+      "name": "Commonwealth Scientific and Industrial Research Organisation",
+      "ror": "https://ror.org/03qn8fb07",
+      "type": "government",
+      "works": 188
+    },
+    {
+      "id": "I11701301",
+      "name": "Griffith University",
+      "ror": "https://ror.org/02sc3r913",
+      "type": "education",
+      "works": 177
+    },
+    {
+      "id": "I149704539",
+      "name": "Deakin University",
+      "ror": "https://ror.org/02czsnj07",
+      "type": "education",
+      "works": 166
+    },
+    {
+      "id": "I56590836",
+      "name": "Monash University",
+      "ror": "https://ror.org/02bfwt286",
+      "type": "education",
+      "works": 153
+    },
+    {
+      "id": "I165779595",
+      "name": "The University of Melbourne",
+      "ror": "https://ror.org/01ej9dk98",
+      "type": "education",
+      "works": 152
+    },
+    {
+      "id": "I5681781",
+      "name": "The University of Adelaide",
+      "ror": "https://ror.org/00892tw58",
+      "type": "education",
+      "works": 141
+    },
+    {
+      "id": "I129604602",
+      "name": "The University of Sydney",
+      "ror": "https://ror.org/0384j8v12",
+      "type": "education",
+      "works": 138
+    },
+    {
+      "id": "I205640436",
+      "name": "Curtin University",
+      "ror": "https://ror.org/02n415q13",
+      "type": "education",
+      "works": 129
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5025064301",
+      "name": "Britta Denise Hardesty",
+      "works": 95
+    },
+    {
+      "id": "A5024655565",
+      "name": "Chris Wilcox",
+      "works": 66
+    },
+    {
+      "id": "A5041198532",
+      "name": "Jennifer L. Lavers",
+      "works": 66
+    },
+    {
+      "id": "A5056640675",
+      "name": "Bing‐Jie Ni",
+      "works": 65
+    },
+    {
+      "id": "A5020019418",
+      "name": "Kevin Victor Thomas",
+      "works": 64
+    },
+    {
+      "id": "A5033174291",
+      "name": "Cheng Fang",
+      "works": 57
+    },
+    {
+      "id": "A5076180727",
+      "name": "Elvis D. Okoffo",
+      "works": 54
+    },
+    {
+      "id": "A5002248149",
+      "name": "Ravi Naidu",
+      "works": 45
+    },
+    {
+      "id": "A5006316137",
+      "name": "Cassandra Rauert",
+      "works": 44
+    },
+    {
+      "id": "A5007065483",
+      "name": "Nanthi Sirangie Bolan",
+      "works": 43
+    },
+    {
+      "id": "A5080107448",
+      "name": "Palanisami Thavamani",
+      "works": 41
+    },
+    {
+      "id": "A5023244478",
+      "name": "Biplob Kumar Pramanik",
+      "works": 39
+    },
+    {
+      "id": "A5074992112",
+      "name": "Frédéric D.L. Leusch",
+      "works": 37
+    },
+    {
+      "id": "A5100323635",
+      "name": "Wei Wei",
+      "works": 36
+    },
+    {
+      "id": "A5045274651",
+      "name": "Tanveer M. Adyel",
+      "works": 35
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "CN",
+      "name": "China",
+      "works": 638
+    },
+    {
+      "iso": "US",
+      "name": "United States",
+      "works": 374
+    },
+    {
+      "iso": "GB",
+      "name": "United Kingdom",
+      "works": 352
+    },
+    {
+      "iso": "IN",
+      "name": "India",
+      "works": 199
+    },
+    {
+      "iso": "DE",
+      "name": "Germany",
+      "works": 156
+    },
+    {
+      "iso": "MY",
+      "name": "Malaysia",
+      "works": 133
+    },
+    {
+      "iso": "CA",
+      "name": "Canada",
+      "works": 122
+    },
+    {
+      "iso": "BD",
+      "name": "Bangladesh",
+      "works": 113
+    },
+    {
+      "iso": "NZ",
+      "name": "New Zealand",
+      "works": 108
+    },
+    {
+      "iso": "NL",
+      "name": "Netherlands",
+      "works": 91
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in Australia.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Australia can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in Australia.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Australia can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in Australia.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Australia can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in Australia.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Australia can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from Australia beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Australia can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in Australia.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Australia can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}

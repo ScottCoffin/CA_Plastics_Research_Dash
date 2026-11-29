@@ -20,6 +20,7 @@ head: |
 <link rel="stylesheet" href="./components/groups_composition.css">
 <link rel="stylesheet" href="./components/groups_flows.css">
 <link rel="stylesheet" href="./components/groups_scope_map.css">
+<style>@import url("./assets/region_shell.css");</style>
 
 <div class="gx gv">
 <a class="skip" href="#main">Skip to the content</a>

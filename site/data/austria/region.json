@@ -1,0 +1,648 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "austria",
+  "name": "Austria",
+  "iso": "AT",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 1029,
+    "first_year": 1977,
+    "last_complete_year": 2025,
+    "works_with_pmid": 385
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1971,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1972,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1973,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1974,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1975,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1976,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1977,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1978,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1979,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1980,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1981,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1982,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1983,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1984,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1985,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1986,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1987,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1988,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1989,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1990,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1991,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1992,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1993,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1994,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1995,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1996,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1997,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1998,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1999,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2000,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2001,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2002,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2003,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2004,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2005,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2006,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2007,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2008,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2009,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2010,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2011,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2012,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2013,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2014,
+      "count": 6,
+      "partial": false
+    },
+    {
+      "year": 2015,
+      "count": 8,
+      "partial": false
+    },
+    {
+      "year": 2016,
+      "count": 10,
+      "partial": false
+    },
+    {
+      "year": 2017,
+      "count": 21,
+      "partial": false
+    },
+    {
+      "year": 2018,
+      "count": 37,
+      "partial": false
+    },
+    {
+      "year": 2019,
+      "count": 40,
+      "partial": false
+    },
+    {
+      "year": 2020,
+      "count": 54,
+      "partial": false
+    },
+    {
+      "year": 2021,
+      "count": 70,
+      "partial": false
+    },
+    {
+      "year": 2022,
+      "count": 93,
+      "partial": false
+    },
+    {
+      "year": 2023,
+      "count": 119,
+      "partial": false
+    },
+    {
+      "year": 2024,
+      "count": 145,
+      "partial": false
+    },
+    {
+      "year": 2025,
+      "count": 201,
+      "partial": false
+    },
+    {
+      "year": 2026,
+      "count": 196,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 491
+    },
+    {
+      "id": "T10661",
+      "name": "biodegradable polymer synthesis and properties",
+      "count": 77
+    },
+    {
+      "id": "T10389",
+      "name": "Polymer crystallization and properties",
+      "count": 74
+    },
+    {
+      "id": "T11108",
+      "name": "Municipal Solid Waste Management",
+      "count": 39
+    },
+    {
+      "id": "T10435",
+      "name": "Environmental Impact and Sustainability",
+      "count": 21
+    },
+    {
+      "id": "T10640",
+      "name": "Spectroscopy and Chemometric Analyses",
+      "count": 17
+    },
+    {
+      "id": "T14179",
+      "name": "Waste Management and Recycling",
+      "count": 14
+    },
+    {
+      "id": "T10898",
+      "name": "Pro-Environmental Behavior and Attitudes",
+      "count": 13
+    },
+    {
+      "id": "T10488",
+      "name": "Nanocomposite Films for Food Packaging",
+      "count": 10
+    },
+    {
+      "id": "T10539",
+      "name": "Sustainable Supply Chain Management",
+      "count": 10
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I129774422",
+      "name": "University of Vienna",
+      "ror": "https://ror.org/03prydq77",
+      "type": "education",
+      "works": 242
+    },
+    {
+      "id": "I145847075",
+      "name": "TU Wien",
+      "ror": "https://ror.org/04d836q62",
+      "type": "education",
+      "works": 147
+    },
+    {
+      "id": "I92869138",
+      "name": "BOKU University",
+      "ror": "https://ror.org/057ff4y42",
+      "type": "education",
+      "works": 128
+    },
+    {
+      "id": "I182712176",
+      "name": "Montanuniversität Leoben",
+      "ror": "https://ror.org/02fhfw393",
+      "type": "education",
+      "works": 89
+    },
+    {
+      "id": "I1281029379",
+      "name": "International Atomic Energy Agency",
+      "ror": "https://ror.org/02zt1gg83",
+      "type": "nonprofit",
+      "works": 73
+    },
+    {
+      "id": "I121883995",
+      "name": "Johannes Kepler University of Linz",
+      "ror": "https://ror.org/052r2xn60",
+      "type": "education",
+      "works": 67
+    },
+    {
+      "id": "I15766117",
+      "name": "University of Graz",
+      "ror": "https://ror.org/01faaaf77",
+      "type": "education",
+      "works": 61
+    },
+    {
+      "id": "I76134821",
+      "name": "Medical University of Vienna",
+      "ror": "https://ror.org/05n3x4p02",
+      "type": "education",
+      "works": 43
+    },
+    {
+      "id": "I190249584",
+      "name": "Universität Innsbruck",
+      "ror": "https://ror.org/054pv6659",
+      "type": "education",
+      "works": 40
+    },
+    {
+      "id": "I4092182",
+      "name": "Graz University of Technology",
+      "ror": "https://ror.org/00d7xrm67",
+      "type": "education",
+      "works": 34
+    },
+    {
+      "id": "I150540706",
+      "name": "University of Veterinary Medicine Vienna",
+      "ror": "https://ror.org/01w6qp003",
+      "type": "education",
+      "works": 29
+    },
+    {
+      "id": "I4210108044",
+      "name": "Nawi Graz",
+      "ror": "https://ror.org/01mm16571",
+      "type": "education",
+      "works": 28
+    },
+    {
+      "id": "I1317774081",
+      "name": "International Institute for Applied Systems Analysis",
+      "ror": "https://ror.org/02wfhk785",
+      "type": "nonprofit",
+      "works": 23
+    },
+    {
+      "id": "I4210162562",
+      "name": "Borealis (Austria)",
+      "ror": "https://ror.org/05eat3g39",
+      "type": "company",
+      "works": 19
+    },
+    {
+      "id": "I4405257869",
+      "name": "Competence Center CHASE GmbH (Austria)",
+      "ror": "https://ror.org/05rq5rv71",
+      "type": "facility",
+      "works": 19
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5072356911",
+      "name": "Thilo Hofmann",
+      "works": 42
+    },
+    {
+      "id": "A5031569482",
+      "name": "Thorsten Hüffer",
+      "works": 34
+    },
+    {
+      "id": "A5079133372",
+      "name": "Marc Métian",
+      "works": 34
+    },
+    {
+      "id": "A5025407477",
+      "name": "Joerg Fischer",
+      "works": 30
+    },
+    {
+      "id": "A5079016258",
+      "name": "Silvia Bucci",
+      "works": 27
+    },
+    {
+      "id": "A5003893402",
+      "name": "Sabine Pahl",
+      "works": 26
+    },
+    {
+      "id": "A5102825632",
+      "name": "Martin Koller",
+      "works": 25
+    },
+    {
+      "id": "A5008436036",
+      "name": "Vasiliki‐Maria Archodoulaki",
+      "works": 22
+    },
+    {
+      "id": "A5045794499",
+      "name": "Maximilian K. Lackner",
+      "works": 22
+    },
+    {
+      "id": "A5047723373",
+      "name": "Andreas Stohl",
+      "works": 22
+    },
+    {
+      "id": "A5009051928",
+      "name": "Michael Stachowitsch",
+      "works": 17
+    },
+    {
+      "id": "A5065598741",
+      "name": "François R. Oberhaensli",
+      "works": 17
+    },
+    {
+      "id": "A5019367200",
+      "name": "Ioanna Evangelou",
+      "works": 16
+    },
+    {
+      "id": "A5036970781",
+      "name": "Andreas Limbeck",
+      "works": 16
+    },
+    {
+      "id": "A5058471308",
+      "name": "Lea Ann Dailey",
+      "works": 16
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "DE",
+      "name": "Germany",
+      "works": 162
+    },
+    {
+      "iso": "IT",
+      "name": "Italy",
+      "works": 104
+    },
+    {
+      "iso": "GB",
+      "name": "United Kingdom",
+      "works": 77
+    },
+    {
+      "iso": "US",
+      "name": "United States",
+      "works": 71
+    },
+    {
+      "iso": "NL",
+      "name": "Netherlands",
+      "works": 69
+    },
+    {
+      "iso": "ES",
+      "name": "Spain",
+      "works": 62
+    },
+    {
+      "iso": "CN",
+      "name": "China",
+      "works": 56
+    },
+    {
+      "iso": "NO",
+      "name": "Norway",
+      "works": 52
+    },
+    {
+      "iso": "SE",
+      "name": "Sweden",
+      "works": 50
+    },
+    {
+      "iso": "CZ",
+      "name": "Czechia",
+      "works": 48
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in Austria.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Austria can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in Austria.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Austria can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in Austria.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Austria can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in Austria.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Austria can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from Austria beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Austria can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in Austria.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Austria can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}

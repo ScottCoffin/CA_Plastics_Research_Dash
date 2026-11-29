@@ -1,0 +1,143 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-11-29T08:01:51Z",
+  "region": "bahrain",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 5,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 5,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-c29b488dd112",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bahrain?",
+      "evidence": {
+        "institution_id": "I107720978",
+        "institution_name": "Ain Shams University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Bahrain\"",
+          "author country BH"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, College of Science, University of Bahrain, Sakhir 32038, Bahrain",
+          "Department of Chemistry, Faculty of Science, Ain Shams University, Cairo 11566, Egypt",
+          "Department of Chemistry, Faculty of Science, Ain Shams University, Cairo 11655, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ff543fc817ae",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bahrain?",
+      "evidence": {
+        "institution_id": "I84524832",
+        "institution_name": "Alexandria University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Bahrain\"",
+          "author country BH"
+        ],
+        "affiliation_examples": [
+          "Department of Materials Science, Institute of Graduate Studies and Research, Alexandria University, El-Shatby, Alexandria 21526, Egypt",
+          "Department, College of Science, University of Bahrain, Zallaq 32038, Kingdom of Bahrain",
+          "Pharmaceutical Chemistry Department, Faculty of Pharmacy, Alexandria University, Alexandria, 21521, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1040b117a5d0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bahrain?",
+      "evidence": {
+        "institution_id": "I12097938",
+        "institution_name": "West Virginia University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Bahrain\"",
+          "author country BH"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, Western Virginia University (WVU) - Bahrain Campus, Royal University for Women (RUW), Bahrain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1341da2ee98f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bahrain?",
+      "evidence": {
+        "institution_id": "I63327873",
+        "institution_name": "Gulf University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Bahrain\""
+        ],
+        "affiliation_examples": [
+          "College of Engineering, Gulf University, Sanad, Bahrain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-065767fad3ec",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bahrain?",
+      "evidence": {
+        "institution_id": "I90610274",
+        "institution_name": "University of Engineering and Technology Peshawar",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Bahrain\"",
+          "author country BH"
+        ],
+        "affiliation_examples": [
+          "College of Engineering, University of Technology Bahrain, Salmabad, Bahrain",
+          "Department of Chemical Engineering, Faculty of Mechanical, Chemical and Industrial Engineering, University of Engineering and Technology, Peshawar, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

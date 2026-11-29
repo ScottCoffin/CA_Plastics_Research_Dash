@@ -1,0 +1,4172 @@
+{
+  "accuracy_rule": "Validated requires human-labelled gold data; no regional gold labels are available. Small counts are marked insufficient data; other tags are experimental.",
+  "as_of": "2026-11-26T01:15:33Z",
+  "cooccurrence": {
+    "min_pair_n": 5,
+    "pairs": [
+      {
+        "N": 2788,
+        "a": "air",
+        "b": "analytical_methods",
+        "jaccard": 0.0391,
+        "label_a": "Air & atmosphere",
+        "label_b": "Analytical methods",
+        "lift": 1.3975,
+        "n_a": 95,
+        "n_ab": 17,
+        "n_b": 357,
+        "phi": 0.0286,
+        "status": "sufficient"
+      },
+      {
+        "N": 2788,
+        "a": "air",
+        "b": "ecotoxicology_and_trophic_transfer",
+        "jaccard": 0.0278,
+        "label_a": "Air & atmosphere",
+        "label_b": "Ecotoxicology & food webs",
+        "lift": 1.038,
+        "n_a": 95,
+        "n_ab": 11,
+        "n_b": 311,
+        "phi": 0.0025,
+        "status": "sufficient"
+      },
+      {
+        "N": 2788,
+        "a": "air",
+        "b": "fate_transport_and_sorption",
+        "jaccard": 0.0607,
+        "label_a": "Air & atmosphere",
+        "label_b": "Fate & transport",
+        "lift": 2.0856,
+        "n_a": 95,
+        "n_ab": 28,
+        "n_b": 394,
+        "phi": 0.0827,
+        "status": "sufficient"
+      },
+      {
+        "N": 2788,
+        "a": "air",
+        "b": "human_exposure_and_health_risk",
+        "jaccard": 0.0873,
+        "label_a": "Air & atmosphere",
+        "label_b": "Human exposure & health",
+        "lift": 3.4526,
+        "n_a": 95,
+        "n_ab": 24,
+        "n_b": 204,
+        "phi": 0.1294,
+        "status": "sufficient"
+      },
+      {
+        "N": 2788,
+        "a": "air",
+        "b": "occurrence_and_monitoring",
+        "jaccard": 0.0425,
+        "label_a": "Air & atmosphere",
+        "label_b": "Occurrence & monitoring",
+        "lift": 1.366,
+        "n_a": 95,
+        "n_ab": 31,
+        "n_b": 666,
+        "phi": 0.0385,
+        "status": "sufficient"
+      },
+      {
+        "N": 2788,
+        "a": "air",
+        "b": "plastic_associated_chemicals",
+        "jaccard": 0.0,
+        "label_a": "Air & atmosphere",
+        "label_b": "Plastic-associated chemicals",
+        "lift": 0.0,
+        "n_a": 95,
+        "n_ab": 0,
+        "n_b": 2,
+        "phi": -0.005,
+        "status": "insufficient_data"
+      },
+      {
+        "N": 2788,
+        "a": "air",
+        "b": "plastisphere",
+        "jaccard": 0.0068,
+        "label_a": "Air & atmosphere",
+        "label_b": "Plastisphere",
+        "lift": 0.5537,
+        "n_a": 95,
+        "n_ab": 1,
+        "n_b": 53,
+        "phi": -0.0117,
+        "status": "insufficient_data"
+      },
+      {
+        "N": 2788,
+        "a": "air",
+        "b": "risk_assessment",
+        "jaccard": 0.0431,
+        "label_a": "Air & atmosphere",
+        "label_b": "Risk assessment",
+        "lift": 2.1474,
+        "n_a": 95,
+        "n_ab": 9,
+        "n_b": 123,
+        "phi": 0.0463,
+        "status": "sufficient"
+      },
+      {
+        "N": 2788,
+        "a": "air",
+        "b": "soil_and_agriculture",
+        "jaccard": 0.0456,
+        "label_a": "Air & atmosphere",
+        "label_b": "Soil & agriculture",
+        "lift": 1.5349,
+        "n_a": 95,
+        "n_ab": 25,
+        "n_b": 478,
+        "phi": 0.0457,
+        "status": "sufficient"
+      },
+      {
+        "N": 2788,
+        "a": "air",
+        "b": "wastewater_and_treatment",
+        "jaccard": 0.023,
+        "label_a": "Air & atmosphere",
+        "label_b": "Wastewater & treatment",
+        "lift": 0.8385,
+        "n_a": 95,
+        "n_ab": 10,
+        "n_b": 350,
+        "phi": -0.0115,
+        "status": "sufficient"
+      },
+      {
+        "N": 2788,
+        "a": "analytical_methods",
+        "b": "ecotoxicology_and_trophic_transfer",
+        "jaccard": 0.0757,
+        "label_a": "Analytical methods",
+        "label_b": "Ecotoxicology & food webs",
+        "lift": 1.1802,
+        "n_a": 357,
+        "n_ab": 47,
+        "n_b": 311,
+        "phi": 0.0245,
+        "status": "sufficient"
+      },
+      {
+        "N": 2788,
+        "a": "analytical_methods",
+        "b": "fate_transport_and_sorption",
+        "jaccard": 0.1142,
+        "label_a": "Analytical methods",
+        "label_b": "Fate & transport",
+        "lift": 1.5262,
+        "n_a": 357,
+        "n_ab": 77,
+        "n_b": 394,
+        "phi": 0.0818,
+        "status": "sufficient"
+      },
+      {
+        "N": 2788,
+        "a": "analytical_methods",
+        "b": "human_exposure_and_health_risk",
+        "jaccard": 0.0525,
+        "label_a": "Analytical methods",
+        "label_b": "Human exposure & health",
+        "lift": 1.0719,
+        "n_a": 357,
+        "n_ab": 28,
+        "n_b": 204,
+        "phi": 0.0077,
+        "status": "sufficient"
+      },
+      {
+        "N": 2788,
+        "a": "analytical_methods",
+        "b": "occurrence_and_monitoring",
+        "jaccard": 0.1392,
+        "label_a": "Analytical methods",
+        "label_b": "Occurrence & monitoring",
+        "lift": 1.4658,
+        "n_a": 357,
+        "n_ab": 125,
+        "n_b": 666,
+        "phi": 0.1,
+        "status": "sufficient"
+      },
+      {
+        "N": 2788,
+        "a": "analytical_methods",
+        "b": "plastic_associated_chemicals",
+        "jaccard": 0.0,
+        "label_a": "Analytical methods",
+        "label_b": "Plastic-associated chemicals",
+        "lift": 0.0,
+        "n_a": 357,
+        "n_ab": 0,
+        "n_b": 2,
+        "phi": -0.0103,
+        "status": "insufficient_data"
+      },
+      {
+        "N": 2788,
+        "a": "analytical_methods",
+        "b": "plastisphere",
+        "jaccard": 0.0099,
+        "label_a": "Analytical methods",
+        "label_b": "Plastisphere",
+        "lift": 0.5894,
+        "n_a": 357,
+        "n_ab": 4,
+        "n_b": 53,
+        "phi": -0.0219,
+        "status": "insufficient_data"
+      },
+      {
+        "N": 2788,
+        "a": "analytical_methods",
+        "b": "risk_assessment",
+        "jaccard": 0.0762,
+        "label_a": "Analytical methods",
+        "label_b": "Risk assessment",
+        "lift": 2.1587,
+        "n_a": 357,
+        "n_ab": 34,
+        "n_b": 123,
+        "phi": 0.0954,
+        "status": "sufficient"
+      },
+      {
+        "N": 2788,
+        "a": "analytical_methods",
+        "b": "soil_and_agriculture",
+        "jaccard": 0.076,
+        "label_a": "Analytical methods",
+        "label_b": "Soil & agriculture",
+        "lift": 0.9639,
+        "n_a": 357,
+        "n_ab": 59,
+        "n_b": 478,
+        "phi": -0.0063,
+        "status": "sufficient"
+      },
+      {
+        "N": 2788,
+        "a": "analytical_methods",
+        "b": "wastewater_and_treatment",
+        "jaccard": 0.0777,
+        "label_a": "Analytical methods",
+        "label_b": "Wastewater & treatment",
+        "lift": 1.138,
+        "n_a": 357,
+        "n_ab": 51,
+        "n_b": 350,
+        "phi": 0.02,
+        "status": "sufficient"
+      },
+      {
+        "N": 2788,
+        "a": "ecotoxicology_and_trophic_transfer",
+        "b": "fate_transport_and_sorption",
+        "jaccard": 0.0491,
+        "label_a": "Ecotoxicology & food webs",
+        "label_b": "Fate & transport",
+        "lift": 0.7508,
+        "n_a": 311,
+        "n_ab": 33,
+        "n_b": 394,
+        "phi": -0.0358,
+        "status": "sufficient"
+      },
+      {
+        "N": 2788,
+        "a": "ecotoxicology_and_trophic_transfer",
+        "b": "human_exposure_and_health_risk",
+        "jaccard": 0.4928,
+        "label_a": "Ecotoxicology & food webs",
+        "label_b": "Human exposure & health",
+        "lift": 7.4705,
+        "n_a": 311,
+        "n_ab": 170,
+        "n_b": 204,
+        "phi": 0.6442,
+        "status": "sufficient"
+      },
+      {
+        "N": 2788,
+        "a": "ecotoxicology_and_trophic_transfer",
+        "b": "occurrence_and_monitoring",
+        "jaccard": 0.1785,
+        "label_a": "Ecotoxicology & food webs",
+        "label_b": "Occurrence & monitoring",
+        "lift": 1.9921,
+        "n_a": 311,
+        "n_ab": 148,
+        "n_b": 666,
+        "phi": 0.1969,
+        "status": "sufficient"
+      },
+      {
+        "N": 2788,
+        "a": "ecotoxicology_and_trophic_transfer",
+        "b": "plastic_associated_chemicals",
+        "jaccard": 0.0,
+        "label_a": "Ecotoxicology & food webs",
+        "label_b": "Plastic-associated chemicals",
+        "lift": 0.0,
+        "n_a": 311,
+        "n_ab": 0,
+        "n_b": 2,
+        "phi": -0.0095,
+        "status": "insufficient_data"
+      },
+      {
+        "N": 2788,
+        "a": "ecotoxicology_and_trophic_transfer",
+        "b": "plastisphere",
+        "jaccard": 0.0168,
+        "label_a": "Ecotoxicology & food webs",
+        "label_b": "Plastisphere",
+        "lift": 1.0149,
+        "n_a": 311,
+        "n_ab": 6,
+        "n_b": 53,
+        "phi": 0.0007,
+        "status": "sufficient"
+      },
+      {
+        "N": 2788,
+        "a": "ecotoxicology_and_trophic_transfer",
+        "b": "risk_assessment",
+        "jaccard": 0.069,
+        "label_a": "Ecotoxicology & food webs",
+        "label_b": "Risk assessment",
+        "lift": 2.0407,
+        "n_a": 311,
+        "n_ab": 28,
+        "n_b": 123,
+        "phi": 0.0792,
+        "status": "sufficient"
+      },
+      {
+        "N": 2788,
+        "a": "ecotoxicology_and_trophic_transfer",
+        "b": "soil_and_agriculture",
+        "jaccard": 0.0354,
+        "label_a": "Ecotoxicology & food webs",
+        "label_b": "Soil & agriculture",
+        "lift": 0.5064,
+        "n_a": 311,
+        "n_ab": 27,
+        "n_b": 478,
+        "phi": -0.0796,
+        "status": "sufficient"
+      },
+      {
+        "N": 2788,
+        "a": "ecotoxicology_and_trophic_transfer",
+        "b": "wastewater_and_treatment",
+        "jaccard": 0.0409,
+        "label_a": "Ecotoxicology & food webs",
+        "label_b": "Wastewater & treatment",
+        "lift": 0.6659,
+        "n_a": 311,
+        "n_ab": 26,
+        "n_b": 350,
+        "phi": -0.0448,
+        "status": "sufficient"
+      },
+      {
+        "N": 2788,
+        "a": "fate_transport_and_sorption",
+        "b": "human_exposure_and_health_risk",
+        "jaccard": 0.0418,
+        "label_a": "Fate & transport",
+        "label_b": "Human exposure & health",
+        "lift": 0.8325,
+        "n_a": 394,
+        "n_ab": 24,
+        "n_b": 204,
+        "phi": -0.0191,
+        "status": "sufficient"
+      },
+      {
+        "N": 2788,
+        "a": "fate_transport_and_sorption",
+        "b": "occurrence_and_monitoring",
+        "jaccard": 0.1398,
+        "label_a": "Fate & transport",
+        "label_b": "Occurrence & monitoring",
+        "lift": 1.3812,
+        "n_a": 394,
+        "n_ab": 130,
+        "n_b": 666,
+        "phi": 0.0866,
+        "status": "sufficient"
+      },
+      {
+        "N": 2788,
+        "a": "fate_transport_and_sorption",
+        "b": "plastic_associated_chemicals",
+        "jaccard": 0.0025,
+        "label_a": "Fate & transport",
+        "label_b": "Plastic-associated chemicals",
+        "lift": 3.5381,
+        "n_a": 394,
+        "n_ab": 1,
+        "n_b": 2,
+        "phi": 0.0276,
+        "status": "insufficient_data"
+      },
+      {
+        "N": 2788,
+        "a": "fate_transport_and_sorption",
+        "b": "plastisphere",
+        "jaccard": 0.0493,
+        "label_a": "Fate & transport",
+        "label_b": "Plastisphere",
+        "lift": 2.8038,
+        "n_a": 394,
+        "n_ab": 21,
+        "n_b": 53,
+        "phi": 0.1019,
+        "status": "sufficient"
+      },
+      {
+        "N": 2788,
+        "a": "fate_transport_and_sorption",
+        "b": "risk_assessment",
+        "jaccard": 0.0594,
+        "label_a": "Fate & transport",
+        "label_b": "Risk assessment",
+        "lift": 1.6684,
+        "n_a": 394,
+        "n_ab": 29,
+        "n_b": 123,
+        "phi": 0.0583,
+        "status": "sufficient"
+      },
+      {
+        "N": 2788,
+        "a": "fate_transport_and_sorption",
+        "b": "soil_and_agriculture",
+        "jaccard": 0.1384,
+        "label_a": "Fate & transport",
+        "label_b": "Soil & agriculture",
+        "lift": 1.5692,
+        "n_a": 394,
+        "n_ab": 106,
+        "n_b": 478,
+        "phi": 0.105,
+        "status": "sufficient"
+      },
+      {
+        "N": 2788,
+        "a": "fate_transport_and_sorption",
+        "b": "wastewater_and_treatment",
+        "jaccard": 0.1376,
+        "label_a": "Fate & transport",
+        "label_b": "Wastewater & treatment",
+        "lift": 1.8196,
+        "n_a": 394,
+        "n_ab": 90,
+        "n_b": 350,
+        "phi": 0.126,
+        "status": "sufficient"
+      },
+      {
+        "N": 2788,
+        "a": "human_exposure_and_health_risk",
+        "b": "occurrence_and_monitoring",
+        "jaccard": 0.1111,
+        "label_a": "Human exposure & health",
+        "label_b": "Occurrence & monitoring",
+        "lift": 1.7853,
+        "n_a": 204,
+        "n_ab": 87,
+        "n_b": 666,
+        "phi": 0.1236,
+        "status": "sufficient"
+      },
+      {
+        "N": 2788,
+        "a": "human_exposure_and_health_risk",
+        "b": "plastic_associated_chemicals",
+        "jaccard": 0.0049,
+        "label_a": "Human exposure & health",
+        "label_b": "Plastic-associated chemicals",
+        "lift": 6.8333,
+        "n_a": 204,
+        "n_ab": 1,
+        "n_b": 2,
+        "phi": 0.0439,
+        "status": "insufficient_data"
+      },
+      {
+        "N": 2788,
+        "a": "human_exposure_and_health_risk",
+        "b": "plastisphere",
+        "jaccard": 0.0239,
+        "label_a": "Human exposure & health",
+        "label_b": "Plastisphere",
+        "lift": 1.5472,
+        "n_a": 204,
+        "n_ab": 6,
+        "n_b": 53,
+        "phi": 0.0214,
+        "status": "sufficient"
+      },
+      {
+        "N": 2788,
+        "a": "human_exposure_and_health_risk",
+        "b": "risk_assessment",
+        "jaccard": 0.0617,
+        "label_a": "Human exposure & health",
+        "label_b": "Risk assessment",
+        "lift": 2.1111,
+        "n_a": 204,
+        "n_ab": 19,
+        "n_b": 123,
+        "phi": 0.0671,
+        "status": "sufficient"
+      },
+      {
+        "N": 2788,
+        "a": "human_exposure_and_health_risk",
+        "b": "soil_and_agriculture",
+        "jaccard": 0.024,
+        "label_a": "Human exposure & health",
+        "label_b": "Soil & agriculture",
+        "lift": 0.4575,
+        "n_a": 204,
+        "n_ab": 16,
+        "n_b": 478,
+        "phi": -0.0693,
+        "status": "sufficient"
+      },
+      {
+        "N": 2788,
+        "a": "human_exposure_and_health_risk",
+        "b": "wastewater_and_treatment",
+        "jaccard": 0.0394,
+        "label_a": "Human exposure & health",
+        "label_b": "Wastewater & treatment",
+        "lift": 0.82,
+        "n_a": 204,
+        "n_ab": 21,
+        "n_b": 350,
+        "phi": -0.0192,
+        "status": "sufficient"
+      },
+      {
+        "N": 2788,
+        "a": "occurrence_and_monitoring",
+        "b": "plastic_associated_chemicals",
+        "jaccard": 0.0,
+        "label_a": "Occurrence & monitoring",
+        "label_b": "Plastic-associated chemicals",
+        "lift": 0.0,
+        "n_a": 666,
+        "n_ab": 0,
+        "n_b": 2,
+        "phi": -0.015,
+        "status": "insufficient_data"
+      },
+      {
+        "N": 2788,
+        "a": "occurrence_and_monitoring",
+        "b": "plastisphere",
+        "jaccard": 0.0271,
+        "label_a": "Occurrence & monitoring",
+        "label_b": "Plastisphere",
+        "lift": 1.5007,
+        "n_a": 666,
+        "n_ab": 19,
+        "n_b": 53,
+        "phi": 0.039,
+        "status": "sufficient"
+      },
+      {
+        "N": 2788,
+        "a": "occurrence_and_monitoring",
+        "b": "risk_assessment",
+        "jaccard": 0.0764,
+        "label_a": "Occurrence & monitoring",
+        "label_b": "Risk assessment",
+        "lift": 1.9059,
+        "n_a": 666,
+        "n_ab": 56,
+        "n_b": 123,
+        "phi": 0.109,
+        "status": "sufficient"
+      },
+      {
+        "N": 2788,
+        "a": "occurrence_and_monitoring",
+        "b": "soil_and_agriculture",
+        "jaccard": 0.1394,
+        "label_a": "Occurrence & monitoring",
+        "label_b": "Soil & agriculture",
+        "lift": 1.2261,
+        "n_a": 666,
+        "n_ab": 140,
+        "n_b": 478,
+        "phi": 0.0576,
+        "status": "sufficient"
+      },
+      {
+        "N": 2788,
+        "a": "occurrence_and_monitoring",
+        "b": "wastewater_and_treatment",
+        "jaccard": 0.0797,
+        "label_a": "Occurrence & monitoring",
+        "label_b": "Wastewater & treatment",
+        "lift": 0.897,
+        "n_a": 666,
+        "n_ab": 75,
+        "n_b": 350,
+        "phi": -0.0219,
+        "status": "sufficient"
+      },
+      {
+        "N": 2788,
+        "a": "plastic_associated_chemicals",
+        "b": "plastisphere",
+        "jaccard": 0.0,
+        "label_a": "Plastic-associated chemicals",
+        "label_b": "Plastisphere",
+        "lift": 0.0,
+        "n_a": 2,
+        "n_ab": 0,
+        "n_b": 53,
+        "phi": -0.0037,
+        "status": "insufficient_data"
+      },
+      {
+        "N": 2788,
+        "a": "plastic_associated_chemicals",
+        "b": "risk_assessment",
+        "jaccard": 0.0,
+        "label_a": "Plastic-associated chemicals",
+        "label_b": "Risk assessment",
+        "lift": 0.0,
+        "n_a": 2,
+        "n_ab": 0,
+        "n_b": 123,
+        "phi": -0.0058,
+        "status": "insufficient_data"
+      },
+      {
+        "N": 2788,
+        "a": "plastic_associated_chemicals",
+        "b": "soil_and_agriculture",
+        "jaccard": 0.0,
+        "label_a": "Plastic-associated chemicals",
+        "label_b": "Soil & agriculture",
+        "lift": 0.0,
+        "n_a": 2,
+        "n_ab": 0,
+        "n_b": 478,
+        "phi": -0.0122,
+        "status": "insufficient_data"
+      },
+      {
+        "N": 2788,
+        "a": "plastic_associated_chemicals",
+        "b": "wastewater_and_treatment",
+        "jaccard": 0.0028,
+        "label_a": "Plastic-associated chemicals",
+        "label_b": "Wastewater & treatment",
+        "lift": 3.9829,
+        "n_a": 2,
+        "n_ab": 1,
+        "n_b": 350,
+        "phi": 0.0303,
+        "status": "insufficient_data"
+      },
+      {
+        "N": 2788,
+        "a": "plastisphere",
+        "b": "risk_assessment",
+        "jaccard": 0.0233,
+        "label_a": "Plastisphere",
+        "label_b": "Risk assessment",
+        "lift": 1.7107,
+        "n_a": 53,
+        "n_ab": 4,
+        "n_b": 123,
+        "phi": 0.0213,
+        "status": "insufficient_data"
+      },
+      {
+        "N": 2788,
+        "a": "plastisphere",
+        "b": "soil_and_agriculture",
+        "jaccard": 0.0134,
+        "label_a": "Plastisphere",
+        "label_b": "Soil & agriculture",
+        "lift": 0.7703,
+        "n_a": 53,
+        "n_ab": 7,
+        "n_b": 478,
+        "phi": -0.0145,
+        "status": "sufficient"
+      },
+      {
+        "N": 2788,
+        "a": "plastisphere",
+        "b": "wastewater_and_treatment",
+        "jaccard": 0.0126,
+        "label_a": "Plastisphere",
+        "label_b": "Wastewater & treatment",
+        "lift": 0.7515,
+        "n_a": 53,
+        "n_ab": 5,
+        "n_b": 350,
+        "phi": -0.0131,
+        "status": "sufficient"
+      },
+      {
+        "N": 2788,
+        "a": "risk_assessment",
+        "b": "soil_and_agriculture",
+        "jaccard": 0.0507,
+        "label_a": "Risk assessment",
+        "label_b": "Soil & agriculture",
+        "lift": 1.3752,
+        "n_a": 123,
+        "n_ab": 29,
+        "n_b": 478,
+        "phi": 0.0367,
+        "status": "sufficient"
+      },
+      {
+        "N": 2788,
+        "a": "risk_assessment",
+        "b": "wastewater_and_treatment",
+        "jaccard": 0.0582,
+        "label_a": "Risk assessment",
+        "label_b": "Wastewater & treatment",
+        "lift": 1.6838,
+        "n_a": 123,
+        "n_ab": 26,
+        "n_b": 350,
+        "phi": 0.0557,
+        "status": "sufficient"
+      },
+      {
+        "N": 2788,
+        "a": "soil_and_agriculture",
+        "b": "wastewater_and_treatment",
+        "jaccard": 0.1421,
+        "label_a": "Soil & agriculture",
+        "label_b": "Wastewater & treatment",
+        "lift": 1.7165,
+        "n_a": 478,
+        "n_ab": 103,
+        "n_b": 350,
+        "phi": 0.1235,
+        "status": "sufficient"
+      }
+    ],
+    "variant": "unscreened_domain_tags",
+    "window": "complete_years",
+    "window_years": {
+      "from": 1969,
+      "to": 2025
+    }
+  },
+  "generated_at": "2026-11-29T07:52:39+00:00",
+  "last_complete_year": 2025,
+  "lens": {
+    "caption": "Lens counts are not available for this regional export.",
+    "framing_rule": "not computed",
+    "message": "No regional analytic lens is computed.",
+    "series": [],
+    "status": "not_available"
+  },
+  "notice": "These are unscreened OpenAlex query hits. Topic tags are provisional domain labels; no regional relevance screening has been applied.",
+  "page_scope": "Counts and shares of unscreened Australia works by publication year. This is not a measure of importance.",
+  "plastic_related_by_year": [
+    {
+      "count": 1,
+      "partial": false,
+      "year": 1969
+    },
+    {
+      "count": 1,
+      "partial": false,
+      "year": 1971
+    },
+    {
+      "count": 1,
+      "partial": false,
+      "year": 1973
+    },
+    {
+      "count": 1,
+      "partial": false,
+      "year": 1980
+    },
+    {
+      "count": 1,
+      "partial": false,
+      "year": 1981
+    },
+    {
+      "count": 1,
+      "partial": false,
+      "year": 1982
+    },
+    {
+      "count": 1,
+      "partial": false,
+      "year": 1985
+    },
+    {
+      "count": 1,
+      "partial": false,
+      "year": 1988
+    },
+    {
+      "count": 2,
+      "partial": false,
+      "year": 1989
+    },
+    {
+      "count": 3,
+      "partial": false,
+      "year": 1991
+    },
+    {
+      "count": 2,
+      "partial": false,
+      "year": 1992
+    },
+    {
+      "count": 2,
+      "partial": false,
+      "year": 1993
+    },
+    {
+      "count": 1,
+      "partial": false,
+      "year": 1994
+    },
+    {
+      "count": 2,
+      "partial": false,
+      "year": 1995
+    },
+    {
+      "count": 2,
+      "partial": false,
+      "year": 1996
+    },
+    {
+      "count": 3,
+      "partial": false,
+      "year": 1997
+    },
+    {
+      "count": 7,
+      "partial": false,
+      "year": 1998
+    },
+    {
+      "count": 3,
+      "partial": false,
+      "year": 1999
+    },
+    {
+      "count": 4,
+      "partial": false,
+      "year": 2000
+    },
+    {
+      "count": 3,
+      "partial": false,
+      "year": 2001
+    },
+    {
+      "count": 4,
+      "partial": false,
+      "year": 2002
+    },
+    {
+      "count": 6,
+      "partial": false,
+      "year": 2003
+    },
+    {
+      "count": 3,
+      "partial": false,
+      "year": 2004
+    },
+    {
+      "count": 5,
+      "partial": false,
+      "year": 2005
+    },
+    {
+      "count": 6,
+      "partial": false,
+      "year": 2006
+    },
+    {
+      "count": 6,
+      "partial": false,
+      "year": 2007
+    },
+    {
+      "count": 11,
+      "partial": false,
+      "year": 2008
+    },
+    {
+      "count": 12,
+      "partial": false,
+      "year": 2009
+    },
+    {
+      "count": 14,
+      "partial": false,
+      "year": 2010
+    },
+    {
+      "count": 16,
+      "partial": false,
+      "year": 2011
+    },
+    {
+      "count": 21,
+      "partial": false,
+      "year": 2012
+    },
+    {
+      "count": 24,
+      "partial": false,
+      "year": 2013
+    },
+    {
+      "count": 40,
+      "partial": false,
+      "year": 2014
+    },
+    {
+      "count": 40,
+      "partial": false,
+      "year": 2015
+    },
+    {
+      "count": 59,
+      "partial": false,
+      "year": 2016
+    },
+    {
+      "count": 69,
+      "partial": false,
+      "year": 2017
+    },
+    {
+      "count": 89,
+      "partial": false,
+      "year": 2018
+    },
+    {
+      "count": 140,
+      "partial": false,
+      "year": 2019
+    },
+    {
+      "count": 208,
+      "partial": false,
+      "year": 2020
+    },
+    {
+      "count": 292,
+      "partial": false,
+      "year": 2021
+    },
+    {
+      "count": 365,
+      "partial": false,
+      "year": 2022
+    },
+    {
+      "count": 350,
+      "partial": false,
+      "year": 2023
+    },
+    {
+      "count": 437,
+      "partial": false,
+      "year": 2024
+    },
+    {
+      "count": 529,
+      "partial": false,
+      "year": 2025
+    },
+    {
+      "count": 589,
+      "partial": true,
+      "year": 2026
+    }
+  ],
+  "region_name": "Australia",
+  "schema": "bq4-v1",
+  "scope": "australia",
+  "tags": [
+    {
+      "accuracy_state": "experimental",
+      "approval": "unscreened",
+      "by_year": [
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1969
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1971
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1973
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1980
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1981
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1982
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1985
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1988
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1989
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1991
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1992
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1993
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1994
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1995
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1996
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1997
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1998
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1999
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2000
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2001
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2002
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2003
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2004
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2005
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2006
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2007
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2008
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2009
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2010
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 0.0625,
+          "year": 2011
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2012
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 0.041666666666666664,
+          "year": 2013
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2014
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2015
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2016
+        },
+        {
+          "count": 3,
+          "partial": false,
+          "share": 0.043478260869565216,
+          "year": 2017
+        },
+        {
+          "count": 4,
+          "partial": false,
+          "share": 0.0449438202247191,
+          "year": 2018
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 0.007142857142857143,
+          "year": 2019
+        },
+        {
+          "count": 7,
+          "partial": false,
+          "share": 0.03365384615384615,
+          "year": 2020
+        },
+        {
+          "count": 5,
+          "partial": false,
+          "share": 0.017123287671232876,
+          "year": 2021
+        },
+        {
+          "count": 14,
+          "partial": false,
+          "share": 0.038356164383561646,
+          "year": 2022
+        },
+        {
+          "count": 15,
+          "partial": false,
+          "share": 0.04285714285714286,
+          "year": 2023
+        },
+        {
+          "count": 23,
+          "partial": false,
+          "share": 0.05263157894736842,
+          "year": 2024
+        },
+        {
+          "count": 21,
+          "partial": false,
+          "share": 0.03969754253308128,
+          "year": 2025
+        },
+        {
+          "count": 31,
+          "partial": true,
+          "share": 0.05263157894736842,
+          "year": 2026
+        }
+      ],
+      "complete_works": 95,
+      "label": "Air & atmosphere",
+      "label_source_totals": {
+        "all_sources": null,
+        "owner_model_only": null,
+        "rule_only": null
+      },
+      "status": "unscreened_query_hit",
+      "tag": "air"
+    },
+    {
+      "accuracy_state": "experimental",
+      "approval": "unscreened",
+      "by_year": [
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1969
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1971
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1973
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1980
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1981
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1982
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1985
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1988
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1989
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1991
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1992
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1993
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1994
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1995
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1996
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1997
+        },
+        {
+          "count": 2,
+          "partial": false,
+          "share": 0.2857142857142857,
+          "year": 1998
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1999
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 0.25,
+          "year": 2000
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2001
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2002
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2003
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2004
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2005
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2006
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2007
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 0.09090909090909091,
+          "year": 2008
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2009
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 0.07142857142857142,
+          "year": 2010
+        },
+        {
+          "count": 2,
+          "partial": false,
+          "share": 0.125,
+          "year": 2011
+        },
+        {
+          "count": 2,
+          "partial": false,
+          "share": 0.09523809523809523,
+          "year": 2012
+        },
+        {
+          "count": 2,
+          "partial": false,
+          "share": 0.08333333333333333,
+          "year": 2013
+        },
+        {
+          "count": 3,
+          "partial": false,
+          "share": 0.075,
+          "year": 2014
+        },
+        {
+          "count": 4,
+          "partial": false,
+          "share": 0.1,
+          "year": 2015
+        },
+        {
+          "count": 4,
+          "partial": false,
+          "share": 0.06779661016949153,
+          "year": 2016
+        },
+        {
+          "count": 7,
+          "partial": false,
+          "share": 0.10144927536231885,
+          "year": 2017
+        },
+        {
+          "count": 8,
+          "partial": false,
+          "share": 0.0898876404494382,
+          "year": 2018
+        },
+        {
+          "count": 15,
+          "partial": false,
+          "share": 0.10714285714285714,
+          "year": 2019
+        },
+        {
+          "count": 21,
+          "partial": false,
+          "share": 0.10096153846153846,
+          "year": 2020
+        },
+        {
+          "count": 40,
+          "partial": false,
+          "share": 0.136986301369863,
+          "year": 2021
+        },
+        {
+          "count": 36,
+          "partial": false,
+          "share": 0.09863013698630137,
+          "year": 2022
+        },
+        {
+          "count": 55,
+          "partial": false,
+          "share": 0.15714285714285714,
+          "year": 2023
+        },
+        {
+          "count": 61,
+          "partial": false,
+          "share": 0.13958810068649885,
+          "year": 2024
+        },
+        {
+          "count": 92,
+          "partial": false,
+          "share": 0.17391304347826086,
+          "year": 2025
+        },
+        {
+          "count": 100,
+          "partial": true,
+          "share": 0.1697792869269949,
+          "year": 2026
+        }
+      ],
+      "complete_works": 357,
+      "label": "Analytical methods",
+      "label_source_totals": {
+        "all_sources": null,
+        "owner_model_only": null,
+        "rule_only": null
+      },
+      "status": "unscreened_query_hit",
+      "tag": "analytical_methods"
+    },
+    {
+      "accuracy_state": "experimental",
+      "approval": "unscreened",
+      "by_year": [
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1969
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1971
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1973
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1980
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1981
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1982
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1985
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 1.0,
+          "year": 1988
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1989
+        },
+        {
+          "count": 2,
+          "partial": false,
+          "share": 0.6666666666666666,
+          "year": 1991
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1992
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1993
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1994
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1995
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1996
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 0.3333333333333333,
+          "year": 1997
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1998
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 0.3333333333333333,
+          "year": 1999
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 0.25,
+          "year": 2000
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2001
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 0.25,
+          "year": 2002
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 0.16666666666666666,
+          "year": 2003
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2004
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2005
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 0.16666666666666666,
+          "year": 2006
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 0.16666666666666666,
+          "year": 2007
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2008
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2009
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2010
+        },
+        {
+          "count": 3,
+          "partial": false,
+          "share": 0.1875,
+          "year": 2011
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 0.047619047619047616,
+          "year": 2012
+        },
+        {
+          "count": 6,
+          "partial": false,
+          "share": 0.25,
+          "year": 2013
+        },
+        {
+          "count": 11,
+          "partial": false,
+          "share": 0.275,
+          "year": 2014
+        },
+        {
+          "count": 7,
+          "partial": false,
+          "share": 0.175,
+          "year": 2015
+        },
+        {
+          "count": 12,
+          "partial": false,
+          "share": 0.2033898305084746,
+          "year": 2016
+        },
+        {
+          "count": 9,
+          "partial": false,
+          "share": 0.13043478260869565,
+          "year": 2017
+        },
+        {
+          "count": 28,
+          "partial": false,
+          "share": 0.3146067415730337,
+          "year": 2018
+        },
+        {
+          "count": 34,
+          "partial": false,
+          "share": 0.24285714285714285,
+          "year": 2019
+        },
+        {
+          "count": 28,
+          "partial": false,
+          "share": 0.1346153846153846,
+          "year": 2020
+        },
+        {
+          "count": 25,
+          "partial": false,
+          "share": 0.08561643835616438,
+          "year": 2021
+        },
+        {
+          "count": 27,
+          "partial": false,
+          "share": 0.07397260273972603,
+          "year": 2022
+        },
+        {
+          "count": 31,
+          "partial": false,
+          "share": 0.08857142857142856,
+          "year": 2023
+        },
+        {
+          "count": 33,
+          "partial": false,
+          "share": 0.07551487414187644,
+          "year": 2024
+        },
+        {
+          "count": 46,
+          "partial": false,
+          "share": 0.08695652173913043,
+          "year": 2025
+        },
+        {
+          "count": 54,
+          "partial": true,
+          "share": 0.09168081494057725,
+          "year": 2026
+        }
+      ],
+      "complete_works": 311,
+      "label": "Ecotoxicology & food webs",
+      "label_source_totals": {
+        "all_sources": null,
+        "owner_model_only": null,
+        "rule_only": null
+      },
+      "status": "unscreened_query_hit",
+      "tag": "ecotoxicology_and_trophic_transfer"
+    },
+    {
+      "accuracy_state": "experimental",
+      "approval": "unscreened",
+      "by_year": [
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1969
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1971
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1973
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1980
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1981
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1982
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1985
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1988
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1989
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1991
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1992
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1993
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1994
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1995
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1996
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1997
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 0.14285714285714285,
+          "year": 1998
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1999
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2000
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2001
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 0.25,
+          "year": 2002
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2003
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2004
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 0.2,
+          "year": 2005
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2006
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 0.16666666666666666,
+          "year": 2007
+        },
+        {
+          "count": 2,
+          "partial": false,
+          "share": 0.18181818181818182,
+          "year": 2008
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 0.08333333333333333,
+          "year": 2009
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2010
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 0.0625,
+          "year": 2011
+        },
+        {
+          "count": 2,
+          "partial": false,
+          "share": 0.09523809523809523,
+          "year": 2012
+        },
+        {
+          "count": 3,
+          "partial": false,
+          "share": 0.125,
+          "year": 2013
+        },
+        {
+          "count": 7,
+          "partial": false,
+          "share": 0.175,
+          "year": 2014
+        },
+        {
+          "count": 5,
+          "partial": false,
+          "share": 0.125,
+          "year": 2015
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 0.01694915254237288,
+          "year": 2016
+        },
+        {
+          "count": 2,
+          "partial": false,
+          "share": 0.028985507246376812,
+          "year": 2017
+        },
+        {
+          "count": 6,
+          "partial": false,
+          "share": 0.06741573033707865,
+          "year": 2018
+        },
+        {
+          "count": 16,
+          "partial": false,
+          "share": 0.11428571428571428,
+          "year": 2019
+        },
+        {
+          "count": 32,
+          "partial": false,
+          "share": 0.15384615384615385,
+          "year": 2020
+        },
+        {
+          "count": 33,
+          "partial": false,
+          "share": 0.11301369863013698,
+          "year": 2021
+        },
+        {
+          "count": 40,
+          "partial": false,
+          "share": 0.1095890410958904,
+          "year": 2022
+        },
+        {
+          "count": 53,
+          "partial": false,
+          "share": 0.15142857142857144,
+          "year": 2023
+        },
+        {
+          "count": 90,
+          "partial": false,
+          "share": 0.20594965675057209,
+          "year": 2024
+        },
+        {
+          "count": 96,
+          "partial": false,
+          "share": 0.18147448015122875,
+          "year": 2025
+        },
+        {
+          "count": 123,
+          "partial": true,
+          "share": 0.20882852292020374,
+          "year": 2026
+        }
+      ],
+      "complete_works": 394,
+      "label": "Fate & transport",
+      "label_source_totals": {
+        "all_sources": null,
+        "owner_model_only": null,
+        "rule_only": null
+      },
+      "status": "unscreened_query_hit",
+      "tag": "fate_transport_and_sorption"
+    },
+    {
+      "accuracy_state": "experimental",
+      "approval": "unscreened",
+      "by_year": [
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1969
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1971
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1973
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1980
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1981
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1982
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1985
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 1.0,
+          "year": 1988
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1989
+        },
+        {
+          "count": 2,
+          "partial": false,
+          "share": 0.6666666666666666,
+          "year": 1991
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1992
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1993
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1994
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1995
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1996
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1997
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1998
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1999
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 0.25,
+          "year": 2000
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2001
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 0.25,
+          "year": 2002
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 0.16666666666666666,
+          "year": 2003
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2004
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2005
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2006
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2007
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2008
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2009
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2010
+        },
+        {
+          "count": 2,
+          "partial": false,
+          "share": 0.125,
+          "year": 2011
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 0.047619047619047616,
+          "year": 2012
+        },
+        {
+          "count": 4,
+          "partial": false,
+          "share": 0.16666666666666666,
+          "year": 2013
+        },
+        {
+          "count": 8,
+          "partial": false,
+          "share": 0.2,
+          "year": 2014
+        },
+        {
+          "count": 5,
+          "partial": false,
+          "share": 0.125,
+          "year": 2015
+        },
+        {
+          "count": 9,
+          "partial": false,
+          "share": 0.15254237288135594,
+          "year": 2016
+        },
+        {
+          "count": 2,
+          "partial": false,
+          "share": 0.028985507246376812,
+          "year": 2017
+        },
+        {
+          "count": 19,
+          "partial": false,
+          "share": 0.21348314606741572,
+          "year": 2018
+        },
+        {
+          "count": 18,
+          "partial": false,
+          "share": 0.12857142857142856,
+          "year": 2019
+        },
+        {
+          "count": 20,
+          "partial": false,
+          "share": 0.09615384615384616,
+          "year": 2020
+        },
+        {
+          "count": 13,
+          "partial": false,
+          "share": 0.04452054794520548,
+          "year": 2021
+        },
+        {
+          "count": 14,
+          "partial": false,
+          "share": 0.038356164383561646,
+          "year": 2022
+        },
+        {
+          "count": 22,
+          "partial": false,
+          "share": 0.06285714285714286,
+          "year": 2023
+        },
+        {
+          "count": 27,
+          "partial": false,
+          "share": 0.06178489702517163,
+          "year": 2024
+        },
+        {
+          "count": 34,
+          "partial": false,
+          "share": 0.06427221172022685,
+          "year": 2025
+        },
+        {
+          "count": 42,
+          "partial": true,
+          "share": 0.07130730050933787,
+          "year": 2026
+        }
+      ],
+      "complete_works": 204,
+      "label": "Human exposure & health",
+      "label_source_totals": {
+        "all_sources": null,
+        "owner_model_only": null,
+        "rule_only": null
+      },
+      "status": "unscreened_query_hit",
+      "tag": "human_exposure_and_health_risk"
+    },
+    {
+      "accuracy_state": "experimental",
+      "approval": "unscreened",
+      "by_year": [
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1969
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1971
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1973
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1980
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1981
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1982
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1985
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1988
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1989
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 0.3333333333333333,
+          "year": 1991
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1992
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1993
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1994
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1995
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1996
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 0.3333333333333333,
+          "year": 1997
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 0.14285714285714285,
+          "year": 1998
+        },
+        {
+          "count": 2,
+          "partial": false,
+          "share": 0.6666666666666666,
+          "year": 1999
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 0.25,
+          "year": 2000
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2001
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2002
+        },
+        {
+          "count": 2,
+          "partial": false,
+          "share": 0.3333333333333333,
+          "year": 2003
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 0.3333333333333333,
+          "year": 2004
+        },
+        {
+          "count": 3,
+          "partial": false,
+          "share": 0.6,
+          "year": 2005
+        },
+        {
+          "count": 3,
+          "partial": false,
+          "share": 0.5,
+          "year": 2006
+        },
+        {
+          "count": 2,
+          "partial": false,
+          "share": 0.3333333333333333,
+          "year": 2007
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 0.09090909090909091,
+          "year": 2008
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 0.08333333333333333,
+          "year": 2009
+        },
+        {
+          "count": 2,
+          "partial": false,
+          "share": 0.14285714285714285,
+          "year": 2010
+        },
+        {
+          "count": 4,
+          "partial": false,
+          "share": 0.25,
+          "year": 2011
+        },
+        {
+          "count": 5,
+          "partial": false,
+          "share": 0.23809523809523808,
+          "year": 2012
+        },
+        {
+          "count": 4,
+          "partial": false,
+          "share": 0.16666666666666666,
+          "year": 2013
+        },
+        {
+          "count": 16,
+          "partial": false,
+          "share": 0.4,
+          "year": 2014
+        },
+        {
+          "count": 13,
+          "partial": false,
+          "share": 0.325,
+          "year": 2015
+        },
+        {
+          "count": 13,
+          "partial": false,
+          "share": 0.22033898305084745,
+          "year": 2016
+        },
+        {
+          "count": 16,
+          "partial": false,
+          "share": 0.2318840579710145,
+          "year": 2017
+        },
+        {
+          "count": 24,
+          "partial": false,
+          "share": 0.2696629213483146,
+          "year": 2018
+        },
+        {
+          "count": 39,
+          "partial": false,
+          "share": 0.2785714285714286,
+          "year": 2019
+        },
+        {
+          "count": 60,
+          "partial": false,
+          "share": 0.28846153846153844,
+          "year": 2020
+        },
+        {
+          "count": 59,
+          "partial": false,
+          "share": 0.20205479452054795,
+          "year": 2021
+        },
+        {
+          "count": 65,
+          "partial": false,
+          "share": 0.1780821917808219,
+          "year": 2022
+        },
+        {
+          "count": 93,
+          "partial": false,
+          "share": 0.26571428571428574,
+          "year": 2023
+        },
+        {
+          "count": 108,
+          "partial": false,
+          "share": 0.2471395881006865,
+          "year": 2024
+        },
+        {
+          "count": 126,
+          "partial": false,
+          "share": 0.2381852551984877,
+          "year": 2025
+        },
+        {
+          "count": 156,
+          "partial": true,
+          "share": 0.26485568760611206,
+          "year": 2026
+        }
+      ],
+      "complete_works": 666,
+      "label": "Occurrence & monitoring",
+      "label_source_totals": {
+        "all_sources": null,
+        "owner_model_only": null,
+        "rule_only": null
+      },
+      "status": "unscreened_query_hit",
+      "tag": "occurrence_and_monitoring"
+    },
+    {
+      "accuracy_state": "insufficient data",
+      "approval": "unscreened",
+      "by_year": [
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1969
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1971
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1973
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1980
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1981
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1982
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1985
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1988
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1989
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1991
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1992
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1993
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1994
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1995
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1996
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1997
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1998
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1999
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2000
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2001
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2002
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2003
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2004
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2005
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2006
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2007
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2008
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2009
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2010
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2011
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2012
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2013
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2014
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2015
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2016
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2017
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2018
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2019
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 0.004807692307692308,
+          "year": 2020
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2021
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 0.0027397260273972603,
+          "year": 2022
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2023
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2024
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2025
+        },
+        {
+          "count": 0,
+          "partial": true,
+          "share": 0.0,
+          "year": 2026
+        }
+      ],
+      "complete_works": 2,
+      "label": "Plastic-associated chemicals",
+      "label_source_totals": {
+        "all_sources": null,
+        "owner_model_only": null,
+        "rule_only": null
+      },
+      "status": "unscreened_query_hit",
+      "tag": "plastic_associated_chemicals"
+    },
+    {
+      "accuracy_state": "experimental",
+      "approval": "unscreened",
+      "by_year": [
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1969
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1971
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1973
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1980
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1981
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1982
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1985
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1988
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1989
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1991
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1992
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1993
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1994
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1995
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1996
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1997
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1998
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1999
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2000
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2001
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2002
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2003
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2004
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2005
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2006
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2007
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 0.09090909090909091,
+          "year": 2008
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 0.08333333333333333,
+          "year": 2009
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2010
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2011
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2012
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 0.041666666666666664,
+          "year": 2013
+        },
+        {
+          "count": 3,
+          "partial": false,
+          "share": 0.075,
+          "year": 2014
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2015
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 0.01694915254237288,
+          "year": 2016
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2017
+        },
+        {
+          "count": 3,
+          "partial": false,
+          "share": 0.033707865168539325,
+          "year": 2018
+        },
+        {
+          "count": 2,
+          "partial": false,
+          "share": 0.014285714285714285,
+          "year": 2019
+        },
+        {
+          "count": 5,
+          "partial": false,
+          "share": 0.02403846153846154,
+          "year": 2020
+        },
+        {
+          "count": 9,
+          "partial": false,
+          "share": 0.030821917808219176,
+          "year": 2021
+        },
+        {
+          "count": 7,
+          "partial": false,
+          "share": 0.019178082191780823,
+          "year": 2022
+        },
+        {
+          "count": 7,
+          "partial": false,
+          "share": 0.02,
+          "year": 2023
+        },
+        {
+          "count": 8,
+          "partial": false,
+          "share": 0.018306636155606407,
+          "year": 2024
+        },
+        {
+          "count": 5,
+          "partial": false,
+          "share": 0.00945179584120983,
+          "year": 2025
+        },
+        {
+          "count": 8,
+          "partial": true,
+          "share": 0.013582342954159592,
+          "year": 2026
+        }
+      ],
+      "complete_works": 53,
+      "label": "Plastisphere",
+      "label_source_totals": {
+        "all_sources": null,
+        "owner_model_only": null,
+        "rule_only": null
+      },
+      "status": "unscreened_query_hit",
+      "tag": "plastisphere"
+    },
+    {
+      "accuracy_state": "experimental",
+      "approval": "unscreened",
+      "by_year": [
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1969
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1971
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1973
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1980
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1981
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1982
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1985
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1988
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1989
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1991
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1992
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1993
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1994
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1995
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1996
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1997
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1998
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1999
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2000
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2001
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2002
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2003
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2004
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2005
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2006
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2007
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2008
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2009
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2010
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2011
+        },
+        {
+          "count": 2,
+          "partial": false,
+          "share": 0.09523809523809523,
+          "year": 2012
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2013
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2014
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2015
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2016
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2017
+        },
+        {
+          "count": 4,
+          "partial": false,
+          "share": 0.0449438202247191,
+          "year": 2018
+        },
+        {
+          "count": 6,
+          "partial": false,
+          "share": 0.04285714285714286,
+          "year": 2019
+        },
+        {
+          "count": 5,
+          "partial": false,
+          "share": 0.02403846153846154,
+          "year": 2020
+        },
+        {
+          "count": 9,
+          "partial": false,
+          "share": 0.030821917808219176,
+          "year": 2021
+        },
+        {
+          "count": 12,
+          "partial": false,
+          "share": 0.03287671232876712,
+          "year": 2022
+        },
+        {
+          "count": 17,
+          "partial": false,
+          "share": 0.04857142857142857,
+          "year": 2023
+        },
+        {
+          "count": 29,
+          "partial": false,
+          "share": 0.06636155606407322,
+          "year": 2024
+        },
+        {
+          "count": 39,
+          "partial": false,
+          "share": 0.07372400756143667,
+          "year": 2025
+        },
+        {
+          "count": 43,
+          "partial": true,
+          "share": 0.0730050933786078,
+          "year": 2026
+        }
+      ],
+      "complete_works": 123,
+      "label": "Risk assessment",
+      "label_source_totals": {
+        "all_sources": null,
+        "owner_model_only": null,
+        "rule_only": null
+      },
+      "status": "unscreened_query_hit",
+      "tag": "risk_assessment"
+    },
+    {
+      "accuracy_state": "experimental",
+      "approval": "unscreened",
+      "by_year": [
+        {
+          "count": 1,
+          "partial": false,
+          "share": 1.0,
+          "year": 1969
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1971
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1973
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1980
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1981
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1982
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1985
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1988
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1989
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1991
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 0.5,
+          "year": 1992
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1993
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1994
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1995
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1996
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 0.3333333333333333,
+          "year": 1997
+        },
+        {
+          "count": 2,
+          "partial": false,
+          "share": 0.2857142857142857,
+          "year": 1998
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1999
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 0.25,
+          "year": 2000
+        },
+        {
+          "count": 2,
+          "partial": false,
+          "share": 0.6666666666666666,
+          "year": 2001
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2002
+        },
+        {
+          "count": 2,
+          "partial": false,
+          "share": 0.3333333333333333,
+          "year": 2003
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2004
+        },
+        {
+          "count": 2,
+          "partial": false,
+          "share": 0.4,
+          "year": 2005
+        },
+        {
+          "count": 2,
+          "partial": false,
+          "share": 0.3333333333333333,
+          "year": 2006
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2007
+        },
+        {
+          "count": 4,
+          "partial": false,
+          "share": 0.36363636363636365,
+          "year": 2008
+        },
+        {
+          "count": 3,
+          "partial": false,
+          "share": 0.25,
+          "year": 2009
+        },
+        {
+          "count": 5,
+          "partial": false,
+          "share": 0.35714285714285715,
+          "year": 2010
+        },
+        {
+          "count": 2,
+          "partial": false,
+          "share": 0.125,
+          "year": 2011
+        },
+        {
+          "count": 2,
+          "partial": false,
+          "share": 0.09523809523809523,
+          "year": 2012
+        },
+        {
+          "count": 4,
+          "partial": false,
+          "share": 0.16666666666666666,
+          "year": 2013
+        },
+        {
+          "count": 8,
+          "partial": false,
+          "share": 0.2,
+          "year": 2014
+        },
+        {
+          "count": 8,
+          "partial": false,
+          "share": 0.2,
+          "year": 2015
+        },
+        {
+          "count": 7,
+          "partial": false,
+          "share": 0.11864406779661017,
+          "year": 2016
+        },
+        {
+          "count": 8,
+          "partial": false,
+          "share": 0.11594202898550725,
+          "year": 2017
+        },
+        {
+          "count": 14,
+          "partial": false,
+          "share": 0.15730337078651685,
+          "year": 2018
+        },
+        {
+          "count": 15,
+          "partial": false,
+          "share": 0.10714285714285714,
+          "year": 2019
+        },
+        {
+          "count": 34,
+          "partial": false,
+          "share": 0.16346153846153846,
+          "year": 2020
+        },
+        {
+          "count": 50,
+          "partial": false,
+          "share": 0.17123287671232876,
+          "year": 2021
+        },
+        {
+          "count": 50,
+          "partial": false,
+          "share": 0.136986301369863,
+          "year": 2022
+        },
+        {
+          "count": 61,
+          "partial": false,
+          "share": 0.1742857142857143,
+          "year": 2023
+        },
+        {
+          "count": 102,
+          "partial": false,
+          "share": 0.2334096109839817,
+          "year": 2024
+        },
+        {
+          "count": 87,
+          "partial": false,
+          "share": 0.16446124763705103,
+          "year": 2025
+        },
+        {
+          "count": 87,
+          "partial": true,
+          "share": 0.14770797962648557,
+          "year": 2026
+        }
+      ],
+      "complete_works": 478,
+      "label": "Soil & agriculture",
+      "label_source_totals": {
+        "all_sources": null,
+        "owner_model_only": null,
+        "rule_only": null
+      },
+      "status": "unscreened_query_hit",
+      "tag": "soil_and_agriculture"
+    },
+    {
+      "accuracy_state": "experimental",
+      "approval": "unscreened",
+      "by_year": [
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1969
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1971
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1973
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1980
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1981
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 1.0,
+          "year": 1982
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1985
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1988
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1989
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1991
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1992
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1993
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1994
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 0.5,
+          "year": 1995
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1996
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1997
+        },
+        {
+          "count": 2,
+          "partial": false,
+          "share": 0.2857142857142857,
+          "year": 1998
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 1999
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2000
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2001
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2002
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2003
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2004
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2005
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 0.16666666666666666,
+          "year": 2006
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2007
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 0.09090909090909091,
+          "year": 2008
+        },
+        {
+          "count": 2,
+          "partial": false,
+          "share": 0.16666666666666666,
+          "year": 2009
+        },
+        {
+          "count": 0,
+          "partial": false,
+          "share": 0.0,
+          "year": 2010
+        },
+        {
+          "count": 3,
+          "partial": false,
+          "share": 0.1875,
+          "year": 2011
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 0.047619047619047616,
+          "year": 2012
+        },
+        {
+          "count": 1,
+          "partial": false,
+          "share": 0.041666666666666664,
+          "year": 2013
+        },
+        {
+          "count": 2,
+          "partial": false,
+          "share": 0.05,
+          "year": 2014
+        },
+        {
+          "count": 3,
+          "partial": false,
+          "share": 0.075,
+          "year": 2015
+        },
+        {
+          "count": 3,
+          "partial": false,
+          "share": 0.05084745762711865,
+          "year": 2016
+        },
+        {
+          "count": 6,
+          "partial": false,
+          "share": 0.08695652173913043,
+          "year": 2017
+        },
+        {
+          "count": 9,
+          "partial": false,
+          "share": 0.10112359550561797,
+          "year": 2018
+        },
+        {
+          "count": 14,
+          "partial": false,
+          "share": 0.1,
+          "year": 2019
+        },
+        {
+          "count": 21,
+          "partial": false,
+          "share": 0.10096153846153846,
+          "year": 2020
+        },
+        {
+          "count": 30,
+          "partial": false,
+          "share": 0.10273972602739725,
+          "year": 2021
+        },
+        {
+          "count": 56,
+          "partial": false,
+          "share": 0.15342465753424658,
+          "year": 2022
+        },
+        {
+          "count": 44,
+          "partial": false,
+          "share": 0.12571428571428572,
+          "year": 2023
+        },
+        {
+          "count": 61,
+          "partial": false,
+          "share": 0.13958810068649885,
+          "year": 2024
+        },
+        {
+          "count": 88,
+          "partial": false,
+          "share": 0.166351606805293,
+          "year": 2025
+        },
+        {
+          "count": 110,
+          "partial": true,
+          "share": 0.1867572156196944,
+          "year": 2026
+        }
+      ],
+      "complete_works": 350,
+      "label": "Wastewater & treatment",
+      "label_source_totals": {
+        "all_sources": null,
+        "owner_model_only": null,
+        "rule_only": null
+      },
+      "status": "unscreened_query_hit",
+      "tag": "wastewater_and_treatment"
+    }
+  ],
+  "tags_excluded": [],
+  "unit": "unscreened Australia work",
+  "version": {
+    "builder": "scripts/build_topics_json.py",
+    "file": "topics_timeseries.json",
+    "region": "australia",
+    "schema": "bq4-v1",
+    "source": "region index domain_tags"
+  }
+}

@@ -1,0 +1,5088 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-11-29T07:54:07Z",
+  "region": "australia",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 570,
+    "institution_type": 4,
+    "local_language_relevance": 3,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 200,
+    "institution_type": 4,
+    "local_language_relevance": 3,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-9ee6ef40fa96",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I19820366",
+        "institution_name": "Chinese Academy of Sciences",
+        "works": 121,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Centre for Clean Environment and Energy, Gold Coast Campus, Griffith University, Queensland 4222, Australia",
+          "China-Croatia \"Belt and Road\" Joint Laboratory on Biodiversity and Ecosystem Services, Mountain Ecological Restoration and Biodiversity Conservation Key Laborat",
+          "Chongqing Institute of Green and Intelligent Technology, Chinese Academy of Sciences, Chongqing, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-01b67cdcb878",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I23923803",
+        "institution_name": "University of Exeter",
+        "works": 57,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Australia",
+          "Centre for Research on the Ecological Impacts of Coastal Cities, Marine Ecology Laboratories, A11, School of Biological Sciences, University of Sydney, NSW 2006",
+          "College of Education, Psychology, and Social Work, Flinders University, Adelaide, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1e0019f59c1e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I1336856363",
+        "institution_name": "Natural History Museum",
+        "works": 44,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Adrift Lab 8 , Underwood, Amarillo, USA",
+          "Adrift Lab Underwood TAS Australia",
+          "Adrift Lab, Underwood, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-754556c9726f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I315729180",
+        "institution_name": "Noakhali Science and Technology University",
+        "works": 43,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Biosecurity Program, Kirby Institute, University of New South Wales, Sydney, NSW, 2052, Australia",
+          "Biosecurity Program, Kirby Institute, University of New South Wales, Sydney, NSW, 2052, Australia; Department of Applied Chemistry and Chemical Engineering, Noa",
+          "Department of Applied Chemistry and Chemical Engineering, Noakhali Science and Technology University, Noakhali, 3814, Bangladesh"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-87375d665eea",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I1294671590",
+        "institution_name": "Centre National de la Recherche Scientifique",
+        "works": 42,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Australian Nuclear Science and Technology Organisation, Locked Bag 2001, Kirrawee DC, NSW 2232, Australia",
+          "Australian Research Council Centre of Excellence for Coral Reef Studies and College of Science and Engineering, James Cook University, Townsville, QLD, Australi",
+          "Biofilm—Research Center for Biointerfaces and Biomedical Science Department, Faculty of Health and Society, Malmö University, 211 19 Malmö, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1dd644e303dd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I161548249",
+        "institution_name": "Bangor University",
+        "works": 37,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "ARC Centre of Excellence for Coral Reef Studies, James Cook University , Townville QLD 4811 , Australia",
+          "Bioplastics Innovation Hub, Food Futures Institute, Murdoch University, Murdoch, WA 6150, Australia; SoilsWest, Centre for Sustainable Farming Systems, Food Fut",
+          "Centre for Environmental Biotechnology, Bangor University, Gwynedd LL57 2UW, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-288265a42284",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I189462010",
+        "institution_name": "Universiti Brunei Darussalam",
+        "works": 34,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Department of Fisheries and Marine Science, Noakhali Science and Technology University, Noakhali-3814, Bangladesh",
+          "East Coast Environmental Research Institute, Universiti Sultan Zainal Abidin, Gong Badak Campus, 21300, Kuala Nerus, Terengganu Darul Iman, Malaysia",
+          "Environmental and Life Sciences Programme, Faculty of Science, Universiti Brunei Darussalam, Jalan Tungku Link, Gadong, BE1410, Brunei Darussalam"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-70db4d2990bc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I116953780",
+        "institution_name": "Tongji University",
+        "works": 33,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "China-Australia Joint Lab of Functional Molecules and Ordered Matters, School of Chemical Science and Engineering, Tongji University, Siping Road 1239, Shanghai"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1fa4c5a90f36",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I154130895",
+        "institution_name": "University of Auckland",
+        "works": 33,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "1School of Chemical Sciences, The University of Auckland, Auckland 1010, New Zealand",
+          "2The MacDiarmid Institute for Advanced Materials and Nanotechnology, Wellington 6140, New Zealand",
+          "3Institute for Nanoscale Science and Technology, College for Science and Engineering, Flinders University, Adelaide, SA 5042, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c0a541f6404c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I158949172",
+        "institution_name": "Curtin University Sarawak",
+        "works": 33,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, Curtin University, CDT 250, 98009, Miri, Sarawak, Malaysia",
+          "Institute for Sustainable Industries and Liveable Cities, Victoria University, PO Box 14428, Melbourne, Victoria 8001, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fb015a410249",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I172828483",
+        "institution_name": "University of Sri Jayewardenepura",
+        "works": 32,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Department of Geochemistry, Geological Survey of Denmark and Greenland, Copenhagen, Denmark",
+          "Ecosphere Resilience Research Center, Faculty of Applied Sciences, University of Sri Jayewardenepura 1 , Nugegoda, Sri Lanka",
+          "Ecosphere Resilience Research Center, Faculty of Applied Sciences, University of Sri Jayewardenepura, Nugegoda 10250, Sri Lanka"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9c9bd5c1abac",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I204983213",
+        "institution_name": "Harbin Institute of Technology",
+        "works": 31,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Global Centre for Environmental Remediation, University of Newcastle, Newcastle, 2308, Australia",
+          "School of Chemical Engineering Adelaide University Adelaide South Australia Australia",
+          "School of Chemical Engineering, The University of Adelaide, Adelaide, SA, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4732c958f4c7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I165932596",
+        "institution_name": "National University of Singapore",
+        "works": 30,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Australia and New Zealand Intensive Care Research Centre, School of Public Health and Preventive Medicine, Monash University, Melbourne, Victoria, Australia",
+          "Cornea and Oculoplastics Units, Department of Ophthalmology, Royal Perth Hospital, Perth, WA, Australia",
+          "Department of Haematology, Tan Tock Seng Hospital, Singapore"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-17f75a52c7bd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I47508984",
+        "institution_name": "Imperial College London",
+        "works": 29,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "ARC Centre of Excellence for Climate System Science, Climate Change Research Centre, University of New South Wales, Sydney, Australia",
+          "Australian Research Council Centre of Excellence for Climate System Science, University of New South Wales, Sydney, NSW 2052, Australia",
+          "Barrer Centre"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ed29cb5ed1bb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I14243506",
+        "institution_name": "Hong Kong Polytechnic University",
+        "works": 27,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Centre of Excellence in Engineered Fibre Composites, Faculty of Engineering and Surveying, University of Southern Queensland, Toowoomba, Queensland, Australia",
+          "Department of Mechanical Engineering, The Hong Kong Polytechnic University, Kowloon, Hong Kong SAR, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b0890ce9654d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I4210138501",
+        "institution_name": "Chinese Academy of Agricultural Sciences",
+        "works": 25,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "School of Biological Sciences, The University of Western Australia, Perth, WA 6009, Australia; National Agro-ecological System Observation and Research Station"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fce0646f0d09",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I52158045",
+        "institution_name": "China Agricultural University",
+        "works": 25,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Centre for Technology in Water and Wastewater, University of Technology Sydney, Ultimo, NSW 2007, Australia",
+          "College of Resources and Environmental Science, Beijing Key Laboratory of Biodiversity and Organic Farming, China Agricultural University, 100193, Beijing, Chin"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7c3b526928fc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I913481162",
+        "institution_name": "Wageningen University & Research",
+        "works": 25,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Centre for Integrative Ecology, School of Life and Environmental Sciences, Deakin University, Melbourne, Australia",
+          "College of Science and Engineering, James Cook University, Townsville, QLD, Australia",
+          "Department of Zoology , University of Oxford , Oxford , OX1 3SZ , UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4d81ab2a010a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I4387154144",
+        "institution_name": "National Research and Innovation Agency",
+        "works": 24,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Centre for Collaborative Research on Aquatic Ecosystem in Eastern Indonesia (Pusat Kolaboratif Riset Ekosistem Perairan Indonesia Timur), Indonesia",
+          "Energy Security Graduate Program, Indonesia Defense University, IPSC Sentul Area, Citeureup, West Java, 16810, Indonesia",
+          "Marine Geophysics Laboratory, College of Science and Engineering, James Cook University, Townsville, QLD, 4811, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6b213e6853a6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I66867065",
+        "institution_name": "East China Normal University",
+        "works": 23,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Aquatic Ecotoxicology and Environmental Toxicology, University of California, Riverside, California 92521, United States",
+          "Center for Aquatic Pollution Identification and Management (CAPIM), Department of Biosciences, The University of Melbourne, Parkville, 3010, Victoria, Australia",
+          "Centre for Aquatic Pollution Identification and Management (CAPIM), Department of Biosciences, The University of Melbourne, Parkville 3010, Victoria, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a4b86b110a75",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I99065089",
+        "institution_name": "Tsinghua University",
+        "works": 23,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Faculty of Science, The University of Melbourne, Melbourne, Victoria, Australia",
+          "School of Environment, Tsinghua University, Beijing, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-98875a759e60",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I185492890",
+        "institution_name": "University of Canterbury",
+        "works": 22,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Adrift Lab Underwood TAS Australia",
+          "Adrift Lab, Underwood, Lutruwita/Tasmania, 7268, Australia",
+          "College of Science and Engineering James Cook University Townsville Queensland Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1bcd010bbeb6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I897542642",
+        "institution_name": "University of Plymouth",
+        "works": 22,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Centre for Research on the Ecological Impacts of Coastal Cities, A11 School of Biological Sciences, University of Sydney, NSW 2006, Australia",
+          "Centre for Research on the Ecological Impacts of Coastal Cities, Marine Ecology Laboratories, A11, School of Biological Sciences, University of Sydney, NSW 2006",
+          "Marine Biology & Ecology Research Group, School of Marine Science & Engineering, University of Plymouth, Plymouth PL4 8AA, United Kingdom"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ed2f93d0be79",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I1342547582",
+        "institution_name": "Environment and Climate Change Canada",
+        "works": 20,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Centre for Biodiversity and Conservation Science, University of Queensland, St. Lucia, Queensland 4072, Australia",
+          "Centre for Excellence in Environmental Decisions, University of Queensland, St. Lucia, QLD, 4072, Australia",
+          "Environment and Climate Change Canada, Science and Technology Branch, Ottawa, ON, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-46ac6386c466",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I134820265",
+        "institution_name": "Consejo Superior de Investigaciones Científicas",
+        "works": 20,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Canary Islands' Ornithology and Natural History Group (GOHNIC), La Malecita s/n, 38480 Buenavista del Norte, Tenerife, Canary Islands, Spain",
+          "Centre for Marine Ecosystems Research. School of Science, Edith Cowan University, Joondalup, WA, Australia",
+          "Centro de Estudios Avanzados de Blanes, Consejo Superior de Investigaciones Científicas, Blanes, Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5c305cf0cc70",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I193662353",
+        "institution_name": "Utrecht University",
+        "works": 20,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "1School of Chemical Sciences, The University of Auckland, Auckland 1010, New Zealand",
+          "2The MacDiarmid Institute for Advanced Materials and Nanotechnology, Wellington 6140, New Zealand",
+          "3Institute for Nanoscale Science and Technology, College for Science and Engineering, Flinders University, Adelaide, SA 5042, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e4d921689e31",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I89652312",
+        "institution_name": "Northwest A&F University",
+        "works": 20,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Baile Xu -Free University of Berlin, Germany",
+          "College of Soil and Water Conservation Science and Engineering (Institute of Soil and Water Conservation), Northwest A&F University, Yangling, Shaanxi 712100, C",
+          "Guizhou University, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-064177192ecc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I197347611",
+        "institution_name": "Korea University",
+        "works": 19,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Department of Soil and Groundwater Management, University of Wuppertal, Wuppertal, Germany",
+          "International ESG Association (IESGA) Seoul Korea",
+          "Korea Biochar Research Center, APRU Sustainable Waste Management Program & Division of Environmental Science and Ecological Engineering Korea University Seoul K"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-702b0e79377a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I25254941",
+        "institution_name": "Beijing Normal University",
+        "works": 19,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Institute of National Accounts, Beijing Normal University, Beijing 100875, China",
+          "Sustainability Assessment Program (SAP), School of Civil and Environmental Engineering, UNSW Sydney, NSW 2052, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-801984456b2c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I5847235",
+        "institution_name": "University of Petroleum and Energy Studies",
+        "works": 19,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Ecosphere Resilience Research Center, Faculty of Applied Sciences, University of Sri Jayewardenepura 1 , Nugegoda, Sri Lanka",
+          "Ecosphere Resilience Research Center, Faculty of Applied Sciences, University of Sri Jayewardenepura, Nugegoda 10250, Sri Lanka",
+          "Ecosphere Resilience Research Center, Faculty of Applied Sciences, University of Sri Jayewardenepura, Nugegoda, 10250, Sri Lanka"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-38a12cf83ab5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I881427289",
+        "institution_name": "University of Gothenburg",
+        "works": 19,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Department of Biological and Environmental Sciences University of Gothenburg Gothenburg Box 463 SE 405 30 Sweden",
+          "School of Biological Sciences University of Wollongong Wollongong New South Wales 2522 Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3ebc254e1c8b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I11855966",
+        "institution_name": "Diponegoro University",
+        "works": 18,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Cluster for Paleolimnology, Diponegoro University, Semarang, Indonesia",
+          "Future Regions Research Centre, Federation University Australia, Ballarat, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3a5285ebddc1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I158708052",
+        "institution_name": "Chulalongkorn University",
+        "works": 18,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Aquatic Resources Research Institute Chulalongkorn University, Bangkok 10330, Thailand",
+          "Center of Excellence in Precision Medicine and Digital Health, Faculty of Dentistry, Chulalongkorn University , 34 Henri Dunant Rd., Wang mai, Pathumwan, Bangko",
+          "Department of Anthropology, School of Social and Political Sciences, The University of Sydney, Social Sciences Building, NSW 2006, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-25993e44d734",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I17974374",
+        "institution_name": "Universidade de São Paulo",
+        "works": 18,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Commonwealth Scientific and Industrial Research Organisation, Oceans and Atmosphere, Canberra, NSW, Australia",
+          "Commonwealth Scientific and Industrial Research Organization, Oceans and Atmosphere, Canberra, ACT, Australia",
+          "Department of Biological Oceanography, Oceanographic Institute (IO), University of São Paulo (USP), São Paulo, São Paulo, 05508-120, Brazil"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-75d2a5bf049e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I24943067",
+        "institution_name": "Fudan University",
+        "works": 18,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Department of Materials Science, Fudan University, Shanghai 200433, China",
+          "Drug Delivery, Disposition and Dynamics, Monash Institute of Pharmaceutical Sciences Monash University Parkville Victoria Australia",
+          "Drug Delivery, Disposition and Dynamics, Monash Institute of Pharmaceutical Sciences, Monash University, 381 Royal Parade, Parkville, VIC 3052, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cd4bb8550413",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I2802939387",
+        "institution_name": "Norwegian Institute for Water Research",
+        "works": 18,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Department for Ecotoxicoloy and Risk Assessment, Norwegian Institute for Water Research (NIVA), Oslo Centre for Interdisciplinary Environmental and Social Resea",
+          "Faculty of Science, Van't Hoff Institute for Molecular Sciences, University of Amsterdam, Science Park, 904 GD Amsterdam, the Netherlands",
+          "Norwegian Institute for Water Research (NIVA), Oslo, Norway"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b37ee723b43d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I4210151987",
+        "institution_name": "Ministry of Agriculture and Rural Affairs",
+        "works": 18,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Key Laboratory of Agro-Environment in Downstream of Yangtze Plain, Ministry of Agriculture and Rural Affairs of the People's Republic of China, Institute of Agr",
+          "Key Laboratory of Agro-Environment in Downstream of Yangtze Plain, Ministry of Agriculture and Rural Affairs, Jiangsu Key Laboratory for Food Quality and Safety",
+          "Key Laboratory of Agro-Environment in Downstream of Yangtze Plain, National Agricultural Experiment Station for Agricultural Environment (Liuhe), Key Laboratory"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-eb8260ad8c53",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I4391768061",
+        "institution_name": "State Key Laboratory of Estuarine and Coastal Research",
+        "works": 18,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Center for Aquatic Pollution Identification and Management (CAPIM), Department of Biosciences, The University of Melbourne, Parkville, 3010, Victoria, Australia",
+          "Centre for Aquatic Pollution Identification and Management (CAPIM), Department of Biosciences, The University of Melbourne, Parkville 3010, Victoria, Australia",
+          "Centre for Aquatic Pollution Identification and Management (CAPIM), School of Biosciences, The University of Melbourne, Victoria, 3010, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-293e872415eb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I124055696",
+        "institution_name": "University of Copenhagen",
+        "works": 17,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Australian Institute of Marine Science, Townsville, Qld 4810, Australia",
+          "University of Copenhagen, Universitetsparken 4, 2100, Copenhagen, Denmark"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-13f256150cb5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I154570441",
+        "institution_name": "University of California, Santa Barbara",
+        "works": 17,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Evolution & Ecology Research Centre, School of Biological, Earth and Environmental Sciences, University of New South Wales, Sydney NSW 2052, Australia",
+          "Evolution & Ecology Research Centre, School of Biological, Earth and Environmental Sciences, University of New South Wales, Sydney, NSW, 2052 Australia",
+          "Evolution and Ecology Research Centre, School of Biological, Earth and Environmental Sciences, University of New South Wales, Sydney, NSW, 2052, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1cef1335c199",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I180726961",
+        "institution_name": "Shenzhen University",
+        "works": 17,
+        "signals": [
+          "affiliation mentions \"Australia\""
+        ],
+        "affiliation_examples": [
+          "Guangdong Provincial Key Laboratory of Durability for Marine Civil Engineering, Shenzhen Durability Center for Civil Engineering, College of Civil and Transport",
+          "Sino-Australia Joint Research Center in BIM and Smart Construction, Shenzhen University, Shenzhen, 518060, Guangdong, PR China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-943b3d00422c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I35440088",
+        "institution_name": "ETH Zurich",
+        "works": 17,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Laboratory of Polymeric Materials, Department of Materials, ETH Zurich, Vladimir-Prelog-Weg 5, 8093 Zurich, Switzerland",
+          "Monash Institute of Pharmaceutical Sciences, Monash University, 399 Royal Parade, Parkville, VIC 3152, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1695a56239c4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I3045169105",
+        "institution_name": "Southern University of Science and Technology",
+        "works": 16,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Centre for Technology in Water and Wastewater, School of Civil and Environmental Engineering, University of Technology Sydney, NSW, 2007, Australia",
+          "Guangdong Provincial Key Laboratory of Soil and Groundwater Pollution Control, School of Environmental Science and Engineering, Southern University of Science a",
+          "State Environmental Protection Key Laboratory of Integrated Surface Water-Groundwater Pollution Control, Shenzhen Key Laboratory of Interfacial Science and Engi"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-aa5378c232fa",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I4210086468",
+        "institution_name": "The Ocean Cleanup",
+        "works": 16,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Australian Institute of Marine Science, Indian Ocean Marine Research Centre , 39 Fairway, Perth, Australia, 6009",
+          "Australian Institute of Marine Science, Indian Ocean Marine Research Centre, 39 Fairway, Perth 6009, Australia",
+          "Blue Planet Marine, Canberra, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-88828da0d09c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I80281795",
+        "institution_name": "University of Otago",
+        "works": 16,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "ARC CoE for Coral Reef Studies James Cook University Townsville Australia",
+          "ARC CoE for Coral Reef Studies, James Cook University, Townsville 4811, Australia",
+          "Department of Anatomy, School of Biomedical Sciences University of Otago Dunedin New Zealand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2eeebb9ba904",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I154202486",
+        "institution_name": "Ifremer",
+        "works": 15,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Institute for Marine and Antarctic Studies, University of Tasmania, Hobart, TAS, Australia",
+          "LEMAR - Laboratoire des Sciences de l'Environnement Marin (LEMAR) (IUEM Technopôle Brest-Iroise - rue Dumont d'Urville - 29280 Plouzané - FRANCE - France)",
+          "Laboratoire d’Océanographie Physique et Spatiale (LOPS, UMR 6523), CNRS, Ifremer, IRD, IUEM, Univ Brest, Plouzané, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-51d482155579",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I2802166871",
+        "institution_name": "Universidad Católica del Norte",
+        "works": 15,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Facultad Ciencias del Mar, Universidad Católica del Norte, Larrondo 1281, Coquimbo, Chile",
+          "Institute for Marine and Antarctic Studies, University of Tasmania, Nubeena Crescent, Taroona, Tasmania 7053, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5185e9fcdafe",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I4210166444",
+        "institution_name": "Institut de Recherche pour le Développement",
+        "works": 15,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Institute for Marine and Antarctic Studies, University of Tasmania, Hobart, TAS, Australia",
+          "LEMAR - Laboratoire des Sciences de l'Environnement Marin (LEMAR) (IUEM Technopôle Brest-Iroise - rue Dumont d'Urville - 29280 Plouzané - FRANCE - France)",
+          "Laboratoire d’Océanographie Physique et Spatiale (LOPS, UMR 6523), CNRS, Ifremer, IRD, IUEM, Univ Brest, Plouzané, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-41dcd9fa59fa",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I51158804",
+        "institution_name": "Massey University",
+        "works": 15,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Cetacean Ecology Research Group, Massey University, Albany, AKL 0745, New Zealand",
+          "Cetacean Ecology Research Group, Massey University, Albany, New Zealand",
+          "Nutri Lens, East Ryde, NSW, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-05e55bc95d58",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I59028903",
+        "institution_name": "Ocean University of China",
+        "works": 15,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "China-Australia Joint Research Center for Functional Molecular Materials and Qingdao Key Laboratory of Marine Extreme Environmental Materials, College of Materi",
+          "China-Australia Joint Research Center for Functional Molecular Materials, College of Materials Science and Engineering, Qingdao, P. R. China",
+          "College of Chemistry and Chemical Engineering, Ocean University of China, Qingdao, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ab6626515ba1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I71920554",
+        "institution_name": "King Abdullah University of Science and Technology",
+        "works": 15,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Australian Institute of Marine Science, Indian Ocean Marine Research Centre , 39 Fairway, Perth, Australia, 6009",
+          "Australian Institute of Marine Science, Indian Ocean Marine Research Centre, 39 Fairway, Perth 6009, Australia",
+          "Centre for Tropical Water and Aquatic Ecosystem Research, James Cook University, Townsville, Queensland, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-52322ba9361f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I887064364",
+        "institution_name": "University of Amsterdam",
+        "works": 15,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Faculty of Science, Van't Hoff Institute for Molecular Sciences, University of Amsterdam, Science Park, 904 GD Amsterdam, the Netherlands",
+          "Norwegian Institute for Water Research, Økernveien 94, 0579 Oslo, Norway",
+          "Norwegian Institute for Water Research, Økernveien 94, 0579 Oslo, Norway; Faculty of Science, Van't Hoff Institute for Molecular Sciences, University of Amsterd"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c003e727f739",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I103635307",
+        "institution_name": "University of California, Riverside",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Aquatic Ecotoxicology and Environmental Toxicology, University of California, Riverside, California 92521, United States",
+          "East China Normal University, Shanghai 200050, China",
+          "Griffith University, Gold Coast Campus, Southport 4215, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-700652945cea",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I154099455",
+        "institution_name": "Shandong University",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "ARC-Centre of Excellence for Design in Light Metals, Materials Engineering, School of Engineering, The University of Queensland, Brisbane, QLD 4072, Australia",
+          "Centre for Technology in Water and Wastewater, School of Civil and Environmental Engineering, University of Technology Sydney, Sydney, NSW 2007, Australia; Wate",
+          "School of Materials Science and Engineering, Shandong University, Jinan, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e3e6966d02a2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I167360494",
+        "institution_name": "University of Wuppertal",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Department of Soil and Groundwater Management, University of Wuppertal, Wuppertal, Germany",
+          "Korea Biochar Research Center, APRU Sustainable Waste Management Program & Division of Environmental Science and Ecological Engineering, Korea University, Seoul",
+          "Sustainable Minerals Institute, The University of Queensland, Brisbane, Queensland Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ee062a81f1fc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I151201029",
+        "institution_name": "Consejo Nacional de Investigaciones Científicas y Técnicas",
+        "works": 13,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Centro Para el Estudio de Sistemas Marinos (CESIMAR – CENPAT- CONICET), Bv. Almirante Brown 2915 U9120ACD, Puerto Madryn, Argentina",
+          "School of Natural Sciences and Institute for Marine and Antarctic Studies (IMAS), College of Sciences and Engineering, University of Tasmania, Hobart, Tasmania,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9cacd120bd97",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I158338959",
+        "institution_name": "University of Kerala",
+        "works": 13,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Sciences, University of Kerala, Kerala, India",
+          "Department of Environmental Sciences, University of Kerala, Thiruvananthapuram, India",
+          "Department of Environmental Sciences, University of Kerala, Thiruvananthapuram, India; Global Innovative Centre for Advanced Nanomaterials (GIGCAN), University"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7eaea82d5259",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I172675005",
+        "institution_name": "Nanyang Technological University",
+        "works": 13,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Department of Haematology, Tan Tock Seng Hospital, Singapore",
+          "Department of Medicine, Northern Health, University of Melbourne, Epping, Victoria, Australia",
+          "KLARIS Precision Health Research Clinic, Tan Tock Seng Hospital, Singapore"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4b40621c65fb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I75951250",
+        "institution_name": "Freie Universität Berlin",
+        "works": 13,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Baile Xu -Free University of Berlin, Germany",
+          "Guizhou University, China",
+          "Independent researcher, Rajgir, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3f4d69ce7f8e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I90610280",
+        "institution_name": "South China University of Technology",
+        "works": 13,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Drug Delivery, Disposition and Dynamics, Monash Institute of Pharmaceutical Sciences, Monash University, 381 Royal Parade, Parkville, 3052, VIC, Australia",
+          "School of Biomedical Sciences and Engineering, Guangzhou International Campus, South China University of Technology, Guangzhou, 510006, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-206f59aea1ca",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I100930933",
+        "institution_name": "University College Dublin",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Centre for Research on the Ecological Impacts of Coastal Cities, A11 School of Biological Sciences, University of Sydney, NSW 2006, Australia",
+          "Centre for Research on the Ecological Impacts of Coastal Cities, Marine Ecology Laboratories, A11, School of Biological Sciences, University of Sydney, NSW 2006",
+          "Marine Biology & Ecology Research Group, School of Marine Science & Engineering, University of Plymouth, Plymouth PL4 8AA, United Kingdom"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-75f737361480",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I114027177",
+        "institution_name": "University of North Carolina at Chapel Hill",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Applied Ocean Physics & Engineering Woods Hole Oceanographic Institution (WHOI), Woods Hole, MA, United States",
+          "Colegio de Ciencias Biológicas y Ambientales (COCIBA), Universidad San Francisco de Quito (USFQ), Puerto Baquerizo Moreno, Galápagos, Ecuador",
+          "Colegio de Ciencias Biológicas y Ambientales (COCIBA), Universidad San Francisco de Quito USFQ, Quito, Ecuador"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e5c94cec9d46",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I22299242",
+        "institution_name": "Kyoto University",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "BioPRIA, Department of Chemical Engineering, Monash University, Clayton, 3800, VIC Australia",
+          "Curtin Corrosion Centre, Curtin University, GPO Box U1987, Perth, WA, 6845, Australia",
+          "Curtin Corrosion Centre, Curtin University, Perth, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-07a69d30ef1b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I40120149",
+        "institution_name": "University of Oxford",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Centre for Biodiversity and Conservation Science, University of Queensland, St Lucia 4071 QLD, Australia",
+          "Centre for Integrative Ecology, School of Life and Environmental Sciences, Deakin University, Melbourne, Australia",
+          "Department of Zoology , University of Oxford , Oxford , OX1 3SZ , UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7f112d6e28e6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I51569856",
+        "institution_name": "Sultan Zainal Abidin University",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Department of Fisheries and Marine Science, Faculty of Science, Noakhali Science and Technology University, Noakhali, Bangladesh",
+          "Department of Fisheries and Marine Science, Noakhali Science and Technology University, Noakhali 3814, Bangladesh",
+          "Department of Fisheries and Marine Science, Noakhali Science and Technology University, Noakhali, 3814, Bangladesh"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-edf7533f6797",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I67415387",
+        "institution_name": "Lancaster University",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Future Industries Institute, University of South Australia, Mawson Lakes, SA 5095, Australia",
+          "Lancaster Environment Centre, Lancaster University, Lancaster, LA1 4YQ, United Kingdom",
+          "Lancaster Environment Centre, Lancaster University, Lancaster, LA1 4YQ, United Kingdom; Future Industries Institute, University of South Australia, Mawson Lakes"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6087fbcb7a9d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I69094615",
+        "institution_name": "Universidad San Francisco de Quito",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Applied Ocean Physics & Engineering Woods Hole Oceanographic Institution (WHOI), Woods Hole, MA, United States",
+          "Colegio de Ciencias Biológicas and Ambientales (COCIBA), Universidad San Francisco de Quito USFQ, Galápagos, Ecuador",
+          "Colegio de Ciencias Biológicas y Ambientales (COCIBA), Universidad San Francisco de Quito (USFQ), Puerto Baquerizo Moreno, Galápagos, Ecuador"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bd66391b605f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I79510175",
+        "institution_name": "Cardiff University",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Coastal Studies Unit , School of Geosciences, Madsen Building, University of Sydney , Sydney, Australia",
+          "Coastal Studies Unit, School of Geosciences, Madsen Building, University of Sydney, Sydney, Australia ; Department of Maritime Studies and International Transpo",
+          "Department of Maritime Studies and International Transport , Cardiff University , Wales, U. K"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-633218b5a5f7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I84339108",
+        "institution_name": "Sunway University",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Australian Research Centre in Complementary and Integrative Medicine, Faculty of Health, University of Technology Sydney, P.O. Box 123, Ultimo, NSW 2007, Austra",
+          "Graduate Institute of Cancer Biology and Drug Discovery, College of Medical Science and Technology, Taipei Medical University, 12F, Teaching & Research Building",
+          "School of Civil and Environmental Engineering, Faculty of Engineering and Information Technology, University of Technology Sydney, Sydney, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-86d39bbd6f6c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I908128300",
+        "institution_name": "Sabaragamuwa University of Sri Lanka",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Department of Natural Resources, Faculty of Applied Sciences, Sabaragamuwa University of Sri Lanka, Belihuloya 70140, Sri Lanka",
+          "Global Centre for Environmental Remediation (GCER), Advanced Technology Centre, Faculty of Science, The University of Newcastle, Callaghan, NSW 2308, Australia",
+          "Guangdong Key Lab of Ocean Remote Sensing, State Key Laboratory of Tropical Oceanography, South China Sea Institute of Oceanology, Chinese Academy of Sciences,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b5c9e47ff028",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I92688161",
+        "institution_name": "Acadia University",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Australia\""
+        ],
+        "affiliation_examples": [
+          "Acadia University, Biology Department, Wolfville, Nova Scotia, B4P 2R6, Canada",
+          "Adrift Lab, Underwood, Lutruwita/Tasmania, 7268, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a6703395c7ea",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I98677209",
+        "institution_name": "University of Edinburgh",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Conversion Technologies of Biobased Resources, University of Hohenheim, Garbenstraße 9, 70599 Stuttgart, Germany",
+          "Research School of Biology, Australian National University, 134 Linnaeus Way, 2601 Canberra, Australia",
+          "UK Biochar Research Centre, School of GeoSciences, University of Edinburgh, Crew Building, Alexander Crum Brown Road, EH9 3FF Edinburgh, U.K"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-03aff90ea8b4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I117965899",
+        "institution_name": "University of Hawaiʻi at Mānoa",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Centre for Biodiversity and Conservation Science, University of Queensland, St. Lucia, Queensland, Australia",
+          "Centre for Environmental Economics and Policy, The University of Western Australia, Crawley, Western Australia, Australia",
+          "Department of Natural Resources and Environmental Management, University of Hawai‘i at Mānoa, NREM, Honolulu, HI, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d0d64968ec6d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I1284762954",
+        "institution_name": "Zhejiang A & F University",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Centre for Future Materials, University of Southern Queensland, Toowoomba 4350, Australia",
+          "Key Laboratory of Applied Biotechnology on Animal Science & Veterinary Medicine of Zhejiang Province, Zhejiang Engineering Research Center for Veterinary Diagno",
+          "School of Engineering, Zhejiang A&F University, Hangzhou 311300, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-83a6c6a43613",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I129902397",
+        "institution_name": "Dalhousie University",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Australian Institute of Marine Science (AIMS) Townsville Queensland Australia",
+          "Centre for Sustainable Tropical Fisheries and Aquaculture James Cook University Townsville Queensland Australia",
+          "Department of Biology Dalhousie University Halifax Nova Scotia Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-76c5cd7541d8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I158842170",
+        "institution_name": "Chongqing University",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Chongqing Emergency Medical Center, Chongqing University Central Hospital, School of Medicine, Chongqing University, Chongqing, 400044, China",
+          "Climate and Air Quality Research Unit, School of Public Health and Preventive Medicine, Monash University, Melbourne, VIC, 3004, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-71cf7c36d4e3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I161593684",
+        "institution_name": "Stockholm University",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Stockholm, Sweden",
+          "Department of Wildlife, Fish, and Environmental Studies, Swedish University of Agricultural Sciences, Umeå, Sweden",
+          "Griffith University, Brisbane, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-78e1451e9836",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I33849332",
+        "institution_name": "University of Malaya",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, Centre for Separation Science and Technology, University of Malaya, 50603, Kuala Lumpur, Malaysia",
+          "School of Chemical Engineering, The University of New South Wales, Sydney, NSW, 2052, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1efddb41ae7a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I97018004",
+        "institution_name": "Stanford University",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Brain Capital Alliance, San Francisco, CA, USA",
+          "Brain Capital Alliance, San Francisco, CA, USA; Center for Health and Biosciences, The Baker Institute for Public Policy, Rice University, Houston, TX 77005, US",
+          "Center for Health and Biosciences, The Baker Institute for Public Policy, Rice University, Houston, TX 77005, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1a902150aef0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I123565023",
+        "institution_name": "Vietnam National University Ho Chi Minh City",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "School of Biotechnology, International University - Vietnam National University HCMC, Viet Nam",
+          "School of Chemical Engineering, The University of Queensland, Brisbane, QLD 4072, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9af98b9acab5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I126460647",
+        "institution_name": "Universidade Federal do Rio Grande",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-78e994d69b0f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I1281029379",
+        "institution_name": "International Atomic Energy Agency",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Australian Rivers Institute, Griffith University, Gold Coast Campus, QLD 4215, Australia",
+          "Australian Rivers Institute, Griffith University, Southport, Australia",
+          "Australian Rivers Institute, Griffith University, Southport, QLD 4215, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9bab1d9a426c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I129877168",
+        "institution_name": "Carl von Ossietzky Universität Oldenburg",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Australian Institute of Marine Science (AIMS) Townsville Queensland Australia",
+          "Australian Institute of Marine Science, Townsville, QLD, Australia",
+          "Carl von Ossietzky University Oldenburg, Wilhelmshaven, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b6bc8e2d4e6c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I205349734",
+        "institution_name": "Hokkaido University",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Division of Sustainable Resources Engineering, Faculty of Engineering, Hokkaido University, Kita 13, Nishi 8, Kita-ku, Sapporo 060-8628, Japan",
+          "Division of Sustainable Resources Engineering, Faculty of Engineering, Hokkaido University, Kita 13, Nishi 8, Kita-ku, Sapporo, 060-8628, Japan",
+          "School of Minerals and Energy Resources Engineering, The University of New South Wales, Sydney, NSW 2052, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4b3b4ac13de7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I205746353",
+        "institution_name": "University of Dhaka",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Department of Geology, University of Dhaka, Dhaka-1000, Bangladesh",
+          "Department of Mathematics, University of Dhaka, Dhaka 1000, Bangladesh",
+          "Miyan Research Institute, International University of Business Agriculture and Technology, Uttara, Dhaka 1230, Bangladesh"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ccbc127551ad",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I27577105",
+        "institution_name": "University College Cork",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Centre for Marine Socioecology, University of Tasmania, Hobart, Australia",
+          "UCC School of Law, University College Cork, Cork, Ireland",
+          "University College Cork"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-16546b9fca17",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I3020192730",
+        "institution_name": "Trường ĐH Nguyễn Tất Thành",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Center for Technology in Water and Wastewater, University of Technology Sydney, Sydney, NSW 2007, Australia",
+          "Institute of Environmental Sciences, Nguyen Tat Thanh University, Ho Chi Minh City, Viet Nam"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-889e6f6a01a6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I4210088668",
+        "institution_name": "Institut National de Recherche pour l'Agriculture, l'Alimentation et l'Environnement",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Département de Nutrition Humaine, Unité Ani-Scan, Inrae, France",
+          "Medical School, University of Adelaide, Adelaide, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9935397d8388",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I54009628",
+        "institution_name": "University of Bayreuth",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Chair of Biomechanics, Faculty of Engineering Science, University of Bayreuth, Germany",
+          "SEBE Faculty of Engineering, Deakin University, Geelong, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-19747ce65518",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I54108979",
+        "institution_name": "Norwegian University of Life Sciences",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Faculty of Engineering and IT, University of Technology Sydney, Broadway, P.O. Box 123, Ultimo, NSW 2007, Australia",
+          "Faculty of Sciences & Technology (RealTek), Norwegian University of Life Sciences, P.O. Box 5003, N-1432 Ås, Norway"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5572a3a6251e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I73779912",
+        "institution_name": "Manipal University Jaipur",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Chemical & Environmental Engineering, School of Engineering, RMIT University, Melbourne, Victoria 3000, Australia",
+          "Chemical & Environmental Engineering, School of Engineering, RMIT University, Melbourne, Victoria, Australia",
+          "Department of Chemical Engineering, Manipal University Jaipur, Dehmikalan, Jaipur 303007, Rajasthan, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-78d7dae6326f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I74485261",
+        "institution_name": "Shandong Agricultural University",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1b617922a3b5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I95457486",
+        "institution_name": "University of California, Berkeley",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Centre for Nature Positive Solutions, Royal Melbourne Institute of Technology, Melbourne, Australia VIC 3000",
+          "Earth and Planetary Science Department, UC Berkeley, Berkeley, CA, USA 94720"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ea607500af5b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I107707843",
+        "institution_name": "Roskilde University",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Centre for Integrative Ecology, School of Life and Environmental Sciences, Deakin University, Melbourne, Australia",
+          "Department of Zoology , University of Oxford , Oxford , OX1 3SZ , UK",
+          "Hydrology and Quantitative Water Management Group, Wageningen University & Research, Droevendaalsesteeg 3, 6708 PB Wage-ningen, Netherlands"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fc6b7f4590d9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I111199411",
+        "institution_name": "University of Peradeniya",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "CSIRO , Waite Campus , Urrbrae , Australia",
+          "Department of Soil Science , Faculty of Agriculture , University of Peradeniya , Peradeniya , Sri Lanka",
+          "Faculty of Engineering, University of Peradeniya, Peradeniya 20400, Sri Lanka"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-323f33e94023",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I133731052",
+        "institution_name": "University of Helsinki",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Baker Heart and Diabetes Institute, Melbourne, VIC, Australia",
+          "Department of Diabetes, Central Medical School, Monash University, Melbourne, Australia",
+          "Department of Nephrology, University of Helsinki and Helsinki University Hospital, Helsinki, Finland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e559775d264f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I16076960",
+        "institution_name": "COMSATS University Islamabad",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry COMSATS University Islamabad Islamabad Pakistan",
+          "Department of Chemistry University of Poonch Rawalakot Rawalakot Azad Jammu and Kashmir Pakistan",
+          "Department of Chemistry, COMSATS University Islamabad, Islamabad, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3bcbab048abb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I176601375",
+        "institution_name": "Khalifa University of Science and Technology",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Center for Membrane and Advanced Water Technology, Khalifa University, Abu Dhabi, United Arab Emirates",
+          "Deakin University, Geelong, Institute for Frontier Materials, Waurn Ponds, Victoria, Australia, 3216",
+          "Deakin University, Geelong, Institute for Frontier Materials, Waurn Ponds, Victoria, Australia, 3216; Khalifa University, Department of Chemical Engineering, Ab"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f8dd01fe0e94",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I28290843",
+        "institution_name": "University of Surrey",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Deakin University, Geelong, Institute for Frontier Materials, Waurn Ponds, 3216, Victoria, Australia",
+          "Deakin University, Geelong, Institute for Frontier Materials, Waurn Ponds, Victoria, 3216, Australia",
+          "Deakin University, Institute for Frontier Materials, Waurn Ponds 3216, Victoria, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2cd80bb5ddbe",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I3124059619",
+        "institution_name": "China University of Geosciences",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Department of Earth Science, University of Adelaide, Adelaide, SA 5005, Australia",
+          "Department of Earth Sciences, University of Adelaide, Adelaide, SA, Australia",
+          "School of Earth Sciences and Resources, China University of Geoscience Beijing, Beijing 100083, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b9c9a028ce80",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I32062511",
+        "institution_name": "Heriot-Watt University",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "CQUniversity, Coastal Marine Ecosystems Research Centre (CMERC), Gladstone, QLD 4680, Australia",
+          "Central Queensland University, Coastal Marine Ecosystems Research Centre, Gladstone, QLD 4680, Australia",
+          "Centre for Marine Socioecology University of Tasmania Hobart Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bd2a1a2fe66b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I37574244",
+        "institution_name": "Sichuan Agricultural University",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "China-Croatia \"Belt and Road\" Joint Laboratory on Biodiversity and Ecosystem Services, Mountain Ecological Restoration and Biodiversity Conservation Key Laborat",
+          "College of Environmental Sciences, Sichuan Agricultural University, Chengdu, Sichuan 611130, PR China",
+          "Global Centre for Environmental Remediation (GCER), University of Newcastle, Callaghan, NSW 2308, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7aa98fd6769c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I4210089966",
+        "institution_name": "London School of Hygiene & Tropical Medicine",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Central Clinical School, Monash University, Melbourne, Australia",
+          "Central Clinical School, Monash University, Melbourne, Australia; Department of Clinical Research, London School of Hygiene and Tropical Medicine, London, Unite",
+          "Department of Clinical Research, London School of Hygiene and Tropical Medicine, London, United Kingdom"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a889771e35c1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I4405269405",
+        "institution_name": "Galapagos Science Center",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Applied Ocean Physics & Engineering Woods Hole Oceanographic Institution (WHOI), Woods Hole, MA, United States",
+          "Colegio de Ciencias Biológicas y Ambientales (COCIBA), Universidad San Francisco de Quito (USFQ), Puerto Baquerizo Moreno, Galápagos, Ecuador",
+          "Colegio de Ciencias Biológicas y Ambientales (COCIBA), Universidad San Francisco de Quito USFQ, Quito, Ecuador"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-609c803c75a0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I52179390",
+        "institution_name": "University of Waikato",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Central Queensland University, School of Medical and Applied Sciences, P.O. Box 1319, Gladstone, QLD 4680, Australia",
+          "Environmental Research Institute, University of Waikato, Hamilton, New Zealand",
+          "Harry Butler Institute, Murdoch University, Murdoch, WA, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4b963f580dec",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I66958751",
+        "institution_name": "Woods Hole Oceanographic Institution",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Applied Ocean Physics & Engineering Woods Hole Oceanographic Institution (WHOI), Woods Hole, MA, United States",
+          "Colegio de Ciencias Biológicas y Ambientales (COCIBA), Universidad San Francisco de Quito (USFQ), Puerto Baquerizo Moreno, Galápagos, Ecuador",
+          "Fundación EquilibrioAzul, Puerto López, Ecuador"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d6f09ac50f21",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I129774422",
+        "institution_name": "University of Vienna",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Institute of Material Chemistry and Research, Polymer and Composite Engineering (PaCE) Group, Faculty of Chemistry, University of Vienna, Vienna, Austria",
+          "School of Engineering, RMIT University, Bundoora, Victoria, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7b4519fa526d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I162827531",
+        "institution_name": "Indian Institute of Technology Bombay",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Indian Institute of Technology Bombay, Mumbai, India",
+          "University of Newcastle, Callaghan, NSW, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d7fe9e00c95d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I172446870",
+        "institution_name": "University of Cagliari",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Queensland Alliance for Environmental Health Sciences (QAEHS), The University of Queensland, 20 Cornwall Street, Woolloongabba, QLD 4102, Australia",
+          "Università degli Studi di Cagliari, Dipartimento di Scienze della Vita e dell'Ambiente, Via Tommaso Fiorelli 1, 09126 Cagliari, Italy"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fa6eb6d32615",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I201448701",
+        "institution_name": "University of Washington",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Centre for Marine Socioecology, University of Tasmania, Hobart TAS, Australia",
+          "Centre for Marine Socioecology, University of Tasmania, Hobart, TAS, Australia",
+          "School of Aquatic and Fishery Science, University of Washington, Seattle, WA, United States"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-39a9106c7db1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I2802779139",
+        "institution_name": "Stazione Zoologica Anton Dohrn",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Centre for Biodiversity and Conservation Science, School of Biological Sciences, The University of Queensland, Brisbane, QLD, Australia",
+          "Department of Integrative Marine Ecology, Stazione Zoologica Anton Dohrn, Italy",
+          "Department of Integrative Marine Ecology, Stazione Zoologica Anton Dohrn, Naples, Italy"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-013adc512921",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I39854758",
+        "institution_name": "Auckland University of Technology",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "School of Engineering and Technology (SET) University of New South Wales Canberra ACT Australia",
+          "School of Engineering and Technology (SET), The University of New South Wales, Canberra, ACT, 2610, Australia; Department of Mechanical Engineering, School of E",
+          "School of Engineering, Computer and Mathematical Sciences Auckland University of Technology Auckland New Zealand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ebf205db6de6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I4210087107",
+        "institution_name": "Jiangsu Academy of Agricultural Sciences",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Key Laboratory of Agro-Environment in Downstream of Yangtze Plain, Ministry of Agriculture and Rural Affairs of the People's Republic of China, Institute of Agr",
+          "Key Laboratory of Agro-Environment in Downstream of Yangtze Plain, Ministry of Agriculture and Rural Affairs, Jiangsu Key Laboratory for Food Quality and Safety",
+          "Key Laboratory of Agro-Environment in Downstream of Yangtze Plain, National Agricultural Experiment Station for Agricultural Environment (Liuhe), Key Laboratory"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c4dd360d7db2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I60134161",
+        "institution_name": "Nagoya University",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Australian Institute for Bioengineering and Nanotechnology (AIBN), The University of Queensland, Brisbane, QLD 4072, Australia",
+          "Commonwealth Scientific and Industrial Research Organisation (CSIRO), Australia",
+          "Commonwealth Scientific and Industrial Research Organisation (CSIRO), Canberra, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-43b5238e633e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I67031392",
+        "institution_name": "Carleton University",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "College of Science and Engineering, James Cook University, Townsville, Queensland, Australia",
+          "Fish Ecology and Conservation Physiology Laboratory, Department of Biology and Institute of Environmental Science, Carleton University, Ottawa, Ontario, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9bfb87a54beb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I68891433",
+        "institution_name": "Indian Institute of Technology Delhi",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering and Biochemical Engineering, Rajiv Gandhi Institute of Petroleum Technology, An Institution of National Importance, Uttar Pra",
+          "Department of Chemical Engineering, Indian Institute of Technology Delhi, Hauz Khas, New Delhi, 110016, India",
+          "Department of Chemical Engineering, Indian Institute of Technology Roorkee, Delhi, Uttarakhand, 247667, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b3a3c394d60e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I84884186",
+        "institution_name": "Newcastle University",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Minderoo-UWA Deep Sea Research Centre, University of Western Australia, Oceans Institute, IOMRC Building, 35 Stirling Highway, Perth, WA, 6009, Australia",
+          "School of Natural and Environmental Sciences, Newcastle University, Newcastle upon Tyne, NE1 7RU, United Kingdom"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7423d71b0588",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I87216513",
+        "institution_name": "Michigan State University",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Department of Animal Science, Michigan State University, East Lansing, MI, 48824",
+          "School of Environmental and Rural Sciences, University of New England, and CSIRO, Armidale, NSW 2350, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2eda59844119",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I885383172",
+        "institution_name": "National University of Malaysia",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Advanced Polymer and Composite Materials Laboratory, Department of Engineering, School of Computing, Engineering and Mathematical Sciences, La Trobe University,",
+          "Department of Applied Physics, Faculty of Science and Technology, Universiti Kebangsaan Malaysia, UKM Bangi, Selangor Darul Ehsan 43600, Malaysia",
+          "Gut Research Group, Faculty of Medicine, National University of Malaysia, Kuala Lumpur, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4ee7880c3a49",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I110360157",
+        "institution_name": "Lovely Professional University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Faculty of Health, Australian Research Centre in Complementary and Integrative Medicine, University of Technology Sydney, Ultimo, NSW, 2007, Australia",
+          "School of Pharmaceutical Sciences , Lovely Professional University, Phagwara, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-902fc4f64455",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I117222138",
+        "institution_name": "Abu Dhabi University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Centre for Sustainable Bioproducts, Deakin University, Geelong, VIC 3216, Australia",
+          "Centre for Sustainable Bioproducts, Deakin University, Geelong, VIC, Australia",
+          "Centre for Sustainable Bioproducts, Deakin University, Geelong, Victoria 3216, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-09b37daa98a2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I12469534",
+        "institution_name": "Quaid-i-Azam University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Sciences, Faculty of Biological Sciences, Quaid-I-Azam University, Islamabad, 45320, Pakistan",
+          "Department of Plant Sciences, Quaid-i-Azam University, Islamabad, 45320, Pakistan",
+          "School of Science, Western Sydney University, Penrith, 2751, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-461013175e47",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I126231945",
+        "institution_name": "Queen's University Belfast",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Agriculture and Food, Commonwealth Scientific and Industrial Research Organisation (CSIRO), 306 Carmody Rd, St Lucia, Qld, 4067, Australia",
+          "CSIRO Agriculture and Food, St Lucia, Queensland, Australia",
+          "Institute for Global Food Security, School of Biological Sciences, Queen's University, Belfast, United Kingdom"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c638a2b84277",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I142108993",
+        "institution_name": "Southwest University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Faculty of Materials and Energy, Southwest University, Chongqing 400715, China",
+          "Faculty of Materials and Energy, Southwest University, Chongqing, 400715, China",
+          "Faculty of Materials and Energy, Southwest University, Chongqing, 400715, China; School of Biological Sciences, The University of Adelaide, Adelaide, 5005, Aust"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cc0c94aff3a1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I14894300",
+        "institution_name": "Foshan University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "School of Biological Sciences, The University of Western Australia, Perth, WA 6009, Australia; International Research Center for Environmental Membrane Biology,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e4d2e4054aaf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I168635309",
+        "institution_name": "University of Calgary",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9be5692a03d9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I181343428",
+        "institution_name": "University of Zagreb",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "CSIRO, Agriculture & Food, PMB, Aitkenvale, Townsville, QLD 4814, Australia",
+          "Department of Soil Amelioration, University of Zagreb Faculty of Agriculture, Svetošimunska 25, 10000 Zagreb, Croatia",
+          "School of Natural Sciences, Faculty of Science and Engineering, Macquarie University, Sydney, 2109, NSW, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6fa5b55f8fc3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I187531555",
+        "institution_name": "Lund University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Australian Nuclear Science and Technology Organisation, Locked Bag 2001, Kirrawee DC, NSW 2232, Australia",
+          "Biofilm—Research Center for Biointerfaces and Biomedical Science Department, Faculty of Health and Society, Malmö University, 211 19 Malmö, Sweden",
+          "Laboratoire de Physique des Solides, UMR 8502, CNRS, Université Paris Saclay, 91400 Orsay, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-765366740fd0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I205274468",
+        "institution_name": "Trinity College Dublin",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Brain Capital Alliance, San Francisco, CA, USA",
+          "Brain Capital Alliance, San Francisco, CA, USA; Center for Health and Biosciences, The Baker Institute for Public Policy, Rice University, Houston, TX 77005, US",
+          "Center for Health and Biosciences, The Baker Institute for Public Policy, Rice University, Houston, TX 77005, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-db7c5df69896",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I35928602",
+        "institution_name": "Kyung Hee University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Kyung Hee University , , 1732 Deogyeong-daero, Giheung-gu, Yongin-si, Gyeonggi-do, South Korea, 17104",
+          "Nagoya University, Nagoya, Japan, 464−8603",
+          "The University of Queensland, Brisbane, Queensland, Australia, 4072"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-383efe5c97f5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I36234482",
+        "institution_name": "University of Bristol",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "John Curtain School of Medical Research, Australian National University, Canberra, ACT 2601, Australia",
+          "Research School of Chemistry, Australian National University, Canberra, ACT 2601, Australia",
+          "School of Cellular and Molecular Medicine, University of Bristol, University Walk, Bristol BS8 1TD, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-62869113de6e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I4210089289",
+        "institution_name": "Estación Biológica de Doñana",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Canary Islands' Ornithology and Natural History Group (GOHNIC), La Malecita s/n, 38480 Buenavista del Norte, Tenerife, Canary Islands, Spain",
+          "Conservation Department, Phillip Island Nature Parks, P.O. Box 97, Cowes, 3922, Victoria, Australia",
+          "Department of Evolutionary Ecology, Estación Biológica de Doñana, Consejo Superior de Investigaciones Científicas, Avda. Américo Vespucio 26, 41092, Seville, Sp"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4e3a8186bbb9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I4210156332",
+        "institution_name": "Chinese Research Academy of Environmental Sciences",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Hawkesbury Institute for the Environment, Western Sydney University, Locked Bag 1797, Penrith, NSW, 2751, Australia",
+          "School of Geographical Sciences, School of Carbon Neutrality Future Technology, Fujian Normal University, Fuzhou, 350117, China",
+          "State Key Laboratory of Environmental Criteria and Risk Assessment, Chinese Research Academy of Environmental Sciences, Beijing, 100012, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-917a1f7bcf54",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I4405252970",
+        "institution_name": "Institute for Chemistry and Biology of the Marine Environment",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Australian Institute of Marine Science (AIMS) Townsville Queensland Australia",
+          "Department of Biology Dalhousie University Halifax Nova Scotia Canada",
+          "Institute for Chemistry and Biology of the Marine Environment (ICBM) Carl von Ossietzky University of Oldenburg Oldenburg Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-74dbea6aa96b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I46247651",
+        "institution_name": "University of Manitoba",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Australian Research Council Centre of Excellence for Coral Reef Studies and College of Science and Engineering, James Cook University, Townsville, QLD, Australi",
+          "CRIOBE - Centre de recherches insulaires et observatoire de l'environnement (BP 1013 Papetoiai 98729 PAPETOAI - France)",
+          "Department of Biological Sciences, University of Manitoba, Winnipeg, MB, R3T 2N2, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-271ac041bfb6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I66862912",
+        "institution_name": "Chalmers University of Technology",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Department of Technology Management and Economics, Chalmers University of Technology, Gothenburg 412 96, Sweden",
+          "School of Civil and Environmental Engineering, University of New South Wales, Sydney, New South Wales 2052, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6d7d0a0019f5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I74801974",
+        "institution_name": "The University of Tokyo",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Atmosphere and Ocean Research Institute, The University of Tokyo, 5-1-5 Kashiwanoha, Kashiwa, Chiba, 277-8564, Japan",
+          "Biogeochemistry Research Center, Japan Agency for Marine-Earth Science and Technology (JAMSTEC), 2-15 Natsushima-Cho, Yokosuka, Kanagawa, 237-0061, Japan",
+          "Department of Earth and Planetary Science, Graduate School of Science, The University of Tokyo, 7-3-1 Hongo, Bunkyo-Ku, Tokyo, 113-0033, Japan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e42c1c8393a5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I94624287",
+        "institution_name": "University of Twente",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Science, Macquarie University, Balaclava Rd, Macquarie Park, Sydney, NSW 2109, Australia",
+          "Department of Environmental Science, Macquarie University, Balaclava Rd., Macquarie Park, Sydney, NSW 2109, Australia",
+          "Faculty of Geo-Information Science and Earth Observation (ITC), University of Twente, Hengelosestraat 99, 7514 AE Enschede, The Netherlands"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b0a7564cda6e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I98358874",
+        "institution_name": "Delft University of Technology",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Department of Biotechnology, Delft University of Technology, 2629 HZ Delft, the Netherlands",
+          "Department of Biotechnology, Delft University of Technology, The Netherlands",
+          "School of Chemical Engineering, University of Queensland, Brisbane, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-92b4280d3e0a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I119454577",
+        "institution_name": "Nanjing Agricultural University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Institute of Resources, Ecosystem and Environment of Agriculture, Nanjing Agricultural University, 1 Weigang, Nanjing, 210095, China",
+          "School of Materials Science and Engineering, University of New South Wales, Kensington, NSW, 2052, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ff60fc17b29a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I123387679",
+        "institution_name": "Uppsala University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Environmental Sustainability Research Centre, Brock University, Canada",
+          "SWEDESD, Department of Women's and Children's Health, Uppsala University, Sweden",
+          "Sustainability Research Centre, School of Law and Society, University of the Sunshine Coast, Maroochydore, DC, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dec0f48b24b6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I130828816",
+        "institution_name": "University of Leeds",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Murdoch University, Murdoch, Australia",
+          "School of Chemical and Process Engineering, Leeds, U.K",
+          "School of Chemical and Process Engineering, University of Leeds, Leeds LS2 9JT, U.K"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8e1b1ec40119",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I135366938",
+        "institution_name": "Sylhet Agricultural University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Centre for Bioinnovation, University of the Sunshine Coast, Sunshine Coast, QLD 4556, Australia",
+          "Centre for Bioinnovation, University of the Sunshine Coast, Sunshine Coast, QLD, Australia",
+          "Coastal Marine Ecosystem Research Centre, Central Queensland University, Gladstone, QLD 4680, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-50c136bdaba6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I139322472",
+        "institution_name": "Universiti Sains Malaysia",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Gut Research Group, Faculty of Medicine, National University of Malaysia, Kuala Lumpur, Malaysia",
+          "School of Medical Sciences, Universiti Sains Malaysia, Kota Bharu, Malaysia",
+          "St George and Sutherland Clinical School, University of New South Wales, Sydney, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cbf003313e04",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I154851008",
+        "institution_name": "Indian Institute of Technology Roorkee",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering and Biochemical Engineering, Rajiv Gandhi Institute of Petroleum Technology, An Institution of National Importance, Uttar Pra",
+          "Department of Chemical Engineering, Indian Institute of Technology Delhi, Hauz Khas, New Delhi, 110016, India",
+          "Department of Chemical Engineering, Indian Institute of Technology Roorkee, Delhi, Uttarakhand, 247667, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7fe579ac61a7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I191208505",
+        "institution_name": "Xiamen University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "School of Biological Sciences, Monash University, Clayton, VI 3800, Australia",
+          "State Key Laboratory of Marine Environmental Science & College of Ocean and Earth Sciences, Xiamen University, Xiamen, 361005, China",
+          "State Key Laboratory of Marine Environmental Science & College of Ocean and Earth Sciences, Xiamen University, Xiamen, 361005, China; School of Biological Scien"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d17f5cca9781",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I198091727",
+        "institution_name": "Tiangong University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Institute for NanoScale Science and Technology, College of Science and Engineering, Flinders University, Adelaide, 5042, Australia",
+          "School of Textile Science and Engineering, Tiangong University, Tianjin, 300387, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d76e85633a4e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I205401836",
+        "institution_name": "National Institute for Materials Science",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Australian Institute for Bioengineering and Nanotechnology (AIBN), The University of Queensland, Brisbane, QLD 4072, Australia",
+          "Deakin University, Geelong Waurn Ponds Campus, Australia",
+          "Department of Materials Process Engineering, Graduate School of Engineering, Nagoya University, Nagoya 464-8603, Japan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9c176005f8e8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I205783295",
+        "institution_name": "Cornell University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Australian Research Council Centre of Excellence for Coral Reef Studies, James Cook University, Townsville, Queensland 4811, Australia",
+          "College of Science and Engineering, James Cook University, Townsville, Queensland, Australia",
+          "Department of Ecology and Evolutionary Biology, Cornell University, Ithaca, NY 14853, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ddd81cf0b301",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I32574673",
+        "institution_name": "Shantou University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Guangdong Provincial Key Laboratory of Marine Disaster Prediction and Prevention, Shantou University, Shantou, China",
+          "School of Biological Sciences, The University of Adelaide, Adelaide, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8cd07b1e9716",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I41156924",
+        "institution_name": "Victoria University of Wellington",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Department of Mathematics and Statistics, Murdoch University, Perth, WA, Australia",
+          "School of Mathematics and Statistics, Victoria University of Wellington, Wellington, New Zealand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8030b4658bf9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I4210102559",
+        "institution_name": "Karumbé",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "James Cook University, 1 James Cook Dr, Douglas, QLD 4811, Australia",
+          "James Cook University, QLD, Australia",
+          "James Cook University, Townsville, QLD, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7a182a8c8a26",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I4210127074",
+        "institution_name": "Zhongshan Hospital",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Drug Delivery, Disposition and Dynamics, Monash Institute of Pharmaceutical Sciences Monash University Parkville Victoria Australia",
+          "Drug Delivery, Disposition and Dynamics, Monash Institute of Pharmaceutical Sciences, Monash University, 381 Royal Parade, Parkville, VIC 3052, Australia",
+          "Drug Delivery, Disposition and Dynamics, Monash Institute of Pharmaceutical Sciences, Monash University, 381 Royal Parade, Parkville, VIC, 3052, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8e87881cf69c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I4210138685",
+        "institution_name": "Environmental Research Institute",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Bird Group, Department of Life Sciences, The Natural History Museum, Akeman Street, Tring, Hertfordshire HP23 6AP, United Kingdom",
+          "Bird Group, Department of Life Sciences, The Natural History Museum, Akeman Street, Tring, Hertfordshire, HP23 6AP, United Kingdom",
+          "Centre for Energy and Environment, Environmental Research Institute, North Highland College UHI, University of the Highlands and Islands, Ormlie Road, Thurso, K"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fd53c354edbb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I4391767770",
+        "institution_name": "State Key Laboratory of Urban Water Resources and Water Environment",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "School of Chemical Engineering Adelaide University Adelaide South Australia Australia",
+          "State Key Laboratory of Urban‐Rural Water Resources and Environment National Engineering Research Center for Safe Disposal and Resources Recovery of Sludge Scho"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0b08ac235dc4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I4399598474",
+        "institution_name": "China University of Mining and Technology - Beijing",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "International Laboratory for Air Quality and Health (ILAQH), Queensland University of Technology, Brisbane, QLD 4000, Australia",
+          "International Laboratory for Air Quality and Health (ILAQH), Queensland University of Technology, Brisbane, Queensland 4000, Australia",
+          "State Key Laboratory for Fine Exploration and Intelligent Development of Coal Resources & College of Geoscience and Surveying Engineering, China University of M"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e84ebd070eb8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I45487847",
+        "institution_name": "Chattogram Veterinary and Animal Sciences University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Algae Innovation Hub, School of Environmental and Conservation Sciences, Murdoch University, Perth, Australia",
+          "Department of Aquaculture, Chattogram Veterinary and Animal Sciences University, Chattogram, Bangladesh",
+          "Department of Fisheries and Marine Science, Noakhali Science and Technology University, Noakhali-3814, Bangladesh"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d24987b6ebe7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I47265099",
+        "institution_name": "Ho Chi Minh City University of Technology",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "CIRTech Institute, HUTECH University, Ho Chi Minh City 700000, Viet Nam",
+          "Department of Civil & Infrastructure Engineering, RMIT University, VIC, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bd82e4633579",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I52418104",
+        "institution_name": "Universidade Federal do Paraná",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Centro de Estudos do Mar, Universidade Federal do Paraná, Av. Beira Mar, s/n, 83255-976, Pontal do Sul, Pontal do Paraná, PR, Brazil",
+          "Centro de Estudos do Mar, Universidade Federal do Paraná, Av. Beira Mar, s/n, 83255-976, Pontal do Sul, Pontal do Paraná, PR, Brazil; NSW Department of Primary",
+          "Laboratório de Ecologia Conservação, Center for Marine Studies, Universidade Federal do Paraná , Pontal do Paraná, PR 83255-976, Brazil"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2c73825c6ffe",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I5857645",
+        "institution_name": "University of the Highlands and Islands",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Bird Group, Department of Life Sciences, The Natural History Museum, Akeman Street, Tring, Hertfordshire HP23 6AP, United Kingdom",
+          "Bird Group, Department of Life Sciences, The Natural History Museum, Akeman Street, Tring, Hertfordshire, HP23 6AP, United Kingdom",
+          "Centre for Energy and Environment, Environmental Research Institute, North Highland College UHI, University of the Highlands and Islands, Ormlie Road, Thurso, K"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-601a40ec179e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I74796645",
+        "institution_name": "Birla Institute of Technology and Science, Pilani",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Centre for Sustainable Bioproducts, Deakin University, Geelong Waurn Ponds Campus, Geelong, VIC, Australia",
+          "Department of Biological Sciences, BITS-Pilani, K.K. Birla Goa campus, Sancoale, Goa, India",
+          "School of Civil and Environmental Engineering, Queensland University of Technology (QUT), 2 George Street, Brisbane, QLD, 4000, Australia; Department of Civil E"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a419109f6092",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I876193797",
+        "institution_name": "Vellore Institute of Technology University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Civil and Environmental Engineering Discipline, Edith Cowen University, Perth, Australia",
+          "VIT University, Vellore, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5edf152ac37b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I929597975",
+        "institution_name": "National University of Sciences and Technology",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "NUST Institute of Civil Engineering (NICE), School of Civil and Environmental Engineering (SCEE), National University of Sciences and Technology (NUST), Islamab",
+          "School of Chemical and Biomaterial Engineering, University of Sydney, Camperdown, Australia",
+          "School of Chemical and Biomaterial Engineering, University of Sydney, Camperdown, NSW, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9ffdf7523c9c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I99121787",
+        "institution_name": "MacDiarmid Institute for Advanced Materials and Nanotechnology",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "1School of Chemical Sciences, The University of Auckland, Auckland 1010, New Zealand",
+          "2The MacDiarmid Institute for Advanced Materials and Nanotechnology, Wellington 6140, New Zealand",
+          "3Institute for Nanoscale Science and Technology, College for Science and Engineering, Flinders University, Adelaide, SA 5042, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-196ad463fa63",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I99364266",
+        "institution_name": "Academy of Scientific and Innovative Research",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Academy of Scientific and Innovative Research (AcSIR), Ghaziabad 201002, India",
+          "Department of Biochemistry, CSIR - Central Food Technological Research Institute, Mysuru 570 020, Karnataka, India; Academy of Scientific and Innovative Researc",
+          "Materials Science and Sensor Applications, CSIR-Central Scientific Instruments Organisation, Chandigarh 160030, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a646a8a68d6a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I123044942",
+        "institution_name": "Universitat Autònoma de Barcelona",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Advanced Water Management Centre, The University of Queensland, St. Lucia 4072, Queensland, Australia",
+          "Department of Chemical Engineering, ETSE, Universitat Autònoma de Barcelona, 08193 Bellaterra, Barcelona, Spain",
+          "Department of Physics, Institute of Environmental Science and Technology, Universitat Autònoma de Barcelona, Bellaterra, Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7068d34fdaef",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I123534392",
+        "institution_name": "University of North Texas",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Australian Institute for Bioengineering and Nanotechnology, University of Queensland, St. Lucia, Australia",
+          "Australian Institute for Bioengineering and Nanotechnology, University of Queensland, St. Lucia, Queensland 4072 Australia ; Department of Biological Sciences,",
+          "Australian Institute for Bioengineering and Nanotechnology, the University of Queensland, Brisbane, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-99c66e1fac76",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I1280640908",
+        "institution_name": "The Nature Conservancy",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "School of Biological Sciences, The University of Queensland, Brisbane, Queensland, Australia",
+          "Sea Solutions, 1/2 Miller Place, Pottsville, NSW 2489, Australia",
+          "The Nature Conservancy, Arlington, VA, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-60646a72ec92",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I1342238530",
+        "institution_name": "Central Soil Salinity Research Institute",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Global Innovative Centre for Advanced Nanomaterials, The University of Newcastle, Callaghan, NSW, 2308, Australia",
+          "Global Innovative Centre for Advanced Nanomaterials, The University of Newcastle, Callaghan, NSW, 2308, Australia; ICAR Central Soil Salinity Research Institute",
+          "ICAR Central Soil Salinity Research Institute RRS Lucknow, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cc18b42b238b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I135070504",
+        "institution_name": "Royal Society for the Protection of Birds",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Centre for Conservation Science, Royal Society for the Protection of Birds, Sandy, Bedfordshire SG19 2DL, United Kingdom",
+          "Institute for Marine and Antarctic Studies, University of Tasmania, 20 Castray Esplanade, Battery Point, Tasmania, 7004, Australia",
+          "Institute for Marine and Antarctic Studies, University of Tasmania, Battery Point, TAS 7004, Australia;"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b01e234935b9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I137479271",
+        "institution_name": "Helmholtz Centre for Environmental Research",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Department of Effect-Directed Analysis, Helmholtz Centre for Environmental Research - UFZ, Permoserstr. 15, 04318, Leipzig, Germany",
+          "Queensland Alliance for Environmental Health Sciences (QAEHS), The University of Queensland, 20 Cornwall Street, Woolloongabba, Qld, 4102, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f7ff3faea29e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I141445968",
+        "institution_name": "Ton Duc Thang University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "College of Science and Engineering, James Cook University, Townsville, QLD, Australia",
+          "Faculty of Environment and Labour Safety, Ton Duc Thang University, Ho Chi Minh City, Vietnam",
+          "Faculty of Environment and Labour Safety, Ton Duc Thang University, No. 19 Nguyen Huu Tho Street, Tan Hung Ward, Ho Chi Minh City 700000, Vietnam"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5e8011768696",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I143593769",
+        "institution_name": "East China University of Science and Technology",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Australia\""
+        ],
+        "affiliation_examples": [
+          "Australia-China Center for Air Quality Science and Management, PR China",
+          "Shanghai Environmental Protection Key Laboratory for Environmental Standard and Risk Management of Chemical Pollutants, School of Resources & Environmental Engi",
+          "State Environmental Protection Key Lab of Environmental Risk Assessment and Control on Chemical Processes, School of Resources & Environmental Engineering, East"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4c0e43eb7d73",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I145894827",
+        "institution_name": "Indian Institute of Technology Kharagpur",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, Indian Institute of Technology Kharagpur, Kharagpur, India",
+          "Department of Civil Engineering, Indian Institute of Technology Kharagpur, Kharagpur, West Bengal, 721302, India",
+          "Department of Civil Engineering, MVGR College of Engineering (A), Vizianagaram, 535005, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-80cdeade23c6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I15057530",
+        "institution_name": "Université de Bordeaux",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "School of Science, The University of New South Wales, Canberra, ACT, Australia",
+          "The Sino-Australian Research Centre for Coastal Management, The University of New South Wales, Canberra, ACT, Australia",
+          "The Sino-Australian Research Consortium for Coastal Management, School of Science, UNSW Canberra, Canberra, ACT, 2600, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-607deb1e7536",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I169572211",
+        "institution_name": "Northeast Agricultural University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, College of Arts and Sciences, Harbin, China",
+          "Department of Chemistry, College of Arts and Sciences, Northeast Agricultural University, Harbin, China",
+          "Northeast Agricultural University, Harbin, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2b37c1d0e600",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I178232147",
+        "institution_name": "Guizhou University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Baile Xu -Free University of Berlin, Germany",
+          "Guizhou University, China",
+          "Independent researcher, Rajgir, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9809a1237e3c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I182707071",
+        "institution_name": "Ludong University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Key Laboratory of Ecological Restoration and Conservation of Coastal Wetlands in Universities of Shandong, The Institute for Advanced Study of Coastal Ecology,",
+          "School of Environmental and Life Sciences, University of Newcastle (UoN), Callaghan, NSW, 2308, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-79a0f9c75554",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I185163786",
+        "institution_name": "King Abdulaziz University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Department of Global Change Research, Instituto Mediterráneo de Estudios Avanzados (Universidad de las Islas Baleares-Consejo Superior de Investigaciones Cientí",
+          "Faculty of Marine Sciences, King Abdulaziz University, Jeddah 21589, Kingdom of Saudi Arabia",
+          "School of Plant Biology, The University of Western Australia, Crawley, WA 6009, Australia; and"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-919b2b559648",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I192619145",
+        "institution_name": "University of the Witwatersrand",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Department of Botany, University of the Witwatersrand, Private Bag 3, P.O. Wits, 2050, Johannesburg, Gauteng, South Africa, School of Environmental Biology,Curt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7b6466f8f1b1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I198105771",
+        "institution_name": "Kasetsart University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Aquatic Resources Research Institute Chulalongkorn University, Bangkok 10330, Thailand",
+          "Department of Anthropology, School of Social and Political Sciences, The University of Sydney, Social Sciences Building, NSW 2006, Australia",
+          "Department of Marine Science, Faculty of Science, Chulalongkorn University, Bangkok 10330, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-929f19d67b8d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I20231570",
+        "institution_name": "Peking University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Aquatic Ecotoxicology and Environmental Toxicology, University of California, Riverside, California 92521, United States",
+          "East China Normal University, Shanghai 200050, China",
+          "Griffith University, Gold Coast Campus, Southport 4215, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7101365c2cdc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I202697423",
+        "institution_name": "University of Zurich",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Evolution and Ecology Research Centre, School of Biological Earth and Environmental Sciences, University of New South Wales, Sydney, New South Wales 2052, Austr",
+          "UNSW Sydney, Sydney, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-63846a574cd0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I263512288",
+        "institution_name": "Universidad Científica del Sur",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Facultad de Ciencias Ambientales, Car. Antigua Panamericana Sur Km. 19, Villa El Salvador, Lima, Peru",
+          "Institute for Marine and Antarctic Studies, University of Tasmania, Hobart, Australia",
+          "Unidad de Investigación de Ecosistemas Marinos - Grupo de Aves Marinas, Universidad Científica del Sur, Car. Antigua Panamericana Sur Km. 19, Villa El Salvador,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-183ba9020e9e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I3125743391",
+        "institution_name": "China University of Geosciences (Beijing)",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Department of Earth Science, University of Adelaide, Adelaide, SA 5005, Australia",
+          "Department of Earth Science, University of Adelaide, Adelaide, SA, 5005, Australia",
+          "Department of Earth Science, University of Adelaide, SA 5005, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-65a0f68947e6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I40279923",
+        "institution_name": "Islamic University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Department of Applied Chemistry and Chemical Engineering, Islamic University, Kushtia 7003, Bangladesh",
+          "Department of Applied Chemistry and Chemical Engineering, Islamic University, Kushtia, 7003, Bangladesh",
+          "School of Environmental and Life Sciences, The University of Newcastle, Callaghan, NSW 2308, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7b184331577e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I4210100421",
+        "institution_name": "National Center for Ecological Analysis and Synthesis",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Evolution & Ecology Research Centre, School of Biological, Earth and Environmental Sciences, University of New South Wales, Sydney NSW 2052, Australia",
+          "Evolution & Ecology Research Centre, School of Biological, Earth and Environmental Sciences, University of New South Wales, Sydney, NSW, 2052 Australia",
+          "Evolution and Ecology Research Centre, School of Biological, Earth and Environmental Sciences, University of New South Wales, Sydney, NSW, 2052, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3db513fadc17",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I4210107284",
+        "institution_name": "Chongqing Academy of Science and Technology",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Chongqing Institute of Green and Intelligent Technology, Chinese Academy of Sciences, Chongqing, China",
+          "Chongqing Institute of Green and Intelligent Technology, Chinese Academy of Sciences, Chongqing, China; Queensland Alliance for Environmental Health Sciences (Q",
+          "Queensland Alliance for Environmental Health Sciences (QAEHS), The University of Queensland, 20 Cornwall Street, Woolloongabba, QLD 4103, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0e20c81a9a21",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I4210116917",
+        "institution_name": "Singapore Eye Research Institute",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Cornea and Oculoplastics Units, Department of Ophthalmology, Royal Perth Hospital, Perth, WA, Australia",
+          "Department of Ophthalmology, National University Health System, Singapore 119228, Singapore",
+          "School of Optometry and Vision Science, University of New South Wales, Sydney, NSW 2052, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3c9caf0ca3bf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I4210138650",
+        "institution_name": "Universiti Teknologi MARA System",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Eco-Technology Program , Faculty of Applied Sciences , Universiti Teknologi MARA 40450 Shah Alam Selangor , Malaysia",
+          "School of Computing, Engineering and Mathematical Sciences , La Trobe University , Bendigo , 3552 , VIC , Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9777e109fc4b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I4210143256",
+        "institution_name": "Institute of Environmental Assessment and Water Research",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Aquatic Ecotoxicology and Environmental Toxicology, University of California, Riverside, California 92521, United States",
+          "East China Normal University, Shanghai 200050, China",
+          "Griffith University, Gold Coast Campus, Southport 4215, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ceec502ac10f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I4387155935",
+        "institution_name": "HUTECH University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "CIRTech Institute, HUTECH University, Ho Chi Minh City 700000, Viet Nam",
+          "CIRTech Institute, HUTECH University, Ho Chi Minh City, 700000, Viet Nam",
+          "Department of Civil & Infrastructure Engineering, RMIT University, VIC, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-94779b63ad85",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I4405273082",
+        "institution_name": "Hawaii Institute of Marine Biology",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Cetacean Research Unit, Faculty of Veterinary & Life Sciences, Murdoch University, Murdoch, WA, Australia",
+          "Hawaiʻi Institute of Marine Biology, Kaneohe, HI, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-705dcd563cc8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I4405286814",
+        "institution_name": "Research Center for Materials Nanoarchitectonics",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Australian Institute for Bioengineering and Nanotechnology (AIBN), The University of Queensland, Brisbane, QLD 4072, Australia",
+          "Deakin University, Geelong Waurn Ponds Campus, Australia",
+          "Department of Materials Process Engineering, Graduate School of Engineering, Nagoya University, Nagoya 464-8603, Japan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-86b9ceb1dd4b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I63371133",
+        "institution_name": "Chongqing Jiaotong University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "School of Civil and Environmental Engineering, The University of New South Wales, Sydney, NSW, 2052, Australia",
+          "School of River and Ocean Engineering, Chongqing Jiaotong University, Chongqing, 400074, China",
+          "School of River and Ocean Engineering, Chongqing Jiaotong University, Chongqing, 400074, China; School of Civil and Environmental Engineering, The University of"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b74149ced8e4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I65079550",
+        "institution_name": "Universiti Malaysia Perlis",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Civil and Infrastructure Engineering, RMIT University, Melbourne, Australia",
+          "Civil and Infrastructure Engineering, Royal Melbourne Institute of Technology (RMIT) University, 376-392 Swanston St., Melbourne, VIC, 3000, Australia",
+          "Faculty of Civil Engineering Technology, Universiti Malaysia Perlis (UniMAP), Perlis, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-630ba9930a5f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I66946132",
+        "institution_name": "University of Maryland, College Park",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "School of Medicine, University of Western Australia, Perth, WA, Australia; NOVA Network, NOVA Institute for Health of People, Places, and Planet, Baltimore, MD,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e86fef2941c8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I78978612",
+        "institution_name": "Yangzhou University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Centre for Planetary Health and Food Security, School of Environment and Science, Griffith University, Brisbane, Australia",
+          "Centre for Planetary Health and Food Security, School of Environment and Science, Griffith University, Brisbane, Queensland, Australia",
+          "College of Environment and Ecology, Hunan Agricultural University, Changsha, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bb462c777600",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I82724352",
+        "institution_name": "Universiti Teknologi MARA",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": [
+          "Eco-Technology Program , Faculty of Applied Sciences , Universiti Teknologi MARA 40450 Shah Alam Selangor , Malaysia",
+          "School of Computing, Engineering and Mathematical Sciences , La Trobe University , Bendigo , 3552 , VIC , Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9c66f97099fd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Australia?",
+      "evidence": {
+        "institution_id": "I83558840",
+        "institution_name": "Universidade Nova de Lisboa",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Australia\"",
+          "author country AU"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f267fac6aef7",
+      "kind": "institution_type",
+      "question": "Is this institution's type right?",
+      "evidence": {
+        "institution_id": "I4210118312",
+        "institution_name": "Centre for Marine Socioecology",
+        "works": 60
+      },
+      "current_value": "other",
+      "options": [
+        "education",
+        "government",
+        "nonprofit",
+        "facility",
+        "company",
+        "healthcare",
+        "archive",
+        "other",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7879ac34559a",
+      "kind": "institution_type",
+      "question": "Is this institution's type right?",
+      "evidence": {
+        "institution_id": "I4210138982",
+        "institution_name": null,
+        "works": 28
+      },
+      "current_value": "other",
+      "options": [
+        "education",
+        "government",
+        "nonprofit",
+        "facility",
+        "company",
+        "healthcare",
+        "archive",
+        "other",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a0e893d40509",
+      "kind": "institution_type",
+      "question": "Is this institution's type right?",
+      "evidence": {
+        "institution_id": "I2801626101",
+        "institution_name": "South East Water (Australia)",
+        "works": 11
+      },
+      "current_value": "company",
+      "options": [
+        "education",
+        "government",
+        "nonprofit",
+        "facility",
+        "company",
+        "healthcare",
+        "archive",
+        "other",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1ea8d7a3ce65",
+      "kind": "institution_type",
+      "question": "Is this institution's type right?",
+      "evidence": {
+        "institution_id": "I42894916",
+        "institution_name": "Data61",
+        "works": 3
+      },
+      "current_value": "other",
+      "options": [
+        "education",
+        "government",
+        "nonprofit",
+        "facility",
+        "company",
+        "healthcare",
+        "archive",
+        "other",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-225323594f29",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3199438103",
+        "title": "Microplastic in fish – A global synthesis",
+        "language": "sk"
+      },
+      "current_value": "language sk",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a7cc69760f27",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4241964130",
+        "title": "Editorial 2021",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-580331d34132",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4402082998",
+        "title": "Quaternarized chitosan nanofiber and ZIF aerogel composites for synergetic CO2 cycloaddition catalysis",
+        "language": "vo"
+      },
+      "current_value": "language vo",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

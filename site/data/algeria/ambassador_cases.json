@@ -1,0 +1,594 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-11-29T07:40:37Z",
+  "region": "algeria",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 22,
+    "institution_type": 0,
+    "local_language_relevance": 2,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 22,
+    "institution_type": 0,
+    "local_language_relevance": 2,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-f8dc14450e83",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Algeria?",
+      "evidence": {
+        "institution_id": "I1294671590",
+        "institution_name": "Centre National de la Recherche Scientifique",
+        "works": 30,
+        "signals": [
+          "affiliation mentions \"Algeria\"",
+          "author country DZ"
+        ],
+        "affiliation_examples": [
+          "APELEC Laboratory, University Djillali Liabes of Sidi-Bel-Abbes, Algeria",
+          "APELEC laboratory, University Djillali Liabes, Sidi Bel Abbès, Algeria;",
+          "IRECOM laboratory, University Djillali Liabes, Sidi Bel Abbès, Algeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-449eba3dbeaf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Algeria?",
+      "evidence": {
+        "institution_id": "I32881790",
+        "institution_name": "Université de Poitiers",
+        "works": 22,
+        "signals": [
+          "affiliation mentions \"Algeria\"",
+          "author country DZ"
+        ],
+        "affiliation_examples": [
+          "APELEC Laboratory, University Djillali Liabes of Sidi-Bel-Abbes, Algeria",
+          "APELEC laboratory, University Djillali Liabes, Sidi Bel Abbès, Algeria;",
+          "Electrostatics and High Voltage Research Unit, IRECOM Laboratory , University of Sidi-Bel-Abbes , Sidi-Bel-Abbes, Algeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bbbcf6a5fa76",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Algeria?",
+      "evidence": {
+        "institution_id": "I2802931824",
+        "institution_name": "Institut Pprime",
+        "works": 20,
+        "signals": [
+          "affiliation mentions \"Algeria\"",
+          "author country DZ"
+        ],
+        "affiliation_examples": [
+          "APELEC - Applications of Plasma, Electrostatics and Electromagnetic Compatibility [UDL, Sidi Bel Abbès] (BP 89 Sidi Bel Abbes 22000 - Algeria)",
+          "APELEC Laboratory, Djillali Liabes University of Sidi-Bel-Abbes, Algeria",
+          "APELEC Laboratory, University Djillali Liabes of Sidi-Bel-Abbes, Algeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c61fa43d6805",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Algeria?",
+      "evidence": {
+        "institution_id": "I171246369",
+        "institution_name": "École Nationale Supérieure de Mécanique et d'Aérotechnique",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Algeria\"",
+          "author country DZ"
+        ],
+        "affiliation_examples": [
+          "APELEC Laboratory, University Djillali Liabes of Sidi-Bel-Abbes, Algeria",
+          "Institut PPRIME, CNRS, Université de Poitiers, ISAE-ENSMA, F-86962, Futuroscope Chasseneuil, France",
+          "PPRIME Institute, CNRS-University of Poitiers-ENSMA, Angoulême, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8246e1d21cf9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Algeria?",
+      "evidence": {
+        "institution_id": "I4210088963",
+        "institution_name": "University of Ha'il",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Algeria\"",
+          "author country DZ"
+        ],
+        "affiliation_examples": [
+          "Chemical Engineering Department, College of Engineering, University of Ha'il, Ha'il, Saudi Arabia",
+          "Chemical Engineering Department, Faculty of Engineering, University of Blida, Blida, Algeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a852410865e6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Algeria?",
+      "evidence": {
+        "institution_id": "I179097149",
+        "institution_name": "University of Carthage",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Algeria\"",
+          "author country DZ"
+        ],
+        "affiliation_examples": [
+          "Faculty of Sciences of Bizerte, LR01ES14 Laboratory of Environment Biomonitoring, Coastal Ecology and Ecotoxicology Unit, University of Carthage, 7021, Zarzouna",
+          "Faculté des Sciences de Bizerte [Université de Carthage] (7021 jarzouna - bizerte - Tunisia)",
+          "Laboratory of Risks Related to Environmental Stresses: Fight and Prevention, Faculty of Sciences of Bizerte, University of Carthage, Tiruppur, 7021, Tunisia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a11dd37200e0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Algeria?",
+      "evidence": {
+        "institution_id": "I2279609970",
+        "institution_name": "Université de Lille",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Algeria\"",
+          "author country DZ"
+        ],
+        "affiliation_examples": [
+          "Laboratoire Physico-Chimie des Matériaux-Catalyse et Environnement (LPCM-CE), Université des Sciences et de la Technologie d’Oran « USTO », Oran, Algeria;",
+          "UMET - Unité Matériaux et Transformations - UMR 8207 (Université de Lille - Campus cité scientifique - Bâtiment C6 - 59655 Villeneuve d'Ascq - France)",
+          "USTO MB - Université des sciences et de la Technologie d'Oran Mohamed Boudiaf [Oran] (El Mnaouar, BP 1505, Bir El Djir 31000 - Algeria)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e44ed1d811b5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Algeria?",
+      "evidence": {
+        "institution_id": "I4210088668",
+        "institution_name": "Institut National de Recherche pour l'Agriculture, l'Alimentation et l'Environnement",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Algeria\"",
+          "author country DZ"
+        ],
+        "affiliation_examples": [
+          "Laboratoire Physico-Chimie des Matériaux-Catalyse et Environnement (LPCM-CE), Université des Sciences et de la Technologie d’Oran « USTO », Oran, Algeria;",
+          "Univ. Lille, CNRS, INRAE, Centrale Lille, UMR 8207 – UMET – Unité Matériaux et Transformations, Lille, France;"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-54c062432a56",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Algeria?",
+      "evidence": {
+        "institution_id": "I48912391",
+        "institution_name": "Istanbul Technical University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Algeria\"",
+          "author country DZ"
+        ],
+        "affiliation_examples": [
+          "Istanbul Technical University, Civil Engineering Faculty, Maslak, Istanbul, Turkey",
+          "Istanbul Technical University, Maslak, Istanbul, Turkey",
+          "Laboratoire LM2SC, Université des Sciences et de la Technologie d'Oran Mohamed Boudiaf, USTO-MB, BP 1505, El Menaouar, 31000 Oran, Algeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-45cce198cd86",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Algeria?",
+      "evidence": {
+        "institution_id": "I131729948",
+        "institution_name": "University of Salerno",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Algeria\"",
+          "author country DZ"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, University of Salerno, 84084 Fisciano, Italy",
+          "Université Badji Mokhtar [Annaba]",
+          "جامعة 8 مايو 45، قالمة [الجزائر] = Université du 8 mai 1945 Guelma [Algérie] = University 8 mai 1945 Guelma [Algeria]"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f1b7265c8ca9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Algeria?",
+      "evidence": {
+        "institution_id": "I4210143235",
+        "institution_name": "Unité Matériaux et Transformations",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Algeria\"",
+          "author country DZ"
+        ],
+        "affiliation_examples": [
+          "Laboratoire Physico-Chimie des Matériaux-Catalyse et Environnement (LPCM-CE), Université des Sciences et de la Technologie d’Oran « USTO », Oran, Algeria;",
+          "UMET - Unité Matériaux et Transformations - UMR 8207 (Université de Lille - Campus cité scientifique - Bâtiment C6 - 59655 Villeneuve d'Ascq - France)",
+          "USTO MB - Université des sciences et de la Technologie d'Oran Mohamed Boudiaf [Oran] (El Mnaouar, BP 1505, Bir El Djir 31000 - Algeria)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9496fe37c70c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Algeria?",
+      "evidence": {
+        "institution_id": "I60342839",
+        "institution_name": "Qatar University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Algeria\"",
+          "author country DZ"
+        ],
+        "affiliation_examples": [
+          "Laboratory of Structures Rehabilitation and Materials, Faculty of Civil Engineering and Architecture, University Amar Telidji, Laghouat, Algeria",
+          "University , Doha , Qatar"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-37560ccae68c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Algeria?",
+      "evidence": {
+        "institution_id": "I8636806",
+        "institution_name": "University of Sousse",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Algeria\"",
+          "author country DZ"
+        ],
+        "affiliation_examples": [
+          "Laboratory of Agrobiodiversity and Ecotoxicology, Sousse University, Sousse, Tunisia",
+          "Laboratory of Agrobiodiversity and Ecotoxicology, Sousse University, Sousse, Tunisia; Laboratory of Environmental Biomonitoring, BAdji Mokhtar University, Annab",
+          "Laboratory of Environmental Biomonitoring, BAdji Mokhtar University, Annaba 23000, Algeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7248cf9aa6c1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Algeria?",
+      "evidence": {
+        "institution_id": "I29891158",
+        "institution_name": "University of Sharjah",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Algeria\"",
+          "author country DZ"
+        ],
+        "affiliation_examples": [
+          "Laboratory of Molecular Toxicology, Faculty of Nature and Life Sciences, University of Jijel, Jijel, Algeria",
+          "Sharjah Smart Center for Climate Resilience, University of Sharjah, Sharjah, United Arab Emirates"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-388d501b00cd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Algeria?",
+      "evidence": {
+        "institution_id": "I4210093415",
+        "institution_name": "Ecole Nationale d’Ingénieurs – Abderhamane Baba Touré",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Algeria\"",
+          "author country DZ"
+        ],
+        "affiliation_examples": [
+          "African Membrane Society (AMSIC), Ecole Nationale d’Ingénieurs du Mali Abderhamane Baba Touré, Bamako, Mali",
+          "University of Sciences and Technology Houari Boumediene, Algiers, Algeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-93f2635e3679",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Algeria?",
+      "evidence": {
+        "institution_id": "I4210127465",
+        "institution_name": "Instituts Universitaires de Technologie",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Algeria\"",
+          "author country DZ"
+        ],
+        "affiliation_examples": [
+          "Electrostatic and High Voltage Research Unit, IRECOM Laboratory, Djillali Liabes University, Sidi-Bel-Abbes, Algeria",
+          "University Institute of Technology, Angouleme 16021, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d5c9709b325d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Algeria?",
+      "evidence": {
+        "institution_id": "I4210127738",
+        "institution_name": "IMT Mines Alès",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Algeria\"",
+          "author country DZ"
+        ],
+        "affiliation_examples": [
+          "Laboratoire des Matériaux Polymères Avancés, Faculté de Technologie, Université de Bejaia, Béjaïa 06000, Algeria",
+          "Polymères Composites et Hybrides (PCH), IMT Mines Ales, 6, Avenue de Clavières, 30319 Alès, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4a6b1c7e927d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Algeria?",
+      "evidence": {
+        "institution_id": "I4210147563",
+        "institution_name": "École Spéciale des Travaux Publics",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Algeria\"",
+          "author country DZ"
+        ],
+        "affiliation_examples": [
+          "Institut de recherche, ESTP: Grande école d'ingénieurs de la construction, Cachan, Postal address 94230, France",
+          "Laboratoire Travaux Publics ingénierie des Transports & Environnement (LTPiTE), Ecole Nationale Supérieure des Travaux Publics, Rue Sidi Garidi Vieux Kouba, Alg"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-462b28d98525",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Algeria?",
+      "evidence": {
+        "institution_id": "I4405253411",
+        "institution_name": "University of Ajdabiya",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Algeria\"",
+          "author country DZ"
+        ],
+        "affiliation_examples": [
+          "Faculty of Sciences of Bizerte, LR01ES14 Laboratory of Environment Biomonitoring, Coastal Ecology and Ecotoxicology Unit, University of Carthage, 7021, Zarzouna",
+          "Faculté des Sciences de Bizerte [Université de Carthage] (7021 jarzouna - bizerte - Tunisia)",
+          "UBMA - Université Badji Mokhtar [Annaba] = Badji Mokhtar University [Annaba] = (عنابة) جامعة باجي مختار–عنابة (17 hassen chaouche, Annaba 23000, Algérie - Alger"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-116106dfd84b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Algeria?",
+      "evidence": {
+        "institution_id": "I4537092",
+        "institution_name": "Addis Ababa University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Algeria\"",
+          "author country DZ"
+        ],
+        "affiliation_examples": [
+          "Center for Food Security, Addis Ababa University, Addis Ababa, Ethiopia",
+          "Pan African University, Institute of Water and Energy Sciences (Including Climate Change), Tlemcen University, B.P. 119, Tlemcen 13000, Algeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-db25fe84c262",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Algeria?",
+      "evidence": {
+        "institution_id": "I7454413",
+        "institution_name": "Centrale Lille Institut",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Algeria\"",
+          "author country DZ"
+        ],
+        "affiliation_examples": [
+          "Laboratoire Physico-Chimie des Matériaux-Catalyse et Environnement (LPCM-CE), Université des Sciences et de la Technologie d’Oran « USTO », Oran, Algeria;",
+          "Univ. Lille, CNRS, INRAE, Centrale Lille, UMR 8207 – UMET – Unité Matériaux et Transformations, Lille, France;"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9a149666fde2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Algeria?",
+      "evidence": {
+        "institution_id": "I96268669",
+        "institution_name": "Okan University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Algeria\""
+        ],
+        "affiliation_examples": [
+          "PhD Student , Istanbul Okan University , Graduate School of Science , Department of Architecture , Istanbul , Turkey ,",
+          "location Turkey India Algeria India Ghana Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4f1831db2fe5",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2076777819",
+        "title": "Composition des ordures ménagères résiduelles dans le département de la Haute-Vienne",
+        "language": "fr"
+      },
+      "current_value": "language fr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1a59ffec37db",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135252202",
+        "title": "Effet de l’ajout de la polyvinylpyrrolidone et du formaldéhyde.",
+        "language": "fr"
+      },
+      "current_value": "language fr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-11-29T07:49:16Z",
+  "region": "armenia",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 3,
+    "institution_type": 0,
+    "local_language_relevance": 2,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 3,
+    "institution_type": 0,
+    "local_language_relevance": 2,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-b021a0fa0b85",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Armenia?",
+      "evidence": {
+        "institution_id": "I135437138",
+        "institution_name": "Universidad del Quindío",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Armenia\""
+        ],
+        "affiliation_examples": [
+          "Grupo de Investigación en Ciencia y Tecnología de Alimentos-CYTA, Universidad del Quindío, Armenia 630001, Colombia",
+          "Occupational Safety and Health Program, University of Quindío, Armenia 630004, Colombia",
+          "Research group on Agroindustrial Sciences, Interdisciplinary Science Institute, Universidad del Quindío, Carrera 15, Calle 12N, Armenia, Quindío, Colombia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5e690d8ada16",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Armenia?",
+      "evidence": {
+        "institution_id": "I1313323035",
+        "institution_name": "Russian Academy of Sciences",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Armenia\""
+        ],
+        "affiliation_examples": [
+          "Kamen’ i Silikaty JSC, Erevan, Republic of Armenia",
+          "N. N. Semenov Insititute of Chemical Physics of the Russian Academy of Sciences, Moscow, Russia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-aa5d33e931f9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Armenia?",
+      "evidence": {
+        "institution_id": "I2801076587",
+        "institution_name": "Semenov Institute of Chemical Physics",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Armenia\""
+        ],
+        "affiliation_examples": [
+          "Kamen’ i Silikaty JSC, Erevan, Republic of Armenia",
+          "N. N. Semenov Insititute of Chemical Physics of the Russian Academy of Sciences, Moscow, Russia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-31800362f5d6",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4401916920",
+        "title": "DEVELOPMENT OF EFFECTIVE PROCEDURE FOR RECYCLING POLYMER WASTES",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a67f2cc38840",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4408117697",
+        "title": "Պոլիէթիլենային տոպրակների կիրառման կառավարման արտերկրյա փորձը և դրա տեղայնացման հնարավորությունները ՀՀ-ում / International experience in managing the use of plastic bags and the possibilities of its localization in the Republic of Armenia",
+        "language": "hy"
+      },
+      "current_value": "language hy",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

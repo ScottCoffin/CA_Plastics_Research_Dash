@@ -1,0 +1,225 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-11-29T08:05:54Z",
+  "region": "belarus",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 7,
+    "institution_type": 0,
+    "local_language_relevance": 2,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 7,
+    "institution_type": 0,
+    "local_language_relevance": 2,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-44dab6a06ad8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Belarus?",
+      "evidence": {
+        "institution_id": "I19820366",
+        "institution_name": "Chinese Academy of Sciences",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Belarus\""
+        ],
+        "affiliation_examples": [
+          "China-Belarus “Belt and Road” Joint Laboratory for Advanced Materials and Manufacturing, Changchun Institute of Applied Chemistry, Chinese Academy of Sciences,",
+          "Department of Chemistry, Tsinghua University, Beijing, 100084, P. R. China",
+          "School of Applied Chemistry and Engineering, University of Science and Technology of China, Hefei, 230026, P. R. China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ca8923b874e1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Belarus?",
+      "evidence": {
+        "institution_id": "I126520041",
+        "institution_name": "University of Science and Technology of China",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Belarus\""
+        ],
+        "affiliation_examples": [
+          "China-Belarus “Belt and Road” Joint Laboratory for Advanced Materials and Manufacturing, Changchun Institute of Applied Chemistry, Chinese Academy of Sciences,",
+          "Department of Chemistry, Tsinghua University, Beijing, 100084, P. R. China",
+          "School of Applied Chemistry and Engineering, University of Science and Technology of China, Hefei, 230026, P. R. China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8403ff23e940",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Belarus?",
+      "evidence": {
+        "institution_id": "I19894307",
+        "institution_name": "Université de Montpellier",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Belarus\"",
+          "author country BY"
+        ],
+        "affiliation_examples": [
+          "Laboratory of Polymer Science & Advanced Organic Materials – LEMP/MAO , University Montpellier, Science & Technology of Languedoc, Place Bataillon , Montpellier",
+          "State Technological University of Belarus , Minsk, Republic of Belarus",
+          "State Technological University of Belarus, Minsk, Republic of Belarus ; Laboratory of Polymer Science & Advanced Organic Materials – LEMP/MAO, University Montpe"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a6ba81c3ecf9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Belarus?",
+      "evidence": {
+        "institution_id": "I36399199",
+        "institution_name": "Nanjing University of Science and Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Belarus\"",
+          "author country BY"
+        ],
+        "affiliation_examples": [
+          "Francisk Skorina Gomel State University, 104, Sovetskaya Street, Gomel 246019, Belarus",
+          "International Chinese-Belorussian Scientific Laboratory on Vacuum-Plasma Technology, Nanjing University of Science and Technology, 200, Xiaolingwei Street, Nanj"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-45528ff2079f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Belarus?",
+      "evidence": {
+        "institution_id": "I4210092888",
+        "institution_name": "Changchun Institute of Applied Chemistry",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Belarus\""
+        ],
+        "affiliation_examples": [
+          "China-Belarus “Belt and Road” Joint Laboratory for Advanced Materials and Manufacturing, Changchun Institute of Applied Chemistry, Chinese Academy of Sciences,",
+          "Department of Chemistry, Tsinghua University, Beijing, 100084, P. R. China",
+          "School of Applied Chemistry and Engineering, University of Science and Technology of China, Hefei, 230026, P. R. China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ec39c5d8256a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Belarus?",
+      "evidence": {
+        "institution_id": "I4391768097",
+        "institution_name": "State Key Laboratory of Rare Earth Resources Utilization",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Belarus\""
+        ],
+        "affiliation_examples": [
+          "China-Belarus “Belt and Road” Joint Laboratory for Advanced Materials and Manufacturing, Changchun Institute of Applied Chemistry, Chinese Academy of Sciences,",
+          "Department of Chemistry, Tsinghua University, Beijing, 100084, P. R. China",
+          "School of Applied Chemistry and Engineering, University of Science and Technology of China, Hefei, 230026, P. R. China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a1d30985e8ea",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Belarus?",
+      "evidence": {
+        "institution_id": "I99065089",
+        "institution_name": "Tsinghua University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Belarus\""
+        ],
+        "affiliation_examples": [
+          "China-Belarus “Belt and Road” Joint Laboratory for Advanced Materials and Manufacturing, Changchun Institute of Applied Chemistry, Chinese Academy of Sciences,",
+          "Department of Chemistry, Tsinghua University, Beijing, 100084, P. R. China",
+          "School of Applied Chemistry and Engineering, University of Science and Technology of China, Hefei, 230026, P. R. China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8eea4a9573b1",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4210646741",
+        "title": "Загрязнение почв микропластиком при производстве пенополистирола",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-69e3de739a90",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7214583300",
+        "title": "ЗАГРЯЗНЕНИЕ ПЛАСТИКОМ ПЛЯЖЕЙ ГОРОДСКИХ И ПРИГОРОДНЫХ ВОДОЕМОВ МИНСКА",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,505 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "belize",
+  "name": "Belize",
+  "iso": "BZ",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 11,
+    "first_year": 2021,
+    "last_complete_year": 2025,
+    "works_with_pmid": 5
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1971,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1972,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1973,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1974,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1975,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1976,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1977,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1978,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1979,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1980,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1981,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1982,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1983,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1984,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1985,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1986,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1987,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1988,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1989,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1990,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1991,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1992,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1993,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1994,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1995,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1996,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1997,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1998,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1999,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2000,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2001,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2002,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2003,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2004,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2005,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2006,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2007,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2008,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2009,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2010,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2011,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2012,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2013,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2014,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2015,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2016,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2017,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2018,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2019,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2020,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2021,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2022,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2023,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2024,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2025,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2026,
+      "count": 1,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 11
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I307262595",
+      "name": "University of Belize",
+      "ror": "https://ror.org/00fgcap50",
+      "type": "education",
+      "works": 11
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5035903632",
+      "name": "Eduardo Estevan Barrientos",
+      "works": 8
+    },
+    {
+      "id": "A5050512106",
+      "name": "Danladi Chiroma Husaini",
+      "works": 2
+    },
+    {
+      "id": "A5113237751",
+      "name": "Joaquin Francis Urbina",
+      "works": 2
+    },
+    {
+      "id": "A5004507158",
+      "name": "Charles Coc",
+      "works": 1
+    },
+    {
+      "id": "A5007195755",
+      "name": "C. Castillo",
+      "works": 1
+    },
+    {
+      "id": "A5026174756",
+      "name": "Lydia Harris-Thurton",
+      "works": 1
+    },
+    {
+      "id": "A5028110117",
+      "name": "Chukwuemeka R. Nwokocha",
+      "works": 1
+    },
+    {
+      "id": "A5051449307",
+      "name": "Arlenie Rogers",
+      "works": 1
+    },
+    {
+      "id": "A5060189744",
+      "name": "Abel Carrias",
+      "works": 1
+    },
+    {
+      "id": "A5087368712",
+      "name": "Shareen J. Arnold",
+      "works": 1
+    },
+    {
+      "id": "A5107667042",
+      "name": "Michael Arzu",
+      "works": 1
+    },
+    {
+      "id": "A5109792543",
+      "name": "Rodeli Kaylin Mendez",
+      "works": 1
+    },
+    {
+      "id": "A5117720820",
+      "name": "Leiléh AbdulHadi",
+      "works": 1
+    },
+    {
+      "id": "A5133077734",
+      "name": "Tatyana Guild",
+      "works": 1
+    },
+    {
+      "id": "A5133095518",
+      "name": "Sanjana Punjabi",
+      "works": 1
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "JP",
+      "name": "Japan",
+      "works": 6
+    },
+    {
+      "iso": "GB",
+      "name": "United Kingdom",
+      "works": 2
+    },
+    {
+      "iso": "NO",
+      "name": "Norway",
+      "works": 2
+    },
+    {
+      "iso": "ES",
+      "name": "Spain",
+      "works": 1
+    },
+    {
+      "iso": "FJ",
+      "name": "Fiji",
+      "works": 1
+    },
+    {
+      "iso": "ID",
+      "name": "Indonesia",
+      "works": 1
+    },
+    {
+      "iso": "IN",
+      "name": "India",
+      "works": 1
+    },
+    {
+      "iso": "JM",
+      "name": "Jamaica",
+      "works": 1
+    },
+    {
+      "iso": "LK",
+      "name": "Sri Lanka",
+      "works": 1
+    },
+    {
+      "iso": "MV",
+      "name": "Maldives",
+      "works": 1
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in Belize.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Belize can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in Belize.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Belize can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in Belize.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Belize can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in Belize.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Belize can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from Belize beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Belize can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in Belize.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Belize can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}
