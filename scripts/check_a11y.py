@@ -49,7 +49,7 @@ REGION_VIEWS = (
 
 def discover_routes(repo: Path = ROOT) -> list[str]:
     """Return global, GP-1 California, and region size-band routes in stable order."""
-    routes = ["/", "/explore", "/groups", "/ambassadors"]
+    routes = ["/", "/explore", "/groups", "/ambassadors", "/about", "/methods"]
     contract = json.loads(
         (repo / "config" / "gp1_california_contract.json").read_text(encoding="utf-8")
     )
@@ -150,21 +150,26 @@ def audit(assembled: Path, routes: list[str], live_r2: bool = False) -> tuple[li
                                 raise RuntimeError(f"{route_path} returned {status}")
                             page.wait_for_timeout(500)
                             page.add_script_tag(content=axe_source)
-                            result = page.evaluate(
-                                """async () => await axe.run(document, {
+                            # Summarize in the page: the full axe result for a large region
+                            # (thousands of nodes) is too big to send back over the protocol.
+                            violations = page.evaluate(
+                                """async () => (await axe.run(document, {
                                   runOnly: {type: 'tag', values: [
                                     'wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa'
-                                  ]}
-                                })"""
+                                  ]},
+                                  resultTypes: ['violations']
+                                })).violations.map((v) => ({
+                                  id: v.id, impact: v.impact, nodes: v.nodes.length
+                                }))"""
                             )
-                            for violation in result["violations"]:
+                            for violation in violations:
                                 findings.append(
                                     {
                                         "route": route_path,
                                         "viewport": viewport,
                                         "rule_id": violation["id"],
                                         "impact": violation.get("impact") or "minor",
-                                        "node_count": len(violation["nodes"]),
+                                        "node_count": violation["nodes"],
                                     }
                                 )
                         finally:

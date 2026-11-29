@@ -29,6 +29,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 from atlas.regions.atlas import templated_slugs  # noqa: E402
 
 DEFAULT_REGIONS = templated_slugs()
+GLOBAL_REFERENCE_PAGES = ("about.html", "methods.html")
 LINK_ATTRIBUTES = {"a": "href", "link": "href", "script": "src", "img": "src"}
 
 
@@ -80,10 +81,10 @@ def _target_file(site: Path, url_path: str) -> Path | None:
     return None
 
 
-def scan_site(site: Path, regions: list[str]) -> dict[str, Any]:
-    """Check the top-level pages of each region. Returns pages, links checked and problem lines."""
+def scan_site(site: Path, regions: list[str], *, global_reference: bool = False) -> dict[str, Any]:
+    """Check regional pages and, by default in the CLI, the global reference pages."""
     problems: list[str] = []
-    pages = 0
+    pages: list[Path] = []
     links = 0
     ids_by_file: dict[Path, set[str]] = {}
 
@@ -97,24 +98,30 @@ def scan_site(site: Path, regions: list[str]) -> dict[str, Any]:
         if not folder.is_dir():
             problems.append(f"{region}/: missing region folder")
             continue
-        for page in sorted(folder.glob("*.html")):
-            pages += 1
-            label = f"{region}/{page.name}"
-            scan = _scan(page)
-            ids_by_file.setdefault(page, scan.ids)
-            page_url = f"/{region}/{page.name}"
-            for href in scan.refs:
-                resolved = _resolve(page_url, href)
-                if resolved is None:
-                    continue
-                links += 1
-                url_path, fragment = resolved
-                target = _target_file(site, url_path)
-                if target is None:
-                    problems.append(f"{label} -> {href}: missing file")
-                elif fragment and target.suffix == ".html" and fragment not in ids_of(target):
-                    problems.append(f"{label} -> {href}: missing anchor")
-    return {"pages": pages, "links": links, "problems": problems}
+        pages.extend(sorted(folder.glob("*.html")))
+    if global_reference:
+        for filename in GLOBAL_REFERENCE_PAGES:
+            if (site / filename).is_file():
+                pages.append(site / filename)
+            else:
+                problems.append(f"{filename}: missing global reference page")
+
+    for page in pages:
+        label = page.relative_to(site).as_posix()
+        scan = _scan(page)
+        ids_by_file.setdefault(page, scan.ids)
+        for href in scan.refs:
+            resolved = _resolve(f"/{label}", href)
+            if resolved is None:
+                continue
+            links += 1
+            url_path, fragment = resolved
+            target = _target_file(site, url_path)
+            if target is None:
+                problems.append(f"{label} -> {href}: missing file")
+            elif fragment and target.suffix == ".html" and fragment not in ids_of(target):
+                problems.append(f"{label} -> {href}: missing anchor")
+    return {"pages": len(pages), "links": links, "problems": problems}
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -124,13 +131,13 @@ def main(argv: list[str] | None = None) -> int:
         "--region",
         action="append",
         dest="regions",
-        help="region folder to scan (repeatable; default: every templated region)",
+        help="region folder to scan (repeatable; default: all templated regions and About/Methods)",
     )
     args = parser.parse_args(argv)
     if not args.site.is_dir():
         parser.error(f"not a directory: {args.site}")
     regions = args.regions or list(DEFAULT_REGIONS)
-    result = scan_site(args.site, regions)
+    result = scan_site(args.site, regions, global_reference=args.regions is None)
     for line in result["problems"]:
         print(line)
     print(

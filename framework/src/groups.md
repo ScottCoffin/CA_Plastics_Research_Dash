@@ -31,8 +31,8 @@ head: |
     <a href="./ambassadors">Ambassadors</a>
     <a href="./groups" aria-current="page">Community groups</a>
     <button type="button" class="btn keep" id="groups-regions-btn" aria-expanded="false" aria-controls="groups-regions-pop">Regions <svg width="10" height="7" viewBox="0 0 10 7" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
-    <a href="./california/about#how-works-are-screened">Methods</a>
-    <a href="./california/about">About</a>
+    <a href="./methods">Methods</a>
+    <a href="./about">About</a>
     <a class="btn solid keep" href="#updates">Get updates</a>
   </nav>
   <details class="gm-mobile-menu">
@@ -43,8 +43,8 @@ head: |
     <a href="./ambassadors">Ambassadors</a>
     <a href="./california/">California atlas</a>
     <a href="./norway/">Norway atlas</a>
-    <a href="./california/about#how-works-are-screened">Methods</a>
-    <a href="./california/about">About</a>
+    <a href="./methods">Methods</a>
+    <a href="./about">About</a>
     <a href="#updates">Get updates</a>
   </div>
 </details>

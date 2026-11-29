@@ -45,7 +45,8 @@ def test_weekly_digest_placeholder_is_present() -> None:
 def test_footer_links_to_get_updates_and_keeps_the_existing_links() -> None:
     assert '<li><a href="./california/about#get-updates">Get updates</a></li>' in CONFIG
     for link in (
-        '<li><a href="./california/about">About</a></li>',
+        '<li><a href="./about">About</a></li>',
+        '<li><a href="./methods">Methods</a></li>',
         '<li><a href="./california/glossary">Glossary</a></li>',
         '<li><a href="./california/about#how-to-cite">How to cite</a></li>',
         "Report a correction",

@@ -63,6 +63,8 @@ DATA_LITERAL = re.compile(
 # Global pages at the top level of src/ (the landing page and PLAT-2c).
 GLOBAL_PAGES = (
     "index.md",
+    "about.md",
+    "methods.md",
     "ambassadors.md",
     "ambassador_terms.md",
     "explore.md",
@@ -142,7 +144,7 @@ def build_report(dist: Path) -> tuple[list[str], dict[str, int]]:
     payloads: dict[str, int] = {}
     if not dist.is_dir():
         return [f"build folder {dist} not found; run `npm run build` in framework/"], payloads
-    for page in ["index", *config_pages(), *REGION_PAGES, "author"]:
+    for page in ["index", *config_pages(), *REGION_PAGES, "author", "about", "methods"]:
         html_path = dist / f"{page}.html"
         if not html_path.is_file():
             problems.append(f"page not rendered: {html_path.name}")

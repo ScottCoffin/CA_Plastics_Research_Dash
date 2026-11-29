@@ -16,6 +16,7 @@ import {ATLAS_REGIONS} from "../src/components/region_registry.js";
 const here = dirname(fileURLToPath(import.meta.url));
 const dist = join(here, "..", process.env.ATLAS_FW_OUT || "dist");
 const siteAssets = join(here, "..", "..", "site", "assets");
+const globalData = join(siteAssets, "..", "data", "global");
 const REGION_SHELL_ASSETS = ["fonts/SchibstedGrotesk-Variable-latin.woff2", "fonts/MartianMono-Regular-latin.woff2"];
 const REGION_SLUG_ALTERNATION = ATLAS_REGIONS.map(({slug}) => slug).join("|");
 const FONT_PRELOAD =
@@ -53,7 +54,14 @@ if (!GLOBAL_FONT_STYLE || !FAVICON_LINK.test(GLOBAL_FAVICON) || !GLOBAL_SEARCH_S
 // global page, "california/authors" for a California page (PLAT-1).
 export function fixHtml(html, page) {
   // Add stable page metadata first; fixTemplate then owns the final head ordering.
-  let fixed = fixShell(fixTemplate(addGlobalHead(addDescription(html, page))), page);
+  const titled = page.includes("/") ? html : html.replace(
+    /<title>([^<]+) \| CA Plastics Research Atlas<\/title>/,
+    (_, title) => `<title>${title.includes("Plastiverse Live") ? title : title + " | Plastiverse Live"}</title>`
+  );
+  let fixed = fixShell(fixTemplate(addGlobalHead(addDescription(titled, page))), page);
+  if (page === "about" && fixed.includes('data-coverage="works"')) {
+    fixed = fillAboutCoverage(fixed);
+  }
   const sharedShellPage = page === "author" || new RegExp(`^(${REGION_SLUG_ALTERNATION})\\/(index|authors|institutions|institution|network|topics|evidence|search|monitoring|funding|policy|resources|about|glossary|quality|styleguide)$`).test(page);
   if (sharedShellPage && !fixed.includes("region_shell.css")) {
     fixed = fixed.replace("</head>", '<link rel="stylesheet" href="./assets/region_shell.css">\n</head>');
@@ -143,7 +151,9 @@ function fixTemplate(html) {
 
 // Plain-language meta descriptions per built page (SEO audit). Keyed by page path without .html.
 export const PAGE_DESCRIPTIONS = {
-  index: "Plastiverse Live: research on plastics and microplastics, organised region by region, starting with California.",
+  index: "Explore plastics and microplastics research worldwide, from one global search to country profiles and regional atlases.",
+  about: "What Plastiverse Live covers, where its global plastics research data comes from, and how to cite, reuse or correct it.",
+  methods: "How Plastiverse Live searches for plastics research, assigns works to regions, builds author profiles and evaluates coverage.",
   "california/index": "Overview of the California Plastics Research Atlas, an independent guide to research on plastics in California.",
   "california/authors": "Researchers working on plastics in California, with their publications and affiliations.",
   "california/network": "Interactive map of who co-authors plastics research with whom among California authors.",
@@ -172,8 +182,36 @@ export function addDescription(html, page) {
   const text = PAGE_DESCRIPTIONS[page];
   if (!text || /<meta name="description"/.test(html)) return html;
   const content = text.replace(/&/g, "&amp;").replace(/"/g, "&quot;");
+  const title = html.match(/<title>([^<]+)<\/title>/)?.[1];
+  const social = ["about", "methods"].includes(page) && title
+    ? `<meta property="og:title" content="${title}">
+<meta property="og:description" content="${content}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Plastiverse Live">
+` : "";
   return html.replace("</head>", `<meta name="description" content="${content}">
-</head>`);
+${social}</head>`);
+}
+
+function fillAboutCoverage(html) {
+  const readGlobal = (file) => JSON.parse(readFileSync(join(globalData, file), "utf8"));
+  const search = readGlobal("global_counts.json");
+  const countries = readGlobal("countries.json");
+  const graphs = readGlobal("graphs/graphs_manifest.json");
+  const number = new Intl.NumberFormat("en");
+  const date = new Intl.DateTimeFormat("en-GB", {
+    day: "numeric", month: "short", year: "numeric", timeZone: "UTC"
+  });
+  const counts = {
+    works: search.totals.works_all,
+    countries: countries.countries.length,
+    regions: ATLAS_REGIONS.length,
+    authors: graphs.author_graph.backbone.authors_seen
+  };
+  const dated = `Search count: ${date.format(new Date(search.fetched_at))}. Country profiles: ${date.format(new Date(countries.generated_at))}. Author count: ${date.format(new Date(graphs.generated_at))}.`;
+  return html.replace(/(data-coverage="(\w+)">)[^<]+/g, (_, marker, key) =>
+    marker + (key === "dates" ? dated : number.format(counts[key]))
+  );
 }
 
 // BQ-R1 (A3-C4): renamed routes keep a redirect stub at the old path (search and hash kept).

@@ -128,6 +128,18 @@ def test_missing_region_folder_is_a_problem(tmp_path: Path) -> None:
     assert result["problems"] == ["belgium/: missing region folder"]
 
 
+def test_global_reference_pages_check_cross_links_and_require_both_routes(tmp_path: Path) -> None:
+    write(tmp_path / "about.html", '<a href="./methods#scope">Methods</a>')
+    result = checker.scan_site(tmp_path, [], global_reference=True)
+    assert "methods.html: missing global reference page" in result["problems"]
+    write(tmp_path / "methods.html", '<h1 id="scope">Scope</h1>')
+    assert checker.scan_site(tmp_path, [], global_reference=True) == {
+        "pages": 2,
+        "links": 1,
+        "problems": [],
+    }
+
+
 def test_main_exit_zero_and_summary_line(tmp_path: Path, capsys: pytest.CaptureFixture) -> None:
     site = make_site(tmp_path, '<a href="about.html">About</a>')
 

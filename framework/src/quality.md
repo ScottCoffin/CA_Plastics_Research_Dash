@@ -41,12 +41,12 @@ head: |
 <section class="qx" aria-labelledby="quality-method">
 <h2 id="quality-method">How it is measured</h2>
 <p>A random sample of global works from the frozen query frame is labelled by hand against a written guide. Strata are defined by language block, theme group and relevance-score band. Each labelled work is weighted by its selection chance, so the sample stands for the whole frame. Until the sample is complete and analysed, no precision, recall or interval is published.</p>
-<p>The <a href="./california/quality">California quality page</a> reports the matching checks for the California corpus, and the <a href="./california/about">About page</a> describes the limits of the labels.</p>
+<p>The <a href="./california/quality">California quality page</a> reports the matching checks for the California corpus, and <a href="./methods#quality-and-gold-labels">Methods</a> describes how the global sample works.</p>
 </section>
 </main>
 
 <footer class="foot">
-  <div class="pv-region-footer"><div class="pv-region-footer-brand"><a href="./">Plastiverse Live</a><img src="./assets/landing/logo_564.webp" width="282" height="247" alt="Plastiverse Live logo: scattered plastic fragments flow into a bright node and a network of research" loading="lazy"><span>Global research</span></div><nav aria-label="Main site footer"><ul><li><a href="./explore">Explore all regions</a></li><li><a href="./groups">Community groups</a></li><li><a href="./ambassadors">Become an ambassador</a></li></ul></nav><nav aria-label="California pages"><ul><li><a href="./california/quality">California quality</a></li><li><a href="./california/about">About</a></li><li><a href="./california/glossary">Glossary</a></li></ul></nav><p>Created by <a href="https://scottcoff.in" rel="noreferrer">Scott Coffin</a>.</p></div>
+  <div class="pv-region-footer"><div class="pv-region-footer-brand"><a href="./">Plastiverse Live</a><img src="./assets/landing/logo_564.webp" width="282" height="247" alt="Plastiverse Live logo: scattered plastic fragments flow into a bright node and a network of research" loading="lazy"><span>Global research</span></div><nav aria-label="Main site footer"><ul><li><a href="./explore">Explore all regions</a></li><li><a href="./groups">Community groups</a></li><li><a href="./ambassadors">Become an ambassador</a></li><li><a href="./methods">Methods</a></li><li><a href="./about">About</a></li></ul></nav><nav aria-label="California pages"><ul><li><a href="./california/quality">California quality</a></li><li><a href="./california/glossary">Glossary</a></li></ul></nav><p>Created by <a href="https://scottcoff.in" rel="noreferrer">Scott Coffin</a>.</p></div>
 </footer>
 </div>
 

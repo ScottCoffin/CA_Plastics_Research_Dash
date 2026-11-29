@@ -16,6 +16,8 @@ FW = ROOT / "framework"
 # PLAT-1: California pages are keyed "california/<page>"; "index" is the global page.
 PAGES = {
     "index",
+    "about",
+    "methods",
     "ambassadors",
     "ambassador_terms",
     "quality",
@@ -51,7 +53,7 @@ def _postbuild(expr: str) -> str:
         ["node", "--input-type=module", "-e", script],
         cwd=FW,
         capture_output=True,
-        text=True,
+        encoding="utf-8",
         check=True,
     )
     return result.stdout
@@ -80,6 +82,27 @@ def test_fix_html_inserts_one_description_into_head():
     head = html.split("</head>")[0]
     assert '<meta name="description"' in head
     assert _descriptions()["california/evidence"] in head
+
+
+@pytest.mark.parametrize("page", ["about", "methods"])
+def test_global_reference_metadata_uses_global_brand(page):
+    title = f"{page.title()} · Plastiverse Live"
+    sample = SAMPLE.replace("<title>x", f"<title>{title} | CA Plastics Research Atlas")
+    html = _postbuild(f"m.fixHtml({json.dumps(sample)}, {json.dumps(page)})")
+    assert f"<title>{title}</title>" in html
+    assert f'<meta property="og:title" content="{title}">' in html
+    assert f'<meta property="og:description" content="{_descriptions()[page]}">' in html
+
+
+def test_about_coverage_uses_committed_global_snapshots():
+    data = ROOT / "site" / "data" / "global"
+    counts = json.loads((data / "global_counts.json").read_text(encoding="utf-8"))
+    graphs = json.loads((data / "graphs/graphs_manifest.json").read_text(encoding="utf-8"))
+    source = (FW / "src" / "about.md").read_text(encoding="utf-8")
+    html = _postbuild(f"m.fixHtml({json.dumps(SAMPLE + source)}, 'about')")
+    assert f'data-coverage="works">{counts["totals"]["works_all"]:,}</dd>' in html
+    authors = graphs["author_graph"]["backbone"]["authors_seen"]
+    assert f'data-coverage="authors">{authors:,}</dd>' in html
 
 
 def test_fix_html_is_idempotent_for_descriptions():

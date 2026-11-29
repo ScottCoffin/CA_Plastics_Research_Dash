@@ -28,8 +28,8 @@ head: |
     <a href="./ambassadors">Ambassadors</a>
     <a href="./groups">Community groups</a>
     <button type="button" class="btn keep" id="regions-btn" aria-expanded="false" aria-controls="regions-pop">Regions <svg width="10" height="7" viewBox="0 0 10 7" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
-    <a href="./california/about#how-works-are-screened">Methods</a>
-    <a href="./california/about">About</a>
+    <a href="./methods">Methods</a>
+    <a href="./about">About</a>
     <a class="btn solid keep" href="#updates">Get updates</a>
   </nav>
 </header>
@@ -59,7 +59,7 @@ head: |
 <footer class="foot" id="updates">
   <div><img src="./assets/landing/logo_564.webp" width="282" height="247" alt="Plastiverse Live logo: scattered plastic fragments flow into a bright node and a network of research" loading="lazy"></div>
   <div><b>Get updates</b><br>Weekly email, <a href="./feed.xml">RSS feed</a>, <a href="https://ntfy.sh/plastiverse-california" rel="noreferrer">ntfy alerts</a>.</div>
-  <div><b>Plastiverse Live</b><br>Created by <a href="https://scottcoff.in" rel="noreferrer">Scott Coffin</a>. Not a State product.</div>
+  <div><b>Plastiverse Live</b><br><a href="./methods">Methods</a> · <a href="./about">About</a><br>Created by <a href="https://scottcoff.in" rel="noreferrer">Scott Coffin</a>. Not a State product.</div>
 </footer>
 <div class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-h">
   <button type="button" class="scrim" tabindex="-1" aria-label="Close menu"></button>

@@ -1,0 +1,62 @@
+#observablehq-main .global-reference {
+  max-width: 70ch;
+  margin-inline: auto;
+  padding-block: clamp(32px, 6vw, 80px);
+  font-size: 17px;
+}
+
+#observablehq-main .global-reference h1 {
+  margin: 0 0 14px;
+  font-size: clamp(40px, 5vw, 64px);
+  font-weight: 400;
+  letter-spacing: -.03em;
+  line-height: 1.05;
+}
+
+#observablehq-main .global-reference h2 {
+  margin: 0 0 10px;
+  font-size: clamp(23px, 3vw, 28px);
+  font-weight: 600;
+  letter-spacing: -.02em;
+  line-height: 1.2;
+}
+
+.global-reference section {
+  border-top: 1px solid var(--pv-line);
+  margin-block-start: 32px;
+  padding-block-start: 24px;
+}
+
+.gx-reference .global-reference a {
+  color: var(--pv-slate);
+  overflow-wrap: anywhere;
+}
+
+.reference-counts {
+  margin-block: 20px;
+}
+
+.reference-counts > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: baseline;
+  border-bottom: 1px solid var(--pv-line);
+  padding-block: 8px;
+}
+
+.reference-counts dd {
+  margin: 0;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+#observablehq-main .global-reference [data-coverage="dates"] {
+  color: var(--pv-ink-2);
+  font-size: 14px;
+}
+
+@media (max-width: 1024px) {
+  .gx-reference .nav { display: none; }
+  .gx-reference .gm-mobile-menu { display: block; }
+}

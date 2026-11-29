@@ -34,6 +34,8 @@ REGION_PATH = "/california"
 PAGE_PATHS = (
     "/",
     "/explore",
+    "/about",
+    "/methods",
     f"{REGION_PATH}/",
     f"{REGION_PATH}/authors",
     f"{REGION_PATH}/network",

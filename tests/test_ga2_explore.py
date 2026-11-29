@@ -121,8 +121,8 @@ def test_page_links_stay_site_relative_and_point_at_the_built_pages():
     module = MODULE.read_text(encoding="utf-8")
     assert "https://plastiverse.live" not in page + module
     for target in (
-        "./california/about#how-works-are-screened",
-        "./california/about",
+        "./methods",
+        "./about",
         "./feed.xml",
         "./assets/landing/logo_564.webp",
         "./ambassadors",
