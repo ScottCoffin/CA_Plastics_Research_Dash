@@ -294,6 +294,17 @@ export function profileHtml(profile, name = "") {
   if (keywords.length) parts.push(`<div class="kw-chips">${keywords.map((keyword) => `<span class="kw-chip">${escapeHtml(String(keyword).trim())}</span>`).join("")}</div>`);
   const links = (Array.isArray(profile.links) ? profile.links : []).map((link) => ({label: String(link?.label ?? "").trim(), url: safeHttpUrl(link?.url)})).filter((link) => link.url);
   if (links.length) parts.push(`<ul class="drawer-links">${links.map((link) => `<li><a href="${escapeHtml(link.url)}" target="_blank" rel="noreferrer">${escapeHtml(link.label || link.url)}</a></li>`).join("")}</ul>`);
+  const datasets = Array.isArray(profile.datasets) ? profile.datasets.filter((item) => item && typeof item === "object") : [];
+  if (datasets.length) parts.push(`<h3>Datasets</h3><ul class="dataset-list">${datasets.map((item) => {
+    const doi = String(item.doi ?? "").trim();
+    const doiHref = /^10\.\d{4,9}\/\S+$/i.test(doi) ? safeHttpUrl(`https://doi.org/${doi}`) : "";
+    const title = String(item.title || "Untitled dataset").trim();
+    const titleHtml = doiHref ? `<a href="${escapeHtml(doiHref)}" target="_blank" rel="noreferrer">${escapeHtml(title)}</a>` : escapeHtml(title);
+    const facts = [item.publisher, item.year, item.resourceType].map((value) => String(value ?? "").trim()).filter(Boolean);
+    return `<li class="dataset"><h3>${titleHtml}</h3>${facts.length ? `<p class="grant-meta">${facts.map(escapeHtml).join(" · ")}</p>` : ""}</li>`;
+  }).join("")}</ul>`);
+  const funders = [...new Set((Array.isArray(profile.funders) ? profile.funders : []).map((value) => String(value ?? "").trim()).filter(Boolean))];
+  if (funders.length) parts.push(`<h3>Funders acknowledged in works</h3><ul class="grant-list">${funders.map((funder) => `<li class="grant">${escapeHtml(funder)}</li>`).join("")}</ul>`);
   return parts.join("");
 }
 

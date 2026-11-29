@@ -191,3 +191,43 @@ def test_build_rejects_records_from_a_different_partition(tmp_path):
     pq.write_table(pa.Table.from_pylist(rows, schema=RECORDS_SCHEMA), records_path)
     with pytest.raises(ValueError, match="disagree on work counts"):
         build_author_shards(partition, records_path, partition / "author_shards")
+
+
+def test_enrichment_sidecar_merges_optional_fields_and_omits_missing_sources(tmp_path):
+    partition = _partition(tmp_path / "fixture")
+    enrichment = tmp_path / "enrichment.json"
+    enrichment.write_text(
+        json.dumps(
+            {
+                "authors": {
+                    "A1": {
+                        "profile": {"biography": "A bio", "links": [], "keywords": ["plastics"]},
+                        "photo": {
+                            "url": "https://example.org/photo",
+                            "licence": "CC BY",
+                            "credit": "Photo credit",
+                        },
+                        "datasets": [{"doi": "10.1234/data", "title": "Dataset"}],
+                        "funders": ["Funder"],
+                    }
+                }
+            }
+        ),
+        encoding="utf-8",
+    )
+    output = partition / "author_shards"
+    build_author_shards(
+        partition,
+        partition / "author_records.parquet",
+        output,
+        enrichment_path=enrichment,
+        shard_count=8,
+        generated_at="fixed",
+    )
+    payload = _json(output / author_shard_key("A1", 8))["authors"]["A1"]
+    author = payload["author"]
+    assert author["profile"]["biography"] == "A bio"
+    assert author["photo"]["licence"] == "CC BY"
+    assert author["datasets"][0]["doi"] == "10.1234/data"
+    assert author["funders"] == ["Funder"]
+    assert "profile" not in _json(output / author_shard_key("A2", 8))["authors"]["A2"]["author"]

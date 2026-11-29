@@ -146,3 +146,24 @@ Both matter only if we switch the backfill to the snapshot or build the full glo
   never published (existing rule).
 - **Free tiers can change.** OpenAlex moved to paid plans in 2026. Keep every job budget-guarded and cached
   so that a lost tier degrades freshness, not the site.
+
+## GX-6 implementation and live run plan
+
+`scripts/fetch_global_author_enrichment.py --source <orcid|wikidata|datacite|funders>` writes
+source caches and the merged, ignored `data/interim/global_enrichment/authors.json`; ORCID and
+DataCite use a 30-day cache, while Wikidata reuses the request-key cache used by the California
+photo fetcher. Each API source accepts `--max-requests N`. Use one source per run/day with
+`--max-requests 500`; ORCID itself spaces uncached calls at 8 requests/second, while Wikidata and
+DataCite are held to one request/second. For this author-by-author resume path, Wikidata uses one
+SPARQL request per ORCID and may make one Commons metadata request when an image is found. DataCite
+uses at most one request per ORCID. Funders are extracted from local OpenAlex raw work pages (zero
+requests).
+Run `--offline` to rebuild the merged sidecar from existing source caches only. After source runs,
+run `scripts/build_global_author_shards.py --enrichment data/interim/global_enrichment/authors.json`
+and republish GX-3 shards; the publisher uploads changed objects only. For `N` eligible ORCID
+authors, the conservative first-pass schedule is `ceil(N/500)` ORCID days, `ceil(N/500)` DataCite
+days, and between `ceil(N/500)` and `ceil(2N/500)` Wikidata days (depending on image metadata
+lookups), or `3 × ceil(N/500)` to `4 × ceil(N/500)` API source-days in total, plus one zero-request
+local funder pass. The local parquet is intentionally absent here, so `N` cannot be measured in
+this checkout. The script prints the eligible ORCID-author count and request count; use those
+counts for the exact first-pass calendar. Source caches make interrupted runs resumable.

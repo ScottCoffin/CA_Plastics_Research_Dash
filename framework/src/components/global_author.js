@@ -108,8 +108,18 @@ export function renderGlobalAuthor(record, authorId) {
   const topics = [...new Set([...(author.top_topics || []), ...(author.domain_tags || [])]
     .map(text).filter(Boolean).map(window.AtlasTopics.label))];
   const countries = countryNames(author.countries);
+  const extra = author.profile || {};
+  const photo = author.photo || {};
+  const profile = {
+    bio: extra.biography || "",
+    links: extra.links || [],
+    keywords: extra.keywords || [],
+    photo: photo.url ? {thumb_url: photo.url, license: photo.licence, credit: photo.credit, source_url: photo.source} : undefined,
+    datasets: author.datasets || [],
+    funders: author.funders || [],
+  };
   const detail = drawerContentHtml({
-    author, works, authorId: author.author_id, profile: record.profile || {}, expertsById: new Map(),
+    author, works, authorId: author.author_id, profile, expertsById: new Map(),
     institutionsById, histogramSvg: window.AtlasExpert.citationHistogramSvg,
     regionSlug: "global", regionName: "global plastics query", showDrawerActions: false, unnamedInstitution
   });

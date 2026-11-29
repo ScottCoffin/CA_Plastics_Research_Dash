@@ -25,6 +25,12 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--output", type=Path, help="default: PARTITION/author_shards")
     parser.add_argument("--shard-count", type=int, default=DEFAULT_SHARD_COUNT)
     parser.add_argument("--raw-dir", type=Path, help="optional local OpenAlex raw cache")
+    parser.add_argument(
+        "--enrichment",
+        type=Path,
+        default=ROOT / "data/interim/global_enrichment/authors.json",
+        help="GX-6 enrichment JSON sidecar (used when present)",
+    )
     parser.add_argument("--generated-at", help="optional fixed timestamp for reproducible builds")
     parser.add_argument(
         "--seo-only", action="store_true", help="build GX-5 from existing GX-3 shards"
@@ -53,6 +59,7 @@ def main(argv: list[str] | None = None) -> int:
             out_dir,
             shard_count=args.shard_count,
             raw_dir=args.raw_dir,
+            enrichment_path=args.enrichment,
             generated_at=args.generated_at,
         )
     except (OSError, ValueError, PublishError) as exc:

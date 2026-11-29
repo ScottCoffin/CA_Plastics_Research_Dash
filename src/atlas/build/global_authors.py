@@ -136,6 +136,7 @@ def build_author_shards(
     *,
     shard_count: int = DEFAULT_SHARD_COUNT,
     raw_dir: Path | None = None,
+    enrichment_path: Path | None = None,
     generated_at: str | None = None,
 ) -> dict[str, Any]:
     """Write all author shards and the populated search shards, then their manifest."""
@@ -148,6 +149,11 @@ def build_author_shards(
             if not aid or aid in records:
                 raise ValueError("missing or duplicate author ID in author records")
             records[aid] = record
+
+    enrichment: dict[str, dict[str, Any]] = {}
+    if enrichment_path is not None and enrichment_path.exists():
+        loaded = json.loads(enrichment_path.read_text(encoding="utf-8"))
+        enrichment = loaded.get("authors", loaded)
 
     works_by_author = defaultdict(set)
     authorships_path = partition / "authorships.parquet"
@@ -224,6 +230,11 @@ def build_author_shards(
                 "countries": record["countries"] or [],
                 "top_topics": record["top_topics"] or [],
             }
+            extra = enrichment.get(aid, {})
+            for enrichment_key in ("profile", "photo", "datasets", "funders"):
+                value = extra.get(enrichment_key)
+                if value:
+                    payload["author"][enrichment_key] = value
             # The region helper keeps even an unknown year. GX-3 omits all null work fields.
             payload["works"] = [
                 {key: value for key, value in work.items() if value is not None}

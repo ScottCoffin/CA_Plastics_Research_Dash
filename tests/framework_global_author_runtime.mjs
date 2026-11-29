@@ -68,6 +68,18 @@ assert.match(
   renderGlobalAuthor({author: {institution_ids: ["I3"]}, works: []}, "A1"),
   /<h2>Institutions<\/h2><p>An institution without a name in OpenAlex<\/p>/
 );
+const enriched = renderGlobalAuthor({
+  author: {
+    name: "Enriched Author",
+    profile: {biography: "A profile biography", links: [{name: "Lab", url: "https://example.org/lab"}], keywords: ["polymer science"]},
+    photo: {url: "https://upload.wikimedia.org/photo.jpg", licence: "CC BY-SA", credit: "Photographer", source: "https://commons.wikimedia.org/wiki/File:photo.jpg"},
+    datasets: [{doi: "10.5281/zenodo.123", title: "Dataset title", year: 2024, publisher: "Zenodo", resourceType: "Dataset"}],
+    funders: ["Example Research Council"]
+  }, works: []
+}, "A2");
+for (const expected of ["A profile biography", "https://example.org/lab", "polymer science", "Photo: Photographer", "CC BY-SA", "Dataset title", "10.5281/zenodo.123", "Zenodo", "Example Research Council"]) assert.ok(enriched.includes(expected), `renders ${expected}`);
+const bare = renderGlobalAuthor({author: {name: "Bare Author"}, works: []}, "A3");
+for (const absent of ["expert-bio", "expert-photo", "dataset-list", "Funders acknowledged"]) assert.ok(!bare.includes(absent), `omits absent ${absent}`);
 
 assert.equal(resolveGlobalAuthorBase("?gx3=./gx3-sample/", "https://plastiverse.live/author"), "https://plastiverse.live/gx3-sample/");
 assert.equal(resolveGlobalAuthorBase("?gx3=https://data.plastiverse.live/gx3/", "https://plastiverse.live/author"), "https://data.plastiverse.live/gx3/");
