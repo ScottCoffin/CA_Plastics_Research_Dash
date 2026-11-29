@@ -2,15 +2,38 @@
 /* Owner 2026-11-12: light theme by default (and only); the dark theme is not loaded. */
 @import url("observablehq:theme-air.css");
 @import url("./design/tokens.css");
-@import url("./design/shell.css");
 @import url("./design/components.css");
 
+/* Keep Framework's skip link visible on focus after retiring the legacy shell stylesheet. */
+a.atlas-skip-link:link,
+a.atlas-skip-link:visited,
+a.atlas-skip-link:hover,
+a.atlas-skip-link:focus,
+a.atlas-skip-link:active {
+  background: var(--pv-ink);
+  color: var(--pv-paper);
+}
+.atlas-skip-link {
+  position: fixed;
+  top: calc(env(safe-area-inset-top, 0px) + 0.5rem);
+  left: 50%;
+  z-index: 20;
+  transform: translate(-50%, -160%);
+  padding: 0.625rem 0.875rem;
+  border-radius: 0;
+  background: var(--pv-ink);
+  color: var(--pv-paper);
+  font: 400 14px/1.3 var(--pv-sans);
+  font-weight: 650;
+  text-decoration: none;
+}
+.atlas-skip-link:focus { transform: translate(-50%, 0); }
+
 /* Framework's #observablehq-main is a z-index 0 stacking context below the fixed header
-   (z-index 2), so an open Experts drawer slid under the header. While a drawer is open,
+   (z-index 2), so an open Authors drawer slid under the header. While a drawer is open,
    lift the whole main column above the header and sidebar. */
 #observablehq-main:has(.drawer:not([hidden]), .drawer-backdrop:not([hidden])) { z-index: 4; }
 
-.atlas-header { font-size: 0.9rem; color: var(--theme-foreground-muted); }
 .atlas-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); gap: 0.75rem; margin: 1rem 0; }
 .atlas-stats div { border: 1px solid var(--theme-foreground-faintest); border-radius: var(--atlas-radius-card); padding: 0.6rem 0.8rem; background-color: var(--atlas-surface); box-shadow: var(--atlas-shadow-raised); }
 .atlas-stats dt { font-family: var(--atlas-font-display); font-size: var(--atlas-type-eyebrow-size); font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--theme-foreground-muted); }
@@ -22,17 +45,9 @@
 #observablehq-main .atlas-notice, #observablehq-main .atlas-callout, #observablehq-main .atlas-callout p, #observablehq-main .atlas-callout li, #observablehq-main .atlas-callout details, #observablehq-main .ev-notice, #observablehq-main .ev-notice p { max-width: none; }
 /* Owner 2026-11-17 (round 2): text inside boxes (cards, panels, expandable sections, figures) fills the box; only free-standing page prose keeps the 70ch measure. */
 #observablehq-main :is(.card, details, figure, [class*="-card"], [class*="card-"], [class*="panel"], [class*="__body"], [class*="-note"], [class*="-hint"]) :is(p, ul, ol, li, dd, figcaption) { max-width: none; }
-.atlas-start { margin: 1.25rem 0; }
-.atlas-start h2 { margin: 0 0 0.5rem; font-size: var(--atlas-type-section-size); }
-.atlas-start-links { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 0; padding: 0; list-style: none; }
-.atlas-start-links a { display: inline-block; min-height: 2.75rem; padding: 0.6rem 0.9rem; border: 1px solid var(--theme-foreground-focus); border-radius: 0.5rem; font-weight: 600; text-decoration: none; }
-.atlas-start-links a:hover, .atlas-start-links a:focus-visible { background: var(--theme-background-alt); text-decoration: underline; }
 .atlas-stats dd.stat-note { margin-top: 0.25rem; font-size: var(--atlas-type-small-size); line-height: 1.45; font-weight: 400; color: var(--theme-foreground-muted); }
 .atlas-notice { border-left: 4px solid var(--theme-foreground-focus); padding: 0.4rem 0.8rem; background: var(--theme-background-alt); max-width: none; }
-.atlas-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1rem; }
-.atlas-cards a.card { text-decoration: none; color: inherit; }
 .card { background-color: var(--atlas-surface); }
-.atlas-pending { color: var(--theme-foreground-muted); }
 
 /* Async stat payloads must not push the following content through the viewport. */
 .atlas-stats { min-height: 10rem; }
@@ -41,7 +56,6 @@
 }
 
 /* Links inside running text are underlined, so colour is not the only cue. */
-.atlas-header a,
 #observablehq-footer a,
 #observablehq-main p a,
 #observablehq-main li a,

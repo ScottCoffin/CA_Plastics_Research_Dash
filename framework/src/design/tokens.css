@@ -1,7 +1,6 @@
-/* Plane Poster foundations (VD-25; the Pacific Contour design is tag design-pacific-contour-2026-11-16).
-   Keep interface colour literals in this file. */
+/* Shared Framework token source. Keep authored interface colour literals in this file. */
 :root {
-  /* Interface colour palette (Plane Poster, VD-25: paper ground, flat planes, no outlines). */
+  /* Compatibility roles remain for feature stylesheets that have not migrated to --pv-* names. */
   --atlas-ink: #141311;
   --atlas-text: #17263d;
   --atlas-muted: #4d5d73;
@@ -27,9 +26,7 @@
   --atlas-good-wash: #e7f0e2;
   --atlas-good-ink: #2f4a17;
 
-  /* The four planes. Colour is law: each task keeps its plane colour on every page.
-     Researchers vermilion, monitoring indigo, funding gold, evidence ink. Text never sits on
-     --atlas-vermilion below 18.66px bold; use --atlas-accent for vermilion text or text backgrounds. */
+  /* Historical task colour aliases retained only where feature encodings still reference them. */
   --atlas-vermilion: #e2452b;
   --atlas-indigo: #23305e;
   --atlas-gold: #e3a92b;
@@ -39,7 +36,7 @@
   --atlas-task-money: var(--atlas-gold);
   --atlas-task-evidence: var(--atlas-plane-ink);
 
-  /* Full-bleed band behind each top-level page head (VD-24), now a stone band. */
+  /* Legacy page-head role used by remaining feature styles. */
   --atlas-head-band: #e0dacb;
 
   /* Shared data ramp (light to dark); categorical topic colours remain in topics.js. */
@@ -63,7 +60,6 @@
   --atlas-font-body: var(--pv-sans);
   --atlas-display-stretch: normal;
   --atlas-font-mono: var(--pv-mono);
-  --atlas-type-hero-size: clamp(2rem, 1.3rem + 2.2vw, 2.9rem);
   /* VD-24 heading scale: page h1 about +20%, section h2 and subsection h3 about +15%. */
   --atlas-type-page-size: clamp(2.16rem, 1.68rem + 1.68vw, 2.88rem);
   --atlas-type-section-size: 1.58rem;
@@ -126,11 +122,6 @@ h1 {
   text-wrap: balance;
 }
 
-#observablehq-main:has(.atlas-start) h1 {
-  font-size: var(--atlas-type-hero-size);
-  line-height: 1.02;
-}
-
 h2 {
   color: var(--atlas-ink);
   font-family: var(--atlas-font-display);
@@ -186,10 +177,8 @@ code,
   font-size: var(--atlas-type-id-size);
 }
 
-/* PLAT-2 (2026-11-17, ADR-PLAT2-SPECTRAL-STORY): Plastiverse Live brand tokens from the owner's logo
-   (docs/PLAT_2_LANDING_SPEC.md section 2). Used by the global landing page; VD-SM carries them
-   into the California pages later. Coral appears on light grounds only as fills and large text;
-   text, arrows and focus rings there use --pv-coral-ink. Mint is for the dark ground only. */
+/* Canonical Plastiverse Live palette and typography. Coral text and focus on light surfaces use
+   --pv-coral-ink; mint text is reserved for dark surfaces. */
 :root {
   --pv-ground: #f6f8f9;
   --pv-night: #000000;

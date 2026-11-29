@@ -148,36 +148,24 @@ def test_postbuild_places_skip_link_first_and_repairs_framework_sidebar() -> Non
     assert 'aria-label="Overview" aria-current="page"' in once
 
 
-def test_shell_css_has_route_icons_and_mobile_controls() -> None:
-    css = (FRAMEWORK / "src" / "design" / "shell.css").read_text(encoding="utf-8")
+def test_region_shell_has_mobile_menu_search_and_focus_styles() -> None:
+    css = (ROOT / "site" / "assets" / "region_shell.css").read_text(encoding="utf-8")
 
-    for route in (
-        "authors",
-        "network",
-        "institutions",
-        "monitoring",
-        "funding",
-        "evidence",
-        "policy",
-        "resources",
-        "about",
-        "glossary",
-    ):
-        assert f'a[href$="/{route}"]' in css
-    assert "env(safe-area-inset-left" in css
-    assert ".atlas-search-open .atlas-header__search" in css
-    assert ".atlas-menu-button" in css
+    assert ".pv-region-menu summary" in css
+    assert ".pv-region-search input:focus-visible" in css
+    assert "@media (max-width: 760px)" in css
+    assert ".pv-region-search { min-width: 100%" in css
 
 
 def test_skip_link_colors_override_framework_link_states() -> None:
-    css = (FRAMEWORK / "src" / "design" / "shell.css").read_text(encoding="utf-8")
+    css = (FRAMEWORK / "src" / "style.css").read_text(encoding="utf-8")
     states = ("link", "visited", "hover", "focus", "active")
     selector = r"a\.atlas-skip-link:" + r",\s*a\.atlas-skip-link:".join(states)
     rule = re.search(selector + r"\s*\{([^}]*)\}", css, flags=re.DOTALL)
 
     assert rule is not None
-    assert "background: var(--atlas-brand-strong);" in rule.group(1)
-    assert "color: var(--atlas-on-brand);" in rule.group(1)
+    assert "background: var(--pv-ink);" in rule.group(1)
+    assert "color: var(--pv-paper);" in rule.group(1)
     assert re.search(r"\.atlas-skip-link:focus\s*\{[^}]*transform: translate\(-50%, 0\)", css)
 
 

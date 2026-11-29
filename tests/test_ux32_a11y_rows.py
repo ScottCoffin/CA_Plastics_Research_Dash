@@ -31,12 +31,12 @@ def _px(value: str) -> float:
     return float(match.group(1)) * (16 if match.group(2) == "rem" else 1)
 
 
-def test_sidebar_checkbox_is_not_a_target_and_menu_button_still_drives_it() -> None:
-    body = _rule(_read("framework/src/design/shell.css"), "#observablehq-sidebar-toggle")
-    assert _prop(body, "display") == "none"
+def test_skip_link_has_a_visible_focus_state_and_region_menu_is_native() -> None:
+    style = _read("framework/src/style.css")
+    assert "a.atlas-skip-link:focus" in style
+    assert "transform: translate(-50%, 0)" in _rule(style, ".atlas-skip-link:focus")
     config = _read("framework/observablehq.config.js")
-    assert 'closest("#atlas-menu-button")' in config
-    assert "t.click()" in config
+    assert '<details class="pv-region-menu">' in config
 
 
 def test_tier_name_buttons_keep_a_24px_minimum_height() -> None:

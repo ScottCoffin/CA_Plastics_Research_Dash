@@ -23,7 +23,6 @@ const FONT_PRELOAD =
   'as="font" type="font/woff2" crossorigin>';
 // Matches the preload at any depth (./ for root pages, ../ after nestAssets), so fixHtml is idempotent.
 const FONT_PRELOAD_PATTERN = /<link\b(?=[^>]*\bhref=["'](?:\.\.?\/)+assets\/fonts\/SchibstedGrotesk-Variable-latin\.woff2["'])[^>]*>\s*/gi;
-const LEGACY_FONT_PRELOAD_PATTERN = /<link\b(?=[^>]*\bhref=["'](?:\.\.?\/)+assets\/fonts\/Archivo-Variable-latin\.woff2["'])[^>]*>\s*/gi;
 const SHARED_FONT_FACE_PATTERN = /@font-face\s*\{(?=[^}]*font-family:\s*["'](?:Schibsted Grotesk|Martian Mono)["'])[^}]*\}\s*/gi;
 const SKIP_LINK ='<a class="atlas-skip-link" href="#observablehq-main">Skip to content</a>';
 const CONFIG_HEAD = frameworkConfig.head;
@@ -123,9 +122,8 @@ function fixShell(html, page) {
 }
 
 function fixTemplate(html) {
-  const withoutLegacyPreloads = html.replace(LEGACY_FONT_PRELOAD_PATTERN, "");
   let foundFontPreload = false;
-  const withoutDuplicatePreloads = withoutLegacyPreloads.replace(FONT_PRELOAD_PATTERN, match => {
+  const withoutDuplicatePreloads = html.replace(FONT_PRELOAD_PATTERN, match => {
     if (foundFontPreload) return "";
     foundFontPreload = true;
     return match;

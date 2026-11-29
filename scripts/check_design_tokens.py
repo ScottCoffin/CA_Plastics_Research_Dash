@@ -1,8 +1,8 @@
-"""Ratchet Framework CSS colour literals against the pre-design baseline.
+"""Reject authored CSS colour literals outside the canonical token sources.
 
-The Pacific Contour palette belongs in ``framework/src/design/tokens.css``. Existing
-page-specific exceptions may remain while pages are adopted, but they cannot grow
-or introduce a new literal for that stylesheet.
+Framework tokens live in ``framework/src/design/tokens.css``. The generated
+``site/assets/pv-tokens.css`` is also a token output; all other Framework and
+authored shared-asset CSS must use ``--pv-*`` roles.
 
 Usage: ``py -3.14 scripts/check_design_tokens.py``
 """
@@ -16,16 +16,17 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 FRAMEWORK_SRC = ROOT / "framework" / "src"
+SHARED_ASSETS = ROOT / "site" / "assets"
 TOKEN_STYLESHEET = "design/tokens.css"
+GENERATED_TOKEN_STYLESHEET = "site/assets/pv-tokens.css"
 MAX_HEX_USES = 0  # VD-17: no hex literals outside tokens.css (293 before VD-1).
 HEX_COLOR = re.compile(
     r"(?<![\w-])#(?:[0-9a-fA-F]{8}|[0-9a-fA-F]{6}|[0-9a-fA-F]{4}|[0-9a-fA-F]{3})"
     r"(?![0-9a-fA-F])"
 )
 
-# (maximum occurrences, permitted values), recorded from Framework CSS immediately
-# before VD-1. A stylesheet can remove literals freely, but cannot add a new colour
-# or increase its count. Tokens are intentionally excluded from this baseline.
+# (maximum occurrences, permitted values), retained for compatibility with the
+# testable audit helper. The current contract has a zero-literal cap.
 BASELINE_HEX_BY_FILE: dict[str, tuple[int, frozenset[str]]] = {
     "style.css": (0, frozenset()),
     "components/ev_heatmap.css": (0, frozenset()),
@@ -54,7 +55,8 @@ def audit_stylesheets(
     total = 0
     problems: list[str] = []
     for filename, content in sorted(css_files.items()):
-        if filename.replace("\\", "/") == TOKEN_STYLESHEET:
+        normalized = filename.replace("\\", "/")
+        if normalized in {TOKEN_STYLESHEET, GENERATED_TOKEN_STYLESHEET}:
             continue
         colors = [match.group(0).lower() for match in HEX_COLOR.finditer(content)]
         if not colors:
@@ -72,7 +74,7 @@ def audit_stylesheets(
             problems.append(f"{filename}: new unapproved hex colours: {', '.join(added)}")
 
     if total > max_total:
-        problems.append(f"{total} Framework stylesheet hex uses exceeds limit {max_total}")
+        problems.append(f"{total} authored CSS hex uses exceeds limit {max_total}")
     return total, problems
 
 
@@ -81,12 +83,20 @@ def main() -> int:
         path.relative_to(FRAMEWORK_SRC).as_posix(): path.read_text(encoding="utf-8")
         for path in sorted(FRAMEWORK_SRC.rglob("*.css"))
     }
+    css_files.update(
+        {
+            f"site/assets/{path.relative_to(SHARED_ASSETS).as_posix()}": path.read_text(
+                encoding="utf-8"
+            )
+            for path in sorted(SHARED_ASSETS.rglob("*.css"))
+        }
+    )
     total, problems = audit_stylesheets(css_files)
     if problems:
         for problem in problems:
             print(f"FAIL: {problem}", file=sys.stderr)
         return 1
-    print(f"OK: {total} Framework stylesheet hex uses (limit {MAX_HEX_USES}; 293 before VD-1)")
+    print(f"OK: {total} authored CSS hex uses (limit {MAX_HEX_USES})")
     return 0
 
 

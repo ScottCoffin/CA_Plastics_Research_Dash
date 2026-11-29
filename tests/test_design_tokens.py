@@ -30,6 +30,18 @@ def test_token_stylesheet_is_excluded_from_the_literal_ratchet() -> None:
     assert problems == []
 
 
+def test_generated_asset_token_values_are_excluded_but_authored_asset_css_is_checked() -> None:
+    count, problems = check_design_tokens.audit_stylesheets(
+        {
+            "site/assets/pv-tokens.css": ":root { --pv-ink: #17263d; }",
+            "site/assets/region_shell.css": ".shell { color: #17263d; }",
+        }
+    )
+
+    assert count == 1
+    assert any("site/assets/region_shell.css" in problem for problem in problems)
+
+
 def test_checker_rejects_new_colours_outside_tokens() -> None:
     _, problems = check_design_tokens.audit_stylesheets(
         {"style.css": ".facet { color: #0b3d31; background: #abcdef; }"},
@@ -66,7 +78,7 @@ def test_checker_enforces_the_global_ceiling() -> None:
         max_total=1,
     )
 
-    assert any("2 Framework stylesheet hex uses exceeds limit 1" in problem for problem in problems)
+    assert any("2 authored CSS hex uses exceeds limit 1" in problem for problem in problems)
 
 
 def test_tokens_are_imported_after_theme_and_running_links_stay_underlined() -> None:
@@ -146,6 +158,7 @@ def test_shared_pv_faces_are_self_hosted_once() -> None:
     assert "Times New Roman" not in tokens
     assert 'rel="preload"' not in config
     assert 'rel="icon"' in config
+    assert "Archivo-Variable-latin.woff2" not in config
     for path in (
         ROOT / "framework/src/index.md",
         ROOT / "framework/src/explore.md",
@@ -161,7 +174,6 @@ def test_type_scale_and_surface_tokens_are_applied() -> None:
     tokens = (ROOT / "framework" / "src" / "design" / "tokens.css").read_text(encoding="utf-8")
     style = (ROOT / "framework" / "src" / "style.css").read_text(encoding="utf-8")
     expected = {
-        "--atlas-type-hero-size": "clamp(2rem, 1.3rem + 2.2vw, 2.9rem)",
         "--atlas-type-page-size": "clamp(2.16rem, 1.68rem + 1.68vw, 2.88rem)",
         "--atlas-type-section-size": "1.58rem",
         "--atlas-type-subsection-size": "1.3rem",
@@ -178,7 +190,6 @@ def test_type_scale_and_surface_tokens_are_applied() -> None:
         assert f"{name}: {value};" in tokens
     assert "font: 400 var(--atlas-type-body-size) / 1.6 var(--atlas-font-body);" in tokens
     assert "font-size: var(--atlas-type-page-size);" in tokens
-    assert "font-size: var(--atlas-type-hero-size);" in tokens
     assert "font-weight: 650;" in tokens
     assert "font-size: var(--atlas-type-eyebrow-size);" in tokens
     assert "line-height: 1.2;" in tokens

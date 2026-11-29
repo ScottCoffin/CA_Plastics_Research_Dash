@@ -13,7 +13,7 @@ import pytest
 
 ROOT = Path(__file__).resolve().parents[1]
 FRAMEWORK = ROOT / "framework"
-SHELL_CSS = FRAMEWORK / "src" / "design" / "shell.css"
+REGION_SHELL_CSS = ROOT / "site" / "assets" / "region_shell.css"
 GROUPS = ("Explore", "Data", "Context", "Reference")
 BUTTON = re.compile(r"<button\b([^>]*)>([^<]*)</button>")
 ATTRIBUTE = re.compile(r'([\w-]+)="([^"]*)"')
@@ -38,29 +38,6 @@ def _header(path: str) -> str:
 
 def _attributes(tag_attributes: str) -> dict[str, str]:
     return dict(ATTRIBUTE.findall(tag_attributes))
-
-
-def _desktop_block(css: str) -> str:
-    """Comment-free inner text of the `@media not all and (max-width: 52rem)` block."""
-    start = css.index("@media not all and (max-width: 52rem) {")
-    open_brace = css.index("{", start)
-    depth = 0
-    for index in range(open_brace, len(css)):
-        if css[index] == "{":
-            depth += 1
-        elif css[index] == "}":
-            depth -= 1
-            if depth == 0:
-                return re.sub(r"/\*.*?\*/", "", css[open_brace + 1 : index], flags=re.S)
-    raise AssertionError("desktop media block is not closed")
-
-
-def _rules(body: str) -> list[tuple[list[str], str]]:
-    """(selectors, declarations) for each plain rule in a block with no nested at-rules."""
-    return [
-        ([selector.strip() for selector in match.group(1).split(",")], match.group(2))
-        for match in re.finditer(r"([^{}]+)\{([^{}]*)\}", body)
-    ]
 
 
 @pytest.mark.skipif(shutil.which("node") is None, reason="needs Node.js")
@@ -96,37 +73,14 @@ def test_california_uses_native_disclosure_menu() -> None:
     assert "<summary>Menu</summary>" in header
 
 
-def test_shell_css_hides_the_sidebar_above_52rem() -> None:
-    desktop = _desktop_block(SHELL_CSS.read_text(encoding="utf-8"))
+def test_region_shell_preserves_keyboard_focus_and_mobile_menu_search() -> None:
+    css = REGION_SHELL_CSS.read_text(encoding="utf-8")
 
-    hidden = [
-        selectors
-        for selectors, body in _rules(desktop)
-        if "#observablehq-sidebar" in selectors and re.search(r"display:\s*none", body)
-    ]
-    assert hidden, "the desktop block must set display: none on #observablehq-sidebar"
-
-
-def test_shell_css_resets_the_centre_inset_and_spans_the_header_above_52rem() -> None:
-    desktop = _desktop_block(SHELL_CSS.read_text(encoding="utf-8"))
-    rules = _rules(desktop)
-
-    centre = [
-        body
-        for selectors, body in rules
-        if any(selector.endswith("~ #observablehq-center") for selector in selectors)
-    ]
-    assert centre and all("padding-left: 0;" in body for body in centre)
-    header = [body for selectors, body in rules if "#observablehq-header" in selectors]
-    assert header and "left: 0;" in header[0] and "right: 0;" in header[0]
-
-
-def test_mobile_block_keeps_the_drawer_and_search_toggle() -> None:
-    css = SHELL_CSS.read_text(encoding="utf-8")
-
-    assert "@media (max-width: 52rem) {" in css
-    assert ".atlas-search-open .atlas-header__search" in css
-    assert ".atlas-menu-button" in css
+    assert ".pv-region-header :focus-visible" in css
+    assert ".pv-region-menu summary:focus-visible" in css
+    assert "@media (max-width: 760px)" in css
+    assert ".pv-region-search { min-width: 100%" in css
+    assert ".pv-region-menu summary" in css
 
 
 BUILD_OUT = os.environ.get("ATLAS_FW_OUT")

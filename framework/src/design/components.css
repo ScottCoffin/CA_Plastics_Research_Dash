@@ -1,4 +1,4 @@
-/* Shared Plane Poster components (VD-25a). Keep colours and dimensions on the token scale. */
+/* Shared interface components. Keep colours and dimensions on the token scale. */
 
 .icon {
   display: inline-block;
@@ -86,7 +86,7 @@
 }
 
 /* VD-35: the lead is body size and runs the full width of the text column, so it wraps into fewer
-   lines and the band stays short. The #observablehq-main prefix outranks the framework's own
+   lines and the page head stays compact. The #observablehq-main prefix outranks the framework's own
    `#observablehq-main p` measure cap (70ch). */
 .atlas-page-head__lead {
   margin: var(--atlas-space-2) 0 0;
