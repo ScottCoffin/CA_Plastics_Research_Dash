@@ -201,17 +201,20 @@ def test_component_styles_cover_each_spec_family_and_preserve_accessibility() ->
     assert ".atlas-btn {" in css and "min-height: 2.5rem" in css
     assert ".atlas-input," in css and "min-height: 2.5rem" in css
     assert "color: var(--pv-ink);" in re.search(r"\.atlas-btn\s*\{([^}]*)\}", css).group(1)
-    assert "background: var(--pv-ink);" in re.search(r"\.atlas-btn--primary\s*\{([^}]*)\}", css).group(1)
-    assert "color: var(--pv-paper);" in re.search(r"\.atlas-btn--secondary:hover\s*\{([^}]*)\}", css).group(1)
-    assert "#observablehq-main .atlas-btn:disabled" in css and "[aria-disabled=\"true\"]" in css
+    primary = re.search(r"\.atlas-btn--primary\s*\{([^}]*)\}", css).group(1)
+    assert "background: var(--pv-ink);" in primary
+    secondary_hover = re.search(r"\.atlas-btn--secondary:hover\s*\{([^}]*)\}", css).group(1)
+    assert "color: var(--pv-paper);" in secondary_hover
+    assert "#observablehq-main .atlas-btn:disabled" in css and '[aria-disabled="true"]' in css
     assert ".atlas-btn--secondary:active" in css
     assert css.index(".atlas-btn--icon {") < css.index("#observablehq-main .atlas-btn:disabled,")
-    assert "[aria-invalid=\"true\"]" in css
-    assert css.index(".atlas-input:focus,") < css.index(".atlas-input[aria-invalid=\"true\"]")
+    assert '[aria-invalid="true"]' in css
+    assert css.index(".atlas-input:focus,") < css.index('.atlas-input[aria-invalid="true"]')
     assert "outline: 2px solid var(--pv-coral-ink)" in css
     assert "currentColor 47%" in re.search(r"\.atlas-select\s*\{([^}]*)\}", css).group(1)
     assert "data:image/svg+xml" not in css
-    assert "border: 1px solid var(--pv-line)" in re.search(r"\.atlas-filters\s*\{([^}]*)\}", css).group(1)
+    filters = re.search(r"\.atlas-filters\s*\{([^}]*)\}", css).group(1)
+    assert "border: 1px solid var(--pv-line)" in filters
     assert "box-shadow: none" in re.search(r"\.atlas-filters\s*\{([^}]*)\}", css).group(1)
     assert "#observablehq-main #evidence-root .ev-filters" in css
     assert "#observablehq-main #evidence-root button:not(.ev-sort)" in css
