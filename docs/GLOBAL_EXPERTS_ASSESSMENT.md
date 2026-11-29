@@ -28,17 +28,49 @@ scale is about 100 to 200 times larger, so five things must change.
    OpenAlex author records as they are, and a correction or opt-out link. Owner review stays for curated
    regions.
 
-## Scale (estimates until PLAT-4 measures them)
+## Scale (measured 2026-11-28 from the PLAT-4 partition)
 
-| Quantity | California today | Global estimate | Basis |
+Measured by `scripts/measure_global_authors.py` on the local global partition (no network). An author is a
+distinct author id; a work counts once per author. Authorship rows with no author id (5.7% of 771,948 rows)
+are left out. A country is a country on one of the author's works in `work_regions` (the same rule the
+region export uses).
+
+| Quantity | California today | Global, measured | Was estimated as |
 |---|---|---|---|
-| Plastics works | 1,918 published (2,036 in the corpus) | 134,801 | OpenAlex count under the active query, 2026-11-18 |
-| Distinct authors on those works | 9,148 (all authors on CA works) | about 300,000 to 500,000 | California has 4.5 distinct authors per work; authors repeat more across a larger corpus |
-| Authors with 3 or more plastics works | n/a | about 50,000 to 100,000 | heavy-tailed authorship; to be measured |
-| Per-expert JSON | 7.3 KB mean, 5.1 KB median, 25 MB total | 2 to 4 GB for every author; 0.4 to 0.8 GB above the threshold | California file sizes times the counts above |
+| Plastics works | 1,918 published (2,036 in the corpus) | 136,074 | 134,801 |
+| Distinct authors | 9,148 (all authors on CA works) | 325,070 | about 300,000 to 500,000 |
+| Authors with 2 or more works (today's region rule, `MIN_AUTHOR_WORKS`) | n/a | 86,960 | n/a |
+| Authors with 3 or more works (owner threshold) | n/a | 43,259 (13% of authors) | about 50,000 to 100,000 |
+| Smallest work count in the top 20,000 (SEO pages) | n/a | 4 works; 8,471 authors have exactly 4 | n/a |
+| Countries with at least one 3+ author | n/a | 185 of 203 | n/a |
+| Author-file bytes for 3+ authors (GX-3) | n/a | 267,104 work rows, so 1.9 to 2.9 GB at 7 to 11 KB per row | 0.4 to 0.8 GB above the threshold |
 
-The global ingest (PLAT-4) yields the exact author list and works-per-author distribution at no extra cost.
-Every number above is replaced by a measurement before any design choice depends on it.
+Works per author (all authors): 1 work for 238,110 (73%); 2 for 43,701; 3 to 4 for 25,030; 5 to 9 for 12,775;
+10 to 19 for 3,985; 20 to 49 for 1,262; 50 or more for 207. Median 1, 90th percentile 3, 99th percentile 13,
+maximum 204.
+
+Largest countries by works (works; authors with 3+ works):
+
+| Country | Works | 3+ authors | Country | Works | 3+ authors |
+|---|---:|---:|---|---:|---:|
+| CN | 24,268 | 14,473 | ES | 4,444 | 5,167 |
+| US | 12,764 | 10,105 | KR | 3,657 | 2,840 |
+| IN | 10,034 | 4,307 | JP | 3,653 | 3,009 |
+| ID | 7,341 | 2,195 | AU | 3,377 | 3,861 |
+| GB | 5,701 | 6,297 | BR | 3,370 | 2,497 |
+| IT | 5,605 | 5,927 | FR | 3,357 | 4,457 |
+| DE | 5,124 | 5,874 | CA | 3,344 | 3,504 |
+| | | | NL | 2,559 | 3,372 |
+
+What this means. The 3-work threshold keeps 43,259 authors and 267,104 work rows. Dropping to 2 works would add
+43,701 authors and about 87,000 rows (about a third more data), so 3 is the cheaper choice. For GX-2, the
+one-off works-by-year pull for experts above the threshold is about 43,000 credits at one credit per author,
+not the 50,000 to 100,000 estimated earlier. For GX-3, the 7 to 11 KB per work rate comes from GP-SCALE-2
+(docs/GLOBAL_PARITY.md 3c), where it covers all files per region work, not the author files alone, so
+1.9 to 2.9 GB is a ceiling to check when GX-3 writes real shards. Either way the 3+ author files are too
+large for git and belong on R2. The top 20,000 for SEO pages end inside the four-work group: all 18,229
+authors with 5 or more works are in, and 1,771 of the 8,471 authors with exactly four works fill the rest.
+A tie-break rule is needed before GX-5 (owner decision).
 
 ## Feature by feature
 
