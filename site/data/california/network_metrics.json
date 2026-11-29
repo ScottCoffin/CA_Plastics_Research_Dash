@@ -1,6 +1,6 @@
 {
   "schema_version": "bq3-v1",
-  "generated_at": "2026-11-29T18:47:14+00:00",
+  "generated_at": "2026-11-29T20:55:20+00:00",
   "source": {
     "index": "site/data/california/index.json",
     "index_build_timestamp": "2026-11-29T18:46:03+00:00",
@@ -475,38 +475,38 @@
             "window": "all",
             "replicates": 100,
             "seed": 42,
-            "nswap": 66540,
-            "max_tries": 1330800,
+            "nswap": 67020,
+            "max_tries": 1340400,
             "swaps_succeeded": {
-              "min": 66540,
-              "mean": 66540.0,
-              "max": 66540
+              "min": 67020,
+              "mean": 67020.0,
+              "max": 67020
             },
-            "attempts_mean": 69058.3,
-            "nodes": 2151,
-            "edges": 6654,
+            "attempts_mean": 69526.2,
+            "nodes": 2170,
+            "edges": 6702,
             "statistics": {
               "average_clustering": {
-                "observed": 0.6838,
+                "observed": 0.6844,
                 "null_mean": 0.0128,
-                "null_sd": 0.0013,
-                "z": 508.9652,
+                "null_sd": 0.0012,
+                "z": 558.2199,
                 "p_two_sided": 0.0099,
                 "replicates_used": 100
               },
               "modularity": {
-                "observed": 0.8813,
-                "null_mean": 0.4412,
+                "observed": 0.8818,
+                "null_mean": 0.4427,
                 "null_sd": 0.0019,
-                "z": 228.1626,
+                "z": 235.9443,
                 "p_two_sided": 0.0099,
                 "replicates_used": 100
               },
               "giant_component_share": {
-                "observed": 0.4784,
-                "null_mean": 0.868,
-                "null_sd": 0.001,
-                "z": -387.9507,
+                "observed": 0.4779,
+                "null_mean": 0.869,
+                "null_sd": 0.0013,
+                "z": -311.3383,
                 "p_two_sided": 0.0099,
                 "replicates_used": 100
               }
@@ -536,10 +536,10 @@
                 "replicates_used": 100
               },
               "modularity": {
-                "observed": 0.8869,
-                "null_mean": 0.5025,
-                "null_sd": 0.0074,
-                "z": 52.032,
+                "observed": 0.8867,
+                "null_mean": 0.503,
+                "null_sd": 0.0076,
+                "z": 50.4725,
                 "p_two_sided": 0.0099,
                 "replicates_used": 100
               },
@@ -578,9 +578,9 @@
               },
               "modularity": {
                 "observed": 0.8966,
-                "null_mean": 0.5003,
-                "null_sd": 0.0044,
-                "z": 89.5486,
+                "null_mean": 0.5007,
+                "null_sd": 0.0043,
+                "z": 92.4175,
                 "p_two_sided": 0.0099,
                 "replicates_used": 100
               },
@@ -598,38 +598,38 @@
             "window": "2021-2025",
             "replicates": 100,
             "seed": 42,
-            "nswap": 40930,
-            "max_tries": 818600,
+            "nswap": 41010,
+            "max_tries": 820200,
             "swaps_succeeded": {
-              "min": 40930,
-              "mean": 40930.0,
-              "max": 40930
+              "min": 41010,
+              "mean": 41010.0,
+              "max": 41010
             },
-            "attempts_mean": 43101.7,
-            "nodes": 1259,
-            "edges": 4093,
+            "attempts_mean": 43180.6,
+            "nodes": 1260,
+            "edges": 4101,
             "statistics": {
               "average_clustering": {
-                "observed": 0.6948,
-                "null_mean": 0.0174,
-                "null_sd": 0.0019,
-                "z": 360.0884,
+                "observed": 0.695,
+                "null_mean": 0.0173,
+                "null_sd": 0.0018,
+                "z": 370.6163,
                 "p_two_sided": 0.0099,
                 "replicates_used": 100
               },
               "modularity": {
-                "observed": 0.8955,
-                "null_mean": 0.422,
-                "null_sd": 0.0024,
-                "z": 193.5166,
+                "observed": 0.8959,
+                "null_mean": 0.4218,
+                "null_sd": 0.0025,
+                "z": 192.5389,
                 "p_two_sided": 0.0099,
                 "replicates_used": 100
               },
               "giant_component_share": {
-                "observed": 0.3503,
+                "observed": 0.35,
                 "null_mean": 0.8729,
                 "null_sd": 0.0015,
-                "z": -339.8428,
+                "z": -339.0743,
                 "p_two_sided": 0.0099,
                 "replicates_used": 100
               }
@@ -639,38 +639,38 @@
             "window": "2026",
             "replicates": 100,
             "seed": 42,
-            "nswap": 14280,
-            "max_tries": 285600,
+            "nswap": 14840,
+            "max_tries": 296800,
             "swaps_succeeded": {
-              "min": 14280,
-              "mean": 14280.0,
-              "max": 14280
+              "min": 14840,
+              "mean": 14840.0,
+              "max": 14840
             },
-            "attempts_mean": 15114.9,
-            "nodes": 591,
-            "edges": 1428,
+            "attempts_mean": 15671.2,
+            "nodes": 620,
+            "edges": 1484,
             "statistics": {
               "average_clustering": {
-                "observed": 0.6918,
-                "null_mean": 0.016,
-                "null_sd": 0.0029,
-                "z": 229.3869,
+                "observed": 0.6938,
+                "null_mean": 0.0161,
+                "null_sd": 0.0027,
+                "z": 252.7817,
                 "p_two_sided": 0.0099,
                 "replicates_used": 100
               },
               "modularity": {
-                "observed": 0.9495,
-                "null_mean": 0.4287,
-                "null_sd": 0.0042,
-                "z": 124.2707,
+                "observed": 0.9505,
+                "null_mean": 0.4373,
+                "null_sd": 0.0036,
+                "z": 143.5441,
                 "p_two_sided": 0.0099,
                 "replicates_used": 100
               },
               "giant_component_share": {
-                "observed": 0.0914,
-                "null_mean": 0.8548,
-                "null_sd": 0.0037,
-                "z": -208.2351,
+                "observed": 0.0871,
+                "null_mean": 0.8567,
+                "null_sd": 0.0028,
+                "z": -272.4119,
                 "p_two_sided": 0.0099,
                 "replicates_used": 100
               }
@@ -685,38 +685,38 @@
             "window": "all",
             "replicates": 100,
             "seed": 42,
-            "nswap": 278170,
-            "max_tries": 5563400,
+            "nswap": 278420,
+            "max_tries": 5568400,
             "swaps_succeeded": {
-              "min": 278170,
-              "mean": 278170.0,
-              "max": 278170
+              "min": 278420,
+              "mean": 278420.0,
+              "max": 278420
             },
-            "attempts_mean": 372542.1,
-            "nodes": 1911,
-            "edges": 27817,
+            "attempts_mean": 372966.5,
+            "nodes": 1915,
+            "edges": 27842,
             "statistics": {
               "average_clustering": {
-                "observed": 0.7814,
+                "observed": 0.7807,
                 "null_mean": 0.1461,
-                "null_sd": 0.0028,
-                "z": 227.0075,
+                "null_sd": 0.0032,
+                "z": 198.6787,
                 "p_two_sided": 0.0099,
                 "replicates_used": 100
               },
               "modularity": {
-                "observed": 0.5137,
-                "null_mean": 0.1655,
-                "null_sd": 0.0011,
-                "z": 306.9201,
+                "observed": 0.5182,
+                "null_mean": 0.1658,
+                "null_sd": 0.0012,
+                "z": 300.0178,
                 "p_two_sided": 0.0099,
                 "replicates_used": 100
               },
               "giant_component_share": {
-                "observed": 0.9665,
+                "observed": 0.9666,
                 "null_mean": 0.9922,
                 "null_sd": 0.0002,
-                "z": -118.4263,
+                "z": -135.5683,
                 "p_two_sided": 0.0099,
                 "replicates_used": 100
               }
@@ -747,9 +747,9 @@
               },
               "modularity": {
                 "observed": 0.6656,
-                "null_mean": 0.3283,
-                "null_sd": 0.0059,
-                "z": 57.0092,
+                "null_mean": 0.3282,
+                "null_sd": 0.0061,
+                "z": 55.2496,
                 "p_two_sided": 0.0099,
                 "replicates_used": 100
               },
@@ -787,10 +787,10 @@
                 "replicates_used": 100
               },
               "modularity": {
-                "observed": 0.5188,
+                "observed": 0.5183,
                 "null_mean": 0.1741,
                 "null_sd": 0.0022,
-                "z": 156.7541,
+                "z": 157.4403,
                 "p_two_sided": 0.0099,
                 "replicates_used": 100
               },
@@ -828,10 +828,10 @@
                 "replicates_used": 100
               },
               "modularity": {
-                "observed": 0.5847,
+                "observed": 0.5846,
                 "null_mean": 0.1575,
-                "null_sd": 0.0012,
-                "z": 363.0166,
+                "null_sd": 0.0011,
+                "z": 383.6236,
                 "p_two_sided": 0.0099,
                 "replicates_used": 100
               },
@@ -849,38 +849,38 @@
             "window": "2026",
             "replicates": 100,
             "seed": 42,
-            "nswap": 36860,
-            "max_tries": 737200,
+            "nswap": 37160,
+            "max_tries": 743200,
             "swaps_succeeded": {
-              "min": 36860,
-              "mean": 36860.0,
-              "max": 36860
+              "min": 37160,
+              "mean": 37160.0,
+              "max": 37160
             },
-            "attempts_mean": 47148.6,
-            "nodes": 591,
-            "edges": 3686,
+            "attempts_mean": 47583.4,
+            "nodes": 598,
+            "edges": 3716,
             "statistics": {
               "average_clustering": {
-                "observed": 0.8297,
-                "null_mean": 0.1118,
-                "null_sd": 0.0051,
-                "z": 142.0444,
+                "observed": 0.824,
+                "null_mean": 0.1128,
+                "null_sd": 0.0048,
+                "z": 146.6622,
                 "p_two_sided": 0.0099,
                 "replicates_used": 100
               },
               "modularity": {
-                "observed": 0.6641,
-                "null_mean": 0.2546,
-                "null_sd": 0.0027,
-                "z": 153.4801,
+                "observed": 0.6608,
+                "null_mean": 0.2561,
+                "null_sd": 0.0028,
+                "z": 142.6239,
                 "p_two_sided": 0.0099,
                 "replicates_used": 100
               },
               "giant_component_share": {
-                "observed": 0.9306,
-                "null_mean": 0.9881,
+                "observed": 0.9314,
+                "null_mean": 0.9882,
                 "null_sd": 0.0007,
-                "z": -85.8161,
+                "z": -84.7708,
                 "p_two_sided": 0.0099,
                 "replicates_used": 100
               }
@@ -893,40 +893,40 @@
       "label": "G-A, all years",
       "seed": 42,
       "observed": {
-        "nodes": 2151,
+        "nodes": 2170,
         "statistics": {
-          "average_clustering": 0.6838,
-          "modularity": 0.8813,
-          "giant_component_share": 0.4784
+          "average_clustering": 0.6844,
+          "modularity": 0.8818,
+          "giant_component_share": 0.4779
         }
       },
       "merge_same_name_within_component": {
-        "nodes": 2148,
+        "nodes": 2167,
         "statistics": {
-          "average_clustering": 0.6846,
-          "modularity": 0.8832,
-          "giant_component_share": 0.4781
+          "average_clustering": 0.6852,
+          "modularity": 0.8836,
+          "giant_component_share": 0.4776
         },
         "merged_away": 3,
         "delta": {
           "average_clustering": 0.0008,
-          "modularity": 0.0019,
+          "modularity": 0.0018,
           "giant_component_share": -0.0003
         }
       },
       "split_authors": {
-        "nodes": 2177,
+        "nodes": 2197,
         "statistics": {
-          "average_clustering": 0.6823,
-          "modularity": 0.8802,
-          "giant_component_share": 0.4791
+          "average_clustering": 0.6832,
+          "modularity": 0.8814,
+          "giant_component_share": 0.4784
         },
-        "authors_split": 83,
+        "authors_split": 84,
         "split_share": 0.05,
         "delta": {
-          "average_clustering": -0.0015,
-          "modularity": -0.0011,
-          "giant_component_share": 0.0007
+          "average_clustering": -0.0012,
+          "modularity": -0.0004,
+          "giant_component_share": 0.0005
         }
       }
     }
