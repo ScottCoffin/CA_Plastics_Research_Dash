@@ -33,6 +33,16 @@ Codex Sol fixed two older sign-in problems it found while reviewing the emails: 
 2. Open the clickable prototype: from the repo folder run `py -3.14 -m http.server 8890 --bind 127.0.0.1`, then visit http://127.0.0.1:8890/.impeccable/sketches/alerts.html (desktop and phone width).
 3. Reply **"H69 approved"** (defaults accepted), or list the decision numbers you want changed and how.
 
+### H65 (step 2). Add the R2 write token so global author pages can publish (GX-3 / GP-SCALE-3 are ready, about 10 minutes)
+Step 1 (the $1 billing alert) is done. The global author records are built (43,259 authors, GX-2), so the publishing step can start. Publishing runs from this computer, because the global data lives only here.
+1. Cloudflare dashboard -> R2 -> Manage R2 API tokens -> Create API token. Permission: **Object Read & Write**, applied to the **one bucket** behind `data.plastiverse.live` only. TTL: no expiry or 1 year.
+2. Add these four lines to the repo's `.env` (never committed):
+   `R2_ACCOUNT_ID=<your Cloudflare account id>`
+   `R2_ACCESS_KEY_ID=<token access key id>`
+   `R2_SECRET_ACCESS_KEY=<token secret>`
+   `R2_BUCKET=<bucket name>`
+3. Reply **"H65 done"**. The agent never prints these values; it checks the token with one list call and starts GX-3 with a write counter that stops well below the free limit.
+
 ### H64. Decide on the LLM tagging pilot (deferred by the owner 2026-11-26: no budget yet; ask again when a budget exists)
 You asked what it would cost for an inexpensive LLM with web search to fill in the community groups. Findings: `docs/GROUP_LLM_ENRICHMENT.md` (all 2,673 groups about $60-$130; a 100-group pilot about $10-$25). The pilot can only start once ambassadors have tagged about 100 groups, but the decisions can be made now. Reply in one line, for example **"H64: pilot OK, $50 cap, Gemini paid tier, suggestions only, ambassadors check quotes, gold 100"**, or change any part:
 1. Spend cap for the pilot (suggested $50) and the provider to test first (suggested Gemini Flash-Lite on the paid tier, so prompts are not used for Google training).
@@ -251,10 +261,6 @@ leak-check works wait for S5.7.
 - **H1. CORE API key (renew only when asked).** No pipeline code calls CORE (checked
   2026-11-15), so daily renewal stopped. The agent will ask you to renew the key in `.env`
   when a task actually needs CORE (S6 full text by DOI, or a theses search).
-- **H65. Cloudflare R2 billing alert and write token (before GP-SCALE-3, about 10 minutes).** Step 1 (the $1 billing alert) done by the owner 2026-11-28; step 2 (write token) waits until the agent says GP-SCALE-3 is ready. R2 has no hard spending cap, so
-  the $0 promise needs a tripwire. 1) In the Cloudflare dashboard open Notifications, choose Add, and pick the usage-based billing type (if the menu differs, search the dashboard for "billing notification"); set the threshold to $1.
-  2) When the agent says GP-SCALE-3 is ready, create an R2 API token with Object Read & Write
-  on the bucket behind `data.plastiverse.live` only, and add it as GitHub secrets (the agent will give the exact names).
 - **H25.** Done 2026-11-25: owner keeps the current California design for now; a redesign later is flagged (VD-SM).
 ---
 
