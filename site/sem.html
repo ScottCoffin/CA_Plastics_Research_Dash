@@ -138,9 +138,30 @@
         .panel { border-radius: 0.6rem; }
       }
     </style>
+    <link rel="stylesheet" href="assets/pv-profile.css">
+    <link rel="stylesheet" href="assets/region_shell.css">
+    <style>
+      body { background: var(--pv-ground); color: var(--pv-ink); font-family: var(--pv-sans); }
+      .classic-site-nav { min-height: 60px; padding: 0 var(--pv-gut); border-bottom: 1px solid var(--pv-line); }
+      .classic-site-nav .pv-region-context { flex: 1 1 auto; }
+      .site-header { border: 0; background: transparent; }
+      .site-header .tagline { color: var(--pv-ink-2); }
+      .page-main { padding-top: .5rem; }
+      .panel, .metric, .heat-cell, .sem-table th, .sem-table td { border-radius: 0; }
+      .btn { border-radius: 0; border-color: var(--pv-line); color: var(--pv-ink); background: var(--pv-paper); }
+      .btn[aria-pressed="true"] { border-color: var(--pv-ink); color: var(--pv-paper); background: var(--pv-ink); }
+      .page-footer { margin-top: 1.5rem; padding: 2rem var(--pv-gut); background: var(--pv-night); color: var(--pv-on-dark); }
+      .page-footer a { color: var(--pv-on-dark); }
+      @media (max-width: 760px) { .classic-site-nav { flex-wrap: wrap; gap: 8px 14px; padding-block: 10px; } .classic-site-nav .pv-region-context { order: 3; flex-basis: 100%; } }
+    </style>
   </head>
   <body>
     <a class="skip-link" href="#main-content">Skip to content</a>
+    <nav class="pv-region-header classic-site-nav" aria-label="Site navigation">
+      <a class="pv-region-brand" href="index.html#experts" aria-label="Plastiverse Live home"><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="10"></circle><path d="M3 13h20M13 3c4 4 4 16 0 20M13 3c-4 4-4 16 0 20"></path></svg><span class="pv-region-wordmark">PLASTIVERSE <b>LIVE</b></span></a>
+      <span class="pv-region-context"><span>California</span><span aria-hidden="true">/</span><span aria-current="page">Evidence map</span></span>
+      <div class="pv-region-main-links"><a href="index.html#experts">Authors</a><a href="index.html#institutions">Institutions</a><a href="grants.html">Funding</a></div>
+    </nav>
     <header class="site-header">
       <div class="header-inner">
         <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html#institutions">&larr; Back to Institutions</a></nav>
@@ -176,8 +197,8 @@
         </section>
 
         <section id="experts-section" class="panel" aria-labelledby="experts-h" tabindex="-1">
-          <h2 id="experts-h">Top experts</h2>
-          <p id="experts-intro" class="panel-intro">Researchers with publications at this institution, ranked by publication count in the selected years. Topics are counted over each expert's publications at this institution (all years).</p>
+          <h2 id="experts-h">Top authors</h2>
+          <p id="experts-intro" class="panel-intro">Researchers with publications at this institution, ranked by publication count in the selected years. Topics are counted over each author's publications at this institution (all years).</p>
           <div class="filters">
             <div class="field">
               <label for="e-from">Years from</label>
@@ -189,13 +210,13 @@
             </div>
             <div class="field check">
               <button type="button" class="btn expert-view" data-view="table" aria-pressed="true">Table</button>
-              <button type="button" class="btn expert-view" data-view="years" aria-pressed="false">Experts by year</button>
+              <button type="button" class="btn expert-view" data-view="years" aria-pressed="false">Authors by year</button>
             </div>
           </div>
           <p id="experts-count" class="muted" role="status" aria-live="polite"></p>
           <div id="experts-view"></div>
           <div id="experts-more-wrap" class="show-more" hidden>
-            <button type="button" id="experts-more" class="btn">Show more experts</button>
+            <button type="button" id="experts-more" class="btn">Show more authors</button>
           </div>
         </section>
 
@@ -722,7 +743,7 @@
           ["Open access", `${Math.round(100 * m.oaShare)}%`, `${formatNumber(m.oaCount)} of ${formatNumber(m.publications)}`]
         ];
         $("metrics").innerHTML = tiles
-          .map(([label, value, sub]) => `<div class="metric"><dt>${escapeHtml(label)}</dt><dd>${escapeHtml(value)}</dd>${sub ? `<small>${escapeHtml(sub)}</small>` : ""}</div>`)
+          .map(([label, value, sub]) => `<div class="metric"><dt>${escapeHtml(label)}</dt><dd>${escapeHtml(value)}${sub ? `<small>${escapeHtml(sub)}</small>` : ""}</dd></div>`)
           .join("");
       }
 
@@ -804,14 +825,14 @@
           const dash = (v) => (v === null || v === undefined ? "–" : formatNumber(v));
           return `<tr><th scope="row" class="name">${expertNameHtml(e)}</th><td>${formatNumber(e.in_range)}</td><td>${formatNumber(e.works_at_institution)}</td><td>${dash(e.h_index)}</td><td>${dash(e.plastic_citations)}</td><td>${escapeHtml(years)}</td><td class="topics">${topics ? `<div class="topic-chips">${topics}</div>` : '<span class="muted">No topic tags</span>'}</td></tr>`;
         }).join("");
-        return `<div class="table-scroll" role="region" tabindex="0" aria-label="Top experts"><table class="sem-table experts-table"><caption>Experts with publications at this institution</caption><thead><tr>${th("name", "Name", "name")}${th("works", "Works in range")}<th scope="col">All years</th>${th("h_index", "h-index")}${th("citations", "Plastics citations")}<th scope="col">Years here</th><th scope="col">Main topics (works)</th></tr></thead><tbody>${body}</tbody></table></div>`;
+        return `<div class="table-scroll" role="region" tabindex="0" aria-label="Top authors"><table class="sem-table experts-table"><caption>Authors with publications at this institution</caption><thead><tr>${th("name", "Name", "name")}${th("works", "Works in range")}<th scope="col">All years</th>${th("h_index", "h-index")}${th("citations", "Plastics citations")}<th scope="col">Years here</th><th scope="col">Main topics (works)</th></tr></thead><tbody>${body}</tbody></table></div>`;
       }
 
       function expertsYearsHtml(matrix) {
-        if (!matrix.rows.length || !matrix.years.length) return '<p class="panel-intro">No experts have publications in these years.</p>';
+        if (!matrix.rows.length || !matrix.years.length) return '<p class="panel-intro">No authors have publications in these years.</p>';
         const cols = `13rem repeat(${matrix.years.length}, 2.25rem) 3.5rem`;
-        let html = `<div class="heat-scroll" role="region" tabindex="0" aria-label="Experts by year"><div class="heat-grid" style="grid-template-columns:${cols}">`;
-        html += '<div class="heat-corner">Expert</div>';
+        let html = `<div class="heat-scroll" role="region" tabindex="0" aria-label="Authors by year"><div class="heat-grid" style="grid-template-columns:${cols}">`;
+        html += '<div class="heat-corner">Author</div>';
         html += matrix.years.map((y) => `<div class="heat-year vertical">${y}</div>`).join("");
         html += '<div class="heat-head">Total</div>';
         matrix.rows.forEach((row) => {
@@ -837,7 +858,7 @@
         const ranked = filterExperts(all, filters);
         document.querySelectorAll(".expert-view").forEach((btn) => btn.setAttribute("aria-pressed", btn.dataset.view === S.expertView ? "true" : "false"));
         const note = all.length >= 150 ? " The list is capped at the 150 most active." : "";
-        $("experts-count").textContent = `${formatNumber(ranked.length)} of ${formatNumber(all.length)} experts have publications in these years.${note}`;
+        $("experts-count").textContent = `${formatNumber(ranked.length)} of ${formatNumber(all.length)} authors have publications in these years.${note}`;
         if (S.expertView === "years") {
           $("experts-view").innerHTML = expertsYearsHtml(expertYearMatrix(all, filters));
           $("experts-more-wrap").hidden = true;
@@ -847,10 +868,10 @@
         }
         const sorted = sortExperts(ranked, S.expertSort.key, S.expertSort.dir);
         const shown = sorted.slice(0, S.expertsShown);
-        $("experts-view").innerHTML = shown.length ? expertsTableHtml(shown) : '<p class="panel-intro">No experts have publications in these years.</p>';
+        $("experts-view").innerHTML = shown.length ? expertsTableHtml(shown) : '<p class="panel-intro">No authors have publications in these years.</p>';
         const remaining = sorted.length - shown.length;
         $("experts-more-wrap").hidden = remaining <= 0;
-        $("experts-more").textContent = `Show ${Math.min(EXPERT_PAGE, remaining)} more experts (${remaining} remaining)`;
+        $("experts-more").textContent = `Show ${Math.min(EXPERT_PAGE, remaining)} more authors (${remaining} remaining)`;
       }
 
       function renderList() {

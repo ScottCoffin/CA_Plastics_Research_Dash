@@ -67,7 +67,7 @@
       .sel-chip { display: inline-flex; align-items: center; gap: 0.35rem; padding: 0.15rem 0.2rem 0.15rem 0.65rem; border: 1px solid #8da7af; border-radius: 999px; background: #e8f1f5; font-size: 0.84rem; font-weight: 600; }
       .sel-chip button { border: 0; background: transparent; padding: 0 0.45rem; min-height: 1.6rem; font-size: 1rem; line-height: 1; color: var(--ink); border-radius: 999px; }
       .sel-chip button:hover { background: #cfe0e8; }
-      .caveat { margin: 0.4rem 0 0.7rem; padding: 0.55rem 0.75rem; border-left: 4px solid #c45100; background: #fff4ea; font-size: 0.88rem; border-radius: 0 0.35rem 0.35rem 0; }
+      .caveat { margin: 0.4rem 0 0.7rem; padding: 0.55rem 0.75rem; border: 1px solid var(--pv-line); background: var(--pv-paper); color: var(--pv-ink); font-size: 0.88rem; border-radius: 0; }
       .controls { display: flex; flex-wrap: wrap; gap: 0.5rem 1.2rem; align-items: center; margin: 0.4rem 0 0.7rem; }
       .controls fieldset { border: 0; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.2rem 1rem; min-width: 0; }
       .controls legend { padding: 0; font-size: 0.82rem; font-weight: 700; color: var(--muted); }
@@ -136,9 +136,30 @@
         .orgs .bar { grid-column: 1 / -1; }
       }
     </style>
+    <link rel="stylesheet" href="assets/pv-profile.css">
+    <link rel="stylesheet" href="assets/region_shell.css">
+    <style>
+      body { background: var(--pv-ground); color: var(--pv-ink); font-family: var(--pv-sans); }
+      .classic-site-nav { min-height: 60px; padding: 0 var(--pv-gut); border-bottom: 1px solid var(--pv-line); }
+      .classic-site-nav .pv-region-context { flex: 1 1 auto; }
+      .site-header { border: 0; background: transparent; }
+      .site-header .tagline { color: var(--pv-ink-2); }
+      .page-main { padding-top: .5rem; }
+      .panel, .grant, .metric { border-radius: 0; }
+      .field select, .field input, .btn, button { border-radius: 0; }
+      .field select, .field input { border-color: var(--pv-line); color: var(--pv-ink); background: var(--pv-paper); }
+      .page-main > footer { max-width: 1344px; margin: 2rem auto 0; padding: 2rem var(--pv-gut); background: var(--pv-night); color: var(--pv-on-dark); }
+      @media (max-width: 860px) { .classic-site-nav .pv-region-main-links { display: flex; flex-wrap: wrap; gap: 8px 14px; } }
+      @media (max-width: 760px) { .classic-site-nav { flex-wrap: wrap; gap: 8px 14px; padding-block: 10px; } .classic-site-nav .pv-region-context { order: 3; flex-basis: 100%; } }
+    </style>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to the visualizations</a>
+    <nav class="pv-region-header classic-site-nav" aria-label="Site navigation">
+      <a class="pv-region-brand" href="index.html#experts" aria-label="Plastiverse Live home"><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="10"></circle><path d="M3 13h20M13 3c4 4 4 16 0 20M13 3c-4 4-4 16 0 20"></path></svg><span class="pv-region-wordmark">PLASTIVERSE <b>LIVE</b></span></a>
+      <span class="pv-region-context"><span>California</span><span aria-hidden="true">/</span><span aria-current="page">Funding</span></span>
+      <div class="pv-region-main-links"><a href="index.html#experts">Authors</a><a href="index.html#institutions">Institutions</a><a href="sem.html">Evidence map</a></div>
+    </nav>
     <header class="site-header">
       <div class="header-inner">
         <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html#funding">&larr; Back to the Atlas funding tab</a></nav>
@@ -229,7 +250,7 @@
         <p class="note">Sources: <span id="sources-text"></span></p>
         <p class="notice">Created by <a href="https://scottcoff.in" target="_blank" rel="noreferrer">Scott Coffin</a>.</p>
       </section>
-      <footer>Static snapshot for exploration; accessibility and data quality are being improved in staged releases.</footer>
+      <footer>Emergency fallback snapshot. Some features may differ from the live site.</footer>
     </main>
     <div class="tip" id="tip" role="tooltip" hidden></div>
 
@@ -772,13 +793,15 @@
             const cy = n.y + n.h / 2;
             const prev = lastBottom.get(n.col) || -1e9;
             let label = "";
+            let visibleName = "";
             if (cy - 7 >= prev) {
               const maxc = first ? 17 : last ? 24 : 26;
               const nm = n.name.length > maxc ? n.name.slice(0, maxc - 1) + "…" : n.name;
+              visibleName = nm;
               label = `<text x="${first ? n.x - 6 : n.x + n.w + 6}" y="${(cy + 4).toFixed(1)}" text-anchor="${first ? "end" : "start"}">${escapeHtml(nm)}</text>`;
               lastBottom.set(n.col, cy + 7);
             }
-            parts.push(`<g class="node${sel ? " sel" : ""}" data-id="${escapeHtml(n.id)}" tabindex="0" role="button" aria-pressed="${sel}" aria-label="${escapeHtml(nodeAria(n))}"><rect x="${n.x}" y="${n.y.toFixed(2)}" width="${n.w}" height="${n.h.toFixed(2)}" fill="${nodeColor(n)}" rx="1"></rect>${label}</g>`);
+            parts.push(`<g class="node${sel ? " sel" : ""}" data-id="${escapeHtml(n.id)}" tabindex="0" role="button" aria-pressed="${sel}" aria-label="${escapeHtml((visibleName ? visibleName + ": " : "") + nodeAria(n))}"><rect x="${n.x}" y="${n.y.toFixed(2)}" width="${n.w}" height="${n.h.toFixed(2)}" fill="${nodeColor(n)}" rx="1"></rect>${label}</g>`);
           });
           parts.push(`</g></svg>`);
           host.innerHTML = parts.join("");

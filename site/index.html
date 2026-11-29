@@ -362,9 +362,28 @@
           .grants-filter-panel > summary { cursor: pointer; font-weight: 700; padding: 0.6rem 0; min-height: 44px; display: flex; align-items: center; }
       .grants-filter-panel > summary:focus-visible { outline: 3px solid var(--brand); outline-offset: 2px; }
     </style>
+    <link rel="stylesheet" href="assets/pv-profile.css">
+    <link rel="stylesheet" href="assets/region_shell.css">
+    <style>
+      body { min-width: 18rem; background: var(--pv-ground); color: var(--pv-ink); font-family: var(--pv-sans); }
+      .classic-site-nav { min-height: 60px; padding: 0 var(--pv-gut); border-bottom: 1px solid var(--pv-line); }
+      .classic-site-nav .pv-region-context { flex: 1 1 auto; }
+      .classic-site-nav .pv-region-main-links { flex-wrap: wrap; }
+      .site-header { border: 0; background: transparent; }
+      .site-header .tagline { color: var(--pv-ink-2); }
+      .new-version-banner { margin-top: 1rem; }
+      .page-main { padding-top: .5rem; }
+      .page-main > footer { max-width: 1344px; margin: 2rem auto 0; padding: 2rem var(--pv-gut); background: var(--pv-night); color: var(--pv-on-dark); }
+      @media (max-width: 760px) { .classic-site-nav { flex-wrap: wrap; gap: 8px 14px; padding-block: 10px; } .classic-site-nav .pv-region-context { order: 3; flex-basis: 100%; } .classic-site-nav .pv-region-main-links { order: 2; } }
+    </style>
   </head>
   <body>
     <a class="skip-link" href="#main-content">Skip to content</a>
+    <nav class="pv-region-header classic-site-nav" aria-label="Site navigation">
+      <a class="pv-region-brand" href="index.html#experts" aria-label="Plastiverse Live home"><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="10"></circle><path d="M3 13h20M13 3c4 4 4 16 0 20M13 3c-4 4-4 16 0 20"></path></svg><span class="pv-region-wordmark">PLASTIVERSE <b>LIVE</b></span></a>
+      <span class="pv-region-context"><span aria-current="page">California</span></span>
+      <div class="pv-region-main-links"><a href="#experts">Authors</a><a href="#institutions">Institutions</a><a href="sem.html">Evidence map</a><a href="grants.html">Funding</a></div>
+    </nav>
     <header class="site-header">
       <div class="header-inner">
         <p class="eyebrow">California research atlas</p>
@@ -380,7 +399,7 @@
 
     <main id="main-content" class="page-main">
       <nav class="tabs" aria-label="Atlas sections" role="tablist">
-        <button class="tab" id="tab-experts" type="button" role="tab" aria-selected="true" aria-controls="panel-experts" data-tab="experts">Experts</button>
+        <button class="tab" id="tab-experts" type="button" role="tab" aria-selected="true" aria-controls="panel-experts" data-tab="experts">Authors</button>
         <button class="tab" id="tab-institutions" type="button" role="tab" aria-selected="false" aria-controls="panel-institutions" data-tab="institutions" tabindex="-1">Institutions</button>
         <button class="tab" id="tab-monitoring" type="button" role="tab" aria-selected="false" aria-controls="panel-monitoring" data-tab="monitoring" tabindex="-1">Monitoring</button>
         <button class="tab" id="tab-funding" type="button" role="tab" aria-selected="false" aria-controls="panel-funding" data-tab="funding" tabindex="-1">Funding</button>
@@ -388,14 +407,14 @@
       </nav>
 
       <section id="panel-experts" class="panel" role="tabpanel" aria-labelledby="tab-experts" tabindex="0">
-        <h2>Experts</h2>
-        <p class="panel-intro">Browse the author index from the latest static export. Use the filters to narrow the starting list.</p>
+        <h2>Authors</h2>
+        <p class="panel-intro">Browse the author index from the latest static export. Use the filters to narrow the list.</p>
         <form id="expert-filters" class="controls expert-controls" novalidate>
           <div class="field"><label for="expert-search">Search name or ID</label><input id="expert-search" name="search" type="search" autocomplete="off" placeholder="e.g. Rochman, UC Davis"></div>
           <div class="field"><label for="institution-type-filter">Institution type</label><select id="institution-type-filter" name="institution_type"><option value="">All institution types</option></select></div>
           <div class="field"><label for="institution-filter">Institution</label><select id="institution-filter" name="institution"><option value="">All institutions</option></select></div>
           <div class="field"><label for="expert-sort">Sort by</label><select id="expert-sort" name="sort"><option value="plastic_citations">Plastics citations</option><option value="plastic_works">Plastics works</option><option value="rising">Rising (citation momentum)</option><option value="m_quotient">m-quotient (h per career year)</option><option value="h_index">h-index</option><option value="cited_by">Total citations</option><option value="ca_works">CA works</option></select></div>
-          <div class="field field-check"><span class="field-check-label">Career stage</span><label for="early-filter"><input id="early-filter" name="early" type="checkbox"> Early career only <span class="detail-meta">(first paper ≤ 10 years ago)</span></label><button type="button" id="rising-preset" class="link-button" title="Early-career experts sorted by rising citation momentum">Find up-and-coming researchers</button></div>
+          <div class="field field-check"><span class="field-check-label">Career stage</span><label for="early-filter"><input id="early-filter" name="early" type="checkbox"> Early career only <span class="detail-meta">(first paper ≤ 10 years ago)</span></label><button type="button" id="rising-preset" class="link-button" title="Early-career authors sorted by rising citation momentum">Find up-and-coming researchers</button></div>
           <div class="field"><label for="now-filter">Current affiliation</label><select id="now-filter" name="now"><option value="">Any</option><option value="ca">In California now</option><option value="outside">Outside California now</option><option value="unknown">Unknown</option></select></div>
           <div class="field"><label for="tag-filter">Domain or matrix tag</label><select id="tag-filter" name="tag"><option value="">All tags</option></select></div>
           <div class="field"><label for="year-from">From year</label><input id="year-from" name="year_from" type="number" inputmode="numeric" min="1900" max="2100" placeholder="Any"></div>
@@ -403,24 +422,24 @@
           <div class="field"><label for="ca-basis-filter">CA basis</label><select id="ca-basis-filter" name="ca_basis"><option value="">Any CA basis</option><option value="ca-led">CA-led</option><option value="ca-sampled">CA-sampled</option><option value="both">Both</option><option value="ca-affiliated">CA-affiliated</option><option value="none">No CA basis</option></select></div>
           <div class="field"><label for="oa-filter">OA availability</label><select id="oa-filter" name="oa"><option value="">Any OA status</option><option value="oa">Has OA work</option><option value="closed">No OA work</option></select></div>
         </form>
-        <div class="button-row" aria-label="Expert actions">
+        <div class="button-row" aria-label="Author actions">
           <button id="reset-filters" class="button secondary" type="button">Reset filters</button>
           <button id="export-csv" class="button" type="button">Export filtered CSV</button>
         </div>
-        <div class="result-line"><p id="expert-count" class="result-count" role="status" aria-live="polite">Loading experts…</p></div>
-        <p class="data-note">Chips show each expert's research topics with the number of their works in each topic. Citation figures are career-wide OpenAlex counts; "on plastics" counts citations of the expert's plastic-related works in this corpus, so a low share suggests plastics is a secondary focus.</p>
-        <div id="expert-list" class="virtual-list" role="list" aria-label="Experts" aria-live="polite"><div id="expert-spacer" class="virtual-spacer"><div id="expert-rows"></div></div></div>
+        <div class="result-line"><p id="expert-count" class="result-count" role="status" aria-live="polite">Loading authors…</p></div>
+        <p class="data-note">Chips show each author’s research topics with the number of their works in each topic. Citation figures are career-wide OpenAlex counts; "on plastics" counts citations of the author's plastic-related works in this corpus, so a low share suggests plastics is a secondary focus.</p>
+        <div id="expert-list" class="virtual-list" role="list" aria-label="Authors" aria-live="polite"><div id="expert-spacer" class="virtual-spacer"><div id="expert-rows"></div></div></div>
       </section>
 
       <div id="drawer-backdrop" class="drawer-backdrop" hidden></div>
       <aside id="researcher-drawer" class="drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" hidden>
         <div class="drawer-header"><div><p class="eyebrow">Researcher detail</p><h2 id="drawer-title">Researcher</h2><p class="detail-meta"><a id="drawer-issue-link" href="mailto:theplastiverse@gmail.com?subject=Atlas%20correction" rel="external">Is this you? Report a correction</a></p></div><button id="drawer-close" class="drawer-close" type="button">Close</button></div>
-        <div id="drawer-content"><p class="detail-meta">Select an expert to load their works.</p></div>
+        <div id="drawer-content"><p class="detail-meta">Select an author to load their works.</p></div>
       </aside>
 
       <section id="panel-institutions" class="panel" role="tabpanel" aria-labelledby="tab-institutions" tabindex="0" hidden>
         <h2>Institutions</h2>
-        <p class="panel-intro">Tagged-work volume is a descriptive count from the same data snapshot used by the Experts view; it is not a quality ranking. Each topic bar shows the share of topic tags across the institution's plastic-related works (a work can carry several topics).</p>
+        <p class="panel-intro">Tagged-work volume is a descriptive count from the same data snapshot used by the Authors view; it is not a quality ranking. Each topic bar shows the share of topic tags across the institution's plastic-related works (a work can carry several topics).</p>
         <div class="institution-toolbar">
           <div id="institution-type-chips" class="institution-type-chips" role="group" aria-label="Filter institutions by type"></div>
           <div class="institution-sort-row">
@@ -565,7 +584,7 @@
         <p class="data-note">Pipeline health: <a href="status.html">run status and drift alarms</a>. <a href="feed.xml" type="application/atom+xml">Subscribe (Atom feed)</a>.</p>
       </section>
 
-      <footer>Static snapshot for exploration; accessibility and data quality are being improved in staged releases.</footer>
+      <footer>Emergency fallback snapshot. Some features may differ from the live site.</footer>
     </main>
 
     <script id="work-dataset-view-helpers">
@@ -1612,7 +1631,7 @@
           const plastic = metricValue(author.plastic_citations);
           return total && plastic !== null ? Math.round((plastic / total) * 100) : null;
         }
-        const RISING_TITLE = "Rising citation momentum: trend in this expert's share of all Atlas experts' plastics citations over the last 5 complete years (percentile among experts with at least 10 plastics citations in that window).";
+        const RISING_TITLE = "Rising citation momentum: trend in this author’s share of all Authors’ plastics citations over the last 5 complete years (percentile among authors with at least 10 plastics citations in that window).";
         function mQuotientTitle(author) {
           return author.first_pub_year ? `m-quotient: h-index divided by years since first publication (${author.first_pub_year}).` : "m-quotient: h-index divided by years since first publication (first year unavailable).";
         }
@@ -1717,22 +1736,22 @@
         }
         function renderLegacyExperts() {
           const authors = filteredAuthors();
-          $("expert-count").textContent = `${authors.length} expert${authors.length === 1 ? "" : "s"} shown`;
+          $("expert-count").textContent = `${authors.length} author${authors.length === 1 ? "" : "s"} shown`;
           $("expert-list").innerHTML = authors.length ? authors.map((author) => {
             const tags = (author.domain_tags || []).map((tag) => `<span class="chip">${escapeHtml(tag)}</span>`).join("");
             const years = author.first_year && author.last_year ? `${author.first_year}–${author.last_year}` : "Year unavailable";
             return `<article class="card"><div class="card-header"><h3>${escapeHtml(author.name || "Unnamed author")}</h3><span class="chip">${escapeHtml(author.work_count)} works</span></div><p class="card-meta">${escapeHtml(author.author_id)} · ${escapeHtml(years)} · ${author.ca_works_count > 0 ? "California connection" : "No California works"}</p>${tags ? `<div class="chips" aria-label="Domain tags">${tags}</div>` : ""}</article>`;
-          }).join("") : '<p class="empty">No experts match these filters. Try resetting one of the selections.</p>';
+          }).join("") : '<p class="empty">No authors match these filters. Try resetting one of the selections.</p>';
         }
         function renderExperts() {
           const authors = filteredAuthors();
           state.filteredAuthors = authors;
           updateRowHeight();
-          $("expert-count").textContent = `${authors.length} expert${authors.length === 1 ? "" : "s"} shown`;
+          $("expert-count").textContent = `${authors.length} author${authors.length === 1 ? "" : "s"} shown`;
           const spacer = $("expert-spacer");
           spacer.style.height = `${Math.max(authors.length * state.virtual.rowHeight, authors.length ? 1 : 0)}px`;
           renderVirtualRows();
-          if (!authors.length) $("expert-rows").innerHTML = '<p class="empty">No experts match these filters. Try resetting one of the selections.</p>';
+          if (!authors.length) $("expert-rows").innerHTML = '<p class="empty">No authors match these filters. Try resetting one of the selections.</p>';
         }
         // Narrow screens wrap the metrics and affiliation lines more, so their slots are taller.
         function updateRowHeight() {
@@ -1789,7 +1808,7 @@
             const histogram = window.AtlasExpert && Array.isArray(author.citations_by_year) && author.citations_by_year.length ? `<h3>Citations per year</h3><div class="drawer-histogram">${window.AtlasExpert.citationHistogramSvg(author.citations_by_year, { width: 420, height: 180 })}</div>` : "";
             const coauthorIds = [...new Set(works.flatMap((work) => (work.author_ids || []).filter((id) => id !== authorId)))];
             const coauthorCount = works.some((work) => Array.isArray(work.author_ids)) ? coauthorIds.length : null;
-            // Frequent co-authors: shared-work counts per co-author; named when they are CA experts.
+            // Frequent co-authors: shared-work counts per co-author; named when they are in the Authors list.
             const sharedCounts = new Map();
             works.forEach((work) => new Set(work.author_ids || []).forEach((id) => { if (id !== authorId) sharedCounts.set(id, (sharedCounts.get(id) || 0) + 1); }));
             const expertsById = new Map(authorSummaries().map((item) => [item.author_id, item]));
@@ -1876,7 +1895,7 @@
             const name = expert.in_atlas_index ? `<a class="expert-name" href="#experts?author=${encodeURIComponent(expert.author_id)}">${escapeHtml(expert.name || expert.author_id)}</a>` : `<span class="expert-name">${escapeHtml(expert.name || expert.author_id)}</span>`;
             return `<li>${name}<span class="detail-meta">${expert.works} ${expert.works === 1 ? "work" : "works"}</span>${expert.topic ? AtlasTopics.chip(expert.topic) : ""}</li>`;
           }).join("");
-          return `<div class="top-experts"><h4>Top experts</h4><ul>${items}</ul><a href="sem.html#inst=${encodeURIComponent(institution.inst_id)}&section=experts">All experts at this institution</a></div>`;
+          return `<div class="top-experts"><h4>Top authors</h4><ul>${items}</ul><a href="sem.html#inst=${encodeURIComponent(institution.inst_id)}&section=experts">All authors at this institution</a></div>`;
         }
         function collaboratorLine(institution) {
           if (institution.ca_flag) return "";
@@ -1897,7 +1916,7 @@
           return `<svg class="sparkline" viewBox="0 0 ${width} ${height}" role="img" aria-label="${escapeHtml(label)}"><polyline points="${points}"></polyline>${values.map((value, index) => { const x = values.length === 1 ? width / 2 : (index / (values.length - 1)) * width; const y = height - (value / max) * (height - 4) - 2; return `<circle cx="${x}" cy="${y}" r="2.2"></circle>`; }).join("")}</svg>`;
         }
         function institutionExpertLink(institutionId) {
-          return `<button class="institution-expert-link" type="button" data-institution-id="${escapeHtml(institutionId)}">View experts</button>`;
+          return `<button class="institution-expert-link" type="button" data-institution-id="${escapeHtml(institutionId)}">View authors</button>`;
         }
         function openInstitutionExperts(institutionId) {
           state.institution = institutionId;
@@ -1968,7 +1987,7 @@
             const institution = metric.institution;
             const years = metric.works.length ? `${metric.trendYears[0]}–${metric.trendYears[metric.trendYears.length - 1]}` : (institution.years || []).length ? `${Math.min(...institution.years)}–${Math.max(...institution.years)}` : "—";
             const stat = (name, value) => `<div><dt>${name}</dt><dd>${escapeHtml(value)}</dd></div>`;
-            return `<section class="map-inst"><h5>${escapeHtml(institution.name)}</h5><div><span class="chip">${escapeHtml(institution.atlas_type || "other")}</span></div><dl class="map-inst-stats">${stat("Works", metricNumber(institution.work_count))}${stat("Plastic-related works", metricNumber(metric.taggedCount))}${stat("Authors", metricNumber(institution.author_count))}${stat("Years active", years)}${stat("Recent 5 years", metricNumber(metric.recentCount))}</dl>${topicBar(metric.topics, institution.name)}${topicChipList(metric.topics, 3)}${topExpertsHtml(institution)}<div class="institution-actions"><button class="institution-expert-link" type="button" data-institution-id="${escapeHtml(institution.inst_id)}">Show experts</button>${publicationsLink(institution.inst_id)}</div></section>`;
+            return `<section class="map-inst"><h5>${escapeHtml(institution.name)}</h5><div><span class="chip">${escapeHtml(institution.atlas_type || "other")}</span></div><dl class="map-inst-stats">${stat("Works", metricNumber(institution.work_count))}${stat("Plastic-related works", metricNumber(metric.taggedCount))}${stat("Authors", metricNumber(institution.author_count))}${stat("Years active", years)}${stat("Recent 5 years", metricNumber(metric.recentCount))}</dl>${topicBar(metric.topics, institution.name)}${topicChipList(metric.topics, 3)}${topExpertsHtml(institution)}<div class="institution-actions"><button class="institution-expert-link" type="button" data-institution-id="${escapeHtml(institution.inst_id)}">Show authors</button>${publicationsLink(institution.inst_id)}</div></section>`;
           }).join("");
           panel.innerHTML = `<div class="map-details-card"><div class="map-details-head"><h4>${metrics.length} institution${metrics.length === 1 ? "" : "s"} selected</h4><div class="map-details-actions">${metrics.length > 1 ? "<button type=\"button\" data-map-fit>Zoom to these</button>" : ""}<button type="button" data-map-close>Close</button></div></div>${blocks}${metrics.length > shown.length ? `<p class="data-note">Showing the ${shown.length} largest of ${metrics.length} institutions; zoom in to separate the rest.</p>` : ""}</div>`;
         }

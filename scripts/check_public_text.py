@@ -47,8 +47,6 @@ VISIBLE_ATTRS = {"placeholder", "title", "aria-label", "alt"}
 # JSON string values under these top-level keys are public method text (terminology rule only).
 JSON_TEXT_KEYS = ("method",)  # Atlas-written method text; linkout descriptions quote stewards
 QUOTED_TAGS = {"cite", "code", "q", "kbd"}
-# The classic site/index.html is not deployed since PLAT-1 (only its head tags are reused).
-TERMINOLOGY_SKIP = {"site/index.html"}
 
 DEFAULT_HTML = ["site/index.html", "site/california/expert.html", "site/grants.html"]
 DEFAULT_JSON = [
@@ -148,14 +146,13 @@ def find_matches(path: Path) -> list[tuple[str, str, str]]:
         pieces = _html_text(text)
     matches: list[tuple[str, str, str]] = []
     checks = [(location, piece, FORBIDDEN_PATTERNS) for location, piece in pieces]
-    rel = path.resolve().relative_to(ROOT).as_posix() if path.resolve().is_relative_to(ROOT) else ""
     if path.suffix == ".json":
         checks += [
             (location, piece, [TERMINOLOGY_PATTERN])
             for location, piece in pieces
             if any(location.startswith(f"$.{key}") for key in JSON_TEXT_KEYS)
         ]
-    elif rel not in TERMINOLOGY_SKIP:
+    else:
         checks += [
             (location, piece, [TERMINOLOGY_PATTERN])
             for location, piece in _html_text(text, include_quoted=False)
