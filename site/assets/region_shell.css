@@ -91,10 +91,12 @@ body:has(.pv-region-header) #observablehq-header {
 .pv-region-context a { color: var(--pv-ink); font-weight: 600; }
 .pv-region-context [aria-current] { overflow: hidden; color: var(--pv-ink); text-overflow: ellipsis; }
 .pv-region-menu { position: relative; flex: 0 0 auto; }
-.pv-region-menu summary, .pv-region-search button { min-height: 40px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 8px 14px; border: 1px solid var(--pv-ink); background: transparent; color: var(--pv-ink); cursor: pointer; font: 400 14px/1.2 var(--pv-sans); list-style: none; }
+.pv-region-menu summary, .pv-region-search button { min-height: 40px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 8px 14px; border: 1px solid var(--pv-ink); border-radius: 0; background: transparent; color: var(--pv-ink); cursor: pointer; font: 400 14px/1.2 var(--pv-sans); list-style: none; transition: background-color 120ms ease, color 120ms ease; }
 .pv-region-menu summary::-webkit-details-marker { display: none; }
 .pv-region-menu summary::after { width: 7px; height: 7px; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; content: ""; transform: rotate(45deg) translateY(-2px); }
 .pv-region-menu[open] summary, .pv-region-menu summary:hover, .pv-region-search button:hover { background: var(--pv-ink); color: var(--pv-paper); }
+.pv-region-search button:active { background: var(--pv-coral-ink); color: var(--pv-paper); }
+.pv-region-search button:disabled { border-color: var(--pv-line); background: var(--pv-wash); color: var(--pv-ink-2); cursor: not-allowed; }
 .pv-region-menu nav { position: absolute; top: calc(100% + 8px); left: 0; z-index: 10; width: 220px; padding: 5px; border: 1px solid var(--pv-ink); background: var(--pv-paper); }
 .pv-region-menu nav { max-height: min(70vh, 560px); overflow-y: auto; overscroll-behavior: contain; }
 .pv-region-menu ul, .pv-region-footer ul { margin: 0; padding: 0; list-style: none; }
@@ -103,8 +105,9 @@ body:has(.pv-region-header) #observablehq-header {
 .pv-region-menu .pv-region-menu-main { margin-top: 5px; padding-top: 5px; border-top: 1px solid var(--pv-line); }
 .pv-region-search { display: flex; min-width: 170px; max-width: 250px; flex: 1 1 210px; gap: 6px; }
 .pv-region-search label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-.pv-region-search input { width: 100%; min-width: 0; height: 40px; padding: 8px 10px; border: 1px solid var(--pv-line); border-radius: 0; background: var(--pv-paper); color: var(--pv-ink); font: 400 14px/1.3 var(--pv-sans); }
-.pv-region-search input:focus { border-color: var(--pv-ink); outline: 1px solid var(--pv-ink); }
+.pv-region-search input { width: 100%; min-width: 0; height: 40px; padding: 8px 10px; border: 1px solid var(--pv-ink-2); border-radius: 0; background: var(--pv-paper); color: var(--pv-ink); font: 400 14px/1.3 var(--pv-sans); }
+.pv-region-search input:focus-visible, .pv-region-search button:focus-visible, .pv-region-menu summary:focus-visible { outline: 2px solid var(--pv-coral-ink); outline-offset: 3px; }
+.pv-region-search input:disabled { border-color: var(--pv-line); background: var(--pv-wash); color: var(--pv-ink-2); cursor: not-allowed; }
 .pv-region-search button { min-width: 70px; }
 .pv-region-main-links { display: flex; flex: 0 0 auto; gap: 14px; white-space: nowrap; }
 body:has(.pv-region-header) .atlas-skip-link { border-radius: 0; background: var(--pv-ink); color: var(--pv-paper); font: 400 14px/1.3 var(--pv-sans); text-decoration: none; }

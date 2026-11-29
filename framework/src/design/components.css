@@ -168,10 +168,10 @@
   place-items: center;
   margin: -0.5rem 0;
   padding: 0;
-  border: 2px solid var(--atlas-ink);
+  border: 2px solid var(--pv-ink);
   border-radius: 50%;
   background: transparent;
-  color: var(--atlas-ink);
+  color: var(--pv-ink);
   cursor: pointer;
   font: inherit;
   line-height: 1;
@@ -179,13 +179,13 @@
 
 .atlas-help:hover,
 .atlas-help[aria-expanded="true"] {
-  background: var(--atlas-ink);
-  color: var(--atlas-on-brand);
+  background: var(--pv-ink);
+  color: var(--pv-paper);
 }
 
 .atlas-help:focus-visible {
-  outline: 3px solid var(--atlas-accent);
-  outline-offset: 2px;
+  outline: 2px solid var(--pv-coral-ink);
+  outline-offset: 3px;
 }
 
 .atlas-help__icon {
@@ -204,16 +204,16 @@
   min-height: 2.5rem;
   min-width: 2.5rem;
   padding: 0;
-  border: 2px solid var(--atlas-ink);
+  border: 2px solid var(--pv-ink);
   border-radius: 50%;
   background: transparent;
-  color: var(--atlas-ink);
+  color: var(--pv-ink);
   font: inherit;
 }
 
 :is(#evidence-root, #funding-root, #institutions-root, #monitoring-root, #experts-root) .atlas-help:is(:hover, [aria-expanded="true"]) {
-  background: var(--atlas-ink);
-  color: var(--atlas-on-brand);
+  background: var(--pv-ink);
+  color: var(--pv-paper);
 }
 
 /* VD-29: help button in a field's label row (filter sidebars, the Institutions view selector). The label and the
@@ -238,7 +238,7 @@
   padding: 0;
   border: 0;
   background: transparent;
-  color: var(--atlas-ink);
+  color: var(--pv-ink);
 }
 
 :is(#evidence-root, #funding-root, #institutions-root, #monitoring-root, #experts-root) .atlas-field > .atlas-help-row > .atlas-help::before {
@@ -254,11 +254,11 @@
 }
 
 :is(#evidence-root, #funding-root, #institutions-root, #monitoring-root, #experts-root) .atlas-field > .atlas-help-row > .atlas-help:is(:hover, [aria-expanded="true"]) {
-  color: var(--atlas-on-brand);
+  color: var(--pv-paper);
 }
 
 :is(#evidence-root, #funding-root, #institutions-root, #monitoring-root, #experts-root) .atlas-field > .atlas-help-row > .atlas-help:is(:hover, [aria-expanded="true"])::before {
-  background: var(--atlas-ink);
+  background: var(--pv-ink);
 }
 
 .atlas-demo-row {
@@ -308,17 +308,16 @@
   min-height: 2.5rem;
   align-items: center;
   justify-content: center;
-  gap: var(--atlas-space-2);
-  padding: 0 var(--atlas-space-4);
-  border: 2px solid transparent;
-  border-radius: var(--atlas-radius-control);
+  gap: 0.5rem;
+  padding: 0 1rem;
+  border: 1px solid transparent;
+  border-radius: 0;
   background: transparent;
-  color: var(--atlas-ink);
+  color: var(--pv-ink);
   cursor: pointer;
-  font: 650 0.9rem / 1.2 var(--atlas-font-body);
+  font: 500 0.9rem / 1.2 var(--pv-sans);
   text-decoration: none;
-  transition: background-color 120ms ease, border-color 120ms ease, box-shadow 120ms ease,
-    transform 120ms ease;
+  transition: background-color 120ms ease, border-color 120ms ease, color 120ms ease;
 }
 
 .atlas-btn:hover {
@@ -326,46 +325,63 @@
 }
 
 .atlas-btn:active {
-  transform: translateY(1px);
+  background-color: var(--pv-wash);
 }
 
 /* VD-25a: primary action = ink with a small vermilion corner at the right (a hard diagonal stop). */
 .atlas-btn--primary {
   border-color: transparent;
-  background: linear-gradient(135deg, var(--atlas-ink) calc(100% - 14px), var(--atlas-vermilion) calc(100% - 14px));
-  color: var(--atlas-on-brand);
+  background: var(--pv-ink);
+  color: var(--pv-paper);
 }
 
 .atlas-btn--primary:hover {
-  background: linear-gradient(135deg, var(--atlas-ink) calc(100% - 20px), var(--atlas-vermilion) calc(100% - 20px));
-  color: var(--atlas-on-brand);
+  border-color: var(--pv-ink);
+  background: var(--pv-coral-ink);
+  color: var(--pv-paper);
 }
 
 /* VD-25a: secondary action = 2px ink outline on paper; hover fills ink with paper text. */
 .atlas-btn--secondary {
-  border-color: var(--atlas-ink);
-  background: var(--atlas-surface);
-  color: var(--atlas-ink);
+  border-color: var(--pv-ink);
+  background: var(--pv-paper);
+  color: var(--pv-ink);
 }
 
 .atlas-btn--secondary:hover {
-  border-color: var(--atlas-ink);
-  background: var(--atlas-ink);
-  color: var(--atlas-on-brand);
+  border-color: var(--pv-ink);
+  background: var(--pv-ink);
+  color: var(--pv-paper);
+}
+
+.atlas-btn--secondary:active {
+  border-color: var(--pv-coral-ink);
+  background: var(--pv-coral-ink);
+  color: var(--pv-paper);
 }
 
 .atlas-btn--ghost {
-  color: var(--atlas-brand-strong);
+  color: var(--pv-ink);
 }
 
 .atlas-btn--ghost:hover {
-  background: var(--atlas-brand-wash);
+  background: var(--pv-wash);
+  color: var(--pv-ink);
 }
 
 .atlas-btn--icon {
   width: 2.5rem;
   min-width: 2.5rem;
   padding: 0;
+}
+
+#observablehq-main .atlas-btn:disabled,
+#observablehq-main .atlas-btn[aria-disabled="true"] {
+  border-color: var(--pv-line);
+  background: var(--pv-wash);
+  color: var(--pv-ink-2);
+  cursor: not-allowed;
+  opacity: 0.72;
 }
 
 .atlas-field {
@@ -375,15 +391,14 @@
 }
 
 .atlas-label {
-  color: var(--atlas-ink);
-  font-size: var(--atlas-type-small-size);
-  font-weight: 650;
+  color: var(--pv-ink);
+  font: 500 0.875rem / 1.35 var(--pv-sans);
 }
 
 .atlas-hint {
   margin: 0;
-  color: var(--atlas-muted);
-  font-size: var(--atlas-type-caption-size);
+  color: var(--pv-ink-2);
+  font: 400 0.82rem / 1.4 var(--pv-sans);
   line-height: 1.4;
 }
 
@@ -394,21 +409,22 @@
   width: 100%;
   min-width: 0;
   min-height: 2.5rem;
-  padding: 0 var(--atlas-space-3);
-  border: 1px solid var(--atlas-boundary);
-  border-radius: var(--atlas-radius-control);
-  background: var(--atlas-surface);
-  color: var(--atlas-text);
-  font: 400 0.95rem / 1.35 var(--atlas-font-body);
+  padding: 0 0.75rem;
+  border: 1px solid var(--pv-ink-2);
+  border-radius: 0;
+  background: var(--pv-paper);
+  color: var(--pv-ink);
+  font: 400 0.95rem / 1.35 var(--pv-sans);
 }
 
 .atlas-select {
   padding-right: 2.5rem;
   appearance: none;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='m6 9 6 6 6-6' fill='none' stroke='%23141311' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
-  background-position: right 0.75rem center;
+  background-image: linear-gradient(45deg, transparent 46%, currentColor 47%, currentColor 56%, transparent 57%),
+    linear-gradient(-45deg, transparent 46%, currentColor 47%, currentColor 56%, transparent 57%);
+  background-position: right 1rem center, right 0.65rem center;
   background-repeat: no-repeat;
-  background-size: 1rem;
+  background-size: 0.48rem 0.48rem;
 }
 
 .atlas-input:focus-visible,
@@ -422,15 +438,30 @@
 .atlas-filters__more > summary:focus-visible,
 .atlas-entry:focus-visible,
 .atlas-task:focus-visible {
-  outline: 3px solid var(--atlas-accent);
-  outline-offset: 2px;
+  outline: 2px solid var(--pv-coral-ink);
+  outline-offset: 3px;
+}
+
+.atlas-input:disabled,
+.atlas-select:disabled,
+.atlas-search input:disabled {
+  border-color: var(--pv-line);
+  background-color: var(--pv-wash);
+  color: var(--pv-ink-2);
+  cursor: not-allowed;
 }
 
 .atlas-input:focus,
 .atlas-select:focus,
 .atlas-search input:focus {
-  border-color: var(--atlas-ink);
-  box-shadow: inset 0 0 0 1px var(--atlas-ink);
+  border-color: var(--pv-ink);
+  box-shadow: inset 0 0 0 1px var(--pv-ink);
+}
+
+.atlas-input[aria-invalid="true"],
+.atlas-select[aria-invalid="true"],
+.atlas-search input[aria-invalid="true"] {
+  border-color: var(--pv-coral-ink);
 }
 
 .atlas-search {
@@ -442,7 +473,7 @@
 .atlas-search > .icon {
   position: absolute;
   left: var(--atlas-space-3);
-  color: var(--atlas-muted);
+  color: var(--pv-ink-2);
   pointer-events: none;
 }
 
@@ -454,7 +485,7 @@
   width: 1.5rem;
   height: 1.5rem;
   margin: 0;
-  accent-color: var(--atlas-brand);
+  accent-color: var(--pv-coral-ink);
 }
 
 .atlas-field:has(.atlas-check) {
@@ -469,10 +500,10 @@
 
 .atlas-filters {
   margin: var(--atlas-space-5) 0;
-  border: 1px solid var(--atlas-line);
-  border-radius: var(--atlas-radius-card);
-  background: var(--atlas-surface);
-  box-shadow: var(--atlas-shadow-raised);
+  border: 1px solid var(--pv-line);
+  border-radius: 0;
+  background: var(--pv-paper);
+  box-shadow: none;
 }
 
 .atlas-filters__head {
@@ -502,6 +533,65 @@
   padding: var(--atlas-space-4);
 }
 
+/* Evidence uses its own filter markup; give those native controls the same shared roles. */
+#observablehq-main #evidence-root .ev-filters {
+  padding: 1rem;
+  border: 1px solid var(--pv-line);
+  background: var(--pv-paper);
+}
+
+#observablehq-main #evidence-root :is(input[type="search"], input[type="number"]) {
+  box-sizing: border-box;
+  min-height: 2.5rem;
+  padding: 0 0.75rem;
+  border: 1px solid var(--pv-ink-2);
+  border-radius: 0;
+  background: var(--pv-paper);
+  color: var(--pv-ink);
+  font: 400 0.95rem / 1.35 var(--pv-sans);
+}
+
+#observablehq-main #evidence-root input[type="checkbox"] {
+  accent-color: var(--pv-coral-ink);
+}
+
+#observablehq-main #evidence-root button:not(.ev-sort) {
+  min-height: 2.5rem;
+  padding: 0 1rem;
+  border: 1px solid var(--pv-ink);
+  border-radius: 0;
+  background: var(--pv-paper);
+  color: var(--pv-ink);
+  font: 500 0.9rem / 1.2 var(--pv-sans);
+  transition: background-color 120ms ease, border-color 120ms ease, color 120ms ease;
+}
+
+#observablehq-main #evidence-root button:not(.ev-sort):hover {
+  background: var(--pv-ink);
+  color: var(--pv-paper);
+}
+
+#observablehq-main #evidence-root button:not(.ev-sort):active {
+  background: var(--pv-coral-ink);
+  color: var(--pv-paper);
+}
+
+#observablehq-main #evidence-root button:not(.ev-sort):disabled {
+  border-color: var(--pv-line);
+  background: var(--pv-wash);
+  color: var(--pv-ink-2);
+  cursor: not-allowed;
+}
+
+#observablehq-main #evidence-root :is(input, button):focus-visible {
+  outline: 2px solid var(--pv-coral-ink);
+  outline-offset: 3px;
+}
+
+#observablehq-main #evidence-root :is(input[type="search"], input[type="number"])[aria-invalid="true"] {
+  border-color: var(--pv-coral-ink);
+}
+
 .atlas-filters__grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
@@ -518,13 +608,13 @@
   align-items: center;
   gap: var(--atlas-space-2);
   padding: 0 var(--atlas-space-2);
-  color: var(--atlas-brand-strong);
+  color: var(--pv-ink);
   font-weight: 650;
   cursor: pointer;
 }
 
 .atlas-filters__more > summary::marker {
-  color: var(--atlas-brand);
+  color: var(--pv-ink);
 }
 
 .atlas-filters__more[open] > .atlas-filters__grid {
@@ -548,11 +638,11 @@
   align-items: center;
   gap: var(--atlas-space-1);
   padding: 0 0.25rem 0 var(--atlas-space-2);
-  border: 1px solid var(--atlas-line);
-  border-radius: var(--atlas-radius-pill);
-  background: var(--atlas-brand-wash);
-  color: var(--atlas-ink);
-  font-size: var(--atlas-type-caption-size);
+  border: 1px solid var(--pv-line);
+  border-radius: 0;
+  background: var(--pv-wash);
+  color: var(--pv-ink);
+  font: 400 0.82rem / 1.3 var(--pv-sans);
 }
 
 .atlas-filter-chip button {
@@ -565,7 +655,7 @@
   border: 0;
   border-radius: 50%;
   background: transparent;
-  color: var(--atlas-brand-strong);
+  color: var(--pv-ink);
   cursor: pointer;
 }
 

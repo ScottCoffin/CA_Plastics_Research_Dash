@@ -52,7 +52,7 @@
   text-underline-offset: 0.15em;
 }
 /* Facet headers keep a fixed light background in both themes; keep their links dark too. */
-.facet > summary a { color: var(--atlas-brand-strong); }
+.facet > summary a { color: var(--pv-ink); }
 
 @media (prefers-reduced-motion: reduce) {
   *,

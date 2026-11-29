@@ -200,6 +200,22 @@ def test_component_styles_cover_each_spec_family_and_preserve_accessibility() ->
     assert "overflow-x: auto" in css
     assert ".atlas-btn {" in css and "min-height: 2.5rem" in css
     assert ".atlas-input," in css and "min-height: 2.5rem" in css
+    assert "color: var(--pv-ink);" in re.search(r"\.atlas-btn\s*\{([^}]*)\}", css).group(1)
+    assert "background: var(--pv-ink);" in re.search(r"\.atlas-btn--primary\s*\{([^}]*)\}", css).group(1)
+    assert "color: var(--pv-paper);" in re.search(r"\.atlas-btn--secondary:hover\s*\{([^}]*)\}", css).group(1)
+    assert "#observablehq-main .atlas-btn:disabled" in css and "[aria-disabled=\"true\"]" in css
+    assert ".atlas-btn--secondary:active" in css
+    assert css.index(".atlas-btn--icon {") < css.index("#observablehq-main .atlas-btn:disabled,")
+    assert "[aria-invalid=\"true\"]" in css
+    assert css.index(".atlas-input:focus,") < css.index(".atlas-input[aria-invalid=\"true\"]")
+    assert "outline: 2px solid var(--pv-coral-ink)" in css
+    assert "currentColor 47%" in re.search(r"\.atlas-select\s*\{([^}]*)\}", css).group(1)
+    assert "data:image/svg+xml" not in css
+    assert "border: 1px solid var(--pv-line)" in re.search(r"\.atlas-filters\s*\{([^}]*)\}", css).group(1)
+    assert "box-shadow: none" in re.search(r"\.atlas-filters\s*\{([^}]*)\}", css).group(1)
+    assert "#observablehq-main #evidence-root .ev-filters" in css
+    assert "#observablehq-main #evidence-root button:not(.ev-sort)" in css
+    assert "#observablehq-main #evidence-root :is(input, button):focus-visible" in css
     assert ".atlas-check {" in css and "width: 1.5rem" in css and "height: 1.5rem" in css
     assert ".atlas-filter-chip button {" in css and "height: 1.5rem" in css
     heading_anchor = re.search(r"\.observablehq-header-anchor\s*\{([^}]*)\}", css)
