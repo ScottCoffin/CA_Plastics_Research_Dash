@@ -11,22 +11,22 @@ export function liveFlowRows(flow) {
   const rows = [];
   if (Number.isFinite(flow.records_retrieved)) {
     rows.push({label: "Records retrieved", note: "OpenAlex search plus ORCID, eScholarship and curated additions", value: flow.records_retrieved,
-      out: {label: "Duplicate records merged", value: flow.duplicates_collapsed}, c: "--atlas-task-water"});
+      out: {label: "Duplicate records merged", value: flow.duplicates_collapsed}, c: "--pv-slate-2"});
   }
   rows.push({label: "Unique works screened", value: flow.unique_works,
-    out: {label: "No California-affiliated author", value: flow.no_ca_authorship}, c: "--atlas-task-water"});
+    out: {label: "No California-affiliated author", value: flow.no_ca_authorship}, c: "--pv-slate-2"});
   rows.push({label: "With a California author", value: flow.unique_works - flow.no_ca_authorship,
-    out: {label: "Removed by curation decisions", value: flow.removed_by_curation}, c: "--atlas-task-people"});
+    out: {label: "Removed by curation decisions", value: flow.removed_by_curation}, c: "--pv-slate"});
   rows.push({label: "Published in the Atlas", value: flow.published,
-    out: {label: "Not plastic-related (kept, but not on the Evidence map)", value: flow.not_plastic_related}, c: "--atlas-task-money"});
-  rows.push({label: "Plastic-related works", note: "shown on the Evidence map", value: flow.plastic_related, out: null, c: "--atlas-task-evidence"});
+    out: {label: "Not plastic-related (kept, but not on the Evidence map)", value: flow.not_plastic_related}, c: "--pv-gold"});
+  rows.push({label: "Plastic-related works", note: "shown on the Evidence map", value: flow.plastic_related, out: null, c: "--pv-ink"});
   return rows;
 }
 
 export function releaseFlowRows(data) {
   const steps = (data?.stages ?? []).flatMap((stage) => stage.steps ?? []).filter((s) => Number.isFinite(s.value));
   if (!steps.length) return null;
-  const colours = ["--atlas-task-water", "--atlas-task-water", "--atlas-task-people", "--atlas-task-money", "--atlas-task-evidence", "--atlas-task-evidence"];
+  const colours = ["--pv-slate-2", "--pv-slate-2", "--pv-slate", "--pv-gold", "--pv-ink", "--pv-ink"];
   return steps.map((step, i) => ({
     label: step.label,
     value: step.value,

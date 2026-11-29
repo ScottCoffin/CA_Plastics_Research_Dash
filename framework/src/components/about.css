@@ -11,28 +11,29 @@
   overflow-wrap: anywhere;
 }
 
-/* Owner 2026-11-17: bigger section headings, colour-coded cards that lift on hover, living flow. */
+/* About pages share the Plastiverse palette; their content stays route-specific. */
 .about-section {
-  margin-block: var(--atlas-space-10);
+  margin-block: 2.5rem;
 }
 
 #observablehq-main .about-section > h2 {
   position: relative;
-  margin: 0 0 var(--atlas-space-4);
-  padding-left: calc(0.7rem + var(--atlas-space-3));
-  font-family: var(--atlas-font-display);
-  font-size: clamp(1.7rem, 1.35rem + 1.2vw, 2.25rem);
-  font-weight: 800;
-  line-height: 1.1;
+  margin: 0 0 1rem;
+  padding-left: 1rem;
+  color: var(--pv-ink);
+  font-family: var(--pv-sans);
+  font-size: 1.5rem;
+  font-weight: 650;
+  line-height: 1.2;
 }
 
 #observablehq-main .about-section > h2::before {
   position: absolute;
-  top: 0.22em;
+  top: 0.2em;
   left: 0;
-  width: 0.7rem;
-  height: 0.7rem;
-  background: var(--atlas-vermilion);
+  width: 3px;
+  height: 1.05em;
+  background: var(--pv-coral-ink);
   content: "";
 }
 
@@ -42,48 +43,48 @@
 }
 
 #observablehq-main .about-lede {
-  font-size: 1.12rem;
+  font-size: 1.05rem;
   line-height: 1.55;
 }
 
 .about-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
-  gap: var(--atlas-space-5);
+  gap: 1rem;
 }
 
 .about-card,
 .about-steps > li {
   position: relative;
-  padding: var(--atlas-space-5) var(--atlas-space-5) var(--atlas-space-4);
-  border: 1px solid var(--atlas-line);
-  border-top: 6px solid var(--c, var(--atlas-plane-ink));
-  background: var(--atlas-surface);
-  transition: transform 160ms ease-out, box-shadow 160ms ease-out, background-color 160ms ease-out;
+  padding: 1.25rem;
+  border: 1px solid var(--pv-line);
+  border-top: 3px solid var(--c, var(--pv-slate));
+  background: var(--pv-paper);
+  transition: border-color 160ms ease-out, box-shadow 160ms ease-out;
 }
 
 .about-card:hover,
 .about-card:focus-within,
 .about-steps > li:hover,
 .about-steps > li:focus-within {
-  background: var(--atlas-page);
-  box-shadow: 6px 6px 0 var(--c, var(--atlas-plane-ink));
-  transform: translate(-3px, -3px);
+  border-color: var(--c, var(--pv-slate));
+  box-shadow: 0 0 0 1px var(--pv-line);
 }
 
 #observablehq-main .about-card h3,
 #observablehq-main .about-steps h3 {
-  margin: 0 0 var(--atlas-space-2);
-  font-family: var(--atlas-font-display);
-  font-size: var(--atlas-type-subsection-size);
-  font-weight: 800;
+  margin: 0 0 0.5rem;
+  color: var(--pv-ink);
+  font-family: var(--pv-sans);
+  font-size: 1.15rem;
+  font-weight: 600;
   line-height: 1.15;
 }
 
 #observablehq-main .about-card p,
 #observablehq-main .about-steps p {
   max-width: none;
-  margin: 0 0 var(--atlas-space-3);
+  margin: 0 0 0.75rem;
   font-size: 0.97rem;
   line-height: 1.55;
 }
@@ -96,7 +97,7 @@
 .about-steps {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 21rem), 1fr));
-  gap: var(--atlas-space-5);
+  gap: 1rem;
   margin: 0;
   padding: 0;
   list-style: none;
@@ -109,9 +110,9 @@
 
 .about-flow {
   display: grid;
-  gap: var(--atlas-space-6);
+  gap: 1.5rem;
   max-width: 58rem;
-  margin: var(--atlas-space-5) 0 0;
+  margin: 1.25rem 0 0;
   padding: 0;
   list-style: none;
   counter-reset: none;
@@ -121,17 +122,17 @@
   position: relative;
   display: grid;
   grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
-  gap: var(--atlas-space-8);
+  gap: 2rem;
   align-items: center;
 }
 
 .about-flow__row:not(:last-child)::after {
   position: absolute;
-  bottom: calc(-1 * var(--atlas-space-6));
+  bottom: -1.5rem;
   left: calc(31% - 1px);
   width: 2px;
-  height: var(--atlas-space-6);
-  background: var(--atlas-ink);
+  height: 1.5rem;
+  background: var(--pv-ink);
   content: "";
 }
 
@@ -140,39 +141,39 @@
   position: relative;
   display: grid;
   gap: 2px;
-  padding: var(--atlas-space-3) var(--atlas-space-4);
-  transition: transform 160ms ease-out, box-shadow 160ms ease-out;
+  padding: 0.75rem 1rem;
+  transition: box-shadow 160ms ease-out;
 }
 
 .about-flow__box {
-  border: 2px solid var(--atlas-ink);
-  border-left: 10px solid var(--c);
-  background: var(--atlas-surface);
+  border: 1px solid var(--pv-ink);
+  border-left: 5px solid var(--c);
+  background: var(--pv-paper);
 }
 
 .about-flow__out {
-  border: 1px dashed var(--atlas-faint);
-  background: var(--atlas-page);
-  color: var(--atlas-muted);
+  border: 1px dashed var(--pv-line);
+  background: var(--pv-ground);
+  color: var(--pv-ink-2);
 }
 
 .about-flow__out::before {
   position: absolute;
   top: 50%;
-  left: calc(-1 * var(--atlas-space-8));
-  width: var(--atlas-space-8);
+  left: -2rem;
+  width: 2rem;
   height: 2px;
-  background: var(--atlas-faint);
+  background: var(--pv-line);
   content: "";
 }
 
 .about-flow__row:hover .about-flow__box {
-  box-shadow: 5px 5px 0 var(--c);
-  transform: translate(-2px, -2px);
+  box-shadow: 0 0 0 1px var(--pv-line);
 }
 
 .about-flow__value {
-  font: 800 1.6rem / 1.05 var(--atlas-font-display);
+  color: var(--pv-ink);
+  font: 650 1.6rem / 1.05 var(--pv-mono);
   font-variant-numeric: tabular-nums;
 }
 
@@ -185,30 +186,30 @@
 }
 
 .about-flow__note {
-  color: var(--atlas-muted);
-  font-size: var(--atlas-type-small-size);
+  color: var(--pv-ink-2);
+  font-size: 0.875rem;
 }
 
 #observablehq-main .about-flow__caption,
 #observablehq-main .about-flow__empty {
   max-width: none;
-  margin-top: var(--atlas-space-4);
-  color: var(--atlas-muted);
-  font-size: var(--atlas-type-small-size);
+  margin-top: 1rem;
+  color: var(--pv-ink-2);
+  font-size: 0.875rem;
 }
 
 @media (max-width: 40rem) {
   .about-flow__row {
     grid-template-columns: minmax(0, 1fr);
-    gap: var(--atlas-space-2);
+    gap: 0.5rem;
   }
 
   .about-flow__row:not(:last-child)::after {
-    left: var(--atlas-space-6);
+    left: 1.5rem;
   }
 
   .about-flow__out {
-    margin-left: var(--atlas-space-8);
+    margin-left: 2rem;
   }
 
   .about-flow__out::before {
@@ -223,13 +224,6 @@
     transition: none;
   }
 
-  .about-card:hover,
-  .about-card:focus-within,
-  .about-steps > li:hover,
-  .about-steps > li:focus-within,
-  .about-flow__row:hover .about-flow__box {
-    transform: none;
-  }
 }
 
 /* Framework caps lists at 640px; the step grid and the flow use the full width. */
@@ -251,8 +245,8 @@
 }
 
 #observablehq-main .about-credit {
-  margin-top: var(--atlas-space-8);
-  color: var(--atlas-muted);
+  margin-top: 2rem;
+  color: var(--pv-ink-2);
 }
 
 #observablehq-main .about-credit a {
@@ -268,14 +262,14 @@
 
 #observablehq-main .get-updates__feed {
   display: grid;
-  gap: var(--atlas-space-3);
+  gap: 0.75rem;
 }
 
 #observablehq-main .get-updates__row {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: var(--atlas-space-3);
+  gap: 0.75rem;
 }
 
 #observablehq-main .get-updates__address {
@@ -284,12 +278,12 @@
   align-items: center;
   min-width: 0;
   min-height: 2.5rem;
-  padding: var(--atlas-space-2) var(--atlas-space-3);
-  border: 1px solid var(--atlas-line);
-  background: var(--atlas-page);
-  color: var(--atlas-ink);
-  font-family: var(--atlas-font-mono);
-  font-size: var(--atlas-type-caption-size);
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--pv-line);
+  background: var(--pv-ground);
+  color: var(--pv-ink);
+  font-family: var(--pv-mono);
+  font-size: 0.82rem;
   line-height: 1.4;
   overflow-wrap: anywhere;
   user-select: all;
@@ -303,53 +297,53 @@
 
 #observablehq-main .get-updates a.atlas-btn,
 #observablehq-main .get-updates a.atlas-btn:visited {
-  color: var(--atlas-ink);
+  color: var(--pv-ink);
 }
 
 #observablehq-main .get-updates a.atlas-btn--secondary:hover,
 #observablehq-main .get-updates a.atlas-btn--secondary:focus-visible {
-  color: var(--atlas-on-brand);
+  color: var(--pv-paper);
 }
 
 #observablehq-main .get-updates__status:not(:empty) {
   display: inline-block;
   justify-self: start;
-  padding: var(--atlas-space-1) var(--atlas-space-2);
-  background: var(--atlas-brand-wash);
-  color: var(--atlas-text);
+  padding: 0.25rem 0.5rem;
+  background: var(--pv-wash);
+  color: var(--pv-ink);
   font-weight: 650;
 }
 
 #observablehq-main .get-updates__status[data-state="copied"] {
-  background: var(--atlas-good-wash);
-  color: var(--atlas-good-ink);
+  background: var(--pv-mint);
+  color: var(--pv-ink);
 }
 
 #observablehq-main .get-updates__status[data-state="fallback"] {
-  background: var(--atlas-caution-wash);
-  color: var(--atlas-caution-ink);
+  background: var(--pv-sun);
+  color: var(--pv-ink);
 }
 
 #observablehq-main .get-updates__steps {
-  margin: 0 0 var(--atlas-space-4);
-  padding-left: var(--atlas-space-6);
+  margin: 0 0 1rem;
+  padding-left: 1.5rem;
   font-size: 0.97rem;
   line-height: 1.55;
 }
 
 #observablehq-main .get-updates__steps li + li {
-  margin-top: var(--atlas-space-2);
+  margin-top: 0.5rem;
 }
 
 #observablehq-main .get-updates__actions {
   display: flex;
   flex-wrap: wrap;
-  gap: var(--atlas-space-3);
+  gap: 0.75rem;
 }
 
 #observablehq-main .about-soon {
   max-width: none;
-  margin: var(--atlas-space-5) 0 0;
-  color: var(--atlas-muted);
-  font-size: var(--atlas-type-small-size);
+  margin: 1.25rem 0 0;
+  color: var(--pv-ink-2);
+  font-size: 0.875rem;
 }
