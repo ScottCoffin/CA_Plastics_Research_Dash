@@ -12,7 +12,6 @@ import json
 import re
 from pathlib import Path
 
-from atlas.build.seo import CSS as SEO_CSS
 from atlas.build.seo import build_site
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -106,7 +105,7 @@ def test_seo_stylesheet_uses_only_token_colours() -> None:
     comments_removed = re.sub(r"/\*.*?\*/", "", shared, flags=re.DOTALL)
     used = set(HEX.findall(comments_removed.lower()))
     assert used == set(_pv_tokens().values())
-    assert "var(--pv-" in SEO_CSS
+    assert "var(--pv-" in PROFILE_CSS.read_text(encoding="utf-8")
 
 
 def test_expert_page_loads_shared_self_hosted_faces_with_swap() -> None:
@@ -117,20 +116,28 @@ def test_expert_page_loads_shared_self_hosted_faces_with_swap() -> None:
 
 
 def test_seo_stylesheet_loads_shared_self_hosted_faces() -> None:
-    assert "var(--pv-" in SEO_CSS
-    assert '@import url("./pv-tokens.css")' in PROFILE_CSS.read_text(encoding="utf-8")
+    shared = PROFILE_CSS.read_text(encoding="utf-8")
+    assert "var(--pv-" in shared
+    assert '@import url("./pv-tokens.css")' in shared
     _check_font_faces(PROFILE_TOKENS_CSS.read_text(encoding="utf-8"), SITE)
+
+
+def _profile_css_without_local_token_import() -> str:
+    # pv-profile.css may import only its sibling token sheet; everything else stays local.
+    return PROFILE_CSS.read_text(encoding="utf-8").replace('@import url("./pv-tokens.css");', "", 1)
 
 
 def test_no_remote_fonts_or_stylesheets() -> None:
     assert not REMOTE.search(EXPERT.read_text(encoding="utf-8"))
-    assert not REMOTE.search(SEO_CSS)
+    assert not REMOTE.search(_profile_css_without_local_token_import())
+    assert not REMOTE.search(PROFILE_TOKENS_CSS.read_text(encoding="utf-8"))
 
 
 def test_light_theme_only() -> None:
+    shared = PROFILE_CSS.read_text(encoding="utf-8")
     assert "prefers-color-scheme" not in EXPERT.read_text(encoding="utf-8")
-    assert "prefers-color-scheme" not in SEO_CSS
-    assert ":root{color-scheme:light}" in SEO_CSS
+    assert "prefers-color-scheme" not in shared
+    assert ":root{color-scheme:light;" in shared
 
 
 def test_expert_hash_routing_is_unchanged() -> None:
@@ -169,12 +176,11 @@ def test_generated_seo_page_carries_tokens_and_keeps_profile_link(tmp_path: Path
     build_site(site, "https://plastiverse.live")
     page = (site / "california" / "experts" / "A1" / "index.html").read_text(encoding="utf-8")
 
-    style = re.search(r"<style>(.*?)</style>", page, re.DOTALL)
-    assert style, "the generated page keeps one inline stylesheet"
-    assert style.group(1) == SEO_CSS
+    assert "<style>" not in page, "the generated page uses shared profile CSS"
+    assert 'href="../../../assets/pv-profile.css"' in page
+    assert 'src="../../../assets/landing/logo_282.webp"' in page
     _check_font_faces(PROFILE_TOKENS_CSS.read_text(encoding="utf-8"), SITE)
-    assert 'href="https://plastiverse.live/assets/pv-profile.css"' in page
-    assert not REMOTE.search(style.group(1))
+    assert not REMOTE.search(_profile_css_without_local_token_import())
     assert 'href="https://plastiverse.live/california/expert.html#author=A1"' in page
     assert '<span class="plv-wm" aria-hidden="true">PLASTIVERSE <b>LIVE</b></span>' in page
     assert "<script" in page and page.count("<script") == 1

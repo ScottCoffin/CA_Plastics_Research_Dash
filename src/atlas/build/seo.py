@@ -51,37 +51,7 @@ HTTPS_URL = re.compile(r"https://[^\s<>\"]+")
 ROR_ID = re.compile(r"[0-9a-z]{9}")
 LASTMOD = re.compile(r"\d{4}-\d{2}-\d{2}")
 
-# Atlas tokens (framework/src/design/tokens.css, VD-11). tests/test_vd11_classic_pages.py
-# checks that these hex values match that file. Fonts are self-hosted at the site root, so
-# the page never requests a font or stylesheet from another host.
-_DISPLAY_STACK = '"Schibsted Grotesk", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif'
-_BODY_STACK = '"Schibsted Grotesk", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif'
-CSS = "\n".join(
-    [
-        ":root{color-scheme:light}",
-        "body{margin:0;line-height:1.6;color:var(--pv-ink);background:var(--pv-ground);"
-        f"font-family:{_BODY_STACK}}}",
-        ".wrap{max-width:760px;margin:0 auto;padding:16px}",
-        "header.wrap{max-width:none;padding:0;background:var(--pv-ground);color:var(--pv-ink)}",
-        "header.wrap p{max-width:760px;margin:0 auto;padding:12px 16px;"
-        f"font-family:{_DISPLAY_STACK};font-weight:700}}",
-        "header.wrap a{color:var(--pv-ink);text-decoration:none}",
-        "header.wrap a:focus-visible{outline-color:var(--pv-coral-ink)}",
-        f"h1{{font-family:{_DISPLAY_STACK};font-size:clamp(1.8rem, 1.4rem + 1.4vw, 2.4rem);"
-        "font-weight:700;line-height:1.05;color:var(--pv-ink);margin:.3em 0;text-wrap:balance}",
-        f"h2{{font-family:{_DISPLAY_STACK};font-size:1.375rem;font-weight:700;"
-        "line-height:1.2;color:var(--pv-ink);margin:1.4em 0 .4em}",
-        "a{color:var(--pv-coral-ink)}",
-        "a:focus-visible{outline:3px solid var(--pv-coral-ink);outline-offset:2px}",
-        ".muted{color:var(--pv-ink-2);font-size:.95rem}",
-        ".cta{display:inline-block;margin:.6em 0;padding:.6em 1em;border-radius:8px;",
-        "  background:var(--pv-ink);color:var(--pv-on-dark);font-weight:600;text-decoration:none}",
-        ".skip{position:absolute;left:-999px}",
-        ".skip:focus{left:8px;top:8px;background:var(--pv-paper);padding:4px 8px}",
-        "footer.wrap{margin-top:24px;border-top:1px solid var(--pv-line)}",
-        "li{margin:.3em 0}",
-    ]
-)
+SEO_ASSETS = "../../../assets"
 
 _PLV_MARK = (
     '<svg class="plv-mark" width="26" height="26" viewBox="0 0 26 26" aria-hidden="true">'
@@ -215,7 +185,6 @@ def _json_ld(data: dict[str, Any]) -> str:
 
 def _page(
     *,
-    base: str = DEFAULT_BASE_URL,
     title: str,
     description: str,
     canonical: str,
@@ -242,8 +211,7 @@ def _page(
         f'<meta property="og:site_name" content="{esc(ATLAS_NAME)}">',
         '<meta name="twitter:card" content="summary">',
         f'<script type="application/ld+json">{_json_ld(schema)}</script>',
-        f"<style>{CSS}</style>",
-        f'<link rel="stylesheet" href="{esc(base)}/assets/pv-profile.css">',
+        f'<link rel="stylesheet" href="{SEO_ASSETS}/pv-profile.css">',
         "</head>",
         '<body class="seo-profile">',
         body,
@@ -270,7 +238,7 @@ def _chrome_bottom(base: str) -> list[str]:
         f'<p><a href="{esc(base)}{REGION_PATH}/">Back to the {esc(ATLAS_NAME)}</a></p>',
         "</main>",
         '<footer class="page-footer"><div class="footer-inner">'
-        f'<img class="footer-logo" src="{esc(base)}/assets/landing/logo_282.webp" '
+        f'<img class="footer-logo" src="{SEO_ASSETS}/landing/logo_282.webp" '
         'width="282" height="282" '
         'alt="Plastiverse Live: From Pollution to Progress">'
         f'<p class="footer-copy">{esc(DISCLAIMER)}</p></div></footer>',
@@ -385,7 +353,6 @@ def _expert_page(
     if topics:
         schema["knowsAbout"] = topics
     return _page(
-        base=base,
         title=f"{name} — plastics researcher | {ATLAS_NAME}",
         description=description,
         canonical=url,
@@ -500,7 +467,6 @@ def _institution_page(
     if hosted:
         schema["subOrganization"] = [_sub_organization(n, base) for n in hosted]
     return _page(
-        base=base,
         title=f"{name} — plastics research | {ATLAS_NAME}",
         description=description,
         canonical=url,
