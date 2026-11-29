@@ -19,11 +19,11 @@
 }
 
 .nm-series--authors {
-  color: var(--atlas-brand-action);
+  color: var(--pv-ink);
 }
 
 .nm-series--institutions {
-  color: var(--atlas-accent-strong);
+  color: var(--pv-coral-ink);
 }
 
 .nm-key {
@@ -33,7 +33,7 @@
   margin: 0;
   padding: var(--atlas-space-4) var(--atlas-space-4) 0;
   list-style: none;
-  color: var(--atlas-text);
+  color: var(--pv-ink);
   font-size: var(--atlas-type-small-size);
 }
 
@@ -75,7 +75,7 @@
 
 .nm-mult figcaption strong {
   display: block;
-  color: var(--atlas-ink);
+  color: var(--pv-ink);
   font-weight: 650;
 }
 
@@ -103,23 +103,23 @@
   fill: currentColor;
   font-weight: 650;
   paint-order: stroke;
-  stroke: var(--atlas-surface);
+  stroke: var(--pv-paper);
   stroke-width: 3px;
   stroke-linejoin: round;
 }
 
 .nm-svg .nm-grid-line {
-  stroke: var(--atlas-chart-grid);
+  stroke: var(--pv-grid);
   stroke-width: 1;
 }
 
 .nm-svg .nm-axis {
-  stroke: var(--atlas-boundary);
+  stroke: var(--pv-slate);
   stroke-width: 1;
 }
 
 .nm-svg .nm-partial-band {
-  fill: var(--atlas-sunken);
+  fill: var(--pv-wash);
 }
 
 .nm-line {
@@ -140,7 +140,7 @@
 }
 
 .nm-point--partial {
-  fill: var(--atlas-surface);
+  fill: var(--pv-paper);
 }
 
 .nm-n {
@@ -150,7 +150,7 @@
 }
 
 .nm-table-wrap:focus-visible {
-  outline: 2px solid var(--atlas-brand-action);
+  outline: 2px solid var(--pv-coral-ink);
   outline-offset: 2px;
 }
 

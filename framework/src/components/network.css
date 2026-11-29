@@ -1,7 +1,43 @@
-/* Collaboration network page. Every selector is scoped to the .net- prefix. */
-/* The page head sits in .net-page-head, so the task colour is set on that wrapper (VD-25c). */
-.net-page-head {
-  --atlas-task: var(--atlas-task-people);
+/* Collaboration network page. Keep the shared component API while resolving
+   its legacy aliases to the platform palette on this surface. */
+.net-page-head,
+.net-page,
+.net-page-head ~ .atlas-callout--info,
+.net-metrics {
+  --atlas-ink: var(--pv-ink);
+  --atlas-text: var(--pv-ink);
+  --atlas-muted: var(--pv-ink-2);
+  --atlas-faint: var(--pv-ink-2);
+  --atlas-boundary: var(--pv-slate);
+  --atlas-line: var(--pv-line);
+  --atlas-page: var(--pv-ground);
+  --atlas-head-band: var(--pv-ground);
+  --atlas-surface: var(--pv-paper);
+  --atlas-sunken: var(--pv-wash);
+  --atlas-brand: var(--pv-ink);
+  --atlas-brand-strong: var(--pv-ink);
+  --atlas-brand-action: var(--pv-coral-ink);
+  --atlas-indigo: var(--pv-slate);
+  --atlas-brand-tint: var(--pv-wash);
+  --atlas-brand-wash: var(--pv-wash);
+  --atlas-accent-wash: var(--pv-wash);
+  --atlas-on-brand: var(--pv-paper);
+  --atlas-on-brand-muted: var(--pv-on-dark);
+  --atlas-accent: var(--pv-coral-ink);
+  --atlas-accent-strong: var(--pv-coral-ink);
+  --atlas-vermilion: var(--pv-coral);
+  --atlas-gold: var(--pv-gold);
+  --atlas-chart-grid: var(--pv-grid);
+  --atlas-map-water: var(--pv-slate-2);
+  --atlas-font-display: var(--pv-sans);
+  --atlas-font-body: var(--pv-sans);
+  --atlas-font-mono: var(--pv-mono);
+  --atlas-display-stretch: 100%;
+  --atlas-radius-control: 0;
+  --atlas-radius-card: 0;
+  --atlas-radius-pill: 0;
+  --atlas-shadow-raised: none;
+  --atlas-shadow-float: 0 8px 24px color-mix(in srgb, var(--pv-ink) 18%, transparent);
 }
 .net-page {
   min-width: 0;
@@ -45,20 +81,20 @@
   min-width: 0;
   min-height: 2.5rem;
   margin: 0;
-  accent-color: var(--atlas-brand);
+  accent-color: var(--pv-ink);
 }
 
 .net-range-out {
   flex: 0 0 auto;
   min-width: 2ch;
-  color: var(--atlas-ink);
+  color: var(--pv-ink);
   font-weight: 650;
   font-variant-numeric: tabular-nums;
   text-align: right;
 }
 
 .net-range:focus-visible {
-  outline: 3px solid var(--atlas-accent);
+  outline: 3px solid var(--pv-coral-ink);
   outline-offset: 2px;
 }
 
@@ -70,9 +106,9 @@
 
 .net-chart {
   position: relative;
-  border: 1px solid var(--atlas-line);
-  border-radius: var(--atlas-radius-card);
-  background: var(--atlas-surface);
+  border: 1px solid var(--pv-line);
+  border-radius: 0;
+  background: var(--pv-paper);
 }
 
 .net-chart:fullscreen {
@@ -115,8 +151,8 @@
   bottom: var(--atlas-space-1);
   min-width: 0.75rem;
   border-radius: var(--atlas-radius-pill);
-  background: var(--atlas-surface);
-  color: var(--atlas-brand-strong);
+  background: var(--pv-paper);
+  color: var(--pv-ink);
   font-size: 0.75rem;
   font-weight: 700;
   line-height: 1;
@@ -135,9 +171,9 @@
   left: 50%;
   visibility: hidden;
   padding: var(--atlas-space-2) var(--atlas-space-3);
-  border-radius: var(--atlas-radius-control);
-  background: var(--atlas-ink);
-  color: var(--atlas-surface);
+  border-radius: 0;
+  background: var(--pv-ink);
+  color: var(--pv-paper);
   font: 500 var(--atlas-type-caption-size) / 1.2 var(--atlas-font-body);
   white-space: nowrap;
   opacity: 0;
@@ -205,7 +241,7 @@
   min-height: 0;
   height: 100%;
   overflow: hidden;
-  border-radius: var(--atlas-radius-card) 0 0 var(--atlas-radius-card);
+  border-radius: 0;
   cursor: grab;
 }
 
@@ -296,18 +332,18 @@
   width: 100%;
   min-height: 2.5rem;
   padding: var(--atlas-space-2) var(--atlas-space-3);
-  border: 1px solid var(--atlas-boundary);
-  border-radius: var(--atlas-radius-control);
-  background: var(--atlas-surface);
-  color: var(--atlas-text);
+  border: 1px solid var(--pv-slate);
+  border-radius: 0;
+  background: var(--pv-paper);
+  color: var(--pv-ink);
   font: inherit;
   text-align: left;
   cursor: pointer;
 }
 
 .net-link-button:hover {
-  border-color: var(--atlas-brand);
-  background: var(--atlas-brand-wash);
+  border-color: var(--pv-ink);
+  background: var(--pv-wash);
 }
 
 .net-profile-link {
@@ -333,8 +369,8 @@
   max-height: min(70vh, 22rem);
   overflow-y: auto;
   padding: var(--atlas-space-1);
-  border: 1px solid var(--atlas-line);
-  background: var(--atlas-surface);
+  border: 1px solid var(--pv-line);
+  background: var(--pv-paper);
   box-shadow: var(--atlas-shadow-float);
 }
 
@@ -350,7 +386,7 @@
   min-height: 2.5rem;
   align-items: center;
   padding: var(--atlas-space-2) var(--atlas-space-3);
-  color: var(--atlas-text);
+  color: var(--pv-ink);
   font-size: 0.95rem;
   line-height: 1.3;
   overflow-wrap: anywhere;
@@ -359,7 +395,7 @@
 
 .net-search-option:hover,
 .net-search-option[aria-selected="true"] {
-  background: var(--atlas-brand-tint);
+  background: var(--pv-wash);
 }
 
 .net-search-empty {
@@ -461,7 +497,7 @@
   .net-stage {
     height: 60vh;
     min-height: 320px;
-    border-radius: var(--atlas-radius-card) var(--atlas-radius-card) 0 0;
+    border-radius: 0;
   }
 
   .net-panel {
@@ -511,7 +547,7 @@
     max-height: 45vh;
     margin: 0;
     border: 0;
-    border-top: var(--atlas-rule-strong);
+    border-top: 1px solid var(--pv-ink);
     overscroll-behavior: contain;
   }
 }
@@ -538,9 +574,9 @@
   font-weight: 700;
   line-height: 1.25;
   text-shadow:
-    0 0 2px var(--atlas-surface),
-    0 0 2px var(--atlas-surface),
-    0 0 4px var(--atlas-surface);
+    0 0 2px var(--pv-paper),
+    0 0 2px var(--pv-paper),
+    0 0 4px var(--pv-paper);
 }
 
 @media (prefers-reduced-motion: reduce) {

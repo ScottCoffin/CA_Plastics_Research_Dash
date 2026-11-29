@@ -6,7 +6,7 @@ title: Seychelles collaboration network
 <header class="atlas-page-head">
 <p class="atlas-page-head__eyebrow"><svg class="icon" viewBox="0 0 24 24" focusable="false" aria-hidden="true"><use href="#i-network"></use></svg> Explore</p>
 <h1>Seychelles collaboration network</h1>
-<p class="atlas-page-head__lead">Each dot represents an Atlas author with at least one work in Seychelles in the Atlas index, and each line connects two authors who co-authored such a work. The network shows relationships in the current data snapshot; it is not a geographic map or a measure of research quality.</p>
+<p class="atlas-page-head__lead">Each dot represents an author with at least one work in Seychelles in the Plastiverse index, and each line connects two authors who co-authored such a work. The network shows relationships in the current data snapshot; it is not a geographic map or a measure of research quality.</p>
 </header>
 </div>
 <div class="rg-note-slot" data-region-note="network"></div>
