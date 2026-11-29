@@ -315,6 +315,68 @@ html:has(.gx) { scroll-padding-top: calc(60px + 52px + 12px); } /* header 60px, 
 .gx .foot a { color: var(--pv-paper); text-decoration: underline; text-underline-offset: 3px; display: inline-block; min-height: 24px; line-height: 24px; }
 .gx .foot img { display: block; width: 282px; max-width: 100%; height: auto; }
 
+/* Global Quality uses the shared Plastiverse chrome while Explore retains its scope header. */
+body:has(.gx-quality) { margin: 0; background: var(--pv-ground); color: var(--pv-ink); font-family: var(--pv-sans); }
+body:has(.gx-quality) #observablehq-center,
+body:has(.gx-quality) #observablehq-main { max-width: none; margin: 0; padding: 0; }
+body:has(.gx-quality) #observablehq-main { container-type: normal; }
+body:has(.gx-quality) #observablehq-footer { display: none; }
+html:has(.gx-quality) { scroll-padding-top: 72px; }
+.gx-quality .pv-region-header { position: sticky; top: 0; z-index: 30; display: flex; min-height: 60px; align-items: center; gap: 22px; padding: 0 var(--pv-gut); background: var(--pv-ground); border-bottom: 1px solid var(--pv-line); font: 400 14px/1.4 var(--pv-sans); }
+.gx-quality .pv-region-header a { color: inherit; text-decoration: none; text-underline-offset: 4px; }
+.gx-quality .pv-region-header a:hover { text-decoration: underline; }
+.gx-quality .pv-region-brand { display: flex; flex: 0 0 auto; align-items: center; gap: 9px; white-space: nowrap; }
+.gx-quality .pv-region-brand svg { width: 26px; height: 26px; fill: none; stroke: var(--pv-gold); stroke-width: 1.4; stroke-linecap: round; }
+.gx-quality .pv-region-brand svg circle { fill: var(--pv-gold); stroke: none; }
+.gx-quality .pv-region-wordmark { font-size: 18px; font-weight: 700; letter-spacing: .09em; }
+.gx-quality .pv-region-wordmark b { color: var(--pv-coral-ink); }
+.gx-quality .pv-region-context { display: flex; min-width: 0; align-items: center; gap: 9px; color: var(--pv-ink-2); white-space: nowrap; }
+.gx-quality .pv-region-context a, .gx-quality .pv-region-context [aria-current] { color: var(--pv-ink); font-weight: 600; }
+.gx-quality .pv-region-menu { position: relative; flex: 0 0 auto; }
+.gx-quality .pv-region-menu summary, .gx-quality .pv-region-search button { min-height: 40px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 8px 14px; border: 1px solid var(--pv-ink); background: transparent; color: var(--pv-ink); cursor: pointer; font: 400 14px/1.2 var(--pv-sans); list-style: none; }
+.gx-quality .pv-region-menu summary::-webkit-details-marker { display: none; }
+.gx-quality .pv-region-menu summary::after { width: 7px; height: 7px; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; content: ""; transform: rotate(45deg) translateY(-2px); }
+.gx-quality .pv-region-menu[open] summary, .gx-quality .pv-region-menu summary:hover, .gx-quality .pv-region-search button:hover { background: var(--pv-ink); color: var(--pv-paper); }
+.gx-quality .pv-region-menu nav { position: absolute; top: calc(100% + 8px); left: 0; z-index: 10; width: 220px; max-height: min(70vh, 560px); overflow-y: auto; padding: 5px; border: 1px solid var(--pv-ink); background: var(--pv-paper); }
+.gx-quality .pv-region-menu ul, .gx-quality .pv-region-footer ul { margin: 0; padding: 0; list-style: none; }
+.gx-quality .pv-region-menu nav a { display: block; padding: 10px; }
+.gx-quality .pv-region-menu nav a:hover { background: var(--pv-wash); }
+.gx-quality .pv-region-search { display: flex; min-width: 170px; max-width: 250px; flex: 1 1 210px; gap: 6px; }
+.gx-quality .pv-region-search label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.gx-quality .pv-region-search input { width: 100%; min-width: 0; height: 40px; padding: 8px 10px; border: 1px solid var(--pv-ink-2); background: var(--pv-paper); color: var(--pv-ink); font: 400 14px/1.3 var(--pv-sans); }
+.gx-quality .pv-region-search button { min-width: 70px; }
+.gx-quality .pv-region-main-links { display: flex; flex: 0 0 auto; gap: 14px; white-space: nowrap; }
+.gx-quality .pv-region-header :focus-visible, .gx-quality .pv-region-footer :focus-visible { outline: 2px solid var(--pv-coral-ink); outline-offset: 3px; }
+.gx-quality .wrap { max-width: 1344px; margin-inline: auto; }
+.gx-quality main { min-height: 55vh; }
+.gx-quality .head { grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); }
+.gx-quality .foot { display: block; max-width: none; margin: 56px 0 0; padding: 48px var(--pv-gut) calc(48px + env(safe-area-inset-bottom, 0px)); }
+.gx-quality .pv-region-footer { max-width: 1344px; margin-inline: auto; color: var(--pv-on-dark); }
+.gx-quality .pv-region-footer a { color: var(--pv-mint); }
+.gx-quality .pv-region-footer-brand > a { color: var(--pv-on-dark); }
+.gx-quality .pv-region-footer { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 24px 48px; }
+.gx-quality .pv-region-footer-brand { display: grid; align-content: start; gap: 7px; }
+.gx-quality .pv-region-footer-brand > a { font-size: 20px; font-weight: 700; }
+.gx-quality .pv-region-footer-brand img { display: block; width: min(100%, 282px); height: auto; }
+.gx-quality .pv-region-footer-brand span, .gx-quality .pv-region-footer > p { color: var(--pv-credit); }
+.gx-quality .pv-region-footer > p { grid-column: 1 / -1; margin: 0; }
+.gx-quality .pv-region-footer > nav ul { display: grid; gap: 6px; }
+@media (max-width: 1050px) {
+  .gx-quality .pv-region-header { gap: 12px; }
+  .gx-quality .pv-region-context, .gx-quality .pv-region-main-links { display: none; }
+}
+@media (max-width: 760px) {
+  .gx-quality .pv-region-header { min-height: 60px; flex-wrap: wrap; gap: 8px 12px; padding: 8px 16px; }
+  .gx-quality .pv-region-brand { margin-right: auto; }
+  .gx-quality .pv-region-menu { order: 2; }
+  .gx-quality .pv-region-menu nav { right: 0; left: auto; }
+  .gx-quality .pv-region-search { min-width: 100%; max-width: none; order: 3; flex-basis: 100%; }
+  .gx-quality .pv-region-search button { padding-inline: 10px; white-space: nowrap; }
+  .gx-quality .head { grid-template-columns: minmax(0, 1fr); gap: 12px; padding-top: 28px; }
+  .gx-quality .pv-region-footer { grid-template-columns: 1fr 1fr; gap: 28px 24px; }
+  .gx-quality .pv-region-footer-brand { grid-column: 1 / -1; }
+}
+
 /* Mobile drawer: the vertical ladder */
 .gx .drawer { position: fixed; inset: 0; z-index: 60; display: none; }
 .gx .drawer.open { display: block; }

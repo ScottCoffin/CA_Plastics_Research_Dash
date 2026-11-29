@@ -1,6 +1,10 @@
 /* The ambassadors landing page and the contribution terms (AMB-1). Everything is scoped under .am.
    Colours are the --pv-* tokens in design/tokens.css (no literals here). The font faces are in ambassadors.md's head. */
 .am { font: 400 16px/1.5 var(--pv-sans); color: var(--pv-ink); background: var(--pv-ground); min-height: 100vh; -webkit-font-smoothing: antialiased; overflow-wrap: anywhere; }
+body:has(.am) { margin: 0; background: var(--pv-ground); }
+body:has(.am) #observablehq-center, body:has(.am) #observablehq-main { max-width: none; margin: 0; padding: 0; }
+body:has(.am) #observablehq-main { container-type: normal; }
+body:has(.am) #observablehq-footer { display: none; }
 .am *, .am *::before, .am *::after { box-sizing: border-box; }
 .am a { color: var(--pv-ink); text-underline-offset: 3px; }
 .am button, .am input { font: inherit; color: inherit; }
@@ -21,17 +25,33 @@
 .am .status { font-size: 15px; color: var(--pv-ink-2); }
 .am .addr { font-weight: 600; user-select: all; }
 
-/* header */
-.am .top { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 60px; padding: 8px var(--pv-gut); border-bottom: 1px solid var(--pv-line); background: var(--pv-paper); flex-wrap: wrap; }
-.am .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; white-space: nowrap; }
-.am .brand circle { fill: var(--pv-gold); }
-.am .brand line { stroke: var(--pv-gold); stroke-width: 1.4; stroke-linecap: round; }
-.am .wm { font-weight: 700; letter-spacing: .08em; }
-.am .wm b { font-weight: 700; color: var(--pv-coral-ink); }
-.am .nav { display: flex; gap: 22px; align-items: center; flex-wrap: wrap; }
-.am .nav > a { text-decoration: none; }
-.am .nav > a:hover { text-decoration: underline; }
-.am .nav > a[aria-current] { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; }
+/* Shared Plastiverse shell for the public programme, its terms, and moderation. */
+.am .pv-region-header { position: sticky; top: 0; z-index: 30; display: flex; min-height: 60px; align-items: center; gap: 22px; padding: 0 var(--pv-gut); border-bottom: 1px solid var(--pv-line); background: var(--pv-ground); font: 400 14px/1.4 var(--pv-sans); }
+.am .pv-region-header a { color: inherit; text-decoration: none; text-underline-offset: 4px; }
+.am .pv-region-header a:hover { text-decoration: underline; }
+.am .pv-region-brand { display: flex; flex: 0 0 auto; align-items: center; gap: 9px; white-space: nowrap; }
+.am .pv-region-brand svg { width: 26px; height: 26px; fill: none; stroke: var(--pv-gold); stroke-width: 1.4; stroke-linecap: round; }
+.am .pv-region-brand svg circle { fill: var(--pv-gold); stroke: none; }
+.am .pv-region-wordmark { font-size: 18px; font-weight: 700; letter-spacing: .09em; }
+.am .pv-region-wordmark b { color: var(--pv-coral-ink); }
+.am .pv-region-context { display: flex; min-width: 0; align-items: center; gap: 9px; color: var(--pv-ink-2); white-space: nowrap; }
+.am .pv-region-context a, .am .pv-region-context [aria-current] { color: var(--pv-ink); font-weight: 600; }
+.am .pv-region-menu { position: relative; flex: 0 0 auto; }
+.am .pv-region-menu summary, .am .pv-region-search button { min-height: 40px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 8px 14px; border: 1px solid var(--pv-ink); background: transparent; color: var(--pv-ink); cursor: pointer; font: 400 14px/1.2 var(--pv-sans); list-style: none; }
+.am .pv-region-menu summary::-webkit-details-marker { display: none; }
+.am .pv-region-menu summary::after { width: 7px; height: 7px; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; content: ""; transform: rotate(45deg) translateY(-2px); }
+.am .pv-region-menu[open] summary, .am .pv-region-menu summary:hover, .am .pv-region-search button:hover { background: var(--pv-ink); color: var(--pv-paper); }
+.am .pv-region-menu nav { position: absolute; top: calc(100% + 8px); left: 0; z-index: 10; width: 220px; max-height: min(70vh, 560px); overflow-y: auto; padding: 5px; border: 1px solid var(--pv-ink); background: var(--pv-paper); }
+.am .pv-region-menu ul, .am .pv-region-footer ul { margin: 0; padding: 0; list-style: none; }
+.am .pv-region-menu nav a { display: block; padding: 10px; }
+.am .pv-region-menu nav a:hover { background: var(--pv-wash); }
+.am .pv-region-search { display: flex; min-width: 170px; max-width: 250px; flex: 1 1 210px; gap: 6px; }
+.am .pv-region-search label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.am .pv-region-search input { width: 100%; min-width: 0; height: 40px; padding: 8px 10px; border: 1px solid var(--pv-ink-2); background: var(--pv-paper); color: var(--pv-ink); font: 400 14px/1.3 var(--pv-sans); }
+.am .pv-region-search button { min-width: 70px; }
+.am .pv-region-main-links { display: flex; flex: 0 0 auto; gap: 14px; white-space: nowrap; }
+.am .pv-region-main-links a[aria-current] { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; }
+.am .pv-region-header :focus-visible, .am .pv-region-footer :focus-visible { outline: 2px solid var(--pv-coral-ink); outline-offset: 3px; }
 .am .btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 44px; padding: 8px 14px; border: 1px solid var(--pv-ink); background: var(--pv-paper); color: var(--pv-ink); text-decoration: none; cursor: pointer; }
 .am .btn:hover, .am .btn.solid { background: var(--pv-ink); color: var(--pv-paper); }
 .am .btn.solid:hover { background: var(--pv-ink-2); }
@@ -148,7 +168,29 @@
 .am main.terms li { margin-bottom: 12px; }
 .am main.terms p { max-width: none; }
 
-.am .foot { border-top: 1px solid var(--pv-line); margin-top: 56px; padding-top: 18px; padding-bottom: 36px; font-size: 14px; color: var(--pv-ink-2); }
+.am .foot { max-width: none; margin-top: 56px; padding: 48px var(--pv-gut) calc(48px + env(safe-area-inset-bottom, 0px)); border: 0; background: var(--pv-night); color: var(--pv-on-dark); font-size: 14px; }
+.am .pv-region-footer { max-width: 1344px; display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 24px 48px; margin: auto; }
+.am .pv-region-footer a { color: var(--pv-mint); text-decoration: underline; text-underline-offset: 3px; }
+.am .pv-region-footer ul { display: grid; gap: 6px; }
+.am .pv-region-footer-brand { display: grid; align-content: start; gap: 7px; }
+.am .pv-region-footer-brand > a { color: var(--pv-on-dark); font-size: 20px; font-weight: 700; }
+.am .pv-region-footer-brand img { display: block; width: min(100%, 282px); height: auto; }
+.am .pv-region-footer-brand span, .am .pv-region-footer > p { color: var(--pv-credit); }
+.am .pv-region-footer > p { grid-column: 1 / -1; margin: 0; }
+@media (max-width: 1050px) {
+  .am .pv-region-header { gap: 12px; }
+  .am .pv-region-context, .am .pv-region-main-links { display: none; }
+}
+@media (max-width: 47.5rem) {
+  .am .pv-region-header { min-height: 60px; flex-wrap: wrap; gap: 8px 12px; padding: 8px 16px; }
+  .am .pv-region-brand { margin-right: auto; }
+  .am .pv-region-menu { order: 2; }
+  .am .pv-region-menu nav { right: 0; left: auto; }
+  .am .pv-region-search { min-width: 100%; max-width: none; order: 3; flex-basis: 100%; }
+  .am .pv-region-search button { padding-inline: 10px; white-space: nowrap; }
+  .am .pv-region-footer { grid-template-columns: 1fr 1fr; gap: 28px 24px; }
+  .am .pv-region-footer-brand { grid-column: 1 / -1; }
+}
 
 /* wider screens: the checker on one aligned row; the map beside its panel */
 @media (min-width: 700px) {
