@@ -55,8 +55,8 @@ if (!GLOBAL_FONT_STYLE || !FAVICON_LINK.test(GLOBAL_FAVICON) || !GLOBAL_SEARCH_S
 export function fixHtml(html, page) {
   // Add stable page metadata first; fixTemplate then owns the final head ordering.
   let fixed = fixShell(fixTemplate(addGlobalHead(addDescription(html, page))), page);
-  const regionalPage = new RegExp(`^(${REGION_SLUG_ALTERNATION})\\/(index|authors|institutions|institution|network|topics|evidence|search|monitoring|funding|policy|resources|about|glossary|quality|styleguide)$`).test(page);
-  if (regionalPage && !fixed.includes("region_shell.css")) {
+  const sharedShellPage = page === "author" || new RegExp(`^(${REGION_SLUG_ALTERNATION})\\/(index|authors|institutions|institution|network|topics|evidence|search|monitoring|funding|policy|resources|about|glossary|quality|styleguide)$`).test(page);
+  if (sharedShellPage && !fixed.includes("region_shell.css")) {
     fixed = fixed.replace("</head>", '<link rel="stylesheet" href="./assets/region_shell.css">\n</head>');
   }
   return nestAssets(fixed, page);

@@ -725,13 +725,13 @@ export async function mountExplore(root) {
     el.querySelectorAll("[data-r]").forEach((b) => b.addEventListener("click", () => { evFilter = `${EV_ROWS[b.dataset.r]} × ${EV_COLS[b.dataset.c]}`; setTab("works"); }));
   }
 
-  function rankTable(el, {title, lede, items, unit, note, linkBase, q}) {
+  function rankTable(el, {title, lede, items, unit, note, linkBase, q, authorProfiles = false}) {
     const max = Math.max(...items.map((i) => i.count), 1);
     const shown = items.filter((i) => !q.v || i.name.toLowerCase().includes(q.v.toLowerCase()));
     el.innerHTML = `<h2>${title}</h2><p class="lede">${lede}</p>
     <div class="toolbar"><label class="sr" for="rq">Filter</label><input class="field" id="rq" type="search" placeholder="Filter by name" value="${esc(q.v)}" style="width:min(280px,100%)"><span class="count">${shown.length} of ${items.length}</span></div>
     <div class="tw"><table class="t"><thead><tr><th><span>#</span></th><th><span>name</span></th><th class="n"><span>${unit}</span></th><th class="col-bar"><span>relative to the top</span></th><th class="n"><span>source</span></th></tr></thead><tbody>
-    ${shown.map((i) => `<tr><td class="rk">${i.rank}</td><td>${esc(i.name)}</td><td class="n">${fmt(i.count)}</td><td class="barcell col-bar"><div class="bar" style="width:${(i.count / max) * 100}%;background:var(--pv-slate)"></div></td><td class="n"><a href="${linkBase}${i.key}" rel="noreferrer">OpenAlex</a></td></tr>`).join("") || `<tr><td colspan="5" class="empty"><b>Nothing matches “${esc(q.v)}”.</b><button type="button" class="linkbtn" id="rclear">Clear the filter</button></td></tr>`}
+    ${shown.map((i) => { const authorId = authorProfiles && Number(i.count) >= 3 && /^A\d+$/.test(String(i.key || "")) ? String(i.key) : ""; const name = authorId ? `<a href="./author#author=${encodeURIComponent(authorId)}">${esc(i.name)}</a>` : esc(i.name); return `<tr><td class="rk">${i.rank}</td><td>${name}</td><td class="n">${fmt(i.count)}</td><td class="barcell col-bar"><div class="bar" style="width:${(i.count / max) * 100}%;background:var(--pv-slate)"></div></td><td class="n"><a href="${linkBase}${i.key}" rel="noreferrer">OpenAlex</a></td></tr>`; }).join("") || `<tr><td colspan="5" class="empty"><b>Nothing matches “${esc(q.v)}”.</b><button type="button" class="linkbtn" id="rclear">Clear the filter</button></td></tr>`}
     </tbody></table></div><p class="src">${note} ${SRC}</p>`;
     const i = $("#rq", el);
     i.addEventListener("input", (e) => { q.v = e.target.value; const p = e.target.selectionStart; rankTable(el, arguments[1]); const n = $("#rq", el); n.focus(); n.setSelectionRange(p, p); });
@@ -743,7 +743,7 @@ export async function mountExplore(root) {
     if (!s?.authors) { el.innerHTML = `<h2>Authors</h2><p class="lede">The most published researchers in ${esc(scopeName())}.</p>${previewNotice("Author rankings")}`; return wireGo(el); }
     rankTable(el, {title: scope.kind === "world" ? "The most published researchers." : `Most published researchers on ${esc(scopeName())} works.`,
       lede: "Ranked by works under the plastics query. Counts are works, not citations or quality.",
-      items: s.authors.map((a, i) => ({...a, rank: i + 1})), unit: "works", linkBase: "https://openalex.org/authors/", q: qExp,
+      items: s.authors.map((a, i) => ({...a, rank: i + 1})), unit: "works", linkBase: "https://openalex.org/authors/", q: qExp, authorProfiles: true,
       note: scope.kind === "world" ? "One person can hold more than one OpenAlex author record." : `Includes co-authors abroad on works with an author in ${esc(scopeName())}.`});
   }
   function institutionsPanel(el) {

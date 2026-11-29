@@ -70,6 +70,7 @@ GLOBAL_PAGES = (
     "ambassador_moderation.md",
     "quality.md",
     "groups.md",
+    "author.md",
 )
 
 
@@ -141,7 +142,7 @@ def build_report(dist: Path) -> tuple[list[str], dict[str, int]]:
     payloads: dict[str, int] = {}
     if not dist.is_dir():
         return [f"build folder {dist} not found; run `npm run build` in framework/"], payloads
-    for page in ["index", *config_pages(), *REGION_PAGES]:
+    for page in ["index", *config_pages(), *REGION_PAGES, "author"]:
         html_path = dist / f"{page}.html"
         if not html_path.is_file():
             problems.append(f"page not rendered: {html_path.name}")

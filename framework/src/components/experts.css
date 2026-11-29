@@ -108,7 +108,29 @@
 #experts-root .drawer-stats { min-width: 32rem; }
 #experts-root .drawer-stats th { width: 55%; }
 #experts-root .drawer-stats td { text-align: right; font-weight: 650; }
-#experts-root .drawer-stat-note { display: block; color: var(--atlas-muted); font-size: 0.78rem; font-weight: 400; }
+.drawer-stat-note { display: block; color: var(--atlas-muted); font-size: 0.78rem; font-weight: 400; }
+
+/* Full profiles retain the stat tiles. The drawer enhances the same markup into a table. */
+dl.drawer-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr));
+  gap: 0.5rem;
+  margin: 0.9rem 0;
+  padding: 0;
+  font-variant-numeric: tabular-nums;
+}
+.drawer-stat {
+  min-width: 0;
+  margin: 0;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid var(--pv-line);
+  border-radius: var(--atlas-radius-control);
+  background: var(--pv-wash);
+  overflow-wrap: anywhere;
+}
+.drawer-stat dt { color: var(--pv-ink-2); font-size: 0.78rem; }
+.drawer-stat dd { margin: 0.15rem 0 0; color: var(--pv-ink); font-size: 1.15rem; font-weight: 750; }
+.drawer-stat .drawer-stat-note { margin-top: 0.15rem; color: var(--pv-ink-2); }
 #experts-root .drawer-photo { margin: 0.75rem 0; }
 #experts-root .drawer-photo img { display: block; max-width: 96px; height: auto; border-radius: var(--atlas-radius-control); }
 #experts-root .drawer-photo figcaption { margin-top: 0.25rem; color: var(--atlas-muted); font-size: var(--atlas-type-caption-size); }

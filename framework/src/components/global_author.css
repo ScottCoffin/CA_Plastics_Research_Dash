@@ -1,0 +1,19 @@
+.ga-main { max-width: 1120px; margin: 0 auto; }
+.ga-head { margin-bottom: 24px; }
+.ga-head h1 { overflow-wrap: anywhere; }
+.ga-summary { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin: 24px 0 40px; }
+.ga-summary > div { min-width: 0; padding: 18px; border: 1px solid var(--pv-line); border-radius: 12px; background: var(--pv-paper); }
+.ga-summary h2 { margin: 0 0 10px; font-size: 16px; }
+.ga-summary p { margin: 0; overflow-wrap: anywhere; }
+.ga-chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; padding: 0; list-style: none; }
+.ga-chips li { max-width: 100%; border: 1px solid var(--pv-line); border-radius: 999px; padding: 4px 9px; overflow-wrap: anywhere; font-size: 13px; }
+.ga-detail { min-width: 0; }
+.ga-detail .works-list { padding-left: 22px; }
+.ga-state { padding: 28px 20px; border: 1px solid var(--pv-line); border-radius: 12px; background: var(--pv-paper); }
+.ga-state h1 { margin-top: 0; }
+body:has(.pv-region-header) #observablehq-main .ga-state a.atlas-btn--primary { border-color: var(--pv-ink); background: var(--pv-ink); color: var(--pv-paper); text-decoration: none; }
+@media (max-width: 640px) {
+  .ga-summary { grid-template-columns: minmax(0, 1fr); gap: 10px; margin: 18px 0 30px; }
+}
+/* Work links (DOI, open access, OpenAlex) sit apart, as in region drawers. */
+.ga-main .work-links { display: flex; flex-wrap: wrap; gap: 0.65rem; margin-top: 0.45rem; }

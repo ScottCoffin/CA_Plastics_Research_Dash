@@ -320,3 +320,4 @@ sessions and $0 incremental paid API/model or external-service spend.
 | 2026-11-28 | SITE-HARMONIZE plan | Codex Sol | Cross-cutting design plan, 35 slices | Accepted; defaults recorded | 1 session |
 | 2026-11-28 | UX-17 | gpt-6-luna (atlas2) | CI axe audit + baseline + workflow | Accepted; lead fixed the Lighthouse server step | 1 session |
 | 2026-11-28 | UXD scout + UXD-7 | gpt-6-luna | Check UXD-5/6/7, fix table dates | Accepted unchanged | 2 sessions |
+| 2026-11-28 | GX-4 | gpt-6-luna -> Codex Sol | Second failed review (unstyled stats, raw tag keys and ids, self link, shell mark) -> escalated per retry ladder | Sol fixed all five; lead added work-link spacing; accepted | 3 sessions |

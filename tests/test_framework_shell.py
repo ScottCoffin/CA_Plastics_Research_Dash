@@ -35,11 +35,19 @@ def test_nav_covers_the_classic_tabs() -> None:
     } <= set(check.config_pages())
 
 
+def test_global_author_page_is_registered_noindex_and_checked_in_build() -> None:
+    check = _load("check_at5")
+    page = (ROOT / "framework" / "src" / "author.md").read_text(encoding="utf-8")
+    assert "author.md" in check.GLOBAL_PAGES
+    assert 'content="noindex, nofollow"' in page
+
+
 def test_build_report_flags_external_hosts_and_root_paths(tmp_path: Path) -> None:
     check = _load("check_at5")
     for page in ["index", *check.config_pages()]:
         (tmp_path / f"{page}.html").parent.mkdir(parents=True, exist_ok=True)
         (tmp_path / f"{page}.html").write_text("<main>ok</main>", encoding="utf-8")
+    (tmp_path / "author.html").write_text("<main>author</main>", encoding="utf-8")
     (tmp_path / "california" / "about.html").write_text(
         '<link rel="stylesheet" href="https://fonts.googleapis.com/x">'
         '<script src="/_observablehq/client.js"></script>',
@@ -48,7 +56,8 @@ def test_build_report_flags_external_hosts_and_root_paths(tmp_path: Path) -> Non
     problems, payloads = check.build_report(tmp_path)
     assert any("fonts.googleapis.com" in p for p in problems)
     assert any("root-absolute" in p for p in problems)
-    assert set(payloads) == {"index", *check.config_pages()}
+    assert "author" in payloads
+    assert set(payloads) == {"index", *check.config_pages(), "author"}
 
 
 def test_preview_maps_app_to_dist_and_rest_to_site(tmp_path: Path) -> None:
