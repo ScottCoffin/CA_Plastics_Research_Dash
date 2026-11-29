@@ -13,7 +13,7 @@ them here.
 - Worker routing (owner standing rule, 2026-11-28; memory `route-workers-by-runtime`): delegate to
   Codex as much as possible. Default `gpt-6-luna` for Python, JS, CSS and Worker TS; Codex Sol (config
   default) for auth/security/data-rights work and pre-deploy reviews; `haiku-developer` only for steps
-  that need network or ignored local data (the Codex sandbox is offline). Up to 3 workers on disjoint
+  that need network or ignored local data (the Codex sandbox is offline). Up to 5 workers on disjoint
   files; review every Codex diff before committing. Codex runs from the worktree `C:\codexws\atlas`
   (branch `codex-ws`, outside the profile so esbuild can build): `codex exec --sandbox workspace-write
   -m gpt-6-luna -C 'C:\codexws\atlas'`. Briefs say: PowerShell, `$env:PYTHONPATH="C:\codexws\atlas\src"`,
@@ -134,7 +134,7 @@ Never open `data/`, `output/`, `scratch/`, `site/data/*.json`, `.playwright-cli/
   override A3's claims (owner 2026-11-18, A3-C1). A3 docs cite as (Authors Year).
 - Do not spawn workers for edits to one doc or one config file, `.agent/`
   updates, or commits. A cold worker re-reads context, so doing these inline is cheaper.
-- Run workers in parallel only on disjoint file sets, at most 3 at a time.
+- Run workers in parallel only on disjoint file sets, at most 5 at a time (owner, 2026-11-28).
 - `.agent/BUDGET.md` and `DELEGATION_PLAN.md` cover the completed Add-on A1
   Codex run (L1-L9). When a checkpoint uses workers, log one row per dispatch
   in `.agent/DELEGATION_LOG.md`.
