@@ -2,7 +2,28 @@
 // framework/src/components/graph_viewer_model.js; the DOM component is checked in a browser.
 import assert from "node:assert/strict";
 import {
+  BRIDGES,
+  bridgeScale,
+  continentLayout,
+  blendColour,
+  bridgeAll,
+  bridgeAuthors,
+  bridgeColour,
+  bridgeSentence,
+  communityPartners,
+  continentColour,
+  continentOf,
+  CONTINENTS,
+  networkSummary,
+  opennessFill,
+  summaryLines,
   buildAdjacency,
+  COMMUNITIES,
+  communityAggregate,
+  communityHiddenIds,
+  communityLabel,
+  communityStart,
+  topCommunityLinks,
   defaultMode,
   egoSelection,
   expandSelection,
@@ -48,7 +69,7 @@ import {
   visibleWorks,
   worksFilterDefaults
 } from "../framework/src/components/graph_viewer_model.js";
-import {OTHER, SECONDARY_ALL_PAIRS} from "../framework/src/components/shared/palette.js";
+import {OTHER, SECONDARY, SECONDARY_ALL_PAIRS} from "../framework/src/components/shared/palette.js";
 
 let passed = 0;
 const check = (name, fn) => {
@@ -481,9 +502,10 @@ check("focus: start positions are deterministic, centred and distinct", () => {
 });
 
 check("focus: default mode, prompt list and hash keys", () => {
-  assert.equal(defaultMode("authors", 20000, false), "focus");
+  assert.equal(defaultMode("authors", 20000, false), "communities");
+  assert.equal(defaultMode("authors", 20000, false, true), "focus");
   assert.equal(defaultMode("authors", 400, false), "whole");
-  assert.equal(defaultMode("authors", 400, true), "focus");
+  assert.equal(defaultMode("authors", 400, true), "communities");
   assert.equal(defaultMode("institutions", 20000, true), "whole");
   const nodes = Array.from({length: 15}, (_, i) => ({index: i, links: i % 5, works: i}));
   const top = mostConnected(nodes);
@@ -511,5 +533,168 @@ check("focus: expanded authors round-trip through the hash, capped and validated
   const many = Array.from({length: 40}, (_, i) => `A${i}`);
   assert.equal(parseGraphHash(formatHashFocus({graph: "authors", expanded: many}), "").expanded.length, 20);
 });
+
+// Communities 0 (a, b, c), 1 (d, e) and 2 (f), with weighted edges inside and between them.
+function communityFixture() {
+  const rows = [["a", "Ann Rochman", "CA", 5, 0], ["b", "Bo Lee", "CA", 4, 0], ["c", "Cy Diaz", "MX", 3, 0],
+    ["d", "Di Wu", "CN", 9, 1], ["e", "Ed Poe", "CN", 2, 1], ["f", "Flo Ng", null, 1, 2]];
+  const nodes = nodesFromRows({nodes: {fields: ["id", "display_name", "country_code", "works", "community"], rows}});
+  const edges = [[0, 1, 4], [1, 2, 1], [3, 4, 2], [0, 3, 3], [2, 3, 2], [4, 5, 7]]
+    .map(([source, target, weight]) => ({source, target, weight}));
+  return {nodes, adjacency: buildAdjacency(edges, nodes.length)};
+}
+
+check("communities: aggregation ranks by size, picks the hub and country, rolls up the rest", () => {
+  const {nodes, adjacency} = communityFixture();
+  const all = communityAggregate(nodes, adjacency, {top: 2});
+  assert.deepEqual(all.communities.map((c) => [c.id, c.size]), [[0, 3], [1, 2]]);
+  assert.deepEqual(all.rest, {communities: 1, authors: 1});
+  const [first, second] = all.communities;
+  assert.equal(first.hubName, "Bo Lee");  // inside weighted degree: Bo 5, Ann 4, Cy 1
+  assert.deepEqual(first.members, [1, 0, 2]);
+  assert.deepEqual(first.countries, [{code: "CA", count: 2}, {code: "MX", count: 1}]);
+  assert.equal(second.country, "CN");
+  assert.equal(second.hubName, "Di Wu");
+  assert.deepEqual(communityAggregate(nodes, adjacency, {top: 2}), all);
+  assert.equal(communityAggregate(nodes, adjacency).rest.communities, 0);
+});
+
+check("communities: links sum the weights between communities, top-k keeps the strongest", () => {
+  const {nodes, adjacency} = communityFixture();
+  const {links} = communityAggregate(nodes, adjacency);
+  assert.deepEqual(links, [[0, 1, 5], [1, 2, 7]]);  // 0-1: 3 + 2; 1-2: 7
+  assert.equal(communityAggregate(nodes, adjacency, {top: 2}).links.length, 1);
+  const many = [[0, 1, 9], [0, 2, 8], [0, 3, 7], [0, 4, 6], [1, 2, 1]];
+  const kept = topCommunityLinks(many, 3);
+  // 0-4 is outside community 0's top three but is community 4's only link, so it stays.
+  assert.deepEqual(kept.map((l) => `${l[0]}-${l[1]}`), ["0-1", "0-2", "0-3", "0-4", "1-2"]);
+  const tight = topCommunityLinks([[0, 1, 5], [0, 2, 4], [0, 3, 3], [1, 2, 2], [1, 3, 1], [2, 3, 1]], 1);
+  assert.deepEqual(tight.map((l) => `${l[0]}-${l[1]}`), ["0-1", "0-2", "0-3"]);
+  assert.deepEqual(topCommunityLinks([], 3), []);
+});
+
+check("communities: labels, spiral start and hidden ids", () => {
+  const {nodes, adjacency} = communityFixture();
+  const {communities} = communityAggregate(nodes, adjacency);
+  assert.equal(communities[0].label, "Lee · CA · 3 authors");
+  assert.equal(communities[2].label, "Ng · 1 author");
+  assert.equal(communityLabel({hubName: "", country: "NL", size: 529}), "NL · 529 authors");
+  const start = communityStart(150);
+  assert.deepEqual(communityStart(150), start);
+  assert.equal(new Set(start.map((p) => `${p.x.toFixed(6)},${p.y.toFixed(6)}`)).size, 150);
+  assert.ok(Math.hypot(start[0].x, start[0].y) < Math.hypot(start[149].x, start[149].y));
+  assert.deepEqual([...communityHiddenIds(nodes, 1)].sort(), ["a", "b", "c", "f"]);
+  assert.equal(COMMUNITIES.top, 150);
+  assert.equal(COMMUNITIES.linksPer, 3);
+});
+
+check("communities: hash keys m=communities and c=<id> round-trip", () => {
+  const hash = formatHashFocus({graph: "authors", mode: "communities", community: 12}, "gv.");
+  assert.deepEqual(parseGraphHash(hash, "gv."), {graph: "authors", mode: "communities", community: 12});
+  assert.equal(parseGraphHash("#gv.c=abc", "gv.").community, undefined);
+  assert.equal(parseGraphHash("#gv.c=-1", "gv.").community, undefined);
+  assert.equal(parseGraphHash("#gv.m=whole&gv.c=0", "gv.").community, 0);
+  assert.equal(formatHashFocus({graph: "authors", mode: "whole", community: 3}, "gv.", "#scope=world"), "#scope=world&gv.g=authors&gv.m=whole&gv.c=3");
+  assert.equal(defaultMode("authors", 20000, false), "communities");
+});
+
+
+check("communities: openness and partners come from all loaded links", () => {
+  const {nodes, adjacency} = communityFixture();
+  const {communities, links} = communityAggregate(nodes, adjacency);
+  // Community 0: inside a-b 4 and b-c 1 (5), outside a-d 3 and c-d 2 (5): openness 0.5.
+  assert.equal(communities[0].openness, 0.5);
+  // Community 1: inside d-e 2; outside 5 (to 0) and 7 (to 2): 12 / 14.
+  assert.ok(Math.abs(communities[1].openness - 12 / 14) < 1e-9);
+  assert.equal(communities[2].openness, 1);
+  assert.deepEqual(communityPartners(links, 1), [{rank: 2, weight: 7}, {rank: 0, weight: 5}]);
+  assert.deepEqual(communityPartners(links, 1, 1), [{rank: 2, weight: 7}]);
+  assert.equal(communities[0].dominant, true);  // CA is 2 of 3 authors
+  assert.equal(communities[2].dominant, false);  // no country recorded
+});
+
+check("bridges: country, community and participation measures", () => {
+  const {nodes, adjacency} = communityFixture();
+  const measures = bridgeAll(nodes, adjacency);
+  // Cy (index 2): co-authors Bo (CA, community 0, weight 1) and Di (CN, community 1, weight 2).
+  assert.equal(measures[2].countries, 2);
+  assert.equal(measures[2].communities, 2);
+  assert.ok(Math.abs(measures[2].participation - (1 - (1 / 9 + 4 / 9))) < 1e-9);
+  assert.equal(measures[2].otherCountryShare, 1);  // Cy is MX: both co-authors are in other countries
+  // Ann (index 0): Bo in community 0 (4), Di in community 1 (3).
+  assert.ok(Math.abs(measures[0].participation - (1 - (16 + 9) / 49)) < 1e-9);
+  assert.ok(Math.abs(measures[0].otherCountryShare - 3 / 7) < 1e-9);
+  // Ed (index 4): co-authors Di (CN) and Flo (no country): share is of known countries only.
+  assert.equal(measures[4].otherCountryShare, 0);
+  assert.equal(measures[5].otherCountryShare, null);  // Flo has no country
+  assert.equal(measures[5].participation, 0);
+  // Shared works abroad: Di 5, Ann 3, Cy 3 (Ann has more works), Bo 1, Ed 0, Flo 0.
+  assert.deepEqual(measures.map((m) => m.abroad), [3, 1, 3, 5, 0, 0]);
+  assert.deepEqual(bridgeAuthors(nodes, measures, 6, "abroad", 1), [3, 0, 2, 1, 4, 5]);
+  assert.deepEqual(bridgeAuthors(nodes, measures, 3, "spread", 1), [0, 2, 3]);  // 0.49, 0.44, 0.41
+  assert.deepEqual(bridgeAuthors(nodes, measures), []);  // nobody has 10 co-authors
+  assert.equal(BRIDGES.minLinks, 10);
+  assert.equal(bridgeScale(nodes, measures, 3, 1), 3);
+  assert.equal(bridgeSentence(measures[0]), "Co-authors in 2 countries; 43% of shared works with other countries.");
+  assert.equal(bridgeSentence({links: 0}), "No co-authors in this graph.");
+  assert.equal(bridgeSentence({links: 2, countries: 1, otherCountryShare: null}), "Co-authors in 1 country.");
+});
+
+check("bridges: colours, continents and the openness fill", () => {
+  assert.equal(continentOf("US"), "North America");
+  assert.equal(continentOf("de"), "Europe");
+  assert.equal(continentOf("ZA"), "Africa");
+  assert.equal(continentOf("BR"), "South America");
+  assert.equal(continentOf("NZ"), "Oceania");
+  assert.equal(continentOf("XX"), null);
+  assert.equal(continentColour("XX"), OTHER);
+  assert.notEqual(continentColour("US"), continentColour("DE"));
+  assert.equal(new Set(CONTINENTS.map((c) => continentColour({Europe: "FR", "North America": "US", Asia: "JP", Africa: "KE", "South America": "AR", Oceania: "AU"}[c]))).size, 6);
+  assert.equal(bridgeColour(40, 40), SECONDARY[1].toLowerCase());
+  assert.equal(bridgeColour(400, 40), SECONDARY[1].toLowerCase());
+  assert.notEqual(bridgeColour(0, 40), bridgeColour(40, 40));
+  assert.equal(blendColour("#000000", "#ffffff", 0.5), "#808080");
+  assert.equal(opennessFill("#0072B2", 1), "#0072b2");
+  assert.notEqual(opennessFill("#0072B2", 0), opennessFill("#0072B2", 1));
+});
+
+check("summary: shares inside a country and a community, silo authors", () => {
+  const {nodes, adjacency} = communityFixture();
+  const s = networkSummary(nodes, adjacency, 0.83);
+  // Weights: a-b 4 (CA/CA, same community), b-c 1 (CA/MX), d-e 2 (CN/CN, same), a-d 3 (CA/CN), c-d 2 (MX/CN), e-f 7 (CN/none).
+  assert.equal(s.linkWeight, 19);
+  assert.ok(Math.abs(s.insideCommunity - 7 / 19) < 1e-9);
+  assert.ok(Math.abs(s.insideCountry - 6 / 12) < 1e-9);  // known pairs: 4+1+2+3+2 = 12; same country 4+2
+  assert.equal(s.siloAuthors, 0);
+  assert.equal(s.modularity, 0.83);
+  assert.equal(networkSummary(nodes, adjacency).modularity, null);
+  const lines = summaryLines(s);
+  assert.equal(lines[0], "50% of shared works stay inside one country.");
+  assert.ok(lines.at(-1).includes("0.83"));
+  assert.equal(defaultMode("authors", 20000, false), "communities");
+  assert.equal(defaultMode("authors", 20000, false, true), "focus");
+  assert.equal(defaultMode("authors", 400, false, true), "whole");
+  assert.equal(defaultMode("authors", 400, true), "communities");
+});
+
+
+check("communities: continent layout clumps each continent around its own anchor", () => {
+  const countries = ["US", "DE", "FR", "CN", "JP", "US", "BR", "ZZ", "AU", "KE", "GB", "IN"];
+  const communities = countries.map((country, rank) => ({country, rank}));
+  const a = continentLayout(communities, 1.6);
+  assert.deepEqual(continentLayout(communities, 1.6), a);
+  assert.equal(a.positions.length, 12);
+  assert.ok(a.positions.every((p) => Number.isFinite(p.x) && Number.isFinite(p.y)));
+  assert.deepEqual(a.anchors.map((x) => x.name).sort(), ["Africa", "Asia", "Europe", "North America", "Oceania", "Other", "South America"]);
+  const europe = a.anchors.find((x) => x.name === "Europe");
+  const asia = a.anchors.find((x) => x.name === "Asia");
+  assert.ok(asia.x - europe.x > 3, "continents sit far apart");
+  const near = (index, anchor) => Math.hypot(a.positions[index].x - anchor.x, a.positions[index].y - anchor.y);
+  assert.ok(near(1, europe) < 1 && near(2, europe) < 1 && near(10, europe) < 1);  // DE, FR, GB
+  assert.ok(near(3, europe) > 3);  // CN is not near Europe
+  const wide = continentLayout(communities, 2.4).anchors.find((x) => x.name === "Asia").x;
+  assert.ok(wide > asia.x);  // a wider stage spreads the anchors
+});
+
 
 console.log(`framework graph viewer runtime: ${passed} checks passed`);

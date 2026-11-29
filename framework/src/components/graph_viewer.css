@@ -399,3 +399,30 @@
 .gv-focus-note { margin: 8px 0 0; font-size: 14px; }
 .gv-focus-actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
 .gv-focus-actions .gv-muted { flex-basis: 100%; margin: 0; }
+
+/* Community map (authors): ranked list on phone, notice while one community is shown alone. */
+.gv-filter-note { margin: 8px 0 0; font-size: 14px; }
+.gv-community-list {
+  margin: 0;
+  padding: 8px 12px 8px 32px;
+  max-height: 32rem;
+  overflow-y: auto;
+  border: 1px solid var(--pv-line);
+}
+.gv-community-list li { margin: 4px 0; }
+.gv-community-list .gv-link[aria-pressed="true"] { font-weight: 700; }
+
+/* Silos and bridges: the summary above the authors graph and the ranked bridge list. */
+.gv-summary {
+  margin: 0 0 12px;
+  padding: 12px;
+  border: 1px solid var(--pv-line);
+  background: var(--pv-paper);
+}
+.gv-summary__title { margin: 0 0 6px; font-size: 1rem; }
+.gv-summary__list { margin: 0 0 6px; padding-left: 20px; }
+.gv-summary .gv-muted { margin: 0; }
+.gv-bridge-list { margin: 0; padding-left: 28px; }
+.gv-bridge-list li { margin: 4px 0; }
+.gv-bridge-sort { display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0 8px; }
+.gv-bridge-sort .gv-button[aria-pressed="true"] { background: var(--pv-ink); color: var(--pv-paper); }

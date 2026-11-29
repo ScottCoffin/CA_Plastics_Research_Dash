@@ -10,9 +10,26 @@ import Graph from "npm:graphology@0.26.0";
 import Sigma from "npm:sigma@3.0.3";
 import forceAtlas2 from "npm:graphology-layout-forceatlas2@0.10.1";
 import {formatCount, globalDataUrl} from "./atlas.js";
-import {CHROME} from "./shared/palette.js";
+import {CHROME, OTHER, SECONDARY} from "./shared/palette.js";
 import {
+  bridgeAll,
+  bridgeAuthors,
+  bridgeColour,
+  bridgeScale,
+  BRIDGES,
+  bridgeSentence,
+  continentLayout,
   buildAdjacency,
+  COMMUNITIES,
+  communityPartners,
+  continentColour,
+  continentOf,
+  CONTINENTS,
+  networkSummary,
+  opennessFill,
+  summaryLines,
+  communityAggregate,
+  communityHiddenIds,
   colourGroups,
   colourOf,
   defaultMode,
@@ -52,6 +69,7 @@ import {
   strongestNeighbourIds,
   SEARCH_LIMIT,
   TABLE_LIMIT,
+  topCommunityLinks,
   topNeighbours,
   topSteps,
   usePhone,
@@ -116,6 +134,7 @@ function shell(name, phone, withNote) {
 ${withNote ? `<div class="gv-head">
   <p class="gv-note"><span class="gv-badge">Unscreened search hits</span> <span data-gv="note"></span></p>
 </div>` : ""}
+${name === "authors" ? '<section class="gv-summary" data-gv="summary" aria-label="How these authors collaborate" hidden></section>' : ""}
 <div class="gv-toolbar">
   <div class="gv-search">
     <label class="gv-label" for="${id}-search">Find a name</label>
@@ -126,6 +145,7 @@ ${withNote ? `<div class="gv-head">
   <div class="gv-controls">
     ${modeSupported(name) ? `<div class="gv-mode" role="group" aria-label="View">
       <button class="gv-button" type="button" data-gv="mode-focus" aria-pressed="false">Focus</button>
+      <button class="gv-button" type="button" data-gv="mode-communities" aria-pressed="false">Communities</button>
       <button class="gv-button" type="button" data-gv="mode-whole" aria-pressed="false">Whole network</button>
     </div>` : ""}
     <label class="gv-label" for="${id}-colour">Colour by</label>
@@ -148,6 +168,8 @@ ${name === "works" ? showMarkup(id) : ""}
       <ul class="gv-focus-prompt__list" data-gv="focus-starts"></ul>
     </div>
     <p class="gv-focus-note" data-gv="focus-note" hidden></p>
+    <div class="gv-filter-note" data-gv="filter-note" hidden></div>
+    <ol class="gv-community-list" data-gv="community-list" aria-label="Communities, largest first" hidden></ol>
     <div class="gv-legend" data-gv="legend"></div>
   </div>
   <aside class="gv-details" aria-labelledby="${id}-details-title" data-gv="details">
@@ -199,8 +221,9 @@ export function mountGraph(root, options = {}) {
     filter: q("filter"), tableCount: q("table-count"), sortRow: q("sort-row"), rows: q("rows"),
     topRange: q("top-range"), topLabel: q("top-label"), yearFrom: q("year-from"), yearTo: q("year-to"),
     showReset: q("show-reset"), showSummary: q("show-summary"),
-    modeFocus: q("mode-focus"), modeWhole: q("mode-whole"), prompt: q("focus-prompt"),
-    starts: q("focus-starts"), focusNote: q("focus-note")
+    modeFocus: q("mode-focus"), modeWhole: q("mode-whole"), modeCommunities: q("mode-communities"),
+    prompt: q("focus-prompt"), starts: q("focus-starts"), focusNote: q("focus-note"),
+    filterNote: q("filter-note"), communityList: q("community-list"), summary: q("summary")
   };
   const initial = parseGraphHash(window.location.hash, prefix);
   // The hash belongs to a viewer whose graph matches it (or to a page with no graph named).
@@ -214,6 +237,12 @@ export function mountGraph(root, options = {}) {
   let focusFull = false;
   let focusGraph = null;
   let expandedIds = [];  // authors whose co-authors were added with Expand, in order
+  let communityData = null;  // communityAggregate result, built on first use (authors only)
+  let communityGraph = null;
+  let communityFilter = null;  // community id shown alone in the whole network, or null
+  let bridgeSort = "abroad";  // "Bridge authors" ranking: "abroad" or "spread"
+  let bridgeRef = null;  // shared works abroad that earns the full accent in Colour by Bridging
+  let bridgeData = null;  // bridgeAll result per node index, built on first use (authors only)
   let focusStrong = new Set();  // the focus author's strongest co-authors: always labelled
   let renderer = null;
   let camera = null;
@@ -292,7 +321,8 @@ export function mountGraph(root, options = {}) {
     const shared = {graph: name, node: selectedId};
     const stateOut = !modeSupported(name) ? {...shared, zoom: state.ratio, x: state.x, y: state.y}
       : mode === "focus" ? {...shared, mode, focus: focusId, expanded: expandedIds}
-        : {...shared, mode, zoom: state.ratio, x: state.x, y: state.y};
+        : mode === "communities" ? {graph: name, mode, community: selectedCommunity()?.id}
+          : {...shared, mode, community: communityFilter ?? undefined, zoom: state.ratio, x: state.x, y: state.y};
     let hash = formatGraphHash(stateOut, prefix, window.location.hash);
     if (worksState) hash = formatWorksFilter(worksState, prefix, hash, worksDefaults);
     if (hash === window.location.hash) return;
@@ -317,6 +347,14 @@ export function mountGraph(root, options = {}) {
   // focus: move focus to the details heading (keyboard and search selections); pointer clicks on the
   // canvas leave focus where it is. The live region announces each change of selection.
   function updateActiveNode(id) {
+    if (mode === "communities") {
+      const known = id !== null && view?.hasNode(id);
+      activeNeighbourIds = known ? new Set(view.neighbors(id)) : new Set();
+      activeMaxWeight = known ? view.edges(id).reduce((max, edge) => Math.max(max, view.getEdgeAttribute(edge, "raw")), 0) : 0;
+      labelledNeighbourIds = new Set(activeNeighbourIds);
+      renderer?.refresh();
+      return;
+    }
     activeNeighbourIds = id === null || !view?.hasNode(id) ? new Set() : new Set(view.neighbors(id));
     activeMaxWeight = id === null
       ? 0
@@ -338,11 +376,13 @@ export function mountGraph(root, options = {}) {
   }
 
   function highlightHover(id) {
+    if (id !== null && mode === "communities" && view?.getNodeAttribute(id, "anchor")) return;
     hoveredId = id;
     updateActiveNode(hoveredId ?? selectedId);
   }
 
   function select(id, {focus = false, fit = true} = {}) {
+    if (mode === "communities") return selectCommunity(id, {focus});
     if (id !== null && !(graph && graph.hasNode(id))) return false;
     const changed = id !== selectedId;
     if (mode === "focus" && id !== null && !view.hasNode(id)) setFocus(id);
@@ -372,6 +412,8 @@ export function mountGraph(root, options = {}) {
   function resetView() {
     select(null);
     if (mode === "focus") fitFocus();
+    else if (mode === "communities") fitCommunities();
+    else if (communityFilter !== null) fitCommunityMembers();
     else moveCamera({...HOME_VIEW}, 300);
   }
 
@@ -401,6 +443,13 @@ export function mountGraph(root, options = {}) {
   function nodeReducer(id, data) {
     if (hiddenIds.has(id)) return {...data, hidden: true};
     const activeId = hoveredId ?? selectedId;
+    if (mode === "communities") {
+      if (data.anchor) return {...data, label: data.name, forceLabel: true, zIndex: 3};
+      if (activeId === null) return {...data, label: data.name, forceLabel: (data.rank ?? 99) < 20, zIndex: 1};
+      if (id === activeId) return selectionNodeStyle(data, "selected");
+      if (activeNeighbourIds.has(id)) return selectionNodeStyle(data, "neighbour", {forceLabel: true});
+      return selectionNodeStyle(data, "distant");
+    }
     if (mode === "focus") {
       return id === activeId || id === focusId
         ? selectionNodeStyle(data, "selected")
@@ -413,9 +462,16 @@ export function mountGraph(root, options = {}) {
   }
 
   function edgeReducer(id, data) {
+    if (mode === "communities") {
+      const active = hoveredId ?? selectedId;
+      if (active === null) return data;
+      if (!view.extremities(id).includes(active)) return {...data, hidden: true};
+      return {...data, color: CHROME.text, size: selectedEdgeSize(data.raw, activeMaxWeight), zIndex: 1};
+    }
     if (mode === "focus") {
       const active = hoveredId ?? selectedId;
-      return active !== null && view.extremities(id).includes(active) ? {...data, color: CHROME.text, zIndex: 1} : data;
+      return active !== null && view.extremities(id).includes(active)
+        ? {...data, color: data.cross ? data.color : CHROME.text, zIndex: 1} : data;
     }
     if (!hiddenIds.size && selectedId === null && hoveredId === null) return data;
     const [a, b] = view.extremities(id);
@@ -510,21 +566,146 @@ export function mountGraph(root, options = {}) {
     syncShowControls();
   }
 
+  // "Colour by" choices per view (authors). The first entry is the default for that view.
+  const COLOUR_CHOICES = {
+    communities: [["continent", "Continent of main country"], ["country", "Main country"]],
+    focus: [["reach", "Same or other country"], ["community", "Collaboration community"], ["country", "Primary country"]],
+    whole: [["community", "Collaboration community"], ["country", "Primary country"], ["bridging", "Bridging"]]
+  };
+
+  const bridges = () => (bridgeData ??= bridgeAll(nodes, adjacency));
+
+  function syncColourOptions() {
+    if (name !== "authors") return;
+    ui.colour.replaceChildren(...COLOUR_CHOICES[mode].map(([value, label]) => el("option", {value}, label)));
+    ui.colour.value = colourMode;
+  }
+
   function nodeColour(node) {
     if (colourMode === "country") return colourOf(colours.colours, node.country);
+    if (colourMode === "continent") return continentColour(node.country);
+    if (colourMode === "bridging") return bridgeColour(bridges()[node.index].abroad, bridgeRef ??= bridgeScale(nodes, bridges()));
+    if (colourMode === "reach") {
+      const own = byId.get(focusId)?.country ?? null;
+      if (!node.country || !own) return OTHER;
+      return node.country === own ? SECONDARY[0] : SECONDARY[1];
+    }
     return colourOf(colours.colours, node.community);
   }
 
+  // A community dot takes its continent (or main country) colour, faded toward the page when few of its
+  // links leave the community.
+  function communityColour(community) {
+    const base = colourMode === "country" ? colourOf(colours.colours, community.country) : continentColour(community.country);
+    return opennessFill(base, community.openness);
+  }
+
   function applyColours() {
-    const keys = nodes.map((node) => (colourMode === "country" ? node.country : node.community));
-    colours = colourGroups(keys);
-    for (const node of nodes) graph.setNodeAttribute(node.id, "color", nodeColour(node));
-    if (focusGraph) focusGraph.forEachNode((key) => focusGraph.setNodeAttribute(key, "color", nodeColour(byId.get(key))));
+    if (colourMode === "country" || colourMode === "community") {
+      colours = colourGroups(nodes.map((node) => (colourMode === "country" ? node.country : node.community)));
+    }
+    if (mode === "whole" || !modeSupported(name)) {
+      for (const node of nodes) graph.setNodeAttribute(node.id, "color", nodeColour(node));
+    }
+    if (communityGraph && mode === "communities") {
+      communityGraph.forEachNode((key, attributes) => {
+        if (!attributes.anchor) communityGraph.setNodeAttribute(key, "color", communityColour(communityData.communities[attributes.rank]));
+      });
+    }
+    if (focusGraph && mode === "focus") focusGraph.forEachNode((key) => focusGraph.setNodeAttribute(key, "color", nodeColour(byId.get(key))));
     renderLegend();
     renderer?.refresh();
   }
 
+  function setColourMode(value) {
+    const choices = name === "authors" ? COLOUR_CHOICES[mode] : [["community"], ["country"]];
+    colourMode = choices.some(([key]) => key === value) ? value : choices[0][0];
+    if (name === "authors") ui.colour.value = colourMode;
+    applyColours();
+  }
+
+  function legendSwatches(title, rows) {
+    const list = el("ul", {class: "gv-legend__list", "aria-label": `${title} colours`});
+    for (const [colour, text] of rows) {
+      const li = el("li", {class: "gv-legend__item"});
+      const swatch = el("span", {class: "gv-swatch", "aria-hidden": "true"});
+      swatch.style.background = colour;
+      li.append(swatch, el("span", {}, text));
+      list.append(li);
+    }
+    return [el("p", {class: "gv-legend__title"}, title), list];
+  }
+
+  function dotSizeKey(title, values, top, label) {
+    const sizeKey = el("ul", {class: "gv-size-key", "aria-label": "Dot size key"});
+    for (const value of values) {
+      const size = nodeSize(value, top) + (mode === "communities" ? 3 : 0);
+      const li = el("li", {class: "gv-size-key__item"});
+      const dot = el("span", {class: "gv-size-key__dot", "aria-hidden": "true"});
+      dot.style.width = `${size * 2}px`;
+      dot.style.height = `${size * 2}px`;
+      li.append(dot, el("span", {}, label(value)));
+      sizeKey.append(li);
+    }
+    return [el("p", {class: "gv-legend__title"}, title), sizeKey];
+  }
+
   function renderLegend() {
+    if (name === "authors" && mode === "communities" && communityData) return renderCommunityLegend();
+    if (name === "authors" && colourMode === "bridging") return renderBridgeLegend();
+    if (name === "authors" && mode === "focus" && colourMode === "reach") return renderReachLegend();
+    renderStandardLegend();
+  }
+
+  function renderCommunityLegend() {
+    const cs = communityData.communities;
+    let rows;
+    let title;
+    if (colourMode === "country") {
+      title = "Main country";
+      rows = colours.legend.slice(0, 8).map((row) => [row.colour, `Country ${row.key}`]);
+    } else {
+      title = "Continent of the community's main country";
+      const present = CONTINENTS.filter((c) => cs.some((x) => continentOf(x.country) === c));
+      rows = present.map((c) => [continentColour(cs.find((x) => continentOf(x.country) === c).country),
+        `${c} (${cs.filter((x) => continentOf(x.country) === c).length})`]);
+      if (cs.some((x) => !continentOf(x.country))) rows.push([OTHER, `Not recorded (${cs.filter((x) => !continentOf(x.country)).length})`]);
+    }
+    const openness = [[opennessFill(CHROME.axis, 0), "Closed: its shared works stay inside the community"],
+      [opennessFill(CHROME.axis, 0.5), "In between"],
+      [opennessFill(CHROME.axis, 1), "Open: many shared works are with other communities"]];
+    const top = cs.reduce((max, c) => Math.max(max, c.size), 0);
+    const sizes = [cs.at(-1)?.size ?? 1, Math.max(1, Math.round(top / 4)), top];
+    ui.legend.replaceChildren(
+      ...legendSwatches(title, rows),
+      ...legendSwatches("Fill: how open the community is", openness),
+      ...dotSizeKey("Dot size: authors in the community", sizes, top, authorsText));
+  }
+
+  function renderBridgeLegend() {
+    const top = maxWorks(nodes, name);
+    const ref = (bridgeRef ??= bridgeScale(nodes, bridges()));
+    ui.legend.replaceChildren(
+      ...legendSwatches("Bridging: shared works with authors in other countries", [
+        [bridgeColour(0, ref), "Few or none (silo)"],
+        [bridgeColour(ref * 0.4, ref), "Some"],
+        [bridgeColour(ref, ref), `${formatCount(ref)} or more (the level of the top ${BRIDGES.list} bridge authors)`]]),
+      ...dotSizeKey("Dot size: works", [1, Math.max(1, Math.round(top / 10)), top], top, formatWorks));
+  }
+
+  function renderReachLegend() {
+    const own = byId.get(focusId);
+    const top = maxWorks(nodes, name);
+    const rows = [[SECONDARY[0], own?.country ? `Same country as ${own.name} (${own.country})` : "Same country"],
+      [SECONDARY[1], "A different country"], [OTHER, "Country not recorded"]];
+    ui.legend.replaceChildren(
+      ...legendSwatches("Country compared with the focus author", rows),
+      el("p", {class: "gv-legend__title"}, "Lines"),
+      el("p", {class: "gv-muted"}, "Orange lines join authors in different countries; grey lines join authors in the same country."),
+      ...dotSizeKey("Dot size: works", [1, Math.max(1, Math.round(top / 10)), top], top, formatWorks));
+  }
+
+  function renderStandardLegend() {
     const legend = ui.legend;
     legend.replaceChildren();
     const title = colourMode === "country" ? "Primary country" : name === "works" ? "Topic community" : "Collaboration community";
@@ -567,11 +748,13 @@ export function mountGraph(root, options = {}) {
   function renderDetails() {
     const body = ui.detailsBody;
     body.replaceChildren();
+    if (mode === "communities") { renderCommunityDetails(); return; }
     const node = selectedId === null ? null : byId.get(selectedId);
     const heading = ui.detailsTitle;
     if (!node) {
       heading.textContent = "Selected";
       body.append(el("p", {}, "Select a dot on the graph, search for a name, or pick a row in the table."));
+      if (name === "authors" && mode === "whole" && communityFilter === null) renderBridgeList(body);
       return;
     }
     heading.textContent = node.name;
@@ -592,6 +775,13 @@ export function mountGraph(root, options = {}) {
       }
     }
     detailRow(dl, "Community", node.community === null ? "Not assigned" : `Community ${Number(node.community) + 1}`);
+    if (name === "authors") {
+      const m = bridges()[node.index];
+      detailRow(dl, "Reach", bridgeSentence(m));
+      detailRow(dl, "Co-author communities", String(m.communities));
+      detailRow(dl, "Shared works abroad", formatCount(m.abroad));
+      detailRow(dl, "Spread over communities", `${m.participation.toFixed(2)} (0 = all co-authors in one community)`);
+    }
     body.append(dl);
 
     const links = el("ul", {class: "gv-links"});
@@ -622,6 +812,39 @@ export function mountGraph(root, options = {}) {
       li.append(button, el("span", {class: "gv-muted"}, ` ${label}`));
       list.append(li);
     }
+    body.append(list);
+  }
+
+  // The authors who dominate international collaboration (or, by the second sort, whose co-authors spread most
+  // evenly over communities). Needs at least BRIDGES.minLinks co-authors. Each name opens that author in Focus.
+  function renderBridgeList(body) {
+    const ids = bridgeAuthors(nodes, bridges(), BRIDGES.list, bridgeSort);
+    body.append(el("h3", {class: "gv-subhead"}, "Bridge authors"));
+    const sorts = el("div", {class: "gv-bridge-sort", role: "group", "aria-label": "Rank bridge authors by"});
+    for (const [value, label] of [["abroad", "Most shared works abroad"], ["spread", "Most evenly spread"]]) {
+      const button = el("button", {class: "gv-button", type: "button", "data-gv": `bridge-sort-${value}`, "aria-pressed": String(bridgeSort === value)}, label);
+      button.addEventListener("click", () => { bridgeSort = value; renderDetails(); }, {signal});
+      sorts.append(button);
+    }
+    body.append(sorts);
+    body.append(el("p", {class: "gv-muted"}, bridgeSort === "abroad"
+      ? `Shared works with authors in other countries, for authors with at least ${BRIDGES.minLinks} co-authors in this graph. Select a name to open Focus view.`
+      : `How evenly co-authors are spread over communities, for authors with at least ${BRIDGES.minLinks} co-authors in this graph. Select a name to open Focus view.`));
+    const list = el("ol", {class: "gv-bridge-list"});
+    for (const index of ids) {
+      const node = nodes[index];
+      const m = bridges()[index];
+      const li = el("li");
+      const button = el("button", {class: "gv-link", type: "button", "data-gv": "bridge-author"}, node.name);
+      button.addEventListener("click", () => { returnFocus = button; openFocusOn(node.id); }, {signal});
+      const countries = `${m.countries} ${m.countries === 1 ? "country" : "countries"}`;
+      const text = bridgeSort === "abroad"
+        ? ` ${formatCount(m.abroad)} shared works abroad \u00b7 ${countries}`
+        : ` ${m.participation.toFixed(2)} spread \u00b7 ${formatCount(m.abroad)} shared works abroad \u00b7 ${countries}`;
+      li.append(button, el("span", {class: "gv-muted"}, text));
+      list.append(li);
+    }
+    if (!ids.length) body.append(el("p", {class: "gv-muted"}, "No author has that many co-authors in this graph."));
     body.append(list);
   }
 
@@ -682,12 +905,11 @@ export function mountGraph(root, options = {}) {
   function setTable(show) {
     tableShown = show;
     ui.table.hidden = !show;
-    ui.stage.hidden = show;
+    syncStage();
     if (view) updatePrompt();
     ui.tableToggle.setAttribute("aria-expanded", String(show));
     ui.tableToggle.textContent = show ? "Show the graph" : "Show as table";
     if (show) renderTableRows();
-    else if (renderer) renderer.resize();
   }
 
   // Search: type-ahead over the node names; a chosen name is selected and brought to the centre.
@@ -709,6 +931,7 @@ export function mountGraph(root, options = {}) {
   function chooseFromSearch(id) {
     ui.results.hidden = true;
     returnFocus = ui.search;
+    if (mode === "communities") { openFocusOn(id); return; }
     if (mode === "focus") setFocus(id);
     select(id, {focus: true});
   }
@@ -721,9 +944,10 @@ export function mountGraph(root, options = {}) {
     renderer?.setGraph(view);
     // The focus graph is small, so sigma's label grid can be gentler than for the whole network.
     if (renderer) {
-      renderer.setSetting("labelDensity", mode === "focus" ? 0.5 : 0.07);
-      renderer.setSetting("labelGridCellSize", mode === "focus" ? 85 : 70);
-      renderer.setSetting("labelRenderedSizeThreshold", mode === "focus" ? 0 : 6);
+      const small = mode !== "whole";
+      renderer.setSetting("labelDensity", mode === "communities" ? 0.3 : small ? 0.5 : 0.07);
+      renderer.setSetting("labelGridCellSize", mode === "communities" ? 110 : small ? 85 : 70);
+      renderer.setSetting("labelRenderedSizeThreshold", small ? 0 : 6);
     }
   }
 
@@ -752,7 +976,11 @@ export function mountGraph(root, options = {}) {
       });
     });
     for (const [a, b, weight] of edges) {
-      g.addEdge(nodes[a].id, nodes[b].id, {size: selectedEdgeSize(weight, heaviest) * 0.7, color: CHROME.axis, weight});
+      // Links between authors in different countries get their own colour and a heavier line.
+      const cross = Boolean(nodes[a].country && nodes[b].country && nodes[a].country !== nodes[b].country);
+      g.addEdge(nodes[a].id, nodes[b].id, {
+        size: selectedEdgeSize(weight, heaviest) * (cross ? 1 : 0.7), color: cross ? SECONDARY[1] : CHROME.axis, weight, cross
+      });
     }
     if (g.order > 1) {
       forceAtlas2.assign(g, {
@@ -808,6 +1036,7 @@ export function mountGraph(root, options = {}) {
     showFocusGraph(buildFocusGraph(focusIndices));
     updatePrompt();
     updateFocusNote();
+    if (renderer && colourMode === "reach") renderLegend();
     fitFocus();
     return true;
   }
@@ -847,12 +1076,249 @@ export function mountGraph(root, options = {}) {
     }
   }
 
-  function setMode(next) {
+  // Community map (docs/EVIDENCE_MAP_IA.md section 10, item 2), authors only. One dot per community
+  // (top 150 by authors), linked by the summed shared works between communities; each community keeps
+  // its strongest three links. Laid out with forceAtlas2 in the browser from a deterministic spiral.
+  function ensureCommunityGraph() {
+    if (communityGraph) return communityGraph;
+    communityData = communityAggregate(nodes, adjacency);
+    const {communities, links} = communityData;
+    const g = new Graph({type: "undirected", multi: false, allowSelfLoops: false});
+    const biggest = communities.reduce((max, c) => Math.max(max, c.size), 0);
+    const aspect = (ui.stage.clientWidth || 1) / (ui.stage.clientHeight || 1);
+    const {positions, anchors} = continentLayout(communities, aspect);
+    communities.forEach((c, i) => {
+      g.addNode(`c${c.id}`, {
+        x: positions[i].x, y: positions[i].y, size: nodeSize(c.size, biggest) + 3,
+        color: communityColour(c), name: c.label, label: c.label, rank: i
+      });
+    });
+    // Continent names: tiny page-coloured dots whose labels are always drawn.
+    for (const anchor of anchors) {
+      g.addNode(`a:${anchor.name}`, {x: anchor.x, y: anchor.y, size: 0.5, color: CHROME.page, name: anchor.name.toUpperCase(),
+        label: anchor.name.toUpperCase(), anchor: true});
+    }
+    const kept = new Set(topCommunityLinks(links, COMMUNITIES.linksPer));
+    const heaviest = [...kept].reduce((max, link) => Math.max(max, link[2]), 0);
+    for (const link of kept) {
+      g.addEdge(`c${communities[link[0]].id}`, `c${communities[link[1]].id}`,
+        {size: selectedEdgeSize(link[2], heaviest) * 0.7, color: CHROME.axis, weight: Math.log1p(link[2]), raw: link[2]});
+    }
+    communityGraph = g;
+    return g;
+  }
+
+  const selectedCommunity = () => (mode === "communities" && selectedId !== null && communityGraph?.hasNode(selectedId)
+    ? communityData.communities[communityGraph.getNodeAttribute(selectedId, "rank")]
+    : null);
+
+  function selectCommunity(key, {focus = false} = {}) {
+    if (key !== null && !(communityGraph && communityGraph.hasNode(key) && !communityGraph.getNodeAttribute(key, "anchor"))) return false;
+    const changed = key !== selectedId;
+    selectedId = key;
+    hoveredId = null;
+    updateActiveNode(selectedId);
+    renderDetails();
+    renderCommunityList();
+    if (changed) {
+      const community = selectedCommunity();
+      ui.announce.textContent = community ? `Selected community: ${community.label}.` : "Selection cleared.";
+    }
+    if (focus && key !== null) ui.detailsTitle.focus();
+    scheduleHash();
+    return true;
+  }
+
+  function fitCommunities() {
+    if (!renderer || mode !== "communities" || !view?.order || ui.stage.hidden) return;
+    renderer.refresh();
+    const points = view.nodes().map((key) => renderer.getNodeDisplayData(key)).filter(Boolean);
+    const fit = fitCameraToPoints(points, ui.stage.clientWidth, ui.stage.clientHeight, 0.12);
+    if (fit) camera.setState({...fit, angle: 0});
+  }
+
+  const membersOf = (id) => nodes.filter((node) => node.community === id);
+  const communityHasMembers = (id) => Number.isInteger(id) && nodes.some((node) => node.community === id);
+
+  function fitCommunityMembers() {
+    if (!renderer || communityFilter === null || ui.stage.hidden) return;
+    renderer.refresh();
+    const points = membersOf(communityFilter).map((node) => renderer.getNodeDisplayData(node.id)).filter(Boolean);
+    const fit = fitCameraToPoints(points, ui.stage.clientWidth, ui.stage.clientHeight, 0.1);
+    if (fit) moveCamera({...fit, angle: 0});
+  }
+
+  // Labels for the whole network: the biggest authors overall, or the biggest inside the shown community.
+  function setLabels(indices) {
+    for (const node of nodes) graph.setNodeAttribute(node.id, "label", indices.has(node.index) ? node.name : undefined);
+  }
+
+  function clearCommunityFilter() {
+    if (communityFilter === null) return;
+    communityFilter = null;
+    hiddenIds = new Set();
+    setLabels(labelSet);
+    renderer?.refresh();
+    renderTableRows();
+    if (root.dataset.state === "ready") setStatus(`${formatCount(nodes.length)} authors and ${formatCount(graph.size)} links.`);
+  }
+
+  // Shows one community alone in the whole network (the hiddenIds mechanism the works filter uses).
+  function showCommunity(id, {fit = true} = {}) {
+    if (!communityHasMembers(id)) return false;
+    if (mode !== "whole") setMode("whole", {keepFilter: true});
+    if (selectedId !== null) select(null);
+    communityFilter = id;
+    hiddenIds = communityHiddenIds(nodes, id);
+    const members = membersOf(id);
+    const labelled = [...members].sort((a, b) => (b.works - a.works) || (a.index - b.index))
+      .slice(0, phone ? LABEL_COUNT.phone : LABEL_COUNT.desktop);
+    setLabels(new Set(labelled.map((node) => node.index)));
+    renderer?.refresh();
+    if (fit) fitCommunityMembers();
+    renderTableRows();
+    updateFilterNote();
+    renderDetails();
+    const text = `Showing community ${id + 1}: ${formatCount(members.length)} authors.`;
+    setStatus(text);
+    ui.announce.textContent = text;
+    scheduleHash();
+    return true;
+  }
+
+  function updateFilterNote() {
+    const show = mode === "whole" && communityFilter !== null;
+    ui.filterNote.hidden = !show;
+    ui.filterNote.replaceChildren();
+    if (!show) return;
+    const entry = communityData?.communities.find((c) => c.id === communityFilter);
+    const label = entry ? entry.label : `Community ${communityFilter + 1}`;
+    const button = el("button", {class: "gv-button", type: "button", "data-gv": "clear-filter"}, "Show the whole network");
+    button.addEventListener("click", () => {
+      clearCommunityFilter();
+      updateFilterNote();
+      camera.setState({...HOME_VIEW});
+      renderDetails();
+      scheduleHash();
+    }, {signal});
+    ui.filterNote.append(el("span", {}, `Showing only this community: ${label}. `), button);
+  }
+
+  // Authors only: leave the community map and open one author's Focus view.
+  function openFocusOn(id) {
+    if (!byId.has(id)) return;
+    returnFocus = null;
+    setMode("focus");
+    select(id, {focus: true});
+  }
+
+  function syncStage() {
+    const listOnly = phone && mode === "communities";
+    ui.stage.hidden = tableShown || listOnly;
+    ui.communityList.hidden = tableShown || !listOnly;
+    if (!ui.stage.hidden && renderer) { renderer.resize(); renderer.refresh(); }
+  }
+
+  const authorsText = (n) => `${formatCount(n)} ${n === 1 ? "author" : "authors"}`;
+
+  // The ranked list: the phone's whole Communities view (no canvas).
+  function renderCommunityList() {
+    if (!communityData) return;
+    ui.communityList.replaceChildren();
+    for (const c of communityData.communities) {
+      const key = `c${c.id}`;
+      const li = el("li");
+      const button = el("button", {class: "gv-link", type: "button", "aria-pressed": String(key === selectedId)}, c.label);
+      button.addEventListener("click", () => { returnFocus = button; selectCommunity(key, {focus: true}); }, {signal});
+      li.append(button);
+      ui.communityList.append(li);
+    }
+    const {rest} = communityData;
+    if (rest.communities) {
+      ui.communityList.append(el("li", {class: "gv-muted"}, `Smaller communities: ${formatCount(rest.communities)} communities, ${authorsText(rest.authors)}.`));
+    }
+  }
+
+  function renderCommunityDetails() {
+    const body = ui.detailsBody;
+    const heading = ui.detailsTitle;
+    const community = selectedCommunity();
+    if (!community) {
+      heading.textContent = "Communities";
+      body.append(el("p", {}, `Each dot is one collaboration community, sized by authors. A line joins communities whose authors share the most works. Select a community to see its authors.`));
+      const {rest, communities} = communityData;
+      if (rest.communities) {
+        body.append(el("h3", {class: "gv-subhead"}, "Smaller communities"));
+        body.append(el("p", {}, `${formatCount(rest.communities)} more communities with ${authorsText(rest.authors)} in total are not drawn. The largest drawn community has ${authorsText(communities[0]?.size ?? 0)}.`));
+      }
+      renderBridgeList(body);
+      return;
+    }
+    heading.textContent = community.label;
+    const dl = el("dl", {class: "gv-facts"});
+    detailRow(dl, "Authors", formatCount(community.size));
+    detailRow(dl, "Community", `Community ${Number(community.id) + 1}`);
+    detailRow(dl, "Openness", `${Math.round(community.openness * 100)}% of its shared works are with authors outside it`);
+    detailRow(dl, "Continent", continentOf(community.country) ?? "Not recorded");
+    detailRow(dl, "Most connected author", community.hubName);
+    detailRow(dl, "Top countries", community.countries.map((c) => `${c.code} (${formatCount(c.count)})`).join(", ") || "Not recorded");
+    body.append(dl);
+
+    const actions = el("div", {class: "gv-focus-actions"});
+    const show = el("button", {class: "gv-button", type: "button", "data-gv": "show-community"}, "Show this community");
+    show.addEventListener("click", () => showCommunity(community.id), {signal});
+    actions.append(show);
+    body.append(actions);
+
+    body.append(el("h3", {class: "gv-subhead"}, `Top ${COMMUNITIES.authors} authors (open Focus view)`));
+    const list = el("ul", {class: "gv-neighbours"});
+    for (const index of community.members.slice(0, COMMUNITIES.authors)) {
+      const node = nodes[index];
+      const li = el("li");
+      const button = el("button", {class: "gv-link", type: "button", "data-gv": "open-focus"}, node.name);
+      button.addEventListener("click", () => openFocusOn(node.id), {signal});
+      li.append(button, el("span", {class: "gv-muted"}, ` ${formatWorks(node.works)}${node.country ? `, ${node.country}` : ""}`));
+      list.append(li);
+    }
+    body.append(list);
+
+    const partners = communityPartners(communityData.links, community.rank);
+    if (partners.length) {
+      body.append(el("h3", {class: "gv-subhead"}, "Top partner communities (shared works)"));
+      const others = el("ul", {class: "gv-neighbours"});
+      for (const {rank, weight} of partners) {
+        const key = `c${communityData.communities[rank].id}`;
+        const li = el("li");
+        const button = el("button", {class: "gv-link", type: "button"}, communityData.communities[rank].label);
+        button.addEventListener("click", () => { returnFocus = button; selectCommunity(key, {focus: true}); }, {signal});
+        button.addEventListener("pointerenter", () => highlightHover(key), {signal});
+        button.addEventListener("pointerleave", () => highlightHover(null), {signal});
+        li.append(button, el("span", {class: "gv-muted"}, ` ${formatCount(weight)} shared`));
+        others.append(li);
+      }
+      body.append(others);
+    }
+  }
+
+  function setMode(next, {keepFilter = false} = {}) {
     if (!modeSupported(name) || next === mode || !view) return;
+    if (mode === "communities") select(null);
     mode = next;
+    if (mode !== "whole" || !keepFilter) clearCommunityFilter();
+    if (mode !== "whole") selectedId = null;
     ui.modeFocus.setAttribute("aria-pressed", String(mode === "focus"));
+    ui.modeCommunities.setAttribute("aria-pressed", String(mode === "communities"));
     ui.modeWhole.setAttribute("aria-pressed", String(mode === "whole"));
-    if (mode === "focus") {
+    syncStage();
+    colourMode = COLOUR_CHOICES[mode][0][0];
+    syncColourOptions();
+    if (mode === "communities") {
+      hoveredId = null;
+      applyView(ensureCommunityGraph());
+      renderCommunityList();
+      fitCommunities();
+      ui.announce.textContent = `Community map: ${communityData.communities.length} communities shown.`;
+    } else if (mode === "focus") {
       if (focusId === null && selectedId !== null) setFocus(selectedId);
       else applyView(focusGraph ?? new Graph());
       fitFocus();
@@ -864,8 +1330,10 @@ export function mountGraph(root, options = {}) {
       else camera.setState({...HOME_VIEW});
       ui.announce.textContent = "Whole network view.";
     }
+    applyColours();
     updatePrompt();
     updateFocusNote();
+    updateFilterNote();
     updateActiveNode(selectedId);
     renderDetails();
     scheduleHash();
@@ -926,8 +1394,7 @@ export function mountGraph(root, options = {}) {
       if (event.key === "Escape" && selectedId !== null) { event.preventDefault(); clearSelection(); }
     }, {signal});
     ui.colour.addEventListener("change", () => {
-      colourMode = ui.colour.value === "country" ? "country" : "community";
-      applyColours();
+      setColourMode(ui.colour.value);
       renderTableRows();
     }, {signal});
     ui.zoomIn.addEventListener("click", () => zoomBy(1.5), {signal});
@@ -935,6 +1402,7 @@ export function mountGraph(root, options = {}) {
     ui.reset.addEventListener("click", resetView, {signal});
     ui.tableToggle.addEventListener("click", () => setTable(!tableShown), {signal});
     ui.modeFocus?.addEventListener("click", () => setMode("focus"), {signal});
+    ui.modeCommunities?.addEventListener("click", () => setMode("communities"), {signal});
     ui.modeWhole?.addEventListener("click", () => setMode("whole"), {signal});
     ui.filter.addEventListener("input", renderTableRows, {signal});
     document.addEventListener("pointerdown", (event) => {
@@ -961,9 +1429,17 @@ export function mountGraph(root, options = {}) {
         }
       }
       const node = next.node && !hiddenIds.has(next.node) ? next.node : null;
-      if (node !== selectedId) select(node, {fit: node !== null && next.zoom === undefined && next.x === undefined && next.y === undefined});
+      if (mode !== "communities" && node !== selectedId) select(node, {fit: node !== null && next.zoom === undefined && next.x === undefined && next.y === undefined});
       if (modeSupported(name) && view) {
-        if (next.mode && next.mode !== mode) setMode(next.mode);
+        if (next.mode && next.mode !== mode) setMode(next.mode, {keepFilter: next.community !== undefined});
+        if (mode === "communities") {
+          const key = next.community === undefined ? null : `c${next.community}`;
+          if (key !== selectedId && (key === null || view.hasNode(key))) select(key);
+        }
+        if (mode === "whole" && next.community !== (communityFilter ?? undefined)) {
+          if (next.community !== undefined && communityHasMembers(next.community)) showCommunity(next.community);
+          else if (next.community === undefined) { clearCommunityFilter(); updateFilterNote(); }
+        }
         if (mode === "focus" && next.focus && next.focus !== focusId && byId.has(next.focus)) setFocus(next.focus);
       }
       if (camera && mode === "whole" && (next.zoom !== undefined || next.x !== undefined)) {
@@ -1032,6 +1508,7 @@ export function mountGraph(root, options = {}) {
   function createRenderer() {
     renderer = new Sigma(view, ui.stage, {
       renderEdgeLabels: false,
+      allowInvalidContainer: true,  // the phone community list hides the stage
       labelDensity: 0.07,
       labelGridCellSize: 70,
       labelRenderedSizeThreshold: 6,
@@ -1069,17 +1546,20 @@ export function mountGraph(root, options = {}) {
     if (name === "works") initWorksFilter();
     const at = parseGraphHash(window.location.hash, prefix);
     if (modeSupported(name)) {
-      mode = ownsHash && at.mode ? at.mode : defaultMode(name, nodes.length, phone);
       const seed = ownsHash ? (at.focus ?? at.node) : undefined;
+      mode = ownsHash && at.mode ? at.mode : defaultMode(name, nodes.length, phone, seed !== undefined && byId.has(seed));
+      colourMode = COLOUR_CHOICES[mode][0][0];
+      syncColourOptions();
       if (mode === "focus" && seed !== undefined && byId.has(seed)) {
         setFocus(seed);
         if (ownsHash) for (const id of at.expanded ?? []) expandFocus(id);
       }
       ui.modeFocus.setAttribute("aria-pressed", String(mode === "focus"));
+      ui.modeCommunities.setAttribute("aria-pressed", String(mode === "communities"));
       ui.modeWhole.setAttribute("aria-pressed", String(mode === "whole"));
       renderStarts();
     }
-    view = mode === "focus" ? (focusGraph ?? new Graph()) : graph;
+    view = mode === "focus" ? (focusGraph ?? new Graph()) : mode === "communities" ? ensureCommunityGraph() : graph;
     try {
       createRenderer();
     } catch {
@@ -1088,7 +1568,19 @@ export function mountGraph(root, options = {}) {
     }
     updatePrompt();
     updateFocusNote();
+    renderSummary(manifest);
     if (mode === "focus") fitFocus();
+    if (mode === "communities") {
+      applyView(view);
+      renderCommunityList();
+      fitCommunities();
+      const key = ownsHash && at.community !== undefined ? `c${at.community}` : null;
+      if (key !== null && view.hasNode(key)) selectCommunity(key);
+      syncStage();
+    }
+    if (ownsHash && mode === "whole" && at.community !== undefined && communityHasMembers(at.community)) {
+      showCommunity(at.community, {fit: at.zoom === undefined && at.x === undefined});
+    }
     if (ownsHash && mode === "whole" && (at.zoom !== undefined || at.x !== undefined || at.y !== undefined)) {
       camera.setState({x: at.x ?? HOME_VIEW.x, y: at.y ?? HOME_VIEW.y, ratio: at.zoom ?? HOME_VIEW.ratio, angle: 0});
     }
@@ -1096,7 +1588,8 @@ export function mountGraph(root, options = {}) {
         (mode === "whole" || view.hasNode(at.node))) {
       select(at.node, {fit: at.zoom === undefined && at.x === undefined && at.y === undefined});
     }
-    renderLegend();
+    applyColours();
+    if (modeSupported(name)) renderDetails();
     renderSortHeaders();
     ui.stage.setAttribute("aria-label", `${GRAPH_TITLES[name]} network graph: ${formatCount(nodes.length)} nodes and ${formatCount(graph.size)} links. The same nodes are listed in the table; use the Show as table button.`);
     root.dataset.state = "ready";
@@ -1109,7 +1602,19 @@ export function mountGraph(root, options = {}) {
     }
     const noun = {authors: "authors", works: "works", institutions: "institutions"}[name];
     if (mode === "focus") ui.announce.textContent = focusId === null ? "Focus view. Search for an author to begin." : `Focus view: ${view.order} authors shown.`;
-    setStatus(`${formatCount(nodes.length)} ${noun} and ${formatCount(graph.size)} links.`);
+    if (communityFilter === null) setStatus(`${formatCount(nodes.length)} ${noun} and ${formatCount(graph.size)} links.`);
+  }
+
+  // World-scope summary above the authors graph: how much collaboration stays inside a country or a community.
+  function renderSummary(manifest) {
+    if (name !== "authors" || !ui.summary) return;
+    const lines = summaryLines(networkSummary(nodes, adjacency, manifest?.author_graph?.modularity ?? null));
+    ui.summary.replaceChildren(
+      el("h2", {class: "gv-summary__title"}, "Silos and bridges in this snapshot"),
+      el("ul", {class: "gv-summary__list"}),
+      el("p", {class: "gv-muted"}, "These measure the strongest co-authorship links in this snapshot. They do not rate any author or country."));
+    for (const line of lines) ui.summary.querySelector("ul").append(el("li", {}, line));
+    ui.summary.hidden = false;
   }
 
   function showFallback(message) {

@@ -2,7 +2,7 @@
 // imports, so tests/framework_graph_viewer_runtime.mjs can load this file under Node.
 // Data: site/data/global/graphs/ (docs/NETWORK_BUILD.md §16 and §16b). Node rows follow the JSON
 // `nodes.fields`; edge rows are [source, target, weight] with node indices.
-import {CHROME, OTHER, SECONDARY_ALL_PAIRS} from "./shared/palette.js";
+import {CHROME, OTHER, SECONDARY, SECONDARY_ALL_PAIRS} from "./shared/palette.js";
 
 export const GRAPHS = Object.freeze(["institutions", "authors", "works"]);
 export const PHONE_MAX_WIDTH = 860;
@@ -283,9 +283,9 @@ export function sortNodes(nodes, key = "works", direction = "desc") {
 // A host page can prefix the keys (hashPrefix, e.g. "gv." gives #gv.g=...) so other keys in the same
 // hash (explore's scope= and view=) coexist with the viewer's.
 const NODE_ID = /^[A-Za-z0-9]{1,24}$/;
-export const MODES = Object.freeze(["focus", "whole"]);
+export const MODES = Object.freeze(["focus", "communities", "whole"]);
 const HASH_PREFIX = /^[A-Za-z0-9_.-]{0,16}$/;
-export const GRAPH_HASH_KEYS = Object.freeze(["g", "n", "z", "x", "y", "m", "f", "fx"]);
+export const GRAPH_HASH_KEYS = Object.freeze(["g", "n", "z", "x", "y", "m", "f", "fx", "c"]);
 export const MAX_EXPANDED_IN_HASH = 20;
 
 export function hashPrefixOk(prefix) {
@@ -311,6 +311,8 @@ export function parseGraphHash(hash, prefix = "") {
   if (NODE_ID.test(params.get(`${prefix}f`) ?? "")) out.focus = params.get(`${prefix}f`);
   const fx = (params.get(`${prefix}fx`) ?? "").split(",").filter((id) => NODE_ID.test(id)).slice(0, MAX_EXPANDED_IN_HASH);
   if (fx.length) out.expanded = fx;
+  const community = params.get(`${prefix}c`) ?? "";
+  if (/^\d{1,6}$/.test(community)) out.community = Number(community);
   if (z !== undefined) out.zoom = z;
   if (x !== undefined) out.x = x;
   if (y !== undefined) out.y = y;
@@ -328,6 +330,7 @@ export function formatGraphHash(state = {}, prefix = "", current = "") {
   if (state.node && NODE_ID.test(String(state.node))) params.set(`${prefix}n`, String(state.node));
   if (MODES.includes(state.mode)) params.set(`${prefix}m`, state.mode);
   if (state.focus && NODE_ID.test(String(state.focus))) params.set(`${prefix}f`, String(state.focus));
+  if (Number.isInteger(state.community) && state.community >= 0) params.set(`${prefix}c`, String(state.community));
   const fx = (state.expanded || []).map(String).filter((id) => NODE_ID.test(id)).slice(0, MAX_EXPANDED_IN_HASH);
   if (fx.length) params.set(`${prefix}fx`, fx.join(","));
   if (Number.isFinite(state.zoom) && state.zoom > 0) params.set(`${prefix}z`, round(state.zoom, 4));
@@ -483,9 +486,12 @@ export const FOCUS = Object.freeze({
   prompt: 10         // most connected authors offered when nothing is focused
 });
 
-export function defaultMode(name, nodeCount, phone) {
+// Authors open on the community map (the silo overview) when the graph is large or on a phone, and on the
+// whole network when it is small. When an author is chosen (`seeded`: a search, gv.f or gv.n), Focus opens.
+export function defaultMode(name, nodeCount, phone, seeded = false) {
   if (name !== "authors") return "whole";
-  return phone || Number(nodeCount) > FOCUS.autoAbove ? "focus" : "whole";
+  if (!(phone || Number(nodeCount) > FOCUS.autoAbove)) return "whole";
+  return seeded ? "focus" : "communities";
 }
 
 export function modeSupported(name) {
@@ -568,4 +574,343 @@ export function stretchToAspect(points, aspect, maxStretch = 2.5) {
   const sx = have < aspect ? factor : 1;
   const sy = have < aspect ? 1 : factor;
   return list.map((p) => ({x: cx + (p.x - cx) * sx, y: cy + (p.y - cy) * sy}));
+}
+
+// Community map (docs/EVIDENCE_MAP_IA.md section 10, item 2): one dot per collaboration community.
+// `nodes` are nodesFromRows rows (node.community is the Louvain id), `adjacency` is buildAdjacency's output.
+export const COMMUNITIES = Object.freeze({
+  top: 150,         // communities drawn; the rest are listed as one "Smaller communities" entry
+  linksPer: 3,      // strongest links kept per community
+  authors: 10,      // authors listed for a selected community
+  countries: 5,     // countries listed for a selected community
+  iterations: 300   // forceAtlas2 passes in the browser
+});
+
+export function communitySurname(name) {
+  const parts = String(name ?? "").trim().split(/\s+/).filter(Boolean);
+  return parts.length ? parts[parts.length - 1] : "";
+}
+
+// "Rochman · CA · 529 authors"; a part that is unknown is left out.
+export function communityLabel(community) {
+  const n = Number(community.size) || 0;
+  return [communitySurname(community.hubName), community.country, `${n} ${n === 1 ? "author" : "authors"}`]
+    .filter(Boolean).join(" · ");
+}
+
+// Top communities by author count (ties: lower id). Each has its members ranked by weighted degree
+// inside the community (shared works with co-authors of the same community; ties: more works, lower
+// index), the hub (first of those), and primary-country counts. `links` sum the weights of the loaded
+// edges between every pair of drawn communities: [a, b, weight] with a < b (positions in
+// `communities`). Authors with no community are skipped.
+export function communityAggregate(nodes, adjacency, {top = COMMUNITIES.top} = {}) {
+  const groups = new Map();
+  for (const node of nodes) {
+    if (node.community === null || node.community === undefined) continue;
+    if (!groups.has(node.community)) groups.set(node.community, []);
+    groups.get(node.community).push(node.index);
+  }
+  const ranked = [...groups].sort((a, b) => (b[1].length - a[1].length) || compareKeys(a[0], b[0]));
+  const kept = ranked.slice(0, Math.max(0, top));
+  const rest = ranked.slice(kept.length);
+  const rankOf = new Map(kept.map(([id], position) => [id, position]));
+  const communities = kept.map(([id, members], position) => {
+    const inside = new Map(members.map((index) => [index, 0]));
+    for (const index of members) {
+      for (const edge of adjacency[index] ?? []) {
+        if (nodes[edge.index].community === id) inside.set(index, inside.get(index) + edge.weight);
+      }
+    }
+    const authors = [...members].sort((a, b) => (inside.get(b) - inside.get(a)) ||
+      (nodes[b].works - nodes[a].works) || (a - b));
+    const counts = new Map();
+    for (const index of members) {
+      const code = nodes[index].country;
+      if (code) counts.set(code, (counts.get(code) ?? 0) + 1);
+    }
+    const countries = [...counts].sort((a, b) => (b[1] - a[1]) || String(a[0]).localeCompare(String(b[0])))
+      .map(([code, count]) => ({code, count}));
+    const community = {
+      id, rank: position, size: members.length, members: authors, hub: authors[0],
+      hubName: nodes[authors[0]].name, country: countries[0]?.code ?? null,
+      countries: countries.slice(0, COMMUNITIES.countries)
+    };
+    community.label = communityLabel(community);
+    return community;
+  });
+  const sums = new Map();
+  const inside = new Map();
+  const outside = new Map();
+  const add = (map, key, weight) => map.set(key, (map.get(key) ?? 0) + weight);
+  nodes.forEach((node, i) => {
+    const a = rankOf.get(node.community);
+    for (const edge of adjacency[i] ?? []) {
+      if (edge.index <= i) continue;
+      const other = nodes[edge.index];
+      if (node.community === other.community) {
+        if (a !== undefined) add(inside, a, edge.weight);
+        continue;
+      }
+      if (a !== undefined) add(outside, a, edge.weight);
+      const b = rankOf.get(other.community);
+      if (b !== undefined) add(outside, b, edge.weight);
+      if (a === undefined || b === undefined) continue;
+      const key = a < b ? `${a},${b}` : `${b},${a}`;
+      sums.set(key, (sums.get(key) ?? 0) + edge.weight);
+    }
+  });
+  const links = [...sums].map(([key, weight]) => [...key.split(",").map(Number), weight])
+    .sort((x, y) => (x[0] - y[0]) || (x[1] - y[1]));
+  // Openness: the share of a community's link weight that leaves it (links inside count once).
+  for (const community of communities) {
+    const out = outside.get(community.rank) ?? 0;
+    const inner = inside.get(community.rank) ?? 0;
+    community.openness = out + inner > 0 ? out / (out + inner) : 0;
+    community.dominant = community.countries[0] && community.size > 0
+      ? community.countries[0].count / community.size >= BRIDGES.dominant : false;
+  }
+  return {
+    communities, links,
+    rest: {communities: rest.length, authors: rest.reduce((sum, [, members]) => sum + members.length, 0)}
+  };
+}
+
+// A community's strongest partners among all aggregated links: [{rank, weight}], heaviest first.
+export function communityPartners(links, position, limit = 5) {
+  return (links || [])
+    .filter((link) => link[0] === position || link[1] === position)
+    .map((link) => ({rank: link[0] === position ? link[1] : link[0], weight: link[2]}))
+    .sort((a, b) => (b.weight - a.weight) || (a.rank - b.rank))
+    .slice(0, Math.max(0, limit));
+}
+
+// Strongest few links per community: a link stays when it is among the `limit` heaviest of either
+// end (ties: the lower partner). Returns the kept links in input order.
+export function topCommunityLinks(links, limit = COMMUNITIES.linksPer) {
+  const byEnd = new Map();
+  for (const link of links || []) {
+    for (const [end, other] of [[link[0], link[1]], [link[1], link[0]]]) {
+      if (!byEnd.has(end)) byEnd.set(end, []);
+      byEnd.get(end).push({link, other});
+    }
+  }
+  const keep = new Set();
+  for (const list of byEnd.values()) {
+    list.sort((x, y) => (y.link[2] - x.link[2]) || (x.other - y.other));
+    for (const entry of list.slice(0, Math.max(0, limit))) keep.add(entry.link);
+  }
+  return (links || []).filter((link) => keep.has(link));
+}
+
+// Deterministic start for the community layout: a sunflower spiral in rank order (largest at the centre).
+export function communityStart(count) {
+  const golden = Math.PI * (3 - Math.sqrt(5));
+  return Array.from({length: Math.max(0, count)}, (_, i) => ({
+    x: Math.sqrt(i + 0.5) * Math.cos(i * golden), y: Math.sqrt(i + 0.5) * Math.sin(i * golden)
+  }));
+}
+
+// Node ids hidden when one community is shown alone in the whole network.
+export function communityHiddenIds(nodes, communityId) {
+  return new Set(nodes.filter((node) => node.community !== communityId).map((node) => node.id));
+}
+
+// Silos and bridges (owner requirement 2026-11-29). Every measure here is read from the loaded graph:
+// they describe this snapshot of strong backbone co-authorship links, not the quality of any author.
+const CONTINENT_CODES = Object.freeze({
+  Africa: "DZ AO BJ BW BF BI CM CV CF TD KM CG CD CI DJ EG GQ ER SZ ET GA GM GH GN GW KE LS LR LY MG MW ML MR MU MA MZ NA NE NG RW ST SN SC SL SO ZA SS SD TZ TG TN UG ZM ZW RE YT EH SH",
+  Asia: "AF AM AZ BH BD BT BN KH CN CY GE HK IN ID IR IQ IL JP JO KZ KW KG LA LB MO MY MV MN MM NP KP OM PK PS PH QA SA SG KR LK SY TW TJ TH TL TR TM AE UZ VN YE",
+  Europe: "AL AD AT BY BE BA BG HR CZ DK EE FO FI FR DE GI GR GG HU IS IE IM IT JE XK LV LI LT LU MT MD MC ME NL MK NO PL PT RO RU SM RS SK SI ES SE CH UA GB VA AX SJ",
+  "North America": "AG BS BB BZ CA CR CU DM DO SV GD GT HT HN JM MX NI PA KN LC VC TT US PR AW BM KY CW SX TC VG VI GL GP MQ AI MS BL MF PM",
+  "South America": "AR BO BR CL CO EC GY PY PE SR UY VE FK GF",
+  Oceania: "AU FJ KI MH FM NR NZ PW PG WS SB TO TV VU NC PF GU AS CK NU MP"
+});
+export const CONTINENTS = Object.freeze(["Europe", "North America", "Asia", "Africa", "South America", "Oceania"]);
+const CONTINENT_OF = new Map(Object.entries(CONTINENT_CODES).flatMap(([name, codes]) => codes.split(" ").map((code) => [code, name])));
+
+export function continentOf(code) {
+  return CONTINENT_OF.get(String(code ?? "").toUpperCase()) ?? null;
+}
+
+// Fixed colours for the six continents (the shared categorical set); an unknown country takes OTHER.
+export function continentColour(code, palette = SECONDARY_ALL_PAIRS) {
+  const at = CONTINENTS.indexOf(continentOf(code));
+  return at >= 0 ? palette[at] : OTHER;
+}
+
+export const BRIDGES = Object.freeze({
+  list: 25,         // authors in the "Bridge authors" list
+  minLinks: 10,     // co-authors an author needs in the loaded graph to be ranked
+  dominant: 0.6     // share of a community from one country that counts as "mostly" that country
+});
+
+// One author's reach, from the loaded edges. `participation` is 1 minus the sum of squared weight shares
+// per community of the co-authors: 0 when every co-author is in one community, near 1 when spread evenly
+// over many. `otherCountryShare` is the share of shared works with co-authors in a different country
+// (null when the author's own country, or every co-author country, is unknown).
+export function bridgeMeasures(nodes, adjacency, index) {
+  const node = nodes[index];
+  const edges = adjacency[index] ?? [];
+  let total = 0;
+  let known = 0;
+  let other = 0;
+  const countries = new Set();
+  const byCommunity = new Map();
+  for (const {index: j, weight} of edges) {
+    const co = nodes[j];
+    total += weight;
+    if (co.country) {
+      countries.add(co.country);
+      if (node.country) {
+        known += weight;
+        if (co.country !== node.country) other += weight;
+      }
+    }
+    if (co.community !== null && co.community !== undefined) {
+      byCommunity.set(co.community, (byCommunity.get(co.community) ?? 0) + weight);
+    }
+  }
+  const spread = [...byCommunity.values()].reduce((sum, w) => sum + (total > 0 ? (w / total) ** 2 : 0), 0);
+  return {
+    links: edges.length,
+    countries: countries.size,
+    communities: byCommunity.size,
+    participation: total > 0 && byCommunity.size ? Math.max(0, 1 - spread) : 0,
+    otherCountryShare: known > 0 ? other / known : null,
+    abroad: other
+  };
+}
+
+export function bridgeAll(nodes, adjacency) {
+  return nodes.map((node) => bridgeMeasures(nodes, adjacency, node.index));
+}
+
+// Ranked bridge authors, with at least `minLinks` co-authors in the loaded graph. Sort "abroad" (default):
+// shared works with authors in other countries (summed link weight), then more co-author countries. Sort
+// "spread": participation coefficient, then more co-author countries. Further ties: more works, lower index.
+export function bridgeAuthors(nodes, measures, limit = BRIDGES.list, sort = "abroad", minLinks = BRIDGES.minLinks) {
+  const key = sort === "spread" ? "participation" : "abroad";
+  return nodes.map((node) => node.index)
+    .filter((i) => measures[i].links >= minLinks && measures[i].links > 0)
+    .sort((a, b) => (measures[b][key] - measures[a][key]) ||
+      (measures[b].countries - measures[a].countries) || (nodes[b].works - nodes[a].works) || (a - b))
+    .slice(0, Math.max(0, limit));
+}
+
+// The shared works abroad of the last ranked bridge author: the level at which "Colour by Bridging" is full accent.
+export function bridgeScale(nodes, measures, limit = BRIDGES.list, minLinks = BRIDGES.minLinks) {
+  const ids = bridgeAuthors(nodes, measures, limit, "abroad", minLinks);
+  return ids.length ? Math.max(1, measures[ids[ids.length - 1]].abroad) : 1;
+}
+
+const pct = (share) => `${Math.round(share * 100)}%`;
+
+// Plain words for the details panel.
+export function bridgeSentence(m) {
+  if (!m || !m.links) return "No co-authors in this graph.";
+  const countries = `Co-authors in ${m.countries} ${m.countries === 1 ? "country" : "countries"}`;
+  if (m.otherCountryShare === null) return `${countries}.`;
+  return `${countries}; ${pct(m.otherCountryShare)} of shared works with other countries.`;
+}
+
+// Linear blend of two #rrggbb colours: t = 0 gives `from`, t = 1 gives `to`.
+export function blendColour(from, to, t) {
+  const share = Math.max(0, Math.min(1, Number(t) || 0));
+  const a = colourChannels(from);
+  const b = colourChannels(to);
+  return `#${a.map((v, i) => Math.round(v + (b[i] - v) * share).toString(16).padStart(2, "0")).join("")}`;
+}
+
+// "Colour by Bridging": muted for authors with few shared works abroad (silo), the accent from `scale`
+// shared works abroad up (the level of the top-ranked bridge authors).
+export function bridgeColour(abroad, scale, muted = mixColour(OTHER, CHROME.page, 0.55), accent = SECONDARY[1]) {
+  return blendColour(muted, accent, scale > 0 ? (Number(abroad) || 0) / scale : 0);
+}
+
+// Fill for a community dot: the colour fades toward the page as fewer of its links leave the community.
+export function opennessFill(colour, openness) {
+  return blendColour(CHROME.page, colour, 0.3 + 0.7 * Math.max(0, Math.min(1, Number(openness) || 0)));
+}
+
+// Summary measures of the loaded author graph. Shares are of link weight (shared works); country shares
+// use only links whose two authors both have a recorded country. `siloAuthors` counts authors with
+// co-authors whose co-authors are all in their own country.
+export function networkSummary(nodes, adjacency, modularity = null) {
+  let weight = 0;
+  let sameCommunity = 0;
+  let countryKnown = 0;
+  let sameCountry = 0;
+  let withLinks = 0;
+  let silo = 0;
+  for (const node of nodes) {
+    const edges = adjacency[node.index] ?? [];
+    if (!edges.length) continue;
+    withLinks += 1;
+    let allOwn = Boolean(node.country);
+    for (const {index: j, weight: w} of edges) {
+      const co = nodes[j];
+      if (!co.country || co.country !== node.country) allOwn = false;
+      if (j <= node.index) continue;
+      weight += w;
+      if (node.community !== null && node.community === co.community) sameCommunity += w;
+      if (node.country && co.country) {
+        countryKnown += w;
+        if (node.country === co.country) sameCountry += w;
+      }
+    }
+    if (allOwn) silo += 1;
+  }
+  return {
+    authors: nodes.length, authorsWithLinks: withLinks, linkWeight: weight,
+    insideCountry: countryKnown > 0 ? sameCountry / countryKnown : null,
+    insideCommunity: weight > 0 ? sameCommunity / weight : null,
+    siloAuthors: silo,
+    modularity: modularity !== null && Number.isFinite(Number(modularity)) ? Number(modularity) : null
+  };
+}
+
+export function summaryLines(summary) {
+  if (!summary) return [];
+  const n = (value) => value.toLocaleString("en-US");
+  const lines = [];
+  if (summary.insideCountry !== null) lines.push(`${pct(summary.insideCountry)} of shared works stay inside one country.`);
+  if (summary.insideCommunity !== null) lines.push(`${pct(summary.insideCommunity)} stay inside one collaboration community.`);
+  lines.push(`${n(summary.siloAuthors)} of ${n(summary.authorsWithLinks)} authors with co-authors work only with people in their own country.`);
+  if (summary.modularity !== null) lines.push(`Modularity of the communities: ${summary.modularity.toFixed(2)}.`);
+  return lines;
+}
+
+// Community map layout by continent: six anchors on a wide ellipse (west to east: North America, South
+// America at the lower left, Europe at the top, Africa and Oceania at the bottom, Asia at the right); each
+// continent's communities (rank order, largest first) pack on a deterministic sunflower spiral around its
+// anchor, so a continent reads as one clump and links between continents run long. Communities with no
+// recorded continent sit in the middle. `aspect` is the stage width / height. Returns positions (one per
+// community) and `anchors` ({name, x, y, count}) with the label point just above each clump.
+const CONTINENT_ANGLE = Object.freeze({
+  Europe: 275, Asia: 15, Oceania: 60, Africa: 105, "South America": 150, "North America": 215
+});
+export function continentLayout(communities, aspect = 1.6, spacing = 0.16) {
+  const ry = 2.6;
+  const rx = ry * Math.max(1, Math.min(2.5, Number(aspect) || 1));
+  const golden = Math.PI * (3 - Math.sqrt(5));
+  const groups = new Map();
+  communities.forEach((community, i) => {
+    const name = continentOf(community.country) ?? "Other";
+    if (!groups.has(name)) groups.set(name, []);
+    groups.get(name).push(i);
+  });
+  const positions = new Array(communities.length);
+  const anchors = [];
+  for (const [name, members] of groups) {
+    const angle = ((CONTINENT_ANGLE[name] ?? 0) * Math.PI) / 180;
+    const cx = name === "Other" ? 0 : rx * Math.cos(angle);
+    const cy = name === "Other" ? 0 : ry * Math.sin(angle);
+    const turn = CONTINENTS.indexOf(name) + 1;
+    members.forEach((index, k) => {
+      const radius = spacing * Math.sqrt(k + 0.5);
+      positions[index] = {x: cx + radius * Math.cos(k * golden + turn), y: cy + radius * Math.sin(k * golden + turn)};
+    });
+    anchors.push({name, x: cx, y: cy - spacing * Math.sqrt(members.length + 0.5) - 0.3, count: members.length});
+  }
+  return {positions, anchors};
 }
