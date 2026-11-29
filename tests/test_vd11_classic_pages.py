@@ -20,6 +20,7 @@ TOKENS = ROOT / "framework" / "src" / "design" / "tokens.css"
 EXPERT = ROOT / "site" / "california" / "expert.html"
 SITE = ROOT / "site"
 PROFILE_CSS = ROOT / "site" / "assets" / "pv-profile.css"
+PROFILE_TOKENS_CSS = ROOT / "site" / "assets" / "pv-tokens.css"
 # Re-pinned by UX-32: the metrics <small> note moved inside its <dd> (axe definition-list).
 # Re-pinned by PLAT-1 path move: the page moved to site/california/, so its data, asset and
 # list links are relative to that folder (../data/, authors#author=, institution#inst=).
@@ -89,9 +90,9 @@ def test_expert_root_palette_matches_tokens() -> None:
     aliases = dict(re.findall(r"(--[a-z-]+):\s*var\((--pv-[a-z0-9-]+)\);", root.group(1)))
     for local, token in EXPERT_ROLES.items():
         assert aliases.get(local) == token, f"{local} should alias {token}"
-    shared = PROFILE_CSS.read_text(encoding="utf-8")
+    shared = PROFILE_TOKENS_CSS.read_text(encoding="utf-8")
     block = re.search(r":root \{([^}]*)\}", shared)
-    assert block, "shared profile CSS embeds canonical --pv tokens"
+    assert block, "generated profile token CSS contains canonical --pv tokens"
     declared = {
         name: value.lower()
         for name, value in re.findall(r"(--pv-[a-z0-9-]+):\s*(#[0-9a-fA-F]{6});", block.group(1))
@@ -101,7 +102,7 @@ def test_expert_root_palette_matches_tokens() -> None:
 
 
 def test_seo_stylesheet_uses_only_token_colours() -> None:
-    shared = PROFILE_CSS.read_text(encoding="utf-8")
+    shared = PROFILE_TOKENS_CSS.read_text(encoding="utf-8")
     comments_removed = re.sub(r"/\*.*?\*/", "", shared, flags=re.DOTALL)
     used = set(HEX.findall(comments_removed.lower()))
     assert used == set(_pv_tokens().values())
@@ -111,12 +112,14 @@ def test_seo_stylesheet_uses_only_token_colours() -> None:
 def test_expert_page_loads_shared_self_hosted_faces_with_swap() -> None:
     html = EXPERT.read_text(encoding="utf-8")
     assert '<link rel="stylesheet" href="../assets/pv-profile.css">' in html
-    _check_font_faces(PROFILE_CSS.read_text(encoding="utf-8"), SITE)
+    assert '@import url("./pv-tokens.css")' in PROFILE_CSS.read_text(encoding="utf-8")
+    _check_font_faces(PROFILE_TOKENS_CSS.read_text(encoding="utf-8"), SITE)
 
 
 def test_seo_stylesheet_loads_shared_self_hosted_faces() -> None:
     assert "var(--pv-" in SEO_CSS
-    _check_font_faces(PROFILE_CSS.read_text(encoding="utf-8"), SITE)
+    assert '@import url("./pv-tokens.css")' in PROFILE_CSS.read_text(encoding="utf-8")
+    _check_font_faces(PROFILE_TOKENS_CSS.read_text(encoding="utf-8"), SITE)
 
 
 def test_no_remote_fonts_or_stylesheets() -> None:
@@ -169,7 +172,7 @@ def test_generated_seo_page_carries_tokens_and_keeps_profile_link(tmp_path: Path
     style = re.search(r"<style>(.*?)</style>", page, re.DOTALL)
     assert style, "the generated page keeps one inline stylesheet"
     assert style.group(1) == SEO_CSS
-    _check_font_faces(PROFILE_CSS.read_text(encoding="utf-8"), SITE)
+    _check_font_faces(PROFILE_TOKENS_CSS.read_text(encoding="utf-8"), SITE)
     assert 'href="https://plastiverse.live/assets/pv-profile.css"' in page
     assert not REMOTE.search(style.group(1))
     assert 'href="https://plastiverse.live/california/expert.html#author=A1"' in page
