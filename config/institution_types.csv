@@ -7,7 +7,7 @@ CAAG-SWRCB,State Water Resources Control Board,state-agency,owner_override,I6513
 I103635307,"University of California, Riverside",UC,owner_reviewed,,130,4,false
 I108652713,Public Library of Science,nonprofit/NGO,rule,,1,122,false
 I11006740,Southern California Coastal Water Research Project,JPA,owner_override,,44,13,false
-I1174212,University of Southern California,private,owner_reviewed,,68,8,false
+I1174212,University of Southern California,private,owner_reviewed,,69,8,false
 I118839592,"California State University, Bakersfield",CSU,owner_override,,7,44,false
 I119303690,Fullerton College,private,rule,,1,123,false
 I119942576,University of the Pacific,private,owner_reviewed,,11,33,false
@@ -85,7 +85,7 @@ I2802731940,Butte College,private,rule,,1,143,false
 I2803209242,University of California System,UC,owner_reviewed,,30,16,false
 I290598920,"California State University, Dominguez Hills",CSU,rule,,2,103,false
 I36053171,"California State University, Chico",CSU,owner_reviewed,,14,28,false
-I36258959,University of California San Diego,UC,owner_reviewed,,109,5,false
+I36258959,University of California San Diego,UC,owner_reviewed,,110,5,false
 I38257878,Energy Biosciences Institute,nonprofit/NGO,owner_override,,6,54,false
 I4210085935,IBM Research - Almaden,company,owner_override,I4210114115,15,25,false
 I4210086937,Oak Crest Institute of Science,nonprofit/NGO,rule,,2,104,false
@@ -197,13 +197,13 @@ I708430,University of La Verne,private,rule,,2,117,false
 I71838634,San Francisco State University,CSU,owner_reviewed,,14,29,false
 I76766440,University of San Francisco,private,owner_reviewed,,1,205,false
 I83180283,Ventura College,private,rule,I4210130831,1,206,false
-I84218800,"University of California, Davis",UC,owner_reviewed,,201,1,false
+I84218800,"University of California, Davis",UC,owner_reviewed,,202,1,false
 I872248612,Claremont Colleges,private,rule,,1,207,false
 I872623138,Search for Extraterrestrial Intelligence,nonprofit/NGO,rule,,1,208,false
 I87828566,Edison International (United States),company,rule,,1,209,false
 I926333354,Tetra Tech (United States),company,rule,,2,118,false
 I93393672,Western University of Health Sciences,private,owner_reviewed,,2,119,false
-I95457486,"University of California, Berkeley",UC,owner_reviewed,,161,3,false
+I95457486,"University of California, Berkeley",UC,owner_reviewed,,163,3,false
 I95850191,Moss Landing Marine Laboratories,CSU,owner_override,,6,60,false
 I97018004,Stanford University,private,owner_reviewed,,183,2,false
 I98947143,California State Polytechnic University,CSU,owner_reviewed,,16,24,false
