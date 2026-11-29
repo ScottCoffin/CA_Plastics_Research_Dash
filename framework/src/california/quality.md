@@ -4,17 +4,15 @@ title: Quality
 
 <header class="atlas-page-head">
 <p class="atlas-page-head__eyebrow"><svg class="icon" viewBox="0 0 24 24" focusable="false" aria-hidden="true"><use href="#i-info"></use></svg> Reference</p>
-<h1>Quality of the California atlas</h1>
+<h1>Quality of California research</h1>
 <p class="atlas-page-head__lead">How accurate the California labels are, how we will measure it, and where the checking stands.</p>
 </header>
 
 <link rel="stylesheet" href="../components/quality.css">
 
-<section class="atlas-notice" aria-label="Status">
 <div id="quality-root" class="qx">
 <p class="qx-status">No validated estimate yet. The labelled sample is still being built.</p>
 </div>
-</section>
 
 ## What is measured
 

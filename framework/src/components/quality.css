@@ -1,13 +1,18 @@
-/* BQ-1.4: quality page blocks (/quality and /california/quality). Every rule sits under .qx, the
-   root that components/quality.js fills, so the California design is unchanged. Colours fall back to
-   the Atlas tokens when the global --pv-* tokens are absent (California pages). No hex colours. */
-.qx { font: 400 16px/1.6 var(--atlas-sans, system-ui, sans-serif); color: var(--pv-ink, var(--atlas-ink)); max-width: 880px; margin: 0 auto; padding: 0 16px 48px; }
-.qx h2 { font-size: 1.25rem; margin: 2rem 0 .5rem; }
-.qx h3 { font-size: 1.05rem; margin: 0 0 .35rem; }
+/* BQ-1.4: shared quality blocks for /quality and /california/quality. */
+.qx { box-sizing: border-box; max-width: 880px; margin: 0 auto; padding: 0 16px 32px; color: var(--pv-ink); font: 400 16px/1.6 var(--pv-sans); }
+.qx h2 { margin: 2rem 0 .5rem; font-size: 1.25rem; }
+.qx h3 { margin: 0 0 .35rem; font-size: 1.05rem; }
 .qx p { margin: .5rem 0; }
-.qx-status { font-weight: 600; padding: 12px 16px; border-left: 4px solid var(--pv-gold, var(--atlas-task-money)); background: rgba(227, 169, 43, .12); }
+.qx-status { padding: 12px 16px; border-left: 4px solid var(--pv-gold); background: var(--pv-sun); font-weight: 600; }
 .qx-cards { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); }
-.qx-card { border: 1px solid rgba(20, 19, 17, .18); border-radius: 6px; padding: 14px 16px; background: var(--pv-paper); }
+.qx-card { padding: 14px 16px; border: 1px solid var(--pv-line); border-radius: 0; background: var(--pv-paper); }
 .qx-figure { font-variant-numeric: tabular-nums; font-weight: 600; }
-.qx-note { font-size: .9rem; opacity: .75; margin-top: 1.5rem; }
+.qx-note { margin-top: 1.5rem; color: var(--pv-ink-2); font-size: .9rem; }
+
+/* California's written method and status disclosures follow the live data block. */
+#observablehq-main .qx ~ h2 { max-width: 880px; margin: 2rem auto .5rem; color: var(--pv-ink); font-family: var(--pv-sans); }
+#observablehq-main .qx ~ h2 a { color: inherit; text-decoration: none; }
+#observablehq-main .qx ~ h2 a:hover { text-decoration: underline; }
+#observablehq-main .qx ~ p,
+#observablehq-main .qx ~ ul { max-width: 880px; margin-right: auto; margin-left: auto; color: var(--pv-ink-2); }
 @media (prefers-reduced-motion: reduce) { .qx * { transition: none !important; animation: none !important; } }
