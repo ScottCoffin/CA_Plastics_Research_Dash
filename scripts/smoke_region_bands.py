@@ -22,6 +22,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+from _playwright_local_r2 import install_local_r2_routes  # noqa: E402
 from serve_framework_preview import PREFIX, serve_in_background  # noqa: E402
 
 from atlas.regions.atlas import atlas_regions  # noqa: E402
@@ -93,7 +94,9 @@ def load_page(ctx, url: str, width: int, slug: str, view: str) -> dict:
     }
 
 
-def run_smoke(base: str, slugs: list[str], widths: list[int]) -> list[dict]:
+def run_smoke(
+    base: str, slugs: list[str], widths: list[int], assembled: Path, live_r2: bool = False
+) -> list[dict]:
     from playwright.sync_api import sync_playwright  # lazy: --list needs no browser
 
     rows: list[dict] = []
@@ -101,6 +104,9 @@ def run_smoke(base: str, slugs: list[str], widths: list[int]) -> list[dict]:
         browser = p.chromium.launch()
         for width in widths:
             ctx = browser.new_context(viewport={"width": width, "height": 900})
+            if not live_r2:
+                shards = ROOT / "data" / "processed" / "global" / "author_shards"
+                install_local_r2_routes(ctx, assembled, shards if shards.is_dir() else None)
             for slug in slugs:
                 for view in VIEWS:
                     url = f"{base}{slug}/{view}"
@@ -133,6 +139,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--widths", default="1440,390", help="comma-separated viewport widths")
     parser.add_argument("--out", help="write every row as JSON to this path")
     parser.add_argument("--list", action="store_true", help="print the picked slugs and exit")
+    parser.add_argument("--live-r2", action="store_true", help="fetch R2 data from the live host")
     args = parser.parse_args(argv)
 
     counts = work_counts()
@@ -151,7 +158,13 @@ def main(argv: list[str] | None = None) -> int:
     port = args.port or free_port()
     server = serve_in_background(port, assembled=str(Path(args.assembled).resolve()))
     try:
-        rows = run_smoke(f"http://127.0.0.1:{port}{PREFIX}/", slugs, widths)
+        rows = run_smoke(
+            f"http://127.0.0.1:{port}{PREFIX}/",
+            slugs,
+            widths,
+            Path(args.assembled).resolve(),
+            live_r2=args.live_r2,
+        )
     finally:
         server.shutdown()
     if args.out:

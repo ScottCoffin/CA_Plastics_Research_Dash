@@ -4,8 +4,9 @@ Usage:
     python scripts/check_a11y.py --assembled scratch/a11y_site --record
     python scripts/check_a11y.py --assembled scratch/a11y_site --out scratch/a11y.json
 
-The audit is local-only: Chromium requests to other hosts are blocked. Serious and critical
-violations are compared with config/a11y_baseline.json; minor and moderate findings are reported.
+The audit blocks external requests by default, with official R2 data served from local files.
+Pass --live-r2 to use the official data host. Serious and critical violations are compared with
+config/a11y_baseline.json; minor and moderate findings are reported.
 """
 
 from __future__ import annotations
@@ -24,6 +25,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 sys.path.insert(0, str(ROOT / "scripts"))
 
+from _playwright_local_r2 import install_local_r2_routes  # noqa: E402
 from serve_framework_preview import PREFIX, serve_in_background  # noqa: E402
 from smoke_region_bands import pick_bands, work_counts  # noqa: E402
 
@@ -105,7 +107,7 @@ def free_port() -> int:
         return int(sock.getsockname()[1])
 
 
-def audit(assembled: Path, routes: list[str]) -> tuple[list[dict], str]:
+def audit(assembled: Path, routes: list[str], live_r2: bool = False) -> tuple[list[dict], str]:
     from playwright.sync_api import sync_playwright
 
     if not AXE_JS.is_file():
@@ -123,12 +125,20 @@ def audit(assembled: Path, routes: list[str]) -> tuple[list[dict], str]:
                     context = browser.new_context(viewport=dimensions)
 
                     def local_only(route, request) -> None:
-                        if (urlparse(request.url).hostname or "") in {"127.0.0.1", "localhost"}:
+                        host = urlparse(request.url).hostname or ""
+                        if host in {"127.0.0.1", "localhost"} or (
+                            live_r2 and host == "data.plastiverse.live"
+                        ):
                             route.continue_()
                         else:
                             route.abort()
 
                     context.route("**/*", local_only)
+                    if not live_r2:
+                        shards = ROOT / "data" / "processed" / "global" / "author_shards"
+                        install_local_r2_routes(
+                            context, assembled, shards if shards.is_dir() else None
+                        )
                     for route_path in routes:
                         page = context.new_page()
                         try:
@@ -184,12 +194,13 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument(
         "--routes", action="append", help="route or route prefix; repeat or comma-separate"
     )
+    parser.add_argument("--live-r2", action="store_true", help="fetch R2 data from the live host")
     args = parser.parse_args(argv)
     if not args.assembled.is_dir():
         parser.error(f"assembled directory does not exist: {args.assembled}")
     try:
         routes = filter_routes(discover_routes(), args.routes)
-        findings, runtime = audit(args.assembled, routes)
+        findings, runtime = audit(args.assembled, routes, live_r2=args.live_r2)
         baseline = read_baseline(args.baseline) if args.baseline.exists() else {"entries": []}
     except (OSError, ValueError, RuntimeError) as error:
         parser.error(str(error))
