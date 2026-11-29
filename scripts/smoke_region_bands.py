@@ -55,12 +55,21 @@ def pick_bands(works: dict[str, int]) -> list[str]:
 
 
 def work_counts(root: Path = ROOT) -> dict[str, int]:
-    """Works per templated atlas region (registry order), from each site/data/<slug>/index.json."""
+    """Works per templated atlas region (registry order).
+
+    Reads site/data/<slug>/index.json when it is present; R2-tier regions may keep only their
+    committed region.json in Git (GP-SCALE-3), so fall back to its stats.works_total.
+    """
     counts: dict[str, int] = {}
     for region in atlas_regions(root):
         if region.templated:
-            index = root / "site" / "data" / region.slug / "index.json"
-            counts[region.slug] = len(json.loads(index.read_text(encoding="utf-8"))["works"])
+            folder = root / "site" / "data" / region.slug
+            index = folder / "index.json"
+            if index.is_file():
+                counts[region.slug] = len(json.loads(index.read_text(encoding="utf-8"))["works"])
+            else:
+                summary = json.loads((folder / "region.json").read_text(encoding="utf-8"))
+                counts[region.slug] = int(summary.get("stats", {}).get("works_total") or 0)
     return counts
 
 
