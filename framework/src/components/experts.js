@@ -6,7 +6,7 @@ import "./shared/topics.js";
 import "./shared/expert_page.js";
 import {icon} from "./shared/icons.js";
 import {institutionTypeLabel} from "./shared/labels.js";
-import {regionDataUrl, regionSlug, escapeHtml} from "./atlas.js";
+import {regionDataUrl, regionSlug, regionName, escapeHtml} from "./atlas.js";
 import {abstractHtml, createRegionAbstractLoader} from "./region_abstracts.js";
 import {
   EMPTY_MATCH_TEXT,
@@ -260,7 +260,8 @@ async function openDrawer(authorId) {
     const expertsById = new Map(all.map((item) => [item.author_id, item]));
     $("drawer-title").textContent = author.name || "Researcher";
     $("drawer-issue-link").href = profileCorrectionUrl(author.name, author.author_id || authorId);
-    $("drawer-content").innerHTML = drawerContentHtml({author, works, authorId, profile: detail.profile, expertsById, institutionsById: state.lookups.institutionsById, histogramSvg: histogramSvg(), regionSlug: regionSlug()});
+    const currentRegion = regionSlug();
+    $("drawer-content").innerHTML = drawerContentHtml({author, works, authorId, profile: detail.profile, expertsById, institutionsById: state.lookups.institutionsById, histogramSvg: histogramSvg(), regionSlug: currentRegion, regionName: regionName(currentRegion)});
     applyDrawerComponents($("drawer-content"));
     const setAbstracts = (open) => $("drawer-content").querySelectorAll("details.work-abstract").forEach((node) => { node.open = open; });
     const expandButton = $("abstracts-expand");

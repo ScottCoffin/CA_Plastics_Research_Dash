@@ -297,32 +297,44 @@ export function profileHtml(profile, name = "") {
   return parts.join("");
 }
 
-// Summary tiles for the drawer. Missing or null values render as an em dash.
+// California shows missing metrics as an em dash. Other regions omit those tiles.
 // coauthorCount is null when the works carry no author_ids, so that tile is omitted.
-export function drawerStatsHtml(author, works, coauthorCount) {
+export function drawerStatsHtml(author, works, coauthorCount, {isCalifornia = true} = {}) {
+  const missing = isCalifornia ? "—" : null;
+  const readMetric = (value) => {
+    if (!isCalifornia && typeof value === "string" && !value.trim()) return null;
+    return metricValue(value);
+  };
+  const formatStat = (value, format = metricNumber) => {
+    if (value == null || (!isCalifornia && readMetric(value) === null)) return missing;
+    return format(value);
+  };
   const share = plasticShare(author);
-  const corpusOnly = author.plastic_basis === "atlas_corpus";
-  const years = works.map((work) => Number(work.year)).filter(Number.isFinite);
+  const corpusOnly = isCalifornia && author.plastic_basis === "atlas_corpus";
+  const workYears = works.map((work) => isCalifornia ? Number(work.year) : readMetric(work.year));
+  const years = workYears.filter(Number.isFinite);
   const latest = years.length ? Math.max(...years) : null;
-  const recent = latest === null ? null : works.filter((work) => Number(work.year) >= latest - 4).length;
-  const first = metricValue(author.first_year);
-  const last = metricValue(author.last_year);
-  const activeYears = first === null && last === null ? "—" : `${first ?? "—"}–${last ?? "—"}`;
+  const recent = latest === null ? null : workYears.filter((year) => year !== null && year >= latest - 4).length;
+  const first = readMetric(author.first_year);
+  const last = readMetric(author.last_year);
+  const activeYears = first === null && last === null ? missing : `${first ?? "—"}–${last ?? "—"}`;
   const plasticNote = [`${share === null ? "—" : share}% of total`, corpusOnly ? "(CA corpus only)" : ""].filter(Boolean).join(" ");
   const tiles = [
-    ["h-index", metricNumber(author.h_index)],
-    ["Total citations", metricNumber(author.cited_by_count)],
-    ["Plastics citations", metricNumber(author.plastic_citations), plasticNote],
-    ["Plastics works", metricNumber(author.plastic_works_count)],
-    ["CA-affiliated works", metricNumber(author.ca_works_count)],
-    ["m-quotient", author.m_quotient === null || author.m_quotient === undefined ? "—" : String(author.m_quotient), author.first_pub_year ? `first paper ${author.first_pub_year}` : ""],
-    ["Rising (percentile)", author.rising_pct === null || author.rising_pct === undefined ? "—" : `${author.rising_pct}th`],
+    ["h-index", formatStat(author.h_index)],
+    ["Total citations", formatStat(author.cited_by_count)],
+    ["Plastics citations", formatStat(author.plastic_citations), plasticNote],
+    ["Plastics works", formatStat(author.plastic_works_count)],
+    ...(isCalifornia ? [["CA-affiliated works", metricNumber(author.ca_works_count)]] : []),
+    ["m-quotient", formatStat(author.m_quotient, String), author.first_pub_year ? `first paper ${author.first_pub_year}` : ""],
+    ["Rising (percentile)", formatStat(author.rising_pct, (value) => `${value}th`)],
     ["Years active", activeYears],
-    ["Recent works (last 5 years)", metricNumber(recent)]
+    ["Recent works (last 5 years)", formatStat(recent)]
   ];
-  if (coauthorCount !== null) tiles.push(["Distinct co-authors", metricNumber(coauthorCount)]);
+  if (coauthorCount !== null) tiles.push(["Distinct co-authors", formatStat(coauthorCount)]);
+  const visibleTiles = tiles.filter(([, value]) => value !== null);
+  if (!visibleTiles.length) return "";
   const tileHtml = ([label, value, note = ""]) => `<div class="drawer-stat"><dt>${escapeHtml(label)}</dt><dd>${escapeHtml(value)}${note ? `<span class="drawer-stat-note">${escapeHtml(note)}</span>` : ""}</dd></div>`;
-  return `<dl class="drawer-stats" aria-label="Summary metrics">${tiles.map(tileHtml).join("")}</dl>`;
+  return `<dl class="drawer-stats" aria-label="Summary metrics">${visibleTiles.map(tileHtml).join("")}</dl>`;
 }
 
 // Affiliations are the author's own (owner 2026-11-12): OpenAlex affiliation history with years,
@@ -395,7 +407,11 @@ export function workDatasetsHtml(work) {
 
 // Inner HTML of the researcher drawer. author is the summary merged with detail.author;
 // ctx.histogramSvg(rows, opts) is optional (null when the expert_page helpers are missing).
-export function drawerContentHtml({author, works, authorId, profile, expertsById, institutionsById, histogramSvg = null, regionSlug = "california"}) {
+export function drawerContentHtml({author, works, authorId, profile, expertsById, institutionsById, histogramSvg = null, regionSlug = "california", regionName = regionSlug}) {
+  const isCalifornia = regionSlug === "california";
+  const authorList = `${isCalifornia ? "California" : escapeHtml(regionName)} author list`;
+  const authorCountLabel = `${isCalifornia ? "CA" : escapeHtml(regionName)} authors`;
+  const connectedWorks = isCalifornia ? ` · ${escapeHtml(author.ca_works_count || 0)} CA-connected works` : "";
   const drawerTopics = topics().weights(works, {matrices: true});
   const history = historyFromAuthor(author, works, institutionsById);
   const historyHtml = history.map((item) => { const years = item.years.length ? ` <span class="detail-meta">(${item.years.length > 1 ? `${Math.min(...item.years)}–${Math.max(...item.years)}` : item.years[0]})</span>` : ""; return `<li>${escapeHtml(item.name)}${years}</li>`; }).join("");
@@ -403,7 +419,7 @@ export function drawerContentHtml({author, works, authorId, profile, expertsById
   const histogram = histogramSvg && Array.isArray(author.citations_by_year) && author.citations_by_year.length ? `<h3>Citations per year</h3><div class="drawer-histogram">${histogramSvg(author.citations_by_year, {width: 420, height: 180})}</div>` : "";
   const {coauthorCount, namedCoauthors, otherCoauthors} = coauthorSummary(works, authorId, expertsById);
   const otherHtml = otherCoauthors.length
-    ? `<p class="detail-meta">Other co-authors (not on the California author list)</p><ul class="coauthor-list">${otherCoauthors.slice(0, DRAWER_OTHERS_SHOWN).map((c) => `<li><span>${escapeHtml(c.name)}</span> <span class="detail-meta">${c.shared} shared ${c.shared === 1 ? "work" : "works"}</span></li>`).join("")}</ul>${otherCoauthors.length > DRAWER_OTHERS_SHOWN ? `<p class="detail-meta">Plus ${otherCoauthors.length - DRAWER_OTHERS_SHOWN} more co-authors.</p>` : ""}`
+    ? `<p class="detail-meta">Other co-authors (not on the ${authorList})</p><ul class="coauthor-list">${otherCoauthors.slice(0, DRAWER_OTHERS_SHOWN).map((c) => `<li><span>${escapeHtml(c.name)}</span> <span class="detail-meta">${c.shared} shared ${c.shared === 1 ? "work" : "works"}</span></li>`).join("")}</ul>${otherCoauthors.length > DRAWER_OTHERS_SHOWN ? `<p class="detail-meta">Plus ${otherCoauthors.length - DRAWER_OTHERS_SHOWN} more co-authors.</p>` : ""}`
     : "";
   const worksHtml = works.map((work) => {
     const links = [work.doi ? `<a href="${escapeHtml(work.doi)}" target="_blank" rel="noreferrer">DOI</a>` : "", work.oa_url ? `<a href="${escapeHtml(work.oa_url)}" target="_blank" rel="noreferrer">Open access</a>` : ""].filter(Boolean).join("");
@@ -411,10 +427,11 @@ export function drawerContentHtml({author, works, authorId, profile, expertsById
     const affiliations = (work.institution_ids || []).map((id) => institutionsById.get(id)?.name || id).join(", ") || "not recorded";
     const abstractText = String(work.abstract || "").trim();
     const workId = work.work_id || work.id || "";
-    const missingAbstract = !abstractText && regionSlug !== "california" ? " data-abstract-missing" : "";
-    return `<li class="work-detail"><strong>${escapeHtml(work.title || "Untitled work")}</strong>${workAuthorsHtml(work, authorId)}<p>${escapeHtml(work.year || "Year unavailable")} · ${escapeHtml(work.journal || "Journal unavailable")} · ${escapeHtml(workBasis(work))}</p><p>Affiliations: ${escapeHtml(affiliations)}</p>${tags.length ? `<div class="topic-chips">${topics().sortTags(tags).map((tag) => topics().chip(tag)).join("")}</div>` : ""}<details class="work-abstract" data-work-id="${escapeHtml(workId)}"${missingAbstract}><summary>Abstract</summary>${abstractText ? `<p>${escapeHtml(abstractText)}</p>` : '<p class="detail-meta">No abstract available</p>'}</details>${workDatasetsHtml(work)}${links ? `<div class="work-links">${links}</div>` : ""}</li>`;
+    const missingAbstract = !abstractText && !isCalifornia ? " data-abstract-missing" : "";
+    const basis = isCalifornia ? ` · ${escapeHtml(workBasis(work))}` : "";
+    return `<li class="work-detail"><strong>${escapeHtml(work.title || "Untitled work")}</strong>${workAuthorsHtml(work, authorId)}<p>${escapeHtml(work.year || "Year unavailable")} · ${escapeHtml(work.journal || "Journal unavailable")}${basis}</p><p>Affiliations: ${escapeHtml(affiliations)}</p>${tags.length ? `<div class="topic-chips">${topics().sortTags(tags).map((tag) => topics().chip(tag)).join("")}</div>` : ""}<details class="work-abstract" data-work-id="${escapeHtml(workId)}"${missingAbstract}><summary>Abstract</summary>${abstractText ? `<p>${escapeHtml(abstractText)}</p>` : '<p class="detail-meta">No abstract available</p>'}</details>${workDatasetsHtml(work)}${links ? `<div class="work-links">${links}</div>` : ""}</li>`;
   }).join("");
-  return `${primaryText ? `<p class="drawer-primary"><span class="detail-meta">Primary affiliation:</span> <strong>${escapeHtml(primaryText)}</strong></p>` : ""}<p class="detail-meta">${escapeHtml(author.author_id)} · ${escapeHtml(author.work_count || works.length)} works · ${escapeHtml(author.ca_works_count || 0)} CA-connected works</p><p class="drawer-actions"><a class="button-link" href="${escapeHtml(expertPageUrl(author.author_id || authorId))}">Open full profile page</a>${author.orcid ? ` <a href="${escapeHtml(author.orcid)}" target="_blank" rel="noreferrer">ORCID profile</a>` : ""}</p>${profileHtml(profile, author.name)}${drawerStatsHtml(author, works, coauthorCount)}${histogram}<h3>Topics</h3>${drawerTopics.length ? `<div class="topic-chips">${drawerTopics.map(([tag, count]) => topics().chip(tag, count)).join("")}</div>` : '<p class="detail-meta">No topic tags yet.</p>'}<details class="drawer-section"><summary>Affiliation history <span class="drawer-section-count">(${history.length} ${history.length === 1 ? "institution" : "institutions"})</span></summary><div class="drawer-section-body">${history.length ? `<ul class="affiliation-list">${historyHtml}</ul>` : '<p class="detail-meta">No institution affiliations in this snapshot.</p>'}</div></details><details class="drawer-section"><summary>Frequent co-authors <span class="drawer-section-count">(${namedCoauthors.length} CA authors${otherCoauthors.length ? `, ${otherCoauthors.length} others` : ""})</span></summary><div class="drawer-section-body">${namedCoauthors.length ? `<ul class="coauthor-list">${namedCoauthors.map(([id, count]) => `<li><button type="button" class="coauthor-link" data-author-id="${escapeHtml(id)}">${escapeHtml(expertsById.get(id).name || id)}</button> <span class="detail-meta">${count} shared ${count === 1 ? "work" : "works"}</span></li>`).join("")}</ul>` : '<p class="detail-meta">No co-authors on the California author list.</p>'}${otherHtml}</div></details><h3>Works</h3>${works.length ? '<div class="abstract-controls" role="group" aria-label="Abstract display"><button type="button" id="abstracts-expand">Expand all abstracts</button><button type="button" id="abstracts-collapse">Collapse all</button></div>' : ""}<ul class="works-list">${works.length ? worksHtml : '<li class="empty">No works are available for this researcher.</li>'}</ul><p><a href="${escapeHtml(profileCorrectionUrl(author.name, author.author_id || authorId))}">Report an error about this profile</a></p>`;
+  return `${primaryText ? `<p class="drawer-primary"><span class="detail-meta">Primary affiliation:</span> <strong>${escapeHtml(primaryText)}</strong></p>` : ""}<p class="detail-meta">${escapeHtml(author.author_id)} · ${escapeHtml(author.work_count || works.length)} works${connectedWorks}</p><p class="drawer-actions"><a class="button-link" href="${escapeHtml(expertPageUrl(author.author_id || authorId))}">Open full profile page</a>${author.orcid ? ` <a href="${escapeHtml(author.orcid)}" target="_blank" rel="noreferrer">ORCID profile</a>` : ""}</p>${profileHtml(profile, author.name)}${drawerStatsHtml(author, works, coauthorCount, {isCalifornia})}${histogram}<h3>Topics</h3>${drawerTopics.length ? `<div class="topic-chips">${drawerTopics.map(([tag, count]) => topics().chip(tag, count)).join("")}</div>` : '<p class="detail-meta">No topic tags yet.</p>'}<details class="drawer-section"><summary>Affiliation history <span class="drawer-section-count">(${history.length} ${history.length === 1 ? "institution" : "institutions"})</span></summary><div class="drawer-section-body">${history.length ? `<ul class="affiliation-list">${historyHtml}</ul>` : '<p class="detail-meta">No institution affiliations in this snapshot.</p>'}</div></details><details class="drawer-section"><summary>Frequent co-authors <span class="drawer-section-count">(${namedCoauthors.length} ${authorCountLabel}${otherCoauthors.length ? `, ${otherCoauthors.length} others` : ""})</span></summary><div class="drawer-section-body">${namedCoauthors.length ? `<ul class="coauthor-list">${namedCoauthors.map(([id, count]) => `<li><button type="button" class="coauthor-link" data-author-id="${escapeHtml(id)}">${escapeHtml(expertsById.get(id).name || id)}</button> <span class="detail-meta">${count} shared ${count === 1 ? "work" : "works"}</span></li>`).join("")}</ul>` : `<p class="detail-meta">No co-authors on the ${authorList}.</p>`}${otherHtml}</div></details><h3>Works</h3>${works.length ? '<div class="abstract-controls" role="group" aria-label="Abstract display"><button type="button" id="abstracts-expand">Expand all abstracts</button><button type="button" id="abstracts-collapse">Collapse all</button></div>' : ""}<ul class="works-list">${works.length ? worksHtml : '<li class="empty">No works are available for this researcher.</li>'}</ul><p><a href="${escapeHtml(profileCorrectionUrl(author.name, author.author_id || authorId))}">Report an error about this profile</a></p>`;
 }
 
 // ---- CSV export -----------------------------------------------------------------------------

@@ -297,3 +297,15 @@ sessions and $0 incremental paid API/model or external-service spend.
 | 2026-11-28 | GP-SCALE-4 C (Worker + front end) | gpt-6-luna (codex exec, workspace-write) | eligibility from generated module, 2-query export, sign-up/invite region lists | Accepted; sandbox could not start vitest, so the lead ran it (246 passed), fixed a stale comment and widened one fetch-policy test | 1 session |
 | 2026-11-28 | GP-SCALE-2 slice 2 scout | Explore (haiku) | Which keys read region author files, writers, consumers | Used for the brief; also found always-null profile fields (GP-SCALE-6) | 1 dispatch |
 | 2026-11-28 | GP-SCALE-2 slice 2 | haiku-developer | Slim region author-file works, validator, regenerate 12 regions | Accepted; lead reverted 48 timestamp-only files and checked drawers in Chromium | 1 dispatch |
+| 2026-11-28 | GP-SCALE-5/6 scout | Explore (haiku) | Fetch sites, fields read, exporter inputs for GP-SCALE-5 and GP-SCALE-6 | Used for both briefs | 1 dispatch |
+| 2026-11-28 | GP-SCALE-5 Python | haiku-developer | Combined ambassador_eligibility.json + --check | Accepted unchanged | 1 dispatch |
+| 2026-11-28 | GP-SCALE-5 JS | gpt-6-luna (workspace-write) | Three components read the combined file once | Accepted; lead fixed a memo that cached a failed fetch and a stale comment; build run by the lead (sandbox) | 1 session |
+| 2026-11-28 | GP-SCALE-6 slice 1 | haiku-developer | journal/oa_url/is_oa from raw pages, abstract cost measurement | Accepted unchanged (+1.6 MB) | 1 dispatch |
+| 2026-11-28 | AMB-MAIL-STYLE | gpt-6-luna (workspace-write) | Branded HTML mail shell | Accepted; lead removed a duplicated "What's next" block; lead ran full vitest 248/248 | 1 session |
+| 2026-11-28 | Review of 3 commits | gpt-6-luna (read-only) | Second-opinion correctness review | 1 real finding (eligibility failure looked like "not eligible"), fixed by the lead | 1 session |
+| 2026-11-28 | GP-SCALE-6 slice 2 JS | gpt-6-luna (workspace-write) | Lazy region abstracts loader in the drawer | Accepted; lead moved the loader to module scope (it refetched per drawer) | 1 session |
+| 2026-11-28 | GP-SCALE-6 slice 2 Python | haiku-developer | Per-region work_text/abstracts.json | Accepted; useful deviations (California shape, has_abstract) | 1 dispatch |
+| 2026-11-28 | GRP-ENRICH slice 4 Python | haiku-developer | CCEW + ACNC register matching | Accepted (GB 15, AU 5) | 1 dispatch |
+| 2026-11-28 | GRP-ENRICH slice 4 JS | gpt-6-luna (workspace-write) | Register parts + attributions in the tag form | Accepted; lead linked the licence URL | 1 session |
+| 2026-11-28 | Codex sandbox probes x4 | gpt-6-luna | Find what blocks py, npm, vitest, build in Codex | Recipe recorded (npm.cmd, & python.exe); build blocked by profile-folder ACL, fix in progress | 4 sessions |
+| 2026-11-28 | GP-SCALE-6 slice 3a | gpt-6-luna (workspace-write) | Region drawer wording, hide blank stats | Review failed: duplicated the 40-line drawer and kept a California-only tile; one retry sent | 2 sessions |
