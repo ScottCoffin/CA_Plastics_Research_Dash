@@ -52,6 +52,20 @@ def test_overview_copy_and_static_clock_notes_remain() -> None:
     assert 'aria-live="polite">Loading snapshot refresh time' in page
 
 
+def test_raw_html_blocks_start_at_column_zero_and_have_no_blank_lines() -> None:
+    page = INDEX.read_text(encoding="utf-8")
+    markup = _markup(page)
+
+    assert "\n\n" not in markup
+    for start in (
+        '<section class="overview-hero" aria-labelledby="overview-title">',
+        '<section class="overview-task" id="people" aria-labelledby="people-h">',
+        '<section class="overview-engine" aria-labelledby="overview-engine-title">',
+        '<section class="overview-clock" aria-labelledby="overview-clock-title">',
+    ):
+        assert re.search(rf"(?m)^{re.escape(start)}", page), start
+
+
 def test_live_count_keys_and_missing_value_handling_are_preserved() -> None:
     page = INDEX.read_text(encoding="utf-8")
     markup = _markup(page)

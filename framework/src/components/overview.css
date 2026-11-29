@@ -84,6 +84,7 @@ body:has(.pv-region-header) #observablehq-main .atlas-overview .overview-door, b
 #observablehq-main .overview-notes h3 { margin: 0; color: var(--pv-on-dark); font: 500 16px/1.35 var(--pv-sans); }
 #observablehq-main .overview-notes p { max-width: 60ch; margin: 8px 0 0; color: var(--pv-credit); font-size: 14px; }
 .overview-clock a, .overview-clock a:visited { color: var(--pv-mint); text-underline-offset: 3px; }
+#observablehq-main .overview-notes a { display: inline-flex; align-items: center; min-height: 1.5rem; }
 .overview-refresh { min-height: 1.5em; font: 400 12px/1.5 var(--pv-mono); font-variant-numeric: tabular-nums; }
 
 @media (max-width: 56rem) {

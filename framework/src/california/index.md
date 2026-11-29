@@ -5,7 +5,7 @@ title: Overview
 <link rel="stylesheet" href="../components/overview.css">
 
 <div class="atlas-overview">
-  <section class="overview-hero" aria-labelledby="overview-title">
+<section class="overview-hero" aria-labelledby="overview-title">
     <div class="overview-hero__grid">
       <div class="overview-hero__copy">
         <h1 class="overview-title" id="overview-title">California plastics research, in four parts.</h1>
@@ -35,27 +35,25 @@ title: Overview
       </figure>
     </div>
   </section>
-
-  <section class="overview-tasks" aria-label="California research areas">
-    <section class="overview-task" id="people" aria-labelledby="people-h">
+  <div class="overview-tasks">
+<section class="overview-task" id="people" aria-labelledby="people-h">
       <div><h2 id="people-h">Find authors</h2><p>Search California-affiliated authors by topic, institution and output, and see who publishes with whom. Profiles are built from OpenAlex and ROR records.</p></div>
       <div><ul class="overview-facts"><li data-count-group><b data-count="authors"></b><span>authors</span></li><li data-count-group><b data-count="network_experts"></b><span>authors in the network, <span data-count="network_links"></span> links</span></li><li data-count-group><b data-count="california_institutions"></b><span>California institutions</span></li></ul><div class="overview-go"><a href="./authors">Authors</a><a href="./network">Collaboration network</a><a href="./institutions">Institutions</a></div></div>
     </section>
-    <section class="overview-task" id="water" aria-labelledby="water-h">
+<section class="overview-task" id="water" aria-labelledby="water-h">
       <div><h2 id="water-h">Check monitoring data</h2><p>Browse public plastic samples from California waters on a map, with each source's licence and citation. Samples describe individual sites; they do not establish statewide coverage.</p></div>
       <div><ul class="overview-facts"><li data-count-group><b data-count="monitoring_samples"></b><span>sample observations</span></li><li data-count-group><b data-count="monitoring_sources"></b><span>verified sources</span></li></ul><div class="overview-go"><a href="./monitoring">Monitoring map</a></div></div>
     </section>
-    <section class="overview-task" id="money" aria-labelledby="money-h">
+<section class="overview-task" id="money" aria-labelledby="money-h">
       <div><h2 id="money-h">See funding</h2><p>Browse plastic-related grants and awards connected to California, and open funding calls, drawn from public grant databases.</p></div>
       <div><ul class="overview-facts"><li data-count-group><b data-count="awards"></b><span>plastic-related awards</span></li></ul><div class="overview-go"><a href="./funding">Funding</a></div></div>
     </section>
-    <section class="overview-task" id="evidence" aria-labelledby="evidence-h">
+<section class="overview-task" id="evidence" aria-labelledby="evidence-h">
       <div><h2 id="evidence-h">Explore the evidence</h2><p>Filter published plastic-related works by topic, year and sector, see trends and a topic heatmap, and follow the DTSC microplastics regulatory timeline. Topic tags come from keyword rules and are provisional.</p></div>
       <div><ul class="overview-facts"><li data-count-group><b data-count="plastic_works"></b><span>plastic-related works</span></li></ul><div class="overview-go"><a href="./evidence">Evidence map</a><a href="./policy">Policy</a><a href="./resources">Related resources</a></div></div>
     </section>
-  </section>
-
-  <section class="overview-engine" aria-labelledby="overview-engine-title">
+</div>
+<section class="overview-engine" aria-labelledby="overview-engine-title">
     <div class="overview-engine__head">
       <h2 class="overview-engine__title" id="overview-engine-title">How this atlas is built</h2>
       <p class="overview-engine__lead">The Atlas is rebuilt every morning from open catalogues. It tracks plastics and microplastics research with at least one California-affiliated author: journal articles and reviews, conference papers and abstracts, preprints, theses and dissertations, book chapters, reports and datasets. It also tracks the researchers, institutions, monitoring data and funding around that work.</p>
@@ -68,8 +66,7 @@ title: Overview
       <li class="overview-pipe"><h3>Publish</h3><p>The build writes plain JSON and Parquet files and redeploys this static site. Nothing in your browser queries a server. Releases are archived on Zenodo with a citable DOI, and the <a href="./about#how-works-are-screened">About page</a> shows the full screening flow.</p></li>
     </ol>
   </section>
-
-  <section class="overview-clock" aria-labelledby="overview-clock-title">
+<section class="overview-clock" aria-labelledby="overview-clock-title">
     <div class="overview-clock__inner">
       <h2 class="overview-clock__title" id="overview-clock-title">How the Atlas stays current</h2>
       <p class="overview-clock__text">Scheduled GitHub Actions jobs run in a two-hour window each morning, UTC (about 2 to 4 a.m. in California in winter). Times below are drawn to scale.</p>

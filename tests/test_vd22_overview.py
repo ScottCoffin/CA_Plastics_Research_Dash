@@ -10,6 +10,16 @@ INDEX = ROOT / "framework" / "src" / "california" / "index.md"
 CSS = ROOT / "framework" / "src" / "components" / "overview.css"
 
 
+def _rules(css: str, selector: str) -> str:
+    bodies = [
+        match.group(2)
+        for match in re.finditer(r"(?m)^([^{}@/]+?)\s*\{([^{}]*)\}", css)
+        if selector in [part.strip() for part in match.group(1).split(",")]
+    ]
+    assert bodies, f"missing rule {selector}"
+    return "\n".join(bodies)
+
+
 def test_overview_uses_full_bleed_shell_and_shared_pv_tokens() -> None:
     css = CSS.read_text(encoding="utf-8")
 
@@ -39,3 +49,11 @@ def test_mobile_layout_stacks_task_navigation_and_clock_notes() -> None:
         ".overview-hero__grid, .overview-task { grid-template-columns: minmax(0, 1fr); }" in phone
     )
     assert ".overview-notes { grid-template-columns: minmax(0, 1fr);" in phone
+
+
+def test_notes_links_have_a_24px_hit_area() -> None:
+    css = CSS.read_text(encoding="utf-8")
+    page = INDEX.read_text(encoding="utf-8")
+
+    assert "min-height: 1.5rem;" in _rules(css, "#observablehq-main .overview-notes a")
+    assert '<a href="./about">Read the methods</a>' in page

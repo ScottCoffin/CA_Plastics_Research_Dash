@@ -67,3 +67,28 @@ def test_styles_are_shared_tokens_with_responsive_task_rows() -> None:
     assert not re.search(r"#[0-9a-fA-F]{3,8}\b", css)
     assert "@media (max-width: 42rem)" in css
     assert "prefers-reduced-motion: reduce" in css
+
+
+def test_every_section_is_labelled_by_an_existing_heading() -> None:
+    page = INDEX.read_text(encoding="utf-8")
+    sections = re.findall(r"<section\b([^>]*)>", page)
+    ids = set(re.findall(r'\bid="([^"]+)"', page))
+
+    assert sections
+    for attributes in sections:
+        label = re.search(r'\baria-labelledby="([^"]+)"', attributes)
+        assert label, attributes
+        assert label.group(1) in ids, label.group(1)
+
+
+def test_plane_links_are_hidden_from_assistive_tech_and_the_tab_order() -> None:
+    page = INDEX.read_text(encoding="utf-8")
+    markup = page[page.index('<div class="atlas-overview">') : page.index("\n```js")]
+    planes = re.findall(
+        r'<a href="([^"]+)" tabindex="-1" aria-hidden="true"><polygon class="overview-plane" '
+        r'data-plane="(\w+)"',
+        markup,
+    )
+
+    assert sorted(planes) == sorted((href, plane) for plane, href, _ in DOORS)
+    assert '<title id="overview-fig-title">' in markup
