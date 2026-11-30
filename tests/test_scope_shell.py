@@ -125,3 +125,30 @@ def test_regions_json_lists_every_atlas_region(tmp_path: Path) -> None:
     ]
     assert continent_for("US-CA") == "North America"
     assert continent_for("zz") == "Other"
+    assert continent_for("KE") == "Africa"
+
+
+def test_regions_json_keeps_committed_counts_when_local_files_are_missing(tmp_path: Path) -> None:
+    """A clean checkout of an R2-tier region has no index.json; --check must stay stable."""
+    spec = importlib.util.spec_from_file_location(
+        "build_region_routes", ROOT / "scripts" / "build_region_routes.py"
+    )
+    module = importlib.util.module_from_spec(spec)
+    assert spec.loader is not None
+    spec.loader.exec_module(module)
+    from atlas.regions.atlas import AtlasRegion
+
+    data = tmp_path / "site" / "data" / "kenya"
+    data.mkdir(parents=True)
+    (data / "region.json").write_text(json.dumps({"iso": "KE", "stats": {}}), encoding="utf-8")
+    committed = tmp_path / module.REGIONS_JSON
+    committed.parent.mkdir(parents=True, exist_ok=True)
+    committed.write_text(
+        json.dumps({"regions": [{"slug": "kenya", "authors": 217, "institutions": 60}]}),
+        encoding="utf-8",
+    )
+    payload = json.loads(
+        module.render_regions_json(tmp_path, (AtlasRegion("kenya", "Kenya", True),))
+    )
+    assert payload["regions"][0]["authors"] == 217
+    assert payload["regions"][0]["institutions"] == 60

@@ -147,9 +147,16 @@ def render_regions_json(root: Path, regions: tuple[AtlasRegion, ...]) -> str:
     ``modules`` lists the California-style module pages (Monitoring, Funding, Policy, Resources)
     that exist for the region, so a tab appears only where its page does.
     """
+    # R2-tier regions keep index.json and institutions.json off Git, so a clean checkout cannot
+    # recount them; keep the committed counts for those instead of writing nulls (stable --check).
+    committed = _json_file(root / REGIONS_JSON) or {}
+    previous = {
+        row.get("slug"): row for row in committed.get("regions") or [] if isinstance(row, dict)
+    }
     rows = []
     for region in regions:
         data = root / SITE_DATA_DIR / region.slug
+        before = previous.get(region.slug) or {}
         meta = _json_file(data / "region.json") or {}
         stats = meta.get("stats") if isinstance(meta.get("stats"), dict) else {}
         index = _json_file(data / "index.json")
@@ -168,8 +175,10 @@ def render_regions_json(root: Path, regions: tuple[AtlasRegion, ...]) -> str:
                 "iso": meta.get("iso"),
                 "continent": continent_for(meta.get("iso")),
                 "works": stats.get("works_total"),
-                "authors": len(authors) if isinstance(authors, list) else None,
-                "institutions": len(insts) if isinstance(insts, list) else None,
+                "authors": len(authors) if isinstance(authors, list) else before.get("authors"),
+                "institutions": len(insts)
+                if isinstance(insts, list)
+                else before.get("institutions"),
                 "modules": modules,
             }
         )
