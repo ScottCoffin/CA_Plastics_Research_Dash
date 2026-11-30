@@ -114,7 +114,12 @@ def main(argv: list[str] | None = None) -> int:
         )
     # 3. Global files that list regions (the ambassador eligibility file reads each region's
     #    ambassador_institutions.json, so it follows build_ambassador_data).
-    for step in (["scripts/build_groups.py"], ["scripts/build_ambassador_regions.py"]):
+    # R2-tier bulky files stay off Git: refresh the ignore list for any new region or file.
+    for step in (
+        ["scripts/build_groups.py"],
+        ["scripts/build_ambassador_regions.py"],
+        ["scripts/write_r2_gitignore.py"],
+    ):
         if not _run(step, args.check):
             return 1
 
