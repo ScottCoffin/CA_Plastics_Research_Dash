@@ -2,6 +2,9 @@
 title: Topics
 ---
 
+<link rel="stylesheet" href="../components/scope_shell.css">
+<div data-scope-shell="topics"></div>
+
 <header class="atlas-page-head">
 <h1>Topic evolution in California</h1>
 <p class="atlas-page-head__lead">How the rule-based topic labels on California plastics research change by year, which topics tend to appear together, and which show a rising share.</p>
@@ -33,6 +36,8 @@ await mountTopics(root, {
   bursts: () => loadJson("topic_bursts.json"),
   Plot,
 });
+import {mountScopeShell} from "../components/scope_shell.js";
+mountScopeShell(document.querySelector("[data-scope-shell]"));
 ```
 
 The [About page](./about) states the same limits, and the [Glossary](./glossary) defines the terms.

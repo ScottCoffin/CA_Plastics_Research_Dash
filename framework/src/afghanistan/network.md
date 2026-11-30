@@ -2,6 +2,9 @@
 title: Afghanistan collaboration network
 ---
 
+<link rel="stylesheet" href="../components/scope_shell.css">
+<div data-scope-shell="network"></div>
+
 <div class="net-page-head">
 <header class="atlas-page-head">
 <p class="atlas-page-head__eyebrow"><svg class="icon" viewBox="0 0 24 24" focusable="false" aria-hidden="true"><use href="#i-network"></use></svg> Explore</p>
@@ -111,4 +114,6 @@ import {mountRegionNote} from "../components/region_notes.js";
 mountRegionNote(document.querySelector('[data-region-note="network"]'));
 initTooltips(document);
 mountNetwork();
+import {mountScopeShell} from "../components/scope_shell.js";
+mountScopeShell(document.querySelector("[data-scope-shell]"));
 ```

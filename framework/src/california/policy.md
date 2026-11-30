@@ -2,6 +2,9 @@
 title: Policy
 ---
 
+<link rel="stylesheet" href="../components/scope_shell.css">
+<div data-scope-shell="policy"></div>
+
 <header class="atlas-page-head">
 <p class="atlas-page-head__eyebrow"><svg class="icon" viewBox="0 0 24 24" focusable="false" aria-hidden="true"><use href="#i-scale"></use></svg> Context</p>
 <h1>Policy and regulation</h1>
@@ -26,4 +29,6 @@ import {mountOpcActions, mountPolicy} from "../components/policy.js";
 injectIconSprite();
 mountPolicy();
 mountOpcActions();
+import {mountScopeShell} from "../components/scope_shell.js";
+mountScopeShell(document.querySelector("[data-scope-shell]"));
 ```

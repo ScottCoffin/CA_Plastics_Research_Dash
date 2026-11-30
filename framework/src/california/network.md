@@ -2,6 +2,9 @@
 title: Collaboration network
 ---
 
+<link rel="stylesheet" href="../components/scope_shell.css">
+<div data-scope-shell="network"></div>
+
 <div class="net-page-head">
 <header class="atlas-page-head">
 <p class="atlas-page-head__eyebrow"><svg class="icon" viewBox="0 0 24 24" focusable="false" aria-hidden="true"><use href="#i-network"></use></svg> Explore</p>
@@ -116,4 +119,6 @@ import {initTooltips} from "../components/shared/tooltip.js";
 initTooltips(document);
 mountNetwork();
 mountNetworkMetrics();
+import {mountScopeShell} from "../components/scope_shell.js";
+mountScopeShell(document.querySelector("[data-scope-shell]"));
 ```

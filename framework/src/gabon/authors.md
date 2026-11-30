@@ -2,6 +2,9 @@
 title: Authors
 ---
 
+<link rel="stylesheet" href="../components/scope_shell.css">
+<div data-scope-shell="authors"></div>
+
 <link rel="stylesheet" href="../components/experts.css">
 
 <div id="experts-root">
@@ -12,7 +15,7 @@ title: Authors
 <p class="atlas-page-head__lead">Explore Gabon-linked researchers and plastics topics. Filter the index or share a focused view by URL.</p>
 <div class="atlas-page-head__meta">
 <span class="atlas-pill atlas-pill--brand">${icon("person")} Research profiles</span>
-<a class="atlas-pill" href="./glossary#plastic-related">Author terms in the glossary</a>
+<a class="atlas-pill" href="../glossary#plastic-related">Author terms in the glossary</a>
 </div>
 </header>
 <div class="rg-note-slot" data-region-note="authors"></div>
@@ -40,18 +43,18 @@ title: Authors
 </div>
 <div class="atlas-field">
 <label class="atlas-label" for="expert-sort">Sort by</label>
-<select id="expert-sort" class="atlas-select" name="sort"><option value="ca_works">Works in region</option></select>
+<select id="expert-sort" class="atlas-select" name="sort"><option value="plastic_citations">Plastics citations</option><option value="plastic_works">Plastics works</option><option value="h_index">h-index</option><option value="cited_by">Total citations</option><option value="ca_works">Works in Gabon</option></select>
 </div>
 </div>
 <details id="expert-more-filters" class="atlas-filters__more">
-<summary>More filters <span>(7)</span></summary>
+<summary>More filters <span>(4)</span></summary>
 <div class="atlas-filters__grid expert-more-grid">
 <div class="atlas-field">
 <label class="atlas-label" for="institution-filter">Institution</label>
 <select id="institution-filter" class="atlas-select" name="institution"><option value="">All institutions</option></select>
 </div>
 <div class="atlas-field">
-<label for="now-filter"><span class="atlas-label"><a href="./glossary#current-affiliation">Current affiliation</a></span></label>
+<label for="now-filter"><span class="atlas-label"><a href="../glossary#current-affiliation">Current affiliation</a></span></label>
 <select id="now-filter" class="atlas-select" name="now"><option value="">Any</option><option value="ca">In California now</option><option value="outside">Outside California now</option><option value="unknown">Unknown</option></select>
 </div>
 <div class="atlas-field expert-career-field" role="group" aria-labelledby="early-career-heading">
@@ -98,9 +101,9 @@ title: Authors
 <div class="atlas-disclosure__body">
 <p class="expert-term-note">Chips show each author's research topics with the number of their works in each topic. Citation figures are career-wide OpenAlex counts; "on plastics" counts citations of the author's plastic-related works in this corpus, so a low share suggests plastics is a secondary focus.</p>
 <ul>
-<li><a href="./glossary#unscreened-query-hit">Unscreened query hit</a>: a work that matched the Atlas plastics search and lists an author at an institution in Gabon. Gabon works have not been screened for relevance yet.</li>
-<li><a href="./glossary#plastic-related">Plastic-related</a>: the relevance screen used in the California atlas; Gabon counts include every unscreened query hit.</li>
-<li><a href="./glossary#matrix">Matrix</a>: the sampled medium; the tag filter uses provisional work tags.</li>
+<li><a href="../glossary#unscreened-query-hit">Unscreened query hit</a>: a work that matched the Atlas plastics search and lists an author at an institution in Gabon. Gabon works have not been screened for relevance yet.</li>
+<li><a href="../glossary#plastic-related">Plastic-related</a>: the relevance screen used in the California atlas; Gabon counts include every unscreened query hit.</li>
+<li><a href="../glossary#matrix">Matrix</a>: the sampled medium; the tag filter uses provisional work tags.</li>
 </ul>
 </div>
 </details>
@@ -126,4 +129,6 @@ import {mountExperts} from "../components/experts.js";
 import {mountRegionNote} from "../components/region_notes.js";
 mountRegionNote(document.querySelector('[data-region-note="authors"]'));
 mountExperts();
+import {mountScopeShell} from "../components/scope_shell.js";
+mountScopeShell(document.querySelector("[data-scope-shell]"));
 ```

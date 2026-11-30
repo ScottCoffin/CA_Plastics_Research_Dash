@@ -165,7 +165,7 @@ body:has(.pv-region-header) #observablehq-footer { max-width: none; margin: 0; p
   text-decoration: underline; text-underline-offset: 3px;
 }
 #observablehq-footer .pv-region-footer-brand > a { color: var(--pv-on-dark); font-size: 20px; }
-@media (max-width: 1050px) {
+@media (max-width: 1500px) {
   .pv-region-header { gap: 12px; }
   .pv-region-context { display: none; }
   .pv-region-main-links { gap: 9px; }
@@ -185,3 +185,17 @@ body:has(.pv-region-header) #observablehq-footer { max-width: none; margin: 0; p
   .pv-region-footer-brand { grid-column: 1 / -1; }
 }
 @media (prefers-reduced-motion: reduce) { .pv-region-header *, .pv-region-footer * { scroll-behavior: auto; transition: none !important; } }
+
+/* EM-SCOPE-3: the global top bar (Home, Evidence map, Authors, Groups, Methods, About, Get updates). */
+.pv-gnav { display: flex; min-width: 0; flex: 1 1 auto; overflow: hidden; justify-content: flex-end; }
+.pv-gnav ul { display: flex; flex-wrap: nowrap; white-space: nowrap; align-items: center; justify-content: flex-end; gap: 4px 18px; margin: 0; padding: 0; list-style: none; }
+.pv-gnav a { color: inherit; text-decoration: none; text-underline-offset: 4px; }
+.pv-gnav a:hover { text-decoration: underline; }
+.pv-gnav .pv-gnav-btn, .pv-gmenu .pv-gnav-btn { display: inline-flex; min-height: 40px; align-items: center; padding: 8px 14px; border: 1px solid var(--pv-ink); background: var(--pv-ink); color: var(--pv-paper); text-decoration: none; }
+.pv-gnav .pv-gnav-btn:hover { background: var(--pv-coral-ink); border-color: var(--pv-coral-ink); text-decoration: none; }
+@media (max-width: 1150px) {
+  .pv-gnav { display: none; }
+  .pv-region-menu { margin-left: auto; }
+
+}
+@media (min-width: 1151px) { .pv-region-menu .pv-menu-global { display: none; } }

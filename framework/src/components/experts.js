@@ -150,18 +150,17 @@ function applyControls() {
 
 function readHash() {
   const {filters, author} = parseExpertHash(window.location.hash);
-  // Regional author pages expose only the regional work-count sort; California keeps its
-  // plastics-citation default and the full California sort menu.
-  state.filters = regionSlug() === "california" ? filters : {...filters, sort: "ca_works"};
+  // EM-SCOPE-3: every scope uses the California Authors design and its URL state. Sorts that need data a
+  // region does not have (rising score, m-quotient) fall back to the plastics-citation default there.
+  state.filters = regionSlug() === "california" || !REGION_UNSORTABLE.includes(filters.sort) ? filters : {...filters, sort: DEFAULT_SORT};
   state.pendingAuthor = author;
   state.page = parseExpertPage(window.location.hash);
 }
 
 function writeHash() {
-  // Regions write their single regional sort; California keeps its full filter state.
   // The page is written only once the Authors pages are loaded (the list has no page otherwise).
   const page = state.scope ? state.page : 0;
-  const hash = regionSlug() === "california" ? formatExpertHash(state.filters, page) : formatExpertHash({...state.filters, sort: DEFAULT_SORT}, page);
+  const hash = formatExpertHash(state.filters, page);
   if (window.location.hash !== hash) window.history.replaceState(null, "", `${window.location.pathname}${window.location.search}${hash}`);
 }
 
@@ -535,7 +534,9 @@ async function exportCsv() {
 }
 
 // Region author lists (GP-2) have no California basis or current-affiliation data: hide those filters.
-const REGION_ONLY_HIDDEN_FILTERS = ["ca-basis-filter", "now-filter"];
+const REGION_ONLY_HIDDEN_FILTERS = ["ca-basis-filter", "now-filter", "early-filter"];
+// Region exports carry no rising score or m-quotient, so those sorts are California-only.
+const REGION_UNSORTABLE = ["rising", "m_quotient"];
 function hideRegionOnlyControls() {
   if (regionSlug() === "california") return;
   for (const id of REGION_ONLY_HIDDEN_FILTERS) {

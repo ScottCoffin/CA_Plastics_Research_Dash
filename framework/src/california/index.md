@@ -2,6 +2,9 @@
 title: Overview
 ---
 
+<link rel="stylesheet" href="../components/scope_shell.css">
+<div data-scope-shell="index"></div>
+
 <link rel="stylesheet" href="../components/overview.css">
 
 <div class="atlas-overview">
@@ -140,6 +143,8 @@ if (snapshot.refreshDisplay && snapshot.refreshIso) {
 } else {
   refreshHost.textContent = snapshot.refreshText;
 }
+import {mountScopeShell} from "../components/scope_shell.js";
+mountScopeShell(document.querySelector("[data-scope-shell]"));
 ```
 
 ```js

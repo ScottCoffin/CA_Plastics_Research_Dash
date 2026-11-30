@@ -2,8 +2,10 @@
 
 Every templated region (src/atlas/regions/atlas.py) gets each framework/region_templates/*.md
 rendered to framework/src/<slug>/<page>.md. Placeholders: {{name}}, {{slug}}, {{name_url}}
-(URL-quoted name) and {{regions_menu}} (the region menu, the page's own region marked
-aria-current). framework/src/components/region_registry.js is rendered from the same registry.
+(URL-quoted name), {{glossary}} (the glossary page to link: ./glossary for California, the shared
+../glossary elsewhere) and {{regions_menu}} (retired from the templates in EM-SCOPE-3: the scope
+switcher reads data/global/regions.json at runtime; the placeholder still renders).
+framework/src/components/region_registry.js is rendered from the same registry.
 worker/src/regions.generated.ts bundles each region's ambassador_institutions.json for the Worker.
 An individual template can opt California in with ``<!-- california-template: true -->`` and use
 line-scoped ``{{#if california}}`` / ``{{#if region}}`` blocks for the page-specific markup.
@@ -28,6 +30,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
 from atlas.regions.atlas import AtlasRegion, atlas_regions, region_routes  # noqa: E402
+from atlas.regions.continents import continent_for  # noqa: E402
 from atlas.regions.hosting import HOSTING_SIZES, PILOTS, hosting_sizes, measure_payload  # noqa: E402
 from atlas.regions.registry import load_registry  # noqa: E402
 
@@ -37,6 +40,14 @@ SITE_DATA_DIR = Path("site") / "data"
 AMBASSADOR_FILE = "ambassador_institutions.json"
 REGISTRY_JS = SRC_DIR / "components" / "region_registry.js"
 WORKER_REGIONS_TS = Path("worker") / "src" / "regions.generated.ts"
+# EM-SCOPE-3: the scope switcher reads this at runtime, so no page inlines the region list.
+REGIONS_JSON = SITE_DATA_DIR / "global" / "regions.json"
+MODULE_PAGES = (
+    ("monitoring", "Monitoring"),
+    ("funding", "Funding"),
+    ("policy", "Policy"),
+    ("resources", "Resources"),
+)
 SLUG = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
 PLACEHOLDER = re.compile(r"\{\{([^{}]*)\}\}")
 CONDITIONAL = re.compile(
@@ -106,6 +117,8 @@ def render_page(template: str, region: AtlasRegion, regions: tuple[AtlasRegion, 
         "slug": region.slug,
         "name_url": quote(region.name),
         "regions_menu": regions_menu(regions, region.slug),
+        # EM-SCOPE-3: regions share one glossary at the site root; California keeps its own.
+        "glossary": "./glossary" if california else "../glossary",
     }
 
     def substitute(match: re.Match[str]) -> str:
@@ -118,6 +131,56 @@ def render_page(template: str, region: AtlasRegion, regions: tuple[AtlasRegion, 
     if "{{" in text or "}}" in text:
         raise ValueError(f"unclosed placeholder left after rendering {region.slug!r}")
     return text
+
+
+def _json_file(path: Path) -> dict | None:
+    try:
+        payload = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return None
+    return payload if isinstance(payload, dict) else None
+
+
+def render_regions_json(root: Path, regions: tuple[AtlasRegion, ...]) -> str:
+    """Registry for the scope switcher: one row per atlas region with the counts the shell shows.
+
+    ``modules`` lists the California-style module pages (Monitoring, Funding, Policy, Resources)
+    that exist for the region, so a tab appears only where its page does.
+    """
+    rows = []
+    for region in regions:
+        data = root / SITE_DATA_DIR / region.slug
+        meta = _json_file(data / "region.json") or {}
+        stats = meta.get("stats") if isinstance(meta.get("stats"), dict) else {}
+        index = _json_file(data / "index.json")
+        institutions = _json_file(data / "institutions.json")
+        authors = index.get("authors") if index else None
+        insts = institutions.get("institutions") if institutions else None
+        modules = [
+            [label, key]
+            for key, label in MODULE_PAGES
+            if (root / SRC_DIR / region.slug / f"{key}.md").is_file()
+        ]
+        rows.append(
+            {
+                "slug": region.slug,
+                "name": region.name,
+                "iso": meta.get("iso"),
+                "continent": continent_for(meta.get("iso")),
+                "works": stats.get("works_total"),
+                "authors": len(authors) if isinstance(authors, list) else None,
+                "institutions": len(insts) if isinstance(insts, list) else None,
+                "modules": modules,
+            }
+        )
+    return (
+        json.dumps(
+            {"schema_version": "regions-v1", "regions": rows},
+            ensure_ascii=False,
+            separators=(",", ":"),
+        )
+        + "\n"
+    )
 
 
 def js_string(value: str) -> str:
@@ -182,6 +245,7 @@ def expected_outputs(root: Path) -> dict[Path, str]:
             target = root / SRC_DIR / region.slug / template.name
             outputs[target] = render_page(text, region, regions)
     outputs[root / REGISTRY_JS] = render_registry_js(regions, region_routes(root))
+    outputs[root / REGIONS_JSON] = render_regions_json(root, regions)
     recorded = hosting_sizes(root)
     crossed = {r.slug for r in regions if r.slug in PILOTS and r.hosting_tier == "r2"}
     for region in regions:

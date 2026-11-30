@@ -4,6 +4,9 @@ title: Authors
 
 <!-- california-template: true -->
 
+<link rel="stylesheet" href="../components/scope_shell.css">
+<div data-scope-shell="authors"></div>
+
 <link rel="stylesheet" href="../components/experts.css">
 
 <div id="experts-root">
@@ -19,7 +22,7 @@ title: Authors
 {{/if}}
 <div class="atlas-page-head__meta">
 <span class="atlas-pill atlas-pill--brand">${icon("person")} Research profiles</span>
-<a class="atlas-pill" href="./glossary#plastic-related">Author terms in the glossary</a>
+<a class="atlas-pill" href="{{glossary}}#plastic-related">Author terms in the glossary</a>
 </div>
 </header>
 {{#if region}}
@@ -53,19 +56,24 @@ title: Authors
 <select id="expert-sort" class="atlas-select" name="sort"><option value="plastic_citations">Plastics citations</option><option value="plastic_works">Plastics works</option><option value="rising">Rising (citation momentum)</option><option value="m_quotient">m-quotient (h per career year)</option><option value="h_index">h-index</option><option value="cited_by">Total citations</option><option value="ca_works">CA works</option></select>
 {{/if}}
 {{#if region}}
-<select id="expert-sort" class="atlas-select" name="sort"><option value="ca_works">Works in region</option></select>
+<select id="expert-sort" class="atlas-select" name="sort"><option value="plastic_citations">Plastics citations</option><option value="plastic_works">Plastics works</option><option value="h_index">h-index</option><option value="cited_by">Total citations</option><option value="ca_works">Works in {{name}}</option></select>
 {{/if}}
 </div>
 </div>
 <details id="expert-more-filters" class="atlas-filters__more">
+{{#if california}}
 <summary>More filters <span>(7)</span></summary>
+{{/if}}
+{{#if region}}
+<summary>More filters <span>(4)</span></summary>
+{{/if}}
 <div class="atlas-filters__grid expert-more-grid">
 <div class="atlas-field">
 <label class="atlas-label" for="institution-filter">Institution</label>
 <select id="institution-filter" class="atlas-select" name="institution"><option value="">All institutions</option></select>
 </div>
 <div class="atlas-field">
-<label for="now-filter"><span class="atlas-label"><a href="./glossary#current-affiliation">Current affiliation</a></span></label>
+<label for="now-filter"><span class="atlas-label"><a href="{{glossary}}#current-affiliation">Current affiliation</a></span></label>
 <select id="now-filter" class="atlas-select" name="now"><option value="">Any</option><option value="ca">In California now</option><option value="outside">Outside California now</option><option value="unknown">Unknown</option></select>
 </div>
 <div class="atlas-field expert-career-field" role="group" aria-labelledby="early-career-heading">
@@ -113,18 +121,18 @@ title: Authors
 <p class="expert-term-note">Chips show each author's research topics with the number of their works in each topic. Citation figures are career-wide OpenAlex counts; "on plastics" counts citations of the author's plastic-related works in this corpus, so a low share suggests plastics is a secondary focus.</p>
 {{#if region}}
 <ul>
-<li><a href="./glossary#unscreened-query-hit">Unscreened query hit</a>: a work that matched the Atlas plastics search and lists an author at an institution in {{name}}. {{name}} works have not been screened for relevance yet.</li>
-<li><a href="./glossary#plastic-related">Plastic-related</a>: the relevance screen used in the California atlas; {{name}} counts include every unscreened query hit.</li>
-<li><a href="./glossary#matrix">Matrix</a>: the sampled medium; the tag filter uses provisional work tags.</li>
+<li><a href="{{glossary}}#unscreened-query-hit">Unscreened query hit</a>: a work that matched the Atlas plastics search and lists an author at an institution in {{name}}. {{name}} works have not been screened for relevance yet.</li>
+<li><a href="{{glossary}}#plastic-related">Plastic-related</a>: the relevance screen used in the California atlas; {{name}} counts include every unscreened query hit.</li>
+<li><a href="{{glossary}}#matrix">Matrix</a>: the sampled medium; the tag filter uses provisional work tags.</li>
 </ul>
 {{/if}}
 {{#if california}}
 <ul>
-<li><a href="./glossary#m-quotient">m-quotient</a>: h-index divided by career length in years.</li>
-<li><a href="./glossary#rising-percentile">Rising percentile</a>: rank of citation momentum among scored authors (those with at least 10 plastics citations in the last 5 complete years).</li>
-<li><a href="./glossary#plastic-related">Plastic-related</a> works, and the <a href="./glossary#ca-led">CA-led</a> and <a href="./glossary#ca-sampled">CA-sampled</a> bases for the CA basis filter.</li>
-<li><a href="./glossary#current-affiliation">Current affiliation</a>: where the author's latest affiliations are. "Outside California now" means none is a California institution in the Atlas registry.</li>
-<li><a href="./glossary#matrix">Matrix</a>: the sampled medium; the tag filter uses provisional work tags.</li>
+<li><a href="{{glossary}}#m-quotient">m-quotient</a>: h-index divided by career length in years.</li>
+<li><a href="{{glossary}}#rising-percentile">Rising percentile</a>: rank of citation momentum among scored authors (those with at least 10 plastics citations in the last 5 complete years).</li>
+<li><a href="{{glossary}}#plastic-related">Plastic-related</a> works, and the <a href="{{glossary}}#ca-led">CA-led</a> and <a href="{{glossary}}#ca-sampled">CA-sampled</a> bases for the CA basis filter.</li>
+<li><a href="{{glossary}}#current-affiliation">Current affiliation</a>: where the author's latest affiliations are. "Outside California now" means none is a California institution in the Atlas registry.</li>
+<li><a href="{{glossary}}#matrix">Matrix</a>: the sampled medium; the tag filter uses provisional work tags.</li>
 </ul>
 {{/if}}
 </div>
@@ -153,4 +161,6 @@ import {mountRegionNote} from "../components/region_notes.js";
 mountRegionNote(document.querySelector('[data-region-note="authors"]'));
 {{/if}}
 mountExperts();
+import {mountScopeShell} from "../components/scope_shell.js";
+mountScopeShell(document.querySelector("[data-scope-shell]"));
 ```

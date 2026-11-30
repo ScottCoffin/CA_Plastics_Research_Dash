@@ -324,6 +324,6 @@ export function mountNetworkMetrics(root = document) {
     if (!entries.some((entry) => entry.isIntersecting)) return;
     observer.disconnect();
     loadPanel(panel);
-  }, {rootMargin: "600px 0px"});
+  }, {rootMargin: "1000px 0px"});
   observer.observe(panel);
 }

@@ -2,6 +2,9 @@
 title: Authors
 ---
 
+<link rel="stylesheet" href="../components/scope_shell.css">
+<div data-scope-shell="authors"></div>
+
 <link rel="stylesheet" href="../components/experts.css">
 
 <div id="experts-root">
@@ -125,4 +128,6 @@ title: Authors
 import {icon} from "../components/shared/icons.js";
 import {mountExperts} from "../components/experts.js";
 mountExperts();
+import {mountScopeShell} from "../components/scope_shell.js";
+mountScopeShell(document.querySelector("[data-scope-shell]"));
 ```

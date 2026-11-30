@@ -90,3 +90,7 @@
 /* position: relative keeps the screen-reader text of an empty value inside the scroll wrapper; an absolutely
    positioned child of a static cell escapes the wrapper and widens the whole page at 390 px. */
 .ev-table-root .ev-none { color: var(--pv-ink-2); position: relative; }
+/* EM-SCOPE-3: the date/year column never wraps or spills into the title column (390 and 1440 px). The table
+   scrolls inside .ev-table-scroll, so a fixed minimum width cannot widen the page. */
+.ev-table-root table.ev-works th:first-child,
+.ev-table-root table.ev-works td:first-child { min-width: 7.5rem; white-space: nowrap; font-variant-numeric: tabular-nums; }

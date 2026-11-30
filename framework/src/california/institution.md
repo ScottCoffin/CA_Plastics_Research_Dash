@@ -2,6 +2,9 @@
 title: Institution
 ---
 
+<link rel="stylesheet" href="../components/scope_shell.css">
+<div data-scope-shell="institution"></div>
+
 <link rel="stylesheet" href="../components/ev_table.css">
 <link rel="stylesheet" href="../components/institution.css">
 
@@ -12,4 +15,6 @@ title: Institution
 ```js
 import {mountInstitution} from "../components/institution.js";
 mountInstitution();
+import {mountScopeShell} from "../components/scope_shell.js";
+mountScopeShell(document.querySelector("[data-scope-shell]"));
 ```

@@ -2,6 +2,9 @@
 title: Topics
 ---
 
+<link rel="stylesheet" href="../components/scope_shell.css">
+<div data-scope-shell="topics"></div>
+
 <header class="atlas-page-head">
 <h1>Topic evolution in Bolivia</h1>
 <p class="atlas-page-head__lead">Yearly counts and shares for provisional topic tags on unscreened Bolivia works. These are OpenAlex query hits, not a screened or ranked set of research from Bolivia.</p>
@@ -36,6 +39,8 @@ await mountRegionTopics(root, {
   bursts: () => loadJson("topic_bursts.json"),
   Plot,
 });
+import {mountScopeShell} from "../components/scope_shell.js";
+mountScopeShell(document.querySelector("[data-scope-shell]"));
 ```
 
 Browse [Bolivia authors](./authors), [institutions](./institutions), or [works and evidence](./evidence). Use [regional search](./search) to find a topic or author.

@@ -29,7 +29,8 @@ def test_region_note_runtime_and_template_mounts() -> None:
     assert result.returncode == 0, result.stderr[-2000:]
 
     for template in TEMPLATES.glob("*.md"):
-        if template.name == "routes.json":
+        # EM-SCOPE-3: About and Glossary became short pages that point at the global ones.
+        if template.name in {"routes.json", "about.md", "glossary.md"}:
             continue
         source = template.read_text(encoding="utf-8")
         assert 'from "../components/region_notes.js"' in source, template.name

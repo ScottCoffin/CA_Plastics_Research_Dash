@@ -8,6 +8,8 @@ metadata:
   modified: 2026-11-29T00:48:10.611Z
 ---
 
+**When Codex is out of credits** (hit 2026-11-29, resets Dec 1 2026 17:00 local; owner: "delegate to claude agents - Haiku for most things, Sonnet for tasks that you'd send to Sol"): use Haiku workers whenever possible (owner 2026-11-29: "use Haiku workers whenever possible - reserving Sonnet only for more demanding tasks"): `haiku-developer` (or general-purpose with model haiku) for bounded implementation, wording, tests, fixes, data runs; Sonnet only for genuinely demanding work (novel design/UX, graph layout/visualization algorithms, security, large cross-cutting builds, reviews of big diffs). Claude Code allows 3 concurrent subagents; Sonnet shares a 5-hour usage limit. Claude agents run in the main repo, can read ignored data and the profile, and share the main pytest temp root, so give each a distinct --basetemp. Go back to Codex after the reset.
+
 Route bounded worker tasks to Codex first (owner 2026-11-28: "ensure Codex can run anything needed for our work and delegate to Codex models as much as possible"):
 - **Default: Codex `gpt-6-luna`** for Python, JS, Framework, CSS and Worker TypeScript alike (`codex exec --sandbox workspace-write -m gpt-6-luna -C 'C:\codexws\atlas'`). Keep up to 5 workers busy on disjoint files (owner raised the cap from 3 to 5 on 2026-11-28).
 - **Codex Sol (the config default, `gpt-6.2-sol`)** for security or data-rights work (Worker auth, sign-up, membership, D1 migrations), cross-cutting design, a Luna job that failed one retry, and pre-deploy reviews of outward-facing changes. Its 2026-11-28 mail review found 2 real pre-existing auth issues and 1 Outlook issue.

@@ -68,7 +68,10 @@ def test_page_styles_load_before_markup_and_callouts_follow_filters() -> None:
     stylesheet_links = list(
         re.finditer(r'<link rel="stylesheet" href="\.\./components/([^"]+)">', page)
     )
-    assert tuple(match.group(1) for match in stylesheet_links) == expected_stylesheets
+    # EM-SCOPE-3: the scope shell stylesheet comes first on every scope page.
+    sheets = tuple(match.group(1) for match in stylesheet_links)
+    assert sheets[0] == "scope_shell.css"
+    assert sheets[1:] == expected_stylesheets
     header_start = page.index('<header class="atlas-page-head">')
     assert all(match.start() < header_start for match in stylesheet_links)
 

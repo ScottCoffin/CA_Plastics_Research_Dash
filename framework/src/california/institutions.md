@@ -2,6 +2,9 @@
 title: Institutions
 ---
 
+<link rel="stylesheet" href="../components/scope_shell.css">
+<div data-scope-shell="institutions"></div>
+
 <link rel="stylesheet" href="../components/institutions.css">
 
 <div id="institutions-root">
@@ -53,4 +56,6 @@ import {initTooltips} from "../components/shared/tooltip.js";
 injectIconSprite();
 initTooltips(document);
 mountInstitutions();
+import {mountScopeShell} from "../components/scope_shell.js";
+mountScopeShell(document.querySelector("[data-scope-shell]"));
 ```

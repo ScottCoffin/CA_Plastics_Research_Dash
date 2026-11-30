@@ -1,45 +1,20 @@
 ---
 title: {{name}} · Plastiverse Live
-sidebar: false
-header: false
-footer: false
 toc: false
 pager: false
-head: |
-  <style>
-  </style>
-  <meta name="theme-color" content="#000000">
 ---
-<!-- REG-1 region page (docs/REGION_PAGES.md): the shared component components/region_page.js fills #rg-root from
-     data/{{slug}}/region.json. The header and footer are static markup (no runtime header: no layout shift).
-     Styles: components/region_page.css, scoped under .rg. Local data is a placeholder until a local researcher confirms it. -->
+<!-- EM-SCOPE-3 scope overview (docs/EVIDENCE_MAP_IA.md): the global top bar comes from observablehq.config.js,
+     the scope bar and view tabs from components/scope_shell.js (data/global/regions.json), and the overview
+     body from components/region_page.js (data/{{slug}}/region.json). Small scopes (under 50 works) show their
+     works and authors here. Styles: components/region_page.css (.rg), components/scope_shell.css (.ss). -->
 
+<link rel="stylesheet" href="../components/scope_shell.css">
 <link rel="stylesheet" href="../components/region_page.css">
 
-<div class="rg">
-<a class="rg-skip" href="#rg-main">Skip to the region</a>
-<header class="rg-top">
-  <a class="rg-brand" href="../" aria-label="Plastiverse Live home"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="5"/><g><line x1="20.60" y1="13.00" x2="23.40" y2="13.00"/><line x1="20.02" y1="15.91" x2="23.72" y2="17.44"/><line x1="18.37" y1="18.37" x2="20.35" y2="20.35"/><line x1="15.91" y1="20.02" x2="17.44" y2="23.72"/><line x1="13.00" y1="20.60" x2="13.00" y2="23.40"/><line x1="10.09" y1="20.02" x2="8.56" y2="23.72"/><line x1="7.63" y1="18.37" x2="5.65" y2="20.35"/><line x1="5.98" y1="15.91" x2="2.28" y2="17.44"/><line x1="5.40" y1="13.00" x2="2.60" y2="13.00"/><line x1="5.98" y1="10.09" x2="2.28" y2="8.56"/><line x1="7.63" y1="7.63" x2="5.65" y2="5.65"/><line x1="10.09" y1="5.98" x2="8.56" y2="2.28"/><line x1="13.00" y1="5.40" x2="13.00" y2="2.60"/><line x1="15.91" y1="5.98" x2="17.44" y2="2.28"/><line x1="18.37" y1="7.63" x2="20.35" y2="5.65"/><line x1="20.02" y1="10.09" x2="23.72" y2="8.56"/></g></svg><span class="rg-wm" aria-hidden="true">PLASTIVERSE <b>LIVE</b></span></a>
-  <nav class="rg-nav" aria-label="Main">
-    <a href="../explore">Explore the data</a>
-    <a href="./institutions">Institutions</a>
-    <details class="rg-regions">
-      <summary>Regions</summary>
-      <ul>
-{{regions_menu}}
-      </ul>
-    </details>
-    <a href="./about#how-works-are-found">Methods</a>
-    <a href="./about">About</a>
-    <a class="rg-btn" href="#rg-updates">Get updates</a>
-  </nav>
-</header>
-<main id="rg-main" class="rg-main"><div class="rg-note-slot" data-region-note="index"></div><div class="rg-root" id="rg-root"></div></main>
-<footer class="rg-foot" id="rg-updates">
-  <div><b>Get updates</b><br>Weekly email, <a href="../feed.xml">RSS feed</a>, <a href="https://ntfy.sh/plastiverse-california" rel="noreferrer">ntfy alerts</a>.</div>
-  <div><b>Plastiverse Live</b><br>Created by <a href="https://scottcoff.in" rel="noreferrer">Scott Coffin</a>. Not a State product.</div>
-  <div><a href="../ambassadors">Help build this page</a></div>
-</footer>
+<div data-scope-shell="index"></div>
+<div class="rg" id="rg-main">
+<div class="rg-note-slot" data-region-note="index"></div>
+<div class="rg-root" id="rg-root"></div>
 </div>
 
 ```js
@@ -47,4 +22,6 @@ import {mountRegion} from "../components/region_page.js";
 import {mountRegionNote} from "../components/region_notes.js";
 mountRegionNote(document.querySelector('[data-region-note="index"]'));
 mountRegion(document.querySelector("#rg-root"), "{{slug}}").catch((error) => console.error("region:", error));
+import {mountScopeShell} from "../components/scope_shell.js";
+mountScopeShell(document.querySelector("[data-scope-shell]"));
 ```

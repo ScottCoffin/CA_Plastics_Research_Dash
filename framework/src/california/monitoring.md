@@ -2,6 +2,9 @@
 title: Monitoring
 ---
 
+<link rel="stylesheet" href="../components/scope_shell.css">
+<div data-scope-shell="monitoring"></div>
+
 <link rel="stylesheet" href="../components/monitoring.css">
 
 <div id="monitoring-root">
@@ -84,4 +87,6 @@ import {mountMonitoring} from "../components/monitoring.js";
 import {initTooltips} from "../components/shared/tooltip.js";
 initTooltips(document);
 mountMonitoring();
+import {mountScopeShell} from "../components/scope_shell.js";
+mountScopeShell(document.querySelector("[data-scope-shell]"));
 ```

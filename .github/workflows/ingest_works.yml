@@ -117,6 +117,8 @@ jobs:
         run: |
           python scripts/build_scope_payloads.py --region california
           python scripts/check_scope_payload_budget.py --region california
+          # The scope switcher's regions.json carries region counts, so it follows the export.
+          python scripts/build_region_routes.py
 
       # AT-3 analytics (DuckDB) over the published works, then the AT-4 serving bundle.
       - name: Build analytics and serving bundle
@@ -299,7 +301,7 @@ jobs:
             site/data/california/network_metrics.json
           # The denominator cache is optional on the first run (created by the fetch above).
           if [[ -f data/interim/denominator_series_cache.json ]]; then git add -f data/interim/denominator_series_cache.json; fi
-          git add -A site/data/california/authors site/data/california/institution_works site/data/california/bundle site/data/california/work_text site/data/california/views
+          git add -A site/data/california/authors site/data/california/institution_works site/data/california/bundle site/data/california/work_text site/data/california/views site/data/global/regions.json
           git diff --cached --quiet && echo "No generated output changes" && exit 0
           git commit -m "chore: refresh OpenAlex works data"
           git pull --rebase origin "$DEFAULT_BRANCH"

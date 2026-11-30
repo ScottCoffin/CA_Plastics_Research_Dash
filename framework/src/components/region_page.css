@@ -3,12 +3,6 @@
    wrapper in each region's index.md, so nothing leaks into the California pages. Colours are the --pv-*
    tokens in design/tokens.css; the font faces are in the region page's front-matter head. */
 
-/* Framework wrappers: the page is full bleed, with its own header and footer. */
-body:has(.rg) { margin: 0; background: var(--pv-ground); max-width: none; }
-body:has(.rg) #observablehq-center { margin: 0; padding: 0; max-width: none; }
-body:has(.rg) #observablehq-main { margin: 0; padding: 0; max-width: none; container-type: normal; }
-body:has(.rg) #observablehq-footer { display: none; }
-
 .rg {
   color: var(--pv-ink);
   background: var(--pv-ground);
@@ -163,3 +157,23 @@ body:has(.rg) #observablehq-footer { display: none; }
   .rg-nav { gap: 6px 16px; }
   .rg-stat-grid { grid-template-columns: 1fr; }
 }
+
+/* EM-SCOPE-3: the overview inside the shared shell (global top bar, scope bar, Framework main column). */
+.rg { background: transparent; }
+.rg-hero { padding-top: 0; }
+.rg-sub { margin: 2px 0 0; color: var(--pv-ink-2); font-size: 13px; }
+.rg-kv { display: grid; gap: 16px; margin: 16px 0 0; max-width: 820px; }
+.rg-kv dt { font-weight: 700; }
+.rg-kv dd { margin: 4px 0 0; }
+.rg-kv ul { margin: 0; padding-left: 1.2rem; }
+.rg-about { padding: 20px; border: 1px solid var(--pv-line); background: var(--pv-paper); }
+.rg-local-details { margin-top: 16px; }
+.rg-local-details summary { cursor: pointer; font-weight: 600; min-height: 24px; }
+.rg-worklist { list-style: none; margin: 16px 0 0; padding: 0; max-width: 820px; }
+.rg-work { padding: 14px 0; border-bottom: 1px solid var(--pv-line); }
+.rg-work h3 { margin: 0 0 4px; font-size: 17px; font-weight: 600; letter-spacing: 0; }
+.rg-work p { margin: 2px 0; max-width: none; }
+.rg-work .topic-chips { margin-top: 8px; }
+/* The shared page link colour (coral, set on main by region_shell.css) must not recolour the call to action. */
+body:has(.rg) #observablehq-main .rg a.rg-cta { color: var(--pv-ink); text-decoration: none; }
+body:has(.rg) #observablehq-main .rg a.rg-cta:hover { background: var(--pv-ink); color: var(--pv-paper); }

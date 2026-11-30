@@ -56,7 +56,7 @@ def test_about_citation_doi_is_monospace_and_limitations_remain_visible() -> Non
 def test_glossary_terms_link_to_preserved_hash_targets_and_highlight() -> None:
     pages = {
         "California": SRC / "california" / "glossary.md",
-        "Thailand": SRC / "thailand" / "glossary.md",
+        "Global": SRC / "glossary.md",
     }
     styles = (COMPONENTS / "glossary.css").read_text(encoding="utf-8")
 
@@ -67,7 +67,7 @@ def test_glossary_terms_link_to_preserved_hash_targets_and_highlight() -> None:
         internal_links = re.findall(r'<a\b[^>]*href="#([^"]+)"', page)
         author = re.search(r'<dt id="author">.*?</dt>\s*<dd>(.*?)</dd>', page, re.DOTALL)
 
-        assert 'href="../components/glossary.css"' in page, scope
+        assert "components/glossary.css" in page, scope
         assert ids and len(ids) == len(set(ids)), scope
         assert links == ids, scope
         assert set(internal_links) <= set(ids), scope

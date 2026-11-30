@@ -85,7 +85,7 @@ const html = mod.renderRegion(model, "https://plastiverse.example/ambassadors");
 assert.ok(html.includes("In preparation with local collaborators"));
 assert.ok(html.includes("Help build this page"));
 assert.ok(html.includes("Figures are unscreened search hits from OpenAlex"));
-assert.ok(html.includes('href="https://openalex.org/A1"'));
+assert.ok(html.includes("author#author=A1"));
 assert.ok(html.includes('href="https://ror.org/00example1"'));
 assert.ok(!html.includes('href="javascript'));
 assert.ok(!/expert/i.test(html), "public text must not say expert");
@@ -171,11 +171,14 @@ def test_fixture_is_region_v1_with_six_sections() -> None:
 def test_region_page_is_a_thin_mount_of_the_shared_component(slug: str) -> None:
     text = PAGES[slug].read_text(encoding="utf-8")
     assert text.startswith("---\n") and f"title: {slug.capitalize()} " in text
-    assert "sidebar: false" in text and "header: false" in text and "footer: false" in text
+    # EM-SCOPE-3: the top bar and footer come from the Framework config; the scope bar is mounted.
+    assert "header: false" not in text and "footer: false" not in text
+    assert '<div data-scope-shell="index"></div>' in text
+    assert 'import {mountScopeShell} from "../components/scope_shell.js";' in text
+    assert "ntfy.sh" not in text
     assert '<link rel="stylesheet" href="../components/region_page.css">' in text
     assert 'import {mountRegion} from "../components/region_page.js";' in text
     assert f'mountRegion(document.querySelector("#rg-root"), "{slug}")' in text
-    assert 'href="../ambassadors"' in text
     assert "Figures" not in text  # the footer note comes from region.json, not from the page
     assert not re.search(r"\bexperts?\b", text, re.IGNORECASE)
 

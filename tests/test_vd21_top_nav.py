@@ -47,7 +47,9 @@ def test_header_has_global_brand_and_california_menu() -> None:
     assert 'class="pv-region-brand" href="./"' in header
     assert 'aria-label="California header pages"' in header
     assert 'href="./california/authors" aria-current="page">Authors</a>' in header
-    assert 'aria-label="Plastiverse Live"' in header
+    assert 'aria-label="Site"' in header
+    for label in ("Home", "Evidence map", "Authors", "Groups", "Methods", "About", "Get updates"):
+        assert f">{label}</a>" in header
 
 
 @pytest.mark.skipif(shutil.which("node") is None, reason="needs Node.js")

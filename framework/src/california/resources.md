@@ -2,6 +2,9 @@
 title: Related resources
 ---
 
+<link rel="stylesheet" href="../components/scope_shell.css">
+<div data-scope-shell="resources"></div>
+
 <header class="atlas-page-head">
 <p class="atlas-page-head__eyebrow"><svg class="icon" viewBox="0 0 24 24" focusable="false" aria-hidden="true"><use href="#i-link"></use></svg> Context</p>
 <h1>Related resources</h1>
@@ -50,4 +53,6 @@ import {injectIconSprite} from "../components/shared/icons.js";
 import {mountResources} from "../components/resources.js";
 injectIconSprite();
 mountResources();
+import {mountScopeShell} from "../components/scope_shell.js";
+mountScopeShell(document.querySelector("[data-scope-shell]"));
 ```

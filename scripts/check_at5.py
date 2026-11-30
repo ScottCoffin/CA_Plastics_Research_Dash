@@ -71,6 +71,7 @@ GLOBAL_PAGES = (
     "dev_graph.md",
     "ambassador_moderation.md",
     "quality.md",
+    "glossary.md",
     "groups.md",
     "author.md",
 )

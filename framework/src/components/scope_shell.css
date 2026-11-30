@@ -1,0 +1,43 @@
+/* EM-SCOPE-3 scope bar and view tabs. Tokens only (design/tokens.css); every rule sits under .ss. */
+.ss { display: block; min-height: 7.5rem; margin: 0 0 1.25rem; color: var(--pv-ink); font: 400 14px/1.4 var(--pv-sans); }
+.ss *, .ss *::before, .ss *::after { box-sizing: border-box; }
+.ss-row { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem 1.25rem; padding-bottom: 0.75rem; }
+.ss-crumbs { min-width: 0; flex: 1 1 14rem; }
+.ss-crumbs ol { display: flex; flex-wrap: wrap; gap: 0.25rem 0.5rem; margin: 0; padding: 0; list-style: none; }
+.ss-crumbs li + li::before { content: "/"; margin-right: 0.5rem; color: var(--pv-ink-2); }
+.ss-crumbs a { color: var(--pv-ink); }
+.ss-crumbs [aria-current] { font-weight: 700; }
+.ss-switch { display: flex; align-items: center; gap: 0.5rem; }
+.ss-label { color: var(--pv-ink-2); white-space: nowrap; }
+.ss-combo { position: relative; }
+.ss-combo input, .ss-search input { width: 15rem; max-width: 100%; min-height: 2.5rem; padding: 0.4rem 0.6rem; border: 1px solid var(--pv-ink); border-radius: 0; background: var(--pv-paper); color: var(--pv-ink); font: inherit; }
+.ss-combo ul { position: absolute; z-index: 20; top: calc(100% + 4px); left: 0; width: max(100%, 18rem); max-height: 18rem; margin: 0; padding: 4px; overflow-y: auto; border: 1px solid var(--pv-ink); background: var(--pv-paper); list-style: none; }
+.ss-combo li[role="option"] { display: flex; justify-content: space-between; gap: 1rem; min-height: 2.25rem; align-items: center; padding: 0.35rem 0.6rem; cursor: pointer; }
+.ss-combo li[role="option"] small { color: var(--pv-ink-2); }
+.ss-combo li[aria-selected="true"], .ss-combo li[role="option"]:hover { background: var(--pv-wash); outline: 1px solid var(--pv-ink); }
+.ss-empty { padding: 0.5rem 0.6rem; color: var(--pv-ink-2); }
+.ss-search { display: flex; gap: 0.4rem; }
+.ss-search button { min-height: 2.5rem; padding: 0.4rem 0.9rem; border: 1px solid var(--pv-ink); border-radius: 0; background: transparent; color: var(--pv-ink); font: inherit; cursor: pointer; }
+.ss-search button:hover { background: var(--pv-ink); color: var(--pv-paper); }
+.ss :focus-visible { outline: 2px solid var(--pv-coral-ink); outline-offset: 2px; }
+.ss-tabs { border-bottom: 1px solid var(--pv-line); }
+.ss-tabs ul { display: flex; flex-wrap: nowrap; gap: 0.25rem; margin: 0; padding: 0; overflow-x: auto; list-style: none; scrollbar-width: thin; }
+.ss-tabs a { display: inline-flex; align-items: center; gap: 0.4rem; min-height: 2.75rem; padding: 0.4rem 0.9rem; border-bottom: 3px solid transparent; color: var(--pv-ink); text-decoration: none; white-space: nowrap; }
+.ss-tabs a:hover { background: var(--pv-wash); }
+.ss-tabs a[aria-current="page"] { border-bottom-color: var(--pv-coral-ink); font-weight: 700; }
+.ss-n { padding: 0 0.4rem; background: var(--pv-wash); color: var(--pv-ink-2); font-size: 0.8rem; font-variant-numeric: tabular-nums; }
+.ss-sep { align-self: stretch; width: 1px; margin: 0.5rem 0.4rem; background: var(--pv-line); }
+.ss-small { margin: 0; padding: 0.6rem 0; color: var(--pv-ink-2); }
+.ss-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+@media (max-width: 700px) {
+  .ss-switch, .ss-search { width: 100%; }
+  .ss-combo { flex: 1 1 auto; }
+  .ss-combo input, .ss-search input { width: 100%; }
+  .ss-search input { flex: 1 1 auto; }
+}
+/* Framework caps lists and paragraphs at 640px inside main; the shell spans the full column. */
+.ss ul, .ss ol, .ss p, .ss nav { max-width: none; }
+/* The page's link colour (coral, underlined) would otherwise win inside main. */
+body:has(.pv-region-header) #observablehq-main .ss a { color: var(--pv-ink); text-decoration: none; }
+body:has(.pv-region-header) #observablehq-main .ss .ss-crumbs a, body:has(.pv-region-header) #observablehq-main .ss .ss-small a { text-decoration: underline; text-underline-offset: 3px; }
+body:has(.pv-region-header) #observablehq-main .ss .ss-tabs a:hover { text-decoration: underline; text-underline-offset: 4px; }

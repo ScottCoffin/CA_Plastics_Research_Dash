@@ -2,6 +2,9 @@
 title: Evidence map
 ---
 
+<link rel="stylesheet" href="../components/scope_shell.css">
+<div data-scope-shell="evidence"></div>
+
 <link rel="stylesheet" href="../components/evidence.css">
 <link rel="stylesheet" href="../components/v3_flow.css">
 <link rel="stylesheet" href="../components/v4_trend.css">
@@ -65,4 +68,6 @@ requestAnimationFrame(() => {
     mountEvidence().catch((error) => console.error("Failed to initialize the Evidence map.", error));
   });
 });
+import {mountScopeShell} from "../components/scope_shell.js";
+mountScopeShell(document.querySelector("[data-scope-shell]"));
 ```

@@ -2,6 +2,9 @@
 title: Funding
 ---
 
+<link rel="stylesheet" href="../components/scope_shell.css">
+<div data-scope-shell="funding"></div>
+
 <link rel="stylesheet" href="../components/funding.css">
 <link rel="stylesheet" href="../components/funding_viz.css">
 
@@ -82,4 +85,6 @@ import {mountFunding} from "../components/funding.js";
 import {initTooltips} from "../components/shared/tooltip.js";
 initTooltips(document);
 mountFunding();
+import {mountScopeShell} from "../components/scope_shell.js";
+mountScopeShell(document.querySelector("[data-scope-shell]"));
 ```

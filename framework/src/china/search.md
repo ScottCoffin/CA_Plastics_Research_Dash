@@ -3,6 +3,9 @@ title: Search
 head: '<meta name="robots" content="noindex, nofollow">'
 ---
 
+<link rel="stylesheet" href="../components/scope_shell.css">
+<div data-scope-shell="search"></div>
+
 <header class="atlas-page-head">
   <p class="atlas-page-head__eyebrow">Search</p>
   <h1>Search the Atlas</h1>
@@ -31,4 +34,6 @@ Search results need JavaScript. Browse [Authors](./authors) and [Institutions](.
 ```js
 import {mountRegionNote} from "../components/region_notes.js";
 mountRegionNote(document.querySelector('[data-region-note="search"]'));
+import {mountScopeShell} from "../components/scope_shell.js";
+mountScopeShell(document.querySelector("[data-scope-shell]"));
 ```

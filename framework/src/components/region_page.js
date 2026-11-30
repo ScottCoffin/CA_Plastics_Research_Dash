@@ -2,8 +2,9 @@
 // data/<slug>/region.json (schema region-v1). The front end never branches on the region. The page
 // markup is static in framework/src/<slug>/index.md (header and root div); this module fills the
 // root. Pure helpers are exported for the Node runtime test (tests/test_region_page.py).
-import {escapeHtml, formatCount, pageUrl, regionFileUrl, regionSlug, siteRoot} from "./atlas.js";
-import {mountRegionMenu} from "./region_menu.js";
+import {escapeHtml, formatCount, regionFileUrl, regionSlug, siteRoot} from "./atlas.js";
+import "./shared/topics.js";
+import {loadRegistry, SMALL_SCOPE_WORKS} from "./scope_shell.js";
 import {addedLine, countAddedByDay} from "./ev_table_model.js";
 
 export const REGION_SCHEMA = "region-v1";
@@ -12,8 +13,6 @@ export const SECTION_ORDER = ["funding", "monitoring", "policy", "research_netwo
 export const PLACEHOLDER_BADGE = "To be confirmed by a local researcher";
 export const CONFIRMED_BADGE = "Confirmed by a local researcher";
 export const STATUS_LINE = "In preparation with local collaborators";
-// Region authors with at least this many region works have a profile page (region author files, GP-2).
-const REGION_PROFILE_MIN_WORKS = 2;
 const PARTIAL_NOTE = "Partial year: counts run to the date of the last fetch.";
 
 const list = (value) => (Array.isArray(value) ? value : []);
@@ -184,7 +183,54 @@ export function addedLineHtml(model, today = new Date()) {
   return `<p class="rg-added">${escapeHtml(line.text)} <a href="./evidence#new=1">Show them</a></p>`;
 }
 
-export function renderRegion(model, ambassadorsHref, knownIds = null, today = new Date()) {
+// ---- scope overview parts (EM-SCOPE-3) --------------------------------------------------------
+
+const METHODS_HREF = "../methods#region-assignment";
+// The global author profile (GX-4), the same page the California Authors list opens.
+const authorProfileUrl = (id) => new URL(`author#author=${encodeURIComponent(id)}`, siteRoot()).href;
+
+// "About this place's data": coverage, local partners and ambassadors, known gaps. Computed from
+// region.json only, so it never claims more than the export holds.
+export function aboutPanelHtml(model, ambassadorsHref) {
+  const sections = list(model.sections);
+  const filled = sections.filter((s) => s.status === "confirmed" || list(s.items).length);
+  const empty = sections.filter((s) => !list(s.items).length).map((s) => String(s.title || s.id).toLowerCase());
+  const years = model.firstYear && model.lastCompleteYear ? ` Complete years ${model.firstYear}-${model.lastCompleteYear}.` : "";
+  const gaps = [
+    `<li>Relevance screening has not run for this place, so some works may be off topic. Counts show volume, not strength.</li>`,
+    empty.length ? `<li>No local items yet for ${escapeHtml(empty.join(", "))}.</li>` : "",
+    `<li>Names come from OpenAlex; some authors and institutions may be merged or split. <a href="mailto:theplastiverse@gmail.com?subject=Atlas%20data%20correction" rel="external">Report a correction</a>.</li>`,
+  ].join("");
+  const local = sections.length
+    ? `<details class="rg-local-details"><summary>Local sections (${filled.length} with entries, ${sections.length - filled.length} to confirm)</summary><div class="rg-local" aria-label="Local sections">${sections.map((s) => sectionHtml(s, ambassadorsHref)).join("")}</div></details>` : "";
+  return `<section class="rg-block rg-about" id="about-data" aria-labelledby="rg-about-h"><h2 id="rg-about-h">About this place's data</h2><dl class="rg-kv">` +
+    `<div><dt>Coverage</dt><dd>${model.is ? escapeHtml(model.is) : `Works with at least one author affiliated with an institution in ${escapeHtml(model.name)}.`}${escapeHtml(years)} <a href="${METHODS_HREF}">How places are assigned</a>.</dd></div>` +
+    `<div><dt>Local partners and ambassadors</dt><dd>No ambassador or local partner is listed yet. <a href="${ambassadorsHref}">Help build this page</a> (about a minute).</dd></div>` +
+    `<div><dt>Known gaps</dt><dd><ul>${gaps}</ul></dd></div></dl>${local}` +
+    `<p><b>Figures are unscreened search hits from OpenAlex.</b></p>` + (model.isNot ? `<p class="rg-note">${escapeHtml(model.isNot)}</p>` : "") + `</section>`;
+}
+
+// Small scopes (D2, under 50 works): every work and author on the Overview. works: works_detail rows,
+// authors: index.json authors, both optional. Tags come from the shared topic chips; names link on.
+export function smallScopeHtml(model, works = [], authors = []) {
+  const topics = typeof window !== "undefined" ? window.AtlasTopics : null;
+  const sorted = [...works].sort((a, b) => (b.cited_by_count || 0) - (a.cited_by_count || 0));
+  const byName = new Map(list(authors).map((a) => [a.name, a.author_id]));
+  const workItems = sorted.map((w) => {
+    const tags = [...list(w.domain_tags), ...list(w.facet_tags)];
+    const chips = topics && tags.length ? `<div class="topic-chips">${topics.sortTags(tags).map((t) => topics.chip(t)).join("")}</div>` : "";
+    const names = list(w.authors).map((n) => (byName.has(n) ? `<a href="${escapeHtml(authorProfileUrl(byName.get(n)))}">${escapeHtml(n)}</a>` : escapeHtml(n))).join(", ");
+    const title = w.doi ? `<a href="${escapeHtml(w.doi)}" rel="noreferrer">${escapeHtml(w.title || "Untitled work")}</a>` : escapeHtml(w.title || "Untitled work");
+    return `<li class="rg-work"><h3>${title}</h3>${names ? `<p>${names}</p>` : ""}<p class="rg-note">${escapeHtml(w.journal || "Journal not listed")} · ${escapeHtml(w.year || "Year unavailable")} · cited by ${escapeHtml(formatCount(w.cited_by_count || 0))}${w.is_oa ? " · open access" : ""}</p>${chips}</li>`;
+  }).join("");
+  const authorRows = list(authors).slice(0, 50).map((a) => `<li><span class="rg-list-name">${a.author_id ? `<a href="${escapeHtml(authorProfileUrl(a.author_id))}">${escapeHtml(a.name || "Unnamed author")}</a>` : escapeHtml(a.name || "Unnamed author")}</span><span class="rg-list-count">${escapeHtml(formatCount(a.work_count ?? a.ca_works_count ?? 0))} works</span></li>`).join("");
+  return `<section class="rg-block" id="works" aria-labelledby="rg-works-h"><h2 id="rg-works-h">Works (${escapeHtml(formatCount(sorted.length || model.worksTotal))})</h2>` +
+    `<p class="rg-note">Every work found for ${escapeHtml(model.name)}, most cited first. This scope has no tabs because they would be nearly empty.</p>` +
+    (workItems ? `<ul class="rg-worklist">${workItems}</ul>` : `<p class="rg-state">The works list is unavailable right now.</p>`) + `</section>` +
+    (authorRows ? `<section class="rg-block" id="authors" aria-labelledby="rg-authors-h"><h2 id="rg-authors-h">Authors</h2><ol class="rg-list">${authorRows}</ol></section>` : "");
+}
+
+export function renderRegion(model, ambassadorsHref, knownIds = null, today = new Date(), extras = {}) {
   const years = model.years;
   const lastYear = years.partial ? years.partial.year : model.lastCompleteYear;
   const yearRows = [...years.rows, ...(years.partial ? [years.partial] : [])];
@@ -215,8 +261,7 @@ export function renderRegion(model, ambassadorsHref, knownIds = null, today = ne
     const url = openalexAuthorUrl(r.id);
     const name = escapeHtml(publicText(r.name || "Unnamed author"));
     // Region authors with an author file (two or more region works, GP-2) link to the region profile.
-    const profile = regionSlug() !== "california" && Number(r.works) >= REGION_PROFILE_MIN_WORKS && r.id
-      ? pageUrl(`expert.html#author=${encodeURIComponent(r.id)}`) : "";
+    const profile = r.id && /^A\d+$/.test(String(r.id)) ? authorProfileUrl(r.id) : "";
     const link = profile ? `<a href="${escapeHtml(profile)}">${name}</a>` : url ? `<a href="${escapeHtml(url)}" rel="noreferrer">${name}</a>` : name;
     return `<li><span class="rg-list-name">${link}</span>` +
       `<span class="rg-list-count">${escapeHtml(formatCount(r.works))} works</span></li>`;
@@ -226,12 +271,12 @@ export function renderRegion(model, ambassadorsHref, knownIds = null, today = ne
     `<span class="rg-list-count">${escapeHtml(formatCount(p.works))} works</span></li>`).join("") + `</ol>`
     : `<p class="rg-state">No partner countries listed yet.</p>`;
   // Reference regions with a collaboration network (GP-3) link to it from the researchers list.
-  const networkLink = regionSlug() === "california" ? "" : `<p class="rg-state"><a href="./network">Collaboration network</a> · <a href="./evidence">Works and evidence map</a> · <a href="./topics">Topics</a> · <a href="./search">Search</a></p>`;
+  const networkLink = `<p class="rg-state"><a href="./authors">All ${extras.counts?.authors != null ? `${escapeHtml(formatCount(extras.counts.authors))} ` : ""}authors</a> · <a href="./network">Collaboration network</a> · <a href="./topics">Topics</a></p>`;
   const scopeNote = [model.is, model.isNot].filter(Boolean).map((t) => `<p>${escapeHtml(t)}</p>`).join("");
   const partialNote = years.partial ? `<p class="rg-note">${escapeHtml(PARTIAL_NOTE)} (${years.partial.year} so far.)</p>` : "";
 
   return `<section class="rg-hero" aria-labelledby="rg-title">` +
-    `<p class="rg-eyebrow">Regional atlas</p>` +
+    `<p class="rg-eyebrow">${escapeHtml(extras.small ? "Small scope: one page" : "Evidence map")}${extras.continent ? ` · ${escapeHtml(extras.continent)}` : ""}</p>` +
     `<h1 id="rg-title">${escapeHtml(model.name)}</h1>` +
     `<p class="rg-status"><span class="rg-pill">${STATUS_LINE}</span></p>` +
     (model.is ? `<p class="rg-lede">${escapeHtml(model.is)}</p>` : "") +
@@ -240,23 +285,22 @@ export function renderRegion(model, ambassadorsHref, knownIds = null, today = ne
     emptyNote +
     `<section class="rg-stats" aria-label="Summary"><dl class="rg-stat-grid">` +
     `<div class="rg-stat"><dt>Works</dt><dd>${escapeHtml(formatCount(model.worksTotal))}</dd></div>` +
-    `<div class="rg-stat"><dt>First year</dt><dd>${escapeHtml(model.firstYear ?? "Unavailable")}</dd></div>` +
-    `<div class="rg-stat"><dt>With a PubMed ID</dt><dd>${escapeHtml(formatCount(model.worksWithPmid))}</dd></div>` +
-    `</dl><p class="rg-note">Latest year in the series: ${escapeHtml(lastYear ?? "Unavailable")}.</p></section>` +
+    (extras.counts?.authors != null ? `<div class="rg-stat"><dt>Authors</dt><dd>${escapeHtml(formatCount(extras.counts.authors))}</dd></div>` : "") +
+    (extras.counts?.institutions != null ? `<div class="rg-stat"><dt>Institutions</dt><dd>${escapeHtml(formatCount(extras.counts.institutions))}</dd></div>` : "") +
+    `<div class="rg-stat"><dt>Years covered</dt><dd>${escapeHtml(model.firstYear ?? "Unavailable")}${lastYear && lastYear !== model.firstYear ? `-${escapeHtml(lastYear)}` : ""}</dd><dd class="rg-sub">${escapeHtml(formatCount(model.worksWithPmid))} also in PubMed</dd></div>` +
+    `</dl><p class="rg-note"><a href="${METHODS_HREF}">How we count this</a>: what counts as a work here, and how places are assigned.</p></section>` +
     `<section class="rg-block" aria-labelledby="rg-years-h"><h2 id="rg-years-h">Works per year</h2>` +
     VIEW_TOGGLE("years", worksChartSvg(years, model.name), yearTable) + partialNote + `</section>` +
     `<section class="rg-block" aria-labelledby="rg-topics-h"><h2 id="rg-topics-h">Top topics</h2>` +
     VIEW_TOGGLE("topics", topics.length ? barListHtml(topics, (t) => publicText(t.name || t.id || ""), (t) => Number(t.count) || 0) : `<p class="rg-state">No topics yet.</p>`, topicTable) +
     `</section>` +
     `<section class="rg-block" aria-labelledby="rg-inst-h"><h2 id="rg-inst-h">Top institutions</h2>${instList}</section>` +
-    `<section class="rg-block" aria-labelledby="rg-res-h"><h2 id="rg-res-h">Top authors</h2>` +
-    `<p class="rg-note">Public author names from OpenAlex, ranked by works in this region. Each name links to the OpenAlex author page.</p>${authorList}${networkLink}</section>` +
+    (extras.small ? "" : `<section class="rg-block" aria-labelledby="rg-res-h"><h2 id="rg-res-h">Top authors</h2>` +
+    `<p class="rg-note">Public author names from OpenAlex, ranked by works in this region. Each name links to the author's profile.</p>${authorList}${networkLink}</section>`) +
     `<section class="rg-block" aria-labelledby="rg-part-h"><h2 id="rg-part-h">Partner countries</h2>` +
     `<p class="rg-note">Countries most often on the same works.</p>${partnerList}</section>` +
-    `<div class="rg-local" aria-label="Local sections">` +
-    list(model.sections).map((s) => sectionHtml(s, ambassadorsHref)).join("") + `</div>` +
-    `<section class="rg-block rg-scope" aria-labelledby="rg-scope-h"><h2 id="rg-scope-h">About these figures</h2>` +
-    `<p><b>Figures are unscreened search hits from OpenAlex.</b></p>${scopeNote}</section>`;
+    (extras.small ? smallScopeHtml(model, extras.small.works, extras.small.authors) : "") +
+    aboutPanelHtml(model, ambassadorsHref);
 }
 
 const LOADING = `<p class="rg-state" role="status">Loading the region…</p>`;
@@ -283,38 +327,7 @@ async function regionInstitutionIds(slug) {
   }
 }
 
-function ensureRegionMenuFilter(details) {
-  const list = details?.querySelector("ul");
-  if (!list) return;
-  if (!list.querySelector("[data-region-filter]")) {
-    const row = document.createElement("li");
-    row.className = "rg-regions-find";
-    const label = document.createElement("label");
-    label.htmlFor = "rg-regions-q";
-    label.textContent = "Find a region";
-    const input = document.createElement("input");
-    input.type = "search";
-    input.id = "rg-regions-q";
-    input.autocomplete = "off";
-    input.dataset.regionFilter = "";
-    row.append(label, input);
-    list.prepend(row);
-  }
-  if (!list.querySelector(".rg-regions-none")) {
-    const row = document.createElement("li");
-    row.className = "rg-regions-none";
-    row.hidden = true;
-    row.textContent = "No region matches.";
-    list.append(row);
-  }
-}
-
 export async function mountRegion(root, slug) {
-  if (typeof document !== "undefined") {
-    const menu = document.querySelector(".rg-regions");
-    ensureRegionMenuFilter(menu);
-    mountRegionMenu(menu);
-  }
   root.innerHTML = LOADING;
   root.onclick = onToggle;
   let model = null;
@@ -329,5 +342,31 @@ export async function mountRegion(root, slug) {
     return;
   }
   const ambassadorsHref = new URL("ambassadors", siteRoot()).href;
-  root.innerHTML = renderRegion(model, ambassadorsHref, await regionInstitutionIds(slug));
+  const [knownIds, registry] = await Promise.all([regionInstitutionIds(slug), loadRegistry().catch(() => [])]);
+  const entry = registry.find((r) => r.slug === slug) || null;
+  const extras = {
+    counts: {authors: entry?.authors ?? null, institutions: entry?.institutions ?? null},
+    continent: entry && entry.continent !== "Other" ? entry.continent : "",
+  };
+  // D2: under 50 works the Overview carries the works and authors itself. Both files are small then.
+  if (model.worksTotal > 0 && model.worksTotal < SMALL_SCOPE_WORKS) {
+    const [works, index] = await Promise.all([fetchOptional(slug, "works_detail.json"), fetchOptional(slug, "index.json")]);
+    extras.small = {works: list(works?.works), authors: list(index?.authors)};
+    // Authors with one work have no profile file; list their names from the works so no author is missing.
+    const known = new Set(extras.small.authors.map((x) => x.name));
+    const counts = new Map();
+    for (const w of extras.small.works) for (const n of list(w.authors)) if (!known.has(n)) counts.set(n, (counts.get(n) || 0) + 1);
+    extras.small.authors = [...extras.small.authors, ...[...counts].map(([name, count]) => ({name, author_id: null, work_count: count}))];
+    if (extras.small.authors.length) extras.counts.authors = extras.small.authors.length;
+  }
+  root.innerHTML = renderRegion(model, ambassadorsHref, knownIds, new Date(), extras);
+}
+
+async function fetchOptional(slug, file) {
+  try {
+    const response = await fetch(regionFileUrl(slug, file), {cache: "no-cache"});
+    return response.ok ? await response.json() : null;
+  } catch {
+    return null;
+  }
 }

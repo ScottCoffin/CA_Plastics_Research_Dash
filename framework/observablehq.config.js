@@ -145,17 +145,27 @@ function regionShell(path) {
   };
 }
 
+// EM-SCOPE-3: one global top bar for every scope. Static markup (no layout shift); the scope bar and the
+// view tabs under it are mounted by components/scope_shell.js from data/global/regions.json.
+const SUN_MARK = `<svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="5"/><g>${Array.from({length: 16}, (_, i) => { const a = i * Math.PI / 8; const x1 = (13 + Math.cos(a) * 7.6).toFixed(2); const y1 = (13 + Math.sin(a) * 7.6).toFixed(2); const x2 = (13 + Math.cos(a) * 10.4).toFixed(2); const y2 = (13 + Math.sin(a) * 10.4).toFixed(2); return `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}"/>`; }).join("")}</g></svg>`;
+
+function globalTopLinks(authorsHref) {
+  return `<li><a href="./">Home</a></li><li><a href="./explore">Evidence map</a></li><li><a href="${authorsHref}">Authors</a></li><li><a href="./groups">Groups</a></li><li><a href="./methods">Methods</a></li><li><a href="./about">About</a></li><li><a class="pv-gnav-btn" href="./#updates">Get updates</a></li>`;
+}
+
 function regionHeader({title, path}) {
   const shell = regionShell(path);
   if (!shell) return atlasHeader({title, path});
-  const {region, routeLinks, home, context, current, search} = shell;
-  const referenceLinks = region ? "" : '<li><a href="./methods">Methods</a></li><li><a href="./about">About</a></li>';
+  const {region, routeLinks, home, context, current} = shell;
+  const links = globalTopLinks(region ? `./${region.path}/authors` : "./explore");
+  // The native disclosure keeps every page of the scope reachable (Topics, Search, About, Glossary...); on phones
+  // it also carries the global links the top bar hides.
   return `<div class="pv-region-header pv-shell-header">
-  <a class="pv-region-brand" href="./" aria-label="Plastiverse Live home"><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="5"/><g>${Array.from({length: 16}, (_, i) => { const a = i * Math.PI / 8; const x1 = (13 + Math.cos(a) * 7.6).toFixed(2); const y1 = (13 + Math.sin(a) * 7.6).toFixed(2); const x2 = (13 + Math.cos(a) * 10.4).toFixed(2); const y2 = (13 + Math.sin(a) * 10.4).toFixed(2); return `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}"/>`; }).join("")}</g></svg><span class="pv-region-wordmark">PLASTIVERSE <b>LIVE</b></span></a>
+  <a class="pv-region-brand" href="./" aria-label="Plastiverse Live home">${SUN_MARK}<span class="pv-region-wordmark">PLASTIVERSE <b>LIVE</b></span></a>
   <span class="pv-region-context"><a href="${home}">${context}</a><span aria-hidden="true">/</span><span aria-current="page">${current || title || "Overview"}</span></span>
-  <details class="pv-region-menu"><summary>Menu</summary><nav aria-label="${search} header pages">${region ? `<ul><li><a href="${home}">${region.label} home</a></li>${routeLinks}</ul>` : ""}<ul${region ? ' class="pv-region-menu-main" aria-label="Main site"' : ""}><li><a href="./explore">Explore all regions</a></li><li><a href="./groups">Community groups</a></li><li><a href="./ambassadors">Ambassadors</a></li>${referenceLinks}</ul></nav></details>
-  <form class="pv-region-search" action="./search" method="get" role="search" aria-label="Search ${search}${region ? " evidence map" : ""}" data-atlas-site-search><label for="pv-region-q">Search ${search}</label><input id="pv-region-q" name="q" type="search" placeholder="Search ${search}"/><button type="submit">Search</button></form>
-  <nav class="pv-region-main-links" aria-label="Plastiverse Live"><a href="./explore">Explore</a><a href="./groups">Community groups</a><a href="./ambassadors">Ambassadors</a></nav>
+  <form class="pv-region-search" action="./search" method="get" role="search" aria-label="Search ${shell.search}${region ? " evidence map" : ""}" data-atlas-site-search><label for="pv-region-q">Search ${shell.search}</label><input id="pv-region-q" name="q" type="search" placeholder="Search ${shell.search}"/><button type="submit">Search</button></form>
+  <nav class="pv-gnav" aria-label="Site"><ul>${links}</ul></nav>
+  <details class="pv-region-menu"><summary>Menu</summary><nav aria-label="${shell.search} header pages">${region ? `<ul><li><a href="${home}">${region.label} home</a></li>${routeLinks}</ul>` : ""}<ul class="pv-menu-global pv-region-menu-main" aria-label="Site">${links}</ul></nav></details>
 </div>`;
 }
 
