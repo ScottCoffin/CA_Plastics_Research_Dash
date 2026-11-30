@@ -10,7 +10,7 @@
 
 ## State of the repo
 
-- Main is clean (`git status` empty). R2-tier bulky region data is local only and listed in `.git/info/exclude` (machine-local; on a new machine regenerate it with the region batch or ignore the untracked list).
+- Main is clean (`git status` empty). R2-tier bulky region data (about 51,000 files) is local only and ignored by the committed, generated `site/data/.gitignore` (`scripts/write_r2_gitignore.py`, rerun by the region batch). Stale Codex worktree copies were removed; `scratch/cg10_gate/.pytest_cache` is a locked empty leftover (harmless).
 - Codex is out of credits until Dec 1 2026 17:00; Claude workers: Haiku by default, Sonnet only for demanding work (memory `route-workers-by-runtime`). Max 3 concurrent subagents.
 - Worktrees `C:\codexws\atlas*` hold no unmerged work after this session unless noted below.
 - GX-6 enrichment: funders and ORCID complete (34,577 cached); DataCite partial (6,609 cached), resumable: `py -3.14 scripts/fetch_global_author_enrichment.py --source datacite --max-requests 36000`, then `--source wikidata`, then rebuild shards (`build_global_author_shards.py --raw-dir data/raw/openalex_global --enrichment data/interim/global_enrichment/authors.json`) and `publish_r2.py --apply --prefix gx3/`.
