@@ -1,29 +1,34 @@
-# Handoff — 2026-11-29 — Codex-first run: harmonize, global authors, R2 tiers, country rollout
+# Handoff — 2026-11-29 (evening) — Evidence-map scopes, global network, stage 2 live
 
-## Done (all pushed, CI green unless noted)
+## Done this session (all pushed; hosted CI green unless noted)
 
-- SITE-HARMONIZE slices 1-33 except 34 (retire the compatibility stylesheet) and 35 (GP-1 visual baseline, needs owner sign-off of California before/after visuals). Axe baseline is empty; `check_a11y.py` confirms new violations on a second pass and serves R2-tier data locally.
-- GX-1..GX-5 done: global author records (43,259), shards on R2 (`gx3/`), `/author` page, 20,000 static SEO pages built at deploy from R2. GX-6 code done; enrichment fetches running (funders done locally; ORCID 12k+ of 35,612; DataCite queued; Wikidata photos next), then rebuild shards and `publish_r2.py --apply --prefix gx3/`.
-- GP-SCALE-3 hosting tiers: pilots on Pages, every other country on R2 (`data.plastiverse.live/regions/<slug>/`); Fiji trial and stage 1 live.
-- GP-SCALE-2 rollout: registry generator; stage 1 (20 countries) live; stage 2 (45 countries) batch running; 130 to go. Per stage: `add_registry_countries.py --limit N`, `build_region_batch.py --region ...`, `publish_region_r2.py --region ... --apply`, stage the non-bulky files (skip authors/, institution_works/, work_text/, files > 1 MB), build, GP-1, links, band smoke, axe, clean gate, push.
-- AMB-MAIL-STYLE live (H67). AMB-AUTH-PREFETCH built (deploy H68). ALERTS-GLOBAL design waits for H69. UX-17 done. UXD answers applied.
+- GP-SCALE-2 stage 2 live: 45 more countries (Botswana..Georgia, incl. China, Brazil, Canada); 78 region pages; data on R2 (stage 2: 36,634 objects) plus paged `views/` for every R2 region (2,037 objects). R2 writes this month: see `data/interim/r2_writes.json` (about 77k of the 800k ceiling). Ambassadors open for all 78 regions (Worker 4851cf94 deployed under H68/H70).
+- ADR-EVIDENCE-MAP-SCOPES-2026-11-29 (H72): the product is a living evidence map with scopes. Built: EM-SCOPE-1 phase 1 data diet (China Authors 31 MB -> 1 MB), EM-SCOPE-2 flagged new rows (#new=1), EM-SCOPE-3 phase 1 scope shell on every region page and California (H75 approved with conditions), SITE-GLOBAL-LENS global /about, /methods, /glossary and evidence-map wording (H74), SITE-HARMONIZE closed (H71).
+- NET-SCALE (a)-(d): global author graph opens on a continent-laid-out community map; bridge authors ranked by shared works abroad; Focus view coloured by community; re-draw, drag, full screen and silo search; zIndex fix; community-aware global layout (`docs/NETWORK_BUILD.md` 16b).
+- Cloudflare edge cache on the data host (H73, Edge TTL respects origin).
+- Fixes: R2 publisher retries dropped connections; GX-6 fetch retries; check_a11y summarises in-page; regions.json keeps committed counts in clean checkouts; tests create the gitignored `framework/src/components/shared/` copies (tests/conftest.py; hosted CI had failed on 654371502 for this).
 
 ## State of the repo
 
-- Codex worktrees under `C:\codexws\atlas*` (copied node_modules and Observable npm cache; Python via full path with PYTHONPATH). Codex usage can run out (hit once at ~01:40, reset 02:21): fall back to Haiku.
-- R2 writes this month: see data/interim/r2_writes.json (11,429 after stage 1; ceiling 800,000).
+- Main is clean (`git status` empty). R2-tier bulky region data is local only and listed in `.git/info/exclude` (machine-local; on a new machine regenerate it with the region batch or ignore the untracked list).
+- Codex is out of credits until Dec 1 2026 17:00; Claude workers: Haiku by default, Sonnet only for demanding work (memory `route-workers-by-runtime`). Max 3 concurrent subagents.
+- Worktrees `C:\codexws\atlas*` hold no unmerged work after this session unless noted below.
+- GX-6 enrichment: funders and ORCID complete (34,577 cached); DataCite partial (6,609 cached), resumable: `py -3.14 scripts/fetch_global_author_enrichment.py --source datacite --max-requests 36000`, then `--source wikidata`, then rebuild shards (`build_global_author_shards.py --raw-dir data/raw/openalex_global --enrichment data/interim/global_enrichment/authors.json`) and `publish_r2.py --apply --prefix gx3/`.
 
-## Next task (suggested)
+## Next tasks (suggested order)
 
-- Finish stage 2: verify, publish to R2, stage non-bulky files, gate, push; then stages 3-4 (130 countries); then H70 Worker deploy.
-- Finish GX-6 fetches and republish shards. SITE-HARMONIZE 34, then 35 with the owner.
+1. EM-SCOPE-3 phase 2 is merged (clickable topic/type/matrix tags and journal filter in every evidence table, region author rows without California-only text, Years-covered tile). The Kenya Authors 404 seen once did not reproduce in Playwright at 1440/390 (logged as not reproduced). Next: parameterised routes and continent/world scopes.
+2. GP-SCALE-2 stages 3-4 (about 130 countries; hold the five largest until checked: United States, India, Japan, Germany, United Kingdom) — per stage: `add_registry_countries.py --limit N`, `build_region_batch.py`, `build_scope_payloads.py`, `publish_region_r2.py --apply`, stage non-bulky files (budget limit 1,000,000 bytes), gates, Worker deploy (H70 standing approval), `deployed_regions.json`.
+3. EM-SCOPE-1 next: Evidence detail on demand + CI payload budget step. NET-SCALE polish: label overlap in dense clumps, phone label clipping.
+4. GX-6 finish (above). EM-WORDING leftovers (region templates, PRODUCT.md/DESIGN.md).
 
 ## Gotchas
 
-- Review every Codex diff; reset worktrees only after the base contains prior commits (slice 23 conflict).
-- Region batches rewrite generated_at: revert timestamp-only files. Clean checkouts convert unpinned files to CRLF: pin generated copies with .gitattributes.
+- Push races the daily ingest bot: fetch and merge `origin/main` (bot touches data only) before pushing.
+- Clean-worktree gate (`scratch/gate.sh`) now runs tests before the build, as CI does.
+- Region batch stages: unstage any file over 1,000,000 bytes for R2-tier regions (`check_region_git_budget.py`).
 - Two local-only pytest failures (`test_ambassador_data` network check, `test_bq24_denominators --check`).
 
 ## Needs owner input
 
-- H68 (sign-in fix deploy), H69 (Get updates design), H70 (Worker deploy for new countries), SITE-HARMONIZE slice 35 visual sign-off. Existing: H39, H28, H42, optional H58; H64 deferred.
+- H69 (revised Get updates design, prototype ready). Existing: H39, H28, H42, optional H58; H64 deferred.

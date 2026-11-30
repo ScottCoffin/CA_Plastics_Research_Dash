@@ -321,3 +321,12 @@ sessions and $0 incremental paid API/model or external-service spend.
 | 2026-11-28 | UX-17 | gpt-6-luna (atlas2) | CI axe audit + baseline + workflow | Accepted; lead fixed the Lighthouse server step | 1 session |
 | 2026-11-28 | UXD scout + UXD-7 | gpt-6-luna | Check UXD-5/6/7, fix table dates | Accepted unchanged | 2 sessions |
 | 2026-11-28 | GX-4 | gpt-6-luna -> Codex Sol | Second failed review (unstyled stats, raw tag keys and ids, self link, shell mark) -> escalated per retry ladder | Sol fixed all five; lead added work-link spacing; accepted | 3 sessions |
+| 2026-11-29 | H69 revision | Codex Sol (atlas3) | Apply owner design feedback | Accepted; lead widened section heads | 1 session |
+| 2026-11-29 | Slice 35 visuals | Codex Luna (atlas4/5) | California before/after shots | Accepted; lead rebuilt the compare page | 1 session |
+| 2026-11-29 | SITE-GLOBAL-LENS p1 | Codex Sol (atlas4) | Global About/Methods + audit | Accepted | 1 session |
+| 2026-11-29 | EM-SCOPE-1 | Codex Sol -> Sonnet review -> Haiku fix (atlas5) | Data diet | Sol cut off by credits; Sonnet found 8 issues; Haiku fixed; accepted | 3 runs |
+| 2026-11-29 | NET-SCALE a | Codex Luna (atlas3) | Selection rules | Cut off by credits; lead finished labels | 1 run |
+| 2026-11-29 | NET-SCALE b/c/d1/d2 | Sonnet (atlas6/atlas3) | Focus, communities+bridges, interactions, layout | Accepted after lead review rounds (ranking, continent layout, inverted layout) | 6 runs |
+| 2026-11-29 | EM-SCOPE-2 | Sonnet (atlas3) | Flagged new rows | Accepted; lead fixed ntfy link | 1 run |
+| 2026-11-29 | EM-SCOPE-3 | Sonnet (atlas7) prototype + phase 1 | Scope shell | Accepted; lead regenerated 78 regions, fixed clean-checkout counts | 2 runs |
+| 2026-11-29 | Wording slices 2-6 | Haiku x3 (atlas3/4/5) | Evidence-map wording | Accepted; lead fixed site title and region-name ratchet | 3 runs |
