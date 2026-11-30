@@ -17,6 +17,7 @@
 
 ## Next tasks (suggested order)
 
+0. EXPLORE-REGION-LINKS (owner found it 2026-11-29; first, size S): Explore's country tabs still show the old three-country preview notice instead of linking to the 78 live region pages.
 1. EM-SCOPE-3 phase 2 is merged (clickable topic/type/matrix tags and journal filter in every evidence table, region author rows without California-only text, Years-covered tile). The Kenya Authors 404 seen once did not reproduce in Playwright at 1440/390 (logged as not reproduced). Next: parameterised routes and continent/world scopes.
 2. GP-SCALE-2 stages 3-4 (about 130 countries; hold the five largest until checked: United States, India, Japan, Germany, United Kingdom) — per stage: `add_registry_countries.py --limit N`, `build_region_batch.py`, `build_scope_payloads.py`, `publish_region_r2.py --apply`, stage non-bulky files (budget limit 1,000,000 bytes), gates, Worker deploy (H70 standing approval), `deployed_regions.json`.
 3. EM-SCOPE-1 next: Evidence detail on demand + CI payload budget step. NET-SCALE polish: label overlap in dense clumps, phone label clipping.
