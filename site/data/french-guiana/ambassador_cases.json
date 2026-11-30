@@ -1,0 +1,268 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-11-29T11:35:30Z",
+  "region": "french-guiana",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 10,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 10,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-a78ea2d61348",
+      "kind": "institution_in_region",
+      "question": "Is this institution in French Guiana?",
+      "evidence": {
+        "institution_id": "I1294671590",
+        "institution_name": "Centre National de la Recherche Scientifique",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"French Guiana\"",
+          "author country GF"
+        ],
+        "affiliation_examples": [
+          "IMS - Laboratoire de l'intégration, du matériau au système (33405 TALENCE CEDEX - France)",
+          "UMR 228 Espace-Dev, Espace pour le développement (IRD - Maison de la Télédétection - 500 rue Jean-François Breton - 34093 Montpellier - France)",
+          "UMR EcoFoG, CNRS / AgroParisTech / Cirad / INRA / Université des Antilles / Université de Guyane, Cayenne, French Guiana"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4670b7e3e59c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in French Guiana?",
+      "evidence": {
+        "institution_id": "I4210166444",
+        "institution_name": "Institut de Recherche pour le Développement",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"French Guiana\"",
+          "author country GF"
+        ],
+        "affiliation_examples": [
+          "IMS - Laboratoire de l'intégration, du matériau au système (33405 TALENCE CEDEX - France)",
+          "INSTM - Institut National des Sciences et Technologies de la Mer [Salammbô] (28 rue du 2 mars 1934 - 2025 Salammbô - Tunisia)",
+          "Laboratory of Blue Biotechnology & Aquatic Bioproducts, National Institute of Marine Sciences and Technologies, 5000 Monastir, Tunisia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d58cd8ad28cc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in French Guiana?",
+      "evidence": {
+        "institution_id": "I15057530",
+        "institution_name": "Université de Bordeaux",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"French Guiana\"",
+          "author country GF"
+        ],
+        "affiliation_examples": [
+          "IMS - Laboratoire de l'intégration, du matériau au système (33405 TALENCE CEDEX - France)",
+          "UMR 228 Espace-Dev, Espace pour le développement (IRD - Maison de la Télédétection - 500 rue Jean-François Breton - 34093 Montpellier - France)",
+          "University of French Guiana, Espace-Dev, UMR 228, 97300 Cayenne, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f0208f2eb4e7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in French Guiana?",
+      "evidence": {
+        "institution_id": "I131077856",
+        "institution_name": "Centre de Coopération Internationale en Recherche Agronomique pour le Développement",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"French Guiana\"",
+          "author country GF"
+        ],
+        "affiliation_examples": [
+          "UMR EcoFoG, CNRS / AgroParisTech / Cirad / INRA / Université des Antilles / Université de Guyane, Cayenne, French Guiana"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d1b8c5cb8578",
+      "kind": "institution_in_region",
+      "question": "Is this institution in French Guiana?",
+      "evidence": {
+        "institution_id": "I22248866",
+        "institution_name": "AgroParisTech",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"French Guiana\"",
+          "author country GF"
+        ],
+        "affiliation_examples": [
+          "UMR EcoFoG, CNRS / AgroParisTech / Cirad / INRA / Université des Antilles / Université de Guyane, Cayenne, French Guiana"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8e2647704e94",
+      "kind": "institution_in_region",
+      "question": "Is this institution in French Guiana?",
+      "evidence": {
+        "institution_id": "I4210088668",
+        "institution_name": "Institut National de Recherche pour l'Agriculture, l'Alimentation et l'Environnement",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"French Guiana\"",
+          "author country GF"
+        ],
+        "affiliation_examples": [
+          "UMR EcoFoG, CNRS / AgroParisTech / Cirad / INRA / Université des Antilles / Université de Guyane, Cayenne, French Guiana"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-18e7a4a36301",
+      "kind": "institution_in_region",
+      "question": "Is this institution in French Guiana?",
+      "evidence": {
+        "institution_id": "I4210144488",
+        "institution_name": "Institut National des Sciences et Technologies de la Mer",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"French Guiana\"",
+          "author country GF"
+        ],
+        "affiliation_examples": [
+          "INSTM - Institut National des Sciences et Technologies de la Mer [Salammbô] (28 rue du 2 mars 1934 - 2025 Salammbô - Tunisia)",
+          "Laboratory of Blue Biotechnology & Aquatic Bioproducts, National Institute of Marine Sciences and Technologies, 5000 Monastir, Tunisia",
+          "UMR 228 Espace-Dev, Espace pour le développement (IRD - Maison de la Télédétection - 500 rue Jean-François Breton - 34093 Montpellier - France)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fb4ba579ceb0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in French Guiana?",
+      "evidence": {
+        "institution_id": "I4210157089",
+        "institution_name": "Laboratoire de l'Intégration du Matériau au Système",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"French Guiana\"",
+          "author country GF"
+        ],
+        "affiliation_examples": [
+          "IMS - Laboratoire de l'intégration, du matériau au système (33405 TALENCE CEDEX - France)",
+          "UMR 228 Espace-Dev, Espace pour le développement (IRD - Maison de la Télédétection - 500 rue Jean-François Breton - 34093 Montpellier - France)",
+          "University of French Guiana, Espace-Dev, UMR 228, 97300 Cayenne, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-47381bf80742",
+      "kind": "institution_in_region",
+      "question": "Is this institution in French Guiana?",
+      "evidence": {
+        "institution_id": "I4210160189",
+        "institution_name": "Institut Polytechnique de Bordeaux",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"French Guiana\"",
+          "author country GF"
+        ],
+        "affiliation_examples": [
+          "IMS - Laboratoire de l'intégration, du matériau au système (33405 TALENCE CEDEX - France)",
+          "UMR 228 Espace-Dev, Espace pour le développement (IRD - Maison de la Télédétection - 500 rue Jean-François Breton - 34093 Montpellier - France)",
+          "University of French Guiana, Espace-Dev, UMR 228, 97300 Cayenne, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-993244882dd9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in French Guiana?",
+      "evidence": {
+        "institution_id": "I4387154878",
+        "institution_name": "UMR Espace-Dev",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"French Guiana\"",
+          "author country GF"
+        ],
+        "affiliation_examples": [
+          "IMS - Laboratoire de l'intégration, du matériau au système (33405 TALENCE CEDEX - France)",
+          "INSTM - Institut National des Sciences et Technologies de la Mer [Salammbô] (28 rue du 2 mars 1934 - 2025 Salammbô - Tunisia)",
+          "Laboratory of Blue Biotechnology & Aquatic Bioproducts, National Institute of Marine Sciences and Technologies, 5000 Monastir, Tunisia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

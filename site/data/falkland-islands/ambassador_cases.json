@@ -1,0 +1,122 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-11-29T11:27:00Z",
+  "region": "falkland-islands",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 4,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 4,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-42bfdf47b577",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Falkland Islands?",
+      "evidence": {
+        "institution_id": "I195460627",
+        "institution_name": "University of Aberdeen",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Falkland Islands\"",
+          "author country FK"
+        ],
+        "affiliation_examples": [
+          "School of Biological Sciences (Zoology), University of Aberdeen, Tillydrone Avenue, Aberdeen, Scotland AB24 2TZ, UK",
+          "South Atlantic Environmental Research Institute, Stanley Cottage, Ross Road, Stanley FIQQ 1ZZ, Falkland Islands",
+          "South Atlantic Environmental Research Institute, Stanley Cottage, Ross Road, Stanley FIQQ 1ZZ, Falkland Islands; School of Biological Sciences (Zoology), Univer"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-75cbca01ee28",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Falkland Islands?",
+      "evidence": {
+        "institution_id": "I84038732",
+        "institution_name": "Falklands Conservation",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Falkland Islands\""
+        ],
+        "affiliation_examples": [
+          "Falklands Conservation, Jubilee Villas, 41 Ross Road, Stanley, Falkland Islands",
+          "Falklands Conservation, P.O. Box 26, Stanley, Falkland Islands, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-93baf9aab5f6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Falkland Islands?",
+      "evidence": {
+        "institution_id": "I51235708",
+        "institution_name": "Universidade Federal do Espírito Santo",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Falkland Islands\"",
+          "author country FK"
+        ],
+        "affiliation_examples": [
+          "Federal University of Espirito Santo",
+          "Federal University of Espirito Santo, Av. Fernando Ferrari, 514, No. 514, Goiabeiras, Vitória, 29075, Brazil",
+          "Fisheries Department, Falkland Islands Government, Bypass Road, Stanley FIQQ 1ZZ, Falkland Islands"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-874bddd649e9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Falkland Islands?",
+      "evidence": {
+        "institution_id": "I52418104",
+        "institution_name": "Universidade Federal do Paraná",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Falkland Islands\"",
+          "author country FK"
+        ],
+        "affiliation_examples": [
+          "Federal University of Espirito Santo",
+          "Federal University of Espirito Santo, Av. Fernando Ferrari, 514, No. 514, Goiabeiras, Vitória, 29075, Brazil",
+          "Fisheries Department, Falkland Islands Government, Bypass Road, Stanley FIQQ 1ZZ, Falkland Islands"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5160 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-11-29T10:29:36Z",
+  "region": "canada",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 397,
+    "institution_type": 3,
+    "local_language_relevance": 11,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 200,
+    "institution_type": 3,
+    "local_language_relevance": 11,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-ead17ef26b51",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I1294671590",
+        "institution_name": "Centre National de la Recherche Scientifique",
+        "works": 102,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Australian Research Council Centre of Excellence for Coral Reef Studies and College of Science and Engineering, James Cook University, Townsville, QLD, Australi",
+          "CNRS – Université Laval – Sorbonne Université – Laboratoire de recherche international Takuvik, Québec, Canada",
+          "CNRS/Université Laval , , UMI3376, Québec, Canada, G1 V 0A6"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-82c629d96dd7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I19820366",
+        "institution_name": "Chinese Academy of Sciences",
+        "works": 63,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "CAS Key Laboratory of Soil Environment and Pollution Remediation, Institute of Soil Science, Chinese Academy of Sciences, Nanjing 210008, China",
+          "CAS Key Laboratory of Soil Environment and Pollution Remediation, Institute of Soil Science, Chinese Academy of Sciences, Nanjing 210008, China; University of t",
+          "CAS Key Laboratory of Soil Environment and Pollution Remediation, Institute of Soil Science, Chinese Academy of Sciences, Nanjing, 210008, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c2ab49d07210",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I4210096833",
+        "institution_name": "Géosciences Rennes",
+        "works": 35,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "CNRS/Université Laval , , UMI3376, Québec, Canada, G1 V 0A6",
+          "CNRS/Université Rennes 1 , , UMR 6118, Rennes, France, F35000",
+          "Département de Biologie, Pavillon Alexandre-Vachon, Université Laval, Québec, QC, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-865747fbbba4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I165143802",
+        "institution_name": "The University of Queensland",
+        "works": 31,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "affiliation mentions \"canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Centre for Biodiversity and Conservation Science, University of Queensland, St. Lucia, Queensland 4072, Australia",
+          "Centre for Excellence in Environmental Decisions, University of Queensland, St. Lucia, QLD, 4072, Australia",
+          "Environment and Climate Change Canada, Science and Technology Branch, Ottawa, ON, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fd7d19c0113e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I913481162",
+        "institution_name": "Wageningen University & Research",
+        "works": 30,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Animal Science Department, Wageningen University, Wageningen, The Netherlands",
+          "Department of Food Science, University of Guelph. Guelph, ON, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ef52b14fd5a4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I56067802",
+        "institution_name": "Université de Rennes",
+        "works": 29,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Département de Biologie, Pavillon Alexandre-Vachon, Université Laval, Québec, QC, Canada",
+          "GR - Géosciences Rennes (Bâtiment 15 - Université de Rennes 1 - Campus de Beaulieu -263 Av du général Leclerc- CS 74205 - 35042 Rennes Cedex - France - France)",
+          "Géosciences Rennes"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4bb2b51e8c84",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I201448701",
+        "institution_name": "University of Washington",
+        "works": 28,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Applied Environmental Research Laboratories (AERL), Department of Chemistry, Vancouver Island University, Nanaimo, British Columbia, V9R 5S5, Canada",
+          "Applied Environmental Research Laboratories, Chemistry, Vancouver Island University, Nanaimo V9R 5S5, Canada",
+          "Canada Fulbright Chair in Arctic Studies, University of Washington, Box 353650, Seattle, WA 98195-3560, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-44fbcc958ae6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I204337017",
+        "institution_name": "Aarhus University",
+        "works": 25,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Affiliations ILP, MLM -Acadia University, Biology Department, Wolfville, Nova Scotia, B4P 2R6 Canada",
+          "BEG -Institute of Marine Research, 5817 Bergen, Norway",
+          "Biology Department, Acadia University, Wolfville, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-97c89ae4e6f6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I167027274",
+        "institution_name": "Nanjing Forestry University",
+        "works": 24,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Advanced Renewable Materials Lab, Department of Wood Science, University of British Columbia, 2424 Main Mall, Vancouver V6T 1Z4, Canada",
+          "Bioproducts Institute, Department of Chemical and Biological Engineering, Department of Chemistry and Department of Wood Science, The University of British Colu",
+          "Co-Innovation Center for Efficient Processing and Utilization of Forest Resources, College of Chemical Engineering, Nanjing, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a5582b7ad4c6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I204778367",
+        "institution_name": "Norwegian University of Science and Technology",
+        "works": 24,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "CIRAIG, and Department of Mathematics and Industrial Engineering, Polytechnique Montréal (QC), Canada",
+          "Industrial Ecology Program, Norwegian University of Science and Technology (NTNU), Trondheim, Norway"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4df80dd178e0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I129801699",
+        "institution_name": "University of Tasmania",
+        "works": 23,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Australian Centre for Research on Separation Science (ACROSS), University of Tasmania, Private Bag 75 Hobart 7001 Australia",
+          "Dow Canada ULC, PO Bag 16, Hwy 15, Fort Saskatchewan, AB, T8L 2P4, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2fa00b9431f0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I4210165038",
+        "institution_name": "University of Chinese Academy of Sciences",
+        "works": 23,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "CAS Key Laboratory of Soil Environment and Pollution Remediation, Institute of Soil Science, Chinese Academy of Sciences, Nanjing 210008, China",
+          "CAS Key Laboratory of Soil Environment and Pollution Remediation, Institute of Soil Science, Chinese Academy of Sciences, Nanjing 210008, China; University of t",
+          "CAS Key Laboratory of Soil Environment and Pollution Remediation, Institute of Soil Science, Chinese Academy of Sciences, Nanjing, 210008, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2ca151116d7f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I4210166444",
+        "institution_name": "Institut de Recherche pour le Développement",
+        "works": 23,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Department of Biology, Brandon University, Brandon, Manitoba, R7A 6A9, Canada",
+          "Department of Biology, Brandon University, Brandon, Manitoba, R7A 6A9, Canada; Hydrô Réunion, Z.I. Les Sables, 97427, Etang Salé, La Réunion, France; ENTROPIE,",
+          "ENTROPIE, IRD, Université de La Réunion, CNRS, Laboratoire d'Excellence CORAIL, CS 41095, 2 rue Joseph Wetzell, Parc technologique universitaire, 97495, Sainte"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-74d8419c30fa",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I87216513",
+        "institution_name": "Michigan State University",
+        "works": 23,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Baylor University, Waco, Texas, United States, 76798",
+          "Center for Integrative Toxicology, Department of Zoology, Michigan State University, East Lansing, MI 48824, USA",
+          "Department of Environmental Science, Baylor University, One Bear Place #97266, Waco, TX, 76798-7266, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-05762b698eee",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I103635307",
+        "institution_name": "University of California, Riverside",
+        "works": 21,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "University of California, Riverside, California, United States, 92521",
+          "University of Toronto, Toronto, Ontario, Canada, M5S 3B2"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-684015bce90f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I27837315",
+        "institution_name": "University of Michigan",
+        "works": 21,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Department of Civil and Mineral Engineering, University of Toronto, Toronto, Ontario, Canada",
+          "School for Environment and Sustainability, University of Michigan, Ann Arbor, Michigan, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-177609e48549",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I35440088",
+        "institution_name": "ETH Zurich",
+        "works": 21,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Chair of Ecological Systems Design, Institute of Environmental Engineering, ETH Zürich, 8093 Zürich, Switzerland",
+          "Department of Earth Sciences, University of Toronto, Toronto, Ontario M5S 1A1, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4d3c0e1c2995",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I133731052",
+        "institution_name": "University of Helsinki",
+        "works": 19,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Clayton H. Riddell Faculty of Environment, Earth & Resources, Dep. of Environment and Geography, Wallace Building, Univ. of Manitoba, 125 Dysart Road, Winnipeg,",
+          "Clayton H. Riddell Faculty of Environment, Earth and Resources, University of Manitoba, Winnipeg, MB, Canada",
+          "Clayton H. Riddell Faculty of Environment, Earth, and Resources, University of Manitoba, Wallace Building, 125 Dysart Road, Winnipeg, MB, R3T 2N2, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-347d83804616",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I134820265",
+        "institution_name": "Consejo Superior de Investigaciones Científicas",
+        "works": 19,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Department of Immunology and Oncology, National Centre for Biotechnology (CNB-CSIC), Madrid, Spain",
+          "Department of Immunology, Instituto de Investigación Sanitaria Hospital Universitario de La Princesa (IIS-Princesa), Universidad Autónoma de Madrid (UAM), Madri",
+          "Department of Medicine, McMaster Immunology Research Centre (MIRC), Schroeder Allergy and Immunology Research Institute (SAIRI), McMaster University, Hamilton,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3484ae2533f6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I79619799",
+        "institution_name": "University of Birmingham",
+        "works": 19,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Department of Civil and Environmental Engineering, University of Strathclyde, Glasgow, Scotland, UK",
+          "Department of Earth and Environmental Sciences, Dalhousie University, Halifax, NS B3H 4R2, Canada",
+          "Department of Earth and Environmental Sciences, Dalhousie University, Halifax, NS, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0fa57342822a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I66867065",
+        "institution_name": "East China Normal University",
+        "works": 18,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Dalhousie University",
+          "Department of Chemical Engineering, McGill University, Montreal H3A 0C5, QC, Canada",
+          "Department of Chemical Engineering, McGill University, Montreal H3A 0C5, QC, Canada; State Key Laboratory of Estuarine and Coastal Research, East China Normal U"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d5a4af7177c9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I96673099",
+        "institution_name": "Technical University of Denmark",
+        "works": 18,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "CIRAIG, Polytechnique Montréal, 3333 Chemin Queen-Mary, Montréal, QC, Canada",
+          "Center for Macroecology, Evolution and Climate, National Institute for Aquatic Resources, Technical University of Denmark (DTU Aqua), Kavalergården 6, 2920 Char",
+          "Division for Quantitative Sustainability Assessment, Department of Management Engineering, Technical University of Denmark, Kongens Lyngby, Denmark"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b6f3bff59124",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I97018004",
+        "institution_name": "Stanford University",
+        "works": 18,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering McGill University Montreal Quebec Canada",
+          "Department of Chemical Engineering, McGill University, Montreal, Quebec H3A 0C5, Canada; Department of Civil and Environmental Engineering, Stanford University,",
+          "Department of Civil and Environmental Engineering Stanford University Stanford California USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e64296a38acb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I117965899",
+        "institution_name": "University of Hawaiʻi at Mānoa",
+        "works": 17,
+        "signals": [
+          "affiliation mentions \"Canada\""
+        ],
+        "affiliation_examples": [
+          "Graduate Division, University of Hawai‘i at Mānoa",
+          "Petrocultures Research Group (PRG) , After Oil , ( Alberta , Canada Petrocultures Research Group 2016 ),"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9e2e8381a269",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I154202486",
+        "institution_name": "Ifremer",
+        "works": 17,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, McGill University, Montreal, Quebec, Canada H3A 0C5",
+          "Department of Geosciences, University of Calgary, Canada",
+          "IFREMER, Unité COAST - LERPAC, 83507 – La Seyne-sur-Mer Cedex, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d6cbc0027b71",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I4391768061",
+        "institution_name": "State Key Laboratory of Estuarine and Coastal Research",
+        "works": 17,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Dalhousie University",
+          "Department of Chemical Engineering, McGill University, Montreal H3A 0C5, QC, Canada",
+          "Department of Chemical Engineering, McGill University, Montreal H3A 0C5, QC, Canada; State Key Laboratory of Estuarine and Coastal Research, East China Normal U"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f49f60b80eb0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I897542642",
+        "institution_name": "University of Plymouth",
+        "works": 17,
+        "signals": [
+          "affiliation mentions \"Canada\""
+        ],
+        "affiliation_examples": [
+          "Marine Biology & Ecology Research Group, School of Marine Science & Engineering, University of Plymouth, Plymouth PL4 8AA, United Kingdom",
+          "School of Geography, Earth and Environmental Sciences, Plymouth University, Plymouth PL4 8AA, UK",
+          "School of Marine Science & Engineering, Plymouth University, Drake Circus, Plymouth PL4 8AA, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3d3605787783",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I1292875679",
+        "institution_name": "Commonwealth Scientific and Industrial Research Organisation",
+        "works": 16,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Forest Polymers and Fibres Program , CSIRO Materials Science and Engineering , Bayview Avenue, Clayton , Victoria , 3169 , Australia",
+          "University of the Sunshine Coast , Maroochydore , Queensland , 4558 , Australia",
+          "a Forest Polymers and Fibres Program , CSIRO Materials Science and Engineering , Bayview Avenue, Clayton , Victoria , 3169 , Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a8d1228813dd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I2801250486",
+        "institution_name": "Ocean Conservancy",
+        "works": 16,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Department of Ecology and Evolutionary Biology, Toronto, Canada",
+          "Department of Ecology and Evolutionary Biology, University of Toronto, Toronto, Canada",
+          "Department of Ecology and Evolutionary Biology, University of Toronto, Toronto, ON M5R 0A3, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7a5736cf6d47",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I881766915",
+        "institution_name": "Nanjing University",
+        "works": 16,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Environmental and Life Science Program (EnLS), Trent University, Peterborough, Ontario, Canada",
+          "Environmental and Life Science Program, Trent University, Peterborough, ON, Canada",
+          "Environmental and Life Sciences Program (EnLS), Trent University, Peterborough, ON, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-81b1f86521ee",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I111599522",
+        "institution_name": "Jiangnan University",
+        "works": 15,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "CAS Key Laboratory of Soil Environment and Pollution Remediation, Institute of Soil Science, Chinese Academy of Sciences, Nanjing, 210008, China",
+          "Department of Chemical and Biochemical Engineering, University of Western Ontario, London, ON, N6A 5B9, Canada",
+          "Department of Renewable Resources, University of Alberta, Edmonton, Alberta, T6G 2E3, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cbf7988bacad",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I129774422",
+        "institution_name": "University of Vienna",
+        "works": 15,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "McGill University, Department of Civil Engineering, 817 Sherbrooke Street West, Montreal, Quebec, H3A 0C3, Canada",
+          "University of Vienna, Centre for Microbiology and Environmental Systems Science, Department for Environmental Geosciences, Josef-Holaubek-Platz 2, 1090, Vienna,",
+          "University of Vienna, Doctoral School in Microbiology and Environmental Science, Djerassiplatz 1, 1030, Vienna, Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c4fd4785f38c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I3923682",
+        "institution_name": "Soochow University",
+        "works": 15,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry University of Western Ontario London Ontario N6A 5B7 Canada",
+          "Department of Chemistry, University of Western Ontario, London N6A 5B7, Canada",
+          "Department of Chemistry, University of Western Ontario, London, Ontario N6A 5B7, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7aa73c913ab2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I45129253",
+        "institution_name": "University College London",
+        "works": 15,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Department of Mechanical, Industrial, and Mechatronics Engineering, Toronto Metropolitan University, 350 Victoria Street, Toronto, Ontario, M5B 2K3, Canada; Dep"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8b0e1e8d1042",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I59028903",
+        "institution_name": "Ocean University of China",
+        "works": 15,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "College of Environmental Science and Engineering, Ocean University of China, Qingdao 266100, China",
+          "Faculty of Agricultural, Life and Environmental Science, University of Alberta, Edmonton, AB T6G 2P5 Canada",
+          "Faculty of Agricultural, Life and Environmental Science, University of Alberta, Edmonton, Alberta, Canada T6G 2P5"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3d4f8261220f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I84218800",
+        "institution_name": "University of California, Davis",
+        "works": 15,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Aquatic Health Program",
+          "Aquatic Health Program, School of Veterinary Medicine, University of California, Davis, Davis, California, United States of America",
+          "Davis"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3d3af7d5e66d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I865915315",
+        "institution_name": "Vrije Universiteit Amsterdam",
+        "works": 15,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Canada, South Korea",
+          "Department of Economics and The Water Institute, University of Waterloo, 200 University Avenue West, Waterloo, Ontario N2L 3G1, Canada",
+          "Department of Economics and The Water Institute, University of Waterloo, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2d52b36866d1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I1302368450",
+        "institution_name": "Environmental Protection Agency",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Engineering Director, U. S. Environmental Protection Agency, P. O. Box 17-2141, Kansas City, KS 66117",
+          "Engineering Director, U. S. Environmental Protection Agency, P. O. Box 17-2141, Kansas City, KS 66117. E-mail:",
+          "Ph.D. Student, Centre Eau, Terre & Environnement, Institut National de la Recherche Scientifique, 490 de la Couronne, Québec, Canada G1K 9A9"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-552820e48955",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I145311948",
+        "institution_name": "Johns Hopkins University",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Department of Epidemiology, Johns Hopkins Bloomberg School of Public Health, Baltimore, MD 21205, USA",
+          "Johns Hopkins University Bloomberg School of Public Health",
+          "Temerty Faculty of Medicine, University of Toronto, Toronto, ON M5T 3M7, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c2c1c7886d11",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I168719708",
+        "institution_name": "City University of Hong Kong",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, City University of Hong Kong, Hong Kong, China",
+          "Department of Chemistry, City University of Hong Kong, Hong Kong, China; Department of Zoology, University of British Columbia, Vancouver, Canada",
+          "Department of Zoology, University of British Columbia, Vancouver, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2a0d5f2da0c4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I170897317",
+        "institution_name": "Duke University",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Department of Ecology and Evolutionary Biology, University of Toronto, 25 Wilcocks Street, Toronto, Ontario M5S3B2, Canada",
+          "Division of Marine Science and Conservation, Nicholas School of the Environment, Duke University Marine Laboratory, Duke University, Beaufort, North Carolina 28"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b0d9bf2efe2d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I23946033",
+        "institution_name": "University of Tehran",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, University of Ottawa, Ottawa, ON K1N 6N5, Canada",
+          "Department of Industrial Engineering, University of Tehran, Tehran, Iran",
+          "Growing Science, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-55d12862b55d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I2802566253",
+        "institution_name": "Plymouth Marine Laboratory",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Department of Ecology and Evolutionary Biology, University of Toronto, St. George Campus, Toronto, Ontario, Canada",
+          "Plymouth Marine Laboratory, Prospect Place, Plymouth, United Kingdom"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8ce88d397201",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I40120149",
+        "institution_name": "University of Oxford",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical & Biological Engineering, The University of British Columbia, Vancouver, BC, V6T 1Z3, Canada",
+          "Department of Engineering Science, University of Oxford, Oxford, OX1 3PJ, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7929a206858c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I86467917",
+        "institution_name": "James Cook University",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Australian Institute of Marine Science (AIMS) Townsville Queensland Australia",
+          "Australian Research Council Centre of Excellence for Coral Reef Studies and College of Science and Engineering, James Cook University, Townsville, QLD, Australi",
+          "CRIOBE - Centre de recherches insulaires et observatoire de l'environnement (BP 1013 Papetoiai 98729 PAPETOAI - France)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-93c458d2cd32",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I157394403",
+        "institution_name": "Baylor University",
+        "works": 13,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Baylor University, Waco, Texas, United States, 76798",
+          "Center for Integrative Toxicology, Department of Zoology, Michigan State University, East Lansing, MI 48824, USA",
+          "Department of Environmental Science, Baylor University, One Bear Place #97266, Waco, TX, 76798-7266, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8ecad8b49e75",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I177969490",
+        "institution_name": "University of Southern Denmark",
+        "works": 13,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Department of Biology, University of Southern Denmark, Campusvej 55, 5230 Odense, Denmark",
+          "Department of Chemical Engineering, McGill University, Montreal, Quebec Canada H3A 0C5",
+          "McGill University, Montreal, Quebec, Canada, H3A 0C5"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-665d4a837529",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I181326427",
+        "institution_name": "Donghua University",
+        "works": 13,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical & Petroleum Engineering, University of Calgary Schulich School of Engineering, Calgary, Alberta T2N 1N4, Canada",
+          "Key Lab of Science & Technology of Eco-textile, Ministry of Education, College of Chemistry and Chemical Engineering, Donghua University, Shanghai 201620, China",
+          "School of Textiles and Fashion, Shanghai University of Engineering Science, Shanghai, 201620, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d4942242bed7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I32021983",
+        "institution_name": "Christian-Albrechts-Universität zu Kiel",
+        "works": 13,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Direct Action Research Collective, Prof.-Anschütz-Str. 72 24118 Kiel, Germany",
+          "Kiel Science Factory, Leibniz Institute for Science and Mathematics Education Kiel University Kiel Germany",
+          "Kiel Science Outreach Lab (Kiel University & Leibniz Institute for Science and Mathematics Education), Am Botanischen Garten 16i 24118 Kiel, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a6748bbaeb1b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I4210156332",
+        "institution_name": "Chinese Research Academy of Environmental Sciences",
+        "works": 13,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Center for Environmental Health Risk Assessment and Research, Chinese Research Academy of Environmental Sciences, Beijing, 100012, China",
+          "Northern Region Persistent Organic Pollution Control (NRPOP) Laboratory, Faculty of Engineering and Applied Science, Memorial University, St. John's A1B 3X5, Ca",
+          "Northern Region Persistent Organic Pollution Control (NRPOP) Laboratory, Faculty of Engineering and Applied Science, Memorial University, St. John's, NL, A1B 3X"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-99d53ceda648",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I1284762954",
+        "institution_name": "Zhejiang A & F University",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "College of Agriculture, Food and Climate Science, Injibara University, Injibara, Ethiopia",
+          "Department of Renewable Resources, University of Alberta, 442 Earth Sciences Building, Edmonton, Alberta T6G 2E3, Canada",
+          "Department of Renewable Resources, University of Alberta, Edmonton T6G 2E3, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c994ac082604",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I136199984",
+        "institution_name": "Harvard University",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, McGill University, Montreal, Quebec, Canada",
+          "Department of Medical Imaging, University of Toronto, Canada",
+          "Faculty of Medicine, University of Toronto, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2957734529a7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I181647926",
+        "institution_name": "University of Strathclyde",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Department of Civil and Environmental Engineering [Glasgow] (75 Montrose Street, Glasgow, G1 1XJ - United Kingdom)",
+          "Department of Civil and Environmental Engineering, University of Strathclyde, Glasgow, Scotland",
+          "Department of Civil and Environmental Engineering, University of Strathclyde, Glasgow, Scotland, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-836ff2101b4f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I2802153510",
+        "institution_name": "Norwegian Institute of Marine Research",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Affiliations ILP, MLM -Acadia University, Biology Department, Wolfville, Nova Scotia, B4P 2R6 Canada",
+          "BEG -Institute of Marine Research, 5817 Bergen, Norway",
+          "Biology Department, Acadia University, Wolfville, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0ae08085145d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I3018263800",
+        "institution_name": "Huzhou Normal University",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "BOSK Bioproducts, 100-399 rue Jacquard, Québec G1N 4J6, Canada",
+          "BOSK Bioproducts, Quebec City, QC, Canada",
+          "BOSK Bioproducts, Québec City, QC, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d1aff024ad86",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I32971472",
+        "institution_name": "Yale University",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "University of British Columbia, Canada",
+          "Yale University, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0767dbbf2c11",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I4210090489",
+        "institution_name": "State Key Laboratory of Pollution Control and Resource Reuse",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Environmental and Life Science Program (EnLS), Trent University, Peterborough, Ontario, Canada",
+          "Environmental and Life Science Program, Trent University, Peterborough, ON, Canada",
+          "Environmental and Life Sciences Program (EnLS), Trent University, Peterborough, ON, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f4ef6254ac28",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I63664421",
+        "institution_name": "Swiss Federal Institute of Aquatic Science and Technology",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Centre of Hydrogeology and Geothermics (CHYN), University of Neuchâtel, Neuchâtel, Switzerland",
+          "Department Water Resources and Drinking Water, Swiss Federal Institute of Aquatic Science and Technology Eawag, Dübendorf, Switzerland",
+          "Department Water Resources and Drinking Water, Swiss Federal Institute of Aquatic Science and Technology Eawag, Dübendorf, Switzerland; Centre of Hydrogeology a"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-74e4973bd1a5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I8961855",
+        "institution_name": "Universidad Nacional Autónoma de México",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Departamento de Microbiología Molecular, Instituto de Biotecnología, Universidad Nacional Autónoma de México, Av. Universidad 2001, Col. Chamilpa, Cuernavaca, M",
+          "Present address: Department of Biochemistry and Molecular Biology, Snyder Institute for Chronic Diseases, Cumming School of Medicine, University of Calgary, Alb"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fb54024a50ab",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I89652312",
+        "institution_name": "Northwest A&F University",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Department of Soil Science, University of Manitoba, Winnipeg, Manitoba, R3T 2N2, Canada",
+          "Institut des sciences de l'environnement, Département des sciences biologiques, Université du Quebec à Montréal, Montréal, Canada",
+          "Institut des sciences de l'environnement, Département des sciences biologiques, Université du Quebec à Montréal, Montréal, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7d41390f9ed1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I135310074",
+        "institution_name": "University of Wisconsin–Madison",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering The University of British Columbia Vancouver British Columbia Canada",
+          "Department of Civil and Environmental Engineering University of Wisconsin–Madison Madison Wisconsin USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0fd1f1f44695",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I161593684",
+        "institution_name": "Stockholm University",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Department for Environmental Science, Stockholm University, 114 19 Stockholm, Sweden",
+          "Department of Chemistry and Biology, Ryerson University, 350 Victoria Street, Toronto, ON M5B 2K3, Canada",
+          "Department of Chemistry and Biology, Ryerson University, Toronto, Ontario M5B 2K3, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-76d3429f7d9f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I4210099840",
+        "institution_name": "Environnements et Paléoenvironnements Océaniques et Continentaux",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Centre Eau Terre Environnement, Institut National de La Recherche Scientifique (INRS), 490 Rue de La Couronne, G1K 9A9, Québec City, QC, Canada",
+          "Centre Eau Terre Environnement, Institut National de la Recherche Scientifique (INRS), 490 rue de la Couronne, Québec City, QC G1K 9A9, Canada",
+          "Université de Bordeaux, CNRS, UMR EPOC 5805, Place Du Dr Peyneau, 33120, Arcachon, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-23c337f326df",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I71824836",
+        "institution_name": "Empa",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, McGill University, Montreal, Quebec H3A 0C5, Canada",
+          "Technology and Society Laboratory, Empa - Swiss Federal Laboratories for Materials Science and Technology, Lerchenfeldstrasse 5, 9014 St. Gallen, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a60bf43fbd0b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I91045830",
+        "institution_name": "Texas A&M University",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Centre for Risk, Integrity, and Safety Engineering (C-RISE) Faculty of Engineering & Applied Science, Memorial University, St John's, NL, Canada A1B 3X5",
+          "Centre for Risk, Integrity, and Safety Engineering (C-RISE) Faculty of Engineering & Applied Science, Memorial University, St John's, NL, Canada A1B 3X5; Mary K",
+          "Centre for Risk, Integrity, and Safety Engineering (C-RISE), Faculty of Engineering & Applied Science, Memorial University, St John's, NL, A1B 3X5, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7ef17016135e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I102064193",
+        "institution_name": "University of Siena",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Department of Life Sciences, University of Siena, 53100 Siena, Italy",
+          "Department of Life Sciences, University of Siena, Siena, 53100, Italy; School of Environment, Trent University, Peterborough, K9L 0G2, Canada",
+          "School of Environment, Trent University, Peterborough, ON K9L 0G2, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c5648b1b5e35",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I14243506",
+        "institution_name": "Hong Kong Polytechnic University",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, McGill University, Montreal, Quebec, Canada",
+          "Department of Civil and Environmental Engineering, The Hong Kong Polytechnic University, Hong Kong SAR, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-da1e8d71677c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I15057530",
+        "institution_name": "Université de Bordeaux",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Centre Eau Terre Environnement, Institut National de La Recherche Scientifique (INRS), 490 Rue de La Couronne, G1K 9A9, Québec City, QC, Canada",
+          "Centre Eau Terre Environnement, Institut National de la Recherche Scientifique (INRS), 490 rue de la Couronne, Québec City, QC G1K 9A9, Canada",
+          "Université de Bordeaux, CNRS, UMR EPOC 5805, Place Du Dr Peyneau, 33120, Arcachon, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-087f03c1298b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I159948400",
+        "institution_name": "Jinan University",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Studies and Sciences and Department of Chemistry, The University of Winnipeg, Winnipeg, Manitoba, R3B 2E9, Canada",
+          "Environment and Climate Change Canada, 867 Lakeshore Road, Burlington, Ontario L7S 1A1, Canada",
+          "Guangdong Key Laboratory of Environmental Pollution and Health, School of Environment, Jinan University, Guangzhou 511443, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0bbdc466b7c1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I166459259",
+        "institution_name": "Shiraz University",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Department of Biology, Western University, London, ON, Canada",
+          "Department of Earth Sciences, College of Science, Shiraz University, 71454 Shiraz, Iran"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4dcf87c74d5a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I197347611",
+        "institution_name": "Korea University",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Department of Renewable Resources, University of Alberta, Edmonton, AB, T6G 2E3, Canada",
+          "Department of Renewable Resources, University of Alberta, Edmonton, Canada",
+          "Korea Biochar Research Center, APRU Sustainable Waste Management Program & Division of Environmental Science and Ecological Engineering, Korea University, Seoul"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fdf05bec8a3b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I2802166871",
+        "institution_name": "Universidad Católica del Norte",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Biología Marina, Facultad de Ciencias del Mar, Universidad Católica del Norte, Chile",
+          "Département de Biologie, Université Laval, 1045 Avenue de la Médecine, Québec, Québec G1V 0A6, Canada",
+          "Département de Biologie, Université Laval, 2325, Rue de l'Université, Québec, QC, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-49cbd27388eb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I51235708",
+        "institution_name": "Universidade Federal do Espírito Santo",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Ecohydrology Research Group, Department of Earth and Environmental Sciences and Water Institute, University of Waterloo, Waterloo, Canada; Programa de Pós-Gradu"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8b23eb638af7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I55732556",
+        "institution_name": "Arizona State University",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Center for Biodiversity Outcomes, Arizona State University, Tempe Camus, Life Sciences Center A Wing 451 E Tyler Mall, Room 351, Tempe, AZ 85281, United States",
+          "Department of Chemistry, University of Quebec in Montreal, CP 8888, Succ. Centre-Ville, Montreal, QC, H3C 3P8, Canada",
+          "Ecology & Evolutionary Biology, University of Toronto, 25 Wilcocks St, Earth Sciences, Room 3054, Toronto, ON M5S3B2, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-080f06cad248",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I75951250",
+        "institution_name": "Freie Universität Berlin",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Berlin-Brandenburg Institute of Advanced Biodiversity Research (BBIB) , Berlin , Germany Center of Science and Technology for Sustainability ,",
+          "Brandenburg Institute of Advanced Biodiversity Research (BBIB), Berlin, Germany",
+          "Center of Science and Technology for Sustainability, Federal University of São Carlos, Sorocaba, Brazil"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6f1e032d733f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I102322142",
+        "institution_name": "Rutgers, The State University of New Jersey",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Sciences, Rutgers University (New Brunswick, New Jersey USA - United States)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0c694fdb9dd7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I17974374",
+        "institution_name": "Universidade de São Paulo",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Department of Geography, University of Victoria, P.O. Box 3060 STN CSC, Victoria, BC, V8W 3R4, Canada",
+          "Forest Research Institute, Université du Québec en Abitibi-Témiscamingue, Rouyn-Noranda, QC, J9X 5E4, Canada",
+          "Institute for Energy and the Environment, Universidade de São Paulo, São Paulo, Brazil"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-918fd00f3530",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I205783295",
+        "institution_name": "Cornell University",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Department of Ecology and Evolutionary Biology, University of Toronto, Toronto, Ontario, Canada",
+          "Soil and Crop Sciences Section, School of Integrative Plant Science, Cornell University, Ithaca, New York, United States of America"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e0230c298c12",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I24057909",
+        "institution_name": "Bangladesh Agricultural University",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Department of Biology, University of Saskatchewan, Saskatoon, SK, S7N 5E2, Canada; Department of Fisheries Management, Bangladesh Agricultural University, Mymen"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-684ea1aacdcf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I25254941",
+        "institution_name": "Beijing Normal University",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Systems Engineering, University of Regina, Regina, Saskatchewan S4S 0A2, Canada",
+          "Market Economy Research Center, Beijing Normal University, Beijing 100875, PR China",
+          "Market Economy Research Center, Beijing Normal University, Beijing, 100875, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-be71fc9e7371",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I4210089966",
+        "institution_name": "London School of Hygiene & Tropical Medicine",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Faculty of Health Sciences , Department of Health Research Methods , Evidence , and Impact (HEI) , McMaster University , 1200 Main Street West , Hamilton , Onta",
+          "London School of Hygiene and Tropical Medicine , Keppel Street , London , WC1E 7HT , UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9aa7e01e7028",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I4210094302",
+        "institution_name": "KIST Europe",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Clayton H. Riddell Faculty of Environment, Earth & Resources, Dep. of Environment and Geography, Wallace Building, Univ. of Manitoba, 125 Dysart Road, Winnipeg,",
+          "Clayton H. Riddell Faculty of Environment, Earth and Resources, University of Manitoba, Winnipeg, MB, Canada",
+          "Clayton H. Riddell Faculty of Environment, Earth, and Resources, University of Manitoba, Wallace Building, 125 Dysart Road, Winnipeg, MB, R3T 2N2, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9c76068b9261",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I4210113896",
+        "institution_name": "Qingdao National Laboratory for Marine Science and Technology",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Faculty of Agricultural, Life and Environmental Science, University of Alberta, Edmonton, Alberta, Canada T6G 2P5",
+          "Institute of Coastal Environmental Pollution Control, Key Laboratory of Marine Environment and Ecology, Ministry of Education, Ocean University of China, Qingda",
+          "Laboratory for Marine Ecology and Environmental Science, Qingdao National Laboratory for Marine Science and Technology, Qingdao 266237, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f470fcb8c512",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I90610280",
+        "institution_name": "South China University of Technology",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "College of Environment and Energy, South China University of Technology, Guangzhou, China",
+          "Department of Material Engineering, University of British Colombia, Vancouver, Canada",
+          "Microcellular Plastics Manufacturing Laboratory, Department of Mechanical and Industrial Engineering, University of Toronto, Toronto, Ontario M5S 3G8, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-867508dbb1b3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I98358874",
+        "institution_name": "Delft University of Technology",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Associate Transport Institute, Asper School of Business, University of Manitoba, Canada",
+          "TU Delft, Civil Engineering and Geosciences, Department of Transport & Planning, Stevinweg 1, P.O. 5048, 2628 CN Delft, the Netherlands"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0053328d77ee",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I99542240",
+        "institution_name": "Polish Academy of Sciences",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Department of Electrical & Computer Engineering, University of Alberta, Edmonton, T6R 2V4, AB, Canada",
+          "Department of Electrical and Computer Engineering, Faculty of Engineering, King Abdulaziz University, Jeddah, 21589, Saudi Arabia",
+          "Fisheries and Oceans (Canada)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b23e99c45eec",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I108290504",
+        "institution_name": "University of Pisa",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Department of Biology, University of Pisa, Via Luca Ghini 13, 56123 Pisa, Italy",
+          "Department of Biology, University of Pisa, Via Luca Ghini 13, 56123, Pisa, Italy",
+          "Department of Biosystems Engineering, University of Manitoba, 75 Chancellors Circle, Winnipeg, MB R3T 5V6, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ba739e0b3c70",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I109935558",
+        "institution_name": "Ningbo University",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Chemical and Biological Engineering,University of British Columbia, 2360 East Mall, Vancouver V6T 1Z3, BC, Canada",
+          "Department of Civil and Environmental Engineering, University of Alberta 4 , Edmonton, Alberta T6G 1H9, Canada",
+          "Department of Civil and Environmental Engineering, University of Alberta, Edmonton, AB T6G 1H9, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e03fa87cdc38",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I138689650",
+        "institution_name": "University of Padua",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Aquatic Bioscience, Huntsman Marine Science Centre, 1 Lower Campus Road, E5B 2L7, Saint Andrews, NB, Canada",
+          "Department of Biology, University of Padova, Via U. Bassi 58/B, 35131, Padua, Italy"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-28a5ae479848",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I165733156",
+        "institution_name": "University of Georgia",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Civic Laboratory for Environmental Action Research (CLEAR), Memorial University, St. John's, Newfoundland and Labrador, Canada",
+          "College of Engineering, University of Georgia, Athens, GA, USA",
+          "College of Engineering, University of Georgia, Athens, Georgia, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f499a1c987de",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I16944753",
+        "institution_name": "Clarkson University",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Department of Biology, Clarkson University, 8 Clarkson Avenue, Potsdam, NY 13676, USA",
+          "Present address: Faculty of Science, Algoma University, 1520 Queen Street East, Sault Ste Marie, Ontario P6A 2G4, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7c9233dedf3a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I177909021",
+        "institution_name": "Universidade Federal de São Carlos",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Berlin-Brandenburg Institute of Advanced Biodiversity Research (BBIB) , Berlin , Germany Center of Science and Technology for Sustainability ,",
+          "Brandenburg Institute of Advanced Biodiversity Research (BBIB), Berlin, Germany",
+          "Center of Science and Technology for Sustainability, Federal University of São Carlos, Sorocaba, Brazil"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-feb5aea87707",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I181877577",
+        "institution_name": "Shanxi University",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "College of Environmental & Resource Sciences, Shanxi University, Taiyuan 030006, Shanxi Province, China",
+          "Department of Biology, Lakehead University, Thunder Bay, Ontario P7B 5E1, Canada",
+          "Shanxi Laboratory for Yellow River, Taiyuan 030006, Shanxi Province, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8140a6ac4b5b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I183067930",
+        "institution_name": "Shanghai Jiao Tong University",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Advanced Rheology Institute, Department of Polymer Science and Engineering, State Key Laboratory for Metal Matrix Composite Materials, Shanghai Jiao Tong Univer",
+          "Department of Chemical Engineering and CERMA, Université Laval, 1065 Avenue de La Médecine, Quebec, G1V 0A6, Canada",
+          "Department of Chemical Engineering, Polytechnique Montreal, C.P. 6079, Succ. “CV”, Montreal, H3C 3A7, Quebec, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1f45ef7c1f92",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I24603500",
+        "institution_name": "University of Massachusetts Amherst",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Polymer Science & Engineering Department, University of Massachusetts, Amherst, Massachusetts 01003-4530, and Department of Chemistry, McGill University, 3420 U"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f528a1726219",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I35928602",
+        "institution_name": "Kyung Hee University",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Department of Food and Nutrition, Center for Humanities and Sciences, Kyung Hee University, Seoul, Republic of Korea",
+          "Research Laboratories in Sciences Applied to Food, Canadian Irradiation Center, INRS-Institut Armand-Frappier, Laval, QC, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c67f3356d993",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I39147953",
+        "institution_name": "Universidad de Cádiz",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Universidad de Cádiz, Cádiz, Spain",
+          "Vancouver Aquarium Marine Science Centre, Vancouver, BC, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e64a4256bb28",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I39804081",
+        "institution_name": "Sorbonne Université",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "CNRS – Université Laval – Sorbonne Université – Laboratoire de recherche international Takuvik, Québec, Canada",
+          "Departement de Chimie, Université Laval, Québec, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e15934fcb281",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I52099693",
+        "institution_name": "University of York",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Department of Ecology and Evolutionary Biology, University of Toronto, Toronto, Ontario, Canada",
+          "Environment Department, University of York, York, United Kingdom"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-20985b11dcc9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I62916508",
+        "institution_name": "Technical University of Munich",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "CIRAIG, Department of Chemical Engineering, Polytechnique Montréal, 3333 Queen Mary Road, Montréal, H3V 1A2, Canada",
+          "Chair of Circular Economy and Sustainability Assessment, TUM Campus Straubing for Biotechnology and Sustainability, Technical University of Munich (TUM), Straub",
+          "Department of Chemical Engineering, CIRAIG, Polytechnique Montreal, Montreal, QC, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7b8e10f5f222",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I82951845",
+        "institution_name": "RMIT University",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Canada\""
+        ],
+        "affiliation_examples": [
+          "Canada Argentina Brazil Chile Colombia Peru Atlantic Ocean USA South Africa Japan Italy Australia Spain Portugal Croatia Slovenia",
+          "Global Artificial Mussel Pollution Watch Program, Australia",
+          "Nigeria Moorea Hawaii Rapa Nui Ecuador Galapagos Ethiopia Tanzania Tunisia Iran Antarctic Ocean France Belgium Poland Saudi Arabia Sweden Thailand Fiji Vanuatu"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-552ae0a29674",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I115592961",
+        "institution_name": "Jiangsu University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Waterloo Institute for Nanotechnology, Water Institute, Waterloo, Canada",
+          "Jiangsu University, Zhenjiang, China",
+          "School of the Environment and Safety Engineering, Zhenjiang, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6af89c2fb74d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I1286329397",
+        "institution_name": "United States Geological Survey",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Department of Biology, McMaster University, Canada; US Geological Survey Columbia Environmental Research Center, United States"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-199b2a775978",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I129877168",
+        "institution_name": "Carl von Ossietzky Universität Oldenburg",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Australian Institute of Marine Science (AIMS) Townsville Queensland Australia",
+          "Department of Biology Dalhousie University Halifax Nova Scotia Canada",
+          "Institute for Chemistry and Biology of the Marine Environment (ICBM) Carl von Ossietzky University of Oldenburg Oldenburg Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4a06d8a47b99",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I133771110",
+        "institution_name": "University of Cape Coast",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Centre for Coastal Management (CCM)/ Africa Centre of Excellence in Coastal Resilience (ACECoR), Africa Ocean Institute, University of Cape Coast, PMB Cape Coas",
+          "Sea Around Us, Institute for the Ocean and Fisheries, University of British Columbia, Vancouver, B.C., Canada, V6T 1Z4"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-54a0de1d3af5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I163340411",
+        "institution_name": "Hohai University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-316ad6f0b287",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I203238179",
+        "institution_name": "Rhodes University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Department of Ocean Sciences, Memorial University of Newfoundland, St. John's, Newfoundland and Labrador A1C 5S7, Canada",
+          "Department of Zoology and Entomology, Rhodes University, Grahamstown 6140, South Africa",
+          "Department of Zoology and Entomology, Rhodes University, Grahamstown 6140, South Africa; Department of Ocean Sciences, Memorial University of Newfoundland, St."
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3f213c75c3d6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I205640436",
+        "institution_name": "Curtin University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-12ee2bf1f631",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I2800387288",
+        "institution_name": "European Commission",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Canada\""
+        ],
+        "affiliation_examples": [
+          "Marina Ricci , JRC-Geel , European Commission -Chris Zangmeister , NIST (USA) -Shan Zou , NRC (Canada) -John Kucklick , NIST (USA) -Andrea Held , JRC-Geel , Eur"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bfe84e75544e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I32956416",
+        "institution_name": "Université catholique de l'ouest",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Laboratoire Mer, Molécules, Santé (MMS EA2160), Université Catholique de l'Ouest, Angers, France",
+          "NRC - National Research Council of Canada (1200 Montreal Road, Building M-58, Ottawa, Ontario K1A 0R6 - Canada)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b0c1f305c9a2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I34403800",
+        "institution_name": "GEOMAR Helmholtz Centre for Ocean Research Kiel",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "GEOMAR Helmholtz Centre for Ocean Research Kiel, Kiel, Germany",
+          "Ocean Frontier Institute, Dalhousie University, Halifax, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5f2f152882ef",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I4210106392",
+        "institution_name": "ARC Centre of Excellence for Environmental Decisions",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Centre for Excellence in Environmental Decisions, University of Queensland, St. Lucia, QLD, 4072, Australia",
+          "Wildlife Research Division, Environment and Climate Change Canada, 6 Bruce Street, Mount Pearl, NF, A1N 4T3, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5db9501a4091",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I4210151987",
+        "institution_name": "Ministry of Agriculture and Rural Affairs",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Department of Microbiology and Immunology, Faculty of Medicine, Dalhousie University, Halifax, NS B3H 4R2, Canada",
+          "Department of Natural Resource Sciences, McGill University, Macdonald Campus 21,111 Lakeshore Road, Sainte-Anne-de-Bellevue, QC H9X 3V9, Canada",
+          "Department of Soil Science, University of Manitoba, Winnipeg, Manitoba, R3T 2N2, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e609b2fd5b67",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I4210165559",
+        "institution_name": "Institute of Soil Science",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "CAS Key Laboratory of Soil Environment and Pollution Remediation, Institute of Soil Science, Chinese Academy of Sciences, Nanjing 210008, China",
+          "CAS Key Laboratory of Soil Environment and Pollution Remediation, Institute of Soil Science, Chinese Academy of Sciences, Nanjing 210008, China; University of t",
+          "CAS Key Laboratory of Soil Environment and Pollution Remediation, Institute of Soil Science, Chinese Academy of Sciences, Nanjing, 210008, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-12fc0a1a1806",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I58716616",
+        "institution_name": "Korea Institute of Science and Technology",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Clayton H. Riddell Faculty of Environment, Earth & Resources, Dep. of Environment and Geography, Wallace Building, Univ. of Manitoba, 125 Dysart Road, Winnipeg,",
+          "Clean Energy Research Center, Korea Institute of Science and Technology, Seoul 02702, Republic of Korea",
+          "Department of Wood Science, Faculty of Forestry, University of British Columbia, Vancouver BC V6T 1Z4, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0e10652b6aad",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I61057504",
+        "institution_name": "Fujian Agriculture and Forestry University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "College of Material Engineering, Fujian Agriculture and Forestry University, Fuzhou 350002, China",
+          "Department of Plant, Food, and Environmental Sciences, Faculty of Agriculture, Dalhousie University, Truro, NS B2N 5E3, Canada",
+          "Department of Plant, Food, and Environmental Sciences, Faculty of Agriculture, Dalhousie University, Truro, NS, B2N 5E3, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-73d641c36632",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I63966007",
+        "institution_name": "Massachusetts Institute of Technology",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Department of Materials Science and Engineering, Massachusetts Institute of Technology, 77 Massachusetts Ave, Cambridge, Massachusetts 02139, USA",
+          "Department of Mechanical and Manufacturing Engineering, The University of Manitoba, 15 Gillson Street, Winnipeg, Manitoba R3T 5V6, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c81528e3d10c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I74801974",
+        "institution_name": "The University of Tokyo",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "CERVO Brain Research Center and Department of Biochemistry, Microbiology, and Bioinformatics, Université Laval , Québec, QC G1J 2G3, Canada",
+          "Department of Chemistry, Graduate School of Science, The University of Tokyo, Hongo , Bunkyo-ku, Tokyo 113-0033, Japan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-47e5109c3bf3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I91712215",
+        "institution_name": "Saarland University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Clayton H. Riddell Faculty of Environment, Earth, and Resources, University of Manitoba, Wallace Building, 125 Dysart Road, Winnipeg, MB, R3T 2N2, Canada",
+          "Clayton H. Riddell Faculty of Environment, Earth, and Resources, University of Manitoba, Winnipeg, MB, Canada",
+          "Ecosystems and Environment Research Programme, Faculty of Biological and Environmental Sciences, University of Helsinki, Lahti, Finland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-34ab5bcc9e61",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I101479585",
+        "institution_name": "South China Agricultural University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Canadian Food Inspection Agency Charlottetown PEI Canada",
+          "Canadian Food Inspection Agency, 93 Mount Edward Road, Charlottetown, PEI C1A 5T1, Canada",
+          "Canadian Food Inspection Agency, 93 Mount Edward Road, Charlottetown, PEI C1A5T1, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-12040866d537",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I103163165",
+        "institution_name": "Florida State University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "College of Engineering, USA",
+          "Department of Civil and Environmental Engineering, Florida A&M University -Florida State University (FAMU-FSU)",
+          "Department of Civil and Environmental Engineering, University of Alberta, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4dec6d96f16c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I116953780",
+        "institution_name": "Tongji University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Queen's University, Kingston, Ontario, K7L 3N6, Canada",
+          "Key Laboratory of Road and Traffic Engineering of Ministry of Education, Tongji University, Shanghai, 200092, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0f5c11badd33",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I121934306",
+        "institution_name": "Tufts University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "McGill University, Canada",
+          "Tufts University, United States"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-201729822e0e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I122140584",
+        "institution_name": "Universidade Federal do Rio de Janeiro",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Institute of Environmental Change & Society, University of Regina, Regina, Saskatchewan, Canada",
+          "Programa de Pós- Graduação em Ecologia,Universidade Federal do Rio de Janeiro, Rio de Janeiro, Brazil"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-966650e4612c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I154099455",
+        "institution_name": "Shandong University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Department of Mechanical and Mechatronics Engineering, University of Waterloo, ON, Canada",
+          "Environmental Systems Engineering Program, University of Regina, Regina, Saskatchewan S4S 0A2, Canada; China-Canada Center of Energy, Environment and Sustainabi",
+          "School of Energy and Power Engineering, Shandong University, Jinan, Shandong, PR China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ecb8baa0c256",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I177725633",
+        "institution_name": "Chinese University of Hong Kong",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "School of Arts, the Chinese University of Hong Kong, Central Ave, Hong Kong",
+          "Simon Fraser University, Burnaby, B.C., Canada",
+          "The Chinese University of Hong Kong, Hong Kong, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6e4d6a12e670",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I180726961",
+        "institution_name": "Shenzhen University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "College of Materials Science and Engineering, Shenzhen University, Shenzhen, Guangdong 518060, China",
+          "Department of Chemical and Materials Engineering, University of Alberta, Edmonton, AB T6G 1H9, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8421a0602793",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I183935753",
+        "institution_name": "King's College London",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Department of Addictions, Institute of Psychiatry, Psychology and Neuroscience, King’s College London , London, UK",
+          "School of Public Health Sciences, University of Waterloo , Waterloo, Ontario ,",
+          "School of Public Health Sciences, University of Waterloo , Waterloo, Ontario, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d9f1146fa8ca",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I202262619",
+        "institution_name": "United Nations Environment Programme",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Canada\""
+        ],
+        "affiliation_examples": [
+          "Secretariat of the UNEP Convention on Biological Diversity (CBD), Montreal, Canada",
+          "United Nations Environment Programme (UNEP), Nairobi, Kenya"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4003d795cca3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I204983213",
+        "institution_name": "Harbin Institute of Technology",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Canada\""
+        ],
+        "affiliation_examples": [
+          "IJRC-PTS-NA & IJRC-AEE-NA, Toronto, Ontario M2N 6×9, Canada",
+          "International Joint Research Center for Arctic Environment and Ecosystem (IJRC-AEE), Polar Academy, Harbin Institute of Technology, Harbin 150090, China",
+          "International Joint Research Center for Persistent Toxic Substances (IJRC-PTS), State Key Laboratory of Urban Water Resource and Environment, Harbin Institute o"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-16a8832110d0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I2800884089",
+        "institution_name": "Society for Conservation Biology",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "College of Engineering, University of Georgia, Athens, GA, USA",
+          "College of Engineering, University of Georgia, Athens, Georgia, USA",
+          "David H. Smith Conservation Research Program, Society for Conservation Biology, Washington, DC"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-05a1572f296f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I28407311",
+        "institution_name": "University of Manchester",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Department of Earth and Environmental Sciences, University of Manchester, Manchester, UK",
+          "Department of Geoscience, University of Calgary, Calgary, AB, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8e08534eab16",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I4210086468",
+        "institution_name": "The Ocean Cleanup",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Takuvik Joint International Laboratory, Département de biologie et Québec-Océan, Université Laval, Quebec G1V 0A6, Canada",
+          "The Ocean Cleanup Foundation, Martinus Nijhofflaan 2, 2624 ES, Delft, The Netherlands"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5282c4ca79c4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I4210131560",
+        "institution_name": "Université Mohammed VI Polytechnique",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "African Genome Center, University Mohammed VI Polytechnic (UM6P), Ben Guerir, Morocco",
+          "Chair of Soil Sciences, Mohammed VI Polytechnic University, Ben Guerir, Morocco",
+          "Department of Natural Resource Sciences, McGill University, Montreal, Quebec H9X 3V9, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9a074b2fde26",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I4210138501",
+        "institution_name": "Chinese Academy of Agricultural Sciences",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Department of Natural Resource Sciences, McGill University, Macdonald Campus 21,111 Lakeshore Road, Sainte-Anne-de-Bellevue, QC H9X 3V9, Canada",
+          "Institute of Environment and Sustainable Development in Agriculture, Chinese Academy of Agricultural Sciences, Beijing 100081, PR China",
+          "Key Laboratory of Prevention and Control of Residual Pollution in Agricultural Film, Ministry of Agriculture and Rural Affairs, Beijing 100081, PR China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dc6785b14b2a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I4405252970",
+        "institution_name": "Institute for Chemistry and Biology of the Marine Environment",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Australian Institute of Marine Science (AIMS) Townsville Queensland Australia",
+          "Department of Biology Dalhousie University Halifax Nova Scotia Canada",
+          "Institute for Chemistry and Biology of the Marine Environment (ICBM) Carl von Ossietzky University of Oldenburg Oldenburg Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5e96a2a18bd1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I4405258264",
+        "institution_name": "Université Rennes 1",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "CNRS/Université Laval , , UMI3376, Québec, Canada, G1 V 0A6",
+          "CNRS/Université Rennes 1 , , UMR 6118, Rennes, France, F35000",
+          "GR - Géosciences Rennes (Bâtiment 15 - Université de Rennes 1 - Campus de Beaulieu -263 Av du général Leclerc- CS 74205 - 35042 Rennes Cedex - France - France)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2116139eabf3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I4405258862",
+        "institution_name": "Université de Toulouse",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Department of Civil and Environmental Engineering [Glasgow] (75 Montrose Street, Glasgow, G1 1XJ - United Kingdom)",
+          "Department of Civil and Environmental Engineering, University of Strathclyde, Glasgow, Scotland",
+          "Department of Earth and Environmental Sciences, Dalhousie University, Halifax, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6b068756f7c8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I67001856",
+        "institution_name": "Shanghai Institute of Technology",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Concordia University, Montreal, Quebec, Canada, H3G 1M8",
+          "Department of Building, Civil and Environmental Engineering, Concordia University, Montreal, QC, H3G 1M8, Canada",
+          "School of Perfume and Aroma Technology, Shanghai Institute of Technology, Shanghai, 201418, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9d2ba15b0136",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I7947594",
+        "institution_name": "University of Maine",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Advanced Structure and Composite Center, University of Maine, Maine, 04469, USA",
+          "Department of Chemical Engineering, University of New Brunswick, New Brunswick, E3B 5A3, Canada",
+          "Department of Chemical and Biomedical Engineering, University of Maine, Maine, 04469, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f7999b9166ba",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I8204097",
+        "institution_name": "Ludwig-Maximilians-Universität München",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-484902a3429c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I11957088",
+        "institution_name": "Michigan Technological University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Department of Civil and Environmental Engineering, Michigan Technological University, Houghton, MI 49931, USA",
+          "Department of Electrical & Computer Engineering , Western University , London , ON , Canada;",
+          "Department of Electrical & Computer Engineering, Western University, London, ON N6A 5B9, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cb3b3e50e86d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I1315852903",
+        "institution_name": "Japan Agency for Marine-Earth Science and Technology",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Centre for Water Resources Studies, Department of Civil & Resource Engineering, Dalhousie University, Halifax B3H 4R2, NS, Canada",
+          "Japan Agency for Marine-Earth Science and Technology (JAMSTEC), 2-15 Natsushima, Yokosuka, Kanagawa, Japan",
+          "Japan Agency for Marine-Earth Science and Technology (JAMSTEC), 2-15 Natsushimacho, Yokosuka, Kanagawa, 237-0061, Japan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-907cff096a03",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I145487455",
+        "institution_name": "Cairo University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "BSc in Chemistry (Honor), Cairo University, Egypt, 1993",
+          "Chemical Engineering Toronto, Ontario, Canada, 2019",
+          "Department of Agricultural Engineering, Cairo University, El-Gamma Street, Giza 12613, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1740aa450dad",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I161057412",
+        "institution_name": "University of New Hampshire",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "University of New Hampshire, Department of Molecular, Cellular, and Biomedical Sciences, Durham, NH, USA",
+          "University of Toronto, Department of Ecology and Evolutionary Biology, St. George Campus, Toronto, Ontario, Canada",
+          "University of Toronto, Department of Ecology and Evolutionary Biology, St. George Campus, Toronto, Ontario, Canada; University of New Hampshire, Department of M"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-03769be7dfb4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I161548249",
+        "institution_name": "Bangor University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ee517e9e1938",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I161929037",
+        "institution_name": "Université de Bretagne Occidentale",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "LEMAR - Laboratoire des Sciences de l'Environnement Marin (LEMAR) (IUEM Technopôle Brest-Iroise - rue Dumont d'Urville - 29280 Plouzané - FRANCE - France)",
+          "Takuvik Joint International Laboratory ULAVAL-CNRS (Département de Biologie, Pavillon Alexandre-Vachon, 1045, av. de la Médecine, University Laval, Québec, G1V"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4299050e1f7f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I24185976",
+        "institution_name": "Sichuan University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "BMI Center for Biomass Materials and Nanointerfaces, College of Biomass Science and Engineering, Sichuan University, Chengdu, Sichuan, 610065 China",
+          "Bioproducts Institute Departments of Chemical and Biological Engineering The University of British Columbia Vancouver BC V6T1Z4 Canada",
+          "Bioproducts Institute, Departments of Chemical and Biological Engineering, The University of British Columbia, Vancouver, British Columbia, V6T1Z4 Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8085c0fc1e99",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I31683504",
+        "institution_name": "Beijing Forestry University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Beijing Key Laboratory of Wood Science and Engineering, Beijing Forestry University, No. 35, Qinghua East Road, Beijing 100083, China",
+          "Department of Wood Science, Faculty of Forestry, The University of British Columbia,2424 Main Mall #2900, Vancouver, BC V6T 1Z4, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-16554fab0185",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I33849332",
+        "institution_name": "University of Malaya",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Centre national intégré du manufacturier intelligent, Équipe de Recherche en Intégration CAO-Calcul, Université du Québec à Trois-Rivières, Drummondville, QC, C",
+          "Institute for Advanced Studies (IAS), Universiti Malaya, Kuala Lumpur, 50603, Malaysia",
+          "Nanotechnology and Catalysis Research Centre (NANOCAT), Universiti Malaya, Kuala Lumpur, 50603, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d8e005b9c0d7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I368840534",
+        "institution_name": "University of Mississippi",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Associate Member, ASCE",
+          "Deceased; formerly, Prof., Dept. of Civ. Engrg., Univ. of Alberta, Edmonton, AB, Canada T6G 2G7",
+          "Member, ASCE"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-01471c7ee8df",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I39555362",
+        "institution_name": "University of Warwick",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Dalhousie University, Halifax, Canada, B3H 4R2",
+          "School for Resource and Environmental Studies, Dalhousie University, Halifax B3H 4R2, Canada",
+          "School of Life Sciences, University of Warwick, Coventry CV4 7AL, U.K"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-00c71877d915",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I4210104620",
+        "institution_name": "Laboratoire Écologie Fonctionnelle et Environnement",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Department of Civil and Environmental Engineering [Glasgow] (75 Montrose Street, Glasgow, G1 1XJ - United Kingdom)",
+          "Department of Civil and Environmental Engineering, University of Strathclyde, Glasgow, Scotland",
+          "Department of Earth and Environmental Sciences, Dalhousie University, Halifax, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b7f94dde4c1a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I4210116113",
+        "institution_name": "Istituto Superiore per la Protezione e la Ricerca Ambientale",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Department of Biology, University of Pisa, Via Luca Ghini 13, 56123 Pisa, Italy",
+          "Department of Biology, University of Pisa, Via Luca Ghini 13, 56123, Pisa, Italy",
+          "Department of Biosystems Engineering, University of Manitoba, 75 Chancellors Circle, Winnipeg, MB R3T 5V6, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-005f2cb3d369",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I4210126119",
+        "institution_name": "Laboratoire Eau, Environnement et Systèmes Urbains",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Department of Civil and Mineral Engineering [Toronto] (University of Toronto, Toronto ON M5S 1A4 - Canada)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a75bb5a93105",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I4210133311",
+        "institution_name": "Shoolini University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Food, Nutrition and Health Program, Faculty of Land and Food System, The University of British Columbia, Vancouver, British Columbia, Canada",
+          "Food, Nutrition and Health, Faculty of Land and Food Systems, The University of British Columbia, Vancouver, BC, V6T 1Z4, Canada",
+          "School of Bioengineering and Food Technology, Shoolini University of Biotechnology and Management Sciences, Solan, Himachal Pradesh, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-929b53f3e707",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I47689461",
+        "institution_name": "Northeast Forestry University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Limerick Pulp and Paper Centre Department of Chemical Engineering University of New Brunswick Fredericton NB E3B 6C2 Canada",
+          "Research Division for Sustainable Papermaking & Advanced Materials Key Laboratory of Biobased Materials Science and Technology of Ministry of Education Northeas"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5b70b6e79944",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I47720641",
+        "institution_name": "Huazhong University of Science and Technology",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering and Applied Chemistry, University of Toronto, Toronto, Ontario, M5S 3B3, Canada",
+          "Institute of Resource Biology and Biotechnology, Department of Biotechnology, College of Life Science and Technology, Huazhong University of Science and Technol"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-09a06f2df830",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I58956616",
+        "institution_name": "Case Western Reserve University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Department of Population and Quantitative Health Sciences, School of Medicine, Case Western Reserve University, Cleveland, Ohio, and Department of Health Resear"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1fbef4cdbea6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I79576946",
+        "institution_name": "University of Pennsylvania",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Faculty of Environmental & Urban Change, York University, Toronto, Ontario, Canada",
+          "School of Social Policy and Practice, University of Pennsylvania, Philadelphia, Pennsylvania, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2a1cd57a14f0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I84524832",
+        "institution_name": "Alexandria University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Chemical Engineering Department, Polytechnique Montreal, Montreal, QC H3T 1J4, Canada",
+          "Chemical Engineering Department, Polytechnique Montréal, Montréal, QC, H3T1J4, Canada",
+          "Department of Botany and Microbiology, Faculty of Science Alexandria University Alexandria Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4e85807a5dde",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I91203450",
+        "institution_name": "University of Haifa",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Canada\""
+        ],
+        "affiliation_examples": [
+          "National Collaborating Centre for Environmental Health, Vancouver, Canada",
+          "Recanati Institute of Marine Studies, University of Haifa, Haifa, Israel",
+          "Recanati Institute of Marine Studies, University of Haifa, Haifa, Israel; National Collaborating Centre for Environmental Health, Vancouver, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0c7f07f5dbbe",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I91450128",
+        "institution_name": "Jazan University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Department of Civil and Architectural Engineering, Jazan University, Jazan, Saudi Arabia",
+          "Department of Civil and Environmental Engineering, University of Waterloo, Waterloo, ON, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ea97f7e1105f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I98635879",
+        "institution_name": "American University of Beirut",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Baha and Walid Bassatne Department of Chemical Engineering and Advanced Energy, American University of Beirut, Beirut, Lebanon",
+          "Baha and Walid Bassatne Department of Chemical Engineering and Advanced Energy, Maroun Semaan Faculty of Engineering and Architecture, American University of Be",
+          "CIRAIG, Department of Chemical Engineering, Polytechnique Montreal, Montreal, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-28553a05b5b4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I100930933",
+        "institution_name": "University College Dublin",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Earth Institute & School of Biology and Environmental Science, University College Dublin, Dublin, Ireland",
+          "Takuvik International Research Laboratory, CNRS/Université Laval/Sorbonne Université, Québec, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6e040b2aea28",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I102335020",
+        "institution_name": "Karlsruhe Institute of Technology",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Advanced Rheology Institute, Department of Polymer Science and Engineering, State Key Laboratory for Metal Matrix Composite Materials, Shanghai Jiao Tong Univer",
+          "Department of Chemical Engineering and CERMA, Université Laval, 1065 Avenue de La Médecine, Quebec, G1V 0A6, Canada",
+          "Institute for Chemical Technology and Polymer Chemistry, Karlsruhe Institute of Technology (KIT), Engesserstraße 18, Karlsruhe, 76131, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7e9658c55daf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I11983389",
+        "institution_name": "Manchester Metropolitan University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Canada\""
+        ],
+        "affiliation_examples": [
+          "Chemistry Matters Inc., Calgary, Alberta, Canada",
+          "Chemistry Matters Inc., Calgary, Canada, T2N 3P7",
+          "Manchester Metropolitan University, Manchester, England, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8ecdbc0abfaf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I122346577",
+        "institution_name": "University of Modena and Reggio Emilia",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Department of Earth and Environmental Sciences, Dalhousie University, Halifax, NS, Canada",
+          "Department of Earth and Environmental Sciences, Dalhousie University, Halifax, Nova Scotia, Canada",
+          "Dipartimento di Scienze Chimiche e Geologiche, Università degli Studi di Modena e Reggio Emilia, Modena, Italy"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fe732ec9cb69",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I123387679",
+        "institution_name": "Uppsala University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Environmental Sustainability Research Centre, Brock University, Canada",
+          "SWEDESD, Department of Women's and Children's Health, Uppsala University, Sweden",
+          "Sustainability Research Centre, School of Law and Society, University of the Sunshine Coast, Maroochydore, DC, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-296e15c48336",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I134560555",
+        "institution_name": "Université Toulouse III - Paul Sabatier",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Laboratoire des Interactions Moléculaires et Réactivité Chimique et Photochimique (IMRCP), UMR CNRS 5623, Université Paul Sabatier, Bâtiment 2R1, 3ème étage, 11",
+          "McGill University = Université McGill [Montréal, Canada]"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-459e9fa021ad",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I141649914",
+        "institution_name": "Nanchang University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Department of Biomedical Engineering, Eastern Institute of Technology, Ningbo, 315200, China",
+          "Department of Chemical and Biochemical Engineering, The University of Western Ontario, London, Ontario, N6A 3K7, Canada",
+          "Nanchang University, 999 Xuefu Avenue, Hong Gu Tan New District, Nanchang, 330031, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e436256ebb41",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I142899784",
+        "institution_name": "University of Sfax",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "National Engineering School of Sfax, University of Sfax, Sfax, Tunisia",
+          "Research Forest Institute, University of Québec in Abitibi-Témiscamingue (UQAT), Rouyn-Noranda, QC, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d1da0db75d06",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I146429904",
+        "institution_name": "Incheon National University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Department of Biology, Trent University, Peterborough, ON, Canada",
+          "Department of Marine Science, College of Natural Sciences & Research Institute of Basic Sciences, Incheon National University, Incheon, Republic of Korea"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2192d5410021",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I148283060",
+        "institution_name": "Lawrence Berkeley National Laboratory",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Advanced Biofuels and Bioproducts Process Development Unit, Emeryville, CA, United States",
+          "Biological Systems and Engineering Division, Lawrence Berkeley National Laboratory, Berkeley, CA, United States",
+          "Civil and Environmental Engineering, University of Alberta, Edmonton, AB, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ef143334b7b8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I153901656",
+        "institution_name": "University of North Carolina Wilmington",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Department of Biology and Marine Biology, University of North Carolina at Wilmington, Wilmington, North Carolina",
+          "Department of Earth Sciences, University of Toronto, Toronto, Ontario, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-07d9b5908660",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I159885104",
+        "institution_name": "École Pratique des Hautes Études",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Australian Research Council Centre of Excellence for Coral Reef Studies and College of Science and Engineering, James Cook University, Townsville, QLD, Australi",
+          "CRIOBE - Centre de recherches insulaires et observatoire de l'environnement (BP 1013 Papetoiai 98729 PAPETOAI - France)",
+          "Department of Biological Sciences, University of Manitoba, Winnipeg, MB, R3T 2N2, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3e368a5738c9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I16835326",
+        "institution_name": "University of St Andrews",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Marine Mammal Research Unit, University of British Columbia, 2202 Main Mall, Room 247, AERL, Vancouver, BC, Canada",
+          "Marine Mammal Research Unit, University of British Columbia, 2202 Main Mall, Room 247, AERL, Vancouver, BC, Canada V6T 1Z4",
+          "Oceans Initiative, Pearse Island, Box 193, Alert Bay, BC, Canada V0N 1A0"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-489792041b50",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I174025329",
+        "institution_name": "University of the Sunshine Coast",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Environmental Sustainability Research Centre, Brock University, Canada",
+          "Forest Polymers and Fibres Program , CSIRO Materials Science and Engineering , Bayview Avenue, Clayton , Victoria , 3169 , Australia",
+          "SWEDESD, Department of Women's and Children's Health, Uppsala University, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-217941f648e2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I177477856",
+        "institution_name": "Politecnico di Torino",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Department of Applied Science and Technology, Polytechnic University of Turin, Corso Duca degli Abruzzi 24, 10129 Turin, Italy",
+          "Faculty of Science, OntarioTech University, 2000 Simcoe Street North, Oshawa, ON L1G0C5, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-121863016805",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I1850255",
+        "institution_name": "University of Basel",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Department of Biological Sciences, University of Alberta, Edmonton, Canada",
+          "Man-Society-Environment (Programme MGU), Department of Environmental Sciences, University of Basel, Vesalgasse 1, 4051 Basel, Switzerland",
+          "Man-Society-Environment (Programme MGU), Department of Environmental Sciences, University of Basel, Vesalgasse 1, 4051, Basel, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-33d39ecebb8c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I201799495",
+        "institution_name": "Middle East Technical University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Department of Civil and Environmental Engineering, Carleton University, Ottawa, ON, K1S 5B6, Canada",
+          "Department of Civil and Environmental Engineering, Carleton University, Ottawa, ON, K1S 5B6, Canada; Department of Environmental Engineering, Middle East Techni",
+          "Department of Environmental Engineering, Middle East Technical University, Ankara, 06800, Turkey"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5671dac2b481",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I21360634",
+        "institution_name": "Council for Scientific and Industrial Research",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Center for Nanostructures and Advanced Materials, DSI-CSIR Nanotechnology Innovation Center, Council for Scientific and Industrial Research, Pretoria, South Afr",
+          "Centre for Nanostructures and Advanced Materials, DSI-CSIR Nanotechnology Innovation Centre, Council for Scientific and Industrial Research, Pretoria, 0001 Sout",
+          "Department of Chemical Engineering, Laval University, Quebec, G1V0A6 Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0c2697df8774",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I25757504",
+        "institution_name": "China University of Mining and Technology",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "China University of Mining and Technology",
+          "Department of Mechanical and Manufacturing Engineering, University of Calgary, Calgary, Alberta, T2N 1N4, Canada",
+          "School of Economics and Management, China University of Mining and Technology, Xuzhou, Jiangsu Province 221116, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c772c1840758",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I2746051580",
+        "institution_name": "Université Paris Sciences et Lettres",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Australian Research Council Centre of Excellence for Coral Reef Studies and College of Science and Engineering, James Cook University, Townsville, QLD, Australi",
+          "CRIOBE - Centre de recherches insulaires et observatoire de l'environnement (BP 1013 Papetoiai 98729 PAPETOAI - France)",
+          "Department of Biological Sciences, University of Manitoba, Winnipeg, MB, R3T 2N2, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-370241670aec",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I29891158",
+        "institution_name": "University of Sharjah",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, University of Ottawa, Ottawa, ON K1N 6N5, Canada",
+          "Department of Civil and Environmental Engineering, University of Sharjah, Sharjah P.O. Box 27272, United Arab Emirates"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6cb09a67fb1c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I36234482",
+        "institution_name": "University of Bristol",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Ecohydrology Research Group, Department of Earth and Environmental Sciences, University of Waterloo, Waterloo, Ontario N2L 3G1, Canada; School of Earth Sciences"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1c305ceec28d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I4210101257",
+        "institution_name": "Softmat - Chimie des colloïdes, polymères & assemblages complexes",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Laboratoire des Interactions Moléculaires et Réactivité Chimique et Photochimique (IMRCP), UMR CNRS 5623, Université Paul Sabatier, Bâtiment 2R1, 3ème étage, 11",
+          "McGill University = Université McGill [Montréal, Canada]"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2279e607f24c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I4210128533",
+        "institution_name": "State Key Joint Laboratory of Environment Simulation and Pollution Control",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Systems Engineering, University of Regina, Regina, Saskatchewan S4S 0A2, Canada",
+          "State Key Joint Laboratory of Environmental Simulation and Pollution Control, China-Canada Center for Energy, Environment and Ecology Research, UR-BNU, School o"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-00d2b201e931",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I4210157108",
+        "institution_name": "Institut Universitaire Européen de la Mer",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "LEMAR - Laboratoire des Sciences de l'Environnement Marin (LEMAR) (IUEM Technopôle Brest-Iroise - rue Dumont d'Urville - 29280 Plouzané - FRANCE - France)",
+          "MSFS - Marine Sciences For Society (Place Nicolas Copernic, IUEM 29280, Plouzané France - France)",
+          "Marine Sciences for Society"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ee216474c767",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I4287427",
+        "institution_name": "University of Lomé",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "INRS Water, Earth and Environment, Québec, Canada",
+          "Waste Management, Treatment and Valorization Laboratory (GTVD), Faculty of Sciences, University of Lomé, Lomé, Togo"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6b34c41eb780",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I4405290914",
+        "institution_name": "Centre for Biodiversity and Conservation Science",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Centre for Biodiversity and Conservation Science, University of Queensland, St. Lucia, Queensland 4072, Australia",
+          "Wildlife Research Division, Environment and Climate Change Canada, 6 Bruce Street, Mount Pearl, Newfoundland, A1N 4T3, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dc3d1e74030d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I4577782",
+        "institution_name": "Technische Universität Berlin",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Clayton H. Riddell Faculty of Environment, Earth, and Resources , University of Manitoba , MB R3T 2N2 Winnipeg , Canada",
+          "Department Ecological Impact Research and Ecotoxicology, Technische Universität Berlin, Berlin 10623, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f638fb3eb836",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I56590836",
+        "institution_name": "Monash University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Canada\""
+        ],
+        "affiliation_examples": [
+          "Halpin Wildlife Research, Vancouver, BC, Canada",
+          "Monash University, Clayton, VIC, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1c3ddc7d79e4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I68106152",
+        "institution_name": "Universidade Federal de Goiás",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Environmental Metallomics Laboratory, Department of Biological Sciences, University of Québec at Montréal (UQAM), Montréal, QC, H2X 1Y4, Canada",
+          "Laboratory of Environmental Biotechnology and Ecotoxicology (LaBAE), Institute of Tropical Pathology and Public Health, Federal University of Goiás, Goiânia, Go"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7fa9d8e157dc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I68956291",
+        "institution_name": "Martin Luther University Halle-Wittenberg",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering Université Laval Quebec QC G1V 0A6 Canada",
+          "Institut für Physik Martin‐Luther‐Universität Halle‐Wittenberg 06099 Halle Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1fe2715169d9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I98461037",
+        "institution_name": "Tecnológico de Monterrey",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Departamento de Biotecnología, Escuela de Ingeniería y Ciencias, Tecnológico de Monterrey, Campus Toluca, México",
+          "Department of Engineering, Faculty of Agriculture, Dalhousie University, Truro, Nova Scotia, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-95e03a96f334",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I9927081",
+        "institution_name": "Aalto University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Aalto University School of Business",
+          "Biobased Colloids and Materials, Department of Bioproducts and Biosystems, School of Chemical Engineering, Aalto University, FI-00076, Espoo, Finland",
+          "Bioproducts Institute, Department of Chemical & Biological Engineering, Department of Chemistry and Department of Wood Science, 2360 East Mall, The University o"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4d0ef5d815e5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I118564535",
+        "institution_name": "University of Bern",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Institute of Geological Sciences, University of Bern, Bern, Switzerland",
+          "School of Environmental Studies, Queen's University, Kingston, Ontario, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5e9000fe0c43",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I11880225",
+        "institution_name": "National Institute of Technology Karnataka",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering and Applied Chemistry, University of Toronto, Toronto, M5R OA3, Canada",
+          "Membrane and Separation Technology Laboratory, Department of Chemistry, National Institute of Technology Karnataka, Surathkal, Mangalore, 575 025, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c5f148c0af82",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Canada?",
+      "evidence": {
+        "institution_id": "I12469534",
+        "institution_name": "Quaid-i-Azam University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Canada\"",
+          "author country CA"
+        ],
+        "affiliation_examples": [
+          "Department of Agricultural, Food and Nutritional Science, 4-10 Agriculture /Forestry Centre, University of Alberta, Edmonton, Alberta T6G 2P5, Canada",
+          "Department of Agricultural, Food and Nutritional Science, 4-10 Agriculture /Forestry Centre, University of Alberta, Edmonton, Alberta, T6G 2P5, Canada",
+          "Department of Biochemistry, Quaid-i-Azam University, Islamabad 45320, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a4f50614ad4c",
+      "kind": "institution_type",
+      "question": "Is this institution's type right?",
+      "evidence": {
+        "institution_id": "I4405289261",
+        "institution_name": "BOSK Bioproducts (Canada)",
+        "works": 12
+      },
+      "current_value": "company",
+      "options": [
+        "education",
+        "government",
+        "nonprofit",
+        "facility",
+        "company",
+        "healthcare",
+        "archive",
+        "other",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-852be9649525",
+      "kind": "institution_type",
+      "question": "Is this institution's type right?",
+      "evidence": {
+        "institution_id": "I83308685",
+        "institution_name": "Canadian Light Source (Canada)",
+        "works": 12
+      },
+      "current_value": "company",
+      "options": [
+        "education",
+        "government",
+        "nonprofit",
+        "facility",
+        "company",
+        "healthcare",
+        "archive",
+        "other",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9148611bdd8c",
+      "kind": "institution_type",
+      "question": "Is this institution's type right?",
+      "evidence": {
+        "institution_id": "I4712392",
+        "institution_name": "Toronto and Region Conservation Authority",
+        "works": 3
+      },
+      "current_value": "other",
+      "options": [
+        "education",
+        "government",
+        "nonprofit",
+        "facility",
+        "company",
+        "healthcare",
+        "archive",
+        "other",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1b94303e3ae7",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W1967855996",
+        "title": "Ocean Disposal in British Columbia",
+        "language": "it"
+      },
+      "current_value": "language it",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f2a7d5c781d4",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2065517789",
+        "title": "Dealing with Toxicity in the Risk Society: The Case of the Hamilton, Ontario Plastics Recycling Fire*",
+        "language": "fr"
+      },
+      "current_value": "language fr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2084ff258987",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2604206563",
+        "title": "EVALUATION OF POLYHYDROXYALKANOATES PRODUCING BACTERIA ISOLATED FROM SOILS WITH WASTES OF Cocos nucifera",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-060cdd639d50",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2726754696",
+        "title": "L’efficience du marché compétitif dans la gestion des déchets d’emballages dans le cadre de la responsabilité élargie des producteurs en Europe",
+        "language": "fr"
+      },
+      "current_value": "language fr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e02c464466c6",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3009658973",
+        "title": "Cradle-to-gate life cycle assessment of self-compacting concrete incorporating alternative materials: a case study",
+        "language": "pt"
+      },
+      "current_value": "language pt",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e8db78c89454",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4245506153",
+        "title": "Congratulatory Message",
+        "language": "de"
+      },
+      "current_value": "language de",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-861b11c09d6a",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4392198683",
+        "title": "Pavement wear: A source of microplastics in stormwater runoff?",
+        "language": "fr"
+      },
+      "current_value": "language fr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-81e1198db125",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4408296252",
+        "title": "Investigating Plastic Pollution Ingestion in Migratory Turkey Vultures (Cathartes aura) in Ontario, Canada",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-82e45ff5bc1c",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W618125632",
+        "title": "Mélanges de polymères à gouttes composites : application recyclage",
+        "language": "fr"
+      },
+      "current_value": "language fr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-87edd07a9f19",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7112520243",
+        "title": "Étude de la durabilité du gainage en polyéthylène téréphtalate (PET) envisagé pour la mise aux normes des entrées de service en plomb (ESP)",
+        "language": "fr"
+      },
+      "current_value": "language fr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a7fda596b5dd",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7140353559",
+        "title": "Microplastiques dans les eaux usées : production de microplastiques de laboratoire et efficacité d'enlèvement dans les procédés de traitement des eaux usées primaires avancés",
+        "language": "fr"
+      },
+      "current_value": "language fr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,648 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "colombia",
+  "name": "Colombia",
+  "iso": "CO",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 582,
+    "first_year": 2007,
+    "last_complete_year": 2025,
+    "works_with_pmid": 187
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1971,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1972,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1973,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1974,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1975,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1976,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1977,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1978,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1979,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1980,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1981,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1982,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1983,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1984,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1985,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1986,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1987,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1988,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1989,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1990,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1991,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1992,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1993,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1994,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1995,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1996,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1997,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1998,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1999,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2000,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2001,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2002,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2003,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2004,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2005,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2006,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2007,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2008,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2009,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2010,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2011,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2012,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2013,
+      "count": 5,
+      "partial": false
+    },
+    {
+      "year": 2014,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2015,
+      "count": 4,
+      "partial": false
+    },
+    {
+      "year": 2016,
+      "count": 6,
+      "partial": false
+    },
+    {
+      "year": 2017,
+      "count": 9,
+      "partial": false
+    },
+    {
+      "year": 2018,
+      "count": 16,
+      "partial": false
+    },
+    {
+      "year": 2019,
+      "count": 17,
+      "partial": false
+    },
+    {
+      "year": 2020,
+      "count": 29,
+      "partial": false
+    },
+    {
+      "year": 2021,
+      "count": 40,
+      "partial": false
+    },
+    {
+      "year": 2022,
+      "count": 49,
+      "partial": false
+    },
+    {
+      "year": 2023,
+      "count": 54,
+      "partial": false
+    },
+    {
+      "year": 2024,
+      "count": 85,
+      "partial": false
+    },
+    {
+      "year": 2025,
+      "count": 125,
+      "partial": false
+    },
+    {
+      "year": 2026,
+      "count": 133,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 294
+    },
+    {
+      "id": "T10661",
+      "name": "biodegradable polymer synthesis and properties",
+      "count": 37
+    },
+    {
+      "id": "T10488",
+      "name": "Nanocomposite Films for Food Packaging",
+      "count": 21
+    },
+    {
+      "id": "T14179",
+      "name": "Waste Management and Recycling",
+      "count": 20
+    },
+    {
+      "id": "T10513",
+      "name": "Natural Fiber Reinforced Composites",
+      "count": 16
+    },
+    {
+      "id": "T10539",
+      "name": "Sustainable Supply Chain Management",
+      "count": 14
+    },
+    {
+      "id": "T12414",
+      "name": "Coastal and Marine Management",
+      "count": 13
+    },
+    {
+      "id": "T11672",
+      "name": "Recycling and utilization of industrial and municipal waste in materials production",
+      "count": 8
+    },
+    {
+      "id": "T10088",
+      "name": "Thermochemical Biomass Conversion Processes",
+      "count": 7
+    },
+    {
+      "id": "T10435",
+      "name": "Environmental Impact and Sustainability",
+      "count": 7
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I274899335",
+      "name": "Universidad del Atlántico",
+      "ror": "https://ror.org/05mm1w714",
+      "type": "education",
+      "works": 137
+    },
+    {
+      "id": "I36243813",
+      "name": "Universidad Nacional de Colombia",
+      "ror": "https://ror.org/059yx9a68",
+      "type": "education",
+      "works": 76
+    },
+    {
+      "id": "I153390918",
+      "name": "Universidad de Cartagena",
+      "ror": "https://ror.org/0409zd934",
+      "type": "education",
+      "works": 45
+    },
+    {
+      "id": "I115684694",
+      "name": "Universidad Industrial de Santander",
+      "ror": "https://ror.org/00xc1d948",
+      "type": "education",
+      "works": 33
+    },
+    {
+      "id": "I4210112678",
+      "name": "Universidad de la Costa",
+      "ror": "https://ror.org/01v5nhr20",
+      "type": "education",
+      "works": 33
+    },
+    {
+      "id": "I4210113154",
+      "name": "José Benito Vives de Andréis Marine and Coastal Research Institute",
+      "ror": "https://ror.org/024109974",
+      "type": "facility",
+      "works": 26
+    },
+    {
+      "id": "I91732220",
+      "name": "Universidad del Valle",
+      "ror": "https://ror.org/00jb9vg53",
+      "type": "education",
+      "works": 25
+    },
+    {
+      "id": "I162096671",
+      "name": "Universidad de Los Andes",
+      "ror": "https://ror.org/02mhbdp94",
+      "type": "education",
+      "works": 23
+    },
+    {
+      "id": "I4210092912",
+      "name": "Universidad de América",
+      "ror": "https://ror.org/00kcjks51",
+      "type": "education",
+      "works": 21
+    },
+    {
+      "id": "I35961687",
+      "name": "Universidad de Antioquia",
+      "ror": "https://ror.org/03bp5hc83",
+      "type": "education",
+      "works": 19
+    },
+    {
+      "id": "I141943178",
+      "name": "Universidad Tecnológica de Bolívar",
+      "ror": "https://ror.org/01d171k92",
+      "type": "education",
+      "works": 17
+    },
+    {
+      "id": "I3130797134",
+      "name": "Universidad de La Guajira",
+      "ror": "https://ror.org/04cjjhh62",
+      "type": "education",
+      "works": 15
+    },
+    {
+      "id": "I761543",
+      "name": "Universidad Surcolombiana",
+      "ror": "https://ror.org/04s60rj63",
+      "type": "education",
+      "works": 13
+    },
+    {
+      "id": "I862322245",
+      "name": "Universidad EAFIT",
+      "ror": "https://ror.org/03y3y9v44",
+      "type": "education",
+      "works": 13
+    },
+    {
+      "id": "I227875332",
+      "name": "Universidad del Magdalena",
+      "ror": "https://ror.org/038mvjn28",
+      "type": "education",
+      "works": 12
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5057210692",
+      "name": "Nelson Guillermo Rangel-Buitrago",
+      "works": 108
+    },
+    {
+      "id": "A5014016636",
+      "name": "Victoria Andrea Arana",
+      "works": 21
+    },
+    {
+      "id": "A5085839107",
+      "name": "Adriana Gracia C.",
+      "works": 20
+    },
+    {
+      "id": "A5015128256",
+      "name": "Jorge E. Trilleras",
+      "works": 18
+    },
+    {
+      "id": "A5042134948",
+      "name": "Ostin Garcés-Ordóñez",
+      "works": 18
+    },
+    {
+      "id": "A5021242906",
+      "name": "Luisa Fernanda Espinosa",
+      "works": 11
+    },
+    {
+      "id": "A5005792390",
+      "name": "Guillermo Duque",
+      "works": 9
+    },
+    {
+      "id": "A5070939197",
+      "name": "Joaquín Alejandro Hernández Fernández",
+      "works": 9
+    },
+    {
+      "id": "A5073525015",
+      "name": "Anubis Vélez-Mendoza",
+      "works": 9
+    },
+    {
+      "id": "A5056613724",
+      "name": "Camilo M. Botero",
+      "works": 8
+    },
+    {
+      "id": "A5015712175",
+      "name": "Juan F. Saldarriaga-Vélez",
+      "works": 7
+    },
+    {
+      "id": "A5033153912",
+      "name": "Carlos David Grande‐Tovar",
+      "works": 7
+    },
+    {
+      "id": "A5033911312",
+      "name": "Luis David Gómez-Méndez",
+      "works": 7
+    },
+    {
+      "id": "A5036512358",
+      "name": "Luis Parmenio Suescún Bolívar",
+      "works": 7
+    },
+    {
+      "id": "A5005733858",
+      "name": "Luisa F. Espinosa-Díaz",
+      "works": 6
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "US",
+      "name": "United States",
+      "works": 68
+    },
+    {
+      "iso": "ES",
+      "name": "Spain",
+      "works": 58
+    },
+    {
+      "iso": "BR",
+      "name": "Brazil",
+      "works": 52
+    },
+    {
+      "iso": "GB",
+      "name": "United Kingdom",
+      "works": 36
+    },
+    {
+      "iso": "MX",
+      "name": "Mexico",
+      "works": 34
+    },
+    {
+      "iso": "FR",
+      "name": "France",
+      "works": 28
+    },
+    {
+      "iso": "CL",
+      "name": "Chile",
+      "works": 26
+    },
+    {
+      "iso": "MA",
+      "name": "Morocco",
+      "works": 24
+    },
+    {
+      "iso": "IT",
+      "name": "Italy",
+      "works": 22
+    },
+    {
+      "iso": "DE",
+      "name": "Germany",
+      "works": 20
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in Colombia.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Colombia can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in Colombia.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Colombia can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in Colombia.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Colombia can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in Colombia.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Colombia can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from Colombia beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Colombia can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in Colombia.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Colombia can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}

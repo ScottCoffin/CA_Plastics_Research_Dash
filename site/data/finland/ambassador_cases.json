@@ -1,0 +1,3391 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-11-29T11:30:55Z",
+  "region": "finland",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 138,
+    "institution_type": 0,
+    "local_language_relevance": 5,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 138,
+    "institution_type": 0,
+    "local_language_relevance": 5,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-bf1741a4c300",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I865915315",
+        "institution_name": "Vrije Universiteit Amsterdam",
+        "works": 20,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Amsterdam Institute for Life and Environment (A–LIFE), Faculty of Science, Vrije Universiteit Amsterdam, De Boelelaan 1108, 1081 HZ, Amsterdam, the Netherlands",
+          "Amsterdam Institute for Life and Environment, Faculty of Science, Vrije Universiteit Amsterdam, the Netherlands",
+          "Department of Population Health Sciences, Faculty of Veterinary Medicine, Utrecht University, 3584 CM Utrecht, The Netherlands"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-542ba7cc3530",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I121797337",
+        "institution_name": "Leiden University",
+        "works": 19,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "2300 RA Leiden",
+          "Department of Environmental & Biological Sciences",
+          "Department of Environmental & Biological Sciences, University of Eastern Finland, P.O. Box 111, FI-80101 Joensuu, Finland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-20e889acaf93",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I913481162",
+        "institution_name": "Wageningen University & Research",
+        "works": 19,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Soil Physics and Land Management Group, Wageningen University & Research, 6700AA, Wageningen, the Netherlands; Water, Energy, and Environmental Engineering, Uni"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2f843cdb6bab",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I1294671590",
+        "institution_name": "Centre National de la Recherche Scientifique",
+        "works": 17,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Biobased Colloids and Materials, Department of Bioproducts and Biosystems, School of Chemical Engineering, Aalto University, FI-00076, Espoo, Finland",
+          "Department of Bioproducts and Biosystems, Aalto University, Espoo, FI-02150, Finland",
+          "Institute for Atmospheric and Earth System Research (INAR), University of Helsinki, Helsinki, Finland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-803438fc441c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I4210094302",
+        "institution_name": "KIST Europe",
+        "works": 16,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Aquatic Ecotoxicology in an Urban Environment, Ecosystems and Environment Research Programme, Faculty of Biological and Environmental Sciences, University of He",
+          "Aquatic Ecotoxicology in an Urban Environment, Faculty of Biological and Environmental Sciences, Ecosystems and Environment Research Programme, University of He",
+          "Center for Chemical Safety Research, Department of Pharmaceutical Science and Technology, Kyungsung University, 309 Suyeong-ro, Nam-gu, Busan 48434, Korea"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d6e6da311f7e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I55143463",
+        "institution_name": "University of Turin",
+        "works": 16,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "CARE - IRCELYON-Catalytic and Atmospheric Reactivity for the Environment (France)",
+          "Department of Chemistry, University of Torino, Torino (TO), Italy",
+          "Dipartimento di Chimica, Università di Torino, Via Pietro Giuria 5, 10125 Torino, Italy"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-54a5a0b37863",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I46247651",
+        "institution_name": "University of Manitoba",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Clayton H. Riddell Faculty of Environment, Earth & Resources, Dep. of Environment and Geography, Wallace Building, Univ. of Manitoba, 125 Dysart Road, Winnipeg,",
+          "Clayton H. Riddell Faculty of Environment, Earth and Resources, University of Manitoba, Winnipeg, MB, Canada",
+          "Clayton H. Riddell Faculty of Environment, Earth, and Resources, University of Manitoba, Wallace Building, 125 Dysart Road, Winnipeg, MB, R3T 2N2, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e58c7b00251c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I89652312",
+        "institution_name": "Northwest A&F University",
+        "works": 13,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "State Key Laboratory of Soil and Water Conservation and Desertification Control, College of Soil and Water Conservation Science and Engineering, Northwest A&F U",
+          "Water, Energy, and Environmental Engineering. University of Oulu, Finland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4bd4ea4c1e73",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I56085075",
+        "institution_name": "University of Tartu",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental and Biological Sciences, University of Eastern Finland, Joensuu and Kuopio, Finland",
+          "Institute of Ecology and Earth Sciences, University of Tartu, Tartu, Estonia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-02d7f6ceb777",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I96673099",
+        "institution_name": "Technical University of Denmark",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "AFRY Finland Oy Vantaa Finland",
+          "AFRY Finland Oy, Jaakonkatu 3, Vantaa, Finland",
+          "Department of Environmental and Resource Engineering (DTU Sustain) Technical University of Denmark Lyngby Denmark"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5ea5814c7dfa",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I193662353",
+        "institution_name": "Utrecht University",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Amsterdam Institute for Life and Environment, Faculty of Science, Vrije Universiteit Amsterdam, the Netherlands",
+          "Department of Population Health Sciences, Faculty of Veterinary Medicine, Utrecht University, 3584 CM Utrecht, The Netherlands",
+          "Department of Population Health Sciences, Faculty of Veterinary Medicine, Utrecht University, Utrecht, the Netherlands"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d03f165b209e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I45084792",
+        "institution_name": "University of Florence",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry 'Ugo Schiff' (DICUS), University of Florence, Via Della Lastruccia, 13 - 50019, Sesto Fiorentino (FI), Italy",
+          "Department of Chemistry Ugo Schiff\", University of Florence, 50019, Sesto Fiorentino (Florence), Italy",
+          "Faculty of Biological and Environmental Sciences Ecosystems and Environment Research Programme, University of Helsinki, Niemenkatu 73, Lahti, FI-15140, Finland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-150cd138a25a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I91712215",
+        "institution_name": "Saarland University",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Aquatic Ecotoxicology in an Urban Environment, Ecosystems and Environment Research Programme, Faculty of Biological and Environmental Sciences, University of He",
+          "Aquatic Ecotoxicology in an Urban Environment, Faculty of Biological and Environmental Sciences, Ecosystems and Environment Research Programme, University of He",
+          "Center for Chemical Safety Research, Department of Pharmaceutical Science and Technology, Kyungsung University, 309 Suyeong-ro, Nam-gu, Busan 48434, Korea"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-20cc312fcacc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I123044942",
+        "institution_name": "Universitat Autònoma de Barcelona",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Department of Animal and Food Science, Faculty of Veterinary Medicine, Autonomous University of Barcelona, 08193 Bellaterra, Catalonia, Spain",
+          "Department of Biology, University of Turku, 20500 Turku, Finland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3eb6ec6a3ea4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I4210116314",
+        "institution_name": "Leibniz Institute of Freshwater Ecology and Inland Fisheries",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental & Biological Sciences, University of Eastern Finland, FI-80101 Joensuu, Finland",
+          "Department of Environmental & Biological Sciences, University of Eastern Finland, P.O. Box 111, FI-80101 Joensuu, Finland",
+          "Department of Environmental and Biological Sciences, University of Eastern Finland, Joensuu-Kuopio 80101, Finland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2af51a73b8f6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I147009085",
+        "institution_name": "Technical University of Liberec",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Sciences, University of Padua, Padova 35131, Italy; Department of Environmental and Biological Sciences, University of Eastern Finland, J",
+          "Department of Chemical Sciences, University of Padua, Via Francesco Marzolo, 1, 35122 Padua, Italy",
+          "Department of Chemical Sciences, University of Padua, via Marzolo 1, Padova 35131, Italy"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8b33d3b8777d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I137902535",
+        "institution_name": "North Carolina State University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Department of Bioproducts and Biosystems, School of Chemical Engineering, Aalto University, Espoo, Finland",
+          "Department of Forest Biomaterials, College of Natural Resources, North Carolina State University, Raleigh, NC, 27695-8005, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5b20385e3c3d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I138689650",
+        "institution_name": "University of Padua",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Sciences, University of Padua, Padova 35131, Italy; Department of Environmental and Biological Sciences, University of Eastern Finland, J",
+          "Department of Chemical Sciences, University of Padua, Padova, Italy",
+          "Department of Chemical Sciences, University of Padua, Padua, Italy"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ac72acb3143f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I161593684",
+        "institution_name": "Stockholm University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Baltic Marine Environment Protection Commission HELCOM, Helsinki FI-00160, Finland",
+          "Baltic Sea Centre, Stockholm University, Stockholm, Sweden",
+          "Department of Environmental Science, Stockholm University, 10691 Stockholm, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d0b2154a301b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I255234318",
+        "institution_name": "Universidad de Zaragoza",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Department of Anatomy, Embryology and Genetics, University of Zaragoza , Zaragoza , Spain",
+          "Department of Anatomy, Embryology and Genetics, University of Zaragoza, 50013 Zaragoza, Spain",
+          "Department of Anatomy, Embryology and Genetics, University of Zaragoza, Zaragoza, Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fd78c422bafe",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I86987016",
+        "institution_name": "KTH Royal Institute of Technology",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "KTH The Royal Institute of Technology",
+          "Laboratory of Wood and Paper Chemistry, Process Chemistry Centre, Åbo Akademi University, Turku, Finland",
+          "Process Chemistry Centre, Laboratory of Wood and Paper Chemistry, Åbo Akademi University, Porthansgatan 3, 20500, Åbo/Turku, Finland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-562a3e24d0a4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I141945490",
+        "institution_name": "University of British Columbia",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Biobased Colloids and Materials, Department of Bioproducts and Biosystems, School of Chemical Engineering, Aalto University, FI-00076, Espoo, Finland",
+          "Bioproducts Institute, Department of Chemical & Biological Engineering, Department of Chemistry and Department of Wood Science, 2360 East Mall, The University o",
+          "Bioproducts Institute, Departments of Chemical & Biological Engineering, Chemistry and Wood Science, The University of British Columbia, 2360 East Mall, Vancouv"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-da539007e7bc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I165368041",
+        "institution_name": "University of Iceland",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Department of Geography and Geology, University of Turku, 20014, Turku, Finland",
+          "Department of Geography and Geology, University of Turku, 20014, Turku, Finland; Nordic Volcanological Center, Institute of Earth Sciences, University of Icelan",
+          "Department of Geography and Geology, University of Turku, Turku, Finland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d7e3ef7f7289",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I24027795",
+        "institution_name": "University of Johannesburg",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering Technology, University of Johannesburg, P.O Box 17011, Doornfontein 2088, South Africa",
+          "Fibre and Particle Engineering Research Unit, University of Oulu, Erkki Koiso-Kanttilan Katu, Oulu 90014, Finland",
+          "Geography Research Unit, University of Oulu, P.O. Box 8000, 90014 Oulu, Finland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6640a933aea0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I68891433",
+        "institution_name": "Indian Institute of Technology Delhi",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Centre for Rural Development and Technology, Indian Institute of Technology Delhi, New Delhi 110016, India",
+          "Centre for Rural Development and Technology, Indian Institute of Technology Delhi, New Delhi 110016, India; Department of Environmental and Biological Sciences,",
+          "Department of Environmental and Biological Sciences, University of Eastern Finland, Kuopio 70211, Finland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8a9f21300a85",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I9360294",
+        "institution_name": "University of Bologna",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry “Giacomo Ciamician”, University of Bologna, Via Francesco Selmi 2, Bologna, Italy, 40126",
+          "Ecosystems and Environment Research Programme, Faculty of Biological and Environmental Sciences, University of Helsinki, Niemenkatu 73, 15140, Lahti, Finland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8a447be35511",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I106785703",
+        "institution_name": "Institut polytechnique de Grenoble",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Biobased Colloids and Materials, Department of Bioproducts and Biosystems, School of Chemical Engineering, Aalto University, FI-00076, Espoo, Finland",
+          "Department of Bioproducts and Biosystems, Aalto University, Espoo, FI-02150, Finland",
+          "University Grenoble Alpes, CNRS, Grenoble INP, LGP2, 38000, Grenoble, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-369cc78eced6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I11957088",
+        "institution_name": "Michigan Technological University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Department of Electrical & Computer Engineering, Michigan Technological University, Houghton, MI 49931, USA",
+          "Department of Electrical & Computer Engineering, Michigan Technological University, Houghton, USA",
+          "Department of Electrical and Computer Engineering, Michigan Technological University, Houghton, MI 49931, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-934a932356fe",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I172675005",
+        "institution_name": "Nanyang Technological University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Johan Gadolin Process Chemistry Centre, Laboratory of Analytical Chemistry, Åbo Akademi University, FI-20500 Turku/Åbo, Finland",
+          "Laboratory of Molecular Science and Engineering, Johan Gadolin Process Chemistry Centre, Åbo Akademi University, FI-20500 Turku, Finland",
+          "Laboratory of Molecular Science and Engineering, Johan Gadolin Process Chemistry Centre, Åbo Akademi University, FI-20500 Turku/Åbo, Finland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8bc2431ceb3d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I205051169",
+        "institution_name": "Kingston University London",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Civil Environmental & Geomatic Engineering, University College London, Gower Street, London WC1E6BT, United Kingdom",
+          "Department of Chemical and Pharmaceutical Sciences, Kingston University, Penrhyn Road, Kingston Upon Thames KT1 2EE, United Kingdom",
+          "Fibre and Particle Engineering Research Unit, University of Oulu, Erkki Koiso-Kanttilan Katu, Oulu 90014, Finland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-91509a911056",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I298625061",
+        "institution_name": "Swedish University of Agricultural Sciences",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d15ea9e1a940",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I4405254163",
+        "institution_name": "Institute of Earth Sciences",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Department of Geography and Geology, University of Turku, 20014, Turku, Finland",
+          "Department of Geography and Geology, University of Turku, 20014, Turku, Finland; Nordic Volcanological Center, Institute of Earth Sciences, University of Icelan",
+          "Department of Geography and Geology, University of Turku, Turku, Finland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f7dcc254c660",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I5023651",
+        "institution_name": "McGill University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Department of Biology, McGill University, Canada; Email:",
+          "Department of Bioproducts and Biosystems Aalto University 02150 Espoo Finland",
+          "Department of Chemistry McGill University 801 Sherbrooke St. West Montréal QC H3A 0B8 Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d11195642194",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I897542642",
+        "institution_name": "University of Plymouth",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Faculty of Education and Psychology, University of Oulu, Oulu, Finland",
+          "Faculty of Education and Psychology, University of Oulu, PL 8000, 90014 Oulu, Finland",
+          "Faculty of Education, University of Oulu, FI-90014 Oulu, Finland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-145be4ff33fc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I115891769",
+        "institution_name": "Universidade dos Açores",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "CE3C-Centre for Ecology, Evolution and Environmental Changes; Azorean Biodiversity Group and CHANGE-Global Change and Sustainability Institute, University of th",
+          "IUCN SSC Atlantic Islands Invertebrate Specialist Group, Angra do Heroísmo, Azores, Portugal",
+          "LIBRe-Laboratory for Integrative Biodiversity Research, Finnish Museum of Natural History, University of Helsinki, Helsinki, Finland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cf54ae5322c2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I118722661",
+        "institution_name": "Kyungsung University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Center for Chemical Safety Research, Department of Pharmaceutical Science and Technology, Kyungsung University, 309 Suyeong-ro, Nam-gu, Busan 48434, Korea",
+          "Ecosystems and Environment Research Programme, Aquatic Ecotoxicology in an Urban Environment, Faculty of Biological and Environmental Sciences, University of He",
+          "Helsinki Institute of Sustainability (HELSUS), Fabianinkatu 33, 00014 Helsinki, Finland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e5b42c7f2b3b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I183067930",
+        "institution_name": "Shanghai Jiao Tong University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Faculty of Biological and Environmental Sciences, University of Helsinki, Niemenkatu 73, Lahti 15140, Finland",
+          "School of Agriculture and Biology, Shanghai Jiao Tong University, Shanghai 200240, China",
+          "Shanghai Urban Forest Ecosystem Research Station, National Forestry and Grassland Administration, 800 Dongchuan Rd., 200240, Shanghai, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c7ce85e07039",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I4068193",
+        "institution_name": "University of Belgrade",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Department of Bioproducts and Biosystems, School of Chemical Engineering, Aalto University, FI-00076 Aalto, Finland",
+          "Faculty of Technology and Metallurgy, University of Belgrade, Karnegijeva 4, 11000 Belgrade, Serbia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-446d717cf2f7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I4210124641",
+        "institution_name": "Wallenberg Wood Science Center",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Industrial Chemistry and Reaction Engineering, Department of Chemical Engineering, Johan Gadolin Process Chemistry Centre, Åbo Akademi University, FI-20500 Åbo-",
+          "KTH The Royal Institute of Technology",
+          "Laboratory of Wood and Paper Chemistry, Process Chemistry Centre, Åbo Akademi University, Turku, Finland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1e288b468deb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I45129253",
+        "institution_name": "University College London",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Civil Environmental & Geomatic Engineering, University College London, Gower Street, London WC1E6BT, United Kingdom",
+          "Department of Chemical and Pharmaceutical Sciences, Kingston University, Penrhyn Road, Kingston Upon Thames KT1 2EE, United Kingdom",
+          "Fibre and Particle Engineering Research Unit, University of Oulu, Erkki Koiso-Kanttilan Katu, Oulu 90014, Finland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d5ab52faaa86",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I71999127",
+        "institution_name": "Universitat de Barcelona",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental and Biological Sciences, University of Eastern Finland, P.O. Box 111, FI-80101, Joensuu, Finland",
+          "Department of Environmental and Biological Sciences, University of Eastern Finland, P.O. Box 111, FI-80101, Joensuu, Finland; Department of Evolutionary Biology",
+          "Department of Evolutionary Biology, Ecology and Environmental Sciences, University of Barcelona, Diagonal 643, ES-08028 Barcelona, Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-abc3ce235775",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I1317621060",
+        "institution_name": "Indian Institute of Technology Guwahati",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Department of Bioproducts and Biosystems, School of Chemical Engineering, Aalto University, P.O. Box 16300, 0076, Aalto, Finland",
+          "Department of Chemical Engineering, Indian Institute of Technology Guwahati, Guwahati, 781039, Assam, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-86b079d0c0c5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I182534213",
+        "institution_name": "Universidade do Porto",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Faculty of Medicine, University of Porto, Porto, Portugal; The Heart and Lung Center, Helsinki University Hospital and University of Helsinki, Helsinki, Finland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8289c521a3e5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I195608997",
+        "institution_name": "Dar es Salaam Institute of Technology",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Department of Electronics and Telecommunication Engineering, Dar Es Salaam Institute of Technology, 2958 Dar Es Salaam, Tanzania",
+          "Department of Electronics and Telecommunication Engineering, Dar Es Salaam Institute of Technology, P. O. Box 2958, Dar Es Salaam, Tanzania",
+          "Department of Physics and Mathematics, University of Eastern Finland, FI-80100 Joensuu, Finland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a53dbb2e6ad4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I205783295",
+        "institution_name": "Cornell University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Department of Climate System Research, Climate System Modelling Group, Finnish Meteorological Institute, Helsinki, 00560, Finland;",
+          "Department of Earth and Atmospheric Sciences, Atkinson Center for Sustainability, Cornell University, Ithaca, NY 14853, U.S.A",
+          "Department of Earth and Atmospheric Sciences, Atkinson Center for Sustainability, Cornell University, Ithaca, NY 14853;"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cbe07c268012",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I31637741",
+        "institution_name": "Inner Mongolia University of Science and Technology",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "College of Environment and Energy Resources, Inner Mongolia University of Science and Technology, Baotou 014010, China",
+          "College of Environment and Energy Resources, Inner Mongolia University of Science and Technology, Baotou, 014010, China",
+          "Cooperative Innovation Center of Ecological Protection and Comprehensive Utilization in Inner Mongolia Section of the Yellow River Basin, Baotou 014010, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6e7a1ca7e316",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I4210166444",
+        "institution_name": "Institut de Recherche pour le Développement",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Institute for Atmospheric and Earth System Research (INAR), University of Helsinki, Helsinki, Finland",
+          "University of Grenoble Alpes, Centre national de la recherche scientifique (CNRS), French National Research Institute for Sustainable Development (IRD), Grenobl"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1fd04bdf4789",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I56590836",
+        "institution_name": "Monash University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Baker Heart and Diabetes Institute, Melbourne, VIC, Australia",
+          "Department of Diabetes, Central Medical School, Monash University, Melbourne, Australia",
+          "Department of Nephrology, University of Helsinki and Helsinki University Hospital, Helsinki, Finland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9b3134933ab5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I58716616",
+        "institution_name": "Korea Institute of Science and Technology",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Clayton H. Riddell Faculty of Environment, Earth & Resources, Dep. of Environment and Geography, Wallace Building, Univ. of Manitoba, 125 Dysart Road, Winnipeg,",
+          "Faculty of Biological and Environmental Sciences, Ecosystems and Environment Research Programme, Univ. of Helsinki, Niemenkatu 73, Lahti, FIN-15140 Finland",
+          "Korea Institute of Science and Technology Europe (KIST Europe) Forschungsgesellschaft mbH, Joint Laboratory of Applied Ecotoxicology, Environmental Safety Group"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-094d1f154a2e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I894293524",
+        "institution_name": "University of Chittagong",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "University of Chittagong, Institute of Forestry and Environmental Sciences, Chittagong, Bangladesh",
+          "University of Eastern Finland, Faculty of Science and Forestry, School of Forest Sciences, P.O. Box 111, FI-80101 Joensuu, Finland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6ea1ae50d534",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I899635006",
+        "institution_name": "Université Grenoble Alpes",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Biobased Colloids and Materials, Department of Bioproducts and Biosystems, School of Chemical Engineering, Aalto University, FI-00076, Espoo, Finland",
+          "Department of Bioproducts and Biosystems, Aalto University, Espoo, FI-02150, Finland",
+          "Institute for Atmospheric and Earth System Research (INAR), University of Helsinki, Helsinki, Finland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-eddff385234e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I92869138",
+        "institution_name": "BOKU University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Institute of Chemistry of Renewable Resources, Department of Natural Sciences and Sustainable Resources, BOKU University, Konrad-Lorenz-Straße 24, 3430, Tulln,",
+          "Johan Gadolin Process Chemistry Centre, Åbo Akademi University, Porthansgatan 3, 20500, Åbo/Turku, Finland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a3711640c5ec",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I96698942",
+        "institution_name": "University of Cumbria",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Organismal & Evolutionary Ecology, Viikki Plant Science Centre, Faculty of Biological & Environmental Sciences University of Helsinki Helsinki Finland",
+          "Organismal & Evolutionary Ecology, Viikki Plant Science Centre, Faculty of Biological & Environmental Sciences, University of Helsinki, Helsinki, Finland",
+          "UK National School of Forestry, Institute of Science and Environment, University of Cumbria, Ambleside, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3bb65bac2aa9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I101407740",
+        "institution_name": "Chandigarh University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Department of Applied Physics, School of Science, Aalto University, 02150, Espoo, Finland",
+          "University Center for Research and Development, Chandigarh University, Mohali, 140413, Punjab, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ec1117eca1ee",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I121847817",
+        "institution_name": "The Graduate Center, CUNY",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Hunter College, City University of New York, New York, NY 10065, USA",
+          "Department of Chemistry, University of Helsinki, Helsinki 00014, Finland",
+          "Ph.D. Program in Biochemistry, The Graduate Center of the City University of New York, New York, NY 10016, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0e8fdb11ee94",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I125602781",
+        "institution_name": "Tokyo Medical and Dental University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Graduate School of Engineering, Tohoku University, 6-6 Aramaki Aza Aoba, Aoba-ku, Sendai, Miyagi 9808579 Japan",
+          "Institute of Biomaterials and Bioengineering, Tokyo Medical and Dental University, 2-3-10 Kanda-Surugadai, Chiyoda, Tokyo 1010062 Japan",
+          "Medicity Research Laboratory, Faculty of Medicine, University of Turku, Tykistökatu 6, 20520 Turku, Finland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-444991d81605",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I130194489",
+        "institution_name": "University of Alicante",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Department of Inorganic Chemistry and Materials Institute University of Alicante Ap. 99 E-03080 Alicante Spain",
+          "Nano and Molecular Systems Research Unit University of Oulu Oulu FIN-90014 Finland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d84d672d4b6b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I1334819555",
+        "institution_name": "Memorial Sloan Kettering Cancer Center",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Hunter College, City University of New York, 413 East 69th Street, New York, NY, 10021, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-058dc452e68a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I173304897",
+        "institution_name": "Universidad de Granada",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Finnish Meteorological Institute (FMI), 00560 Helsinki, Finland",
+          "Universidad de Granada (Granada, Spain)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b7abb80384fe",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I174216632",
+        "institution_name": "City University of New York",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Hunter College, City University of New York, 413 East 69th Street, New York, NY, 10021, USA",
+          "Department of Chemistry, Hunter College, City University of New York, New York, NY 10065, USA",
+          "Department of Chemistry, University of Helsinki, Helsinki 00014, Finland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-78e212c5467d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I17974374",
+        "institution_name": "Universidade de São Paulo",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Centre for Nuclear Energy in Agriculture, University of Sao Paulo, BR - 13416-000 Piracicaba-SP, Brazil; Lammi Biological Station, University of Helsinki, FI-16",
+          "Centre for Nuclear Energy in Agriculture, University of Sao Paulo, BR - 13416-000, Piracicaba, SP, Brazil; Lammi Biological Station, University of Helsinki, Lam"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-095719a1e1ea",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I198244214",
+        "institution_name": "Université Clermont Auvergne",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "now at Laboratoire de Météorologie Physique (LaMP), Université Clermont Auvergne (UCA), 63000 Clermont-Ferrand, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-298610aefd0b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I201537933",
+        "institution_name": "Tohoku University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Department of Materials Processing, Graduate School of Engineering, Tohoku University, 6-6-02 Aza-Aoba, Aramaki, Aoba-ku, Sendai 980-8579, Japan",
+          "Department of Materials Processing, Graduate School of Engineering, Tohoku University, 6-6-02 Aza-Aoba, Aramaki, Aoba-ku, Sendai 980-8579, Japan; Institute of B",
+          "Graduate School of Engineering, Tohoku University, 6-6 Aramaki Aza Aoba, Aoba-ku, Sendai, Miyagi 9808579 Japan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7fc3372a4bb2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I202391551",
+        "institution_name": "Czech Academy of Sciences",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Institute of Plasma Physics of the Czech Academy of Sciences, Za Slovankou 1782/3 182 00, Prague 8, Czechia",
+          "VTT Technical Research Center of Finland Ltd., Ruukinmestarintie 2, Espoo 02330, Finland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2b4d0f3dcac7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I202697423",
+        "institution_name": "University of Zurich",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3fd762e9f84c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I204983213",
+        "institution_name": "Harbin Institute of Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bbbba3112722",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I2799483237",
+        "institution_name": "Staatliches Museum für Naturkunde Stuttgart",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Biodiversity Genomics Group, Ecology and Genetics Unit, University of Oulu, Oulu, Finland",
+          "Department of Biogeography, Trier University, Trier, Rhineland-Palatinate 54296, Germany",
+          "Department of Plant and Animal Biology, University of Isfahan, Isfahan, Iran"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-10cec5222977",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I2802166871",
+        "institution_name": "Universidad Católica del Norte",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Centro de Investigaciones Costeras - Universidad de Atacama (CIC - UDA), Avenida Copayapu 485, Copiapó, Atacama, Chile",
+          "Facultad de Ciencias del Mar, Universidad Católica del Norte, Larrondo #1281, Coquimbo, Chile",
+          "Section of Ecology, Department of Biology, University of Turku, FIN-20014 Turku, Finland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-011dc51984af",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I39147953",
+        "institution_name": "Universidad de Cádiz",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Lappeenranta-Lahti University of Technology LUT, Department of Separation Science, Sammonkatu 12, 50130 Mikkeli, Finland",
+          "Lappeenranta-Lahti University of Technology LUT, Department of Separation Science, Sammonkatu 12, 50130 Mikkeli, Finland; University of Cádiz, Department of Env",
+          "University of Cádiz, Department of Environmental Technology, 11510 Puerto Real, Cádiz, Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b0fd7981cee1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I39694355",
+        "institution_name": "Hunter College",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Hunter College, City University of New York, 413 East 69th Street, New York, NY, 10021, USA",
+          "Department of Chemistry, Hunter College, City University of New York, New York, NY 10065, USA",
+          "Department of Chemistry, University of Helsinki, Helsinki 00014, Finland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3341579fe513",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I4210150028",
+        "institution_name": "Institut de Recherches sur la Catalyse et l'Environnement de Lyon",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "CARE - IRCELYON-Catalytic and Atmospheric Reactivity for the Environment (France)",
+          "Dipartimento di Chimica, Universitá di Torino, Via Pietro Giuria 5, 10125, Turin, Italy",
+          "Institute for Atmospheric and Earth System Research/Physics, Faculty of Science, University of Helsinki, FI-00014, Finland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d0d4c2021598",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I4210163231",
+        "institution_name": "The FRAM Centre",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Department of Biology, University of Turku, 20014, Turku, Finland",
+          "Norwegian Polar Institute, Fram Centre, P.O. Box 6606 Langnes, NO-9296, Tromsø, Norway",
+          "Norwegian Polar Institute, Fram Centre, P.O. Box 6606 Langnes, NO-9296, Tromsø, Norway; Department of Biology, University of Turku, 20014, Turku, Finland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-635d9a1cb780",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I4387152992",
+        "institution_name": "Östersjöcentrum",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Baltic Sea Centre, Stockholm University, Stockholm, Sweden",
+          "Tvärminne Zoological Station, University of Helsinki, Hanko, Finland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cc9b15d4d9c0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I4387155861",
+        "institution_name": "Cornell Atkinson Center for Sustainability",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Department of Climate System Research, Climate System Modelling Group, Finnish Meteorological Institute, Helsinki, 00560, Finland;",
+          "Department of Earth and Atmospheric Sciences, Atkinson Center for Sustainability, Cornell University, Ithaca, NY 14853, U.S.A",
+          "Department of Earth and Atmospheric Sciences, Atkinson Center for Sustainability, Cornell University, Ithaca, NY 14853;"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bea7a269d8b3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I4405287306",
+        "institution_name": "BioProducts Institute",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Biobased Colloids and Materials, Department of Bioproducts and Biosystems, School of Chemical Engineering, Aalto University, FI-00076, Espoo, Finland",
+          "Bioproducts Institute, Department of Chemical & Biological Engineering, Department of Chemistry and Department of Wood Science, 2360 East Mall, The University o",
+          "Bioproducts Institute, Departments of Chemical & Biological Engineering, Chemistry and Wood Science, The University of British Columbia, 2360 East Mall, Vancouv"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0fe3bfd8730d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I4610292",
+        "institution_name": "Xiangtan University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "College of Chemistry, Key Lab of Environment Friendly Chemistry and Application in Ministry of Education, Xiangtan University, Xiangtan 411105, China",
+          "Nano and Molecular Systems Research Unit, Faculty of Science, University of Oulu, FIN 90014, Oulu, Finland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ede8b8433446",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I54108979",
+        "institution_name": "Norwegian University of Life Sciences",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1f36ef85d736",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I56475706",
+        "institution_name": "Mid Sweden University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "FSCN Research Centre, Mid Sweden University, 85170 Sundsvall, Sweden",
+          "FSCN Research Centre, Mid Sweden University, SE-85170 Sundsvall, Sweden",
+          "School of Forest Sciences, University of Eastern Finland, PO Box 111, 80101 Joensuu, Finland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e0f065a13ba2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I87302398",
+        "institution_name": "Norwegian Polar Institute",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Department of Biology, University of Turku, 20014, Turku, Finland",
+          "Norwegian Polar Institute, Fram Centre, P.O. Box 6606 Langnes, NO-9296, Tromsø, Norway",
+          "Norwegian Polar Institute, Fram Centre, P.O. Box 6606 Langnes, NO-9296, Tromsø, Norway; Department of Biology, University of Turku, 20014, Turku, Finland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-72e56b4382da",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I103635307",
+        "institution_name": "University of California, Riverside",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Department of Biology, University of California, Riverside, California 92521; Email:"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ef728e02e1e3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I109935558",
+        "institution_name": "Ningbo University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Department of Geosciences and Geography , University of Helsinki , Helsinki FI- 00014 , Finland",
+          "Zhejiang - Germany Joint Laboratory on Remote Sensing of Coastal Ecosystem , School of Geography and Remote Sensing , Ningbo University , Ningbo 315211 , China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a060b65af627",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I110200422",
+        "institution_name": "Universidade Federal de Minas Gerais",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Department of Sanitary and Environmental Engineering, School of Engineering, Federal University of Minas Gerais, Av. Antônio Carlos 6627, Pampulha, Belo Horizon"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-438a02f7653e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I111236770",
+        "institution_name": "University of Vermont",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Department of Biological and Environmental Science,University of Jyväskylä, Jyväskylä, Finland",
+          "Department of Biology, University of Vermont, VT, U.S.A"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ee7450ded3c1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I123185442",
+        "institution_name": "Reykjavík University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8f6bb32bddee",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I130009713",
+        "institution_name": "Suez University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7504012149be",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I131729948",
+        "institution_name": "University of Salerno",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Department of Industrial Engineering University of Salerno Fisciano Salerno Italy",
+          "Materials Science and Environmental Engineering Tampere University Tampere Finland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-564945ec13af",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I135836153",
+        "institution_name": "Shenyang Agricultural University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "College of Bioscience and Biotechnology, Shenyang, China",
+          "Department of Forest Sciences, Helsinki, Finland",
+          "Department of Forest Sciences, University of Helsinki, Helsinki FI-00014, Finland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-10de074c63f1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I142471025",
+        "institution_name": "Baker Heart and Diabetes Institute",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Baker Heart and Diabetes Institute, Melbourne, VIC, Australia",
+          "Department of Diabetes, Central Medical School, Monash University, Melbourne, Australia",
+          "Department of Nephrology, University of Helsinki and Helsinki University Hospital, Helsinki, Finland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-73079f8b0b24",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I156144747",
+        "institution_name": "Harbin Medical University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Heilongjiang Provincial Clinical Medical Research Center For Chemical Poisoning Heilongjiang Second Provincial Hospital Harbin Heilongjiang China",
+          "Inpatient Department Heilongjiang Provincial Eye Hospital Harbin Heilongjiang China",
+          "Research Unit of Health Sciences and Technology (HST) Faculty of Medicine University of Oulu Oulu Finland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7bb612f42ea0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I159948400",
+        "institution_name": "Jinan University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c907e2006c06",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I190082696",
+        "institution_name": "Durham University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Durham University Durham University Business School, , Durham, , and LUT Business School, LUT University, Lappeenranta, Finland, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fb86cb694856",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I190632392",
+        "institution_name": "Luleå University of Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Luleå University of Technology, Luleå, Sweden",
+          "University of Vaasa, Vaasa, Finland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-157f35632969",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I19700959",
+        "institution_name": "Florida International University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Department of Civil and Environmental Engineering, Florida International University, Miami FL-33174, USA",
+          "Lappeenranta University of Technology, School of Engineering Science, Laboratory of Green Chemistry, Sammonkatu 12, FI-50130 Mikkeli, Finland",
+          "Lappeenranta University of Technology, School of Engineering Science, Laboratory of Green Chemistry, Sammonkatu 12, FI-50130 Mikkeli, Finland; Department of Civ"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ca673b1aaec9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I200769079",
+        "institution_name": "Hong Kong University of Science and Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Department of Civil and Environmental Engineering, Hong Kong University of Science and Technology 3 , Clear Water Bay, Kowloon, China",
+          "Department of Civil and Environmental Engineering, Hong Kong University of Science and Technology, Kowloon, China School of Engineering, Aalto University, Espoo",
+          "School of Engineering, Aalto University 4 , Otakaari 24, 02150, Espoo, Finland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c0bce29974b6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I201487725",
+        "institution_name": "Universidad de Atacama",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Centro de Investigaciones Costeras - Universidad de Atacama (CIC - UDA), Avenida Copayapu 485, Copiapó, Atacama, Chile",
+          "Facultad de Ciencias del Mar, Universidad Católica del Norte, Larrondo #1281, Coquimbo, Chile",
+          "Section of Ecology, Department of Biology, University of Turku, FIN-20014 Turku, Finland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dd979e9019c8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I202963720",
+        "institution_name": "University of St.Gallen",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Hanken School of Economics, Helsinki, Finland",
+          "University of St. Gallen, St. Gallen, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7ffec1f4ab21",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I204553293",
+        "institution_name": "China University of Petroleum, Beijing",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Energy Conversion and Systems Research Group, Department of Energy and Mechanical Engineering, School of Engineering, Aalto University, Sähkömiehentie 4J, 02150",
+          "State Key Laboratory of Heavy Oil Processing, China University of Petroleum (Beijing), Beijing 102249, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-086ffca0d4bf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I27804330",
+        "institution_name": "Brown University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Amsterdam Institute for Life and Environment, Faculty of Science, Vrije Universiteit Amsterdam, the Netherlands",
+          "Department of Population Health Sciences, Faculty of Veterinary Medicine, Utrecht University, 3584 CM Utrecht, The Netherlands",
+          "Department of Population Health Sciences, Faculty of Veterinary Medicine, Utrecht University, Utrecht, the Netherlands"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-63f6b3373a4b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I3131789811",
+        "institution_name": "Institute of Transport Economics",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Finnish Environment Institute, Latokartanonkaari 11, 00790 Helsinki, Finland",
+          "Institute of Transport Economics Norway, Gaustadalléen 21, 0349 Oslo, Norway"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4996eedf4945",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I36893310",
+        "institution_name": "University of Hyderabad",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Advanced Centre of Research in High Energy Materials (ACRHEM), University of Hyderabad, Gachibowli, Hyderabad, India",
+          "Computational and Process Engineering, School of Engineering Science, Lappeenranta-Lahti University of Technology (LUT), Lappeenranta, Finland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-084d40496c97",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I37461747",
+        "institution_name": "Wuhan University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Faculty of Technology and Innovations, University of Vaasa, Vaasa, FI65101, Finland",
+          "School of Resources & Environmental Science, Hubei International Scientific and Technological Cooperation Base of Sustainable Resource and Energy, Hubei Key Lab"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6f1c54571e0b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I39268498",
+        "institution_name": "University of Isfahan",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Biodiversity Genomics Group, Ecology and Genetics Unit, University of Oulu, Oulu, Finland",
+          "Department of Biogeography, Trier University, Trier, Rhineland-Palatinate 54296, Germany",
+          "Department of Plant and Animal Biology, University of Isfahan, Isfahan, Iran"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-957e82de050f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I4210085884",
+        "institution_name": "Stefansson Arctic Institute",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d4c9b1633c8c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I4210098357",
+        "institution_name": "International Union for Conservation of Nature (United Kingdom)",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "CE3C-Centre for Ecology, Evolution and Environmental Changes; Azorean Biodiversity Group and CHANGE-Global Change and Sustainability Institute, University of th",
+          "IUCN SSC Atlantic Islands Invertebrate Specialist Group, Angra do Heroísmo, Azores, Portugal",
+          "LIBRe-Laboratory for Integrative Biodiversity Research, Finnish Museum of Natural History, University of Helsinki, Helsinki, Finland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8f7701c31c21",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I4210100060",
+        "institution_name": "Sweco (Sweden)",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Sustainability Science, LUT University, Mukkulankatu 19, Lahti 15210, Finland",
+          "Sustainability consulting, Sweco Finland Oy, Ilmalantori 4, Helsinki 00240, Finland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e52f5255c68e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I4210111736",
+        "institution_name": "Czech Academy of Sciences, Institute of Plasma Physics",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Institute of Plasma Physics of the Czech Academy of Sciences, Za Slovankou 1782/3 182 00, Prague 8, Czechia",
+          "VTT Technical Research Center of Finland Ltd., Ruukinmestarintie 2, Espoo 02330, Finland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1dc93fcfe104",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I4210111834",
+        "institution_name": "Leibniz Institute of Polymer Research",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Faculty of Engineering and Natural Sciences, Engineering Materials Science, Tampere University, 33720 Tampere, Finland",
+          "Leibniz-Institut für Polymerforschung Dresden e. V., Hohe Straße 6, D-01069 Dresden, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5226b6693daa",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I4210120395",
+        "institution_name": "Max Planck Institute for Demographic Research",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Max Planck Institute for Demographic Research, Rostock 18057, Germany",
+          "Max Planck–University of Helsinki Center for Social Inequalities in Population Health, Rostock 18057, Germany",
+          "Population Research Unit, University of Helsinki, Helsinki 00014, Finland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-06354354d602",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I4210130714",
+        "institution_name": "Heilongjiang Provincial Hospital",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Heilongjiang Provincial Clinical Medical Research Center For Chemical Poisoning Heilongjiang Second Provincial Hospital Harbin Heilongjiang China",
+          "Inpatient Department Heilongjiang Provincial Eye Hospital Harbin Heilongjiang China",
+          "Research Unit of Health Sciences and Technology (HST) Faculty of Medicine University of Oulu Oulu Finland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-74d9847ceaa9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I4210133081",
+        "institution_name": "Laboratoire de Météorologie Physique",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "now at Laboratoire de Météorologie Physique (LaMP), Université Clermont Auvergne (UCA), 63000 Clermont-Ferrand, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8b19bc6bab61",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I4387152983",
+        "institution_name": "Osaka Metropolitan University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Graduate School of Sustainable System Sciences, Osaka Metropolitan University, Sakai, Japan",
+          "Institute for Atmospheric and Earth System Research (INAR), University of Helsinki, Helsinki, Finland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ce7fe854b1ac",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I4391768235",
+        "institution_name": "State Key Laboratory of Heavy Oil",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Energy Conversion and Systems Research Group, Department of Energy and Mechanical Engineering, School of Engineering, Aalto University, Sähkömiehentie 4J, 02150",
+          "State Key Laboratory of Heavy Oil Processing, China University of Petroleum (Beijing), Beijing 102249, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7c63b7b4127b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I44468530",
+        "institution_name": "Qingdao University of Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Department of Biological and Environmental Science, University of Jyväskylä, 40014 Jyväskylä, Finland",
+          "School of Environmental & Municipal Engineering, Qingdao University of Technology, 266033 Qingdao, China",
+          "School of Environmental & Municipal Engineering, Qingdao University of Technology, 266033 Qingdao, China; Department of Biological and Environmental Science, Un"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b4f5b987698a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I47689461",
+        "institution_name": "Northeast Forestry University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Key Laboratory of Bio-based Material Science and Technology (Ministry of Education), College of Materials Science and Engineering, Northeast Forestry University",
+          "Laboratory of Natural Materials Technology, Åbo Akademi University, Henrikinkatu 2, Turku, FI-20500 Finland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2445149c46a2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I59433898",
+        "institution_name": "Brunel University of London",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Amsterdam Institute for Life and Environment, Faculty of Science, Vrije Universiteit Amsterdam, the Netherlands",
+          "Department of Population Health Sciences, Faculty of Veterinary Medicine, Utrecht University, 3584 CM Utrecht, The Netherlands",
+          "Department of Population Health Sciences, Faculty of Veterinary Medicine, Utrecht University, Utrecht, the Netherlands"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-46c755f4e7a6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I63601056",
+        "institution_name": "Menoufia University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Arctic Health, Faculty of Medicine, University of Oulu, Oulu, Finland",
+          "Department of Pesticides, Menoufia University, Menoufia, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2201621e13b9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I76903346",
+        "institution_name": "University of Coimbra",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Department of Bioproducts and Biosystems, Aalto University, PO BOX 16300, 00076, Espoo, Finland",
+          "Department of Chemical Engineering, University of Coimbra, CIEPQPF, Rua Sílvio Lima, Pólo II–Pinhal de Marrocos, 3030-790, Coimbra, Portugal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4d1261f7213e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I81605866",
+        "institution_name": "Sidi Mohamed Ben Abdellah University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "LIMOME Laboratory, Faculty of Sciences Dhar El Mehraz, Sidi Mohamed Ben Abdellah University, B.P. 1796, 30000, Atlas, Fes, Morocco",
+          "Laboratory of Separation Technology, Lappeenranta University of Technology, P.O. Box 20, 53851, Lappeenranta, Finland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e2b41a03e45f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I84884186",
+        "institution_name": "Newcastle University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Newcastle University Newcastle University Business School, , Newcastle upon Tyne, , and InnoLab, University of Vaasa, Vaasa, Finland, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-32e40f5177f7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I8679417",
+        "institution_name": "Hong Kong Metropolitan University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Department of Science, School of Science and Technology, The Open University of Hong Kong, Hong Kong, People's Republic of China",
+          "Fibre and Particle Engineering Research Unit, University of Oulu, Pentti Kaiteran katu 1, Oulu 90014, Finland",
+          "Fibre and Particle Engineering Research Unit, University of Oulu, Pentti Kaiteran katu 1, Oulu 90014, Finland; Department of Science, School of Science and Tech"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8776c7a401ec",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I89864525",
+        "institution_name": "Universität Trier",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Biodiversity Genomics Group, Ecology and Genetics Unit, University of Oulu, Oulu, Finland",
+          "Department of Biogeography, Trier University, Trier, Rhineland-Palatinate 54296, Germany",
+          "Department of Plant and Animal Biology, University of Isfahan, Isfahan, Iran"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fd96e806084c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I90267481",
+        "institution_name": "Umeå University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Industrial Chemistry and Reaction Engineering, Department of Chemical Engineering, Johan Gadolin Process Chemistry Centre, Åbo Akademi University, FI-20500 Åbo-",
+          "Wallenberg Wood Science Center, Department of Chemistry, Technical Chemistry, Chemical-Biological Center, Umeå University, 901 87 Umeå, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a8980288c76a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I97455420",
+        "institution_name": "Sohag University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Finland\"",
+          "author country FI"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental & Biological Sciences, University of Eastern Finland, PO Box 111, FI80101 Joensuu, Finland; Department of Zoology, Sohag University,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c1cf6d0d4f6e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I111112146",
+        "institution_name": "Tallinn University of Technology",
+        "works": 14,
+        "signals": [
+          "author country FI"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3d3778621d97",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I40413290",
+        "institution_name": "University of Gdańsk",
+        "works": 6,
+        "signals": [
+          "author country FI"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b97aee58aa8f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I4210119855",
+        "institution_name": "Latvian Institute of Aquatic Ecology",
+        "works": 6,
+        "signals": [
+          "author country FI"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f9612f5739d6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I91123046",
+        "institution_name": "University of Latvia",
+        "works": 6,
+        "signals": [
+          "author country FI"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8cc8236ed440",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I891191580",
+        "institution_name": "Aalborg University",
+        "works": 4,
+        "signals": [
+          "author country FI"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fb2f5c61253a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I142910587",
+        "institution_name": "University of Salento",
+        "works": 1,
+        "signals": [
+          "author country FI"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-99aa7c69c0f7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I22716506",
+        "institution_name": "Lanzhou University of Technology",
+        "works": 1,
+        "signals": [
+          "author country FI"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e26422796a9c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I4210097829",
+        "institution_name": "\"Institute\" Energosetproject\"",
+        "works": 1,
+        "signals": [
+          "author country FI"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5a7d10abbbf9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I4210134732",
+        "institution_name": "\"National Medical Research Center for Rehabilitation and Balneology\" of the Ministry of Health of the Russian Federation",
+        "works": 1,
+        "signals": [
+          "author country FI"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a5609ceb2d6b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I4210139692",
+        "institution_name": "\"VNIINM\" named after AA Bochvar",
+        "works": 1,
+        "signals": [
+          "author country FI"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3776512d739d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I4210155142",
+        "institution_name": "+H2O (Poland)",
+        "works": 1,
+        "signals": [
+          "author country FI"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0c4b9fa0e5d2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I4210158820",
+        "institution_name": "'s Heeren Loo",
+        "works": 1,
+        "signals": [
+          "author country FI"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f45c13bf059a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I4387152622",
+        "institution_name": "(ISC)²",
+        "works": 1,
+        "signals": [
+          "author country FI"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-84f89e545a44",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I4387155385",
+        "institution_name": "Inland Fisheries Ireland",
+        "works": 1,
+        "signals": [
+          "author country FI"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-11bc699645b5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Finland?",
+      "evidence": {
+        "institution_id": "I4405261251",
+        "institution_name": "The Hong Kong University of Science and Technology (Guangzhou)",
+        "works": 1,
+        "signals": [
+          "author country FI"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9289d3737dac",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7149882058",
+        "title": "Chemical pollution: the invisible threat",
+        "language": "ca"
+      },
+      "current_value": "language ca",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1e2401a399f7",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7215242286",
+        "title": "Tributyylitinan ja mikrokumin yhteisvaikutus sedimentissä harvasukasmatoon Lumbriculus variegatus",
+        "language": "fi"
+      },
+      "current_value": "language fi",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4600d831de2b",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7215434230",
+        "title": "The effect of packaging type on the presence of microplastics in mineral waters",
+        "language": "fi"
+      },
+      "current_value": "language fi",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-457ac1813849",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7215517835",
+        "title": "Effects of nanoplastics on the risk assessment of silver in aquatic organisms",
+        "language": "fi"
+      },
+      "current_value": "language fi",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c85c6042ac53",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7215602848",
+        "title": "Microplastic emissions from tyre wear of road vehicles",
+        "language": "fi"
+      },
+      "current_value": "language fi",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

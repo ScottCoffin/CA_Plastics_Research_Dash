@@ -1,0 +1,600 @@
+{
+  "schema": "amb-v1",
+  "generated_at": "2026-11-29T10:35:27Z",
+  "region": "chile",
+  "rule": "An institution is eligible when at least 3 plastics works in this region's corpus have an author at it, and its OpenAlex type is education, government, nonprofit or facility. Domains come from the institution's homepage and ROR website, reduced to the registrable domain (the last two labels, or three under a two-level suffix such as ca.gov); subdomains are accepted. Free-mail and generic domains are never listed. Owner overrides add or remove domains. An institution with no known domain is listed with needs_domain true. An institution an owner or region lead approved as a proposal is listed with its domain, without the works minimum (source approved_proposal).",
+  "min_works": 3,
+  "eligible_types": [
+    "education",
+    "government",
+    "nonprofit",
+    "facility"
+  ],
+  "trusted_email_suffixes": [],
+  "institutions": [
+    {
+      "id": "I2802166871",
+      "name": "Universidad Católica del Norte",
+      "type": "education",
+      "works": 127,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02akpm128",
+      "acronyms": [
+        "UCN"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I172787465",
+      "name": "Universidad de Concepción",
+      "type": "education",
+      "works": 90,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0460jpj73",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I3124150290",
+      "name": "Universidad San Sebastián",
+      "type": "education",
+      "works": 41,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04jrwm652",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I162148367",
+      "name": "Pontificia Universidad Católica de Chile",
+      "type": "education",
+      "works": 37,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04teye511",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I10457146",
+      "name": "Universidad de Santiago de Chile",
+      "type": "education",
+      "works": 37,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02ma57s91",
+      "acronyms": [
+        "USACH"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I94256465",
+      "name": "Universidad Arturo Prat",
+      "type": "education",
+      "works": 33,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01hrxxx24",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I16465266",
+      "name": "Universidad Austral de Chile",
+      "type": "education",
+      "works": 28,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/029ycp228",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I69737025",
+      "name": "Universidad de Chile",
+      "type": "education",
+      "works": 28,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/047gc3g35",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I13897259",
+      "name": "Universidad Andrés Bello",
+      "type": "education",
+      "works": 27,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01qq57711",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210144223",
+      "name": "Universidad Tecnológica Metropolitana",
+      "type": "education",
+      "works": 26,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04bpsn575",
+      "acronyms": [
+        "UTEM"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I130474213",
+      "name": "Pontificia Universidad Católica de Valparaíso",
+      "type": "education",
+      "works": 24,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02cafbr77",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I38685851",
+      "name": "Universidad Católica de la Santísima Concepción",
+      "type": "education",
+      "works": 24,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03y6k2j68",
+      "acronyms": [
+        "UCSC"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I185652977",
+      "name": "Universidad de Tarapacá",
+      "type": "education",
+      "works": 23,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04xe01d27",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I116419501",
+      "name": "Universidad Mayor",
+      "type": "education",
+      "works": 23,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00pn44t17",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I2799535320",
+      "name": "Universidad Católica del Maule",
+      "type": "education",
+      "works": 19,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04vdpck27",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I11944219",
+      "name": "Universidad de La Frontera",
+      "type": "education",
+      "works": 19,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04v0snf24",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I79274474",
+      "name": "Universidad de Valparaíso",
+      "type": "education",
+      "works": 19,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00h9jrb69",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210134267",
+      "name": "Millennium Institute of Oceanography",
+      "type": "facility",
+      "works": 18,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03rnptb60",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210122369",
+      "name": "Universidad Santo Tomás",
+      "type": "education",
+      "works": 18,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02vbtzd72",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210087103",
+      "name": "Instituto de Investigaciones Agropecuarias",
+      "type": "facility",
+      "works": 17,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/000w0ky84",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I3121512035",
+      "name": "Universidad Autónoma de Chile",
+      "type": "education",
+      "works": 17,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/010r9dy59",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210091755",
+      "name": "Centro de Investigación Dinámica de Ecosistemas Marinos de Altas Latitudes",
+      "type": "facility",
+      "works": 16,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00ddcfv11",
+      "acronyms": [
+        "IDEAL"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I63471342",
+      "name": "Universidad de Magallanes",
+      "type": "education",
+      "works": 15,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/049784n50",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405269702",
+      "name": "Center for the Development of Nanoscience and Nanotechnology",
+      "type": "facility",
+      "works": 14,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04z783a74",
+      "acronyms": [
+        "CEDENNA"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210086410",
+      "name": "Universidad Bernardo O'Higgins",
+      "type": "education",
+      "works": 13,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00x0xhn70",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I129739261",
+      "name": "Universidad de Antofagasta",
+      "type": "education",
+      "works": 13,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04eyc6d95",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I134695357",
+      "name": "Universidad de Talca",
+      "type": "education",
+      "works": 13,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01s4gpq44",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I221450849",
+      "name": "Universidad del Bío-Bío",
+      "type": "education",
+      "works": 13,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04dndfk38",
+      "acronyms": [
+        "UBB"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I75778554",
+      "name": "Universidad Técnica Federico Santa María",
+      "type": "education",
+      "works": 13,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05510vn56",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I21067949",
+      "name": "Universidad Adolfo Ibáñez",
+      "type": "education",
+      "works": 12,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0326knt82",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405254927",
+      "name": "Instituto de Biodiversidad de Ecosistemas Antárticos y Subantárticos",
+      "type": "nonprofit",
+      "works": 11,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02db2t754",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4387156001",
+      "name": "Centro de Investigación de Polímeros Avanzados",
+      "type": "facility",
+      "works": 8,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05sfxp371",
+      "acronyms": [
+        "CIPA"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210130116",
+      "name": "Universidad Adventista de Chile",
+      "type": "education",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/038j0b276",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I2802558902",
+      "name": "Universidad Católica de Temuco",
+      "type": "education",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/051nvp675",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405259846",
+      "name": "Centro de Ciencias Ambientales EULA-Chile de la Universidad de Concepción",
+      "type": "facility",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02v5jxh60",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210100770",
+      "name": "Universidad de Las Américas",
+      "type": "education",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0166e9x11",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210154195",
+      "name": "Universidad de Los Lagos",
+      "type": "education",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05jk8e518",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I133599470",
+      "name": "Universidad del Desarrollo",
+      "type": "education",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05y33vv83",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405268203",
+      "name": "Centre for Biotechnology and Bioengineering",
+      "type": "facility",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0066thn33",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I74920221",
+      "name": "Universidad de La Serena",
+      "type": "education",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01ht74751",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210101050",
+      "name": "Center of Applied Ecology & Sustainability",
+      "type": "facility",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/016e3ca54",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210154282",
+      "name": "Instituto de Fomento Pesquero",
+      "type": "government",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04exg7985",
+      "acronyms": [
+        "IFOP"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210100945",
+      "name": "Universidad de Playa Ancha de Ciencias de la Educación",
+      "type": "education",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0171wr661",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210155123",
+      "name": "Interdisciplinary Center for Aquaculture Research",
+      "type": "facility",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04bjbb968",
+      "acronyms": [
+        "INCAR"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I201487725",
+      "name": "Universidad de Atacama",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/022yres73",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210144665",
+      "name": "Universidad de O'Higgins",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/044cse639",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210113179",
+      "name": "Universidad Finis Terrae",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0225snd59",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    }
+  ]
+}

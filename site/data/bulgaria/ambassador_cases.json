@@ -1,0 +1,325 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-11-29T10:17:39Z",
+  "region": "bulgaria",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 12,
+    "institution_type": 1,
+    "local_language_relevance": 1,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 12,
+    "institution_type": 1,
+    "local_language_relevance": 1,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-d540c08f97a3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bulgaria?",
+      "evidence": {
+        "institution_id": "I4210139239",
+        "institution_name": "Helmholtz-Zentrum Hereon",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Bulgaria\"",
+          "author country BG"
+        ],
+        "affiliation_examples": [
+          "Department of Meteorology and Geophysics, Faculty of Physics, Sofia University “St. Kliment Ohridski”, Sofia, Bulgaria",
+          "Institute of Coastal Research, Helmholtz-Zentrum Geesthacht, Geesthacht, Germany",
+          "Institute of Coastal Systems - Analysis and Modeling, Helmholtz-Zentrum Hereon, Geesthacht, Germany; Department of Meteorology and Geophysics, Faculty of Physic"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-57d540d5c1c7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bulgaria?",
+      "evidence": {
+        "institution_id": "I129774422",
+        "institution_name": "University of Vienna",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Bulgaria\"",
+          "author country BG"
+        ],
+        "affiliation_examples": [
+          "Department of Biology , Faculty of natural sciences , Shumen University , Bulgaria",
+          "Department of Biology , Shumen University , Shumen , Bulgaria ,",
+          "Unit for Integrative Zoology , Department of Evolutionary Biology , University of Vienna , Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bf2d6f3a34de",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bulgaria?",
+      "evidence": {
+        "institution_id": "I2972652528",
+        "institution_name": "FHNW University of Applied Sciences and Arts Northwestern Switzerland",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Bulgaria\"",
+          "author country BG"
+        ],
+        "affiliation_examples": [
+          "Centre For Cleantech And Biomass Resource Efficiency, Agricultural University, 12 Mendeleev Boulevard, 4000 Plovdiv, Bulgaria",
+          "Centre for Cleantech and Biomass Resource Efficiency, Agricultural University, 12 Mendeleev Boulevard, 4000 Plovdiv, Bulgaria",
+          "Institute for Biomass and Resource Efficiency, University of Applied Sciences Northwestern Switzerland, 5210 Klosterzelgstrasse 2, 5210 Windisch, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a45f5e892f37",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bulgaria?",
+      "evidence": {
+        "institution_id": "I171241948",
+        "institution_name": "Moscow Power Engineering Institute",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Bulgaria\"",
+          "author country BG"
+        ],
+        "affiliation_examples": [
+          "National Military University, Veliko Tarnovo, Bulgaria,",
+          "National Research University \"Moscow Power Engineering Institute\", Moscow, Russia,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-756be7439b2a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bulgaria?",
+      "evidence": {
+        "institution_id": "I4210165932",
+        "institution_name": "Giustino Fortunato University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Bulgaria\"",
+          "author country BG"
+        ],
+        "affiliation_examples": [
+          "Faculty of Transport Sciences and Technologies, University of Study “Giustino Fortunato”, Via Raffaele Delcogliano 12, 82100 Benevento, Italy",
+          "Open Laboratory on Experimental Micro and Nano Mechanics (OLEM), Institute of Mechanics, Bulgarian Academy of Sciences, Acad. G. Bonchev Str., Block 4, 1113 Sof"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a4961116381e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bulgaria?",
+      "evidence": {
+        "institution_id": "I207624831",
+        "institution_name": "Slovak Academy of Sciences",
+        "works": 2,
+        "signals": [
+          "author country BG"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0a1dd2612a09",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bulgaria?",
+      "evidence": {
+        "institution_id": "I1319328641",
+        "institution_name": "British Antarctic Survey",
+        "works": 1,
+        "signals": [
+          "author country BG"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a481558ed4e5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bulgaria?",
+      "evidence": {
+        "institution_id": "I4210086403",
+        "institution_name": "Polymer Institute of the Slovak Academy of Sciences",
+        "works": 1,
+        "signals": [
+          "author country BG"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d702c52a52c6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bulgaria?",
+      "evidence": {
+        "institution_id": "I4210101167",
+        "institution_name": "Institute of Oceanology",
+        "works": 1,
+        "signals": [
+          "author country BG"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-453ddaf9bb70",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bulgaria?",
+      "evidence": {
+        "institution_id": "I4210131959",
+        "institution_name": "National Research Centre",
+        "works": 1,
+        "signals": [
+          "author country BG"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-60d1314713b9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bulgaria?",
+      "evidence": {
+        "institution_id": "I4210143517",
+        "institution_name": "National Water Research Center",
+        "works": 1,
+        "signals": [
+          "author country BG"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3ff4dbf0eed5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Bulgaria?",
+      "evidence": {
+        "institution_id": "I63216439",
+        "institution_name": "Toyama Prefectural University",
+        "works": 1,
+        "signals": [
+          "author country BG"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dc075a0ae63b",
+      "kind": "institution_type",
+      "question": "Is this institution's type right?",
+      "evidence": {
+        "institution_id": "I4210145716",
+        "institution_name": "IDEAconsult",
+        "works": 4
+      },
+      "current_value": "other",
+      "options": [
+        "education",
+        "government",
+        "nonprofit",
+        "facility",
+        "company",
+        "healthcare",
+        "archive",
+        "other",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-494c151014d8",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2596084538",
+        "title": "Hydrosphere pollution with plastic waste – from human for humans",
+        "language": "bg"
+      },
+      "current_value": "language bg",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,449 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-11-29T10:48:03Z",
+  "region": "congo",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 19,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 19,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-7bb5affed915",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Congo?",
+      "evidence": {
+        "institution_id": "I34942010",
+        "institution_name": "University of Kinshasa",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Congo\""
+        ],
+        "affiliation_examples": [
+          "Center of Excellence in Chemical, Biological, Radiological, and Nuclear (CoE-CBRN) , Kinshasa , Democratic Republic of Congo",
+          "Department of Biology , Faculty of Science , University of Kinshasa , Kinshasa , Democratic Republic of the Congo",
+          "Department of Chemistry and Industry, Faculty of Science and Technology, University of Kinshasa , Kinshasa, Democratic Republic of the Congo"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f9dafb57a044",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Congo?",
+      "evidence": {
+        "institution_id": "I4210125530",
+        "institution_name": "Université Evangélique en Afrique",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Congo\""
+        ],
+        "affiliation_examples": [
+          "Animal Sciences, Université Évangélique en Afrique, P.O. BOX 3323, Bukavu, Democratic Republic of Congo",
+          "Environmental Economics, Université Évangélique en Afrique, P.O. BOX 3323, Bukavu, Democratic Republic of Congo",
+          "Université Evangélique en Afrique, Democratic Republic of Congo"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-59467de2414d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Congo?",
+      "evidence": {
+        "institution_id": "I4405261141",
+        "institution_name": "Institut Facultaire des sciences Agronomiques de Yangambi",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Congo\""
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry and Agricultural Industries Institut Facultaire des Sciences Agronomiques de Yangambi (IFA‐Yangambi) BP 1232 Kisangani Democratic Republ",
+          "Department of Chemistry and Agricultural Industries, Program of Analytical Chemistry Applied to Waste Technologies, Faculty Institute of Agronomic Sciences (IFA",
+          "Joint Research and Innovation Unit in Agronomic Sciences and Transformation Processes (UMRI SAPT), Laboratory of Industrial Processes of Synthesis, Environment"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9f9aabc61a75",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Congo?",
+      "evidence": {
+        "institution_id": "I4405263160",
+        "institution_name": "Institut Supérieur des Techniques Médicales de Bukavu",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Congo\""
+        ],
+        "affiliation_examples": [
+          "Department of Food Science, Nutrition and Dietetics, Institut Supérieur Des Techniques Médicales de Bukavu, ISTM-Bukavu, South Kivu Province, Democratic Republi",
+          "Department of Food Science, Nutrition and Dietetics, Institut Supérieur des Techniques Médicales de Bukavu, ISTM-Bukavu, Bukavu, Democratic Republic of Congo",
+          "Unit of Maternal and Child Health, Global Health & Infectious Diseases Research Center (GHIDRC), ISTM-Bukavu, South Kivu Province, Democratic Republic of Congo"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-311236933321",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Congo?",
+      "evidence": {
+        "institution_id": "I134231150",
+        "institution_name": "University of Lubumbashi",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Congo\""
+        ],
+        "affiliation_examples": [
+          "Department of Electromechanics, Faculty of Polytechnics, University of Lubumbashi, Lubumbashi, Democratic Republic of Congo",
+          "Department of Metallurgy and Materials, Faculty of Polytechnics, University of Lubumbashi, Lubumbashi, Democratic Republic of Congo"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-466f12bb2bba",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Congo?",
+      "evidence": {
+        "institution_id": "I203238179",
+        "institution_name": "Rhodes University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Congo\""
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Faculty of Sciences , Rhodes University , Makhanda , Republic of South Africa",
+          "Department of Chemistry, Faculty of Sciences , University of Kinshasa , Kinshasa , Democratic Republic of Congo",
+          "Research Center for Theoretical Chemistry and Physics in Central Africa, Faculty of Science , University of Kinshasa , Kinshasa , Democratic Republic of Congo"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-98d034f4b5a8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Congo?",
+      "evidence": {
+        "institution_id": "I4210095543",
+        "institution_name": "Institut Supérieur de Développement Rural",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Congo\""
+        ],
+        "affiliation_examples": [
+          "Regional Planning Department, Institut Supérieur de Développement Rural de Bukavu, Bukavu, RD Congo",
+          "Social Organization Department, Institut Supérieur de Développement Rural de Bukavu, Bukavu, RD Congo"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c225b458fb55",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Congo?",
+      "evidence": {
+        "institution_id": "I4210099197",
+        "institution_name": "Institut Supérieur Pédagogique de Bukavu",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Congo\""
+        ],
+        "affiliation_examples": [
+          "Biology Department Centre de Recherche en Hydrobiologie (CRH) Uvira Democratic Republic of the Congo",
+          "Biology Department, Institut Supérieur Pédagogique (ISP) Unité d'Enseignement et de Recherche en Hydrobiologie Appliquée (UERHA) Bukavu Democratic Republic of t",
+          "Centre of Research in Biodiversity, Ecology, Evolution and Conservation Bukavu Democratic Republic of the Congo"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9c26b89b5337",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Congo?",
+      "evidence": {
+        "institution_id": "I4210105117",
+        "institution_name": "Institut Supérieur de Technique Médicale",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Congo\""
+        ],
+        "affiliation_examples": [
+          "Department of Food Science, Nutrition and Dietetics, Institut Supérieur des Techniques Médicales de Bukavu, ISTM-Bukavu, Bukavu, Democratic Republic of Congo",
+          "Unit of Maternal and Child health, Global Health & Infectious Diseases Research Center (GHIDRC), ISTM-Bukavu, Bukavu, Democratic Republic of Congo"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d12adedc85d9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Congo?",
+      "evidence": {
+        "institution_id": "I4210122770",
+        "institution_name": "Université Officielle de Bukavu",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Congo\""
+        ],
+        "affiliation_examples": [
+          "Clinic department, University of Cinquantenaire (Uni50-Lwiro), RD, Congo",
+          "Department of Biology, State University of Bukavu (UOB), PO: 570 / Bukavu, RD, Congo"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9cd4cd599921",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Congo?",
+      "evidence": {
+        "institution_id": "I4210124924",
+        "institution_name": "Université Catholique de Bukavu",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Congo\""
+        ],
+        "affiliation_examples": [
+          "Faculty of Economics and Management Sciences, Université Catholique de Bukavu, Bukavu, RD Congo"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9c54d2329e17",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Congo?",
+      "evidence": {
+        "institution_id": "I4210136418",
+        "institution_name": "Institut National Polytechnique Félix Houphouët-Boigny",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Congo\""
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry and Agricultural Industries Institut Facultaire des Sciences Agronomiques de Yangambi (IFA‐Yangambi) BP 1232 Kisangani Democratic Republ",
+          "Joint Research and Innovation Unit in Agronomic Sciences and Transformation Processes (UMRI SAPT), Laboratory of Industrial Processes of Synthesis, Environment"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-10efdb3a4590",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Congo?",
+      "evidence": {
+        "institution_id": "I63445334",
+        "institution_name": "Université de Kisangani",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Congo\""
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Faculty of Natural Sciences and Biotechnology, University of Kisangani, Kisangani, DR Congo",
+          "Laboratory of Genetics and Plant Breeding (LGAP), Sustainable Plant Production, Faculty Institute of Agronomic Sciences (IFA) of Yangambi, Kisangani, Democratic",
+          "Laboratory of Landscape Ecology and Tropical Forestry (LEPAFORT), Faculty Institute of Agronomic Sciences (IFA) of Yangambi, Kisangani, Democratic Republic of C"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a0164a83b81f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Congo?",
+      "evidence": {
+        "institution_id": "I1306264927",
+        "institution_name": "Institut de Recherche pour le Développement",
+        "works": 1,
+        "signals": [
+          "author country CG"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a7fd91f58b10",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Congo?",
+      "evidence": {
+        "institution_id": "I25112270",
+        "institution_name": "Universidade Federal de Pernambuco",
+        "works": 1,
+        "signals": [
+          "author country CG"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-917129f763cc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Congo?",
+      "evidence": {
+        "institution_id": "I4210107956",
+        "institution_name": "Institut de Recherche pour le Développement",
+        "works": 1,
+        "signals": [
+          "author country CG"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-26e0de736936",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Congo?",
+      "evidence": {
+        "institution_id": "I4210108561",
+        "institution_name": "Institut de Recherche pour le Développement",
+        "works": 1,
+        "signals": [
+          "author country CG"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-28f88c7e1274",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Congo?",
+      "evidence": {
+        "institution_id": "I4210134548",
+        "institution_name": "Institut de Recherche pour le Développement",
+        "works": 1,
+        "signals": [
+          "author country CG"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ba7d3c190d8f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Congo?",
+      "evidence": {
+        "institution_id": "I4210166444",
+        "institution_name": "Institut de Recherche pour le Développement",
+        "works": 1,
+        "signals": [
+          "author country CG"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

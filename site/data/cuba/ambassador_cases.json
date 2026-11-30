@@ -1,0 +1,283 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-11-29T10:55:19Z",
+  "region": "cuba",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 8,
+    "institution_type": 0,
+    "local_language_relevance": 5,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 8,
+    "institution_type": 0,
+    "local_language_relevance": 5,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-b9f34f122f0b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cuba?",
+      "evidence": {
+        "institution_id": "I39147953",
+        "institution_name": "Universidad de Cádiz",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Cuba\"",
+          "author country CU"
+        ],
+        "affiliation_examples": [
+          "Department of Analytical Chemistry, Faculty of Marine and Environmental Sciences, University of Cádiz, 11510, Puerto Real, Cádiz, Spain; Institute of Sciences a"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a390460da36d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cuba?",
+      "evidence": {
+        "institution_id": "I1281029379",
+        "institution_name": "International Atomic Energy Agency",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Cuba\""
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a338513cb712",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cuba?",
+      "evidence": {
+        "institution_id": "I4210099501",
+        "institution_name": "International Atomic Energy Agency",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Cuba\""
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-00d7d1d74f79",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cuba?",
+      "evidence": {
+        "institution_id": "I4210112678",
+        "institution_name": "Universidad de la Costa",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Cuba\"",
+          "author country CU"
+        ],
+        "affiliation_examples": [
+          "Centro de Estudios Multidisciplinarios en Zonas Costeras, Universidad de Oriente, Cuba",
+          "Grupo GESSA, Universidad de La Costa, Colombia",
+          "Grupo GESSA, Universidad de La Costa, Colombia; Centro de Estudios Multidisciplinarios en Zonas Costeras, Universidad de Oriente, Cuba"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1ab6ddae1763",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cuba?",
+      "evidence": {
+        "institution_id": "I31590910",
+        "institution_name": "Jianghan University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Cuba\""
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fdc80be1102a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cuba?",
+      "evidence": {
+        "institution_id": "I52354020",
+        "institution_name": "University of Almería",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Cuba\"",
+          "author country CU"
+        ],
+        "affiliation_examples": [
+          "CECOUAL Scientific Collection Centre, University of Almería Almería Spain",
+          "CEIMAR Marine Campus of International Excellence, UAL‐UCA Almeria Spain",
+          "Universidad Central “Marta Abreu de las Villas” Santa Clara Cuba"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-101f7454e915",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cuba?",
+      "evidence": {
+        "institution_id": "I88155538",
+        "institution_name": "Universidad de Navarra",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Cuba\""
+        ],
+        "affiliation_examples": [
+          "Center for Environmental Studies of Cienfuegos (CEAC), AP 5. Ciudad Nuclear, CP 59350, Cienfuegos, Cuba",
+          "University of Navarra, BIOMA Institute for Biodiversity and the Environment, Irunlarrea 1, 31008, Pamplona, Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f05b7714e04b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cuba?",
+      "evidence": {
+        "institution_id": "I91071751",
+        "institution_name": "Universidad Metropolitana",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Cuba\"",
+          "author country CU"
+        ],
+        "affiliation_examples": [
+          "Convenio Universidad Metropolitana del Ecuador- Universidad de Cienfuegos “Carlos Rafael Rodríguez”, Cuba"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2ace814495e4",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3029505512",
+        "title": "Caracterización en cultura medio ambiental de las bananeras en la provincia de El Oro",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-61b3fe968e60",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7213938168",
+        "title": "Emprendimiento sostenible en la transformación del plástico: Estrategias para impulsar la innovación y la competitividad en Cuba",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7c7aea9ff63d",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7217031242",
+        "title": "Mejoras en el desempeño en economía circular en el reciclaje de PET en Cuba / Improvements in circular economy performance in PET recycling in Cuba.",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1aa41a6f1530",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7217494773",
+        "title": "Metodología para evaluar el desempeño en economía circular en el reciclaje de PET en Cuba / (Methodology for evaluating performance in the circular economy in PET recycling in Cuba)",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fe71b80ac96e",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7217556908",
+        "title": "PROPUESTA DE MEDIDAS DE PRODUCCIONES MÁS LIMPIAS PARA EL PROCESO DE TEÑIDO EN LA TEXTILERA \"DESEMBARCO DEL GRANMA\"",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

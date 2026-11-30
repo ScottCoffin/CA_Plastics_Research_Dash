@@ -1,0 +1,648 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "cameroon",
+  "name": "Cameroon",
+  "iso": "CM",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 53,
+    "first_year": 2019,
+    "last_complete_year": 2025,
+    "works_with_pmid": 8
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1971,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1972,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1973,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1974,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1975,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1976,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1977,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1978,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1979,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1980,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1981,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1982,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1983,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1984,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1985,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1986,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1987,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1988,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1989,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1990,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1991,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1992,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1993,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1994,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1995,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1996,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1997,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1998,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1999,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2000,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2001,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2002,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2003,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2004,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2005,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2006,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2007,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2008,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2009,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2010,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2011,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2012,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2013,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2014,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2015,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2016,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2017,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2018,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2019,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2020,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2021,
+      "count": 5,
+      "partial": false
+    },
+    {
+      "year": 2022,
+      "count": 5,
+      "partial": false
+    },
+    {
+      "year": 2023,
+      "count": 8,
+      "partial": false
+    },
+    {
+      "year": 2024,
+      "count": 8,
+      "partial": false
+    },
+    {
+      "year": 2025,
+      "count": 15,
+      "partial": false
+    },
+    {
+      "year": 2026,
+      "count": 10,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 14
+    },
+    {
+      "id": "T14179",
+      "name": "Waste Management and Recycling",
+      "count": 5
+    },
+    {
+      "id": "T11108",
+      "name": "Municipal Solid Waste Management",
+      "count": 4
+    },
+    {
+      "id": "T10264",
+      "name": "Asphalt Pavement Performance Evaluation",
+      "count": 3
+    },
+    {
+      "id": "T10488",
+      "name": "Nanocomposite Films for Food Packaging",
+      "count": 3
+    },
+    {
+      "id": "T11672",
+      "name": "Recycling and utilization of industrial and municipal waste in materials production",
+      "count": 3
+    },
+    {
+      "id": "T10513",
+      "name": "Natural Fiber Reinforced Composites",
+      "count": 2
+    },
+    {
+      "id": "T10661",
+      "name": "biodegradable polymer synthesis and properties",
+      "count": 2
+    },
+    {
+      "id": "T10686",
+      "name": "Effects and risks of endocrine disrupting chemicals",
+      "count": 2
+    },
+    {
+      "id": "T10687",
+      "name": "Innovative concrete reinforcement materials",
+      "count": 2
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I163423212",
+      "name": "University of Douala",
+      "ror": "https://ror.org/02zr5jr81",
+      "type": "education",
+      "works": 15
+    },
+    {
+      "id": "I213072177",
+      "name": "University of Maroua",
+      "ror": "https://ror.org/051sa4h84",
+      "type": "education",
+      "works": 11
+    },
+    {
+      "id": "I1331070479",
+      "name": "Université de Yaoundé I",
+      "ror": "https://ror.org/022zbs961",
+      "type": "education",
+      "works": 10
+    },
+    {
+      "id": "I144693123",
+      "name": "University of Buea",
+      "ror": "https://ror.org/041kdhz15",
+      "type": "education",
+      "works": 10
+    },
+    {
+      "id": "I263774594",
+      "name": "University of Bamenda",
+      "ror": "https://ror.org/031ahrf94",
+      "type": "education",
+      "works": 8
+    },
+    {
+      "id": "I59196294",
+      "name": "University of Ngaoundéré",
+      "ror": "https://ror.org/03gq1d339",
+      "type": "education",
+      "works": 8
+    },
+    {
+      "id": "I178331978",
+      "name": "Université de Dschang",
+      "ror": "https://ror.org/0566t4z20",
+      "type": "education",
+      "works": 3
+    },
+    {
+      "id": "I4210123911",
+      "name": "Institut de Recherches Géologiques et Minières",
+      "ror": "https://ror.org/02hz8mm45",
+      "type": "facility",
+      "works": 3
+    },
+    {
+      "id": "I4210131099",
+      "name": "Institut de Recherche Agricole pour le Développement",
+      "ror": "https://ror.org/03a872012",
+      "type": "facility",
+      "works": 3
+    },
+    {
+      "id": "I4210114134",
+      "name": "Centre Pasteur du Cameroun",
+      "ror": "https://ror.org/0259hk390",
+      "type": "facility",
+      "works": 2
+    },
+    {
+      "id": "I4210149531",
+      "name": "National Advanced School of Public Works",
+      "ror": "https://ror.org/05p811391",
+      "type": "education",
+      "works": 2
+    },
+    {
+      "id": "I4400600960",
+      "name": "Université de Yaoundé II",
+      "ror": "https://ror.org/0479azd18",
+      "type": "education",
+      "works": 2
+    },
+    {
+      "id": "I4405260516",
+      "name": "Université d’Ébolowa",
+      "ror": "https://ror.org/03w2gk930",
+      "type": "education",
+      "works": 2
+    },
+    {
+      "id": "I4210113074",
+      "name": "Cameroon Baptist Convention Health Services",
+      "ror": "https://ror.org/025fpk195",
+      "type": "healthcare",
+      "works": 1
+    },
+    {
+      "id": "I4210127036",
+      "name": "National Committee for the Development of Technologies",
+      "ror": "https://ror.org/037f3w245",
+      "type": "facility",
+      "works": 1
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5117776437",
+      "name": "Eric Ndumbe Esongami",
+      "works": 5
+    },
+    {
+      "id": "A5089626548",
+      "name": "Veronica Ebot Manga",
+      "works": 4
+    },
+    {
+      "id": "A5014048898",
+      "name": "Josepha Tendo Foba",
+      "works": 3
+    },
+    {
+      "id": "A5008892710",
+      "name": "Lawrence Oben Mbeng",
+      "works": 2
+    },
+    {
+      "id": "A5026976019",
+      "name": "Gideon Fosoh Ngwome",
+      "works": 2
+    },
+    {
+      "id": "A5031615999",
+      "name": "Wilson Y. Fantong",
+      "works": 2
+    },
+    {
+      "id": "A5038408075",
+      "name": "Sylvie Ntyam epse Ondo",
+      "works": 2
+    },
+    {
+      "id": "A5061431729",
+      "name": "Martial Aimé Kuété",
+      "works": 2
+    },
+    {
+      "id": "A5066220046",
+      "name": "Maurice Kor Ndikontar",
+      "works": 2
+    },
+    {
+      "id": "A5083451505",
+      "name": "Mbanam Bambot Valentine",
+      "works": 2
+    },
+    {
+      "id": "A5087144913",
+      "name": "Paul Nestor Djomou Djonga",
+      "works": 2
+    },
+    {
+      "id": "A5102831634",
+      "name": "David Mboglen",
+      "works": 2
+    },
+    {
+      "id": "A5000338136",
+      "name": "Kevin Djatsa Nguedia",
+      "works": 1
+    },
+    {
+      "id": "A5000905001",
+      "name": "Joël Placide Kouer",
+      "works": 1
+    },
+    {
+      "id": "A5002724257",
+      "name": "Paul Alain Nana",
+      "works": 1
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "FR",
+      "name": "France",
+      "works": 5
+    },
+    {
+      "iso": "CN",
+      "name": "China",
+      "works": 4
+    },
+    {
+      "iso": "US",
+      "name": "United States",
+      "works": 3
+    },
+    {
+      "iso": "ZA",
+      "name": "South Africa",
+      "works": 3
+    },
+    {
+      "iso": "BE",
+      "name": "Belgium",
+      "works": 2
+    },
+    {
+      "iso": "EG",
+      "name": "Egypt",
+      "works": 2
+    },
+    {
+      "iso": "JP",
+      "name": "Japan",
+      "works": 2
+    },
+    {
+      "iso": "KW",
+      "name": "Kuwait",
+      "works": 2
+    },
+    {
+      "iso": "NG",
+      "name": "Nigeria",
+      "works": 2
+    },
+    {
+      "iso": "CD",
+      "name": "DR Congo",
+      "works": 1
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in Cameroon.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Cameroon can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in Cameroon.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Cameroon can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in Cameroon.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Cameroon can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in Cameroon.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Cameroon can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from Cameroon beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Cameroon can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in Cameroon.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Cameroon can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}

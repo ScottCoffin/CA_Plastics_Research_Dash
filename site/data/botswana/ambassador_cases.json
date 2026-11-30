@@ -1,0 +1,194 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-11-29T10:11:13Z",
+  "region": "botswana",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 7,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 7,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-1da7e66eb77f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Botswana?",
+      "evidence": {
+        "institution_id": "I24027795",
+        "institution_name": "University of Johannesburg",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"Botswana\"",
+          "author country BW"
+        ],
+        "affiliation_examples": [
+          "Botswana International University of Science and Technology, Department of Chemical, Materials and Metallurgical Engineering, Palapye, 00000, Botswana",
+          "Botswana International University of Science and Technology,Department of Chemical, Materials and Metallurgical Engineering,Palapye,Botswana,00000",
+          "Department of Chemical Engineering Technology, University of Johannesburg, Johannesburg 2001, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-36b173392ce4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Botswana?",
+      "evidence": {
+        "institution_id": "I165390105",
+        "institution_name": "University of South Africa",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Botswana\"",
+          "author country BW"
+        ],
+        "affiliation_examples": [
+          "Botswana Institute for Technology Research and Innovation (BITRI), Private Bag 0082, Gaborone, Botswana",
+          "Department of Chemical Engineering, University of South Africa, P/Bag X6, Florida, Johannesburg, 1710, South Africa",
+          "Department of Chemical and Forensic Sciences, Botswana International University of Science and Technology, Palapye, Botswana"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3cada258f075",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Botswana?",
+      "evidence": {
+        "institution_id": "I11662577",
+        "institution_name": "Monash University Malaysia",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Botswana\"",
+          "author country BW"
+        ],
+        "affiliation_examples": [
+          "Department of Biological Sciences and Biotechnology, Botswana International University of Science and Technology, Palapye, Botswana",
+          "Department of Biological Sciences and Biotechnology, Botswana International University of Science and Technology, Palapye, Botswana; School of Science, Monash U",
+          "School of Science, Monash University Malaysia, 47500 Bandar Sunway, Selangor Darul Ehsan, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7048e02ed61e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Botswana?",
+      "evidence": {
+        "institution_id": "I1283339181",
+        "institution_name": "Japan International Cooperation Agency",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Botswana\""
+        ],
+        "affiliation_examples": [
+          "Faculty of Agriculture, Tottori University, 4–101 Koyama-cho, Tottori, 680-0945, Japan",
+          "Faculty of Agriculture, University of the Ryukyus, 1 Senbaru, Nishihara-cho, Nakagami-gun, Okinawa, 903–900213, Japan",
+          "JICA/JOCV Botswana Office, Private Bag 00369, Gaborone, Botswana"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6609b446b726",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Botswana?",
+      "evidence": {
+        "institution_id": "I32915989",
+        "institution_name": "University of the Ryukyus",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Botswana\""
+        ],
+        "affiliation_examples": [
+          "Faculty of Agriculture, University of the Ryukyus, 1 Senbaru, Nishihara-cho, Nakagami-gun, Okinawa, 903–900213, Japan",
+          "JICA/JOCV Botswana Office, Private Bag 00369, Gaborone, Botswana"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-573554ab0cf7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Botswana?",
+      "evidence": {
+        "institution_id": "I4405262904",
+        "institution_name": "Japan Overseas Cooperative Association",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Botswana\""
+        ],
+        "affiliation_examples": [
+          "JICA/JOCV Botswana Office, Private Bag 00369, Gaborone, Botswana",
+          "Japan Overseas Cooperative Association, 5th Floor, Nihon Seimei Ichibancho bldg., 23–3 Ichiban-cho, Chiyoda, Tokyo, 102-0082, Japan",
+          "United Graduate School of Agricultural Sciences, Tottori University, 4–101, Koyama-Minami, Tottori, 680-8553, Japan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-66040138d792",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Botswana?",
+      "evidence": {
+        "institution_id": "I4588055",
+        "institution_name": "Tottori University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Botswana\""
+        ],
+        "affiliation_examples": [
+          "Faculty of Agriculture, Tottori University, 4–101 Koyama-cho, Tottori, 680-0945, Japan",
+          "JICA/JOCV Botswana Office, Private Bag 00369, Gaborone, Botswana",
+          "Japan Overseas Cooperative Association, 5th Floor, Nihon Seimei Ichibancho bldg., 23–3 Ichiban-cho, Chiyoda, Tokyo, 102-0082, Japan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-11-29T11:39:03Z",
+  "region": "gabon",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 4,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 4,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-d4350f43243d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Gabon?",
+      "evidence": {
+        "institution_id": "I1294671590",
+        "institution_name": "Centre National de la Recherche Scientifique",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Gabon\""
+        ],
+        "affiliation_examples": [
+          "Laboratoire d'Hydrologie et d'Ichtyologie, IRAF, CENAREST, Libreville, Gabon",
+          "University of Brest, CNRS, IRD, Ifremer, LEMAR, F-29280 Plouzane, France",
+          "University of Brest, CNRS, IRD, Ifremer, LEMAR, F-29280 Plouzane, France; Laboratoire d'Hydrologie et d'Ichtyologie, IRAF, CENAREST, Libreville, Gabon"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-175a1b17c17b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Gabon?",
+      "evidence": {
+        "institution_id": "I154202486",
+        "institution_name": "Ifremer",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Gabon\""
+        ],
+        "affiliation_examples": [
+          "Laboratoire d'Hydrologie et d'Ichtyologie, IRAF, CENAREST, Libreville, Gabon",
+          "University of Brest, CNRS, IRD, Ifremer, LEMAR, F-29280 Plouzane, France",
+          "University of Brest, CNRS, IRD, Ifremer, LEMAR, F-29280 Plouzane, France; Laboratoire d'Hydrologie et d'Ichtyologie, IRAF, CENAREST, Libreville, Gabon"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-684b8fbe9077",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Gabon?",
+      "evidence": {
+        "institution_id": "I4210162872",
+        "institution_name": "Laboratoire des Sciences de l'Environnement Marin",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Gabon\""
+        ],
+        "affiliation_examples": [
+          "Laboratoire d'Hydrologie et d'Ichtyologie, IRAF, CENAREST, Libreville, Gabon",
+          "University of Brest, CNRS, IRD, Ifremer, LEMAR, F-29280 Plouzane, France",
+          "University of Brest, CNRS, IRD, Ifremer, LEMAR, F-29280 Plouzane, France; Laboratoire d'Hydrologie et d'Ichtyologie, IRAF, CENAREST, Libreville, Gabon"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-328ae1a3cf74",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Gabon?",
+      "evidence": {
+        "institution_id": "I4210166444",
+        "institution_name": "Institut de Recherche pour le Développement",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Gabon\""
+        ],
+        "affiliation_examples": [
+          "Laboratoire d'Hydrologie et d'Ichtyologie, IRAF, CENAREST, Libreville, Gabon",
+          "University of Brest, CNRS, IRD, Ifremer, LEMAR, F-29280 Plouzane, France",
+          "University of Brest, CNRS, IRD, Ifremer, LEMAR, F-29280 Plouzane, France; Laboratoire d'Hydrologie et d'Ichtyologie, IRAF, CENAREST, Libreville, Gabon"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

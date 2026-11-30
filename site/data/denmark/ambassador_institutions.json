@@ -1,0 +1,247 @@
+{
+  "schema": "amb-v1",
+  "generated_at": "2026-11-29T11:03:15Z",
+  "region": "denmark",
+  "rule": "An institution is eligible when at least 3 plastics works in this region's corpus have an author at it, and its OpenAlex type is education, government, nonprofit or facility. Domains come from the institution's homepage and ROR website, reduced to the registrable domain (the last two labels, or three under a two-level suffix such as ca.gov); subdomains are accepted. Free-mail and generic domains are never listed. Owner overrides add or remove domains. An institution with no known domain is listed with needs_domain true. An institution an owner or region lead approved as a proposal is listed with its domain, without the works minimum (source approved_proposal).",
+  "min_works": 3,
+  "eligible_types": [
+    "education",
+    "government",
+    "nonprofit",
+    "facility"
+  ],
+  "trusted_email_suffixes": [],
+  "institutions": [
+    {
+      "id": "I96673099",
+      "name": "Technical University of Denmark",
+      "type": "education",
+      "works": 417,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04qtj9h94",
+      "acronyms": [
+        "DTU",
+        "QSA"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I204337017",
+      "name": "Aarhus University",
+      "type": "education",
+      "works": 280,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01aj84f44",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I891191580",
+      "name": "Aalborg University",
+      "type": "education",
+      "works": 209,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04m5j1k67",
+      "acronyms": [
+        "AAU"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I124055696",
+      "name": "University of Copenhagen",
+      "type": "education",
+      "works": 162,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/035b05819",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I177969490",
+      "name": "University of Southern Denmark",
+      "type": "education",
+      "works": 113,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03yrrjy16",
+      "acronyms": [
+        "SDU"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I107707843",
+      "name": "Roskilde University",
+      "type": "education",
+      "works": 104,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/014axpa37",
+      "acronyms": [
+        "RUC"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I2801134892",
+      "name": "Novo Nordisk Foundation",
+      "type": "facility",
+      "works": 19,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04txyc737",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I2801979204",
+      "name": "Geological Survey of Denmark and Greenland",
+      "type": "facility",
+      "works": 17,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01b40r146",
+      "acronyms": [
+        "GEUS"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I32686375",
+      "name": "Danish Meteorological Institute",
+      "type": "facility",
+      "works": 15,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/020m6x732",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I3019169596",
+      "name": "Danish Technological Institute",
+      "type": "nonprofit",
+      "works": 11,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00n87rr37",
+      "acronyms": [
+        "DTI"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I180519160",
+      "name": "Copenhagen Business School",
+      "type": "education",
+      "works": 9,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04sppb023",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405270011",
+      "name": "Aarhus University Centre for Water Technology",
+      "type": "facility",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05wmy4m56",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I84560040",
+      "name": "European Environment Agency",
+      "type": "government",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02k4b9v70",
+      "acronyms": [
+        "EEA"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210134815",
+      "name": "National Research Centre for the Working Environment",
+      "type": "government",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03f61zm76",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I2800060819",
+      "name": "Carlsberg Laboratory",
+      "type": "facility",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/055hfb865",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I69601649",
+      "name": "VIA University College",
+      "type": "education",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04ctbxy49",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405269270",
+      "name": "Aarhus Institute of Advanced Studies",
+      "type": "facility",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03m42ee08",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210132186",
+      "name": "Environmental Protection Agency",
+      "type": "government",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03fkcxa91",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    }
+  ]
+}

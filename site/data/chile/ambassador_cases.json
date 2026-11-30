@@ -1,0 +1,3177 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-11-29T10:35:27Z",
+  "region": "chile",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 121,
+    "institution_type": 1,
+    "local_language_relevance": 13,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 121,
+    "institution_type": 1,
+    "local_language_relevance": 13,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-304fc9e98132",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I123044942",
+        "institution_name": "Universitat Autònoma de Barcelona",
+        "works": 32,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Facultad de Recursos Naturales Renovables, Universidad Arturo Prat, Iquique 101000, Chile",
+          "Facultad de Recursos Naturales Renovables, Universidad Arturo Prat, Iquique 1100000, Chile",
+          "Facultad de Recursos Naturales Renovables, Universidad Arturo Prat, Iquique 1111100, Chile"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bfac2e32a81e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I52218309",
+        "institution_name": "Smithsonian Environmental Research Center",
+        "works": 30,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Center for Ecology and Sustainable Management of Oceanic Island (ESMOI), Coquimbo, Chile",
+          "Center for Ecology and Sustainable Management of Oceanic Islands (ESMOI) Coquimbo Chile",
+          "Center of Ecology and Sustainable Management of Oceanic Island (ESMOI) Coquimbo Chile"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3586e5e8ce7d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I1294671590",
+        "institution_name": "Centre National de la Recherche Scientifique",
+        "works": 21,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "CNRS, Laboratoire d'Océanographie Microbienne, Observatoire Océanologique Sorbonne Université Banyuls/mer France",
+          "COPAS Sur‐Austral, Departamento de Oceanografía Universidad de Concepción Concepción Chile",
+          "Centro IDEAL Universidad Austral de Chile Valdivia Chile"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f7a1944abca8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I21449261",
+        "institution_name": "Masaryk University",
+        "works": 21,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Chile",
+          "Concepción",
+          "Facultad de Ciencias"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a4a5cce63f51",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I4210113999",
+        "institution_name": "RECETOX",
+        "works": 20,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Chile",
+          "Concepción",
+          "Facultad de Ciencias"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-133a673c7b87",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I4210085968",
+        "institution_name": "Leibniz Institute for Science and Mathematics Education",
+        "works": 17,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Departamento de Biología Marina, Facultad de Ciencias del Mar, Universidad Católica del Norte, Coquimbo, Chile",
+          "Facultad Ciencias Del Mar, Universidad Católica Del Norte, Larrondo 1281, Coquimbo, 1781421, Chile",
+          "Facultad de Ciencias del Mar , Universidad Católica del Norte , Coquimbo , Chile"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c691775b3e97",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I102064193",
+        "institution_name": "University of Siena",
+        "works": 16,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Anillo en Ciencia y Tecnología Antártica POLARIX, Chile",
+          "Centro GEMA (Genómica, Ecología y Medio Ambiente), Universidad Mayor, Huechuraba, Santiago 8580000, Chile",
+          "Department of Physical, Earth and Environmental Sciences, University of Siena, 53100, Italy,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4e13ba143903",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I23923803",
+        "institution_name": "University of Exeter",
+        "works": 16,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "College of Life and Environmental Sciences: Biosciences, Geoffrey Pope Building, University of Exeter, Stocker Road, Exeter EX4 4QD, United Kingdom",
+          "Departamento de Zoología, Facultad de Ciencias Naturales y Oceanográficas, Universidad de Concepción, Casilla 160-C, Concepción 4070386, Chile",
+          "Departamento de Zoología, Facultad de Ciencias Naturales y Oceanográficas, Universidad de Concepción, Casilla 160-C, Concepción, 4070386, Chile"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dd7d143c570e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I913481162",
+        "institution_name": "Wageningen University & Research",
+        "works": 15,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Instituto de Investigaciones Agropecuarias, INIA La Platina, Casilla 439, Correo 3, Santiago, Chile",
+          "Soil Physics and Land Management Group, Wageningen University & Research, Droevendaalsesteeg 3, 6708PB Wageningen, The Netherlands",
+          "Soil Physics and Land Management Group, Wageningen University & Research, Droevendaalsesteeg 3, 6708PB Wageningen, the Netherlands"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6d2e0d624281",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I32021983",
+        "institution_name": "Christian-Albrechts-Universität zu Kiel",
+        "works": 13,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Departamento de Biología Marina, Facultad de Ciencias del Mar, Universidad Católica del Norte, Coquimbo, Chile",
+          "Facultad de Ciencias del Mar , Universidad Católica del Norte , Coquimbo , Chile",
+          "Facultad de Ciencias del Mar, Universidad Católica del Norte, Coquimbo, Chile"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f92012a60d8b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I85461943",
+        "institution_name": "Saveetha University",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Centro Nacional de Excelencia para la Industria de la Madera (CENAMAD), Pontificia Universidad Católica de Chile, Av. Vicuña Mackenna 4860, Santiago 8331150, Ch",
+          "Centro Nacional de Excelencia para la Industria de la Madera (CENAMAD), Pontificia Universidad Católica de Chile, Santiago 8330024, Chile",
+          "Departamento de Ingeniería Civil, Universidad de Concepción, Concepción 4070386, Chile"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-99edfaba87c2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I34403800",
+        "institution_name": "GEOMAR Helmholtz Centre for Ocean Research Kiel",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Cluster of Excellence \"The Future Ocean\", GEOMAR Helmholtz Centre of Ocean Research Kiel, Marine Ecology Department, Düsternbrooker Weg 20, 24105, Kiel, Germany",
+          "Departamento de Biología Marina, Facultad de Ciencias del Mar, Universidad Católica del Norte, Coquimbo, Chile",
+          "Departamento de Biología Marina, Universidad Católica del Norte (UCN), Coquimbo, Chile"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3a321b4f02a9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I4210088668",
+        "institution_name": "Institut National de Recherche pour l'Agriculture, l'Alimentation et l'Environnement",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Millennium Institute Biodiversity of Antarctic and Subantarctic Ecosystems (BASE), Santiago, Chile",
+          "Millennium Institute Biodiversity of Antarctic and Subantarctic Ecosystems (BASE), Santiago, Chile; Université Claude Bernard Lyon 1, UMR Ecologie Microbienne,",
+          "Université Claude Bernard Lyon 1, UMR Ecologie Microbienne, CNRS-5557, INRAE-1418, VetAgro Sup, 69280 Marcy L'Etoile, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a4d8d4de5738",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I900890020",
+        "institution_name": "University of Palermo",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Bahia Lomas Research Centre, Universidad Santo Tomás Santiago Chile",
+          "Centro Bahía Lomas, Facultad de Ciencias, Universidad Santo Tomás, Avenida Ejército Libertador 146, 837003, Santiago, Chile",
+          "Department of Science University of Rome Tre Rome Italy"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-22a77b9fb01a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I119003972",
+        "institution_name": "Roma Tre University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Bahia Lomas Research Centre, Universidad Santo Tomás Santiago Chile",
+          "Centro Bahía Lomas, Facultad de Ciencias, Universidad Santo Tomás, Avenida Ejército Libertador 146, 837003, Santiago, Chile",
+          "Department of Science University of Rome Tre Rome Italy"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0594e8d5d125",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I1319328641",
+        "institution_name": "British Antarctic Survey",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Chile\""
+        ],
+        "affiliation_examples": [
+          "British Antarctic Survey, Natural Environment Research Council, Cambridge, UK; School of Biosciences, University of Birmingham, Birmingham, UK; Department of Zo"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-25238a2df7a4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I19700959",
+        "institution_name": "Florida International University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"CHILE\"",
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Anillo en Ciencia y Tecnología Antártica POLARIX, Chile",
+          "Centro GEMA (Genómica, Ecología y Medio Ambiente), Universidad Mayor, Huechuraba, Santiago 8580000, Chile",
+          "Centro GEMA (Genómica, Ecología y Medio Ambiente), Universidad Mayor, Huechuraba, Santiago 8580000, Chile; Anillo en Ciencia y Tecnología Antártica POLARIX, Chi"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-55a51bf9d0b1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I117965899",
+        "institution_name": "University of Hawaiʻi at Mānoa",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "ANID – Millennium Science Initiative Program - Millennium Nucleus for Ecology and Sustainable Management of Oceanic Islands, Departamento de Biología Marina, Un",
+          "Hawaiʻi Institute of Marine Biology, University of Hawai‘i, Kāneʻohe, HI, USA",
+          "National Geographic Society, Pristine Seas, Washington, DC, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-682a781cd2e9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I129801699",
+        "institution_name": "University of Tasmania",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Facultad Ciencias del Mar, Universidad Católica del Norte, Larrondo 1281, Coquimbo, Chile",
+          "Institute for Marine and Antarctic Studies, University of Tasmania, Nubeena Crescent, Taroona, Tasmania 7053, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-24df5293825c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I1331384533",
+        "institution_name": "University of Hawaii System",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "ANID – Millennium Science Initiative Program - Millennium Nucleus for Ecology and Sustainable Management of Oceanic Islands, Departamento de Biología Marina, Un",
+          "Center for Ecology and Sustainable Management of Oceanic Islands (ESMOI), Departamento de Biología Marina, Facultad de Ciencias del Mar, Universidad Católica de",
+          "Hawaii Institute of Marine Biology, University of Hawaii, Kaneohe, HI, United States"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b7242a00af53",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I263512288",
+        "institution_name": "Universidad Científica del Sur",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Chile\""
+        ],
+        "affiliation_examples": [
+          "Facultad de Ciencias Veterinarias y Biológicas, Universidad Científica del Sur, Lima, Peru",
+          "Fundación Valve, Concepción, Chile",
+          "Fundación Valve, Concepción, Chile; Facultad de Ciencias Veterinarias y Biológicas, Universidad Científica del Sur, Lima, Peru"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0731369ecc77",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I40120149",
+        "institution_name": "University of Oxford",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "CABDyN Complexity Centre, University of Oxford, Oxford OX1 2JD, UK",
+          "Department of Management, Faculty of Management and Economics, University of Santiago of Chile (USACH), Avenida Libertador Bernardo O’Higgins 3363, Estación Cen",
+          "Department of Management, Faculty of Management and Economics, University of Santiago of Chile (USACH), Santiago 9170022, Chile"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-79f553f2c774",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I4210091775",
+        "institution_name": "Instituto Español de Oceanografía",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Centro Nacional Instituto Español de Oceanografía (IEO-CSIC), Spain",
+          "Centro Oceanográfico de Málaga, Instituto Español de Oceanografía, Málaga, Spain; Instituto Iberoamericano de Desarrollo Sostenible, Universidad Autónoma de Chi",
+          "Ibero-American Institute for Sustainable Development, Universidad Autónoma de Chile, Temuco 4810101, Chile"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2668fff76948",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I141816643",
+        "institution_name": "Natural Environment Research Council",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Chile\""
+        ],
+        "affiliation_examples": [
+          "British Antarctic Survey, Natural Environment Research Council, Cambridge, UK; School of Biosciences, University of Birmingham, Birmingham, UK; Department of Zo"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-270558788e56",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I180910786",
+        "institution_name": "Universidad de la República de Uruguay",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Centro de Estudios Avanzados en Zonas Áridas (CEAZA), Avenida Ossandón 877, Coquimbo, Chile",
+          "Facultad de Ciencias del Mar, Universidad Católica del Norte, Coquimbo, Chile",
+          "Facultad de Ciencias del Mar, Universidad Católica del Norte, Coquimbo, Chile; Millennium Nucleus of Ecology and Sustainable Management of Oceanic Islands (ESMO"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d2b59c998cab",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I181391015",
+        "institution_name": "Universidade Estadual de Campinas (UNICAMP)",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Mechanical Engineering School, Pontificia Universidad Católica de Valparaíso, Quilpué CP 2430000, Chile",
+          "Mechanical Engineering School, Pontificia Universidad Católica de Valparaíso, Quilpué CP 2430000, Chile; School of Mechanical Engineering, University of Campina",
+          "School of Mechanical Engineering, University of Campinas, R. Mendeleyev, 200-Cidade Universitária, Campinas-SP 13083-860, Brazil"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-86fce1653dca",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I182534213",
+        "institution_name": "Universidade do Porto",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "CEAU – Centro de Estudos de Arquitetura e Urbanismo, Faculdade de Arquitetura, Universidade do Porto Porto Portugal",
+          "Departamento de Ecología, Universidad Católica de la Santísima Concepción Concepción Chile",
+          "Faculty of Sciences of University of Porto, Alameda Monte da Virgem Vila Nova de Gaia Portugal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4bc9bd54dc38",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I198243066",
+        "institution_name": "Universidad Nacional",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6a5b14cbeaba",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I24027795",
+        "institution_name": "University of Johannesburg",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Chile\""
+        ],
+        "affiliation_examples": [
+          "British Antarctic Survey, Natural Environment Research Council, Cambridge, UK; School of Biosciences, University of Birmingham, Birmingham, UK; Department of Zo"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-335b5a261f12",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I2802326326",
+        "institution_name": "The University of Texas Rio Grande Valley",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "ANID – Millennium Science Initiative Program - Millennium Nucleus for Ecology and Sustainable Management of Oceanic Islands, Departamento de Biología Marina, Un",
+          "Ecology and Sustainable Management of Oceanic Islands, Universidad Católica del Norte, Coquimbo, Chile",
+          "Millennium Nucleus for Ecology and Sustainable Management of Oceanic Islands (ESMOI), Departamento de Biología Marina, Facultad de Ciencias del Mar, Universidad"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e0ae07f4ca0c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I39804081",
+        "institution_name": "Sorbonne Université",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "CNRS, Laboratoire d'Océanographie Microbienne, Observatoire Océanologique Sorbonne Université Banyuls/mer France",
+          "COPAS Sur‐Austral, Departamento de Oceanografía Universidad de Concepción Concepción Chile",
+          "Centro IDEAL Universidad Austral de Chile Valdivia Chile"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ee52b828a66a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I4068193",
+        "institution_name": "University of Belgrade",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Unidad de Desarrollo Tecnológico, Universidad de Concepcion, Avda. Cordillera No. 2634, Parque Industrial Coronel, Coronel 4190000, Chile",
+          "Universidad de Concepción, Unidad de Desarrollo Tecnológico (UDT), Avda. Cordillera 2634, Coronel, 4191996, Chile",
+          "Universidad de Concepción, Unidad de Desarrollo Tecnológico (UDT), Coronel, Chile"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dae5b47db235",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I4394709165",
+        "institution_name": "Institute for Marine and Antarctic Studies",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Facultad Ciencias del Mar, Universidad Católica del Norte, Larrondo 1281, Coquimbo, Chile",
+          "Institute for Marine and Antarctic Studies, University of Tasmania, Nubeena Crescent, Taroona, Tasmania 7053, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c624ef45ff84",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I88060688",
+        "institution_name": "Universidad Politécnica de Madrid",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"CHILE\"",
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Departamento de Ingeniería Química Industrial y del Medio Ambiente, Escuela Técnica Superior de Ingenieros Industriales, Universidad Politécnica de Madrid (ETSI",
+          "Packaging Innovation Center (LABEN-CHILE), Department of Food Science and Technology, Faculty of Technology, Center for the Development of Nanoscience and Nanot"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2d97a5673f06",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I130343225",
+        "institution_name": "Universiti Putra Malaysia",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Center for Research and Antarctic Environmental Monitoring (CIMAA), Universidad de Magallanes, Avda. Bulnes, Punta Arenas 01855, Región de Magallanes y Antártic",
+          "Department of Biochemistry, Faculty of Biotechnology and Biomolecular Sciences, Universiti Putra Malaysia, Serdang 43400, Selangor, Malaysia",
+          "National Antarctic Research Centre, B303 Level 3, Block B, IPS Building, Universiti Malaya, Kuala Lumpur 50603, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d106d477e8ee",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I133437993",
+        "institution_name": "Korea Institute of Ocean Science and Technology",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "BEEP - Biologie et Ecologie des Ecosystèmes Marins Profonds (Technopôle Brest Iroise, 29280 Plouzané - France)",
+          "Departamento Científico, Instituto Antártico Chileno, Punta Arenas, Chile",
+          "Departamento Científico, Instituto Antártico Chileno, Punta Arenas, Chile; Tropical & Subtropical Research Center, Korea Institute of Ocean Science and Technolo"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3c9a009fda8f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I149704539",
+        "institution_name": "Deakin University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Brain Capital Alliance, San Francisco, CA, USA",
+          "Brain Capital Alliance, San Francisco, CA, USA; Center for Health and Biosciences, The Baker Institute for Public Policy, Rice University, Houston, TX 77005, US",
+          "Center for Health and Biosciences, The Baker Institute for Public Policy, Rice University, Houston, TX 77005, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fc85603fdd5c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I204337017",
+        "institution_name": "Aarhus University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Aarhus University, Department of Ecoscience, Frederiksborgvej 399, 4000 Roskilde, Denmark",
+          "Aarhus University, Department of Environmental Science, Frederiksborgvej 399, 4000 Roskilde, Denmark",
+          "Universidad de Concepción - University of Concepcion [Chile]"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e2492a4a4138",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I39555362",
+        "institution_name": "University of Warwick",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b16b0ab2cd48",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I45129253",
+        "institution_name": "University College London",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Center for Climate and Resilience Research (CR)2, Santiago de Chile, Chile",
+          "Center for Climate and Resilience Research (CR)<sup>2</sup> Santiago de Chile Chile",
+          "Departamento de Geofísica Universidad de Chile Santiago de Chile Chile"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-84e708da15eb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I71503853",
+        "institution_name": "University of Algarve",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Chile\""
+        ],
+        "affiliation_examples": [
+          "Centro de Ciências do Mar, Universidade do Algarve, Faro, Portugal. PROPOLAR, Programa Polar Portuguêsia, Portugal Chile"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-90cd5ceb7d09",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I889458895",
+        "institution_name": "University of Hong Kong",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Departamento de Zoología, Facultad de Ciencias Naturales y Oceanográficas, Universidad de Concepción, Concepción, Chile",
+          "Departamento de Zoología, Facultad de Ciencias Naturales y Oceanográficas, Universidad de Concepción, Concepción, Chile; SWIRE Institute of Marine Sciences & Sc",
+          "SWIRE Institute of Marine Sciences & School of Biological Sciences, The University of Hong Kong, Pokfulam Road, Hong Kong"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4a1ecc0c6b26",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I91044043",
+        "institution_name": "Universidad del Valle de Guatemala",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Centro de Estudios Atitlán, Universidad del Valle de Guatemala, Ciudad de Guatemala, Guatemala",
+          "Departamento de Biología Marina, Facultad Ciencias del Mar, Universidad Católica del Norte, Larrondo 1281, Coquimbo, Chile",
+          "Departamento de Biología Marina, Facultad de Ciencias del Mar, Universidad Católica del Norte, Coquimbo, Chile; Smithsonian Environmental Research Center, Edgew"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dbd29e8e7ae9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I92446798",
+        "institution_name": "Colorado State University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Grupo de Biodiversidad y Cambio Global (BCG), Departamento de Ciencias. Básicas, Universidad del Bío-Bío, Campus Fernando May, Chillán, Chile",
+          "Microbiome Network and Department of Agricultural Biology, Colorado State University, Fort Collins, 80523, CO, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-511c07e9e33e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I100532134",
+        "institution_name": "Lyon 1 Université",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Millennium Institute Biodiversity of Antarctic and Subantarctic Ecosystems (BASE), Santiago, Chile",
+          "Millennium Institute Biodiversity of Antarctic and Subantarctic Ecosystems (BASE), Santiago, Chile; Université Claude Bernard Lyon 1, UMR Ecologie Microbienne,",
+          "Université Claude Bernard Lyon 1, UMR Ecologie Microbienne, CNRS-5557, INRAE-1418, VetAgro Sup, 69280 Marcy L'Etoile, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7eef35dd3060",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I149213910",
+        "institution_name": "University of Antwerp",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Department of Comercial Engineering, Universidad Técnica Federico Santa Maria, Av. Santa Maria 6400, Santiago, Chile",
+          "Department of Engineering Management, University of Antwerp, Prinsstraat 13, 2000 Antwerp, Belgium",
+          "Intelligence in Processes, Advanced Catalysts and Solvents (iPRACS), Faculty of Applied Engineering, University of Antwerp, Groenenborgerlaan 171, 2020 Antwerp,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-af22d7470f94",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I195460627",
+        "institution_name": "University of Aberdeen",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Centro de Estudios del Desarrollo Regional y Políticas Públicas, CEDER, Universidad de Los Lagos, Osomo, Chile",
+          "Department of Geography and Environment, University of Aberdeen, Scotland, United Kingdom"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5b27b69a9cf6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I4210133958",
+        "institution_name": "Universidad Técnica de Manabí",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Centro de Investigación y Desarrollo en Ciencias de la Ingeniería-CIDCI, Escuela de Ciencias Digitales y Tecnologías Avanzadas, Facultad de Ingeniería, Ciencia",
+          "Laboratorio Funcionamiento de Agroecosistemas y Cambio Climático—FAGROCLIM, Departamento de Ciencias Agronómicas, Facultad de Ingenierías Agroambientales, Unive",
+          "Laboratorio Funcionamiento de Agroecosistemas y Cambio Climático—FAGROCLIM, Departamento de Ciencias Agrícolas, Facultad de Ingeniería Agrícola, Universidad Téc"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-05edd33e18d5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I4210135564",
+        "institution_name": "National Geographic Society",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "ANID – Millennium Science Initiative Program - Millennium Nucleus for Ecology and Sustainable Management of Oceanic Islands, Departamento de Biología Marina, Un",
+          "Center for Ecology and Sustainable Management of Oceanic Islands (ESMOI), Departamento de Biología Marina, Facultad de Ciencias del Mar, Universidad Católica de",
+          "Hawaii Institute of Marine Biology, University of Hawaii, Kaneohe, HI, United States"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3128f7b4ff95",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I4210153780",
+        "institution_name": "Universidad Nacional de Chimborazo",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Chile\""
+        ],
+        "affiliation_examples": [
+          "Grupo Verde Nilo, Santiago 7500010, Chile",
+          "Industrial Engineering, National University of Chimborazo, Riobamba 060108, Ecuador"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e346560c14bd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I4210161504",
+        "institution_name": "International Union for Conservation of Nature",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Centro de Investigación para la Sustentabilidad, Facultad Ciencias de la Vida, Universidad Andrés Bello, Santiago, Chile",
+          "Department of Protected Areas, Ministry of the Environment, Santiago, Chile",
+          "IUCN Species Survival Commission, Otter Specialist Group, Gland, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-839352704d7c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I43406934",
+        "institution_name": "Université Laval",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Biología Marina, Facultad de Ciencias del Mar, Universidad Católica del Norte, Chile",
+          "Département de Biologie, Université Laval, 1045 Avenue de la Médecine, Québec, Québec G1V 0A6, Canada",
+          "Département de Biologie, Université Laval, 2325, Rue de l'Université, Québec, QC, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b8d5e2fadd77",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I4387152209",
+        "institution_name": "Vinča Institute of Nuclear Sciences",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Unidad de Desarrollo Tecnológico, Universidad de Concepcion, Avda. Cordillera No. 2634, Parque Industrial Coronel, Coronel 4190000, Chile",
+          "Universidad de Concepción, Unidad de Desarrollo Tecnológico (UDT), Avda. Cordillera 2634, Coronel, 4191996, Chile",
+          "Universidad de Concepción, Unidad de Desarrollo Tecnológico (UDT), Coronel, Chile"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-599c8b7dcfa6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I4387154775",
+        "institution_name": "Équipe de Recherche sur les Processus Innovatifs",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "ERPI, ENSGSI, Université de Lorraine, Nancy, France",
+          "Industrial Engineering Department, University of Santiago of Chile, Estación Central, Santiago 9170124, Chile",
+          "Program for the Development of Sustainable Production Systems (PDSPS), University of Santiago of Chile, Estación Central, Santiago 9170124, Chile"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d65b85520529",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I4388891867",
+        "institution_name": "Centro Oceanográfico de Málaga",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Centro Oceanográfico de Málaga, Instituto Español de Oceanografía, Málaga, Spain; Instituto Iberoamericano de Desarrollo Sostenible, Universidad Autónoma de Chi",
+          "Ibero-American Institute for Sustainable Development, Universidad Autónoma de Chile, Temuco 4810101, Chile",
+          "Instituto Español de Oceanografía (IEO-CSIC), Centro Oceanográfico de Málaga, 29640 Málaga, Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d924abf96718",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I4405273082",
+        "institution_name": "Hawaii Institute of Marine Biology",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "ANID – Millennium Science Initiative Program - Millennium Nucleus for Ecology and Sustainable Management of Oceanic Islands, Departamento de Biología Marina, Un",
+          "Center for Ecology and Sustainable Management of Oceanic Islands (ESMOI), Departamento de Biología Marina, Facultad de Ciencias del Mar, Universidad Católica de",
+          "Hawaii Institute of Marine Biology, University of Hawaii, Kaneohe, HI, United States"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dab817560346",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I82951845",
+        "institution_name": "RMIT University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Chile\""
+        ],
+        "affiliation_examples": [
+          "Canada Argentina Brazil Chile Colombia Peru Atlantic Ocean USA South Africa Japan Italy Australia Spain Portugal Croatia Slovenia",
+          "Global Artificial Mussel Pollution Watch Program, Australia",
+          "Nigeria Moorea Hawaii Rapa Nui Ecuador Galapagos Ethiopia Tanzania Tunisia Iran Antarctic Ocean France Belgium Poland Saudi Arabia Sweden Thailand Fiji Vanuatu"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4bfccff30915",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I90183372",
+        "institution_name": "Université de Lorraine",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "ERPI, ENSGSI, Université de Lorraine, Nancy, France",
+          "Industrial Engineering Department, University of Santiago of Chile, Estación Central, Santiago 9170124, Chile",
+          "Program for the Development of Sustainable Production Systems (PDSPS), University of Santiago of Chile, Estación Central, Santiago 9170124, Chile"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f4fbdcf21f7e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I113456305",
+        "institution_name": "Leuphana University of Lüneburg",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Facultad de Ciencias del Mar, Universidad Católica del Norte, Larrondo #1281, Coquimbo 1781421, Chile",
+          "Leuphana University of Lüneburg, Faculty of Sustainability, Universitätsallee 1, 21335 Lüneburg, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5f96fdb3f2da",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I135140700",
+        "institution_name": "University of Bonn",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Biología Marina, Facultad de Ciencias del Mar, Universidad Católica del Norte, Chile",
+          "University of Bonn, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cf6009d42f23",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I223532165",
+        "institution_name": "University of Utah",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Department of Biochemistry, University of Utah, Salt Lake City, UT, United States",
+          "Laboratorio de Química Aplicada y Sustentable, Departamento de Química, Facultad de Ciencias, Universidad del Bío-Bío, Concepción, Chile"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f38565324569",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I22465464",
+        "institution_name": "University of Münster",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Facultad Ciencias del Mar, Universidad Católica del Norte, Larrondo 1281, Coquimbo, Chile",
+          "Westfälische Wilhelmsuniversität Münster, Fachbereich Biologie, Schlossgarten 3, 48149 Münster, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-56c65380dd5e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I4210102282",
+        "institution_name": "Universidad de Las Américas",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Chile\""
+        ],
+        "affiliation_examples": [
+          "Dirección General de Intereses Marítimos (DIGEIM) - Fundación para el Desarrollo Marítimo Fluvial y Lacustre (FUNDEMAR), 59302, Av. Carlos V. y La Prensa, Quito",
+          "Ministerio Nacional de Defensa, Instituto Antártico Ecuatoriano (INAE), 59316, 9 de Octubre y Chile, Guayaquil, Ecuador",
+          "Universidad de Las Américas, Engineering and Agrarian Sciences, Environmental Engineering, J. Queri, 59302, Quito, Ecuador"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-77c53825e401",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I4210104684",
+        "institution_name": "VetAgro Sup",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Millennium Institute Biodiversity of Antarctic and Subantarctic Ecosystems (BASE), Santiago, Chile",
+          "Millennium Institute Biodiversity of Antarctic and Subantarctic Ecosystems (BASE), Santiago, Chile; Université Claude Bernard Lyon 1, UMR Ecologie Microbienne,",
+          "Université Claude Bernard Lyon 1, UMR Ecologie Microbienne, CNRS-5557, INRAE-1418, VetAgro Sup, 69280 Marcy L'Etoile, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-56e475b35a91",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I4210112630",
+        "institution_name": "Laboratoire d’Études en Géophysique et Océanographie Spatiales",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Centro de Estudios Avanzados en Zonas Áridas (CEAZA) Coquimbo Chile",
+          "Centro de Estudios Avanzados en Zonas Áridas (CEAZA), Coquimbo, Chile",
+          "Departamento de Biología Marina, Universidad Católica del Norte (UCN), Coquimbo, Chile"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8c8050d15e1b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I4210118904",
+        "institution_name": "Mercator Ocean (France)",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Millennium Nucleus for Ecology and Sustainable Management of Oceanic Islands (ESMOI), Coquimbo, Chile"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3b155ab09d0e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I4210144707",
+        "institution_name": "Observatoire Océanologique de Banyuls-sur-Mer",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "CNRS, Laboratoire d'Océanographie Microbienne, Observatoire Océanologique Sorbonne Université Banyuls/mer France",
+          "COPAS Sur‐Austral, Departamento de Oceanografía Universidad de Concepción Concepción Chile",
+          "Centro IDEAL Universidad Austral de Chile Valdivia Chile"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c0d0748451e6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I4210153052",
+        "institution_name": "Ecologie microbienne",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Millennium Institute Biodiversity of Antarctic and Subantarctic Ecosystems (BASE), Santiago, Chile",
+          "Millennium Institute Biodiversity of Antarctic and Subantarctic Ecosystems (BASE), Santiago, Chile; Université Claude Bernard Lyon 1, UMR Ecologie Microbienne,",
+          "Université Claude Bernard Lyon 1, UMR Ecologie Microbienne, CNRS-5557, INRAE-1418, VetAgro Sup, 69280 Marcy L'Etoile, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a554eeafe889",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I4210154894",
+        "institution_name": "Centro de Investigación Biomédica en Red de Epidemiología y Salud Pública",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Iberoamerican Cochrane Centre, Institut de Recerca Sant Pau (IR Sant Pau), CIBERESP, Barcelona, Spain, and Interdisciplinary Centre for Health Studies (CIESAL),"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b73f4f142769",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I4210164672",
+        "institution_name": "Laboratoire d'Océanographie Microbienne",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "CNRS, Laboratoire d'Océanographie Microbienne, Observatoire Océanologique Sorbonne Université Banyuls/mer France",
+          "COPAS Sur‐Austral, Departamento de Oceanografía Universidad de Concepción Concepción Chile",
+          "Centro IDEAL Universidad Austral de Chile Valdivia Chile"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c47650854bfb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I4387155335",
+        "institution_name": "Agencia Regional para o Desenvolvimento da Investigacao Tecnologia e Inovacao",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "MARE- Marine and Environmental Sciences Centre /ARNET - Aquatic Research Network, Agência Regional para o Desenvolvimento da Investigação Tecnologia e Inovação"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d0f984ccba50",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I4405256472",
+        "institution_name": "IUCN World Commission on Protected Areas",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Department of Protected Areas, Ministry of the Environment, Santiago, Chile",
+          "World Commission on Protected Areas, International Union for Conservation of Nature, (WCPA-IUCN) Santiago, Chile"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f486d85df8f6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I58028834",
+        "institution_name": "Universidade da Madeira",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "MARE- Marine and Environmental Sciences Centre /ARNET - Aquatic Research Network, Agência Regional para o Desenvolvimento da Investigação Tecnologia e Inovação"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0b347a3971a4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I916541031",
+        "institution_name": "Universidad de Colima",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Centro de Investigación en Recursos Naturales y Sustentabilidad, Universidad Bernardo O’ Higgins, Fabrica 1990, Segundo Piso, Santiago, Chile",
+          "Facultad de Ciencias Químicas, Universidad de Colima, Coquimatlán, Colima, 28400, Mexico"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9251f8289b14",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I919571938",
+        "institution_name": "The University of Texas Health Science Center at Houston",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Brain Capital Alliance, San Francisco, CA, USA",
+          "Brain Capital Alliance, San Francisco, CA, USA; Center for Health and Biosciences, The Baker Institute for Public Policy, Rice University, Houston, TX 77005, US",
+          "Center for Health and Biosciences, The Baker Institute for Public Policy, Rice University, Houston, TX 77005, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8ce962b269a6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I97018004",
+        "institution_name": "Stanford University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Brain Capital Alliance, San Francisco, CA, USA",
+          "Brain Capital Alliance, San Francisco, CA, USA; Center for Health and Biosciences, The Baker Institute for Public Policy, Rice University, Houston, TX 77005, US",
+          "Center for Health and Biosciences, The Baker Institute for Public Policy, Rice University, Houston, TX 77005, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-af3431e9df6b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I1295876152",
+        "institution_name": "Houston Methodist",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Brain Capital Alliance, San Francisco, CA, USA",
+          "Brain Capital Alliance, San Francisco, CA, USA; Center for Health and Biosciences, The Baker Institute for Public Policy, Rice University, Houston, TX 77005, US",
+          "Center for Health and Biosciences, The Baker Institute for Public Policy, Rice University, Houston, TX 77005, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7c73ef62ae1b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I130769515",
+        "institution_name": "Pennsylvania State University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, University of Concepción, Chile",
+          "Department of Energy & Mineral Engineering, Penn State University, USA",
+          "Unidad de Desarrollo Tecnológico (UDT), University of Concepción, Chile"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a3335bd8e58b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I131868736",
+        "institution_name": "Prince of Songkla University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Pontificia Universidad Católica de Valparaíso , Chile",
+          "Prince of Songkla University , Faculty of Science , Department of Microbiology , Hat-Yai , Songkhla , Thailand",
+          "Prince of Songkla University, Hat-Yai, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-16b16f896e5d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I132157203",
+        "institution_name": "Barwon Health",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Brain Capital Alliance, San Francisco, CA, USA",
+          "Brain Capital Alliance, San Francisco, CA, USA; Center for Health and Biosciences, The Baker Institute for Public Policy, Rice University, Houston, TX 77005, US",
+          "Center for Health and Biosciences, The Baker Institute for Public Policy, Rice University, Houston, TX 77005, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-80060df06866",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I155660961",
+        "institution_name": "University of Turku",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Centro de Investigaciones Costeras - Universidad de Atacama (CIC - UDA), Avenida Copayapu 485, Copiapó, Atacama, Chile",
+          "Facultad de Ciencias del Mar, Universidad Católica del Norte, Larrondo #1281, Coquimbo, Chile",
+          "Section of Ecology, Department of Biology, University of Turku, FIN-20014 Turku, Finland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2fe712692ff4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I170040867",
+        "institution_name": "Global Environment Facility",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Department of Aquatic Systems, Faculty of Environmental Sciences, EULA Chile Center, University of Concepcion, Box 160-C, Concepcion 4070386, Chile",
+          "Scientific and Technical Advisory Panel, Global Environmental Facility, Washington DC, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4a3ef9658206",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I170239107",
+        "institution_name": "University of South Australia",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Center of Plant, Soil Interaction and Natural Resources Biotechnology, Scientific and Biotechnological Bioresource Nucleus (BIOREN-UFRO), Universidad de La Fron",
+          "Facultad de Medicina Veterinaria y Agronomía, Universidad de Las Américas, Sede Concepción, Chile",
+          "Future Industries Institute, University of South Australia, Mawson Lakes, SA 5095, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-19c1094778f0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I180670191",
+        "institution_name": "University of California, San Francisco",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Brain Capital Alliance, San Francisco, CA, USA",
+          "Brain Capital Alliance, San Francisco, CA, USA; Center for Health and Biosciences, The Baker Institute for Public Policy, Rice University, Houston, TX 77005, US",
+          "Center for Health and Biosciences, The Baker Institute for Public Policy, Rice University, Houston, TX 77005, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b21814285499",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I181547552",
+        "institution_name": "Baylor College of Medicine",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Brain Capital Alliance, San Francisco, CA, USA",
+          "Brain Capital Alliance, San Francisco, CA, USA; Center for Health and Biosciences, The Baker Institute for Public Policy, Rice University, Houston, TX 77005, US",
+          "Center for Health and Biosciences, The Baker Institute for Public Policy, Rice University, Houston, TX 77005, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ce339f134953",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I184840846",
+        "institution_name": "Virginia Commonwealth University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Departamento de Gastroenterología, Escuela De Medicina, Pontificia Universidad Católica De Chile, Santiago 8330077, Chile",
+          "Division of Gastroenterology, Hepatology and Nutrition, Department of Medicine, Virginia Commonwealth University School of Medicine, Richmond, VA 23298, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-93ce2f91e42d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I195575238",
+        "institution_name": "Middlebury College",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Middlebury College, Middlebury, VT, USA",
+          "Universidad Católica del Norte, Biología Marina, Larrondo 1281, Coquimbo, Chile"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e8447e080f34",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I205274468",
+        "institution_name": "Trinity College Dublin",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Brain Capital Alliance, San Francisco, CA, USA",
+          "Brain Capital Alliance, San Francisco, CA, USA; Center for Health and Biosciences, The Baker Institute for Public Policy, Rice University, Houston, TX 77005, US",
+          "Center for Health and Biosciences, The Baker Institute for Public Policy, Rice University, Houston, TX 77005, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-49d0b2ccb814",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I232005693",
+        "institution_name": "Universidad Francisco de Vitoria",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Exercise and Rehabilitation Sciences Institute, Faculty of Rehabilitation Sciences, School of Physical Therapy, Universidad Andres Bello, Santiago, Santiago Met",
+          "Faculty of Health Science, Institute of Health and Sport Sciences, Universidad Francisco de Vitoria, Pozuelo de Alarcón, Community of Madrid, Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-637eb9d6e3ec",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I26538001",
+        "institution_name": "San Diego State University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Faculty of Science, Universidad de Chile, Santiago, RM, Chile",
+          "Department of Chemistry, Faculty of Science, Universidad de Chile, Santiago, RM, Chile; School of Public Health, San Diego State University, San Diego, CA, USA",
+          "School of Public Health, San Diego State University, San Diego, CA, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b39235da8727",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I32393484",
+        "institution_name": "Petrobras (Brazil)",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Chile\""
+        ],
+        "affiliation_examples": [
+          "Petrobras, Av Chile, 65, room 401, Rio de Janeiro, 20031-912, Brazil"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4ce25bdb12cd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I324290372",
+        "institution_name": "Universidad de Córdoba",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Departamento de Ingeniería Mecánica, Universidad de Córdoba, Cr 6 #76-103, Montería 230002, Colombia",
+          "Department of Mechanical Engineering, Universidad de La Frontera, 01145 Francisco Salazar, Temuco 4780000, Chile"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b72371289cc3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I32597200",
+        "institution_name": "Ghent University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Centro de Conservación Marina, Estación Costera de Investigaciones Marinas, Departamento de Ecología, Facultad de Ciencias Biológicas, Pontificia Universidad Ca",
+          "Ghent University, Marine Biology Research Group, Krijgslaan 281/S8, B-9000 Ghent, Belgium",
+          "Ghent University, Marine Biology Research Group, Krijgslaan 281/S8, B-9000 Ghent, Belgium; Centro de Conservación Marina, Estación Costera de Investigaciones Ma"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a714a2a8524f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I33849332",
+        "institution_name": "University of Malaya",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Center for Research and Antarctic Environmental Monitoring (CIMAA), Universidad de Magallanes, Avda. Bulnes, Punta Arenas 01855, Región de Magallanes y Antártic",
+          "Department of Biochemistry, Faculty of Biotechnology and Biomolecular Sciences, Universiti Putra Malaysia, Serdang 43400, Selangor, Malaysia",
+          "National Antarctic Research Centre, B303 Level 3, Block B, IPS Building, Universiti Malaya, Kuala Lumpur 50603, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5a4cdc336dc8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I4210085944",
+        "institution_name": "Fundacion Agencia Aragonesa para la Investigacion y el Desarrollo",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "ARAID - Unidad de Recursos Forestales, Centro de Investigación y Tecnología Agroalimentaria de Aragón (CITA), Avda. Montañana 930, 50059 Zaragoza, Spain",
+          "Departamento de Botánica, Facultad de Ciencias Naturales y Oceanográficas, Universidad de Concepción, 4070386 Concepción, Chile"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c58d086bc9c6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I4210096842",
+        "institution_name": "Fondation FondaMental",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Brain Capital Alliance, San Francisco, CA, USA",
+          "Brain Capital Alliance, San Francisco, CA, USA; Center for Health and Biosciences, The Baker Institute for Public Policy, Rice University, Houston, TX 77005, US",
+          "Center for Health and Biosciences, The Baker Institute for Public Policy, Rice University, Houston, TX 77005, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-aeafd9c77eac",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I4210122787",
+        "institution_name": "Centro de Investigación y Tecnología Agroalimentaria de Aragón",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "ARAID - Unidad de Recursos Forestales, Centro de Investigación y Tecnología Agroalimentaria de Aragón (CITA), Avda. Montañana 930, 50059 Zaragoza, Spain",
+          "Departamento de Botánica, Facultad de Ciencias Naturales y Oceanográficas, Universidad de Concepción, 4070386 Concepción, Chile"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8769dd4cdb56",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I4210124937",
+        "institution_name": "Laboratoire des Sciences du Climat et de l'Environnement",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Millennium Nucleus for Ecology and Sustainable Management of Oceanic Islands (ESMOI), Departamento de Biología Marina, Facultad de Ciencias del Mar, Universidad",
+          "UMR8212 Laboratoire des Sciences du Climat et de l'Environnement (LSCE), Paris, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bdebd6c93194",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I4210141827",
+        "institution_name": "Universidad Ecotec",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Laboratory of Gas Chromatography and Analytical Pyrolysis, Fac. of Engineering, Universidad del Bío-Bío (UBB), Concepción, Chile",
+          "Universidad ECOTEC, Km. 13.5 Samborondón, Samborondón, EC092302, Ecuador"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-be8c2bd8e080",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I4210149208",
+        "institution_name": "Iberoamerican Cochrane Centre",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Iberoamerican Cochrane Centre, Institut de Recerca Sant Pau (IR Sant Pau), CIBERESP, Barcelona, Spain, and Interdisciplinary Centre for Health Studies (CIESAL),"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5c5dbbb9a1b0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I4210156041",
+        "institution_name": "Global Brain Health Institute",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Brain Capital Alliance, San Francisco, CA, USA",
+          "Brain Capital Alliance, San Francisco, CA, USA; Center for Health and Biosciences, The Baker Institute for Public Policy, Rice University, Houston, TX 77005, US",
+          "Center for Health and Biosciences, The Baker Institute for Public Policy, Rice University, Houston, TX 77005, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dd5ea7391b70",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I4387155026",
+        "institution_name": "Institut de Recerca Sant Pau",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Iberoamerican Cochrane Centre, Institut de Recerca Sant Pau (IR Sant Pau), CIBERESP, Barcelona, Spain, and Interdisciplinary Centre for Health Studies (CIESAL),",
+          "Interdisciplinary Centre for Health Studies (CIESAL), School of Medicine, Universidad de Valparaiso, Valparaiso, Chile, and Cochrane Evidence Synthesis Unit Ibe"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a34a38ae7797",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I4396570665",
+        "institution_name": "Oceana",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Chile\""
+        ],
+        "affiliation_examples": [
+          "Oceana Inc. Chile, Santiago, Chile"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-81bfc1a9c49b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I4405252982",
+        "institution_name": "Pontificia Universidad Católica del Ecuador Sede Manabí",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Pontificia Universidad Católica del Ecuador - Sede Manabí (PUCESM), Manabí, Ecuador",
+          "Sala de Colecciones, Facultad de Ciencias del Mar, Universidad Católica del Norte, Coquimbo, Chile",
+          "Unidad Educativa Leonardo Da Vinci, Manta, Ecuador"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cd0062f9aab4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I4405256263",
+        "institution_name": "Centro de Estudos de Arquitectura e Urbanismo",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "CEAU – Centro de Estudos de Arquitetura e Urbanismo, Faculdade de Arquitetura, Universidade do Porto Porto Portugal",
+          "Departamento de Ecología, Universidad Católica de la Santísima Concepción Concepción Chile",
+          "Faculty of Sciences of University of Porto, Alameda Monte da Virgem Vila Nova de Gaia Portugal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-91621b74514b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I4405257157",
+        "institution_name": "IUCN Species Survival Commission",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Centro de Investigación para la Sustentabilidad, Facultad Ciencias de la Vida, Universidad Andrés Bello, Santiago, Chile",
+          "IUCN Species Survival Commission, Otter Specialist Group, Gland, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-47265377b1fe",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I4405260823",
+        "institution_name": "Biologie et Ecologie des Ecosystèmes Marins Profonds",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "BEEP - Biologie et Ecologie des Ecosystèmes Marins Profonds (Technopôle Brest Iroise, 29280 Plouzané - France)",
+          "Departamento Científico, Instituto Antártico Chileno, Punta Arenas, Chile; Tropical & Subtropical Research Center, Korea Institute of Ocean Science and Technolo"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1d649196dc26",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I4405265928",
+        "institution_name": "Associação Portuguesa dos Recursos Hídricos",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "1Universidad Católica del Norte, Larrondo 1281, Coquimbo, Chile 2Centro de Estudios Avanzados en Zonas Áridas (CEAZA), Coquimbo, Chile",
+          "3Universidad de Antofagasta, Facultad de Recursos del Mar, Av. Angamos 601, P.O. Box 170, Antofagasta, Chile",
+          "Associação Portuguesa dos Recursos Hídricos Lisboa, Portugal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cf2f07a2ce6e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I4405279086",
+        "institution_name": "Exzellenzcluster Ozean der Zukunft",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Cluster of Excellence \"The Future Ocean\", GEOMAR Helmholtz Centre of Ocean Research Kiel, Marine Ecology Department, Düsternbrooker Weg 20, 24105, Kiel, Germany",
+          "Departamento de Biología Marina, Universidad Católica del Norte (UCN), Coquimbo, Chile",
+          "Millennium Nucleus for Ecology and Sustainable Management of Oceanic Islands (ESMOI), Coquimbo, Chile"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a747434ba953",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I52179390",
+        "institution_name": "University of Waikato",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d616ce37758c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I72019824",
+        "institution_name": "Virginia Commonwealth University Medical Center",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Departamento de Gastroenterología, Escuela De Medicina, Pontificia Universidad Católica De Chile, Santiago 8330077, Chile",
+          "Division of Gastroenterology, Hepatology and Nutrition, Department of Medicine, Virginia Commonwealth University School of Medicine, Richmond, VA 23298, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fb7b15d317be",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I74775410",
+        "institution_name": "Rice University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Brain Capital Alliance, San Francisco, CA, USA",
+          "Brain Capital Alliance, San Francisco, CA, USA; Center for Health and Biosciences, The Baker Institute for Public Policy, Rice University, Houston, TX 77005, US",
+          "Center for Health and Biosciences, The Baker Institute for Public Policy, Rice University, Houston, TX 77005, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3fad2195abbd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I79619799",
+        "institution_name": "University of Birmingham",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Chile\""
+        ],
+        "affiliation_examples": [
+          "British Antarctic Survey, Natural Environment Research Council, Cambridge, UK; School of Biosciences, University of Birmingham, Birmingham, UK; Department of Zo"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ff47efe9b010",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I86987016",
+        "institution_name": "KTH Royal Institute of Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Advanced Mining Technology Center (AMTC), Santiago de Chile, Región Metropolitana, Chile",
+          "Functional Materials, Department of Applied Physics, School of Engineering Sciences, KTH Royal Institute of Technology, Hannes Alfvéns väg 12, 114 19 Stockholm,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c2456ffe0b08",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I91357014",
+        "institution_name": "Banaras Hindu University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Chile\"",
+          "author country CL"
+        ],
+        "affiliation_examples": [
+          "Grupo de Biodiversidad y Cambio Global (BCG), Departamento de Ciencias. Básicas, Universidad del Bío-Bío, Campus Fernando May, Chillán, Chile",
+          "Plant-Microbes Interaction Lab, Institute of Environment and Sustainable Development, Banaras Hindu University, Varanasi, 221005, Uttar Pradesh, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9bc2f69156d5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I189268942",
+        "institution_name": "Universidad de Alcalá",
+        "works": 2,
+        "signals": [
+          "author country CL"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fe3578b0fac7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I2800166025",
+        "institution_name": "Universidad Santo Tomás",
+        "works": 2,
+        "signals": [
+          "author country CL"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f1ebd064cc62",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I119942576",
+        "institution_name": "University of the Pacific",
+        "works": 1,
+        "signals": [
+          "author country CL"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b89827bf5aa0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I181647926",
+        "institution_name": "University of Strathclyde",
+        "works": 1,
+        "signals": [
+          "author country CL"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-28670acc737a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I753758085",
+        "institution_name": "NACE International",
+        "works": 1,
+        "signals": [
+          "author country CL"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-519bf9517eb2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chile?",
+      "evidence": {
+        "institution_id": "I919628346",
+        "institution_name": "University of the Pacific",
+        "works": 1,
+        "signals": [
+          "author country CL"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d44b29e8b691",
+      "kind": "institution_type",
+      "question": "Is this institution's type right?",
+      "evidence": {
+        "institution_id": "I61497270",
+        "institution_name": "Instituto Antártico Chileno",
+        "works": 18
+      },
+      "current_value": "other",
+      "options": [
+        "education",
+        "government",
+        "nonprofit",
+        "facility",
+        "company",
+        "healthcare",
+        "archive",
+        "other",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fb7d35593760",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W1996686426",
+        "title": "Efecto de la cobertura y de la fertilización en el desarrollo de plantas de Nothofagus alessandrii cultivadas en contenedor",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2dfa7d72fa99",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2028534541",
+        "title": "Marine debris: global and regional impacts",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-168aaaff67d2",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2322621607",
+        "title": "Anthropogenic litter in the SE Pacific: an overview of the problem and possible solutions",
+        "language": "pt"
+      },
+      "current_value": "language pt",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a86e7a73ea8d",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2946819283",
+        "title": "Implementación de un programa de reciclaje en pabellón",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-00b906d3ee4e",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3010397402",
+        "title": "Following the Pathways of Plastic Litter – An international Citizen Science project for promoting K12 students’ scientific literacy",
+        "language": "de"
+      },
+      "current_value": "language de",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-80bc13ceedbf",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3152541256",
+        "title": "Biodegradación de plásticos en ambientes naturales",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2fa9c2cf8a89",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4392840789",
+        "title": "Marine Litter Pollution in a Subantarctic Beach of the Strait of Magellan (53°S - 70ºW), Punta Arenas, Chile",
+        "language": "ceb"
+      },
+      "current_value": "language ceb",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6af42c7c8bdc",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4392840808",
+        "title": "Marine Litter Pollution in a Subantarctic Beach of the Strait of Magellan (53°S - 70ºW), Punta Arenas, Chile",
+        "language": "ceb"
+      },
+      "current_value": "language ceb",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-97dccddc07b5",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4393168275",
+        "title": "Identificación de microplásticos en heces de lobos marinos (Otaria flavescens) en el puerto La Poza, Región del Bio bío, Chile",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e432dfb90f66",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4407100172",
+        "title": "Aplicación del Modelo de Gestión de Mantenimiento (MGM) alineado a un proceso integral de Gestión de Activos. Caso de estudio: SINEA Perú",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a893ee234951",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4408015659",
+        "title": "La paradoja del plástico en la salud: herramienta vital, contaminante letal",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-822ff49adb9a",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7133583246",
+        "title": "Análisis exploratorio del aprovechamiento de residuos plásticos como agregados finos en morteros de cemento y geopolímeros",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ed504cb4d375",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7223008119",
+        "title": "Liberación de microplásticos y compuestos químicos en alineadores ortodóncicos transparentes: Una revisión narrativa de la evidencia actual.",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

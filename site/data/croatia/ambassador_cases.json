@@ -1,0 +1,849 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-11-29T10:53:33Z",
+  "region": "croatia",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 27,
+    "institution_type": 1,
+    "local_language_relevance": 10,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 27,
+    "institution_type": 1,
+    "local_language_relevance": 10,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-268d35a1549d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Croatia?",
+      "evidence": {
+        "institution_id": "I1294671590",
+        "institution_name": "Centre National de la Recherche Scientifique",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Croatia\"",
+          "author country HR"
+        ],
+        "affiliation_examples": [
+          "Balkan Institute of Science and Innovation, Université Côte d’Azur, France",
+          "Faculty of Economics and Business, University of Rijeka, Croatia",
+          "GREDEG, CNRS, Université Côte d’Azur, Nice, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-502108941f71",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Croatia?",
+      "evidence": {
+        "institution_id": "I19820366",
+        "institution_name": "Chinese Academy of Sciences",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Croatia\""
+        ],
+        "affiliation_examples": [
+          "China - Croatia \"Belt and Road\" Joint Laboratory on Biodiversity and Ecosystem Services & Ecological Restoration and Biodiversity Conservation Key Laboratory of",
+          "China-Croatia \"Belt and Road\" Joint Laboratory on Biodiversity and Ecosystem Services, Ecological Restoration and Biodiversity Conservation Key Laboratory of Si",
+          "China-Croatia \"Belt and Road\" Joint Laboratory on Biodiversity and Ecosystem Services, Mountain Ecological Restoration and Biodiversity Conservation Key Laborat"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-31e2b480a01e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Croatia?",
+      "evidence": {
+        "institution_id": "I15766117",
+        "institution_name": "University of Graz",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Croatia\""
+        ],
+        "affiliation_examples": [
+          "Institute of Biology, University of Graz, Universitätsplatz 2, 8010 Graz, Austria",
+          "Institute of Biology, University of Graz, Universitätsplatz 2, 8010 Graz, Austria; Morska Škola Pula, Valsaline 31, 52100 Pula, Croatia",
+          "Morska kola Pula, Valsaline 31, 52100 Pula, Croatia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d344f63554d8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Croatia?",
+      "evidence": {
+        "institution_id": "I4210152908",
+        "institution_name": "Chengdu Institute of Biology",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Croatia\""
+        ],
+        "affiliation_examples": [
+          "China - Croatia \"Belt and Road\" Joint Laboratory on Biodiversity and Ecosystem Services & Ecological Restoration and Biodiversity Conservation Key Laboratory of",
+          "China-Croatia \"Belt and Road\" Joint Laboratory on Biodiversity and Ecosystem Services, Ecological Restoration and Biodiversity Conservation Key Laboratory of Si",
+          "China-Croatia \"Belt and Road\" Joint Laboratory on Biodiversity and Ecosystem Services, Mountain Ecological Restoration and Biodiversity Conservation Key Laborat"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7362f540af2b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Croatia?",
+      "evidence": {
+        "institution_id": "I1292875679",
+        "institution_name": "Commonwealth Scientific and Industrial Research Organisation",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Croatia\"",
+          "author country HR"
+        ],
+        "affiliation_examples": [
+          "CSIRO, Agriculture & Food, PMB, Aitkenvale, Townsville, QLD 4814, Australia",
+          "Department of Soil Amelioration, University of Zagreb Faculty of Agriculture, Svetošimunska 25, 10000 Zagreb, Croatia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8c803c3f9b6b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Croatia?",
+      "evidence": {
+        "institution_id": "I144889574",
+        "institution_name": "Université de Pau et des Pays de l'Adour",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Croatia\"",
+          "author country HR"
+        ],
+        "affiliation_examples": [
+          "University of Zagreb Faculty of Chemical Engineering and Technology, Zagreb 10000, Croatia; E2S UPPA, CNRS, IPREM, Université de Pau et des Pays de l'Adour, Pau"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d03b761f628a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Croatia?",
+      "evidence": {
+        "institution_id": "I177877127",
+        "institution_name": "The University of Western Australia",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Croatia\"",
+          "author country HR"
+        ],
+        "affiliation_examples": [
+          "China-Croatia \"Belt and Road\" Joint Laboratory on Biodiversity and Ecosystem Services, Mountain Ecological Restoration and Biodiversity Conservation Key Laborat",
+          "Division for Marine and Environmental Research, Rudjer Boskovic Institute, HR-10002 Zagreb, Croatia",
+          "GEKOM (Geophysical and Ecological Modelling) Ltd, Fallerovo šetalište 22, 10000, Zagreb, Croatia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4bba04864d2a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Croatia?",
+      "evidence": {
+        "institution_id": "I4210092492",
+        "institution_name": "Institut des Sciences Analytiques et de Physico-Chimie pour l'Environnement et les Matériaux",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Croatia\"",
+          "author country HR"
+        ],
+        "affiliation_examples": [
+          "University of Zagreb Faculty of Chemical Engineering and Technology, Zagreb 10000, Croatia; E2S UPPA, CNRS, IPREM, Université de Pau et des Pays de l'Adour, Pau"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1553a73554ab",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Croatia?",
+      "evidence": {
+        "institution_id": "I4210107617",
+        "institution_name": "Institute for Solid State Physics and Optics",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Croatia\"",
+          "author country HR"
+        ],
+        "affiliation_examples": [
+          "Department of Applied and Nonlinear Optics Institute for Solid State Physics and Optics Wigner Research Centre for Physics Konkoly-Thege Miklós út 29–33 Budapes",
+          "Department of Applied and Nonlinear Optics, Institute for Solid State Physics and Optics, HUN-REN Wigner Research Centre for Physics, 1121 Budapest, Hungary",
+          "Department of Applied and Nonlinear Optics, Institute for Solid State Physics and Optics, Wigner Research Centre for Physics, Budapest, Hungary"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f557a07eadbe",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Croatia?",
+      "evidence": {
+        "institution_id": "I4210126225",
+        "institution_name": "HUN-REN Wigner Research Centre for Physics",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Croatia\"",
+          "author country HR"
+        ],
+        "affiliation_examples": [
+          "Department of Applied and Nonlinear Optics Institute for Solid State Physics and Optics Wigner Research Centre for Physics Konkoly-Thege Miklós út 29–33 Budapes",
+          "Department of Applied and Nonlinear Optics, Institute for Solid State Physics and Optics, HUN-REN Wigner Research Centre for Physics, 1121 Budapest, Hungary",
+          "Department of Applied and Nonlinear Optics, Institute for Solid State Physics and Optics, Wigner Research Centre for Physics, Budapest, Hungary"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-17a422404807",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Croatia?",
+      "evidence": {
+        "institution_id": "I4210165038",
+        "institution_name": "University of Chinese Academy of Sciences",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Croatia\""
+        ],
+        "affiliation_examples": [
+          "China - Croatia \"Belt and Road\" Joint Laboratory on Biodiversity and Ecosystem Services & Ecological Restoration and Biodiversity Conservation Key Laboratory of",
+          "China-Croatia \"Belt and Road\" Joint Laboratory on Biodiversity and Ecosystem Services, Ecological Restoration and Biodiversity Conservation Key Laboratory of Si",
+          "China-Croatia \"Belt and Road\" Joint Laboratory on Biodiversity and Ecosystem Services, Mountain Ecological Restoration and Biodiversity Conservation Key Laborat"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-987ccf013e14",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Croatia?",
+      "evidence": {
+        "institution_id": "I889458895",
+        "institution_name": "University of Hong Kong",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Croatia\"",
+          "author country HR"
+        ],
+        "affiliation_examples": [
+          "Department of Physics, The University of Hong Kong, Pokfulam, Hong Kong Special Administrative Region of China, People’s Republic of China",
+          "Division of Materials Physics, Ruđer Bošković Institute, Bijenička 54, 10000 Zagreb, Croatia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cf34e01cb85b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Croatia?",
+      "evidence": {
+        "institution_id": "I115592961",
+        "institution_name": "Jiangsu University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Croatia\"",
+          "author country HR"
+        ],
+        "affiliation_examples": [
+          "Institute of Agriculture and Tourism, Poreč, Croatia",
+          "School of the Environment and Safety Engineering, Jiangsu University, Zhenjiang, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9ef9e36c8842",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Croatia?",
+      "evidence": {
+        "institution_id": "I1297991670",
+        "institution_name": "Southwest University of Science and Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Croatia\""
+        ],
+        "affiliation_examples": [
+          "China-Croatia \"Belt and Road\" Joint Laboratory on Biodiversity and Ecosystem Services, Ecological Restoration and Biodiversity Conservation Key Laboratory of Si"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1700c18d138b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Croatia?",
+      "evidence": {
+        "institution_id": "I201841394",
+        "institution_name": "Université Côte d'Azur",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Croatia\"",
+          "author country HR"
+        ],
+        "affiliation_examples": [
+          "Balkan Institute of Science and Innovation, Université Côte d’Azur, France",
+          "Faculty of Economics and Business, University of Rijeka, Croatia",
+          "GREDEG, CNRS, Université Côte d’Azur, Nice, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c78a7bb6c1a7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Croatia?",
+      "evidence": {
+        "institution_id": "I26437253",
+        "institution_name": "Örebro University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Croatia\""
+        ],
+        "affiliation_examples": [
+          "Jamnica Plus d.o.o., Getaldićeva 3, Zagreb, Croatia",
+          "School of Science and Technology, MTM Research Centre, Örebro University, 701 82, Örebro, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-35f84d1faa79",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Croatia?",
+      "evidence": {
+        "institution_id": "I3123573182",
+        "institution_name": "Transilvania University of Brașov",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Croatia\"",
+          "author country HR"
+        ],
+        "affiliation_examples": [
+          "Faculty of Civil Engineering, Transilvania University of Brașov, Brașov, Romania",
+          "Josip Juraj Strossmayer University of Osijek, Faculty of Civil Engineering and Architecture Osijek, Osijek, Croatia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e2aed339276e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Croatia?",
+      "evidence": {
+        "institution_id": "I37574244",
+        "institution_name": "Sichuan Agricultural University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Croatia\""
+        ],
+        "affiliation_examples": [
+          "China-Croatia \"Belt and Road\" Joint Laboratory on Biodiversity and Ecosystem Services, Mountain Ecological Restoration and Biodiversity Conservation Key Laborat"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0bd93170c14c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Croatia?",
+      "evidence": {
+        "institution_id": "I4210096615",
+        "institution_name": "Groupe de Recherche en Droit, Économie, Gestion",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Croatia\"",
+          "author country HR"
+        ],
+        "affiliation_examples": [
+          "Balkan Institute of Science and Innovation, Université Côte d’Azur, France",
+          "Faculty of Economics and Business, University of Rijeka, Croatia",
+          "GREDEG, CNRS, Université Côte d’Azur, Nice, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-10e8d832b40f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Croatia?",
+      "evidence": {
+        "institution_id": "I4210107786",
+        "institution_name": "Netherlands Institute of Ecology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Croatia\""
+        ],
+        "affiliation_examples": [
+          "Department of Aquatic Ecology, Netherlands Institute of Ecology (NIOO-KNAW), Droevendaalsesteeg 10, 6708 PB Wageningen, Netherlands",
+          "MoreSe, Non-profit organisation, Franje Iskre 4, 52210 Rovinj, Croatia",
+          "MoreSe, Non-profit organisation, Franje Iskre 4, 52210 Rovinj, Croatia; Department of Aquatic Ecology, Netherlands Institute of Ecology (NIOO-KNAW), Droevendaal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e61d634a6a63",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Croatia?",
+      "evidence": {
+        "institution_id": "I4210121333",
+        "institution_name": "Istinye University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Croatia\"",
+          "author country HR"
+        ],
+        "affiliation_examples": [
+          "Department of Mathematics, Tamralipta Mahavidyalya, Tamluk, W.B., India",
+          "Department of Technical Sciences, Algebra University, Zagreb, Croatia",
+          "Research Centre of Performance and Productivity Analysis, Istinye University, Istanbul, Türkiye"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5e354ff807c5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Croatia?",
+      "evidence": {
+        "institution_id": "I4405252610",
+        "institution_name": "Oceans Institute",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Croatia\""
+        ],
+        "affiliation_examples": [
+          "GEKOM (Geophysical and Ecological Modelling) Ltd, Fallerovo šetalište 22, 10000, Zagreb, Croatia",
+          "Ocean Graduate School and the UWA Oceans Institute, The University of Western Australia, Cnr Fairway and Service Road 4, M470, Crawley, WA, 6009, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-abb64b307008",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Croatia?",
+      "evidence": {
+        "institution_id": "I50357001",
+        "institution_name": "Universidad Carlos III de Madrid",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Croatia\"",
+          "author country HR"
+        ],
+        "affiliation_examples": [
+          "Universidad Carlos III de Madrid, Leganés, España",
+          "University of Rijeka, Rijeka, Croatia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fe403c89931b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Croatia?",
+      "evidence": {
+        "institution_id": "I64134780",
+        "institution_name": "Atatürk University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Croatia\"",
+          "author country HR"
+        ],
+        "affiliation_examples": [
+          "Atatürk University Faculty of Science , Department of Molecular Biology and Genetics , Erzurum , Turkey",
+          "Institute for Medical Research and Occupational Health , Zagreb , Croatia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9f8434549d61",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Croatia?",
+      "evidence": {
+        "institution_id": "I82951845",
+        "institution_name": "RMIT University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Croatia\""
+        ],
+        "affiliation_examples": [
+          "Canada Argentina Brazil Chile Colombia Peru Atlantic Ocean USA South Africa Japan Italy Australia Spain Portugal Croatia Slovenia",
+          "Global Artificial Mussel Pollution Watch Program, Australia",
+          "Nigeria Moorea Hawaii Rapa Nui Ecuador Galapagos Ethiopia Tanzania Tunisia Iran Antarctic Ocean France Belgium Poland Saudi Arabia Sweden Thailand Fiji Vanuatu"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b5f9cae8c02b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Croatia?",
+      "evidence": {
+        "institution_id": "I99043593",
+        "institution_name": "Macquarie University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Croatia\"",
+          "author country HR"
+        ],
+        "affiliation_examples": [
+          "School of Natural Sciences, Faculty of Science and Engineering, Macquarie University, Sydney, 2109, NSW, Australia",
+          "University of Zagreb, Faculty of Mechanical Engineering and Naval Architecture, Croatia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2f18b20cd7db",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Croatia?",
+      "evidence": {
+        "institution_id": "I2802510431",
+        "institution_name": "Grid-Arendal",
+        "works": 3,
+        "signals": [
+          "author country HR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d1b33b832a0f",
+      "kind": "institution_type",
+      "question": "Is this institution's type right?",
+      "evidence": {
+        "institution_id": "I4210098658",
+        "institution_name": "Hrvatski zavod za javno zdravstvo",
+        "works": 10
+      },
+      "current_value": "other",
+      "options": [
+        "education",
+        "government",
+        "nonprofit",
+        "facility",
+        "company",
+        "healthcare",
+        "archive",
+        "other",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d7257975da13",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W1837191865",
+        "title": "I. Čatić, R. Čatić: Englesko-hrvatski rječnik polimerstva",
+        "language": "hr"
+      },
+      "current_value": "language hr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-08094c1c6df6",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2747176560",
+        "title": "Trendovi u bioplastici",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9d81921d9db1",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3027627928",
+        "title": "Karakterizacija mikroplastike u sedimentu plaže Prapratno",
+        "language": "sh"
+      },
+      "current_value": "language sh",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-75ec1c37c1f3",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3030197384",
+        "title": "Mikroplastika u morskom okolišu Jadrana",
+        "language": "hr"
+      },
+      "current_value": "language hr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b7aa104eba26",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4285185115",
+        "title": "Pojavnost mikroplastike u prehrambenom lancu i njen utjecaj na ljudsko zdravlje",
+        "language": "hr"
+      },
+      "current_value": "language hr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-82bd4f9b5df3",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4318816630",
+        "title": "Problemi pravne (ne)reguliranosti (mikro)plastike u morskom i riječnom okolišu",
+        "language": "hr"
+      },
+      "current_value": "language hr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9ebfe7849959",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4400592770",
+        "title": "Challenges of Microplastics: Contaminants Threatening Ecosystems and Human Health",
+        "language": "hr"
+      },
+      "current_value": "language hr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-817016366613",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4400592782",
+        "title": "Procjena ekotoksičnosti mikroplastike i nanoplastike na gujavice (kolutićavci, Annelida) i obliće (Nematoda) u tlu",
+        "language": "hr"
+      },
+      "current_value": "language hr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-daeb4f39198c",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4405541771",
+        "title": "Stanje onečišćenja morskih školjkaša mikroplastikom",
+        "language": "hr"
+      },
+      "current_value": "language hr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dd55c8e80d1e",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4412095332",
+        "title": "Integrirani pristup gospodarenju morskim otpadom",
+        "language": "hr"
+      },
+      "current_value": "language hr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,634 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "cuba",
+  "name": "Cuba",
+  "iso": "CU",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 26,
+    "first_year": 2010,
+    "last_complete_year": 2025,
+    "works_with_pmid": 8
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1971,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1972,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1973,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1974,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1975,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1976,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1977,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1978,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1979,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1980,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1981,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1982,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1983,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1984,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1985,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1986,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1987,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1988,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1989,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1990,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1991,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1992,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1993,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1994,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1995,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1996,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1997,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1998,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1999,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2000,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2001,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2002,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2003,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2004,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2005,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2006,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2007,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2008,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2009,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2010,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2011,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2012,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2013,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2014,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2015,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2016,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2017,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2018,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2019,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2020,
+      "count": 4,
+      "partial": false
+    },
+    {
+      "year": 2021,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2022,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2023,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2024,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2025,
+      "count": 7,
+      "partial": false
+    },
+    {
+      "year": 2026,
+      "count": 4,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 6
+    },
+    {
+      "id": "T10539",
+      "name": "Sustainable Supply Chain Management",
+      "count": 4
+    },
+    {
+      "id": "T10435",
+      "name": "Environmental Impact and Sustainability",
+      "count": 3
+    },
+    {
+      "id": "T10171",
+      "name": "Biofuel production and bioconversion",
+      "count": 2
+    },
+    {
+      "id": "T10016",
+      "name": "Adsorption and biosorption for pollutant removal",
+      "count": 1
+    },
+    {
+      "id": "T10055",
+      "name": "Diverse Aspects of Tourism Research",
+      "count": 1
+    },
+    {
+      "id": "T10341",
+      "name": "Coral and Marine Ecosystems Studies",
+      "count": 1
+    },
+    {
+      "id": "T10610",
+      "name": "Advanced Cellulose Research Studies",
+      "count": 1
+    },
+    {
+      "id": "T11672",
+      "name": "Recycling and utilization of industrial and municipal waste in materials production",
+      "count": 1
+    },
+    {
+      "id": "T11798",
+      "name": "Optimal Experimental Design Methods",
+      "count": 1
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I160253776",
+      "name": "University of Cienfuegos",
+      "ror": "https://ror.org/05m031e17",
+      "type": "education",
+      "works": 6
+    },
+    {
+      "id": "I3018837529",
+      "name": "Universidad Central \"Marta Abreu\" de las Villas (UCLV)",
+      "ror": "https://ror.org/01cdy6h50",
+      "type": "education",
+      "works": 6
+    },
+    {
+      "id": "I199856841",
+      "name": "Universidad de Oriente",
+      "ror": "https://ror.org/03kqap970",
+      "type": "education",
+      "works": 4
+    },
+    {
+      "id": "I4210123161",
+      "name": "Ministerio de Ciencia, Tecnología y Medio Ambiente",
+      "ror": "https://ror.org/02xqrgv78",
+      "type": "government",
+      "works": 3
+    },
+    {
+      "id": "I255141171",
+      "name": "University of Matanzas",
+      "ror": "https://ror.org/04hk86037",
+      "type": "education",
+      "works": 2
+    },
+    {
+      "id": "I2656126",
+      "name": "University of Havana",
+      "ror": "https://ror.org/04204gr61",
+      "type": "education",
+      "works": 2
+    },
+    {
+      "id": "I172820736",
+      "name": "University of Holguín",
+      "ror": "https://ror.org/03m84a908",
+      "type": "education",
+      "works": 1
+    },
+    {
+      "id": "I186414734",
+      "name": "University of Pinar del Río",
+      "ror": "https://ror.org/007chxf81",
+      "type": "education",
+      "works": 1
+    },
+    {
+      "id": "I4210101717",
+      "name": "Instituto Cubano de Investigaciones de los Derivados de la Caña de Azúcar",
+      "ror": "https://ror.org/0147q3t04",
+      "type": "facility",
+      "works": 1
+    },
+    {
+      "id": "I4210153181",
+      "name": "Universidad de Ciencias Médicas de la Habana",
+      "ror": "https://ror.org/04kgp9g48",
+      "type": "education",
+      "works": 1
+    },
+    {
+      "id": "I4387154231",
+      "name": "Instituto de Geografía Tropical",
+      "ror": "https://ror.org/03161d176",
+      "type": "government",
+      "works": 1
+    },
+    {
+      "id": "I4399598445",
+      "name": "Universidad de Moa",
+      "ror": "https://ror.org/012ngjb50",
+      "type": "education",
+      "works": 1
+    },
+    {
+      "id": "I4405258942",
+      "name": "Centro de Investigaciones y Servicios Ambientales Ecovida",
+      "ror": "https://ror.org/01f37hg92",
+      "type": "government",
+      "works": 1
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5019797817",
+      "name": "Roberto Cespón Castro",
+      "works": 2
+    },
+    {
+      "id": "A5054126450",
+      "name": "Michael Feitó Cespón",
+      "works": 2
+    },
+    {
+      "id": "A5103590060",
+      "name": "Juan Alfredo Cabrera",
+      "works": 2
+    },
+    {
+      "id": "A5153527857",
+      "name": "Omar Gutiérrez Benítez",
+      "works": 2
+    },
+    {
+      "id": "A5001086234",
+      "name": "Alfredo Cabrera",
+      "works": 1
+    },
+    {
+      "id": "A5002710909",
+      "name": "Yunior Ramón Velázquez Labrada",
+      "works": 1
+    },
+    {
+      "id": "A5005863977",
+      "name": "Ángel Tomás Pérez-Rodríguez",
+      "works": 1
+    },
+    {
+      "id": "A5008260152",
+      "name": "Beatriz Romeu Álvarez",
+      "works": 1
+    },
+    {
+      "id": "A5008331739",
+      "name": "Ana G. Rodríguez‐Hernández",
+      "works": 1
+    },
+    {
+      "id": "A5012245448",
+      "name": "Ofelia Pérez Montero",
+      "works": 1
+    },
+    {
+      "id": "A5013612030",
+      "name": "Jeny Adina Larrea Murrell",
+      "works": 1
+    },
+    {
+      "id": "A5016896181",
+      "name": "Jorge B de la Torre-López",
+      "works": 1
+    },
+    {
+      "id": "A5025977217",
+      "name": "Romulo Alexandre Soares",
+      "works": 1
+    },
+    {
+      "id": "A5029668622",
+      "name": "Márian Pérez Pérez",
+      "works": 1
+    },
+    {
+      "id": "A5030795714",
+      "name": "Dorka Cobián Rojas",
+      "works": 1
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "ES",
+      "name": "Spain",
+      "works": 9
+    },
+    {
+      "iso": "BR",
+      "name": "Brazil",
+      "works": 5
+    },
+    {
+      "iso": "CO",
+      "name": "Colombia",
+      "works": 4
+    },
+    {
+      "iso": "EC",
+      "name": "Ecuador",
+      "works": 3
+    },
+    {
+      "iso": "IT",
+      "name": "Italy",
+      "works": 3
+    },
+    {
+      "iso": "MX",
+      "name": "Mexico",
+      "works": 3
+    },
+    {
+      "iso": "AU",
+      "name": "Australia",
+      "works": 2
+    },
+    {
+      "iso": "GB",
+      "name": "United Kingdom",
+      "works": 2
+    },
+    {
+      "iso": "PT",
+      "name": "Portugal",
+      "works": 2
+    },
+    {
+      "iso": "CL",
+      "name": "Chile",
+      "works": 1
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in Cuba.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Cuba can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in Cuba.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Cuba can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in Cuba.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Cuba can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in Cuba.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Cuba can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from Cuba beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Cuba can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in Cuba.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Cuba can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}

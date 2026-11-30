@@ -1,0 +1,648 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "france",
+  "name": "France",
+  "iso": "FR",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 3357,
+    "first_year": 1973,
+    "last_complete_year": 2025,
+    "works_with_pmid": 1229
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1971,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1972,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1973,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1974,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1975,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1976,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1977,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1978,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1979,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1980,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1981,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1982,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1983,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 1984,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 1985,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1986,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1987,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1988,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 1989,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1990,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1991,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 1992,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1993,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1994,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 1995,
+      "count": 5,
+      "partial": false
+    },
+    {
+      "year": 1996,
+      "count": 4,
+      "partial": false
+    },
+    {
+      "year": 1997,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 1998,
+      "count": 4,
+      "partial": false
+    },
+    {
+      "year": 1999,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2000,
+      "count": 5,
+      "partial": false
+    },
+    {
+      "year": 2001,
+      "count": 6,
+      "partial": false
+    },
+    {
+      "year": 2002,
+      "count": 8,
+      "partial": false
+    },
+    {
+      "year": 2003,
+      "count": 4,
+      "partial": false
+    },
+    {
+      "year": 2004,
+      "count": 12,
+      "partial": false
+    },
+    {
+      "year": 2005,
+      "count": 13,
+      "partial": false
+    },
+    {
+      "year": 2006,
+      "count": 5,
+      "partial": false
+    },
+    {
+      "year": 2007,
+      "count": 15,
+      "partial": false
+    },
+    {
+      "year": 2008,
+      "count": 6,
+      "partial": false
+    },
+    {
+      "year": 2009,
+      "count": 11,
+      "partial": false
+    },
+    {
+      "year": 2010,
+      "count": 21,
+      "partial": false
+    },
+    {
+      "year": 2011,
+      "count": 17,
+      "partial": false
+    },
+    {
+      "year": 2012,
+      "count": 25,
+      "partial": false
+    },
+    {
+      "year": 2013,
+      "count": 18,
+      "partial": false
+    },
+    {
+      "year": 2014,
+      "count": 37,
+      "partial": false
+    },
+    {
+      "year": 2015,
+      "count": 43,
+      "partial": false
+    },
+    {
+      "year": 2016,
+      "count": 76,
+      "partial": false
+    },
+    {
+      "year": 2017,
+      "count": 68,
+      "partial": false
+    },
+    {
+      "year": 2018,
+      "count": 94,
+      "partial": false
+    },
+    {
+      "year": 2019,
+      "count": 146,
+      "partial": false
+    },
+    {
+      "year": 2020,
+      "count": 222,
+      "partial": false
+    },
+    {
+      "year": 2021,
+      "count": 241,
+      "partial": false
+    },
+    {
+      "year": 2022,
+      "count": 338,
+      "partial": false
+    },
+    {
+      "year": 2023,
+      "count": 359,
+      "partial": false
+    },
+    {
+      "year": 2024,
+      "count": 432,
+      "partial": false
+    },
+    {
+      "year": 2025,
+      "count": 566,
+      "partial": false
+    },
+    {
+      "year": 2026,
+      "count": 531,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 1907
+    },
+    {
+      "id": "T10661",
+      "name": "biodegradable polymer synthesis and properties",
+      "count": 166
+    },
+    {
+      "id": "T10389",
+      "name": "Polymer crystallization and properties",
+      "count": 100
+    },
+    {
+      "id": "T10435",
+      "name": "Environmental Impact and Sustainability",
+      "count": 72
+    },
+    {
+      "id": "T10488",
+      "name": "Nanocomposite Films for Food Packaging",
+      "count": 50
+    },
+    {
+      "id": "T12017",
+      "name": "Recycling and Waste Management Techniques",
+      "count": 44
+    },
+    {
+      "id": "T10513",
+      "name": "Natural Fiber Reinforced Composites",
+      "count": 34
+    },
+    {
+      "id": "T10396",
+      "name": "Fatigue and fracture mechanics",
+      "count": 32
+    },
+    {
+      "id": "T10088",
+      "name": "Thermochemical Biomass Conversion Processes",
+      "count": 26
+    },
+    {
+      "id": "T10447",
+      "name": "Environmental Toxicology and Ecotoxicology",
+      "count": 19
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I1294671590",
+      "name": "Centre National de la Recherche Scientifique",
+      "ror": "https://ror.org/02feahw73",
+      "type": "government",
+      "works": 1610
+    },
+    {
+      "id": "I4210166444",
+      "name": "Institut de Recherche pour le Développement",
+      "ror": "https://ror.org/05q3vnk25",
+      "type": "government",
+      "works": 427
+    },
+    {
+      "id": "I4210088668",
+      "name": "Institut National de Recherche pour l'Agriculture, l'Alimentation et l'Environnement",
+      "ror": "https://ror.org/003vg9w96",
+      "type": "government",
+      "works": 398
+    },
+    {
+      "id": "I154202486",
+      "name": "Ifremer",
+      "ror": "https://ror.org/044jxhp58",
+      "type": "facility",
+      "works": 379
+    },
+    {
+      "id": "I4405258862",
+      "name": "Université de Toulouse",
+      "ror": "https://ror.org/01ahyrz84",
+      "type": "education",
+      "works": 197
+    },
+    {
+      "id": "I39804081",
+      "name": "Sorbonne Université",
+      "ror": "https://ror.org/02en5vm52",
+      "type": "education",
+      "works": 178
+    },
+    {
+      "id": "I21491767",
+      "name": "Aix-Marseille Université",
+      "ror": "https://ror.org/035xkbk20",
+      "type": "education",
+      "works": 177
+    },
+    {
+      "id": "I2279609970",
+      "name": "Université de Lille",
+      "ror": "https://ror.org/02kzqn938",
+      "type": "education",
+      "works": 176
+    },
+    {
+      "id": "I15057530",
+      "name": "Université de Bordeaux",
+      "ror": "https://ror.org/057qpr032",
+      "type": "education",
+      "works": 162
+    },
+    {
+      "id": "I19894307",
+      "name": "Université de Montpellier",
+      "ror": "https://ror.org/051escj72",
+      "type": "education",
+      "works": 162
+    },
+    {
+      "id": "I100532134",
+      "name": "Lyon 1 Université",
+      "ror": "https://ror.org/029brtt94",
+      "type": "education",
+      "works": 151
+    },
+    {
+      "id": "I4210126119",
+      "name": "Laboratoire Eau, Environnement et Systèmes Urbains",
+      "ror": "https://ror.org/02nqy7n35",
+      "type": "facility",
+      "works": 145
+    },
+    {
+      "id": "I144889574",
+      "name": "Université de Pau et des Pays de l'Adour",
+      "ror": "https://ror.org/01frn9647",
+      "type": "education",
+      "works": 118
+    },
+    {
+      "id": "I4210099840",
+      "name": "Environnements et Paléoenvironnements Océaniques et Continentaux",
+      "ror": "https://ror.org/01tsa0x55",
+      "type": "facility",
+      "works": 116
+    },
+    {
+      "id": "I134560555",
+      "name": "Université Toulouse III - Paul Sabatier",
+      "ror": "https://ror.org/02v6kpv12",
+      "type": "education",
+      "works": 115
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5009412499",
+      "name": "François Galgani",
+      "works": 137
+    },
+    {
+      "id": "A5001728877",
+      "name": "Bruno Tassin",
+      "works": 124
+    },
+    {
+      "id": "A5065978781",
+      "name": "Johnny Gaspéri",
+      "works": 108
+    },
+    {
+      "id": "A5024803487",
+      "name": "Rachid Dris",
+      "works": 100
+    },
+    {
+      "id": "A5007134471",
+      "name": "Alexandra ter Halle",
+      "works": 71
+    },
+    {
+      "id": "A5040092735",
+      "name": "Julien Gigault",
+      "works": 58
+    },
+    {
+      "id": "A5069937075",
+      "name": "Jean‐François Ghiglione",
+      "works": 56
+    },
+    {
+      "id": "A5087864404",
+      "name": "Ika Paul-Pont",
+      "works": 56
+    },
+    {
+      "id": "A5029751109",
+      "name": "Arnaud Huvet",
+      "works": 54
+    },
+    {
+      "id": "A5079569905",
+      "name": "Stéphane Bruzaud",
+      "works": 53
+    },
+    {
+      "id": "A5031817348",
+      "name": "Stefan Krause",
+      "works": 52
+    },
+    {
+      "id": "A5083565445",
+      "name": "Mikaël Kedzierski",
+      "works": 51
+    },
+    {
+      "id": "A5009071717",
+      "name": "Bruno Grassl",
+      "works": 49
+    },
+    {
+      "id": "A5038715289",
+      "name": "Jérôme Cachot",
+      "works": 49
+    },
+    {
+      "id": "A5101825105",
+      "name": "Fabienne Lagarde",
+      "works": 46
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "GB",
+      "name": "United Kingdom",
+      "works": 328
+    },
+    {
+      "iso": "US",
+      "name": "United States",
+      "works": 311
+    },
+    {
+      "iso": "IT",
+      "name": "Italy",
+      "works": 302
+    },
+    {
+      "iso": "ES",
+      "name": "Spain",
+      "works": 299
+    },
+    {
+      "iso": "DE",
+      "name": "Germany",
+      "works": 237
+    },
+    {
+      "iso": "NL",
+      "name": "Netherlands",
+      "works": 168
+    },
+    {
+      "iso": "BE",
+      "name": "Belgium",
+      "works": 165
+    },
+    {
+      "iso": "CN",
+      "name": "China",
+      "works": 156
+    },
+    {
+      "iso": "CA",
+      "name": "Canada",
+      "works": 147
+    },
+    {
+      "iso": "PT",
+      "name": "Portugal",
+      "works": 120
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in France.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows France can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in France.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows France can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in France.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows France can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in France.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows France can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from France beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows France can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in France.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows France can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}

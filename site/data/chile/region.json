@@ -1,0 +1,648 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "chile",
+  "name": "Chile",
+  "iso": "CL",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 550,
+    "first_year": 1996,
+    "last_complete_year": 2025,
+    "works_with_pmid": 272
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1971,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1972,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1973,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1974,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1975,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1976,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1977,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1978,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1979,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1980,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1981,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1982,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1983,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1984,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1985,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1986,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1987,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1988,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1989,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1990,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1991,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1992,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1993,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1994,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1995,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1996,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1997,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1998,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1999,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2000,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2001,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2002,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2003,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2004,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2005,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2006,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2007,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2008,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2009,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2010,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2011,
+      "count": 7,
+      "partial": false
+    },
+    {
+      "year": 2012,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2013,
+      "count": 4,
+      "partial": false
+    },
+    {
+      "year": 2014,
+      "count": 6,
+      "partial": false
+    },
+    {
+      "year": 2015,
+      "count": 5,
+      "partial": false
+    },
+    {
+      "year": 2016,
+      "count": 9,
+      "partial": false
+    },
+    {
+      "year": 2017,
+      "count": 14,
+      "partial": false
+    },
+    {
+      "year": 2018,
+      "count": 15,
+      "partial": false
+    },
+    {
+      "year": 2019,
+      "count": 28,
+      "partial": false
+    },
+    {
+      "year": 2020,
+      "count": 33,
+      "partial": false
+    },
+    {
+      "year": 2021,
+      "count": 40,
+      "partial": false
+    },
+    {
+      "year": 2022,
+      "count": 50,
+      "partial": false
+    },
+    {
+      "year": 2023,
+      "count": 65,
+      "partial": false
+    },
+    {
+      "year": 2024,
+      "count": 78,
+      "partial": false
+    },
+    {
+      "year": 2025,
+      "count": 78,
+      "partial": false
+    },
+    {
+      "year": 2026,
+      "count": 104,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 341
+    },
+    {
+      "id": "T10661",
+      "name": "biodegradable polymer synthesis and properties",
+      "count": 27
+    },
+    {
+      "id": "T10488",
+      "name": "Nanocomposite Films for Food Packaging",
+      "count": 15
+    },
+    {
+      "id": "T10389",
+      "name": "Polymer crystallization and properties",
+      "count": 11
+    },
+    {
+      "id": "T10513",
+      "name": "Natural Fiber Reinforced Composites",
+      "count": 5
+    },
+    {
+      "id": "T10765",
+      "name": "Marine Biology and Ecology Research",
+      "count": 5
+    },
+    {
+      "id": "T10898",
+      "name": "Pro-Environmental Behavior and Attitudes",
+      "count": 5
+    },
+    {
+      "id": "T10078",
+      "name": "Advanced Photocatalysis Techniques",
+      "count": 4
+    },
+    {
+      "id": "T10230",
+      "name": "Marine and fisheries research",
+      "count": 4
+    },
+    {
+      "id": "T10659",
+      "name": "Marine animal studies overview",
+      "count": 4
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I2802166871",
+      "name": "Universidad Católica del Norte",
+      "ror": "https://ror.org/02akpm128",
+      "type": "education",
+      "works": 127
+    },
+    {
+      "id": "I172787465",
+      "name": "Universidad de Concepción",
+      "ror": "https://ror.org/0460jpj73",
+      "type": "education",
+      "works": 90
+    },
+    {
+      "id": "I3124150290",
+      "name": "Universidad San Sebastián",
+      "ror": "https://ror.org/04jrwm652",
+      "type": "education",
+      "works": 41
+    },
+    {
+      "id": "I10457146",
+      "name": "Universidad de Santiago de Chile",
+      "ror": "https://ror.org/02ma57s91",
+      "type": "education",
+      "works": 37
+    },
+    {
+      "id": "I162148367",
+      "name": "Pontificia Universidad Católica de Chile",
+      "ror": "https://ror.org/04teye511",
+      "type": "education",
+      "works": 37
+    },
+    {
+      "id": "I94256465",
+      "name": "Universidad Arturo Prat",
+      "ror": "https://ror.org/01hrxxx24",
+      "type": "education",
+      "works": 33
+    },
+    {
+      "id": "I16465266",
+      "name": "Universidad Austral de Chile",
+      "ror": "https://ror.org/029ycp228",
+      "type": "education",
+      "works": 28
+    },
+    {
+      "id": "I69737025",
+      "name": "Universidad de Chile",
+      "ror": "https://ror.org/047gc3g35",
+      "type": "education",
+      "works": 28
+    },
+    {
+      "id": "I13897259",
+      "name": "Universidad Andrés Bello",
+      "ror": "https://ror.org/01qq57711",
+      "type": "education",
+      "works": 27
+    },
+    {
+      "id": "I4210144223",
+      "name": "Universidad Tecnológica Metropolitana",
+      "ror": "https://ror.org/04bpsn575",
+      "type": "education",
+      "works": 26
+    },
+    {
+      "id": "I130474213",
+      "name": "Pontificia Universidad Católica de Valparaíso",
+      "ror": "https://ror.org/02cafbr77",
+      "type": "education",
+      "works": 24
+    },
+    {
+      "id": "I38685851",
+      "name": "Universidad Católica de la Santísima Concepción",
+      "ror": "https://ror.org/03y6k2j68",
+      "type": "education",
+      "works": 24
+    },
+    {
+      "id": "I116419501",
+      "name": "Universidad Mayor",
+      "ror": "https://ror.org/00pn44t17",
+      "type": "education",
+      "works": 23
+    },
+    {
+      "id": "I185652977",
+      "name": "Universidad de Tarapacá",
+      "ror": "https://ror.org/04xe01d27",
+      "type": "education",
+      "works": 23
+    },
+    {
+      "id": "I11944219",
+      "name": "Universidad de La Frontera",
+      "ror": "https://ror.org/04v0snf24",
+      "type": "education",
+      "works": 19
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5012886667",
+      "name": "Martín Thiel",
+      "works": 96
+    },
+    {
+      "id": "A5031443909",
+      "name": "Karla Pozo",
+      "works": 26
+    },
+    {
+      "id": "A5045524005",
+      "name": "Aliro Villacorta",
+      "works": 26
+    },
+    {
+      "id": "A5064503138",
+      "name": "Mauricio A. Urbina",
+      "works": 20
+    },
+    {
+      "id": "A5015480024",
+      "name": "Daniela Honorato‐Zimmer",
+      "works": 19
+    },
+    {
+      "id": "A5074256842",
+      "name": "Mariett Torres",
+      "works": 17
+    },
+    {
+      "id": "A5006961513",
+      "name": "Cristóbal J. Galbán-Malagón",
+      "works": 16
+    },
+    {
+      "id": "A5056650301",
+      "name": "María José Galotto",
+      "works": 16
+    },
+    {
+      "id": "A5077019470",
+      "name": "Mauricio Schoebitz",
+      "works": 16
+    },
+    {
+      "id": "A5024973029",
+      "name": "Iván A. Hinojosa",
+      "works": 15
+    },
+    {
+      "id": "A5032477660",
+      "name": "Nelson Vásquez",
+      "works": 15
+    },
+    {
+      "id": "A5086959918",
+      "name": "Diamela De Veer",
+      "works": 13
+    },
+    {
+      "id": "A5049755739",
+      "name": "Diego Pérez‐Venegas",
+      "works": 12
+    },
+    {
+      "id": "A5032467964",
+      "name": "Sabine Rech",
+      "works": 11
+    },
+    {
+      "id": "A5059325462",
+      "name": "Fabio Corradini",
+      "works": 11
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "ES",
+      "name": "Spain",
+      "works": 119
+    },
+    {
+      "iso": "US",
+      "name": "United States",
+      "works": 113
+    },
+    {
+      "iso": "DE",
+      "name": "Germany",
+      "works": 69
+    },
+    {
+      "iso": "GB",
+      "name": "United Kingdom",
+      "works": 56
+    },
+    {
+      "iso": "IT",
+      "name": "Italy",
+      "works": 44
+    },
+    {
+      "iso": "BR",
+      "name": "Brazil",
+      "works": 42
+    },
+    {
+      "iso": "IN",
+      "name": "India",
+      "works": 37
+    },
+    {
+      "iso": "FR",
+      "name": "France",
+      "works": 36
+    },
+    {
+      "iso": "AU",
+      "name": "Australia",
+      "works": 32
+    },
+    {
+      "iso": "CO",
+      "name": "Colombia",
+      "works": 26
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in Chile.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Chile can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in Chile.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Chile can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in Chile.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Chile can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in Chile.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Chile can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from Chile beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Chile can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in Chile.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Chile can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}

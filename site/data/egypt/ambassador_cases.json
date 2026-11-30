@@ -1,0 +1,4900 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-11-29T11:14:27Z",
+  "region": "egypt",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 195,
+    "institution_type": 0,
+    "local_language_relevance": 9,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 195,
+    "institution_type": 0,
+    "local_language_relevance": 9,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-9e31bb9b1118",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I19820366",
+        "institution_name": "Chinese Academy of Sciences",
+        "works": 56,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "CAS Engineering Laboratory for Marine Ranching, Institute of Oceanology, Chinese Academy of Sciences, Qingdao 266071, China",
+          "CAS Engineering Laboratory for Marine Ranching, Institute of Oceanology, Chinese Academy of Sciences, Qingdao, 266071, China",
+          "CAS Engineering Laboratory for Marine Ranching, Institute of Oceanology, Chinese Academy of Sciences, Qingdao, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8021e6829dbd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I115592961",
+        "institution_name": "Jiangsu University",
+        "works": 37,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Biofuels Institute, School of the Environment and Safety Engineering, Jiangsu University 4 , Zhenjiang 212013, China",
+          "Biofuels Institute, School of the Environment and Safety Engineering, Jiangsu University, Zhenjiang 212013, China",
+          "Biofuels Institute, School of the Environment and Safety Engineering, Jiangsu University, Zhenjiang 212013, China; Botany Department, Faculty of Science, Tanta"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6ac77145becc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I28022161",
+        "institution_name": "King Saud University",
+        "works": 29,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "American Univ. in Cairo, Egypt",
+          "Applied Medical Science Department, Biomedical Engineering Dept. Faculty of Engineering, Helwan University,, Helwan, Egypt",
+          "Assistant Lecturer, Faculty of Engineering, Cairo Univ., Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-799a70205fb5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I4210165038",
+        "institution_name": "University of Chinese Academy of Sciences",
+        "works": 27,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "CAS Engineering Laboratory for Marine Ranching, Institute of Oceanology, Chinese Academy of Sciences, Qingdao 266071, China",
+          "CAS Engineering Laboratory for Marine Ranching, Institute of Oceanology, Chinese Academy of Sciences, Qingdao, 266071, China",
+          "CAS Engineering Laboratory for Marine Ranching, Institute of Oceanology, Chinese Academy of Sciences, Qingdao, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d21cb1e8aeea",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I82952536",
+        "institution_name": "King Khalid University",
+        "works": 25,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Applied College, Center of Bee Research and its Products, King Khalid University , Abha, Saudi Arabia",
+          "Assiut University, Faculty of Science, Botany and Microbiology Department, Assiut, 71516, Egypt",
+          "Central Labs, King Khalid University , AlQura'a, Abha, P.O. Box 960, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ed1b3cacfb4a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I185163786",
+        "institution_name": "King Abdulaziz University",
+        "works": 23,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Air Pollution Research Department, Research Institute of Environment and Climate Change, National Research Center, El Buhouth St., Dokki, Cairo, 12622, Egypt",
+          "Biology Department, Faculty of Science, King Abdulaziz University, Jeddah, Saudi Arabia",
+          "Biomedical Laboratory, Chest Hospital, Mansoura, Dakahlia, 35511, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8ed1d356f495",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I123044942",
+        "institution_name": "Universitat Autònoma de Barcelona",
+        "works": 19,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Department of Zoology, Faculty of Sciences, Sohag University, Sohag, Egypt",
+          "Group of Entomology and Environmental Toxicology, Department of Zoology, Faculty of Science, Sohag University, Sohag, 82524, Egypt",
+          "Group of Mutagenesis, Department of Genetics and Microbiology, Faculty of Biosciences, Universitat Autònoma de Barcelona, 08193 Cerdanyola del Vallès, Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-18784d28a4f1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I142608572",
+        "institution_name": "Prince Sattam Bin Abdulaziz University",
+        "works": 19,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Basic Engineering Science Department, Faculty of Engineering, Menoufia University, Shebin El-Kom, Egypt",
+          "Biophysics Department, Faculty of Science, Cairo University, Cairo, Egypt",
+          "Department of Mathematics, College of Science and Humanities in Al-Kharj, Prince Sattam bin Abdulaziz University, Al-Kharj, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7cc35e271d7f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I240666556",
+        "institution_name": "Imam Mohammad ibn Saud Islamic University",
+        "works": 19,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Civil Engineering Department, College of Engineering, Imam Mohammad Ibn Saud Islamic University (IMSIU), 13318 Riyadh, Saudi Arabia",
+          "Civil Engineering Department, Faculty of Engineering, Aswan University, Aswan, 81542, Egypt",
+          "Department of Biology, College of Science, Imam Mohammad Ibn Saud Islamic University (IMSIU), Riyadh 11623, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-511bd92d3703",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I4210099699",
+        "institution_name": "University of Jeddah",
+        "works": 19,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Botany and Microbiology Department, Faculty of Science, Suez Canal University, Ismailia 41522, Egypt",
+          "Department of Biology, College of Science and Arts at Khulis, University of Jeddah, Jeddah 21921, Saudi Arabia",
+          "Department of Physics, College of Science, University of Jeddah, Jeddah 23890, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0d0d76b6b67d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I4210101167",
+        "institution_name": "Institute of Oceanology",
+        "works": 15,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "CAS Engineering Laboratory for Marine Ranching, Institute of Oceanology, Chinese Academy of Sciences, Qingdao 266071, China",
+          "CAS Engineering Laboratory for Marine Ranching, Institute of Oceanology, Chinese Academy of Sciences, Qingdao, 266071, China",
+          "CAS Engineering Laboratory for Marine Ranching, Institute of Oceanology, Chinese Academy of Sciences, Qingdao, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-76e55e1d7ef3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I848706",
+        "institution_name": "Sungkyunkwan University",
+        "works": 15,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Faculty of Science, Al-Azhar University, Nasr City, 11884, Cairo, Egypt",
+          "SKKU Global Research Center (SGRC), Sungkyunkwan University (SKKU), Suwon 16419, Republic of Korea"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ccb46df47c9e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I72264486",
+        "institution_name": "University of Tabuk",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Biology Department, University College of Tayma, University of Tabuk, Tabuk, Saudi Arabia",
+          "Botany Department, Faculty of Science, Mansoura University, Mansoura, 35511, Egypt",
+          "Department of Biology, Faculty of Science, University of Tabuk, Tabuk, 71491, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fdf76434b73b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I179331831",
+        "institution_name": "Taif University",
+        "works": 13,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Chemistry Department, College of Science, Taif University, Taif, Saudi Arabia",
+          "Egyptian Petroleum Research Institute, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-edcc5d62d404",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I199693650",
+        "institution_name": "Umm al-Qura University",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Deanship of Scientific Research, Umm Al-Qura University, Saudi Arabia",
+          "Department of Chemistry, College of Sciences, Umm Al-Qura University, Makkah, Saudi Arabia",
+          "Department of Chemistry, Faculty of Applied Sciences, Umm Al-Qura University, Makkah Al Mukarrama, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-14c648a75b40",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I4210157719",
+        "institution_name": "Yancheng Institute of Technology",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Department of Petroleum Applications, Egyptian Petroleum Research Institute (EPRI), Nasr City 11727, Cairo, Egypt",
+          "Key Laboratory for Advanced Technology in Environmental Protection of Jiangsu Province, Yancheng Institute of Technology, Yancheng 224051, Jiangsu Province, Chi",
+          "National Research Centre, Giza, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d17e65bd73f9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I4626487",
+        "institution_name": "King Faisal University",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Al Bilad Bank Scholarly Chair for Food Security in Saudi Arabia, The Deanship of Scientific Research, The Vice Presidency for Graduate Studies and Scientific Re",
+          "Biological Science Department, College of Science, King Faisal University, P.O. Box 400, Al-Ahsa 31982, Saudi Arabia",
+          "Biological Sciences Department, College of Science, King Faisal University, Al Ahsa, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7549278860f4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I199702508",
+        "institution_name": "Jouf University",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Botany and Microbiology Department, Faculty of Science, Suez Canal University, Ismailia 41522, Egypt",
+          "Department of Biochemistry and Molecular Biology, Faculty of Medicine, Beni-Suef University, Beni-Suef, 6252, Egypt",
+          "Department of Clinical Laboratory Sciences, College of Applied Medical Sciences, Jouf University, Sakaka, P.O. 2014, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-33ccd8c08fa1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I1294671590",
+        "institution_name": "Centre National de la Recherche Scientifique",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "CINTRA, IRL 3288 CNRS-NTU-THALES, Nanyang Technological University, 637553 Singapore",
+          "CNRS ESYCOM UMR 9007, Noisy-le-Grand, ESIEE, Université Gustave Eiffel, Paris 93162, France",
+          "Center for Nanotechnology and Program of Nanotechnology and Nanoelectronics Engineering, Zewail City of Science and Technology, Giza 12578, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d8ccf2da7250",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I4210151987",
+        "institution_name": "Ministry of Agriculture and Rural Affairs",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Agricultural Engineering Research Institute, Agricultural Research Center, Giza 12311, Egypt",
+          "Department of Nutrition and Food Science, National Research Centre, Giza, Egypt",
+          "Key Laboratory of Equipment and Informatization in Environment Controlled Agriculture, Ministry of Agriculture and Rural Affairs, College of Biosystems Engineer"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d7748ad86867",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I126231945",
+        "institution_name": "Queen's University Belfast",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Chemistry Department, Faculty of Science, South Valley University, Qena, 83523, Egypt",
+          "Nanocomposite Catalysts Lab, Chemistry Department, Faculty of Science at Qena, South Valley University, Qena, 83523, Egypt",
+          "School of Chemistry and Chemical Engineering, Queen’s University Belfast, Belfast, BT9 5AG, Northern Ireland, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-891ba698d131",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I129774422",
+        "institution_name": "University of Vienna",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Department of Pathology, Faculty of Veterinary Medicine, Assiut University, Assiut 71526, Egypt",
+          "Division of Pharmacology and Toxicology, Department of Pharmaceutical Sciences, University of Vienna, 1090 Vienna, Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f2e1a8c8341b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I137479271",
+        "institution_name": "Helmholtz Centre for Environmental Research",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Botany Department, Faculty of Science, Suez Canal University, Ismailia, 41522, Egypt",
+          "Department of Biology, Leipzig University, Leipzig, Germany",
+          "Department of Botany and Microbiology, Faculty of Science, Suez Canal University, 41522 Ismailia, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b2dcfa0ded74",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I4210088963",
+        "institution_name": "University of Ha'il",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Basic Science Department , Preparatory Year , University of Ha'il , 1560 , Hail , KSA",
+          "Basic Science Department, Preparatory Year, University of Ha'il, 1560, Hail, KSA",
+          "Basic Science Department, Preparatory Year, University of Ha'il, Hail, 1560, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5ca2cad95def",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I4210113896",
+        "institution_name": "Qingdao National Laboratory for Marine Science and Technology",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "CAS Engineering Laboratory for Marine Ranching, Institute of Oceanology, Chinese Academy of Sciences, Qingdao 266071, China",
+          "CAS Engineering Laboratory for Marine Ranching, Institute of Oceanology, Chinese Academy of Sciences, Qingdao, 266071, China",
+          "CAS Engineering Laboratory for Marine Ranching, Institute of Oceanology, Chinese Academy of Sciences, Qingdao, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-597f56625c0c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I76130692",
+        "institution_name": "Zhejiang University",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Department of Food Science and Nutrition, College of Biosystems Engineering and Food Science, Zhejiang University, Hangzhou, 310058, China",
+          "Department of Food Science and Nutrition, College of Biosystems Engineering and Food Science, Zhejiang University, Hangzhou, China",
+          "Department of Food Science and Nutrition, College of Biosystems Engineering and Food Science, Zhejiang University, Hangzhou, China; Department of Food and Dairy"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4d6b76b19a18",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I156216236",
+        "institution_name": "Qassim University",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Department of Aquatic Environment, Faculty of Fish Resources, Suez University, Egypt",
+          "Department of Aquatic Environment, Faculty of Fish Resources, Suez University,Egypt",
+          "Department of Architectural Engineering, Faculty of Engineering, Assiut University, Assiut 71515, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d7848fa06933",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I201726411",
+        "institution_name": "United Arab Emirates University",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Department of Agronomy, Faculty of Agriculture, Mansoura University, Mansoura 35516, Egypt",
+          "Department of Integrative Agriculture, College of Agriculture and Veterinary Medicine, United Arab Emirates University, P.O. Box 15551, Al Ain, Abu Dhabi, Unite",
+          "Department of Pharmacology, Faculty of Veterinary Medicine, Kafrelsheikh University, Kafr El-Sheikh 33516, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-29bc18e93d4d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I227486990",
+        "institution_name": "University of Szeged",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Department of Geoinformatics, Physical and Environmental Geography, University of Szeged, 6722 Szeged, Hungary",
+          "Department of Geoinformatics, Physical and Environmental Geography, University of Szeged, 6722, Szeged, Hungary",
+          "Department of Geoinformatics, Physical and Environmental Geography, University of Szeged, Egyetem str. 2-6, 6722 Szeged, Hungary; Department of Irrigation and H"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-caf52ca6d6f3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I60342839",
+        "institution_name": "Qatar University",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Alexandria University",
+          "Physics Department, Faculty of Science, Alexandria University, Alexandria, Egypt",
+          "Qatar University, Materials Technology Unit (MTU), P.BOX:2713, Doha, Qatar"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-299763320346",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I66867065",
+        "institution_name": "East China Normal University",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Department of Zoology, Faculty of Science, Al-Azhar University (Assiut Branch), 71524 Assiut, Egypt",
+          "Department of Zoology, Faculty of Science, Al-Azhar University (Assiut Branch), Assiut 71524, Egypt",
+          "State Key Laboratory of Estuarine and Coastal Research, East China Normal University, Shanghai 200241, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7cab78229817",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I4210087412",
+        "institution_name": "Center for Physical Sciences and Technology",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Center for Physical Sciences and Technology (FTMC), Lithuania Center for Physical Sciences and Technology (FTMC) , Saulėtekio Ave. 3, 10257, Vilnius ,",
+          "Center for Physical Sciences and Technology (FTMC), Saulėtekio Ave. 3, 10257, Vilnius, Lithuania",
+          "Department of Zoology, Faculty of Science, Sohag University, PO Box 82524, Sohag, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-be1432d521bd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I4576418",
+        "institution_name": "University of Technology Malaysia",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "City of Scientific Research and Technological Applications, New Burg Al Arab 21934, Alexandria, Egypt",
+          "City of Scientific Research and Technology Applications, New Burg Al Arab, Alexandria, Egypt",
+          "City of Scientific Research and Technology Applications, New Burg Al-Arab, Alexandria 21934, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e1789e648234",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I87216513",
+        "institution_name": "Michigan State University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Animal Behavior and Management, Veterinary Medicine, Cairo University, Egypt",
+          "Assistant Professor, Tanta Univ., Tanta, Egypt",
+          "Assistant Professor, Tanta Univ., Tanta, Egypt. E-mail:"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5d8af51aa425",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I91450128",
+        "institution_name": "Jazan University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Ain Shams University, Cairo, Egypt",
+          "Jazan University, Jazan, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f5adddcc9eb8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I189442560",
+        "institution_name": "Gyeongsang National University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Department of Agricultural Microbiology, Faculty of Agriculture, Ain Shams University, Hadayek Shoubra, Cairo, 11241, Egypt",
+          "Division of Applied Life Science (BK21 Four), Department of Applied Life Chemistry, Institute of Agriculture & Life Science (IALS), Gyeongsang National Universi"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cec4d73333dc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I197347611",
+        "institution_name": "Korea University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Department of Biotechnology and Bioinformatics, Korea University, Sejong-ro 2511, Sejong 30019, Republic of Korea",
+          "Department of Botany and Microbiology, Faculty of Science, Minia University, Minia 61519, Egypt",
+          "Faculty of Education and Art, Sohar University, Sohar 311, Oman"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3063a0465bd7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I207624831",
+        "institution_name": "Slovak Academy of Sciences",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Department of Construction and Building Engineering, High Institute of Engineering, October 6 City, Egypt",
+          "Institute of Construction and Architecture, Slovak Academy of Sciences, Bratislava, Slovak Republic",
+          "Institute of Construction and Architecture, Slovak Academy of Sciences, Bratislava, Slovakia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c61a99c13201",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I23075662",
+        "institution_name": "Taibah University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Agricultural Microbiology Department, Faculty of Agriculture, Fayoum University, Fayoum Egypt",
+          "Biology Department, Faculty of Science, Taibah University, Almadinah Almunawarah, Saudi Arabia",
+          "Botany and Microbiology Department, Faculty of Science, Alexandria University, Alexandria, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9dbdd51a434c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I29891158",
+        "institution_name": "University of Sharjah",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Civil Engineering Department, Faculty of Engineering, Delta Higher Institute for Engineering and Technology, Mansoura, Egypt",
+          "Department of Applied Biology, College of Sciences, University of Sharjah, Sharjah 27272, United Arab Emirates",
+          "Department of Applied Biology, Faculty of Science, University of Sharjah, Sharjah, United Arab Emirates"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4385807521fe",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I4210125143",
+        "institution_name": "Chengdu University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Department of Agricultural Engineering, Faculty of Agriculture, Cairo University, Giza 12613, Egypt",
+          "Department of Environmental Engineering, School of Architecture and Civil Engineering, Chengdu University, Chengdu 610106, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-73ad60157a94",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I4210154111",
+        "institution_name": "Université Gustave Eiffel",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "CINTRA, IRL 3288 CNRS-NTU-THALES, Nanyang Technological University, 637553 Singapore",
+          "CNRS ESYCOM UMR 9007, Noisy-le-Grand, ESIEE, Université Gustave Eiffel, Paris 93162, France",
+          "Center for Nanotechnology and Program of Nanotechnology and Nanoelectronics Engineering, Zewail City of Science and Technology, Giza 12578, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d3bd4e202ed0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I52158045",
+        "institution_name": "China Agricultural University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Agricultural Engineering Research Institute, Agricultural Research Center, Giza 12311, Egypt",
+          "College of Engineering (Key Laboratory for Clean Renewable Energy Utilization Technology, Ministry of Agriculture), China Agricultural University, Beijing, 1000",
+          "Laboratory of Environment-Enhancing Energy (E2E), Key Laboratory of Agricultural Engineering in Structure and Environment of Ministry of Agriculture and Rural A"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8ba81bd39183",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I68956291",
+        "institution_name": "Martin Luther University Halle-Wittenberg",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "General Zoology, Institute for Biology, Martin Luther University Halle-Wittenberg, 06120 Halle, Germany",
+          "General Zoology, Institute for Biology, Martin Luther University Halle-Wittenberg, Halle, Germany",
+          "General Zoology, Institute for Biology, Martin Luther University Halle-Wittenberg, Hoher Weg 8, 06120 Halle (Saale), Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f46d5853c2bf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I74485261",
+        "institution_name": "Shandong Agricultural University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Animal Production Department , Faculty of Agriculture , Benha University , Moshtohor 13736 , Egypt",
+          "Key Laboratory of Efficient Utilization of Non-grain Feed Resources , College of Animal Science and Technology , Shandong Agricultural University , Taian , Shan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-30b21c205e69",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I85461943",
+        "institution_name": "Saveetha University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Basic Science Department, Faculty of Engineering, Delta University for Science and Technology, Gamasa 11152, Egypt",
+          "Department of Mathematical Sciences, Saveetha School of Engineering, SIMATS, Chennai 602105, Tamilnadu, India",
+          "Department of Physics and Engineering Mathematics, Faculty of Engineering, Zagazig University, Zagazig 44519, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f144a508ce57",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I113306721",
+        "institution_name": "Hiroshima University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Graduate School of Integrated Sciences for Life, Hiroshima University, 1‑7‑1 Kagamiyama, Higashi‑Hiroshima, Hiroshima, 739‑8521, Japan",
+          "Graduate School of Integrated Sciences for Life, Hiroshima University, Hiroshima, Japan",
+          "Hiroshima Synchrotron Radiation Center, Hiroshima University, Kagamiyama, Higashi-Hiroshima, Hiroshima 739-0046, Japan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-91a380406d1a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I121820613",
+        "institution_name": "Louisiana State University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Department of Comparative Biomedical Sciences , School of Veterinary Medicine , Louisiana State University , Skip Bertman Drive, Baton Rouge , Louisiana , 70803",
+          "Department of Oceanography and Coastal Sciences, Louisiana State University, Baton Rouge, LA, United States",
+          "Department of Zoology , Faculty of Science , Al-Azhar University (Assiut Branch) , 71524 , Assiut , Egypt , azhar.edu.eg"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6b9aeb4d2155",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I131868736",
+        "institution_name": "Prince of Songkla University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Department of Food Technology, Faculty of Agriculture, Benha University, 13736 Moshtohor, Egypt",
+          "International Center of Excellence in Seafood Science and Innovation, Faculty of Agro-Industry, Prince of Songkla University, Hat Yai, Songkhla 90110, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f26c218b963f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I154425047",
+        "institution_name": "University of Alberta",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Department of Civil and Environmental Engineering, University of Alberta, Edmonton, AB, Canada",
+          "Environmental Engineering Department, Faculty of Engineering, Zagazig University, Zagazig 44519, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8c1d785defb5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I204983213",
+        "institution_name": "Harbin Institute of Technology",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Agricultural Engineering Department, Faculty of Agriculture, Cairo University, Giza 12613, Egypt",
+          "School of Energy Science and Engineering, Harbin Institute of Technology (HIT), Harbin 150001, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-024bc317c33b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I25355098",
+        "institution_name": "Chang'an University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Al-Azhar University, Assiut 71524, Egypt",
+          "Faculty of Science, Al-Azhar University, Assiut 71524, Egypt",
+          "Faculty of Science, Al-Azhar University, Assiut 71524, Egypt; School of Earth Science and Land Resources of Chang’an University, Xi’an 710054, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9e53ebd952d6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I36314861",
+        "institution_name": "Beirut Arab University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Botany and Microbiology Department, Faculty of Science, Alexandria University, Alexandria 21568, Egypt",
+          "Department of Biological Sciences, Faculty of Science, Beirut Arab University, Beirut P.O. Box 11-5020, Lebanon",
+          "Department of Biological Sciences, Faculty of Science, Beirut Arab University, Lebanon"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-80f5c9554174",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I4210151290",
+        "institution_name": "Islamic University of Madinah",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Center of Excellence in Membrane-Based Water Desalination Technology for Testing and Characterization (CEMTC), Port Said University, Port Said, Egypt",
+          "Department of Chemical Engineering, Faculty of Engineering, Islamic University of Madinah, Madinah, Saudi Arabia",
+          "Department of Chemical Engineering, Faculty of Engineering, Port Said University, Port Said, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3213bd36a010",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I4387155313",
+        "institution_name": "Laboratoire d'électronique, systèmes de communication et microsystèmes",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "CINTRA, IRL 3288 CNRS-NTU-THALES, Nanyang Technological University, 637553 Singapore",
+          "CNRS ESYCOM UMR 9007, Noisy-le-Grand, ESIEE, Université Gustave Eiffel, Paris 93162, France",
+          "Center for Nanotechnology and Program of Nanotechnology and Nanoelectronics Engineering, Zewail City of Science and Technology, Giza 12578, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0c41c5d56116",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I4391768061",
+        "institution_name": "State Key Laboratory of Estuarine and Coastal Research",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Department of Zoology, Faculty of Science, Al-Azhar University (Assiut Branch), 71524 Assiut, Egypt",
+          "Department of Zoology, Faculty of Science, Al-Azhar University (Assiut Branch), Assiut 71524, Egypt",
+          "State Key Laboratory of Estuarine and Coastal Research, East China Normal University, Shanghai 200241, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7f1cfc4020ad",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I100066346",
+        "institution_name": "University of Stuttgart",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "BioMat (Bio-based Materials and Materials Cycles in Architecture) Research Department at ITKE (Institute of Building Structures and Structural Design) in Facult",
+          "FEDA: Faculty of Engineering, Department of Architecture, Ain Shams University, Cairo, Egypt",
+          "University of Stuttgart, Faculty of Architecture and Urban Planning, Stuttgart, Germany, Ain Shams University, Faculty of Engineering, Cairo, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ee2025f8bdf6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I111599522",
+        "institution_name": "Jiangnan University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Collaborative Innovation Center of Food Safety and Quality Control in Jiangsu Province, School of Food Science and Technology, Jiangnan University, Wuxi, 214122",
+          "National Institute of Oceanography and Fisheries (NIOF), Cairo 11516, Egypt",
+          "National Institute of Oceanography and Fisheries (NIOF), Cairo, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9c809b7c52b2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I1284762954",
+        "institution_name": "Zhejiang A & F University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "College of Environmental and Resource Sciences, Zhejiang A&F University, Hangzhou 311300, China",
+          "Department of Soil Sciences, Faculty of Agriculture, Ain Shams University, Cairo 11241, Egypt",
+          "State Key Laboratory of Subtropical Silviculture, Zhejiang A&F University, Hangzhou 311300, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8afee25f2ee5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I135598925",
+        "institution_name": "Kyushu University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Botany and Microbiology Department, Faculty of Science (Boys-Branch), Al-Azhar University, PN:11884, Nasr City, Cairo, Egypt",
+          "Department of Bio-resources and Environmental Sciences, Faculty of Agriculture, Kyushu University, Fukuoka 812-8581, Japan",
+          "Department of Bio-resources and Environmental Sciences, Faculty of Agriculture, Kyushu University, Fukuoka 812-8581, Japan; Department of Fish Processing and Bi"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dbba4a68cf2a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I161346416",
+        "institution_name": "Jimei University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "CAS Engineering Laboratory for Marine Ranching, Institute of Oceanology, Chinese Academy of Sciences, Qingdao 266071, China",
+          "CAS Key Laboratory of Marine Ecology and Environmental Sciences, Institute of Oceanology, Chinese Academy of Sciences, Qingdao 266071, China",
+          "Department of Fish Production, Faculty of Agriculture, Al-Azhar University, Nasr City, Cairo 11884, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-44d9d9d92908",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I172675005",
+        "institution_name": "Nanyang Technological University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Egypt\""
+        ],
+        "affiliation_examples": [
+          "CINTRA, IRL 3288 CNRS-NTU-THALES, Nanyang Technological University, 637553 Singapore",
+          "Si-Ware Systems, 3 Khalid Ibn Al-Waleed St., Heliopolis, Cairo 11361, Egypt",
+          "Université Gustave Eiffel, ESYCOM CNRS UMR 9007, Noisy-le-Grand ESIEE Paris, Noisy-le-Grand 93162, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a4d405b6851f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I31512782",
+        "institution_name": "Technische Universität Darmstadt",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Department of Materials Science Technische Universität Darmstadt Darmstadt 64287 Germany",
+          "Department of Polymer Chemistry Atomic Energy Authority Cairo 11787 Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b29058ffaf1a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I4210087440",
+        "institution_name": "Institute of Construction and Architecture of the Slovak Academy of Sciences",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Egypt\""
+        ],
+        "affiliation_examples": [
+          "Department of Construction and Building Engineering, High Institute of Engineering, October 6 City, Egypt",
+          "Institute of Construction and Architecture, Slovak Academy of Sciences, Bratislava, Slovak Republic",
+          "Institute of Construction and Architecture, Slovak Academy of Sciences, Bratislava, Slovakia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-92c7253b8c8a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I4210144289",
+        "institution_name": "Research Center for Eco-Environmental Sciences",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Chinese Academy of Sciences, Beijing, China",
+          "Department of Public Works Engineering, Faculty of Engineering, Tanta, Egypt",
+          "Key Laboratory of Environmental Aquatic Chemistry, State Key Laboratory of Regional Environment and Sustainability, Research Center for Eco-Environmental Scienc"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-74697c1449c4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I43579087",
+        "institution_name": "University of Wisconsin–Milwaukee",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Faculty of Science, Damietta University, New Damietta 34511, Damietta, Egypt",
+          "Faculty of Science, Damietta University, New Damietta, Damietta 34511, Egypt",
+          "School of Freshwater Sciences, University of Wisconsin-Milwaukee, 600 E. Greenfield Ave., Milwaukee, WI 53204, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-268bd40a0278",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I4387154752",
+        "institution_name": "ESIEE Paris",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "CINTRA, IRL 3288 CNRS-NTU-THALES, Nanyang Technological University, 637553 Singapore",
+          "CNRS ESYCOM UMR 9007, Noisy-le-Grand, ESIEE, Université Gustave Eiffel, Paris 93162, France",
+          "ECE Department, Faculty of Engineering, Ain Shams University, 1 El-Sarayat St, Cairo, 11517, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d5059f6b234c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I4405287309",
+        "institution_name": "Research Institute for Synchrotron Radiation Science, Hiroshima University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Hiroshima Synchrotron Radiation Center, Hiroshima University, Kagamiyama, Higashi-Hiroshima, Hiroshima 739-0046, Japan",
+          "National Institute of Oceanography and Fisheries (NIOF), Cairo, Egypt",
+          "National Institute of Oceanography and Fisheries, NIOF, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-597f36ec63d8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I904495901",
+        "institution_name": "Ruhr University Bochum",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Bioinformatics Group , Faculty for Biology and Biotechnology and Center for Protein Diagnostics , Ruhr-University Bochum , Bochum , 44801 , Germany , ruhr-uni-b",
+          "Humboldt Fellow, Inorganic Chemistry 1, Ruhr University of Bochum, Bochum, Germany",
+          "Lecturer of Physical Chemistry, Department of Chemistry, Faculty of Science, Tanta University, Tanta, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e94fa5aeb5ef",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I91136226",
+        "institution_name": "University of Sheffield",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Department of Mechanical Power Engineering, University of Tanta, Egypt",
+          "Energy 2050, School of Mechanical, Aerospace and Civil Engineering, The University of Sheffield, Sheffield S3 7RD, United Kingdom",
+          "Energy 2050, School of Mechanical, Aerospace and Civil Engineering, The University of Sheffield, Sheffield, S3 7RD, United Kingdom"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8e1fbef659fc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I106663880",
+        "institution_name": "University of Bahrain",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, College of Science, University of Bahrain, Sakhir 32038, Bahrain",
+          "Department of Chemistry, Faculty of Science, Ain Shams University, Cairo 11566, Egypt",
+          "Department of Chemistry, Faculty of Science, Ain Shams University, Cairo 11655, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-418ad1169598",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I112862951",
+        "institution_name": "University of Messina",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Academy Seamen's Training School",
+          "Department of Oceanography, University of Chittagong, Chattogram, Bangladesh",
+          "Professor of Soil Chemistry, Fac-ulty of Agriculture, Benha University, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-28efdbfb912b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I126527374",
+        "institution_name": "Peoples' Friendship University of Russia",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, Peoples’ Friendship University of Russia Named After Patrice Lumumba (RUDN), Moscow, Russian Federation",
+          "Structural Engineering Department, Mansoura University, Mansoura, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6eab62fca495",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I13469542",
+        "institution_name": "Vrije Universiteit Brussel",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Faculty of Science, Damanhour University, Damanhour 5842001, Egypt",
+          "Faculty of Sciences, Botany and Microbiology Department, Alexandria University, Egypt",
+          "Faculty of Sciences, Botany and Microbiology Department, Damanhour University, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bb430bb94ff1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I135120706",
+        "institution_name": "University of Baghdad",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Al-Faraby Kazakh National University, Almaty, Kazakhstan",
+          "Department of Biochemistry, School of General Medicine-1, KazNMU named S.D.Asfendiyarov, 480012, Tole bi, 88, Almaty, Kazakhstan",
+          "Department of Chemistry & Technology of Organic Materials, Polymers and Natural Compounds, Al-Faraby Kazakh National University, al-Farabi av., 050040, Almaty,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-75ce0e37c00d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I141945490",
+        "institution_name": "University of British Columbia",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Department of Agricultural Engineering, Cairo University, El-Gamma Street, Giza 12613, Egypt",
+          "Department of Agricultural Engineering, Cairo University, El-Gamma Street, Giza, 12613, Egypt",
+          "Department of Civil Engineering, University of British Columbia, 6250 Applied Science Lane, Vancouver, BC V6T 1Z4, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b1fced50e564",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I149218525",
+        "institution_name": "Ankara University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Department of Soil Science and Plant Nutrition, Faculty of Agriculture, Ankara University, Ankara, Türkiye",
+          "Soil Science Department, Faculty of Agriculture, Cairo University, Giza, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-59eedb3e3b7a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I157392197",
+        "institution_name": "Hashemite University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Department of Anatomy, Physiology and Biochemistry, Faculty of Medicine, The Hashemite University, P.O. Box 330127, Zarqa 13133, Jordan",
+          "Department of Anatomy, Physiology and Biochemistry, Faculty of Medicine, The Hashemite University, Zarqa 13133, Jordan",
+          "Department of Anatomy, Physiology and Biochemistry, Faculty of Medicine, The Hashemite University, Zarqa 13133, Jordan; Department of Medical Biochemistry and M"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-65506d2c25aa",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I172574986",
+        "institution_name": "Kaunas University of Technology",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Department of Mechatronics Engineering, Canadian International College, 5th Settlement, New Cairo, Egypt",
+          "Department of Production Engineering, Faculty of Mechanical Engineering and Design, Kaunas University of Technology, LT-51424 Kaunas, Lithuania"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-06da1061b863",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I173911158",
+        "institution_name": "Iowa State University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Faculty of Science, Cairo University, Orman-Giza, Egypt",
+          "Department of Materials Science and Engineering, Iowa State University, Ames, Iowa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3ea92fbbe50b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I177969490",
+        "institution_name": "University of Southern Denmark",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Department of Biology, University of Southern Denmark, Odense, 5230, Denmark",
+          "National Institute of Oceanography and Fisheries (NIOF), Cairo, 11865, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-318dbdf94faa",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I2799486974",
+        "institution_name": "China Geological Survey",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "China Geological Survey Western Green Development Research Institute, Xi’an 710054, China",
+          "Faculty of Science, Al-Azhar University, Assiut Branch 71524, Egypt",
+          "Key Laboratory of Western China’s Mineral Resources and Geological Engineering, Ministry of Education, Xi’an 710054, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-99c566dd4a19",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I2803079837",
+        "institution_name": "American University of the Middle East",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-12bc90443666",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I4210126504",
+        "institution_name": "University of Al-Qadisiyah",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Biology Department, College of Education, University of Al-Qadisiyah, Iraq",
+          "Egyptian Journal of Aquatic Biology & Fisheries Zoology Department, Faculty of Science, Ain Shams University, Cairo, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5fc13291eecf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I4210136950",
+        "institution_name": "Hochschule Aalen",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Aalen University of Applied Sciences – Technology and Economy, Sustainable Materials in Polymer Engineering, Aalen, Germany",
+          "Aalen University, Beethovenstraße 1, 73430 Aalen, Germany",
+          "Ain Shams University, Faculty of Engineering, El-Sarayat Str. 1, 11517 Cairo, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-11b17c975d11",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I4388891800",
+        "institution_name": "Liwa University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Department of Medical Laboratory Analysis, College of Medical & Health Sciences, Liwa University, Abu Dhabi, United Arab Emirates",
+          "Industrial Management Department, Business Faculty, Liwa College, Abu Dhabi, United Arab Emirates",
+          "Mechanical Department, Faculty of Engineering, Suez Canal University, Ismailia, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6726cab87beb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I4400600919",
+        "institution_name": "Batterjee Medical College",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Preparatory Year Program, Batterjee Medical College, Jeddah, Saudi Arabia",
+          "Department of Pharmaceutical Sciences, Pharmacy Program, Batterjee Medical College, P.O. Box 6231, Jeddah 21442, Saudi Arabia",
+          "Department of Pharmacognosy, Faculty of Pharmacy, Assiut University, Assiut, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0f604fe95085",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I45683168",
+        "institution_name": "Polytechnique Montréal",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Chemical Engineering Department, Polytechnique Montreal, Montreal, QC H3T 1J4, Canada",
+          "Chemical Engineering Department, Polytechnique Montréal, Montréal, QC, H3T1J4, Canada",
+          "Department of Botany and Microbiology, Faculty of Science, Alexandria University, 21521, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e408ee2d32c2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I47164929",
+        "institution_name": "Najran University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Egypt\""
+        ],
+        "affiliation_examples": [
+          "Najran University, King Abdulaziz Rd, Egypt, GHR., Najran, CO 009661111, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d4b0fa74b5df",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I530967",
+        "institution_name": "Toronto Metropolitan University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "BSc in Chemistry (Honor), Cairo University, Egypt, 1993",
+          "Chemical Engineering Toronto, Ontario, Canada, 2019",
+          "Doctor of Philosophy, Chemical Engineering, Ryerson University Toronto, Canada, 2019"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2ad41a2af096",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I64134780",
+        "institution_name": "Atatürk University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Department of Medical Pharmacology, Faculty of Medicine, Atatürk University, Erzurum 25240, Türkiye",
+          "Department of Medical Pharmacology, Medical Faculty, Ataturk University, Erzurum, Turkey",
+          "Department of Pharmacology, Faculty of Veterinary Medicine, Cairo University, Giza 12211, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-009d9185da4e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I65837984",
+        "institution_name": "Kobe University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Botany Department, Faculty of Science, Mansoura University, 60 Elgomhoria st, Mansoura 35516, Egypt",
+          "Department of Agricultural Engineering and Socio-Economics, Kobe University, Kobe, 657-8501, Japan",
+          "Department of Animal and Poultry Hygiene & Environmental Sanitation, Faculty of Veterinary Medicine, Assiut University, Assiut, 71526 Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a1c40986547b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I82951845",
+        "institution_name": "RMIT University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Egypt\""
+        ],
+        "affiliation_examples": [
+          "Canada Argentina Brazil Chile Colombia Peru Atlantic Ocean USA South Africa Japan Italy Australia Spain Portugal Croatia Slovenia",
+          "Global Artificial Mussel Pollution Watch Program, Australia",
+          "Nigeria Moorea Hawaii Rapa Nui Ecuador Galapagos Ethiopia Tanzania Tunisia Iran Antarctic Ocean France Belgium Poland Saudi Arabia Sweden Thailand Fiji Vanuatu"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9a1ee9ce3950",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I101479585",
+        "institution_name": "South China Agricultural University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "College of Natural Resources and Environment, South China Agricultural University, Guangzhou 510642, China",
+          "College of Natural Resources and Environment, South China Agricultural University, Guangzhou 510642, China; Soil Science Department, Faculty of Agriculture, Zag",
+          "Soil Science Department, Faculty of Agriculture, Zagazig University, Zagazig 44519, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a8501a552184",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I120825670",
+        "institution_name": "Yunnan Normal University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Department of Agricultural Power and Machinery Engineering, Faculty of Agricultural Engineering, Al-Azhar University, Cairo, 11751, Egypt",
+          "Key Laboratory of Advanced Technique & Preparation for Renewable Energy Materials (Yunnan Normal University), Ministry of Education, Kunming, Yunnan 650500, PR",
+          "Key Laboratory of Green Biomass Energy and Platform Compounds (Yunnan Normal University), Yunnan Provincial Department of Education, Kunming, Yunnan 650500, PR"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-83eb91ef3d64",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I123387679",
+        "institution_name": "Uppsala University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Faculty of Science, Menoufia University, Shebin El-Kom 32512, Egypt",
+          "Department of Chemistry, Faculty of Science, Menoufia University, Shebin El-Koom 32512, Egypt",
+          "Department of Chemistry, Faculty of Science, Menoufia University, Shebin El-Koom 32512, Egypt; Pharmacognosy Group, Department of Pharmaceutical Biosciences, Bi"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ec75987e163c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I130238516",
+        "institution_name": "University of Minnesota",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering and Materials Science, University of Minnesota, Minneapolis, Minnesota 55455 and BioTechnology Institute, University of Minne",
+          "Department of Chemical Engineering, The Petroleum Institute, Abu Dhabi, United Arab EmiratesPermanent Address: Department of Chemical Engineering and Petroleum"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a5465c902195",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I13591777",
+        "institution_name": "University of Nottingham Ningbo China",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Department of Architectural Engineering, Faculty of Engineering, Assiut University, Asyut, Egypt",
+          "Department of Architecture and Built Environment, Faculty of Science and Engineering, University of Nottingham Ningbo China, Ningbo, 315100, China",
+          "Department of Architecture and Built Environment, Faculty of Science and Engineering, University of Nottingham Ningbo China, Ningbo, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-56b2fec7dce5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I152031979",
+        "institution_name": "Nanjing Normal University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Environmental Science Department, Faculty of Science, Port-Said University, Port- Said, Egypt",
+          "School of Chemistry and Materials Science, Nanjing Normal University, Nanjing 210023, China",
+          "School of Geography, Nanjing Normal University, Nanjing 210023, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a5d944b74289",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I165339363",
+        "institution_name": "Universidad de Oviedo",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Chemical and Petrochemical Engineering Department, College of Engineering and Technology, Arab Academy for Science and Technology and Maritime Transport, Alexan",
+          "Department of Chemical and Environmental Engineering, University of Oviedo, Faculty of Chemistry, Julián Clavería s/n, 33006 Oviedo, Spain",
+          "Department of Chemical and Environmental Engineering, University of Oviedo, Faculty of Chemistry, Julián Clavería s/n, 33006 Oviedo, Spain; Chemical and Petroch"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e5aa661eb653",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I167360494",
+        "institution_name": "University of Wuppertal",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "King Abdulaziz University, Faculty of Meteorology, Environment, and Arid Land Agriculture, Department of Arid Land Agriculture, Jeddah 21589, Saudi Arabia",
+          "University of Kafrelsheikh, Faculty of Agriculture, Department of Soil and Water Sciences, 33 516 Kafr El-Sheikh, Egypt",
+          "University of Wuppertal, School of Architecture and Civil Engineering, Institute of Foundation Engineering, Water- and Waste-Management, Laboratory of Soil- and"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c9e8433dab44",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I175532246",
+        "institution_name": "University of Eastern Finland",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental & Biological Sciences, University of Eastern Finland, PO Box 111, FI80101 Joensuu, Finland; Department of Zoology, Sohag University,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f49f5fc3363c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I180726961",
+        "institution_name": "Shenzhen University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Civil Engineering Department, Faculty of Engineering, Kafrelsheikh University, Kafrelsheikh, Egypt",
+          "Guangdong Provincial Key Lab. of Durability for Marine Civil Engineering, Shenzhen University, Shenzhen 518060, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d2114e0b74ef",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I187531555",
+        "institution_name": "Lund University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Department of Microbiology and Immunology, Faculty of Pharmacy, Al-Azhar University, Assiut 71524, Egypt",
+          "Division of Biotechnology, Department of Chemistry, Center for Chemistry and Chemical Engineering, Lund University, SE-221 00 Lund, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2c26a6d8b150",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I188884621",
+        "institution_name": "Lodz University of Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Chemical Engineering Department, Polytechnique Montreal, Montreal, QC H3T 1J4, Canada",
+          "Department of Botany and Microbiology, Faculty of Science, Alexandria University, Alexandria 21521, Egypt",
+          "Department of Botany and Microbiology, Faculty of Science, Alexandria University, Moharam Bek, Alexandria 21521, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dc114d5ff50f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I23923803",
+        "institution_name": "University of Exeter",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Centre for Water Systems, Department of Engineering, Faculty of Environment, Science and Economy, University of Exeter, EX4 4QF, UK",
+          "Department of Chemical Engineering, Faculty of Engineering, Cairo University, Giza 12613, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e0349443891e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I2801587439",
+        "institution_name": "Basque Center for Materials, Applications and Nanostructures",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "BCMaterials, Basque Center for Materials, Applications, and Nanostructures, UPV/EHU Science Park, 48940, Leioa, Spain",
+          "Central Metallurgical Research and Development Institute (CMRDI), P.O. Box 87, Helwan, Cairo, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e8441f8f7642",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I2802390878",
+        "institution_name": "Sir Run Run Shaw Hospital",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Department of Food Science and Nutrition, College of Biosystems Engineering and Food Science, Zhejiang University, Hangzhou, 310058, China",
+          "Department of Food Science and Nutrition, College of Biosystems Engineering and Food Science, Zhejiang University, Hangzhou, China",
+          "Department of Food Science and Nutrition, College of Biosystems Engineering and Food Science, Zhejiang University, Hangzhou, China; Department of Food and Dairy"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ec97216c9f40",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I299799659",
+        "institution_name": "Omar Al-Mukhtar University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Department of Marine Sciences, Faculty of Science, Suez Canal University, Ismailia, Egypt AND Marine Resources Department, Natural Resources Faculty, Omar Al-Mu"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4f4485ac0f66",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I36721946",
+        "institution_name": "Kuwait University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Research, Theodor Bilharz Research Institute (TBRI), Giza P.O. Box 30 −12411, Egypt",
+          "Department of Environmental Sciences, College of Life Sciences, Kuwait University, P.O. Box 5969, Safat 13060, Kuwait"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-54f7ef25c7aa",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I4210086403",
+        "institution_name": "Polymer Institute of the Slovak Academy of Sciences",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "National Research Center, Giza, Egypt",
+          "Polymer Institute of Slovak Academy of Sciences, Bratislava, Slovakia",
+          "Polymer Institute of Slovak Academy of Sciences, Slovakia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-be22b288c4ff",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I4210087107",
+        "institution_name": "Jiangsu Academy of Agricultural Sciences",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Department of Agronomy, Faculty of Agriculture, Mansoura University, Mansoura 35516, Egypt",
+          "Salt-Soil Agricultural Center, Key Laboratory of Agricultural Environment in the Lower Reaches of Yangtze River Plain, Institute of Agriculture Resources and En"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0634c55f2c8b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I4210166696",
+        "institution_name": "Fraunhofer Institute for Casting, Composite and Processing Technology IGCV",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Aalen University of Applied Sciences – Technology and Economy, Sustainable Materials in Polymer Engineering, Aalen, Germany",
+          "Design and Production Engineering Department, Ain Shams University, Cairo, Egypt",
+          "Fraunhofer Institute for Casting, Composite and Processing Technology, Augsburg, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-93170842aca2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I4387152804",
+        "institution_name": "Technological University of the Shannon: Midlands Midwest",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Centre for Polymer Sustainability, PRISM Research Institute, Technological University of the Shannon: Midlands Midwest, University Road, Athlone N37 HD68, Co. W",
+          "PRISM Research Institute, Technological University of the Shannon Midlands Midwest, Athlone, N37HD68, Ireland",
+          "Pharmaceutical Chemistry Department, Faculty of Pharmacy, Heliopolis University, Cairo - Belbeis Desert Road, El Salam, Cairo 11777, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c0d62cad1fa3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I4401200284",
+        "institution_name": "Tobruk University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Department of Physiology, Faculty of Medicine, Tobruk University, Tobruk, Libya",
+          "Department of Zoology, Faculty of Science, Cairo University, Giza, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-76937e6fb1d1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I44675526",
+        "institution_name": "Shanghai Ocean University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Department of Aquaculture, Faculty of Aquatic and Fisheries Sciences, Kafrelsheikh University, Kafrelsheikh 33516, Egypt",
+          "International Research Center for Marine Biosciences, Ministry of Science and Technology, Shanghai Ocean University, Shanghai 201306, China",
+          "International Research Center for Marine Biosciences, Shanghai Ocean University, Ministry of Science and Technology, Shanghai 201306, China; Key Laboratory of E"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0a362b0f214e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I4575257",
+        "institution_name": "Hanyang University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Analysis and Evaluation Department, Egyptian Petroleum Research Institute, Nasr City, Cairo 11727, Egypt",
+          "Analysis and Evaluation Department, Egyptian Petroleum Research Institute, Nasr City, Cairo 11727, Egypt; Nanobiotechnology Program, Faculty of Nanotechnology f",
+          "Department of Civil & Environmental Engineering, Hanyang University, 222 Wangsimni-Ro, Seoul 04763, South Korea"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cf3912a27b29",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I45998257",
+        "institution_name": "Sohar University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Department of Biotechnology and Bioinformatics, Korea University, Sejong-ro 2511, Sejong 30019, Republic of Korea",
+          "Department of Botany and Microbiology, Faculty of Science, Minia University, Minia 61519, Egypt",
+          "Faculty of Education and Art, Sohar University, Sohar 311, Oman"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5330b7f7b6e0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I47720641",
+        "institution_name": "Huazhong University of Science and Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "College of Agricultural Engineering, Al-Azhar University, Cairo, Egypt",
+          "State Key Laboratory of Coal Combustion, School of Energy and Power Engineering, Huazhong University of Science and Technology, Wuhan, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fad553cb3b0f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I52207611",
+        "institution_name": "Al Baha University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Department of Physics, Faculty of Science, Al-Baha University, 65779, P.O. Box 1988, Al-Baha, Saudi Arabia",
+          "Department of Radiation Physics, National Center of Radiation Research and Technology NCRRT, Atomic Energy Authority, Cairo, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-11420a383d89",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I52218309",
+        "institution_name": "Smithsonian Environmental Research Center",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Botany and Microbiology Department, Faculty of Science, Tanta University, Tanta, Egypt",
+          "Faculty of Science, Tanta University, Tanta, Egypt",
+          "Smithsonian Environmental Research Center, Edgewater, MD, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-46ed83d1d9ef",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I76569877",
+        "institution_name": "Southeast University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Agricultural Engineering Department, Faculty of Agriculture, Fayoum University, Fayoum 63514, Egypt",
+          "Key Laboratory of Energy Thermal Conversion and Control of Ministry of Education, School of Energy and Environment, Southeast University, Nanjing 2111189, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fb26223fe891",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I84392919",
+        "institution_name": "Temple University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Civil and Environmental Engineering Department, College of Engineering, Temple University, Philadelphia, PA, 19122, USA",
+          "Environmental Sciences Department, Faculty of Science, Alexandria University, Alexandria, 21511, Egypt",
+          "Green Technology Group, Faculty of Science, Alexandria University, Alexandria, 21511, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-71c0250e8dcc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I894293524",
+        "institution_name": "University of Chittagong",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Academy Seamen's Training School",
+          "Department of Oceanography, University of Chittagong, Chattogram, Bangladesh",
+          "Professor of Soil Chemistry, Fac-ulty of Agriculture, Benha University, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-06f3f1794f0b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I928334797",
+        "institution_name": "Semnan University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Chemistry Department, Faculty of Science, Tanta University, Tanta 31512, Egypt",
+          "Faculty of Chemistry, Semnan University, Semnan, Iran"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-575b994b3ea3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I95023434",
+        "institution_name": "University of KwaZulu-Natal",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Computational Chemistry Laboratory, Chemistry Department, Faculty of Science, Minia University, Minia 61519, Egypt; School of Health Sciences, University of Kwa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a21bbff66979",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I98677209",
+        "institution_name": "University of Edinburgh",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Department of Animal Medicine, Faculty of Veterinary Medicine, University of Alexandria, Egypt",
+          "Roslin Institute, School of Medicine and Veterinary Medicine, University of Edinburgh, Easter Bush Campus, Easter Bush, Edinburgh EH25 9RG, Scotland, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1dce4eed1eb6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I99041443",
+        "institution_name": "Mississippi State University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry , Faculty of Science , Damietta University , New Damietta , Egypt",
+          "Department of Chemistry, Faculty of Science, Damietta University, New Damietta 34517, Egypt",
+          "Department of Sustainable Bioproducts , Mississippi State University , Mississippi State , MS 39762 , USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dc5fdc7bb3c2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I106165777",
+        "institution_name": "University of Central Florida",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Department of Materials Science and Engineering, University of Central Florida, Orlando, FL 32826, USA",
+          "Department of Materials Science, Institute of Graduate Studies and Research, Alexandria University, Egypt",
+          "Smart Engineering Systems Research Center, Nile University, Giza 116453, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4e3ef95de088",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I114112103",
+        "institution_name": "Leibniz University Hannover",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Institute of Machine Design and Tribology, Leibniz University of Hanover, 30167 Hannover, Germany",
+          "Production Engineering Department, Faculty of Engineering, Alexandria University, Alexandria 21544, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0f5d886aff48",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I121883995",
+        "institution_name": "Johannes Kepler University of Linz",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Geology Department, Faculty of Science, Suez University, 43221, Suez, Egypt",
+          "Institute of Process Engineering, Johannes Kepler University Linz, Altenberger Stare 69, 4040 Linz, Austria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cb843d64be3e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I123338534",
+        "institution_name": "Università degli Studi del Piemonte Orientale “Amedeo Avogadro”",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Egypt\""
+        ],
+        "affiliation_examples": [
+          "Department of Science of Environment and Life, University of Eastern Piedmont, Viale T. Michel 11, 15121 Alessandria, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a5096f1feecd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I125749732",
+        "institution_name": "Western University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4442b00e94c3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I126633494",
+        "institution_name": "University of Basrah",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Department of Ecology , College of Science , University of Basrah , Iraq",
+          "Egyptian Journal of Aquatic Biology & Fisheries Zoology Department , Faculty of Science , Ain Shams University , Cairo , Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-539bd23f106d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I127251866",
+        "institution_name": "Alfred-Wegener-Institut Helmholtz-Zentrum für Polar- und Meeresforschung",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Aquaculture Research, Alfred Wegener Institute (AWI) – Helmholtz Centre for Polar and Marine Research, Am Handelshafen, Bremerhaven, Germany",
+          "Botany and Microbiology Department, Faculty of Science, Tanta University, Tanta, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cf6c3334cee3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I1281029379",
+        "institution_name": "International Atomic Energy Agency",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Department of Botany and Microbiology, Faculty of Science Alexandria University Alexandria Egypt",
+          "INRS–Armand‐Frappier Health Biotechnology Research Centre, Research Laboratories in Sciences, Applied to Food (RESALA), MAPAQ Research Chair in Food Safety and"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5d808435b502",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I1297288678",
+        "institution_name": "National Laboratory of the Rockies",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Assistant Professor, Tanta Univ., Tanta, Egypt",
+          "Assistant Professor, Tanta Univ., Tanta, Egypt. E-mail:",
+          "Professor, Dept. of Civil and Environmental Engineering, Michigan State Univ., East Lansing, MI 48824-1226"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-90a7c65c2e69",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I130823665",
+        "institution_name": "Ural Federal University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Institute of Physics and Technology, Ural Federal University, Yekaterinburg, 620002, Russia",
+          "Physics Department, Faculty of Science, Al-Azhar University, 71524, Assuit, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-89ae6f1fe528",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I130828816",
+        "institution_name": "University of Leeds",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Alexandria University",
+          "IRC in Polymer Science, School of Civil Engineering, University of Leeds, Leeds, UK",
+          "Institute of Graduate Studies and Research, Alexandria University, Alexandria, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7d5f1869c8a4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I132358288",
+        "institution_name": "Al-Azhar University – Gaza",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Egypt\""
+        ],
+        "affiliation_examples": [
+          "Biology Departments, Al-Azhar University, Gaza, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e461a7a5f4f2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I133771110",
+        "institution_name": "University of Cape Coast",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "College of Environmental Studies, Institute of Graduate Studies and Research, Alexandria University, Alexandria, Egypt",
+          "Department of Medical Laboratory Science, School of Allied Health Sciences, College of Health and Allied Sciences, University of Cape Coast, Cape Coast, Ghana"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5023479a961f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I133960621",
+        "institution_name": "Roslin Institute",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Department of Animal Medicine, Faculty of Veterinary Medicine, University of Alexandria, Egypt",
+          "Roslin Institute, School of Medicine and Veterinary Medicine, University of Edinburgh, Easter Bush Campus, Easter Bush, Edinburgh EH25 9RG, Scotland, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dede7ac60184",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I151746483",
+        "institution_name": "University of Waterloo",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Chemistry Department, Faculty of Science, Damietta University, Damietta 34511, Egypt",
+          "Department of Chemistry, Faculty of Science, University of Waterloo, Waterloo N2L 3G1, Ontario, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-375f07e22436",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I165799507",
+        "institution_name": "Rensselaer Polytechnic Institute",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Chemistry of Natural and Microbial Products Department, National Research Centre, Al-Bohoos st., Cairo, 12311, Egypt",
+          "Department of Chemistry and Chemical Biology, Center for Biotechnology and Interdisciplinary Studies, Rensselaer Polytechnic Institute, Troy, NY, 12180, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fac7ff7a3cb7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I185071736",
+        "institution_name": "Chapman University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Center of Excellence in Earth Systems Modeling & Observations, Chapman University, Orange, CA, USA",
+          "Faculty of Science, Alexandria University, Alexandria, Egypt",
+          "Schmid College of Science and Technology, Chapman University, Orange, CA, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0169cfdfa86c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I185571130",
+        "institution_name": "Al-Farabi Kazakh National University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Al-Faraby Kazakh National University, Almaty, Kazakhstan",
+          "Department of Biochemistry, School of General Medicine-1, KazNMU named S.D.Asfendiyarov, 480012, Tole bi, 88, Almaty, Kazakhstan",
+          "Department of Chemistry & Technology of Organic Materials, Polymers and Natural Compounds, Al-Faraby Kazakh National University, al-Farabi av., 050040, Almaty,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-46f437e6bdea",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I189991",
+        "institution_name": "University of Veterinary Medicine Hannover, Foundation",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Department of Hygiene and Zoonoses, Faculty of Veterinary Medicine, Mansoura University, Mansoura 35516, Egypt",
+          "Department of Nutrition and Nutritional Deficiency Diseases, Faculty of Veterinary Medicine, Mansoura University, Mansoura 35516, Egypt",
+          "Institute for Animal Nutrition, University of Veterinary Medicine Hannover, Foundation, Bischofsholer Damm 15, D-30173 Hannover, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f5cf6b04ed53",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I191378831",
+        "institution_name": "Kazakh National Medical University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Department of Biochemistry, School of General Medicine-1, KazNMU named S.D.Asfendiyarov, 480012, Tole bi, 88, Almaty, Kazakhstan",
+          "Department of Chemistry & Technology of Organic Materials, Polymers and Natural Compounds, Al-Faraby Kazakh National University, al-Farabi av., 050040, Almaty,",
+          "Department of Chemistry, College of Education for Bure Science, Ibn_ Alhaitham, University of Baghdad, Baghdad, Iraq"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3d6b5eaba420",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I212220629",
+        "institution_name": "Peter the Great St. Petersburg Polytechnic University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Minia University, Faculty of Engineering, Department of Mechanical Power Engineering and Energy, 61111, Egypt",
+          "Saint-Petersburg State Polytechnic University, Department of Thermal Physics, Polytechnicheskaya 29, Saint-Petersburg 195251, Russia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9e73b51b4456",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I27570832",
+        "institution_name": "Jadara University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Information System Department, Faculty of Computers and Artificial Intelligence, Benha University , Benha , 13511 , Egypt",
+          "Jadara Research Center, Jadara University , Irbid , 21110 , Jordan",
+          "MEU Research Unit, Middle East University , Amman , 11831 , Jordan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b240f511deac",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I2800088668",
+        "institution_name": "Malawi University of Science and Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Chemical and Petrochemicals Engineering Department, Egypt-Japan University of Science and Technology, New Borg El-Arab City, Alexandria, Egypt",
+          "Department of Engineering- Chemical Engineering Section, Malawi University of Science and Technology, P.O. Box 5196, Limbe, Blantyre, Malawi"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e30ddb2fbbd4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I2801626668",
+        "institution_name": "AREA Science Park",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "ICS-UNIDO fellow on leave from the Department of Chemistry, Polymer Research Group, Faculty of Science, University of Tanta, Tanta, Egypt",
+          "International Centre for Science and High Technology, Area Science Park, Padriciano 99, 34012 Trieste, Italy"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5cb438d99ba2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I29770179",
+        "institution_name": "Budapest University of Technology and Economics",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-019468ef05b9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I39481719",
+        "institution_name": "Institut National de la Recherche Scientifique",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Department of Botany and Microbiology, Faculty of Science Alexandria University Alexandria Egypt",
+          "INRS–Armand‐Frappier Health Biotechnology Research Centre, Research Laboratories in Sciences, Applied to Food (RESALA), MAPAQ Research Chair in Food Safety and"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0d71a9b3aee0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I4210088296",
+        "institution_name": "Institute of Polymers",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "National Research Center, Giza, Egypt",
+          "Polymer Institute of Slovak Academy of Sciences, Bratislava, Slovakia",
+          "Polymer Institute of Slovak Academy of Sciences, Slovakia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b6348ed6b791",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I4210096041",
+        "institution_name": "Riyadh Elm University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Faculty of Pharmacy, Medicinal Chemistry Department, Beni-Suef University, Beni-Suef, 62514, Egypt",
+          "Pharmacy Department, College of Pharmacy, Nursing and Medical Sciences, Riyadh Elm University, Riyadh, 11681, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a88f859a27d3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I4210103524",
+        "institution_name": "Guangdong Academy of Sciences",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Associate professor Microbiology Department of Botany and Microbiology, Faculty of Sciences, Al- Azhar University, Cairo 11884, Egypt",
+          "National-Regional Joint Engineering Research Center for Soil Pollution Control and Remediation in South China, Guangdong Key Laboratory of Integrated Agro envir"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-211d068950b0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I4210110718",
+        "institution_name": "Nanyang Normal University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Henan International Joint Laboratory of Soil Health and Water Security, Nanyang Normal University, Nanyang 473061, China",
+          "Henan Key Laboratory of Ecological Security for Water Source Region of Mid-line of South-to-North Diversion Project, College of Water Resources and Modern Agric",
+          "Soils and Water Use Department, Agricultural and Biological Research Institute, National Research Centre, Dokki, Cairo 12622, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-84a352902899",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I4210122764",
+        "institution_name": "Materials and Energy Research Center",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Department of Agricultural Engineering, Faculty of Agriculture, Suez Canal University, Ismailia, Egypt",
+          "Department of Energy, Materials and Energy Research Center, Karaj, Iran"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d75a025f2201",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I4210133325",
+        "institution_name": "Institute of Process Engineering",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "CAS Key Laboratory of Green Process and Engineering & State Key Laboratory of Biochemical Engineering, Institute of Process Engineering, Chinese Academy of Scie",
+          "College of Chemical Engineering, University of Chinese Academy of Sciences, 19 A Yuquan Road, Beijing 100049, PR China",
+          "Processes Design and Development Department, Egyptian Petroleum Research Institute, Nasr City, 11727 Cairo, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c8fdc42dbdd9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I4210134458",
+        "institution_name": "Institut de Ciència de Materials de Barcelona",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Advanced Technology and New Materials Research Institute (ATNMRI), City of Scientific Research and Technological Applications (SRTA-City), New Borg Al-Arab, Egy",
+          "Institute of Materials Science of Barcelona, ICMAB-CSIC, Barcelona, Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5e70299c1eb5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I4210138629",
+        "institution_name": "Yunnan Provincial Department of Education",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Department of Agricultural Power and Machinery Engineering, Faculty of Agricultural Engineering, Al-Azhar University, Cairo, 11751, Egypt",
+          "Key Laboratory of Advanced Technique & Preparation for Renewable Energy Materials (Yunnan Normal University), Ministry of Education, Kunming, Yunnan 650500, PR",
+          "Key Laboratory of Green Biomass Energy and Platform Compounds (Yunnan Normal University), Yunnan Provincial Department of Education, Kunming, Yunnan 650500, PR"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-62263f82429b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I4210141933",
+        "institution_name": "Jilin Agricultural Science and Technology University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Institute of Graduate Studies and Research, Alexandria University, Alexandria, Egypt",
+          "Jilin Agriculture Science and Technology College, Jilin City, Jilin, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-523169844fad",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I4210149126",
+        "institution_name": "Ministère de l'Agriculture, des Pêcheries et de l'Alimentation",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Department of Botany and Microbiology, Faculty of Science Alexandria University Alexandria Egypt",
+          "INRS–Armand‐Frappier Health Biotechnology Research Centre, Research Laboratories in Sciences, Applied to Food (RESALA), MAPAQ Research Chair in Food Safety and"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bdb3428d6d90",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I4210157187",
+        "institution_name": "King Abdullah Medical City",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Department of Medical Microbiology and Immunology, Faculty of Medicine Tanta University, Tanta, Egypt",
+          "Infection Control and Environmental Health Administration, King Abdullah Medical City, Makkah, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0ad5ee31d1e1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I4210160302",
+        "institution_name": "Amran University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Structural Engineering Department, Faculty of Engineering, Al-Azhar University, Cairo, Egypt",
+          "Structural Engineering Department, Faculty of Engineering, Amran University, Amran, Yemen"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bd2e51a9cef9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I43777268",
+        "institution_name": "Nagasaki University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Department of Pharmaceutical Analytical Chemistry, Faculty of Pharmacy, Mansoura University, Mansoura, Egypt",
+          "Graduate School of Biomedical Sciences, Course of Pharmaceutical Sciences, Nagasaki University, Nagasaki, Japan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-be26566d0fe0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I4391767933",
+        "institution_name": "State Key Laboratory of Coal Combustion",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "College of Agricultural Engineering, Al-Azhar University, Cairo, Egypt",
+          "State Key Laboratory of Coal Combustion, School of Energy and Power Engineering, Huazhong University of Science and Technology, Wuhan, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6df103afe7b3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I4405256082",
+        "institution_name": "Institut sur la nutrition et les aliments fonctionnels (INAF)",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Department of Botany and Microbiology, Faculty of Science Alexandria University Alexandria Egypt",
+          "INRS–Armand‐Frappier Health Biotechnology Research Centre, Research Laboratories in Sciences, Applied to Food (RESALA), MAPAQ Research Chair in Food Safety and"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1a02c07ad971",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I4405270321",
+        "institution_name": "Guangdong Provincial Key Laboratory of Durability for Marine Civil Engineering",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Civil Engineering Department, Faculty of Engineering, Kafrelsheikh University, Kafrelsheikh, Egypt",
+          "Guangdong Provincial Key Lab. of Durability for Marine Civil Engineering, Shenzhen University, Shenzhen 518060, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-699036de34ee",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I4405272417",
+        "institution_name": "Jiangsu Provincial Key Laboratory of New Environmental Protection",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Department of Petroleum Applications, Egyptian Petroleum Research Institute (EPRI), Nasr City 11727, Cairo, Egypt",
+          "Key Laboratory for Advanced Technology in Environmental Protection of Jiangsu Province, Yancheng Institute of Technology, Yancheng 224051, Jiangsu Province, Chi",
+          "Polymer Nanocomposite Center (PNC), Egyptian Petroleum Research Institute (EPRI), Nasr City 11727, Cairo, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-65e7665fb06d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I4405277275",
+        "institution_name": "Institute of Eco-environmental and Soil Sciences, Guangdong Academy of Sciences",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Associate professor Microbiology Department of Botany and Microbiology, Faculty of Sciences, Al- Azhar University, Cairo 11884, Egypt",
+          "National-Regional Joint Engineering Research Center for Soil Pollution Control and Remediation in South China, Guangdong Key Laboratory of Integrated Agro envir"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8792b2c55361",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I4405278268",
+        "institution_name": "CNRS-International-NTU-Thales Research Alliance",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Egypt\""
+        ],
+        "affiliation_examples": [
+          "CINTRA, IRL 3288 CNRS-NTU-THALES, Nanyang Technological University, 637553 Singapore",
+          "Si-Ware Systems, 3 Khalid Ibn Al-Waleed St., Heliopolis, Cairo 11361, Egypt",
+          "Université Gustave Eiffel, ESYCOM CNRS UMR 9007, Noisy-le-Grand ESIEE Paris, Noisy-le-Grand 93162, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5f81f79c3826",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I4405279373",
+        "institution_name": "Collaborative Innovation Center of Food Safety and Quality Control in Jiangsu Province",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Collaborative Innovation Center of Food Safety and Quality Control in Jiangsu Province, School of Food Science and Technology, Jiangnan University, Wuxi, 214122",
+          "National Institute of Oceanography and Fisheries (NIOF), Cairo, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-76f6a9577084",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I4405287452",
+        "institution_name": "Centre Armand-Frappier Santé Biotechnologie",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Department of Botany and Microbiology, Faculty of Science Alexandria University Alexandria Egypt",
+          "INRS–Armand‐Frappier Health Biotechnology Research Centre, Research Laboratories in Sciences, Applied to Food (RESALA), MAPAQ Research Chair in Food Safety and"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3150d8739b19",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I4405287541",
+        "institution_name": "National Cancer Center Research Institute",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Department of Zoology, Faculty of Science, Mansoura University, Mansoura, 35516, Egypt",
+          "Laboratory of Fundamental Oncology, National Cancer Center Research Institute, Tsukiji 5-1-1, Chuo-ku, Tokyo, 104-0045, Japan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f100c5c8529a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I55240360",
+        "institution_name": "Yeungnam University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Petrochemical Department, Egyptian Petroleum Research Institute, Nasr City, 11727, Cairo, Egypt",
+          "School of Chemical Engineering, Yeungnam University, 280 Daehak-ro, Gyeongsan, 38541, Gyeongbuk, Republic of Korea"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f0c7bdd6a56d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I62318514",
+        "institution_name": "University of Duisburg-Essen",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Logistics and Supply Chain Management Department, College of International Transport and Logistics, Arab Academy for Science, Technology and Maritime Transport,",
+          "Transport Systems and Logistics Department, Faculty of Engineering, University of Duisburg-Essen, Keetmanstr. 3-9, 47058 Duisburg, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-26fc7215b89a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I63548447",
+        "institution_name": "Lappeenranta-Lahti University of Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c9e91996e85a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I69740276",
+        "institution_name": "Tokyo Metropolitan University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Chemical Industries Division, Chemistry of Tanning materials and Leather Technology, National Research Centre , 33 ElBohouth St. , BP, Dokki-Giza, Egypt, 12622",
+          "Tokyo Metropolitan University , , 1-1 Minami Osawa, Hachioji, Tokyo, Japan, 192-0397"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c1a0e8cc61a4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I79189158",
+        "institution_name": "University of Castilla-La Mancha",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Chemical Engineering Department, Institute of Chemical and Environmental Technology (ITQUIMA), University of Castilla-La Mancha, Avda. Camilo José Cela s/n, 130",
+          "Chemistry Department, Faculty of Science, Mansoura University. 35516 Mansoura, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0ffc3ae27662",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I882627180",
+        "institution_name": "Ras al-Khaimah Medical and Health Sciences University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Community Medicine, College of Medicine, Ras Al Khaimah Medical and Health Science University, Ras Al Khaimah,UAE",
+          "Public Health and Community Medicine, Kasr El Ainy Faculty of Medicine, Cairo University, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-03573c1c73c0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I91633459",
+        "institution_name": "Middle East University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Information System Department, Faculty of Computers and Artificial Intelligence, Benha University , Benha , 13511 , Egypt",
+          "Jadara Research Center, Jadara University , Irbid , 21110 , Jordan",
+          "MEU Research Unit, Middle East University , Amman , 11831 , Jordan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ea34737510f5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I926574661",
+        "institution_name": "Leipzig University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Botany Department, Faculty of Science, Suez Canal University, Ismailia, 41522, Egypt",
+          "Department of Biology, Leipzig University, Leipzig, Germany",
+          "Department of Soil Ecology, UFZ-Helmholtz Centre for Environmental Research, Theodor-Lieser-Str. 4, 06120, Halle (Saale), Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-404bff2a9419",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I96268669",
+        "institution_name": "Okan University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Egypt\""
+        ],
+        "affiliation_examples": [
+          "PhD Student , Istanbul Okan University , Graduate School of Science , Department of Architecture , Istanbul , Turkey ,",
+          "location Turkey India Algeria India Ghana Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e89bf4c881b3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I98251732",
+        "institution_name": "McMaster University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, McMaster University, 1280 Main St. W., JHE 301, Hamilton, Ontario, L8S 4L8, Canada",
+          "Department of Civil Engineering, McMaster University, 1280 Main St. W., JHE 301, Hamilton, Ontario, L8S 4L8, Canada; Department of Irrigation and Hydraulics, Fa",
+          "Department of Irrigation and Hydraulics, Faculty of Engineering, Cairo University, 1 Gamaa Street, Giza, 12613, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-afdbcae6c905",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I98381234",
+        "institution_name": "University of Oulu",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Egypt\"",
+          "author country EG"
+        ],
+        "affiliation_examples": [
+          "Arctic Health, Faculty of Medicine, University of Oulu, Oulu, Finland",
+          "Department of Pesticides, Menoufia University, Menoufia, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3617c53dd7dd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I161103922",
+        "institution_name": "Philipps University of Marburg",
+        "works": 2,
+        "signals": [
+          "author country EG"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ff40186e8455",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I4210095786",
+        "institution_name": "Ministry of Health and Population",
+        "works": 1,
+        "signals": [
+          "author country EG"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-662d3b9e44a3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I4210119254",
+        "institution_name": "Academy of Arts",
+        "works": 1,
+        "signals": [
+          "author country EG"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a68e0596adf6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I4210125886",
+        "institution_name": "Al-Azhar University",
+        "works": 1,
+        "signals": [
+          "author country EG"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-eeb69f83b44e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I4210139915",
+        "institution_name": "American School of Milan",
+        "works": 1,
+        "signals": [
+          "author country EG"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0a889ab4c502",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I4210161182",
+        "institution_name": "Al Azhar University",
+        "works": 1,
+        "signals": [
+          "author country EG"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e1caf95b04d1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I4405257803",
+        "institution_name": "M&S Research Hub",
+        "works": 1,
+        "signals": [
+          "author country EG"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-38e744a642e7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Egypt?",
+      "evidence": {
+        "institution_id": "I4405276805",
+        "institution_name": "Singapore American School",
+        "works": 1,
+        "signals": [
+          "author country EG"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a60f5fb68063",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2046003903",
+        "title": "Inactivation virale par procédé solvant–détergent de minipools de plasma, de cryoprécipité et de surnageant de cryoprécipité dans des dispositifs à usage unique",
+        "language": "fr"
+      },
+      "current_value": "language fr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fcd20dd6a187",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2990681091",
+        "title": "الظروف المثلى لعملیة السنفرة المؤثرة على جودة الملابس المنتجة من قماش المیکروفیبر",
+        "language": "ar"
+      },
+      "current_value": "language ar",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e048653b1108",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3158949613",
+        "title": "تحقيق أنسب الخواص الوظيفيه لضمادة قرح القدم السکرى بتقنية النانوتکنولوجى لتفى بغرض الأداء الوظيفى",
+        "language": "ar"
+      },
+      "current_value": "language ar",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-93d77df4e336",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4301343237",
+        "title": "الحماية التشريعية للبيئة من النفايات البلاستيکية",
+        "language": "ar"
+      },
+      "current_value": "language ar",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6d9816729b41",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4317749693",
+        "title": "تطبيقات تدوير النفايات البلاستيكية فى مجال العمارة والبناء كمدخل لتحقيق جودة الحياه فى مصر Applications of Recycled Plastic Waste in Architecture &Construction Field to Achieve Quality of Life in Egypt",
+        "language": "ar"
+      },
+      "current_value": "language ar",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b888c3032108",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4383110174",
+        "title": "Managing solid plastic to achieve the Egyptian sustainable development goals",
+        "language": "ar"
+      },
+      "current_value": "language ar",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-65a4286d519b",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4384498620",
+        "title": "إعادة تدوير أكياس البلاستيك كبديل لخيوط التطريز لإنتاج بعض مكملات ملابس السيدات من الخيش لخدمة المشروعات الصغيرة Recycling plastic bags as a substitute for embroidery threads to produce some accessories for women's clothing from burlap to serve small projects.",
+        "language": "ar"
+      },
+      "current_value": "language ar",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-58abaf558de8",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4402090016",
+        "title": "Making Biodegradable Plastic to Counter Waste Generation",
+        "language": "ar"
+      },
+      "current_value": "language ar",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a3d54fe507a0",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4411247133",
+        "title": "التشريع الدولي لمكافحة التلوث البلاستيكي \"نحو صك دولي ملزم قانونًا\" / International Legislation To Combat Plastic Pollution \"Towards a legally Binding International Instrument\"",
+        "language": "ar"
+      },
+      "current_value": "language ar",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

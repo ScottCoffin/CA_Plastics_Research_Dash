@@ -185,7 +185,8 @@ def test_unknown_country_is_region_unknown(ambassador_map) -> None:
 
 
 def test_m49_sub_region_for_a_country(ambassador_map) -> None:
-    assert admission.region_for("CN", ambassador_map) == (None, "Eastern Asia")
+    # Every country gets a region over the rollout, so the "no region" case uses its own map.
+    assert admission.region_for("CN", {"NO": "norway"}) == (None, "Eastern Asia")
     assert admission.region_for("NO", ambassador_map) == ("norway", "Northern Europe")
 
 

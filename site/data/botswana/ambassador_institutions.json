@@ -1,0 +1,68 @@
+{
+  "schema": "amb-v1",
+  "generated_at": "2026-11-29T10:11:13Z",
+  "region": "botswana",
+  "rule": "An institution is eligible when at least 3 plastics works in this region's corpus have an author at it, and its OpenAlex type is education, government, nonprofit or facility. Domains come from the institution's homepage and ROR website, reduced to the registrable domain (the last two labels, or three under a two-level suffix such as ca.gov); subdomains are accepted. Free-mail and generic domains are never listed. Owner overrides add or remove domains. An institution with no known domain is listed with needs_domain true. An institution an owner or region lead approved as a proposal is listed with its domain, without the works minimum (source approved_proposal).",
+  "min_works": 3,
+  "eligible_types": [
+    "education",
+    "government",
+    "nonprofit",
+    "facility"
+  ],
+  "trusted_email_suffixes": [],
+  "institutions": [
+    {
+      "id": "I216286881",
+      "name": "Botswana International University of Science and Technology",
+      "type": "education",
+      "works": 21,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04cr2sq58",
+      "acronyms": [
+        "BIUST"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I157273133",
+      "name": "University of Botswana",
+      "type": "education",
+      "works": 13,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01encsj80",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4387930208",
+      "name": "Okavango Research Institute",
+      "type": "education",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/006kr7r70",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210119422",
+      "name": "Botswana Institute for Technology Research and Innovation",
+      "type": "facility",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03h7rjb68",
+      "acronyms": [
+        "BITRI"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    }
+  ]
+}

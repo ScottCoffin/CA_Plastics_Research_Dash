@@ -1,0 +1,47 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-11-29T10:21:18Z",
+  "region": "burundi",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 1,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 1,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-45042f332743",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Burundi?",
+      "evidence": {
+        "institution_id": "I4210116314",
+        "institution_name": "Leibniz Institute of Freshwater Ecology and Inland Fisheries",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Burundi\"",
+          "author country BI"
+        ],
+        "affiliation_examples": [
+          "Department of Plankton and Microbial Ecology, Leibniz-Institute of Freshwater Ecology and Inland Fisheries (IGB), Stechlin, Germany; National Institute of Publi"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

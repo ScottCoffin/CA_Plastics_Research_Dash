@@ -1,0 +1,648 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "finland",
+  "name": "Finland",
+  "iso": "FI",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 867,
+    "first_year": 1992,
+    "last_complete_year": 2025,
+    "works_with_pmid": 309
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1971,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1972,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1973,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1974,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1975,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1976,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1977,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1978,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1979,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1980,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1981,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1982,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1983,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1984,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1985,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1986,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1987,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1988,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1989,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1990,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1991,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1992,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1993,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1994,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1995,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1996,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1997,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1998,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1999,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2000,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2001,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2002,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2003,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2004,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2005,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2006,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2007,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2008,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2009,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2010,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2011,
+      "count": 6,
+      "partial": false
+    },
+    {
+      "year": 2012,
+      "count": 4,
+      "partial": false
+    },
+    {
+      "year": 2013,
+      "count": 6,
+      "partial": false
+    },
+    {
+      "year": 2014,
+      "count": 5,
+      "partial": false
+    },
+    {
+      "year": 2015,
+      "count": 9,
+      "partial": false
+    },
+    {
+      "year": 2016,
+      "count": 11,
+      "partial": false
+    },
+    {
+      "year": 2017,
+      "count": 19,
+      "partial": false
+    },
+    {
+      "year": 2018,
+      "count": 17,
+      "partial": false
+    },
+    {
+      "year": 2019,
+      "count": 35,
+      "partial": false
+    },
+    {
+      "year": 2020,
+      "count": 68,
+      "partial": false
+    },
+    {
+      "year": 2021,
+      "count": 68,
+      "partial": false
+    },
+    {
+      "year": 2022,
+      "count": 82,
+      "partial": false
+    },
+    {
+      "year": 2023,
+      "count": 77,
+      "partial": false
+    },
+    {
+      "year": 2024,
+      "count": 132,
+      "partial": false
+    },
+    {
+      "year": 2025,
+      "count": 140,
+      "partial": false
+    },
+    {
+      "year": 2026,
+      "count": 174,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 402
+    },
+    {
+      "id": "T10435",
+      "name": "Environmental Impact and Sustainability",
+      "count": 38
+    },
+    {
+      "id": "T10661",
+      "name": "biodegradable polymer synthesis and properties",
+      "count": 31
+    },
+    {
+      "id": "T10389",
+      "name": "Polymer crystallization and properties",
+      "count": 25
+    },
+    {
+      "id": "T10610",
+      "name": "Advanced Cellulose Research Studies",
+      "count": 23
+    },
+    {
+      "id": "T11108",
+      "name": "Municipal Solid Waste Management",
+      "count": 21
+    },
+    {
+      "id": "T10539",
+      "name": "Sustainable Supply Chain Management",
+      "count": 20
+    },
+    {
+      "id": "T14179",
+      "name": "Waste Management and Recycling",
+      "count": 18
+    },
+    {
+      "id": "T10088",
+      "name": "Thermochemical Biomass Conversion Processes",
+      "count": 14
+    },
+    {
+      "id": "T10488",
+      "name": "Nanocomposite Films for Food Packaging",
+      "count": 14
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I175532246",
+      "name": "University of Eastern Finland",
+      "ror": "https://ror.org/00cyydd11",
+      "type": "education",
+      "works": 154
+    },
+    {
+      "id": "I133731052",
+      "name": "University of Helsinki",
+      "ror": "https://ror.org/040af2s02",
+      "type": "education",
+      "works": 145
+    },
+    {
+      "id": "I2800424308",
+      "name": "Finnish Environment Institute",
+      "ror": "https://ror.org/013nat269",
+      "type": "government",
+      "works": 100
+    },
+    {
+      "id": "I87653560",
+      "name": "VTT Technical Research Centre of Finland",
+      "ror": "https://ror.org/04b181w54",
+      "type": "nonprofit",
+      "works": 97
+    },
+    {
+      "id": "I9927081",
+      "name": "Aalto University",
+      "ror": "https://ror.org/020hwjq30",
+      "type": "education",
+      "works": 95
+    },
+    {
+      "id": "I63548447",
+      "name": "Lappeenranta-Lahti University of Technology",
+      "ror": "https://ror.org/0208vgz68",
+      "type": "education",
+      "works": 93
+    },
+    {
+      "id": "I98381234",
+      "name": "University of Oulu",
+      "ror": "https://ror.org/03yj89h83",
+      "type": "education",
+      "works": 59
+    },
+    {
+      "id": "I3017910207",
+      "name": "Natural Resources Institute Finland",
+      "ror": "https://ror.org/02hb7bm88",
+      "type": "government",
+      "works": 41
+    },
+    {
+      "id": "I155660961",
+      "name": "University of Turku",
+      "ror": "https://ror.org/05vghhr25",
+      "type": "education",
+      "works": 37
+    },
+    {
+      "id": "I166825849",
+      "name": "Tampere University",
+      "ror": "https://ror.org/033003e23",
+      "type": "education",
+      "works": 37
+    },
+    {
+      "id": "I94722563",
+      "name": "University of Jyväskylä",
+      "ror": "https://ror.org/05n3dz165",
+      "type": "education",
+      "works": 35
+    },
+    {
+      "id": "I4387153886",
+      "name": "University of Tampere",
+      "ror": "https://ror.org/05p6qqk79",
+      "type": "education",
+      "works": 31
+    },
+    {
+      "id": "I130217899",
+      "name": "Åbo Akademi University",
+      "ror": "https://ror.org/029pk6x14",
+      "type": "education",
+      "works": 26
+    },
+    {
+      "id": "I1285790362",
+      "name": "Finnish Meteorological Institute",
+      "ror": "https://ror.org/05hppb561",
+      "type": "government",
+      "works": 20
+    },
+    {
+      "id": "I198445264",
+      "name": "Arcada University of Applied Sciences",
+      "ror": "https://ror.org/02s466x84",
+      "type": "education",
+      "works": 14
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5081325199",
+      "name": "Arto P. Koistinen",
+      "works": 40
+    },
+    {
+      "id": "A5077693515",
+      "name": "Outi Setälä",
+      "works": 30
+    },
+    {
+      "id": "A5086299415",
+      "name": "Maiju Lehtiniemi",
+      "works": 28
+    },
+    {
+      "id": "A5064622176",
+      "name": "Emilia Uurasjärvi",
+      "works": 24
+    },
+    {
+      "id": "A5085365206",
+      "name": "Salla Selonen",
+      "works": 21
+    },
+    {
+      "id": "A5111863685",
+      "name": "Kai-Erik Peiponen∥",
+      "works": 19
+    },
+    {
+      "id": "A5025691137",
+      "name": "Maranda Esterhuizen‐Londt",
+      "works": 16
+    },
+    {
+      "id": "A5040981083",
+      "name": "Fazel Abdolahpur Monikh",
+      "works": 16
+    },
+    {
+      "id": "A5030784324",
+      "name": "Timo Kärki",
+      "works": 15
+    },
+    {
+      "id": "A5005319987",
+      "name": "Darrell W.S. Tang",
+      "works": 14
+    },
+    {
+      "id": "A5006498715",
+      "name": "Jussi V.K. Kukkonen",
+      "works": 14
+    },
+    {
+      "id": "A5033524178",
+      "name": "Raine Kortet",
+      "works": 14
+    },
+    {
+      "id": "A5037262833",
+      "name": "Blaž Hrovat",
+      "works": 14
+    },
+    {
+      "id": "A5058540491",
+      "name": "Mika Horttanainen",
+      "works": 14
+    },
+    {
+      "id": "A5047144224",
+      "name": "M. Roussey",
+      "works": 13
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "DE",
+      "name": "Germany",
+      "works": 100
+    },
+    {
+      "iso": "CN",
+      "name": "China",
+      "works": 85
+    },
+    {
+      "iso": "ES",
+      "name": "Spain",
+      "works": 71
+    },
+    {
+      "iso": "GB",
+      "name": "United Kingdom",
+      "works": 69
+    },
+    {
+      "iso": "NL",
+      "name": "Netherlands",
+      "works": 66
+    },
+    {
+      "iso": "US",
+      "name": "United States",
+      "works": 65
+    },
+    {
+      "iso": "IT",
+      "name": "Italy",
+      "works": 63
+    },
+    {
+      "iso": "NO",
+      "name": "Norway",
+      "works": 49
+    },
+    {
+      "iso": "SE",
+      "name": "Sweden",
+      "works": 41
+    },
+    {
+      "iso": "CA",
+      "name": "Canada",
+      "works": 37
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in Finland.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Finland can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in Finland.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Finland can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in Finland.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Finland can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in Finland.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Finland can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from Finland beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Finland can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in Finland.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Finland can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}

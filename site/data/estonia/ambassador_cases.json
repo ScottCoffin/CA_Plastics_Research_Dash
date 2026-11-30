@@ -1,0 +1,818 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-11-29T11:21:36Z",
+  "region": "estonia",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 33,
+    "institution_type": 0,
+    "local_language_relevance": 2,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 33,
+    "institution_type": 0,
+    "local_language_relevance": 2,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-5a4004970761",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Estonia?",
+      "evidence": {
+        "institution_id": "I91123046",
+        "institution_name": "University of Latvia",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Estonia\"",
+          "author country EE"
+        ],
+        "affiliation_examples": [
+          "Department of Geography, University of Latvia, Riga, Latvia",
+          "Department of Geology, Tallinn University of Technology, Tallinn, Estonia",
+          "Tallinn University of Technology, Department of Geology, Tallinn 19086, Estonia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e6ba5e7c0d01",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Estonia?",
+      "evidence": {
+        "institution_id": "I4210155236",
+        "institution_name": "National Research Council",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Estonia\"",
+          "author country EE"
+        ],
+        "affiliation_examples": [
+          "Danish Meteorological Institute, Copenhagen, Denmark",
+          "Institute for the Study of Anthropic Impacts and Sustainability in the Marine Environment , National Research Council of Italy , Rome , Italy",
+          "Institute for the Study of Anthropic Impacts and Sustainability in the Marine Environment, National Research Council of Italy, Rome, Italy. Urmas Lips,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-41007febfcf1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Estonia?",
+      "evidence": {
+        "institution_id": "I187531555",
+        "institution_name": "Lund University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"ESTONIA\"",
+          "affiliation mentions \"Estonia\"",
+          "author country EE"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry Lund University Box 124 221 00 Lund Sweden",
+          "Department of Chemistry, Lund University, Box 124, Lund 221 00, Sweden",
+          "Department of Chemistry, Lund University, P.O. Box 124, Lund 221 00, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4c09d8615fac",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Estonia?",
+      "evidence": {
+        "institution_id": "I223464139",
+        "institution_name": "Linnaeus University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Estonia\"",
+          "author country EE"
+        ],
+        "affiliation_examples": [
+          "Department of Film and Literature, Linnaeus University, Växjö, Sweden",
+          "Department of Literature and Theatre Studies, University of Tartu, Estonia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6bd922019647",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Estonia?",
+      "evidence": {
+        "institution_id": "I204337017",
+        "institution_name": "Aarhus University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Estonia\"",
+          "author country EE"
+        ],
+        "affiliation_examples": [
+          "Department of Ecology, Swedish University of Agricultural Sciences, Uppsala 75007, Sweden; Institute of Ecology and Earth Sciences, University of Tartu, 40 Lai"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-81cc2827ba1b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Estonia?",
+      "evidence": {
+        "institution_id": "I32686375",
+        "institution_name": "Danish Meteorological Institute",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Estonia\"",
+          "author country EE"
+        ],
+        "affiliation_examples": [
+          "Danish Meteorological Institute, Copenhagen, Denmark",
+          "Institute for the Study of Anthropic Impacts and Sustainability in the Marine Environment , National Research Council of Italy , Rome , Italy",
+          "Institute for the Study of Anthropic Impacts and Sustainability in the Marine Environment, National Research Council of Italy, Rome, Italy. Urmas Lips,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-68a362fc6fca",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Estonia?",
+      "evidence": {
+        "institution_id": "I4210131924",
+        "institution_name": "Hellenic Centre for Marine Research",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Estonia\"",
+          "author country EE"
+        ],
+        "affiliation_examples": [
+          "Danish Meteorological Institute, Copenhagen, Denmark",
+          "Institute for the Study of Anthropic Impacts and Sustainability in the Marine Environment , National Research Council of Italy , Rome , Italy",
+          "Institute for the Study of Anthropic Impacts and Sustainability in the Marine Environment, National Research Council of Italy, Rome, Italy. Urmas Lips,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d4e189a401bf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Estonia?",
+      "evidence": {
+        "institution_id": "I4387153651",
+        "institution_name": "Institute for the Study of Anthropic Impact and Sustainability in the Marine Environment",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Estonia\"",
+          "author country EE"
+        ],
+        "affiliation_examples": [
+          "Danish Meteorological Institute, Copenhagen, Denmark",
+          "Institute for the Study of Anthropic Impacts and Sustainability in the Marine Environment , National Research Council of Italy , Rome , Italy",
+          "Institute for the Study of Anthropic Impacts and Sustainability in the Marine Environment, National Research Council of Italy, Rome, Italy. Urmas Lips,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9338162c4937",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Estonia?",
+      "evidence": {
+        "institution_id": "I71637028",
+        "institution_name": "University of Brighton",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Estonia\"",
+          "author country EE"
+        ],
+        "affiliation_examples": [
+          "Centre for Aquatic Environments, University of Brighton, Cockcroft Building, Moulsecoomb, Brighton, BN2 4GJ, UK",
+          "Centre for Aquatic Environments, University of Brighton, Cockcroft Building, Moulsecoomb, Brighton, BN2 4GJ, UK; Institute of Agriculture and Environmental Scie",
+          "Centre for Aquatic Environments, University of Brighton, Cockcroft Building, Moulsecoomb, Brighton, BN2 4GJ, United Kingdom"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2a5436a08a77",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Estonia?",
+      "evidence": {
+        "institution_id": "I175532246",
+        "institution_name": "University of Eastern Finland",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Estonia\"",
+          "author country EE"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental and Biological Sciences, University of Eastern Finland, Joensuu and Kuopio, Finland",
+          "Institute of Ecology and Earth Sciences, University of Tartu, Tartu, Estonia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d23bbd63cfbc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Estonia?",
+      "evidence": {
+        "institution_id": "I185261750",
+        "institution_name": "University of Toronto",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Estonia\"",
+          "author country EE"
+        ],
+        "affiliation_examples": [
+          "Department of Geography and Program in Planning, University of Toronto, Toronto, ONT, Canada",
+          "Tartu Observatory, Toravere, Estonia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2eb7a32321ab",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Estonia?",
+      "evidence": {
+        "institution_id": "I298625061",
+        "institution_name": "Swedish University of Agricultural Sciences",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Estonia\"",
+          "author country EE"
+        ],
+        "affiliation_examples": [
+          "Department of Ecology, Swedish University of Agricultural Sciences, Uppsala 75007, Sweden; Institute of Ecology and Earth Sciences, University of Tartu, 40 Lai"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a4e010152815",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Estonia?",
+      "evidence": {
+        "institution_id": "I879563668",
+        "institution_name": "Universidade Estadual Paulista (Unesp)",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Estonia\"",
+          "author country EE"
+        ],
+        "affiliation_examples": [
+          "Institute of Molecular and Cell Biology, University of Tartu, Riia 23, 51010, Tartu, Estonia",
+          "Institute of Molecular and Cell Biology, University of Tartu, Tartu 51010, Estonia",
+          "Institute of Science and Technology, São Paulo State University, UNESP, 3 de Março Avenue 511, Alto da Boa Vista, Sorocaba, São Paulo, 18087-180, Brazil"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dd93c89581c6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Estonia?",
+      "evidence": {
+        "institution_id": "I124357947",
+        "institution_name": "University of London",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Estonia\"",
+          "author country EE"
+        ],
+        "affiliation_examples": [
+          "Department of Geography, Queen Mary, University of London, United Kingdom",
+          "Department of Geography, Queen Mary, University of London, Viet Nam",
+          "Institute of Agriculture and Environmental Sciences, Estonia University of Life Sciences, Kreutzwaldi 5, EE-51014, Tartu, Estonia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ed8bce8c7113",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Estonia?",
+      "evidence": {
+        "institution_id": "I138211613",
+        "institution_name": "Austrian Academy of Sciences",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Estonia\"",
+          "author country EE"
+        ],
+        "affiliation_examples": [
+          "CBCMT, School of Mechanical Engineering, Vellore Institute of Technology, Vellore, 632014, India",
+          "CBCMT, School of Mechanical Engineering, Vellore Institute of Technology, Vellore, India",
+          "Department of Mechanical and Industrial Engineering, Tallinn University of Technology, Ehitajate tee 5, 19086, Tallinn, Estonia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cb9d9df48655",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Estonia?",
+      "evidence": {
+        "institution_id": "I166337079",
+        "institution_name": "Queen Mary University of London",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Estonia\"",
+          "author country EE"
+        ],
+        "affiliation_examples": [
+          "Department of Geography, Queen Mary, University of London, United Kingdom",
+          "Department of Geography, Queen Mary, University of London, Viet Nam",
+          "Institute of Agriculture and Environmental Sciences, Estonia University of Life Sciences, Kreutzwaldi 5, EE-51014, Tartu, Estonia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a5769646df42",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Estonia?",
+      "evidence": {
+        "institution_id": "I3019264281",
+        "institution_name": "Dnipro State Agrarian and Economic University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Estonia\"",
+          "author country EE"
+        ],
+        "affiliation_examples": [
+          "Dnipro State Agrarian and Economic University, 25 Serhii Yefremov Str., Dnipro, 49600, Ukraine",
+          "University of Tartu , Tartu , 50090 , Estonia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b5b392655a0c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Estonia?",
+      "evidence": {
+        "institution_id": "I3020190299",
+        "institution_name": "Universitas Islam Negeri Maulana Malik Ibrahim",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Estonia\"",
+          "author country EE"
+        ],
+        "affiliation_examples": [
+          "Deppartment of Biology. Faculty of Science and Technology , Maulana Malik Ibrahim State Islamic University of Malang , Malang 65145 , East Java , Indonesia;",
+          "Institute of Chemistry , University of Tartu , 50411 Tartu , Estonia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1c2dcece5029",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Estonia?",
+      "evidence": {
+        "institution_id": "I4210121373",
+        "institution_name": "Erich Schmid Institute of Materials Science",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Estonia\"",
+          "author country EE"
+        ],
+        "affiliation_examples": [
+          "CBCMT, School of Mechanical Engineering, Vellore Institute of Technology, Vellore, 632014, India",
+          "CBCMT, School of Mechanical Engineering, Vellore Institute of Technology, Vellore, India",
+          "Department of Mechanical and Industrial Engineering, Tallinn University of Technology, Ehitajate tee 5, 19086, Tallinn, Estonia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4f642ebd9f0e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Estonia?",
+      "evidence": {
+        "institution_id": "I4210154877",
+        "institution_name": "Stockholm Environment Institute",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Estonia\"",
+          "author country EE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-51e00cce663d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Estonia?",
+      "evidence": {
+        "institution_id": "I59270414",
+        "institution_name": "Indian Institute of Science Bangalore",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Estonia\"",
+          "author country EE"
+        ],
+        "affiliation_examples": [
+          "Department of Materials Engineering, Indian Institute of Science, Bangalore, 560012, India",
+          "Department of Materials Engineering, Indian Institute of Science, Bangalore, India",
+          "Department of Mechanical and Industrial Engineering, Tallinn University of Technology, Ehitajate tee 5, 19086, Tallinn, Estonia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-663cb9209668",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Estonia?",
+      "evidence": {
+        "institution_id": "I67311998",
+        "institution_name": "European Organization for Nuclear Research",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Estonia\"",
+          "author country EE"
+        ],
+        "affiliation_examples": [
+          "National Institute of Chemical Physics and Biophysics, Tallinn, Estonia",
+          "The Compact Muon Solenoid (CMS) experiment, The European Organization for Nuclear Research (CERN), Geneva, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c7c6e70f71ab",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Estonia?",
+      "evidence": {
+        "institution_id": "I876193797",
+        "institution_name": "Vellore Institute of Technology University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Estonia\"",
+          "author country EE"
+        ],
+        "affiliation_examples": [
+          "CBCMT, School of Mechanical Engineering, Vellore Institute of Technology, Vellore, 632014, India",
+          "CBCMT, School of Mechanical Engineering, Vellore Institute of Technology, Vellore, India",
+          "Department of Mechanical and Industrial Engineering, Tallinn University of Technology, Ehitajate tee 5, 19086, Tallinn, Estonia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5b57f84a1d72",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Estonia?",
+      "evidence": {
+        "institution_id": "I4210119855",
+        "institution_name": "Latvian Institute of Aquatic Ecology",
+        "works": 6,
+        "signals": [
+          "author country EE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fe57a747aacb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Estonia?",
+      "evidence": {
+        "institution_id": "I155660961",
+        "institution_name": "University of Turku",
+        "works": 5,
+        "signals": [
+          "author country EE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e966152f7920",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Estonia?",
+      "evidence": {
+        "institution_id": "I40413290",
+        "institution_name": "University of Gdańsk",
+        "works": 5,
+        "signals": [
+          "author country EE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c4e74b4ecead",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Estonia?",
+      "evidence": {
+        "institution_id": "I891191580",
+        "institution_name": "Aalborg University",
+        "works": 4,
+        "signals": [
+          "author country EE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6134d12602f8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Estonia?",
+      "evidence": {
+        "institution_id": "I115228651",
+        "institution_name": "Agency for Science, Technology and Research",
+        "works": 1,
+        "signals": [
+          "author country EE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-60023f56107f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Estonia?",
+      "evidence": {
+        "institution_id": "I165932596",
+        "institution_name": "National University of Singapore",
+        "works": 1,
+        "signals": [
+          "author country EE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-70dcff5f58bb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Estonia?",
+      "evidence": {
+        "institution_id": "I197854408",
+        "institution_name": "University of Malta",
+        "works": 1,
+        "signals": [
+          "author country EE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ddb2ed6ea32a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Estonia?",
+      "evidence": {
+        "institution_id": "I4403928340",
+        "institution_name": "Environmental Protection Authority",
+        "works": 1,
+        "signals": [
+          "author country EE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-964efbaf4eb1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Estonia?",
+      "evidence": {
+        "institution_id": "I4405266982",
+        "institution_name": "South Australian Environment Protection Authority",
+        "works": 1,
+        "signals": [
+          "author country EE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a2e36c3542e2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Estonia?",
+      "evidence": {
+        "institution_id": "I75573869",
+        "institution_name": "Institute of Molecular and Cell Biology",
+        "works": 1,
+        "signals": [
+          "author country EE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b34f7633672a",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7137895434",
+        "title": "Kimalaste kokkupuude mikroplastiga metsades, põldudel ja linnades",
+        "language": "et"
+      },
+      "current_value": "language et",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-282435341d17",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7166619065",
+        "title": "Environmental sustainability of offshore wind turbines: circular economy challenges",
+        "language": "uk"
+      },
+      "current_value": "language uk",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

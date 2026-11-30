@@ -1,0 +1,174 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-11-29T10:19:28Z",
+  "region": "burkina-faso",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 5,
+    "institution_type": 0,
+    "local_language_relevance": 2,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 5,
+    "institution_type": 0,
+    "local_language_relevance": 2,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-cc3c596f2aca",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Burkina Faso?",
+      "evidence": {
+        "institution_id": "I4210093415",
+        "institution_name": "Ecole Nationale d’Ingénieurs – Abderhamane Baba Touré",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Burkina Faso\"",
+          "author country BF"
+        ],
+        "affiliation_examples": [
+          "African Membrane Society (AMSIC), Ecole Nationale d’Ingénieurs du Mali Abderhamane Baba Touré, Bamako, Mali",
+          "Laboratoire Eaux Hydro-Systèmes et Agriculture (LEHSA), Institut International d’ingénierie de l’Eau et de l’Environnement (2iE), Ouagadougou, Burkina Faso"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-325ad925bb8f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Burkina Faso?",
+      "evidence": {
+        "institution_id": "I4210101590",
+        "institution_name": "Smile Train",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Burkina Faso\""
+        ],
+        "affiliation_examples": [
+          "Lifebox Foundation",
+          "Smile Train, Francophone West Africa (Benin, Togo, Burkina Faso)",
+          "The authors report no conflicts of interest"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-40e6ee001f03",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Burkina Faso?",
+      "evidence": {
+        "institution_id": "I4210111180",
+        "institution_name": "Lifebox",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Burkina Faso\""
+        ],
+        "affiliation_examples": [
+          "Lifebox Foundation",
+          "Smile Train, Francophone West Africa (Benin, Togo, Burkina Faso)",
+          "The authors report no conflicts of interest"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-59df2938fb51",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Burkina Faso?",
+      "evidence": {
+        "institution_id": "I43406934",
+        "institution_name": "Université Laval",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Burkina Faso\""
+        ],
+        "affiliation_examples": [
+          "Faculty of Nursing Sciences, Laval University, Quebec, Canada",
+          "Institute for Interdisciplinary Training and Research in Health Sciences and Education, Ouagadougou, Burkina Faso"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f8ea381d3f40",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Burkina Faso?",
+      "evidence": {
+        "institution_id": "I4405258216",
+        "institution_name": "IDRAC Business School",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Burkina Faso\""
+        ],
+        "affiliation_examples": [
+          "IDRAC Business School, Campus de Paris, 1 Rue Sainte-Marie, 92400 Courbevoie, France",
+          "Université Virtuelle du Burkina Faso, Ouagadougou, Burkina Faso"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-12523fa73a37",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2782656169",
+        "title": "Etude sur la capacité de production, du circuit de commercialisation et de la consommation du zoom-koom vendu dans la ville de Ouagadougou au Burkina Faso",
+        "language": "fr"
+      },
+      "current_value": "language fr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9abd9306c6c7",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4313440952",
+        "title": "Impact des Déchets Plastiques dans l’Alimentation des Ruminants Domestiques: cas de l’Élevage Urbain et Périurbain de la Ville de Dori, Région du Sahel",
+        "language": "fr"
+      },
+      "current_value": "language fr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

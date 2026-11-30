@@ -1,0 +1,240 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-11-29T11:16:14Z",
+  "region": "el-salvador",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 5,
+    "institution_type": 0,
+    "local_language_relevance": 6,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 5,
+    "institution_type": 0,
+    "local_language_relevance": 6,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-41c0e46b76f1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in El Salvador?",
+      "evidence": {
+        "institution_id": "I263512288",
+        "institution_name": "Universidad Científica del Sur",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"El Salvador\""
+        ],
+        "affiliation_examples": [
+          ". Coastal Ecosystems of Peru Research Group , Universidad Científica del Sur , Lima , Perú",
+          ". Coastal Ecosystems of Peru Research Group, Universidad Científica del Sur, Lima, Perú",
+          ". Facultad de Ciencias Veterinarias y Biológicas , Universidad Científica del Sur , Av. Antigua Carretera Panamericana Sur Km 19 , Villa El Salvador , Lima 42 ,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-604add5db785",
+      "kind": "institution_in_region",
+      "question": "Is this institution in El Salvador?",
+      "evidence": {
+        "institution_id": "I129801699",
+        "institution_name": "University of Tasmania",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"El Salvador\""
+        ],
+        "affiliation_examples": [
+          "Facultad de Ciencias Ambientales, Car. Antigua Panamericana Sur Km. 19, Villa El Salvador, Lima, Peru",
+          "Institute for Marine and Antarctic Studies, University of Tasmania, Hobart, Australia",
+          "Unidad de Investigación de Ecosistemas Marinos - Grupo de Aves Marinas, Universidad Científica del Sur, Car. Antigua Panamericana Sur Km. 19, Villa El Salvador,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2d740cbc2003",
+      "kind": "institution_in_region",
+      "question": "Is this institution in El Salvador?",
+      "evidence": {
+        "institution_id": "I164936912",
+        "institution_name": "The University of Texas at El Paso",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"El Salvador\""
+        ],
+        "affiliation_examples": [
+          "Department of Biological Sciences, University of Texas at El Paso, El Paso, TX, USA",
+          "Eastern Pacific Hawksbill Initiative, San Diego, CA, USA",
+          "ProCosta, San Salvador, El Salvador"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a38c4cb367ab",
+      "kind": "institution_in_region",
+      "question": "Is this institution in El Salvador?",
+      "evidence": {
+        "institution_id": "I4210148428",
+        "institution_name": "Universidad Tecnológica del Perú",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"El Salvador\""
+        ],
+        "affiliation_examples": [
+          "Universidad Científica del Sur, Facultad de Ciencias Veterinarias y Biológicas, Carrera de Biología Marina, Antigua Panamericana Sur Km. 19, Villa El Salvador,",
+          "Universidad Tecnológica del Perú (UTP), Facultad de Ingeniería, Jirón Hernán Velarde 260, Cercado de Lima, 15046 Lima, Peru",
+          "Universidad Tecnológica del Perú (UTP), Facultad de Ingeniería, Jirón Hernán Velarde 260, Cercado de Lima, 15046 Lima, Peru; Universidad Científica del Sur, Fac"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-412b54bbf9fa",
+      "kind": "institution_in_region",
+      "question": "Is this institution in El Salvador?",
+      "evidence": {
+        "institution_id": "I4394709165",
+        "institution_name": "Institute for Marine and Antarctic Studies",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"El Salvador\""
+        ],
+        "affiliation_examples": [
+          "Facultad de Ciencias Ambientales, Car. Antigua Panamericana Sur Km. 19, Villa El Salvador, Lima, Peru",
+          "Institute for Marine and Antarctic Studies, University of Tasmania, Hobart, Australia",
+          "Unidad de Investigación de Ecosistemas Marinos - Grupo de Aves Marinas, Universidad Científica del Sur, Car. Antigua Panamericana Sur Km. 19, Villa El Salvador,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-beae2de0dc35",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2734997196",
+        "title": "Medición de la cantidad de residuos plásticos pequeños en algunas playas de El Salvador",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f41caab041f4",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3045642410",
+        "title": "Biopolímeros para uso agroindustrial: Alternativa sostenible para la elaboración de una película de almidón termoplástico biodegradable",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d1d6d7045534",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3170178230",
+        "title": "Reducción del poliestireno expandido utilizando solvente natural, su caracterización y aplicación en la industria de productos de recubrimiento.",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-90d1fab4231e",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3196215021",
+        "title": "Microplásticos en agua superficial de la costa de El Salvador",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-28694cff3f38",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4383957293",
+        "title": "Black coral forests and associated fauna in the mesophotic zone of Los Cóbanos, El Salvador",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-232cdee35355",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4389934175",
+        "title": "Especies exóticas e invasoras de cirripedios toracicalcáreos en El Salvador",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

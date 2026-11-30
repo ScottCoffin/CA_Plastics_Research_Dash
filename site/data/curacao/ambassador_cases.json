@@ -1,0 +1,69 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-11-29T10:57:05Z",
+  "region": "curacao",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 2,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 2,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-d5a1b013f75e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Curaçao?",
+      "evidence": {
+        "institution_id": "I145872427",
+        "institution_name": "Radboud University Nijmegen",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Curaçao\"",
+          "author country CW"
+        ],
+        "affiliation_examples": [
+          "Carmabi Foundation, Piscaderabaai z/n, P.O. Box 2090, Curaçao, Netherlands Antilles",
+          "Department of Animal Ecology and Ecophysiology, University of Nijmegen, Toernooiveld 1, 6525 ED Nijmegen, The Netherlands"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-aef3da174de6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Curaçao?",
+      "evidence": {
+        "institution_id": "I913481162",
+        "institution_name": "Wageningen University & Research",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Curaçao\"",
+          "author country CW"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-11-29T11:08:36Z",
+  "region": "dominican-republic",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 2,
+    "institution_type": 0,
+    "local_language_relevance": 1,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 2,
+    "institution_type": 0,
+    "local_language_relevance": 1,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-27757c4f8d7f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Dominican Republic?",
+      "evidence": {
+        "institution_id": "I123044942",
+        "institution_name": "Universitat Autònoma de Barcelona",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Dominican Republic\"",
+          "author country DO"
+        ],
+        "affiliation_examples": [
+          "Autonomous University of Barcelona: Universitat Autonoma de Barcelona",
+          "Group of Mutagenesis, Department of Genetics and Microbiology, Faculty of Biosciences, Universitat Autònoma de Barcelona, Cerdanyola Del Vallès, Spain",
+          "Group of Mutagenesis, Department of Genetics and Microbiology, Faculty of Biosciences, Universitat Autònoma de Barcelona, Cerdanyola Del Vallès, Spain; Nanobiol"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5b28ef6ade30",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Dominican Republic?",
+      "evidence": {
+        "institution_id": "I283262890",
+        "institution_name": "Valencia Catholic University Saint Vincent Martyr",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Dominican Republic\""
+        ],
+        "affiliation_examples": [
+          "Doctoral School, Catholic University of Valencia San Vicente Mártir, 46001 Valencia, Spain",
+          "SOS Biotech, Distrito Nacional, Santo Domingo 10127, Dominican Republic"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-03cbbaf46bc4",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7219336862",
+        "title": "Creación de recursos didácticos a través de la transformación de residuos plásticos",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

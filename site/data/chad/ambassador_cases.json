@@ -1,0 +1,182 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-11-29T10:33:16Z",
+  "region": "chad",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 7,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 7,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-677b5e3c3f83",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chad?",
+      "evidence": {
+        "institution_id": "I176790772",
+        "institution_name": "Murdoch University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Chad\""
+        ],
+        "affiliation_examples": [
+          "Harry Butler Institute, Murdoch University, Murdoch, Western Australia, Australia",
+          "School of Science, University of Waikato, Hamilton, New Zealand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2c2259324206",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chad?",
+      "evidence": {
+        "institution_id": "I52179390",
+        "institution_name": "University of Waikato",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Chad\""
+        ],
+        "affiliation_examples": [
+          "Harry Butler Institute, Murdoch University, Murdoch, Western Australia, Australia",
+          "School of Science, University of Waikato, Hamilton, New Zealand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b914ef27f6ab",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chad?",
+      "evidence": {
+        "institution_id": "I4403928320",
+        "institution_name": "Harry Butler Institute",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Chad\""
+        ],
+        "affiliation_examples": [
+          "Harry Butler Institute, Murdoch University, Murdoch, Western Australia, Australia",
+          "School of Science, University of Waikato, Hamilton, New Zealand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-df04ad93a192",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chad?",
+      "evidence": {
+        "institution_id": "I4210149531",
+        "institution_name": "National Advanced School of Public Works",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Chad\""
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, Nile University of Nigeria, Abuja, Federal Capital Territory, Nigeria. and Department of Building, Ecole Nationale Supérieure d"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-814cedbcfb61",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chad?",
+      "evidence": {
+        "institution_id": "I4210165297",
+        "institution_name": "Nile University of Nigeria",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Chad\""
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, Nile University of Nigeria, Abuja, Federal Capital Territory, Nigeria. and Department of Building, Ecole Nationale Supérieure d"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cbaf1ebd4829",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chad?",
+      "evidence": {
+        "institution_id": "I55633929",
+        "institution_name": "World Bank Group",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Chad\""
+        ],
+        "affiliation_examples": [
+          "World Bank Group, N’Djamena, Chad"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-43d91f3fba2e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Chad?",
+      "evidence": {
+        "institution_id": "I99041443",
+        "institution_name": "Mississippi State University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Chad\""
+        ],
+        "affiliation_examples": [
+          "A Department of Pathobiology and Population Medicine, College of Veterinary Medicine, Mississippi St",
+          "E Present address, 2847 Chad Drive, Eugene, OR 97408"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

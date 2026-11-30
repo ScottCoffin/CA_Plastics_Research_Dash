@@ -1,0 +1,1326 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-11-29T11:25:14Z",
+  "region": "ethiopia",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 55,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 55,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-672bcbad8e7f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ethiopia?",
+      "evidence": {
+        "institution_id": "I19820366",
+        "institution_name": "Chinese Academy of Sciences",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"Ethiopia\"",
+          "author country ET"
+        ],
+        "affiliation_examples": [
+          "Aquatic EcoHealth Group, Fujian Key Laboratory of Watershed Ecology, State Key Laboratory of Regional and Urban Ecology, Institute of Urban Environment, Chinese",
+          "Aquatic Plant Research Center, Wuhan Botanical Garden, Chinese Academy of Sciences, Wuhan, 430074, China",
+          "Aquatic Plant Research Center, Wuhan Botanical Garden, Chinese Academy of Sciences, Wuhan, 430074, China; University of Chinese Academy of Sciences, Beijing, 10"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4f788d69e3ef",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ethiopia?",
+      "evidence": {
+        "institution_id": "I85461943",
+        "institution_name": "Saveetha University",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"Ethiopia\"",
+          "author country ET"
+        ],
+        "affiliation_examples": [
+          "Center for Global Health Research, Saveetha Institute of Medical and Technical Sciences, Saveetha University, Chennai, Tamil Nadu, India",
+          "Department of Biomaterials, Saveetha Dental College and Hospitals, SIMATS, Saveetha University, Chennai, India",
+          "Department of Chemical Engineering, School of Mechanical, Chemical and Materials Engineering, Adama Science and Technology University, Adama, Ethiopia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-54ae168c1a66",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ethiopia?",
+      "evidence": {
+        "institution_id": "I110360157",
+        "institution_name": "Lovely Professional University",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Ethiopia\"",
+          "author country ET"
+        ],
+        "affiliation_examples": [
+          "Department of Biomedical Sciences, Institute of Health, Jimma University, Ethiopia",
+          "Department of Biomedical Sciences, Institute of Health, Jimma University, Jimma, 378, Ethiopia",
+          "Department of Biomedical Sciences, Jimma University, Ethiopia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-508ce3854e9f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ethiopia?",
+      "evidence": {
+        "institution_id": "I60054993",
+        "institution_name": "Graphic Era University",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Ethiopia\"",
+          "author country ET"
+        ],
+        "affiliation_examples": [
+          "Department of Biotechnology, Graphic Era (Deemed to be University), Dehradun 248002, Uttarakhand, India",
+          "Wolaita Sodo University, Wolaita Sodo, PO Box 138, South Ethiopia Regional State, Ethiopia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-490ff5381544",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ethiopia?",
+      "evidence": {
+        "institution_id": "I4210165038",
+        "institution_name": "University of Chinese Academy of Sciences",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Ethiopia\"",
+          "author country ET"
+        ],
+        "affiliation_examples": [
+          "Aquatic Plant Research Center, Wuhan Botanical Garden, Chinese Academy of Sciences, Wuhan, 430074, China",
+          "Aquatic Plant Research Center, Wuhan Botanical Garden, Chinese Academy of Sciences, Wuhan, 430074, China; University of Chinese Academy of Sciences, Beijing, 10",
+          "Bahir Dar University, Bahir Dar, Ethiopia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2ef33345d7c0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ethiopia?",
+      "evidence": {
+        "institution_id": "I74319210",
+        "institution_name": "Chitkara University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Ethiopia\"",
+          "author country ET"
+        ],
+        "affiliation_examples": [
+          "Centre of Research Impact and Outcome, Chitkara University, Rajpura, 140417, Punjab, India",
+          "Department of Mechanical Engineering, College of Engineering and Technology, Mattu University, Mettu, Ethiopia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-12f65280a463",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ethiopia?",
+      "evidence": {
+        "institution_id": "I32597200",
+        "institution_name": "Ghent University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Ethiopia\"",
+          "author country ET"
+        ],
+        "affiliation_examples": [
+          "Department of Materials, Textiles and Chemical Engineering, Ghent University, 9000 Gent, Belgium",
+          "Department of Materials, Textiles and Chemical Engineering, Ghent University, 9000, Ghent, Belgium",
+          "School of Materials Science and Engineering, Jimma Institute of Technology, Jimma University, 378, Jimma, Ethiopia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-804948a41c14",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ethiopia?",
+      "evidence": {
+        "institution_id": "I158708052",
+        "institution_name": "Chulalongkorn University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Ethiopia\"",
+          "author country ET"
+        ],
+        "affiliation_examples": [
+          "Center of Excellence in Innovative Waste Treatment and Water Reuse, Faculty of Engineering, Chulalongkorn University, Bangkok, Thailand",
+          "Centre for Energy Technology and Environment (CEE), Ministry of Higher Education, Science, Research and Innovation, Bangkok 10400, Thailand",
+          "Department of Environmental Engineering, Chulalongkorn University, Bangkok 10330, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2ac6081da5de",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ethiopia?",
+      "evidence": {
+        "institution_id": "I4210106108",
+        "institution_name": "Xinjiang Technical Institute of Physics & Chemistry",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Ethiopia\"",
+          "author country ET"
+        ],
+        "affiliation_examples": [
+          "Bahir Dar University, Bahir Dar, Ethiopia",
+          "Center of Material Science and Optoelectronics Engineering , University of Chinese Academy of Sciences , Beijing , China , ucas.ac.cn",
+          "Center of Material Science and Optoelectronics Engineering, University of Chinese Academy of Sciences, Beijing, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3bced29a21ae",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ethiopia?",
+      "evidence": {
+        "institution_id": "I4921948",
+        "institution_name": "Pusan National University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Ethiopia\"",
+          "author country ET"
+        ],
+        "affiliation_examples": [
+          "Department of Polymer Science and Engineering, School of Chemical Engineering, Pusan National University, Busan 46241, Republic of Korea",
+          "Department of Polymer Science and Engineering, School of Chemical Engineering, Pusan National University, Busan, 46241, Korea",
+          "Process Engineering Stream, School of Chemical and Bio Engineering, Addis Ababa Institute of Technology, Addis Ababa University, Addis Ababa 1000, Ethiopia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-87553300bc34",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ethiopia?",
+      "evidence": {
+        "institution_id": "I82951845",
+        "institution_name": "RMIT University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Ethiopia\""
+        ],
+        "affiliation_examples": [
+          "Canada Argentina Brazil Chile Colombia Peru Atlantic Ocean USA South Africa Japan Italy Australia Spain Portugal Croatia Slovenia",
+          "Global Artificial Mussel Pollution Watch Program, Australia",
+          "Nigeria Moorea Hawaii Rapa Nui Ecuador Galapagos Ethiopia Tanzania Tunisia Iran Antarctic Ocean France Belgium Poland Saudi Arabia Sweden Thailand Fiji Vanuatu"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b9d5cc1f0732",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ethiopia?",
+      "evidence": {
+        "institution_id": "I913481162",
+        "institution_name": "Wageningen University & Research",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Ethiopia\"",
+          "author country ET"
+        ],
+        "affiliation_examples": [
+          "Aquatic Ecology and Water Quality Management Group, Wageningen University, P.O. Box 47, 6700 AA Wageningen, The Netherlands",
+          "Department of Chemistry, Ambo University, Ambo, Ethiopia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cfd056cdbbe0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ethiopia?",
+      "evidence": {
+        "institution_id": "I138938424",
+        "institution_name": "Università degli Studi della Tuscia",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ethiopia\"",
+          "author country ET"
+        ],
+        "affiliation_examples": [
+          "Department of Economics, Engineering, Society, and Business Organization University of Tuscia Viterbo Italy",
+          "Department of Natural Resources Management, College of Agriculture and Environmental Sciences University of Gondar Gondar Ethiopia",
+          "Department of Natural Resources Management, College of Agriculture and Environmental sciences, University of Gondar, Gondar, Ethiopia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d9caab94e216",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ethiopia?",
+      "evidence": {
+        "institution_id": "I141509744",
+        "institution_name": "Joint Graduate School of Energy and Environment",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ethiopia\"",
+          "author country ET"
+        ],
+        "affiliation_examples": [
+          "Centre for Energy Technology and Environment (CEE), Ministry of Higher Education, Science, Research and Innovation, Bangkok 10400, Thailand",
+          "Centre for Energy Technology and Environment (CEE), Ministry of Higher Education, Science, Research and Innovation, Bangkok, Thailand",
+          "Department of Environmental Engineering, Chulalongkorn University, Bangkok 10330, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f620abad4525",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ethiopia?",
+      "evidence": {
+        "institution_id": "I141945490",
+        "institution_name": "University of British Columbia",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ethiopia\"",
+          "author country ET"
+        ],
+        "affiliation_examples": [
+          "College of Agriculture, Food and Climate Science, Injibara University, Injibara, Ethiopia",
+          "Faculty of Forestry, University of British Columbia, 2424 Main Mall, Vancouver, BC V6T 1Z4, Canada",
+          "School of Economics and Management, Zhejiang Agriculture and Forestry University, Lin’an 311300, Zhejiang, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-23de549907fe",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ethiopia?",
+      "evidence": {
+        "institution_id": "I181326427",
+        "institution_name": "Donghua University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ethiopia\"",
+          "author country ET"
+        ],
+        "affiliation_examples": [
+          "Department of Textile Engineering, Aksum University, Axum, Ethiopia",
+          "Department of Textile Engineering, Bahir Dar University, Bahir Dar, Ethiopia",
+          "Key Laboratory of Textile Science & Technology, Ministry of Education, College of Textiles, Donghua University, Shanghai 201620, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5694945957c0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ethiopia?",
+      "evidence": {
+        "institution_id": "I2610724",
+        "institution_name": "Chemnitz University of Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ethiopia\"",
+          "author country ET"
+        ],
+        "affiliation_examples": [
+          "Chemnitz University of Technology, Chemnitz, Germany",
+          "Chenmitz University of Technology, Chemnitz, Germany",
+          "Wollo University, Kombolcha Institute of Technology, Kombolcha, Ethiopia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2f9252e555f3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ethiopia?",
+      "evidence": {
+        "institution_id": "I4210133311",
+        "institution_name": "Shoolini University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ethiopia\"",
+          "author country ET"
+        ],
+        "affiliation_examples": [
+          "Adama Science and Technology University, Department of Applied Biology, P.O. Box 1888, Adama, Ethiopia",
+          "Shoolini University of Biotechnology and Management Sciences, School of Biological and Environmental Sciences, Solan, 173229, Himachal Pradesh, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cda28904c40c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ethiopia?",
+      "evidence": {
+        "institution_id": "I4210144289",
+        "institution_name": "Research Center for Eco-Environmental Sciences",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ethiopia\"",
+          "author country ET"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Arba Minch University, 1000, Ethiopia",
+          "State Key Laboratory of Environmental Aquatic Chemistry, Research Center for Eco-Environmental Sciences, Chinese Academy of Sciences, Beijing 100085, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4c5f04295419",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ethiopia?",
+      "evidence": {
+        "institution_id": "I4405260188",
+        "institution_name": "Ministry of Higher Education, Science, Research and Innovation",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ethiopia\"",
+          "author country ET"
+        ],
+        "affiliation_examples": [
+          "Centre for Energy Technology and Environment (CEE), Ministry of Higher Education, Science, Research and Innovation, Bangkok 10400, Thailand",
+          "Centre for Energy Technology and Environment (CEE), Ministry of Higher Education, Science, Research and Innovation, Bangkok, Thailand",
+          "Department of Environmental Engineering, Chulalongkorn University, Bangkok 10330, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a66c179e0132",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ethiopia?",
+      "evidence": {
+        "institution_id": "I4405268151",
+        "institution_name": "Agenzia Italiana per la Cooperazione allo Sviluppo",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ethiopia\""
+        ],
+        "affiliation_examples": [
+          "Italian Agency for Development Cooperation (AICS), Addis Ababa Office, Kebena, Addis Ababa, Ethiopia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-724d8bd91c72",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ethiopia?",
+      "evidence": {
+        "institution_id": "I60837268",
+        "institution_name": "King Mongkut's University of Technology Thonburi",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ethiopia\"",
+          "author country ET"
+        ],
+        "affiliation_examples": [
+          "Centre for Energy Technology and Environment (CEE), Ministry of Higher Education, Science, Research and Innovation, Bangkok 10400, Thailand",
+          "Centre for Energy Technology and Environment (CEE), Ministry of Higher Education, Science, Research and Innovation, Bangkok, Thailand",
+          "Department of Environmental Engineering, Chulalongkorn University, Bangkok 10330, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f0f523642f7f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ethiopia?",
+      "evidence": {
+        "institution_id": "I69552723",
+        "institution_name": "University of Pretoria",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ethiopia\"",
+          "author country ET"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Adama Science and Technology University, Adama, Ethiopia",
+          "Department of Chemistry, University of Pretoria, Private Bag X20, Hatfield, 0028, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-58848eeb19cf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ethiopia?",
+      "evidence": {
+        "institution_id": "I87216513",
+        "institution_name": "Michigan State University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ethiopia\"",
+          "author country ET"
+        ],
+        "affiliation_examples": [
+          "Department of Post-Harvest Management, Jimma University, Jimma, Ethiopia",
+          "Department of Post-harvest Management, Jimma University, Ethiopia",
+          "School of Packaging, Michigan State University, East Lansing, MI 48223, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ddbba56ce4a1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ethiopia?",
+      "evidence": {
+        "institution_id": "I99464096",
+        "institution_name": "KU Leuven",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ethiopia\"",
+          "author country ET"
+        ],
+        "affiliation_examples": [
+          "Dept. of Horticulture, College of Agricultural Sciences, Arba Minch University, Arba Minch, Ethiopia",
+          "Faculty of Engineering Science, KU Leuven University, 3001, Leuven, Belgium",
+          "Faculty of Materials Science and Engineering, Jimma Institute of Technology, Jimma University, 378, Jimma, Ethiopia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5cab54d27842",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ethiopia?",
+      "evidence": {
+        "institution_id": "I107077323",
+        "institution_name": "Worcester Polytechnic Institute",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ethiopia\"",
+          "author country ET"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, Wollega University, P.O. Box 395, Nekemte, Ethiopia",
+          "Department of Civil, Environmental, and Architectural Engineering, Worcester Polytechnic Institute, Worcester, USA",
+          "School of Materials, Energy, Water and Environmental Sciences (MEWES), The Nelson Mandela African Institution of Science and Technology, P.O. Box 447, Arusha, T"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-200d4b8c8479",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ethiopia?",
+      "evidence": {
+        "institution_id": "I1284762954",
+        "institution_name": "Zhejiang A & F University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ethiopia\"",
+          "author country ET"
+        ],
+        "affiliation_examples": [
+          "College of Agriculture, Food and Climate Science, Injibara University, Injibara, Ethiopia",
+          "Faculty of Forestry, University of British Columbia, 2424 Main Mall, Vancouver, BC V6T 1Z4, Canada",
+          "School of Economics and Management, Zhejiang Agriculture and Forestry University, Lin’an 311300, Zhejiang, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4d315752c09c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ethiopia?",
+      "evidence": {
+        "institution_id": "I1290398368",
+        "institution_name": "Marie Stopes International",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ethiopia\""
+        ],
+        "affiliation_examples": [
+          "Pharmacy Department Marie Stopes International Ethiopia (MSIE) Ambo Ethiopia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7d9c053be19f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ethiopia?",
+      "evidence": {
+        "institution_id": "I169333911",
+        "institution_name": "Gdańsk University of Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ethiopia\"",
+          "author country ET"
+        ],
+        "affiliation_examples": [
+          "Faculty of Civil and Environmental Engineering , Gdańsk University of Technology Gdańsk , Poland",
+          "Faculty of Civil and Environmental Engineering, Gdańsk University of Technology Gdańsk",
+          "Jimma Institute of Technology , Jimma University , Oromia , Jimma , Ethiopia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-98e97b1103c1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ethiopia?",
+      "evidence": {
+        "institution_id": "I16969244",
+        "institution_name": "University of Eswatini",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ethiopia\"",
+          "author country ET"
+        ],
+        "affiliation_examples": [
+          "Department of Textiles, Apparels and Design, Faculty of Consumer Sciences, University of Eswatini, Kwaluseni, Eswatini",
+          "Faculty of Materials Science and Engineering, Jimma Institute of Technology, Jimma University, 378, Jimma, Ethiopia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d12ff3ea86a7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ethiopia?",
+      "evidence": {
+        "institution_id": "I173761726",
+        "institution_name": "Karabük University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ethiopia\"",
+          "author country ET"
+        ],
+        "affiliation_examples": [
+          "Department of Mechanical Engineering, Karabuk University, Karabuk, Turkey",
+          "School of Mechanical and Industrial Engineering, Addis Ababa institute of Technology, Addis Ababa University, Addis Ababa, Ethiopia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-34cd6438a2dd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ethiopia?",
+      "evidence": {
+        "institution_id": "I26092322",
+        "institution_name": "Stellenbosch University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ethiopia\"",
+          "author country ET"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, Stellenbosch University, Stellenbosch 7600, South Africa",
+          "Faculty of Civil and Environmental Engineering, Jimma Institute of Technology, Jimma University, Jimma, Ethiopia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e65f7b3b36de",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ethiopia?",
+      "evidence": {
+        "institution_id": "I2800088668",
+        "institution_name": "Malawi University of Science and Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ethiopia\"",
+          "author country ET"
+        ],
+        "affiliation_examples": [
+          "Department of Production Engineering, College of Engineering, Defence University, Bishoftu, Ethiopia",
+          "Department of Production Engineering, College of Engineering, Defence University, Bishoftu, Ethiopia; Engineering Department, Malawi Institute of Technology, Ma",
+          "Engineering Department, Malawi Institute of Technology, Malawi University of Science & Technology, Limbe, Malawi"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e6ab2785bdf2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ethiopia?",
+      "evidence": {
+        "institution_id": "I3019092743",
+        "institution_name": "University of Agriculture in Krakow",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ethiopia\"",
+          "author country ET"
+        ],
+        "affiliation_examples": [
+          "Department of Animal Products Processing, University of Agriculture, Kraków, Poland",
+          "Faculty of Chemical and Food Engineering, Bahir Dar Institute of Technology, Bahir Dar University, Bahir Dar, Ethiopia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-be3d026c5434",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ethiopia?",
+      "evidence": {
+        "institution_id": "I3129903175",
+        "institution_name": "Sri Sri University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ethiopia\"",
+          "author country ET"
+        ],
+        "affiliation_examples": [
+          "Department of Food Nutrition and Dietetics, Faculty of Agriculture, Sri Sri University, Cuttack, Odisha, India",
+          "Faculty of Chemical and Food Engineering, Bahir Dar Institute of Technology, Bahir Dar, Ethiopia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-58f7db2eaad2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ethiopia?",
+      "evidence": {
+        "institution_id": "I4210111180",
+        "institution_name": "Lifebox",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ethiopia\"",
+          "author country ET"
+        ],
+        "affiliation_examples": [
+          "Addis Ababa University, Addis Ababa, Ethiopia",
+          "Lifebox Foundation",
+          "Past President, College of Surgeons of Eastern, Central, and Southern Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-216f57f1d1b6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ethiopia?",
+      "evidence": {
+        "institution_id": "I4210119653",
+        "institution_name": "Institute of Urban Environment",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ethiopia\"",
+          "author country ET"
+        ],
+        "affiliation_examples": [
+          "Aquatic EcoHealth Group, Fujian Key Laboratory of Watershed Ecology, State Key Laboratory of Regional and Urban Ecology, Institute of Urban Environment, Chinese"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1d2a97d7b287",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ethiopia?",
+      "evidence": {
+        "institution_id": "I4210122269",
+        "institution_name": "Wuhan Botanical Garden",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ethiopia\"",
+          "author country ET"
+        ],
+        "affiliation_examples": [
+          "Aquatic Plant Research Center, Wuhan Botanical Garden, Chinese Academy of Sciences, Wuhan, 430074, China",
+          "Aquatic Plant Research Center, Wuhan Botanical Garden, Chinese Academy of Sciences, Wuhan, 430074, China; University of Chinese Academy of Sciences, Beijing, 10",
+          "Ethiopian Biodiversity Institute, Addis Ababa, 30726, Ethiopia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cc7989a6f16b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ethiopia?",
+      "evidence": {
+        "institution_id": "I4387152596",
+        "institution_name": "Pan African University Institute of Water and Energy Science",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ethiopia\"",
+          "author country ET"
+        ],
+        "affiliation_examples": [
+          "Center for Food Security, Addis Ababa University, Addis Ababa, Ethiopia",
+          "Pan African University, Institute of Water and Energy Sciences (Including Climate Change), Tlemcen University, B.P. 119, Tlemcen 13000, Algeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-108293dfb9cc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ethiopia?",
+      "evidence": {
+        "institution_id": "I4387155549",
+        "institution_name": "Sino-Africa Joint Research Center",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ethiopia\"",
+          "author country ET"
+        ],
+        "affiliation_examples": [
+          "Aquatic Plant Research Center, Wuhan Botanical Garden, Chinese Academy of Sciences, Wuhan, 430074, China",
+          "Aquatic Plant Research Center, Wuhan Botanical Garden, Chinese Academy of Sciences, Wuhan, 430074, China; University of Chinese Academy of Sciences, Beijing, 10",
+          "Ethiopian Biodiversity Institute, Addis Ababa, 30726, Ethiopia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bf32c62a794a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ethiopia?",
+      "evidence": {
+        "institution_id": "I4405272818",
+        "institution_name": "National Institute of Technical Teachers Training and Research, Chennai",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ethiopia\"",
+          "author country ET"
+        ],
+        "affiliation_examples": [
+          "College of Engineering and Technology, Samara University, Afar-7260, Ethiopia",
+          "Department of Civil Engineering,",
+          "Department of Civil Engineering, Mohamed Sathak Engineering College, Kilakarai -623 806, Tamil Nadu, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8dba013235f5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ethiopia?",
+      "evidence": {
+        "institution_id": "I58422712",
+        "institution_name": "International Livestock Research Institute",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ethiopia\""
+        ],
+        "affiliation_examples": [
+          ".International livestock Research Institute, Food and Forage diversity department, P.o.box 5689, Ethiopia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3655b1c4b07f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ethiopia?",
+      "evidence": {
+        "institution_id": "I89440247",
+        "institution_name": "Myongji University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ethiopia\"",
+          "author country ET"
+        ],
+        "affiliation_examples": [
+          "Department of Energy Science and Technology, Environmental Waste Recycle Institute, Myongji University, Yongin, Gyeonggi-do 17058, Republic of Korea; School of"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-13e147b32319",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ethiopia?",
+      "evidence": {
+        "institution_id": "I92008406",
+        "institution_name": "University of Stavanger",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ethiopia\"",
+          "author country ET"
+        ],
+        "affiliation_examples": [
+          "Department of Mechanical and Structural Engineering, University of Stavanger, Stavanger, 4036, Norway",
+          "Faculty of Mechanical Engineering, Jimma Institute of Technology, Jimma University, Jimma, Ethiopia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6fc0ba10ef96",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ethiopia?",
+      "evidence": {
+        "institution_id": "I97231232",
+        "institution_name": "Nelson Mandela African Institution of Science and Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ethiopia\"",
+          "author country ET"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, Wollega University, P.O. Box 395, Nekemte, Ethiopia",
+          "Department of Civil, Environmental, and Architectural Engineering, Worcester Polytechnic Institute, Worcester, USA",
+          "School of Materials, Energy, Water and Environmental Sciences (MEWES), The Nelson Mandela African Institution of Science and Technology, P.O. Box 447, Arusha, T"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6e89f84b217e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ethiopia?",
+      "evidence": {
+        "institution_id": "I98461037",
+        "institution_name": "Tecnológico de Monterrey",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ethiopia\"",
+          "author country ET"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, School of Mechanical, Chemical and Materials Engineering, Adama Science and Technology University, Adama - 1888, Ethiopia",
+          "Tecnologico de Monterrey, Escuela de Ingeniería y Ciencias, Puebla, Mexico"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-708d4238df2a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ethiopia?",
+      "evidence": {
+        "institution_id": "I13850615",
+        "institution_name": "Kunming Institute of Botany",
+        "works": 3,
+        "signals": [
+          "author country ET"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dfb1caa02727",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ethiopia?",
+      "evidence": {
+        "institution_id": "I28022161",
+        "institution_name": "King Saud University",
+        "works": 3,
+        "signals": [
+          "author country ET"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1d8ff823d247",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ethiopia?",
+      "evidence": {
+        "institution_id": "I4210138501",
+        "institution_name": "Chinese Academy of Agricultural Sciences",
+        "works": 3,
+        "signals": [
+          "author country ET"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2c5e66a585c4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ethiopia?",
+      "evidence": {
+        "institution_id": "I4210154218",
+        "institution_name": "University of Science and Technology Bannu",
+        "works": 3,
+        "signals": [
+          "author country ET"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d6e7c34a7735",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ethiopia?",
+      "evidence": {
+        "institution_id": "I55021457",
+        "institution_name": "World Agroforestry Centre",
+        "works": 3,
+        "signals": [
+          "author country ET"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-67283b3b9583",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ethiopia?",
+      "evidence": {
+        "institution_id": "I4210149494",
+        "institution_name": "Institute of Animal Sciences",
+        "works": 2,
+        "signals": [
+          "author country ET"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b2ef65331a40",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ethiopia?",
+      "evidence": {
+        "institution_id": "I4391767711",
+        "institution_name": "State Key Laboratory of Animal Nutrition",
+        "works": 2,
+        "signals": [
+          "author country ET"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0ab2e90a5e88",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ethiopia?",
+      "evidence": {
+        "institution_id": "I4210153667",
+        "institution_name": "International Maize and Wheat Improvement Center",
+        "works": 1,
+        "signals": [
+          "author country ET"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8bf19da9dacf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ethiopia?",
+      "evidence": {
+        "institution_id": "I4210158324",
+        "institution_name": "International Maize and Wheat Improvement Center",
+        "works": 1,
+        "signals": [
+          "author country ET"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,366 @@
+{
+  "schema": "amb-v1",
+  "generated_at": "2026-11-29T11:30:55Z",
+  "region": "finland",
+  "rule": "An institution is eligible when at least 3 plastics works in this region's corpus have an author at it, and its OpenAlex type is education, government, nonprofit or facility. Domains come from the institution's homepage and ROR website, reduced to the registrable domain (the last two labels, or three under a two-level suffix such as ca.gov); subdomains are accepted. Free-mail and generic domains are never listed. Owner overrides add or remove domains. An institution with no known domain is listed with needs_domain true. An institution an owner or region lead approved as a proposal is listed with its domain, without the works minimum (source approved_proposal).",
+  "min_works": 3,
+  "eligible_types": [
+    "education",
+    "government",
+    "nonprofit",
+    "facility"
+  ],
+  "trusted_email_suffixes": [],
+  "institutions": [
+    {
+      "id": "I175532246",
+      "name": "University of Eastern Finland",
+      "type": "education",
+      "works": 154,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00cyydd11",
+      "acronyms": [
+        "UEF"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I133731052",
+      "name": "University of Helsinki",
+      "type": "education",
+      "works": 145,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/040af2s02",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I2800424308",
+      "name": "Finnish Environment Institute",
+      "type": "government",
+      "works": 100,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/013nat269",
+      "acronyms": [
+        "SYKE"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I87653560",
+      "name": "VTT Technical Research Centre of Finland",
+      "type": "nonprofit",
+      "works": 97,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04b181w54",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I9927081",
+      "name": "Aalto University",
+      "type": "education",
+      "works": 95,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/020hwjq30",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I63548447",
+      "name": "Lappeenranta-Lahti University of Technology",
+      "type": "education",
+      "works": 93,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0208vgz68",
+      "acronyms": [
+        "LUT"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I98381234",
+      "name": "University of Oulu",
+      "type": "education",
+      "works": 59,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03yj89h83",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I3017910207",
+      "name": "Natural Resources Institute Finland",
+      "type": "government",
+      "works": 41,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02hb7bm88",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I166825849",
+      "name": "Tampere University",
+      "type": "education",
+      "works": 37,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/033003e23",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I155660961",
+      "name": "University of Turku",
+      "type": "education",
+      "works": 37,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05vghhr25",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I94722563",
+      "name": "University of Jyväskylä",
+      "type": "education",
+      "works": 35,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05n3dz165",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4387153886",
+      "name": "University of Tampere",
+      "type": "education",
+      "works": 31,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05p6qqk79",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I130217899",
+      "name": "Åbo Akademi University",
+      "type": "education",
+      "works": 26,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/029pk6x14",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I1285790362",
+      "name": "Finnish Meteorological Institute",
+      "type": "government",
+      "works": 20,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05hppb561",
+      "acronyms": [
+        "FMI"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I198445264",
+      "name": "Arcada University of Applied Sciences",
+      "type": "education",
+      "works": 14,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02s466x84",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I79765343",
+      "name": "University of Vaasa",
+      "type": "education",
+      "works": 13,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03769b225",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I95220073",
+      "name": "University of Lapland",
+      "type": "education",
+      "works": 12,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05jzt8766",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I2801770344",
+      "name": "Finnish Institute of Occupational Health",
+      "type": "facility",
+      "works": 11,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/030wyr187",
+      "acronyms": [
+        "FIOH"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4387152565",
+      "name": "Tampere University of Technology",
+      "type": "education",
+      "works": 10,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02ba3pt07",
+      "acronyms": [
+        "TUT"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I2799613118",
+      "name": "Baltic Marine Environment Protection Commission",
+      "type": "government",
+      "works": 8,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/002pjp005",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I150589677",
+      "name": "Tampere University of Applied Sciences",
+      "type": "education",
+      "works": 8,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00bwtjf83",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I121486552",
+      "name": "Helsinki Metropolia University of Applied Sciences",
+      "type": "education",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03hdaef25",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I39624965",
+      "name": "Finnish Institute for Health and Welfare",
+      "type": "government",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03tf0c761",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I103547593",
+      "name": "Centria University of Applied Sciences",
+      "type": "education",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02t9b8973",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210104975",
+      "name": "LAB University of Applied Sciences",
+      "type": "education",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01qdmn762",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I1333622710",
+      "name": "Geological Survey of Finland",
+      "type": "government",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03vjnqy43",
+      "acronyms": [
+        "GTK"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I134461962",
+      "name": "Novia University of Applied Sciences",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05e08rb26",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4389425441",
+      "name": "University of the Arctic",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04zy9j617",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    }
+  ]
+}

@@ -1,0 +1,355 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-11-29T10:26:50Z",
+  "region": "cameroon",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 14,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 14,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-3d9d2a510f4d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cameroon?",
+      "evidence": {
+        "institution_id": "I154526488",
+        "institution_name": "Inserm",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Cameroon\"",
+          "author country CM"
+        ],
+        "affiliation_examples": [
+          "Centre Pasteur du Cameroun (B.P. 1274 Yaoundé - Cameroon)",
+          "Centre Pasteur du Cameroun, Physicochemical Section of Hygiene and Environment Department, PO Box 1274, Yaounde, Cameroon",
+          "Department of Applied Chemistry, National Advanced School of Agro-Industrial Sciences, University of Ngaoundere, Ngaoundere 455, Cameroon"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-56387322a468",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cameroon?",
+      "evidence": {
+        "institution_id": "I2279609970",
+        "institution_name": "Université de Lille",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Cameroon\"",
+          "author country CM"
+        ],
+        "affiliation_examples": [
+          "Centre Pasteur du Cameroun (B.P. 1274 Yaoundé - Cameroon)",
+          "Centre Pasteur du Cameroun, Physicochemical Section of Hygiene and Environment Department, PO Box 1274, Yaounde, Cameroon",
+          "Department of Applied Chemistry, National Advanced School of Agro-Industrial Sciences, University of Ngaoundere, Ngaoundere 455, Cameroon"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8645a5bd87c9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cameroon?",
+      "evidence": {
+        "institution_id": "I2800921988",
+        "institution_name": "Institut Pasteur de Lille",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Cameroon\"",
+          "author country CM"
+        ],
+        "affiliation_examples": [
+          "Centre Pasteur du Cameroun (B.P. 1274 Yaoundé - Cameroon)",
+          "Centre Pasteur du Cameroun, Physicochemical Section of Hygiene and Environment Department, PO Box 1274, Yaounde, Cameroon",
+          "Department of Applied Chemistry, National Advanced School of Agro-Industrial Sciences, University of Ngaoundere, Ngaoundere 455, Cameroon"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6270fd7089e8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cameroon?",
+      "evidence": {
+        "institution_id": "I4387154141",
+        "institution_name": "Médicaments et Molécules pour Agir sur les Systèmes Vivants",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Cameroon\"",
+          "author country CM"
+        ],
+        "affiliation_examples": [
+          "Centre Pasteur du Cameroun (B.P. 1274 Yaoundé - Cameroon)",
+          "Centre Pasteur du Cameroun, Physicochemical Section of Hygiene and Environment Department, PO Box 1274, Yaounde, Cameroon",
+          "Department of Applied Chemistry, National Advanced School of Agro-Industrial Sciences, University of Ngaoundere, Ngaoundere 455, Cameroon"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6d36351a8f9e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cameroon?",
+      "evidence": {
+        "institution_id": "I95674353",
+        "institution_name": "UCLouvain",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Cameroon\"",
+          "author country CM"
+        ],
+        "affiliation_examples": [
+          "Institute of Condensed Matter and Nanosciences—Bio & Soft Matter (IMCN/BSMA), UCLouvain, 1348 Louvain-la-Neuve, Belgium",
+          "Institute of Mechanics, Materials and Civil Engineering, UC Louvain, 2 Place Sainte Barbe, Louvain-la-Neuve, 1348, Belgium",
+          "Institute of Mechanics, Materials and Civil Engineering, UCLouvain, 1348 Louvain-la-Neuve, Belgium"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3fd64ff7ea91",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cameroon?",
+      "evidence": {
+        "institution_id": "I100445878",
+        "institution_name": "École Centrale de Nantes",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Cameroon\""
+        ],
+        "affiliation_examples": [
+          "Ecole Centrale de Nantes, Nantes Université, CNRS, GeM, UMR 6183, 44600, Saint-Nazaire, France",
+          "Icam, Site de Nantes, 35 Av. du Champ de Manœuvres, 44470, Carquefou, France",
+          "Mechanical Engineering Laboratory, Ucac-Icam Institute, P.O. Box 5504, Douala, Cameroon"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5c7bf783bfd1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cameroon?",
+      "evidence": {
+        "institution_id": "I116953780",
+        "institution_name": "Tongji University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Cameroon\"",
+          "author country CM"
+        ],
+        "affiliation_examples": [
+          "Ministry of Environment , Protection of Nature and Sustainable Development , Regional Delegation , Buea , Cameroon",
+          "Tongji University , Shanghai , China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3e16105dac35",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cameroon?",
+      "evidence": {
+        "institution_id": "I1294671590",
+        "institution_name": "Centre National de la Recherche Scientifique",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Cameroon\""
+        ],
+        "affiliation_examples": [
+          "Ecole Centrale de Nantes, Nantes Université, CNRS, GeM, UMR 6183, 44600, Saint-Nazaire, France",
+          "Icam, Site de Nantes, 35 Av. du Champ de Manœuvres, 44470, Carquefou, France",
+          "Mechanical Engineering Laboratory, Ucac-Icam Institute, P.O. Box 5504, Douala, Cameroon"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-598625287ec5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cameroon?",
+      "evidence": {
+        "institution_id": "I142108993",
+        "institution_name": "Southwest University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Cameroon\"",
+          "author country CM"
+        ],
+        "affiliation_examples": [
+          "Center of Molecular Ecophysiology (CMEP), College of Resources and Environment Southwest University Chongqing People's Republic of China",
+          "Higher Technical Teacher’ Training College of Ebolowa University of Ebolowa (HTTTC) Ebolowa Cameroon"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bd33233a65b3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cameroon?",
+      "evidence": {
+        "institution_id": "I4210111918",
+        "institution_name": "African Union",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Cameroon\""
+        ],
+        "affiliation_examples": [
+          "African Union Inter‐African Phytosanitary Council AU‐IAPSC Yaoundé Cameroon"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a974bfaef45b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cameroon?",
+      "evidence": {
+        "institution_id": "I4210137520",
+        "institution_name": "Institut de Recherche en Génie Civil et Mécanique",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Cameroon\""
+        ],
+        "affiliation_examples": [
+          "Ecole Centrale de Nantes, Nantes Université, CNRS, GeM, UMR 6183, 44600, Saint-Nazaire, France",
+          "Icam, Site de Nantes, 35 Av. du Champ de Manœuvres, 44470, Carquefou, France",
+          "Mechanical Engineering Laboratory, Ucac-Icam Institute, P.O. Box 5504, Douala, Cameroon"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3b73e4d518cd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cameroon?",
+      "evidence": {
+        "institution_id": "I97188460",
+        "institution_name": "Nantes Université",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Cameroon\""
+        ],
+        "affiliation_examples": [
+          "Ecole Centrale de Nantes, Nantes Université, CNRS, GeM, UMR 6183, 44600, Saint-Nazaire, France",
+          "Icam, Site de Nantes, 35 Av. du Champ de Manœuvres, 44470, Carquefou, France",
+          "Mechanical Engineering Laboratory, Ucac-Icam Institute, P.O. Box 5504, Douala, Cameroon"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6ef6db70b2fc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cameroon?",
+      "evidence": {
+        "institution_id": "I4210165297",
+        "institution_name": "Nile University of Nigeria",
+        "works": 1,
+        "signals": [
+          "author country CM"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5d3dbd8ab19f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cameroon?",
+      "evidence": {
+        "institution_id": "I4405282683",
+        "institution_name": "Université de Développement Durable en Afrique Centrale",
+        "works": 1,
+        "signals": [
+          "author country CM"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3081 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-11-29T10:46:17Z",
+  "region": "colombia",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 70,
+    "institution_type": 0,
+    "local_language_relevance": 88,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 70,
+    "institution_type": 0,
+    "local_language_relevance": 88,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-7427ae94400b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Colombia?",
+      "evidence": {
+        "institution_id": "I8606887",
+        "institution_name": "Grand Valley State University",
+        "works": 28,
+        "signals": [
+          "affiliation mentions \"Colombia\"",
+          "author country CO"
+        ],
+        "affiliation_examples": [
+          "Department of Geography, The University of Utah, Salt Lake City, UT, United States",
+          "Department of Geology, Grand Valley State University, Allendale, MI, United States",
+          "Programa de Física, Facultad de Ciencias Básicas, Universidad del Atlántico, Barranquilla, Colombia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bca02ddf0978",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Colombia?",
+      "evidence": {
+        "institution_id": "I39147953",
+        "institution_name": "Universidad de Cádiz",
+        "works": 15,
+        "signals": [
+          "affiliation mentions \"Colombia\"",
+          "author country CO"
+        ],
+        "affiliation_examples": [
+          "Departamento de Ciencias de la Tierra, Facultad de Ciencias del Mar y Ambientales, Universidad de Cádiz, Polígono Río San Pedro s/n, 11510 Puerto Real, Cádiz, S",
+          "Departamento de Ciencias de la Tierra, Facultad de Ciencias del Mar y Ambientales, University of Cádiz, 11510 Puerto Real, Spain",
+          "Member of the Ibero-American Beach Management and Certification Network, PROPLAYAS, Santa Marta 050022, Colombia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-011979c5cd2f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Colombia?",
+      "evidence": {
+        "institution_id": "I1294671590",
+        "institution_name": "Centre National de la Recherche Scientifique",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"Colombia\"",
+          "author country CO"
+        ],
+        "affiliation_examples": [
+          "Aix Marseille University, CNRS, IRD, INRA, Coll France, CEREGE, Aix-en-Provence, France",
+          "Facultad de Ciencias, Departamento de Química, Universidad Nacional de Colombia, Bogotá, Colombia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0c0993007328",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Colombia?",
+      "evidence": {
+        "institution_id": "I71999127",
+        "institution_name": "Universitat de Barcelona",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Colombia\"",
+          "author country CO"
+        ],
+        "affiliation_examples": [
+          "CRG Marine Geosciences, Department of Earth and Ocean Dynamics, Earth Sciences Faculty, University of Barcelona, E-08028 Barcelona, Spain",
+          "CRG Marine Geosciences, Department of Earth and Ocean Dynamics, Earth Sciences Faculty, University of Barcelona, E-08028, Barcelona, Spain",
+          "Cátedra de Economía Azul Sostenible, GRC Geociències Marines, Departament de Dinàmica de la Terra i de l’Oceà, Universitat de Barcelona, Martí i Franquès s/n, 0"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7928f13b7958",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Colombia?",
+      "evidence": {
+        "institution_id": "I82951845",
+        "institution_name": "RMIT University",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Colombia\""
+        ],
+        "affiliation_examples": [
+          "Canada Argentina Brazil Chile Colombia Peru Atlantic Ocean USA South Africa Japan Italy Australia Spain Portugal Croatia Slovenia",
+          "Global Artificial Mussel Pollution Watch Program, Australia",
+          "Nigeria Moorea Hawaii Rapa Nui Ecuador Galapagos Ethiopia Tanzania Tunisia Iran Antarctic Ocean France Belgium Poland Saudi Arabia Sweden Thailand Fiji Vanuatu"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-474d8dbf4c92",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Colombia?",
+      "evidence": {
+        "institution_id": "I8961855",
+        "institution_name": "Universidad Nacional Autónoma de México",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Colombia\""
+        ],
+        "affiliation_examples": [
+          "Laboratorio Coaspharma, Calle l. 18A #28A-43, Bogotá, Colombia",
+          "Sección de Ciencias de la Salud Humana, Departamento de Ciencias Biológicas, Campo 1, Laboratorio de Microbiología Industrial, Facultad de Estudios Superiores C"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5f2426517bea",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Colombia?",
+      "evidence": {
+        "institution_id": "I90610280",
+        "institution_name": "South China University of Technology",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Colombia\""
+        ],
+        "affiliation_examples": [
+          "College of Environment and Energy, South China University of Technology, Guangzhou, China",
+          "Department of Material Engineering, University of British Colombia, Vancouver, Canada",
+          "South China Institute of Collaborative Innovation, South China University of Technology, Dongguan, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-732baf4dab86",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Colombia?",
+      "evidence": {
+        "institution_id": "I1315085146",
+        "institution_name": "Universidade Federal de Lavras",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Colombia\"",
+          "author country CO"
+        ],
+        "affiliation_examples": [
+          "Department of Soil Science, Federal University of Lavras, P.O. Box 3037, Lavras 37200-900, MG, Brazil",
+          "Department of Soil Science, Federal University of Lavras, P.O. Box 3037, Lavras 37203-202, MG, Brazil",
+          "Department of Soil Science, Lavras, Brazil"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1d8a08b75c1e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Colombia?",
+      "evidence": {
+        "institution_id": "I59361560",
+        "institution_name": "Instituto Politécnico Nacional",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Colombia\"",
+          "author country CO"
+        ],
+        "affiliation_examples": [
+          "Centro de Investigación en Ciencia Aplicada y Tecnología Avanzada CICATA-IPN, Ciudad de México, México",
+          "Centro de Investigación en Ciencia Aplicada y Tecnología Avanzada, Instituto Politécnico Nacional, Ciudad de México, México",
+          "Laboratorio Coaspharma, Calle l. 18A #28A-43, Bogotá, Colombia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a16c7e859b1c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Colombia?",
+      "evidence": {
+        "institution_id": "I63634437",
+        "institution_name": "Universidad Autónoma de Madrid",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Colombia\"",
+          "author country CO"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f3953b66693c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Colombia?",
+      "evidence": {
+        "institution_id": "I52218309",
+        "institution_name": "Smithsonian Environmental Research Center",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Colombia\"",
+          "author country CO"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-17d5b7a5cde1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Colombia?",
+      "evidence": {
+        "institution_id": "I861853513",
+        "institution_name": "Sapienza University of Rome",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Colombia\"",
+          "author country CO"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, Materials and Environment , Sapienza University , Via Eudossiana 18 , Roma 00184 , Italy",
+          "Department of Environmental Sciences, Universidad Francisco de Paula Santander, Cucuta 540003, Colombia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-212da85c0b22",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Colombia?",
+      "evidence": {
+        "institution_id": "I141945490",
+        "institution_name": "University of British Columbia",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Colombia\""
+        ],
+        "affiliation_examples": [
+          "College of Environment and Energy, South China University of Technology, Guangzhou, China",
+          "Department of Material Engineering, University of British Colombia, Vancouver, Canada",
+          "Departments of Botany and Chemistry, University of British Colombia, Vancouver, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7f32b0cc28d5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Colombia?",
+      "evidence": {
+        "institution_id": "I146165071",
+        "institution_name": "Universidade Federal de Viçosa",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Colombia\""
+        ],
+        "affiliation_examples": [
+          "Department of Soil, Federal University of Viçosa, 36570-900 Viçosa, MG, Brazil",
+          "Department of Soil, Federal University of Viçosa, 36570-900, Viçosa, MG, Brazil",
+          "Department of Soils, Federal University of Viçosa, 36570-900, Viçosa, MG, Brazil"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d407495a4187",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Colombia?",
+      "evidence": {
+        "institution_id": "I16097986",
+        "institution_name": "Universitat de València",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Colombia\"",
+          "author country CO"
+        ],
+        "affiliation_examples": [
+          "( ) Instituto Cavanilles de Biodiversidad y Biología Evolutiva/Dep. Microbiologia i Ecologia . Universitat de València . Spain. Catedrático José Beltrán , 46100",
+          "(1)Instituto Cavanilles de Biodiversidad y Biología Evolutiva/Dep. Microbiologia i Ecologia. Universitat de València. Spain. Catedrático José Beltrán. 46100 Bur",
+          ") Universidad Surcolombiana , Departamento de Ciencias Naturales , Facultad de Ciencias Exactas y Naturales. Avenida Pastrana Borrero Carrera 1ra , 410007 Neiva"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fda2271b3f60",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Colombia?",
+      "evidence": {
+        "institution_id": "I28777354",
+        "institution_name": "Sejong University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Colombia\""
+        ],
+        "affiliation_examples": [
+          "Department of Hospitality and Tourism Management, Sejong University, 209 Neungdong-ro, Gwangjin-gu, Seoul 05006, Korea",
+          "Member of the Ibero-American Beach Management and Certification Network, PROPLAYAS, Santa Marta 050022, Colombia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f1badc198ffc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Colombia?",
+      "evidence": {
+        "institution_id": "I1302368450",
+        "institution_name": "Environmental Protection Agency",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Colombia\"",
+          "author country CO"
+        ],
+        "affiliation_examples": [
+          "Chemical Engineering Graduate Program, Puerto Colombia, Colombia",
+          "Chemical Engineering Graduate Program, Universidad Del Atlántico, Puerto Colombia, 080007, Colombia",
+          "Chemical Engineering Graduate Program, Universidad del Atlántico, Puerto Colombia 080007, Colombia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f4db1ff57ef3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Colombia?",
+      "evidence": {
+        "institution_id": "I161127581",
+        "institution_name": "Universidade Federal Fluminense",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Colombia\""
+        ],
+        "affiliation_examples": [
+          "Red de Investigación de Los Estresores Marino Costeros de Latinoamérica y El Caribe, REMARCO, Colombia",
+          "Red de Investigación de los Estresores Marino Costeros de Latinoamérica y el Caribe - REMARCO, Niterói, Brasil",
+          "Red de Investigación de los Estresores Marino Costeros de Latinoamérica y el Caribe - REMARCO, Santa Marta, Colombia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7f77b9abfb67",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Colombia?",
+      "evidence": {
+        "institution_id": "I25112270",
+        "institution_name": "Universidade Federal de Pernambuco",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Colombia\"",
+          "author country CO"
+        ],
+        "affiliation_examples": [
+          "Grupo de Estudios Oceánicos, Corporación Académica Ambiental Universidad de Antioquia Sede Ciencias del Mar Turbo Antioquia Colombia",
+          "Grupo de Ictiología, Instituto de Biología Universidad de Antioquia Bloque 7 Laboratorio 309 Medellín Antioquia Colombia",
+          "Laboratório de Ecologia e Gerenciamento de Ecossistemas Costeiros e Estuarinos, Departamento de Oceanografia Universidade Federal de Pernambuco Cidade Universit"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b3b5e07c4bad",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Colombia?",
+      "evidence": {
+        "institution_id": "I891191580",
+        "institution_name": "Aalborg University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Colombia\"",
+          "author country CO"
+        ],
+        "affiliation_examples": [
+          "Civil and Environmental Engineering Department, Universidad de los Andes, Bogotá D.C., Colombia",
+          "Section of Civil and Environmental Engineering, Department of the Built Environment, Aalborg University, Aalborg Øst, Denmark",
+          "Section of Civil and Environmental Engineering, Department of the Built Environment, Aalborg University, Thomas Manns Vej 23, Aalborg Øst, 9220, Denmark"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-19e47360e52a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Colombia?",
+      "evidence": {
+        "institution_id": "I91136226",
+        "institution_name": "University of Sheffield",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Colombia\"",
+          "author country CO"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical and Biological Engineering, Advanced Biomanufacturing Centre, University of Sheffield , Sheffield, UK",
+          "Microbiomes and Bioenergy Research Group, Department of Biological Sciences, Universidad de los Andes , Bogotá, Colombia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-79b760883e13",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Colombia?",
+      "evidence": {
+        "institution_id": "I122140584",
+        "institution_name": "Universidade Federal do Rio de Janeiro",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Colombia\"",
+          "author country CO"
+        ],
+        "affiliation_examples": [
+          "Department of Materials Engineering and Bioprocess, Chemical Engineering School State University of Campinas (UNICAMP) Campinas São Paulo Brazil",
+          "Grupo de Investigación en Polímeros, School of Chemical Engineering Industrial University of Santander (UIS) Bucaramanga Santander Colombia",
+          "Programa de Engenharia Metalúrgica e de Materiais, COPPE Federal University of Rio de Janeiro – UFRJ Rio de Janeiro Brazil"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-255f6ab37f3d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Colombia?",
+      "evidence": {
+        "institution_id": "I13469542",
+        "institution_name": "Vrije Universiteit Brussel",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Colombia\"",
+          "author country CO"
+        ],
+        "affiliation_examples": [
+          "Applied Optics Group, School of Applied Science and Engineering, Universidad EAFIT, Medellín, Colombia",
+          "Brussels Photonics, Department of Applied Physics and Photonics, Vrije Universiteit Brussel and Flanders Make, Pleinlaan 2, B-1050 Brussels, Belgium",
+          "Brussels Photonics, Department of Applied Physics and Photonics, Vrije Universiteit Brussel, Brussels, Belgium"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e319bcf7eee6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Colombia?",
+      "evidence": {
+        "institution_id": "I21491767",
+        "institution_name": "Aix-Marseille Université",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Colombia\"",
+          "author country CO"
+        ],
+        "affiliation_examples": [
+          "Aix Marseille University, CNRS, IRD, INRA, Coll France, CEREGE, Aix-en-Provence, France",
+          "Facultad de Ciencias, Departamento de Química, Universidad Nacional de Colombia, Bogotá, Colombia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-82f242a7b332",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Colombia?",
+      "evidence": {
+        "institution_id": "I223532165",
+        "institution_name": "University of Utah",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Colombia\"",
+          "author country CO"
+        ],
+        "affiliation_examples": [
+          "Department of Geography, The University of Utah, Salt Lake City, UT, United States",
+          "Department of Geology, Grand Valley State University, Allendale, MI, United States",
+          "Programa de Física, Facultad de Ciencias Básicas, Universidad del Atlántico, Barranquilla, Colombia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-685c7e84d2de",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Colombia?",
+      "evidence": {
+        "institution_id": "I4210088668",
+        "institution_name": "Institut National de Recherche pour l'Agriculture, l'Alimentation et l'Environnement",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Colombia\"",
+          "author country CO"
+        ],
+        "affiliation_examples": [
+          "Aix Marseille University, CNRS, IRD, INRA, Coll France, CEREGE, Aix-en-Provence, France",
+          "Facultad de Ciencias, Departamento de Química, Universidad Nacional de Colombia, Bogotá, Colombia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d1f87103a32c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Colombia?",
+      "evidence": {
+        "institution_id": "I9617848",
+        "institution_name": "Universitat Politècnica de Catalunya",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Colombia\"",
+          "author country CO"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f52cc758b834",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Colombia?",
+      "evidence": {
+        "institution_id": "I129902397",
+        "institution_name": "Dalhousie University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Colombia\""
+        ],
+        "affiliation_examples": [
+          "Coastal Systems Research Group, Playas Corporacion, Calle 19 8-44, Santa Marta 050022, Colombia",
+          "Coastal Systems Research Group, Playas Corporación Ltd., Santa Marta, Colombia",
+          "Coastal Systems Research Group, Playas Corporación Ltd., Santa Marta, Colombia; Faculty of Management, Dalhousie University, Halifax, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-45d72a475e54",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Colombia?",
+      "evidence": {
+        "institution_id": "I181391015",
+        "institution_name": "Universidade Estadual de Campinas (UNICAMP)",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Colombia\"",
+          "author country CO"
+        ],
+        "affiliation_examples": [
+          "Department of Materials Engineering and Bioprocess, Chemical Engineering School State University of Campinas (UNICAMP) Campinas São Paulo Brazil",
+          "Grupo de Investigación en Polímeros, School of Chemical Engineering Industrial University of Santander (UIS) Bucaramanga Santander Colombia",
+          "Programa de Engenharia Metalúrgica e de Materiais, COPPE Federal University of Rio de Janeiro – UFRJ Rio de Janeiro Brazil"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0d02171b722c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Colombia?",
+      "evidence": {
+        "institution_id": "I200763008",
+        "institution_name": "Justus-Liebig-Universität Gießen",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Colombia\"",
+          "author country CO"
+        ],
+        "affiliation_examples": [
+          "Corporation Center of Excellence in Marine Sciences - CEMarin, Cra. 4 #22-61, Bogotá, Colombia; Justus Liebig University Giessen, Department of Animal Ecology a",
+          "Corporation Center of Excellence in Marine Sciences-CEMarin, Carrera 21 # 35-53, Bogotá, Colombia",
+          "Corporation Center of Excellence in Marine Sciences-CEMarin, Carrera 21 # 35-53, Bogotá, Colombia; Institut für Tierökologie und Spezielle Zoologie, Justus-Lieb"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a4305e3802b3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Colombia?",
+      "evidence": {
+        "institution_id": "I219193219",
+        "institution_name": "Purdue University West Lafayette",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Colombia\"",
+          "author country CO"
+        ],
+        "affiliation_examples": [
+          "Departament of Agronomy, Purdue, Lafayette, EUA",
+          "Departament of Landscape and Horticulture, Purdue, Lafayette, EUA",
+          "National University of Colombia, Bogota, Colombia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-93225046d79d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Colombia?",
+      "evidence": {
+        "institution_id": "I32971472",
+        "institution_name": "Yale University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Colombia\"",
+          "author country CO"
+        ],
+        "affiliation_examples": [
+          "Center for Industrial Ecology, School of Forestry and Environmental Studies, Yale University, 195 Prospect Street, New Haven, CT 06511, United States",
+          "Center for Industrial Ecology, School of Forestry and Environmental Studies, Yale University, 195 Prospect Street, New Haven, CT 06511, United States; School of",
+          "School of Management, Universidad de los Andes, Calle 21 No. 1-20, Bogotá, Colombia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9a2eb6fdc18d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Colombia?",
+      "evidence": {
+        "institution_id": "I4210090124",
+        "institution_name": "Tecnológico Nacional de México",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Colombia\"",
+          "author country CO"
+        ],
+        "affiliation_examples": [
+          "Facultad de Ingeniería, Universidad de Sucre, Sincelejo, 700001, Colombia; Wetlands and Environmental Sustainability Laboratory, Division of Graduate Studies an",
+          "Faculty of Engineering, Universidad de Sucre, Carrera 28 No. 5-267, Sincelejo 700001, Sucre, Colombia",
+          "Faculty of Engineering, Universidad de Sucre, Sincelejo 700001, Colombia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3acf03e93264",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Colombia?",
+      "evidence": {
+        "institution_id": "I4210104630",
+        "institution_name": "Laboratoire Chrono-Environnement",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Colombia\"",
+          "author country CO"
+        ],
+        "affiliation_examples": [
+          "Facultad de Ciencias, Departamento de Química, Universidad de los Andes (Colombia), Bogotá, Colombia",
+          "Laboratoire Chrono-environnement, UMR 6249, UFR Sciences et Techniques, Université Bourgogne Franche-Comté, Besançon, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5ad8945425cc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Colombia?",
+      "evidence": {
+        "institution_id": "I4210104942",
+        "institution_name": "Centre de Recherche et d’Enseignement de Géosciences de l’Environnement",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Colombia\"",
+          "author country CO"
+        ],
+        "affiliation_examples": [
+          "Aix Marseille University, CNRS, IRD, INRA, Coll France, CEREGE, Aix-en-Provence, France",
+          "Facultad de Ciencias, Departamento de Química, Universidad Nacional de Colombia, Bogotá, Colombia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f0b546c4a97c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Colombia?",
+      "evidence": {
+        "institution_id": "I4210116480",
+        "institution_name": "Flanders Make (Belgium)",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Colombia\"",
+          "author country CO"
+        ],
+        "affiliation_examples": [
+          "Applied Optics Group, School of Applied Science and Engineering, Universidad EAFIT, Medellín, Colombia",
+          "Brussels Photonics, Department of Applied Physics and Photonics, Vrije Universiteit Brussel and Flanders Make, Pleinlaan 2, B-1050 Brussels, Belgium"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-62e5107cfd89",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Colombia?",
+      "evidence": {
+        "institution_id": "I4210118524",
+        "institution_name": "Université Bourgogne Franche-Comté",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Colombia\"",
+          "author country CO"
+        ],
+        "affiliation_examples": [
+          "Facultad de Ciencias, Departamento de Química, Universidad de los Andes (Colombia), Bogotá, Colombia",
+          "Laboratoire Chrono-environnement, UMR 6249, UFR Sciences et Techniques, Université Bourgogne Franche-Comté, Besançon, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9848f66990ee",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Colombia?",
+      "evidence": {
+        "institution_id": "I4210166444",
+        "institution_name": "Institut de Recherche pour le Développement",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Colombia\"",
+          "author country CO"
+        ],
+        "affiliation_examples": [
+          "Aix Marseille University, CNRS, IRD, INRA, Coll France, CEREGE, Aix-en-Provence, France",
+          "Facultad de Ciencias, Departamento de Química, Universidad Nacional de Colombia, Bogotá, Colombia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ce5e59b0b7a8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Colombia?",
+      "evidence": {
+        "institution_id": "I4401727011",
+        "institution_name": "Instituto Tecnologico Superior de Misantla",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Colombia\"",
+          "author country CO"
+        ],
+        "affiliation_examples": [
+          "Facultad de Ingeniería, Universidad de Sucre, Sincelejo, 700001, Colombia; Wetlands and Environmental Sustainability Laboratory, Division of Graduate Studies an",
+          "Faculty of Engineering, Universidad de Sucre, Carrera 28 No. 5-267, Sincelejo 700001, Sucre, Colombia",
+          "Faculty of Engineering, Universidad de Sucre, Sincelejo 700001, Colombia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-478b0635b5d0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Colombia?",
+      "evidence": {
+        "institution_id": "I8078737",
+        "institution_name": "Clemson University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Colombia\"",
+          "author country CO"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Engineering and Earth Sciences, Clemson University, Clemson, SC, United States",
+          "Interdisciplinary Group for Biotechnological Innovation and Ecosocial Change-BioNovo, Universidad del Valle, Cali, Colombia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dd89eed944a6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Colombia?",
+      "evidence": {
+        "institution_id": "I94624287",
+        "institution_name": "University of Twente",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Colombia\"",
+          "author country CO"
+        ],
+        "affiliation_examples": [
+          "Grupo de Investigación Fenómenos de Superficie-Michael Polanyi, Facultad de Minas, Universidad Nacional de Colombia Sede Medellín, Kra 80 No. 65-223, Medellín,",
+          "University of Twente, Enschede, The Netherlands"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3ae1c3f86813",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Colombia?",
+      "evidence": {
+        "institution_id": "I110200422",
+        "institution_name": "Universidade Federal de Minas Gerais",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Colombia\"",
+          "author country CO"
+        ],
+        "affiliation_examples": [
+          "Environmental and Sanitary Engineering Program, Universidad de La Salle, Bogotá, Colombia",
+          "Graduate Program in Sanitation, Environment and Water Resources (SMARH), Universidade de Minas Gerais, Belo Horizonte, Brazil"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-37c87cc86b27",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Colombia?",
+      "evidence": {
+        "institution_id": "I11944219",
+        "institution_name": "Universidad de La Frontera",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Colombia\"",
+          "author country CO"
+        ],
+        "affiliation_examples": [
+          "Departamento de Ingeniería Mecánica, Universidad de Córdoba, Cr 6 #76-103, Montería 230002, Colombia",
+          "Department of Mechanical Engineering, Universidad de La Frontera, 01145 Francisco Salazar, Temuco 4780000, Chile"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a2299ab4690e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Colombia?",
+      "evidence": {
+        "institution_id": "I150729083",
+        "institution_name": "Universidade de Brasília",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Colombia\"",
+          "author country CO"
+        ],
+        "affiliation_examples": [
+          "Centro de Excelencia en Nuevos Materiales (CENM), Universidad del Valle, Cali, Colombia",
+          "Faculty Gama, University of Brasilia, Gama DF, 72.444-240, Brazil"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f83c62665f0c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Colombia?",
+      "evidence": {
+        "institution_id": "I155173764",
+        "institution_name": "Rochester Institute of Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Colombia\"",
+          "author country CO"
+        ],
+        "affiliation_examples": [
+          "Department of Mechanical Engineering, Universidad de Los Andes, Bogotá, Colombia",
+          "Rochester Institute of Technology, Golisano Institute for Sustainability, Rochester, NY, USA",
+          "Universidad de los Andes, Department of Mechanical Engineering, Bogota, Colombia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ec7258fbf868",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Colombia?",
+      "evidence": {
+        "institution_id": "I199856841",
+        "institution_name": "Universidad de Oriente",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Colombia\"",
+          "author country CO"
+        ],
+        "affiliation_examples": [
+          "Centro de Estudios Multidisciplinarios en Zonas Costeras, Universidad de Oriente, Cuba",
+          "Grupo GESSA, Universidad de La Costa, Colombia",
+          "Grupo GESSA, Universidad de La Costa, Colombia; Centro de Estudios Multidisciplinarios en Zonas Costeras, Universidad de Oriente, Cuba"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-43d7c1aa63fb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Colombia?",
+      "evidence": {
+        "institution_id": "I40413290",
+        "institution_name": "University of Gdańsk",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Colombia\"",
+          "author country CO"
+        ],
+        "affiliation_examples": [
+          "Environmental Chemistry and Ecotoxicology, University of Gdańsk, 80-308, Gdańsk, Poland",
+          "Environmental Chemistry and Ecotoxicology, University of Gdańsk, 80-308, Gdańsk, Poland; Environmental and Computational Chemistry Group, School of Pharmaceutic",
+          "Environmental and Computational Chemistry Group, School of Pharmaceutical Sciences, Zaragocilla Campus, University of Cartagena, 130015, Cartagena, Colombia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-68807c2fdaa6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Colombia?",
+      "evidence": {
+        "institution_id": "I4210143940",
+        "institution_name": "Instituto de Carboquímica",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Colombia\"",
+          "author country CO"
+        ],
+        "affiliation_examples": [
+          "Instituto de Carboquímica (ICB-CSIC), Miguel Luesma Castán 4, 50018, Zaragoza, Spain",
+          "Universidad Pontificia Bolivariana (UPB), Circular 1ra N° 70-01, Building 11, 50031, Medellín, Colombia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d49bc3311946",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Colombia?",
+      "evidence": {
+        "institution_id": "I4405255814",
+        "institution_name": "Coiba Scientific Station (Coiba AIP)",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Colombia\"",
+          "author country CO"
+        ],
+        "affiliation_examples": [
+          "Coiba Scientific Station (Coiba AIP), Panama City, Panama",
+          "GeMarc and GESSA Research Groups, Civil and Environmental Department, Universidad de la Costa, Barranquilla, Colombia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-04f12895b291",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Colombia?",
+      "evidence": {
+        "institution_id": "I50441567",
+        "institution_name": "Universitat de les Illes Balears",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Colombia\"",
+          "author country CO"
+        ],
+        "affiliation_examples": [
+          "Departamento de Producción y Sanidad Vegetal, Facultad de Ingeniería Agronómica, Universidad del Tolima, Ibagué, Tolima, 730006299, Colombia",
+          "Department of Chemistry, University of the Balearic Islands, Ctra Valldemossa, km 7.5, Palma de Mallorca, Baleares, 07122, España"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f8b74f63c702",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Colombia?",
+      "evidence": {
+        "institution_id": "I107145371",
+        "institution_name": "United Nations Development Programme",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Colombia\"",
+          "author country CO"
+        ],
+        "affiliation_examples": [
+          "Colombian Ministry of Environment and Sustainable Development, Cl. 37 #8-40, Bogotá 110311, Colombia",
+          "United Nations Development Programme – Colombia, Cl. 84A #10-62, Bogotá 110221, Colombia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d86e64bf7d10",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Colombia?",
+      "evidence": {
+        "institution_id": "I108103353",
+        "institution_name": "Universidad de Valladolid",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Colombia\"",
+          "author country CO"
+        ],
+        "affiliation_examples": [
+          "Departamento de Ingeniería Agrícola y Forestal, Universidad de Valladolid, 34004 Palencia, Spain",
+          "Departamento de Ingeniería Civil y Agrícola, Universidad Nacional de Colombia, Bogotá 111321, Colombia",
+          "de , , , , ;"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1659f1c7f86b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Colombia?",
+      "evidence": {
+        "institution_id": "I161103922",
+        "institution_name": "Philipps University of Marburg",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Colombia\"",
+          "author country CO"
+        ],
+        "affiliation_examples": [
+          "Jardín Botánico de Medellín, 050010, Medellín, Colombia",
+          "Philipps-Universität Marburg, 35032, Marburg, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f12575364f4b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Colombia?",
+      "evidence": {
+        "institution_id": "I193207422",
+        "institution_name": "Deutsche Gesellschaft für Internationale Zusammenarbeit",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Colombia\""
+        ],
+        "affiliation_examples": [
+          "Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH, Calle 125 #19-24, Bogotá, Colombia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7fe3227a8133",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Colombia?",
+      "evidence": {
+        "institution_id": "I4210095035",
+        "institution_name": "Deutsche Gesellschaft für Internationale Zusammenarbeit",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Colombia\""
+        ],
+        "affiliation_examples": [
+          "Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH, Calle 125 #19-24, Bogotá, Colombia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4f523beee6dc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Colombia?",
+      "evidence": {
+        "institution_id": "I4210157323",
+        "institution_name": "South China Institute of Collaborative Innovation",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Colombia\""
+        ],
+        "affiliation_examples": [
+          "College of Environment and Energy, South China University of Technology, Guangzhou, China",
+          "Department of Material Engineering, University of British Colombia, Vancouver, Canada",
+          "South China Institute of Collaborative Innovation, South China University of Technology, Dongguan, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7af0ce7b9a83",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Colombia?",
+      "evidence": {
+        "institution_id": "I4210158208",
+        "institution_name": "Atitus Educação",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Colombia\"",
+          "author country CO"
+        ],
+        "affiliation_examples": [
+          "Department of Civil and Environmental, Universidad de la Costa, CUC, Calle 58 # 55-66, Barranquilla, Atlántico, Colombia",
+          "Faculdade Meridional IMED, 304- Passo Fundo, RS, 99070-220, Brazil",
+          "Universidade do Vale do Rio do Sinos, Av. Unisinos, 950-Cristo Rei, RS, 93022-000, Brazil"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d403602b26b8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Colombia?",
+      "evidence": {
+        "institution_id": "I43439940",
+        "institution_name": "University of Southampton",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Colombia\"",
+          "author country CO"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-53153501320a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Colombia?",
+      "evidence": {
+        "institution_id": "I4394709217",
+        "institution_name": "Instituto Tecnológico de Úrsulo Galván",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Colombia\"",
+          "author country CO"
+        ],
+        "affiliation_examples": [
+          "Faculty of Engineering, Universidad de Sucre, Carrera 28 No. 5-267, Sincelejo 700001, Sucre, Colombia",
+          "Instituto Tecnológico de Úrsulo Galván, Tecnológico Nacional de México, Carretera Cd Cardel-Chachalacas Km 4.5, Úrsulo Galván 91667, Mexico"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-24094bd83297",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Colombia?",
+      "evidence": {
+        "institution_id": "I4405258436",
+        "institution_name": "Facultad de Estudios Superiores Cuautitlán",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Colombia\""
+        ],
+        "affiliation_examples": [
+          "Laboratorio Coaspharma, Calle l. 18A #28A-43, Bogotá, Colombia",
+          "Sección de Ciencias de la Salud Humana, Departamento de Ciencias Biológicas, Campo 1, Laboratorio de Microbiología Industrial, Facultad de Estudios Superiores C"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-589cf3b534ef",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Colombia?",
+      "evidence": {
+        "institution_id": "I61722147",
+        "institution_name": "Universidade do Vale do Rio dos Sinos",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Colombia\"",
+          "author country CO"
+        ],
+        "affiliation_examples": [
+          "Department of Civil and Environmental, Universidad de la Costa, CUC, Calle 58 # 55-66, Barranquilla, Atlántico, Colombia",
+          "Faculdade Meridional IMED, 304- Passo Fundo, RS, 99070-220, Brazil",
+          "Universidade do Vale do Rio do Sinos, Av. Unisinos, 950-Cristo Rei, RS, 93022-000, Brazil"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c0b280dbce12",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Colombia?",
+      "evidence": {
+        "institution_id": "I53110688",
+        "institution_name": "University of Córdoba",
+        "works": 5,
+        "signals": [
+          "author country CO"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ec8c9b1b0733",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Colombia?",
+      "evidence": {
+        "institution_id": "I4210095594",
+        "institution_name": "Universidad Autónoma de Occidente",
+        "works": 4,
+        "signals": [
+          "author country CO"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e9099b5d57d7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Colombia?",
+      "evidence": {
+        "institution_id": "I203303854",
+        "institution_name": "Universidad de Los Andes",
+        "works": 2,
+        "signals": [
+          "author country CO"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3576affec9a1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Colombia?",
+      "evidence": {
+        "institution_id": "I4210122369",
+        "institution_name": "Universidad Santo Tomás",
+        "works": 2,
+        "signals": [
+          "author country CO"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ce0627694ede",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Colombia?",
+      "evidence": {
+        "institution_id": "I4210110538",
+        "institution_name": "Universidad del Atlántico",
+        "works": 1,
+        "signals": [
+          "author country CO"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7aeff1662e8f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Colombia?",
+      "evidence": {
+        "institution_id": "I4210122576",
+        "institution_name": "Universidad del Valle",
+        "works": 1,
+        "signals": [
+          "author country CO"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4f8c47af1982",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Colombia?",
+      "evidence": {
+        "institution_id": "I4210127437",
+        "institution_name": "Universidad del Valle",
+        "works": 1,
+        "signals": [
+          "author country CO"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-064029cd8776",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Colombia?",
+      "evidence": {
+        "institution_id": "I4405259507",
+        "institution_name": "Universidad de la Costa",
+        "works": 1,
+        "signals": [
+          "author country CO"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-223df46847fd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Colombia?",
+      "evidence": {
+        "institution_id": "I4405265977",
+        "institution_name": "Universidad La Paz",
+        "works": 1,
+        "signals": [
+          "author country CO"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-49c9bcb3fb47",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W1489009810",
+        "title": "Mejoramiento del proceso de fabricación de envases para productos médicos en una empresa de la ciudad de Cali",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c802d2ba72f6",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2419354653",
+        "title": "Gerencia Estratégica De Mercadeo Como Herramienta De Productividad En Las Empresas Recicladoras Del Plástico En El Departamento De La Guajira-Colombia (Strategic Marketing Management as a Tool for Productivity in Plastic Recycling Companies in the Department of Colombia Guajira)",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-afd30abe7670",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2763261730",
+        "title": "Factores de riesgo asociados a la infección por Cystoisospora suis en granjas porcinas de la región central de Venezuela",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-98dbc30d7e4b",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2894271223",
+        "title": "Estrategias para aumentar la competitividad en los centros de acopio de reciclaje pet en la ciudad de Bogotá periodo 2005-2017",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3373cd94c1b9",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2913446316",
+        "title": "Biopelículas fotoactivas: material de empaque en alimentos sensibles a la oxidación",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c5459bf278d7",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2952282641",
+        "title": "Common birds of Jambelí Island (Ecuador)",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-51b29abb3e82",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3114756358",
+        "title": "Microplastics ingestion by the exotic fish Gambusia holbrooki in two Mediterranean coastal lagoons",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6b6858a5d52f",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3119874527",
+        "title": "Evaluación de la biodegradación microbiana de un empaque plástico comercial de ácido poliláctico por medio de un lodo activo, aspergillus y lodo activo bioaumentado con aspergillus en un medio acuoso aerobio",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-93df91b1b5c3",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3161972069",
+        "title": "Gestión de residuos plásticos domiciliarios en Bogotá desde la teoría de sistemas complejos",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0ad35705e601",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3172896725",
+        "title": "Revisión de estándares internacionales para la producción de plásticos Oxo-Biodegradables",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a579bdde8378",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3199851983",
+        "title": "Feeding habits of three species of sole fish (Pleuronectiformes: Achiridae) in Buenaventura Bay, Colombian Pacific",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d9b3aa8ea0b4",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4394965842",
+        "title": "Contaminación por microplásticos en peces marinos de importancia comercial del Norte de Sinaloa, México",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5fdd2d5cd280",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4399660025",
+        "title": "Empleo de material plástico reciclable para la fabricación de materiales de construcción: una revisión",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b4d05dab755c",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4399758411",
+        "title": "Dinámica espaciotemporal de la contaminación por microplásticos en sedimentos marinos de la bahía de Tumaco, pacífico colombiano",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9c36bdf56244",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4400352068",
+        "title": "Microplásticos, ambiente y salud humana. Una revisión a nivel global",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-26c6dca4ef80",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4401078391",
+        "title": "Microplásticos en cuerpos de agua continentales: impacto y estrategias de mitigación desde la perspectiva de la ingeniería agroindustrial",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7604dc00eed6",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4404299728",
+        "title": "Evaluación de algunos atributos de la calidad física y fisiológica de semillas de maíz dulce (Zea mays sacharata) bajo diferentes condiciones de almacenamiento y época de cosecha",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-62e521c695dd",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4405294147",
+        "title": "Red de investigación en Iberoamérica para el tratamiento de los residuos plásticos y descontaminación de ríos y mares",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d9318bb7e39c",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4406216995",
+        "title": "Abundancia y composición de residuos marinos en playas de la bahía de Buenaventura, en el Pacífico Colombiano",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9fe20e18c4e4",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4409959484",
+        "title": "IMPACTO DE LOS MICROPLÁSTICOS EN MACROINVERTEBRADOS DE ECOSISTEMAS DULCEACUÍCOLAS EN COLOMBIA: UNA REVISIÓN DE LITERATURA DE LA ÚLTIMA DÉCADA",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-54e30ea0f20f",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4410218986",
+        "title": "Perfil de la contaminación por microplásticos en el agua del Embalse Betania, Departamento del Huila, Colombia",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1611eb467e22",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4412992967",
+        "title": "Revisión sistemática de microplásticos: métodos analíticos en suelo y agua",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5703f7e8e561",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4415286141",
+        "title": "Revisión de la contaminación por microplásticos: una descripción del impacto en la salud humana",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-674006824d01",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7112382811",
+        "title": "Feasibility analysis of the business plan for the production of biodegradable plastic pellets (PPBIO) from potato starch",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dfcacbb9db1b",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7112812736",
+        "title": "Effects of the application of Law 2232 of 2022, on SMEs whose commercial activity is the production and marketing of single-use plastics in Bogotá",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c9ca54086ba2",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7113258739",
+        "title": "Project portfolio proposal at Acoplasticos: producers of single-use plastics to comply with law 2232",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b68a60d443d1",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7126406473",
+        "title": "Riesgo cardiovascular femenino: Prevención ambiental, clínica y hormonal",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-91b231f26901",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7132869647",
+        "title": "Design of a 40 Kg/h lab extruding machine for laboratory, of recycled plastic reinforced with wood waste: for the University of America Foundation",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e141345956a7",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7132878691",
+        "title": "Development of a biodegradable plastic through the microalga Chlorella vulgaris cultivated in industrial wastewater.",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ac784082a459",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7132903019",
+        "title": "Technical evaluation and cost analysis for the biofilm production process taking advantage of office paper residues generated by the International House Bogotá Company.",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f1474cf3725c",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7132920057",
+        "title": "Obtaining textile fiber from recycling plastic (PET)",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ef9b3246ad11",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7132930153",
+        "title": "Biodegradation of LDPE by enzimatic extract obtained from the Fungus Fusarium Oxysporum grown on Brewer's Bran",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b20ca75ae857",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7132948179",
+        "title": "Estudio para la identificación de alternativas que favorezcan la reducción de plásticos de un solo uso en el sector gastronómico de la ciudad de Ibagué",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2642cc1cec27",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7132960083",
+        "title": "Analysis of the application of microorganisms for the degradation of plastics",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-401159832965",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7132971290",
+        "title": "Evaluation of mango seed starch (Mangifera indica) bioplastics with potential application in packaging",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-38092b8c8d4b",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7132981032",
+        "title": "Diseño de un modelo de negocio circular basado en innovación para el aprovechamiento de plásticos de un solo uso en Cali: Cloop",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-26581d39ba0a",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7132983067",
+        "title": "Design of a device for suction of residual plastic shavings from a 20-liter bottle",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a3b52ef46606",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7132997426",
+        "title": "Obtaining degradable biopolymers from glycerol and citric acid extracted from orange peel",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f766d196e7ad",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7133038458",
+        "title": "Project: development of a bioplastic from sapote shell waste at laboratory level",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ca43476b3338",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7133040814",
+        "title": "Obtención de bioplástico a partir de la extracción de almidón de los residuos de papa capiro",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0e3830c15be4",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7133086030",
+        "title": "Technological proposal for the valorization of single-use plastic waste generated in the city of Bogotá D.C",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cdd54cfbbf4d",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7133097128",
+        "title": "Financial feasibility study for the creation of a branch of the company Ecoplast2k, producer of poles based on recycled plastics implementing the circular economy model",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1292106ef1bb",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7133105780",
+        "title": "Analysis of circular economy models for the use PET plastic waste in Bogotá",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d922a90508e4",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7133367296",
+        "title": "Business Plan, Bioplastics, Polyhydroxyalkanoates.",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5f30141f4612",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7133373425",
+        "title": "Analysis of the Efficiency of Drinking Water Treatment Systems in the Removal of Microplastics",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-84749bee82ac",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7133378862",
+        "title": "Bioaccumulation and Degree of Toxicity of Microplastics in Fish Fauna",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f8ff44010f23",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7133381593",
+        "title": "Development of a business plan for the production and marketing of biodegradable plastic garbage",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ba981d948f78",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7133383419",
+        "title": "Easibility for the creation of a company producer of roof tiles elaborated with recycled plastic in bucaramanga metropolitan area.",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-447f85dde6c5",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7133384322",
+        "title": "Business plan for the creation of a biodegradable plastic production company from organic waste generated by restaurants in the city of Bucaramanga. *",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fecaa703281d",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7133384899",
+        "title": "Business plan for the creation of a company dedicated to the production and marketing of films for 3d printing fdm types from recycled plastic",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-62f5cb33215b",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7133385865",
+        "title": "BUSINESS PLAN FOR THE CREATION OF A RECYCLED PLASTIC PELLETIZATION COMPANY IN THE METROPOLITAN AREA OF BUCARAMANGA",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d280260309b0",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7133394441",
+        "title": "Creation of a company dedicated to manufacture of irrigation hose from plastic recycling",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b6d91712e74b",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7133399632",
+        "title": "Characterization and quantification of microplastics ingested by zooplankton present in Corales del Rosario and San Bernardo National Natural Park and Corales de Profundidad National Natural Park",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5d886c90e1b9",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7133401477",
+        "title": "Technical and financial feasibility study to establish a business recycled plastics in the municipality of Barrancabermeja, Santander",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b7902ed97798",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7133409005",
+        "title": "Design of a Micro Plant for the Elaboration of Filaments used in 3D Printing Machines with Recycled Plastic",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7828068784c3",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7133415874",
+        "title": "Study of the biodegradable plastic packings production from bioresins in the company halcon plasticos ltda of bucaramanga",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-70ce27e0cbe6",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7133427775",
+        "title": "Evaluation of the technical feasibility of the implementation of a low and high density recycled plastic stream in the virgin polyethylene production process at high density recycled plastic in the production process of virgin polyethylene in the plants of the Barrancabermeja refinery. Barrancabermeja refinery plants.",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0a7eab82457f",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7133428772",
+        "title": "Improvement, Production Process, Feasibility, Plastic Recycling Plant, Pellet, Plastic.",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-010f814b996d",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7133432797",
+        "title": "Evaluation of pyrolysis as a thermo-conversion method for the recovery of single-use plastics into liquid fuel",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-377d8fbb71d1",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7133437571",
+        "title": "Implementation of a composite material using recycled plastic (pet) for the manufacture of a paving stone.",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d95db8837322",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7133447075",
+        "title": "Business Plan for the Creation of a Company to Manufacture and Commercialize Recycled Plastic Slats and Poles",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2f33ef60fe20",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7133447253",
+        "title": "Potential application of solar thermal energy in plastic processing: productionofirrigation hose from recycled plastic",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a9aed4547b46",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7133450445",
+        "title": "Design of a manufacturing process for composite building blocks, using recycled plastics as raw material",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-840649ed727b",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7133451838",
+        "title": "Study of the mechanical behavior of mixtures of soils and plastic waste - unconfined case *",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9d753b488997",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7133459418",
+        "title": "Experimental Design for Microplastic Abundance in Relation to Seasons and Habitat in the Colombian Caribbean",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0d70bbb37f34",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7133459821",
+        "title": "Impact of Plastic Waste energy recycling technologies on pollution rates in the Metropolitan Area of Bucaramanga.",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1978a69895f8",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7133465220",
+        "title": "Development of composite materials from waste and recycled plastic for the manufacture of furniture in the company Arte Metálico AJP",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-aef09a842e08",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7133572761",
+        "title": "Development and mechanical characterization of plastic wood from plant waste and recycled plastic",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-288e280be7e2",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7139477443",
+        "title": "Biopolímeros y pectina: Una revisión con Tree of Science",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f9987ced5160",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7140219569",
+        "title": "Dieta y consumo incidental de microplásticos en bagres de la bahía de Tumaco, Pacífico colombiano",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e70ef93e6de3",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7140261210",
+        "title": "Determination of microplastics (4.75 mm to 0.315 mm) in Timiza Lake in the city of Bogotá D.C.",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-05ac96c44161",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7154665442",
+        "title": "Formulation of inputs for the construction of the regulations for law 2232 of 2022 related to the prohibition and substitution of single-use plastics with a focus on the circular economy",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-27e21486f9d0",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7159748512",
+        "title": "Prefeasibility study for a corn starch-based bioplastics company in Bogotá",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fc7c762dce6b",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7163377374",
+        "title": "Dinámica de la contaminación por microplásticos en un Área Marina Protegida del Caribe colombiano: caracterización espacial, estacional y de polímeros",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c33b151af6eb",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7163785966",
+        "title": "Disposición de residuos sólidos plásticos en la zona del ROPME. Una problemática latente",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cea7c6791821",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7164781473",
+        "title": "Obtaining bioplastic from the extraction of cassava starch",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f74ac2e571b9",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7169124480",
+        "title": "Aplicación de la eco innovación en una planta de producción de envases descartables para alimentos como estrategia de desarrollo de nuevos productos con mejor desempeño ambiental",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3549dd04c64d",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7171278424",
+        "title": "Standardization of the method for extracting and detecting microplastics in saliva and dental pulp",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-41e70d28f89d",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7214512309",
+        "title": "Feasibility Analysis of Synthetic Fuel Obtained from the Pyrolysis of Recycled Plastics Through Laboratory Characterization",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-83ee52609d4f",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7214693775",
+        "title": "Multi-criteria diagnostic Tool for the transition from single-use plastics to sustainable materials in the packaging sector of the plastics industry in Colombia",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6f3edc747372",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7215244529",
+        "title": "Idea de negocio mediante la elaboración de un estudio de organización y métodos para Almidón Nature: Platos Desechables biodegradables: Business idea through the development of an organizational and methodological study for Almidón Nature: Biodegradable Disposable Plates.",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0dc681d22007",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7217385611",
+        "title": "BEYOND TRADITIONAL STANDARD COSTING: TOWARDS A GREEN STANDARD COSTING MODEL IN THE TEXTILE INDUSTRY",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c5a0f6e16e82",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7219591424",
+        "title": "Manufacture of Syringes made of Natural Polymers Derived from Avocado Seed",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a59947046447",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7220014234",
+        "title": "Polihidroxialcanoatos (PHAs): Definición y aplicaciones industriales",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5b07873869c5",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7220784576",
+        "title": "Identificación Molecular de Bacterias Productoras de Polihidroxialcanoatos en Subproductos de Lácteos y Caña de Azúcar",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4879b50e6031",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7224983981",
+        "title": "Determination through sampling and characterization of the microplastics present in the sediment and water from sections 2 to 4 of the Fucha River in Bogotá, to establish the concentration and the toxicological impact generated by the polymers",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b175d44efc6b",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7225283295",
+        "title": "Potential link between incidental exposure to microplastics and colorectal carcinogenesis",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-127e8a3c6501",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7238463691",
+        "title": "Plantas medicinales frente a la contaminación por microplásticos: implicaciones para la calidad de la materia prima vegetal y oportunidades de innovación mediante bioplásticos y economía circular",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

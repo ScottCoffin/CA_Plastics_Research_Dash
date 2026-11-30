@@ -1,0 +1,260 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-11-29T10:23:08Z",
+  "region": "cabo-verde",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 10,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 10,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-5299f69aa4f0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cabo Verde?",
+      "evidence": {
+        "institution_id": "I76903346",
+        "institution_name": "University of Coimbra",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"Cabo Verde\""
+        ],
+        "affiliation_examples": [
+          "BIOS.CV - Conservation of the Environment and Sustainable Development, CP 52111 Sal Rei, Boa Vista Island, Cabo Verde",
+          "BIOS.CV - Conservation of the Environment and Sustainable Development, CP 52111, Sal Rei, Boa Vista Island, , Portugal",
+          "BIOS.CV - Conservation of the Environment and Sustainable Development, Sal Rei, Cabo Verde"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-631af34e7e6a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cabo Verde?",
+      "evidence": {
+        "institution_id": "I182534213",
+        "institution_name": "Universidade do Porto",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Cabo Verde\""
+        ],
+        "affiliation_examples": [
+          "BIOS.CV - Conservation of the Environment and Sustainable Development, CP 52111 Sal Rei, Boa Vista Island, Cabo Verde",
+          "BIOS.CV - Conservation of the Environment and Sustainable Development, CP 52111, Sal Rei, Boa Vista Island, , Portugal",
+          "BIOS.CV - Conservation of the Environment and Sustainable Development, Sal Rei, 52111, Boa Vista, Cabo Verde"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bdb555cad520",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cabo Verde?",
+      "evidence": {
+        "institution_id": "I134820265",
+        "institution_name": "Consejo Superior de Investigaciones Científicas",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Cabo Verde\""
+        ],
+        "affiliation_examples": [
+          "BIOS.CV - Conservation of the Environment and Sustainable Development, CP 52111 Sal Rei, Boa Vista Island, Cabo Verde",
+          "BIOS.CV - Conservation of the Environment and Sustainable Development, CP 52111, Sal Rei, Boa Vista Island, , Portugal",
+          "BIOS.CV - Conservation of the Environment and Sustainable Development, Sal Rei, Cabo Verde"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-52e0e000f162",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cabo Verde?",
+      "evidence": {
+        "institution_id": "I4210089289",
+        "institution_name": "Estación Biológica de Doñana",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Cabo Verde\""
+        ],
+        "affiliation_examples": [
+          "BIOS.CV - Conservation of the Environment and Sustainable Development, CP 52111 Sal Rei, Boa Vista Island, Cabo Verde",
+          "BIOS.CV - Conservation of the Environment and Sustainable Development, CP 52111, Sal Rei, Boa Vista Island, , Portugal",
+          "BIOS.CV - Conservation of the Environment and Sustainable Development, Sal Rei, 52111, Boa Vista, Cabo Verde"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8a26ced5928c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cabo Verde?",
+      "evidence": {
+        "institution_id": "I4405256956",
+        "institution_name": "Centro de Investigação em Ciências Geo-Espaciais",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Cabo Verde\""
+        ],
+        "affiliation_examples": [
+          "BIOS.CV - Conservation of the Environment and Sustainable Development, CP 52111 Sal Rei, Boa Vista Island, Cabo Verde",
+          "BIOS.CV - Conservation of the Environment and Sustainable Development, CP 52111, Sal Rei, Boa Vista Island, , Portugal",
+          "BIOS.CV - Conservation of the Environment and Sustainable Development, Sal Rei, 52111, Boa Vista, Cabo Verde"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2494e9e48caf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cabo Verde?",
+      "evidence": {
+        "institution_id": "I119635470",
+        "institution_name": "Universidad de Las Palmas de Gran Canaria",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Cabo Verde\""
+        ],
+        "affiliation_examples": [
+          "Department of Biology, University of Las Palmas de Gran Canaria, Las Palmas de Gran Canaria, Spain",
+          "Department of Biology, University of Las Palmas de Gran Canaria, Las Palmas de Gran Canaria, Spain; NGO ADS Biodiversidad, Gran Canaria, Spain; NGO Cabo Verde N",
+          "NGO ADS Biodiversidad, Gran Canaria, Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-817f90901975",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cabo Verde?",
+      "evidence": {
+        "institution_id": "I1341432633",
+        "institution_name": "Atlantic International University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Cabo Verde\""
+        ],
+        "affiliation_examples": [
+          "Atlantic Technical University in Cabo Verde",
+          "Institute of Engineering and Marine Sciences, Atlantic Technical University, Cabo Verde, Cape Verde"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f81f8743a0a1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cabo Verde?",
+      "evidence": {
+        "institution_id": "I2800529513",
+        "institution_name": "Atlantic University College",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Cabo Verde\""
+        ],
+        "affiliation_examples": [
+          "Atlantic Technical University in Cabo Verde",
+          "Institute of Engineering and Marine Sciences, Atlantic Technical University, Cabo Verde, Cape Verde"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a9057a86f328",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cabo Verde?",
+      "evidence": {
+        "institution_id": "I4387153947",
+        "institution_name": "MARE - Centro de Ciências do Mar e do Ambiente",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Cabo Verde\""
+        ],
+        "affiliation_examples": [
+          "BIOS.CV - Conservation of the Environment and Sustainable Development, Sal Rei, Cabo Verde",
+          "Centro de Investigação em Ciências Geo‐Espaciais (CICGE) Faculdade de Ciências da Universidade do Porto Vila Nova de Gaia Portugal",
+          "Department of Life Sciences University of Coimbra, MARE ‐ Marine and Environmental Sciences Centre/ ARNET – Aquatic Research Network Coimbra Portugal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4b88da802f87",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cabo Verde?",
+      "evidence": {
+        "institution_id": "I4403928311",
+        "institution_name": "Laboratory for Research on Enterprise and Decisions",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Cabo Verde\""
+        ],
+        "affiliation_examples": [
+          "Cabo Verde Natura 2000, Sal Rei, Cabo Verde"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

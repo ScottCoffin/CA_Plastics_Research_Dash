@@ -1,0 +1,648 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "czechia",
+  "name": "Czechia",
+  "iso": "CZ",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 916,
+    "first_year": 1995,
+    "last_complete_year": 2025,
+    "works_with_pmid": 306
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1971,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1972,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1973,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1974,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1975,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1976,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1977,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1978,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1979,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1980,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1981,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1982,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1983,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1984,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1985,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1986,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1987,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1988,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1989,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1990,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1991,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1992,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1993,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1994,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1995,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1996,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1997,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1998,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1999,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2000,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2001,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2002,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2003,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2004,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2005,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2006,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2007,
+      "count": 4,
+      "partial": false
+    },
+    {
+      "year": 2008,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2009,
+      "count": 4,
+      "partial": false
+    },
+    {
+      "year": 2010,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2011,
+      "count": 8,
+      "partial": false
+    },
+    {
+      "year": 2012,
+      "count": 7,
+      "partial": false
+    },
+    {
+      "year": 2013,
+      "count": 7,
+      "partial": false
+    },
+    {
+      "year": 2014,
+      "count": 11,
+      "partial": false
+    },
+    {
+      "year": 2015,
+      "count": 12,
+      "partial": false
+    },
+    {
+      "year": 2016,
+      "count": 20,
+      "partial": false
+    },
+    {
+      "year": 2017,
+      "count": 16,
+      "partial": false
+    },
+    {
+      "year": 2018,
+      "count": 22,
+      "partial": false
+    },
+    {
+      "year": 2019,
+      "count": 30,
+      "partial": false
+    },
+    {
+      "year": 2020,
+      "count": 44,
+      "partial": false
+    },
+    {
+      "year": 2021,
+      "count": 57,
+      "partial": false
+    },
+    {
+      "year": 2022,
+      "count": 81,
+      "partial": false
+    },
+    {
+      "year": 2023,
+      "count": 102,
+      "partial": false
+    },
+    {
+      "year": 2024,
+      "count": 131,
+      "partial": false
+    },
+    {
+      "year": 2025,
+      "count": 178,
+      "partial": false
+    },
+    {
+      "year": 2026,
+      "count": 173,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 412
+    },
+    {
+      "id": "T10661",
+      "name": "biodegradable polymer synthesis and properties",
+      "count": 83
+    },
+    {
+      "id": "T11486",
+      "name": "Micro and Nano Robotics",
+      "count": 23
+    },
+    {
+      "id": "T10435",
+      "name": "Environmental Impact and Sustainability",
+      "count": 22
+    },
+    {
+      "id": "T10389",
+      "name": "Polymer crystallization and properties",
+      "count": 19
+    },
+    {
+      "id": "T10488",
+      "name": "Nanocomposite Films for Food Packaging",
+      "count": 18
+    },
+    {
+      "id": "T11108",
+      "name": "Municipal Solid Waste Management",
+      "count": 17
+    },
+    {
+      "id": "T10088",
+      "name": "Thermochemical Biomass Conversion Processes",
+      "count": 14
+    },
+    {
+      "id": "T10122",
+      "name": "Toxic Organic Pollutants Impact",
+      "count": 9
+    },
+    {
+      "id": "T10564",
+      "name": "Wastewater Treatment and Nitrogen Removal",
+      "count": 9
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I60587646",
+      "name": "Brno University of Technology",
+      "ror": "https://ror.org/03613d656",
+      "type": "education",
+      "works": 143
+    },
+    {
+      "id": "I142208455",
+      "name": "VSB - Technical University of Ostrava",
+      "ror": "https://ror.org/05x8mcb75",
+      "type": "education",
+      "works": 112
+    },
+    {
+      "id": "I21449261",
+      "name": "Masaryk University",
+      "ror": "https://ror.org/02j46qs45",
+      "type": "education",
+      "works": 112
+    },
+    {
+      "id": "I56081889",
+      "name": "Mendel University in Brno",
+      "ror": "https://ror.org/058aeep47",
+      "type": "education",
+      "works": 103
+    },
+    {
+      "id": "I21250087",
+      "name": "Charles University",
+      "ror": "https://ror.org/024d6js02",
+      "type": "education",
+      "works": 99
+    },
+    {
+      "id": "I4210113999",
+      "name": "RECETOX",
+      "ror": "https://ror.org/032hzqh22",
+      "type": "facility",
+      "works": 81
+    },
+    {
+      "id": "I147009085",
+      "name": "Technical University of Liberec",
+      "ror": "https://ror.org/02jtk7k02",
+      "type": "education",
+      "works": 74
+    },
+    {
+      "id": "I202391551",
+      "name": "Czech Academy of Sciences",
+      "ror": "https://ror.org/053avzc18",
+      "type": "government",
+      "works": 74
+    },
+    {
+      "id": "I9073902",
+      "name": "University of Chemistry and Technology, Prague",
+      "ror": "https://ror.org/05ggn0a85",
+      "type": "education",
+      "works": 67
+    },
+    {
+      "id": "I3124161356",
+      "name": "University of South Bohemia in České Budějovice",
+      "ror": "https://ror.org/033n3pw66",
+      "type": "education",
+      "works": 56
+    },
+    {
+      "id": "I205984670",
+      "name": "Czech University of Life Sciences Prague",
+      "ror": "https://ror.org/0415vcw02",
+      "type": "education",
+      "works": 55
+    },
+    {
+      "id": "I1310815967",
+      "name": "Central European Institute of Technology",
+      "ror": "https://ror.org/01p7k1986",
+      "type": "education",
+      "works": 49
+    },
+    {
+      "id": "I44504214",
+      "name": "Czech Technical University in Prague",
+      "ror": "https://ror.org/03kqpb082",
+      "type": "education",
+      "works": 39
+    },
+    {
+      "id": "I165737746",
+      "name": "Tomas Bata University in Zlín",
+      "ror": "https://ror.org/04nayfw11",
+      "type": "education",
+      "works": 32
+    },
+    {
+      "id": "I4210152558",
+      "name": "South Bohemia research center of aquaculture and biodiversity of hydrocenoses",
+      "ror": "https://ror.org/050jqn596",
+      "type": "facility",
+      "works": 27
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5007596095",
+      "name": "Luca Nizzetto",
+      "works": 39
+    },
+    {
+      "id": "A5066336265",
+      "name": "Gabriela Kalčíková",
+      "works": 25
+    },
+    {
+      "id": "A5027346868",
+      "name": "Martin Pumera",
+      "works": 24
+    },
+    {
+      "id": "A5047164995",
+      "name": "Jiří Kučerík",
+      "works": 23
+    },
+    {
+      "id": "A5077439582",
+      "name": "Jozef Kaiser",
+      "works": 18
+    },
+    {
+      "id": "A5031443909",
+      "name": "Karla Pozo",
+      "works": 17
+    },
+    {
+      "id": "A5089170651",
+      "name": "Martin Brtnický",
+      "works": 16
+    },
+    {
+      "id": "A5009277865",
+      "name": "Jiří Militký",
+      "works": 15
+    },
+    {
+      "id": "A5015725696",
+      "name": "Mohammad Abdul Momin Siddique",
+      "works": 15
+    },
+    {
+      "id": "A5040981083",
+      "name": "Fazel Abdolahpur Monikh",
+      "works": 15
+    },
+    {
+      "id": "A5056520026",
+      "name": "Tomáš Cajthaml",
+      "works": 14
+    },
+    {
+      "id": "A5077513667",
+      "name": "Pavel Pořízka",
+      "works": 13
+    },
+    {
+      "id": "A5089156309",
+      "name": "Petra Příbylová",
+      "works": 13
+    },
+    {
+      "id": "A5062418894",
+      "name": "Magdalena Daria Vaverková",
+      "works": 12
+    },
+    {
+      "id": "A5001418330",
+      "name": "Stanislav Obruča",
+      "works": 11
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "IT",
+      "name": "Italy",
+      "works": 77
+    },
+    {
+      "iso": "NO",
+      "name": "Norway",
+      "works": 71
+    },
+    {
+      "iso": "DE",
+      "name": "Germany",
+      "works": 68
+    },
+    {
+      "iso": "CN",
+      "name": "China",
+      "works": 66
+    },
+    {
+      "iso": "SI",
+      "name": "Slovenia",
+      "works": 59
+    },
+    {
+      "iso": "US",
+      "name": "United States",
+      "works": 56
+    },
+    {
+      "iso": "PL",
+      "name": "Poland",
+      "works": 55
+    },
+    {
+      "iso": "AT",
+      "name": "Austria",
+      "works": 48
+    },
+    {
+      "iso": "GB",
+      "name": "United Kingdom",
+      "works": 42
+    },
+    {
+      "iso": "ES",
+      "name": "Spain",
+      "works": 41
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in Czechia.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Czechia can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in Czechia.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Czechia can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in Czechia.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Czechia can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in Czechia.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Czechia can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from Czechia beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Czechia can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in Czechia.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Czechia can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}

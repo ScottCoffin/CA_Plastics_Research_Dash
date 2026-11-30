@@ -1,0 +1,48 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-11-29T11:18:00Z",
+  "region": "equatorial-guinea",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 1,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 1,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-bcc7aedc5c6d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Equatorial Guinea?",
+      "evidence": {
+        "institution_id": "I6289922",
+        "institution_name": "Universidade de Vigo",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Equatorial Guinea\"",
+          "author country GQ"
+        ],
+        "affiliation_examples": [
+          "Departamento de Educación y Divulgación Ambiental, Facultad de MedioAmbiente, Universidad Nacional de Guinea Ecuatorial (UNGE), Malabo 661, Equatorial Guinea",
+          "Instituto de Agroecoloxía e Alimentación (IAA), Universidade de Vigo, Campus Auga, 32004 Ourense, Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

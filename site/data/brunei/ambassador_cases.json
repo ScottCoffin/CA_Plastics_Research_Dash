@@ -1,0 +1,281 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-11-29T10:15:48Z",
+  "region": "brunei",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 10,
+    "institution_type": 0,
+    "local_language_relevance": 1,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 10,
+    "institution_type": 0,
+    "local_language_relevance": 1,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-75c7508dafcf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Brunei?",
+      "evidence": {
+        "institution_id": "I315729180",
+        "institution_name": "Noakhali Science and Technology University",
+        "works": 33,
+        "signals": [
+          "affiliation mentions \"Brunei\"",
+          "author country BN"
+        ],
+        "affiliation_examples": [
+          "Department of Fisheries and Marine Science, Faculty of Science, Noakhali Science and Technology University, Noakhali, Bangladesh",
+          "Department of Fisheries and Marine Science, Noakhali Science and Technology University, Noakhali-3814, Bangladesh",
+          "East Coast Environmental Research Institute, Universiti Sultan Zainal Abidin, Gong Badak Campus, 21300, Kuala Nerus, Terengganu Darul Iman, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4afb558755f3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Brunei?",
+      "evidence": {
+        "institution_id": "I11701301",
+        "institution_name": "Griffith University",
+        "works": 30,
+        "signals": [
+          "affiliation mentions \"Brunei\"",
+          "author country BN"
+        ],
+        "affiliation_examples": [
+          "Department of Fisheries and Marine Science, Noakhali Science and Technology University, Noakhali-3814, Bangladesh",
+          "East Coast Environmental Research Institute, Universiti Sultan Zainal Abidin, Gong Badak Campus, 21300, Kuala Nerus, Terengganu Darul Iman, Malaysia",
+          "Environmental and Life Sciences Programme, Faculty of Science, Universiti Brunei Darussalam, Jalan Tungku Link, Gadong, BE1410, Brunei Darussalam"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9400842c2369",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Brunei?",
+      "evidence": {
+        "institution_id": "I51569856",
+        "institution_name": "Sultan Zainal Abidin University",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Brunei\"",
+          "author country BN"
+        ],
+        "affiliation_examples": [
+          "Department of Fisheries and Marine Science, Noakhali Science and Technology University, Noakhali-3814, Bangladesh",
+          "East Coast Environmental Research Institute, Universiti Sultan Zainal Abidin, Gong Badak Campus, 21300, Kuala Nerus, Terengganu Darul Iman, Malaysia",
+          "Environmental and Life Sciences Programme, Faculty of Science, Universiti Brunei Darussalam, Jalan Tungku Link, Gadong, BE1410, Brunei Darussalam"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-66de9d8717b4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Brunei?",
+      "evidence": {
+        "institution_id": "I74319210",
+        "institution_name": "Chitkara University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Brunei\"",
+          "author country BN"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c7a1a4e79cc7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Brunei?",
+      "evidence": {
+        "institution_id": "I85461943",
+        "institution_name": "Saveetha University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Brunei\"",
+          "author country BN"
+        ],
+        "affiliation_examples": [
+          "Department of Biosciences, Saveetha School of Engineering, Saveetha Institute of Medical and Technical Sciences, Chennai, India",
+          "Petroleum and Chemical Engineering, Faculty of Engineering, Universiti Teknologi Brunei, BE1410, Bandar Seri Begawan, Brunei Darussalam",
+          "Petroleum and Chemical Engineering, Faculty of Engineering, Universiti Teknologi Brunei, Bandar Seri Begawan, BE1410, Brunei Darussalam"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6cfe331bd9c7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Brunei?",
+      "evidence": {
+        "institution_id": "I142974352",
+        "institution_name": "National Sun Yat-sen University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Brunei\"",
+          "author country BN"
+        ],
+        "affiliation_examples": [
+          "Institute of Biodiversity and Environmental Conservation, Universiti Malaysia Sarawak, 94300 Kota Samarahan, Sarawak, Malaysia",
+          "Institute of Biodiversity and Environmental Conservation, Universiti Malaysia Sarawak, 94300 Kota Samarahan, Sarawak, Malaysia ag The Institute of Marine Ecolog"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e43744576adc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Brunei?",
+      "evidence": {
+        "institution_id": "I41461413",
+        "institution_name": "Universiti Malaysia Sarawak",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Brunei\"",
+          "author country BN"
+        ],
+        "affiliation_examples": [
+          "Institute of Biodiversity and Environmental Conservation, Universiti Malaysia Sarawak, 94300 Kota Samarahan, Sarawak, Malaysia",
+          "Institute of Biodiversity and Environmental Conservation, Universiti Malaysia Sarawak, 94300 Kota Samarahan, Sarawak, Malaysia ag The Institute of Marine Ecolog"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f31641374474",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Brunei?",
+      "evidence": {
+        "institution_id": "I187494767",
+        "institution_name": "Universitas Syiah Kuala",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Brunei\"",
+          "author country BN"
+        ],
+        "affiliation_examples": [
+          "Universitas Syiah Kuala",
+          "Universiti Brunei Darussalam"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-79c672a118b6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Brunei?",
+      "evidence": {
+        "institution_id": "I205133468",
+        "institution_name": "Universitas Airlangga",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Brunei\"",
+          "author country BN"
+        ],
+        "affiliation_examples": [
+          "Department of Aquaculture, Faculty of Fisheries and Marine, Universitas Airlangga, Jl. Mulyosari , Surabaya 60113 , Indonesia",
+          "Faculty of Science, Universiti Brunei Darussalam, Jalan Tungku Link , Gadong Bandar Seri Begawan E1410 , Brunei"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8f334ac5ed3c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Brunei?",
+      "evidence": {
+        "institution_id": "I23923803",
+        "institution_name": "University of Exeter",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Brunei\"",
+          "author country BN"
+        ],
+        "affiliation_examples": [
+          "Institute of Biodiversity and Environmental Conservation, Universiti Malaysia Sarawak, 94300 Kota Samarahan, Sarawak, Malaysia",
+          "Institute of Biodiversity and Environmental Conservation, Universiti Malaysia Sarawak, 94300 Kota Samarahan, Sarawak, Malaysia ag The Institute of Marine Ecolog"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-87d2d1a073c8",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7213928679",
+        "title": "PEMANFAATAN LIMBAH KONSTRUKSI MENJADI SOUVENIR TULISAN TIMBUL BETON UNTUK MENINGKATKAN EKONOMI KELOMPOK KELUARGA HARAPAN",
+        "language": "id"
+      },
+      "current_value": "language id",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

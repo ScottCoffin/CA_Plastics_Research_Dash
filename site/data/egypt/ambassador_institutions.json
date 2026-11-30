@@ -1,0 +1,788 @@
+{
+  "schema": "amb-v1",
+  "generated_at": "2026-11-29T11:14:27Z",
+  "region": "egypt",
+  "rule": "An institution is eligible when at least 3 plastics works in this region's corpus have an author at it, and its OpenAlex type is education, government, nonprofit or facility. Domains come from the institution's homepage and ROR website, reduced to the registrable domain (the last two labels, or three under a two-level suffix such as ca.gov); subdomains are accepted. Free-mail and generic domains are never listed. Owner overrides add or remove domains. An institution with no known domain is listed with needs_domain true. An institution an owner or region lead approved as a proposal is listed with its domain, without the works minimum (source approved_proposal).",
+  "min_works": 3,
+  "eligible_types": [
+    "education",
+    "government",
+    "nonprofit",
+    "facility"
+  ],
+  "trusted_email_suffixes": [],
+  "institutions": [
+    {
+      "id": "I184834183",
+      "name": "Al-Azhar University",
+      "type": "education",
+      "works": 118,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05fnp1145",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I21376657",
+      "name": "Tanta University",
+      "type": "education",
+      "works": 102,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/016jp5b92",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I91041137",
+      "name": "Assiut University",
+      "type": "education",
+      "works": 91,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01jaj8n65",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210131959",
+      "name": "National Research Centre",
+      "type": "facility",
+      "works": 90,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02n85j827",
+      "acronyms": [
+        "NRC"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I145487455",
+      "name": "Cairo University",
+      "type": "education",
+      "works": 87,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03q21mh05",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I84524832",
+      "name": "Alexandria University",
+      "type": "education",
+      "works": 86,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00mzz1w90",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I107720978",
+      "name": "Ain Shams University",
+      "type": "education",
+      "works": 64,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00cb9w016",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I97455420",
+      "name": "Sohag University",
+      "type": "education",
+      "works": 60,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02wgx3e98",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I159247623",
+      "name": "Mansoura University",
+      "type": "education",
+      "works": 55,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01k8vtd75",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I3163904508",
+      "name": "National Institute of Oceanography and Fisheries",
+      "type": "facility",
+      "works": 50,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/052cjbe24",
+      "acronyms": [
+        "NIOF"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I192398990",
+      "name": "Zagazig University",
+      "type": "education",
+      "works": 39,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/053g6we49",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210165448",
+      "name": "Agricultural Research Center",
+      "type": "facility",
+      "works": 36,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05hcacp57",
+      "acronyms": [
+        "ARC"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I130309236",
+      "name": "Kafrelsheikh University",
+      "type": "education",
+      "works": 32,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04a97mm30",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I114794399",
+      "name": "Suez Canal University",
+      "type": "education",
+      "works": 31,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02m82p074",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I207547235",
+      "name": "Benha University",
+      "type": "education",
+      "works": 30,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03tn5ee41",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I113643904",
+      "name": "Beni-Suef University",
+      "type": "education",
+      "works": 30,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05pn4yv70",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I88126159",
+      "name": "Egyptian Petroleum Research Institute",
+      "type": "facility",
+      "works": 27,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/044panr52",
+      "acronyms": [
+        "EPRI"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I80693520",
+      "name": "American University in Cairo",
+      "type": "education",
+      "works": 24,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0176yqn58",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210101365",
+      "name": "City of Scientific Research and Technological Applications",
+      "type": "facility",
+      "works": 22,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00pft3n23",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I84058292",
+      "name": "Capital University",
+      "type": "education",
+      "works": 21,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00h55v928",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I130009713",
+      "name": "Suez University",
+      "type": "education",
+      "works": 21,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00ndhrx30",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I32619867",
+      "name": "Egypt-Japan University of Science and Technology",
+      "type": "education",
+      "works": 19,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02x66tk73",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I3089115",
+      "name": "Egyptian Atomic Energy Authority",
+      "type": "government",
+      "works": 19,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04hd0yz67",
+      "acronyms": [
+        "EAEA"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I57629906",
+      "name": "Nile University",
+      "type": "education",
+      "works": 18,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03cg7cp61",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I59272784",
+      "name": "Arab Academy for Science, Technology, and Maritime Transport",
+      "type": "education",
+      "works": 15,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0004vyj87",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I126427551",
+      "name": "Damietta University",
+      "type": "education",
+      "works": 15,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/035h3r191",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I89466785",
+      "name": "Minia University",
+      "type": "education",
+      "works": 15,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02hcv4z63",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I88017793",
+      "name": "Port Said University",
+      "type": "education",
+      "works": 15,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01vx5yq44",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I154023281",
+      "name": "British University in Egypt",
+      "type": "education",
+      "works": 14,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0066fxv63",
+      "acronyms": [
+        "BUE"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I186217134",
+      "name": "Future University in Egypt",
+      "type": "education",
+      "works": 14,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03s8c2x09",
+      "acronyms": [
+        "FUE"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I169744251",
+      "name": "Damanhour University",
+      "type": "education",
+      "works": 12,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03svthf85",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I63601056",
+      "name": "Menoufia University",
+      "type": "education",
+      "works": 10,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05sjrb944",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I189575948",
+      "name": "South Valley University",
+      "type": "education",
+      "works": 10,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00jxshx33",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I895027328",
+      "name": "October University of Modern Sciences and Arts",
+      "type": "education",
+      "works": 9,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01nvnhx40",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I146977602",
+      "name": "Pharos University in Alexandria",
+      "type": "education",
+      "works": 9,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04cgmbd24",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210156943",
+      "name": "Egyptian Ministry of Environment",
+      "type": "government",
+      "works": 8,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05hjmfb58",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I96823368",
+      "name": "German University in Cairo",
+      "type": "education",
+      "works": 8,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03rjt0z37",
+      "acronyms": [
+        "GUC"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210143517",
+      "name": "National Water Research Center",
+      "type": "facility",
+      "works": 8,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04320xd69",
+      "acronyms": [
+        "NWRC"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I154632036",
+      "name": "Misr University for Science and Technology",
+      "type": "education",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05debfq75",
+      "acronyms": [
+        "MUST"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I338016083",
+      "name": "University of Sadat City",
+      "type": "education",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05p2q6194",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405254538",
+      "name": "Agricultural Engineering Research Institute",
+      "type": "facility",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01y2mzv68",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210122761",
+      "name": "Arish University",
+      "type": "education",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02nzd5081",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I86310350",
+      "name": "Aswan University",
+      "type": "education",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/048qnr849",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210136241",
+      "name": "Central Metallurgical Research and Development Institute",
+      "type": "government",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03j96nc67",
+      "acronyms": [
+        "CMRDI"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I66513531",
+      "name": "Fayoum University",
+      "type": "education",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/023gzwx10",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4391012626",
+      "name": "King Salman International University",
+      "type": "education",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04gj69425",
+      "acronyms": [
+        "KSIU"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210118384",
+      "name": "Academy of Scientific Research and Technology",
+      "type": "nonprofit",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02k284p70",
+      "acronyms": [
+        "ASRT"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210151980",
+      "name": "Badr University in Cairo",
+      "type": "education",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04tbvjc27",
+      "acronyms": [
+        "BUC"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4400009028",
+      "name": "Galala University",
+      "type": "education",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04x3ne739",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210120363",
+      "name": "Higher Institute of Engineering",
+      "type": "education",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02pyw9g57",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I10180231",
+      "name": "National Authority for Remote Sensing and Space Sciences",
+      "type": "government",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03qv51n94",
+      "acronyms": [
+        "NARSS"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210112040",
+      "name": "National Research Institute of Astronomy and Geophysics",
+      "type": "facility",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01cb2rv04",
+      "acronyms": [
+        "NRIAG"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405261678",
+      "name": "New Giza University",
+      "type": "education",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05p2jc137",
+      "acronyms": [
+        "NGU"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4387155039",
+      "name": "New Valley University",
+      "type": "education",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04349ry21",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210150948",
+      "name": "Zewail City of Science and Technology",
+      "type": "education",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04w5f4y88",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I882248123",
+      "name": "Delta University for Science and Technology",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0481xaz04",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I3130228804",
+      "name": "Heliopolis University",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02tme6r37",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I160419504",
+      "name": "Higher Technological Institute",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/051q8jk17",
+      "acronyms": [
+        "HTI"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210114709",
+      "name": "Housing and Building National Research Center",
+      "type": "facility",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03562m240",
+      "acronyms": [
+        "HBRC"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I1320913470",
+      "name": "Ministry of Agriculture and Land Reclamation",
+      "type": "government",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02e957z30",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210124755",
+      "name": "National Institute of Standards",
+      "type": "facility",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02zftm050",
+      "acronyms": [
+        "NIS"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    }
+  ]
+}

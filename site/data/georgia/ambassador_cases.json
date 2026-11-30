@@ -1,0 +1,2281 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-11-29T11:42:35Z",
+  "region": "georgia",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 97,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 97,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-cf8d28fde722",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I165733156",
+        "institution_name": "University of Georgia",
+        "works": 146,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "*University of Georgia;",
+          "4Department of Horticulture, University of Georgia, 111 Miller Plant Sciences, 120 Carlton Street, Athens, GA 30602, USA",
+          "AESL, University of Georgia, Athens, GA, USA;"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b4f3a834c9b3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I130701444",
+        "institution_name": "Georgia Institute of Technology",
+        "works": 134,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "Beijing Institute of Nanoenergy and Nanosystems, Chinese Academy of Sciences, Beijing 100085, China",
+          "Beijing Institute of Nanoenergy and Nanosystems, Chinese Academy of Sciences, National Center for Nanoscience and Technology (NCNST), Beijing, 100083 China",
+          "Beijing Key Laboratory of Micro-Nano Energy and Sensor, Center for High-Entropy Energy and Systems, Beijing Institute of Nanoenergy and Nanosystems, Chinese Aca"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d4bc4a361999",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I39815113",
+        "institution_name": "Georgia Southern University",
+        "works": 29,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "Applied Coastal Research Laboratory, Georgia Southern University, Savannah, GA, USA",
+          "Department of Applied Physical Science, Environmental Science Concentration Georgia Southern University, Georgia, USA",
+          "Department of Applied Physical Science, Environmental Science Concentration, Georgia Southern University, Georgia, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-962b4b6984d9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I181565077",
+        "institution_name": "Georgia State University",
+        "works": 19,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "Andrew Young School of Policy Studies, Department of Economics, Georgia State University",
+          "Andrew Young School of Policy Studies, Department of Economics, Georgia State University, 33 Gilmer Street SE, Atlanta, Georgia 30303, United States",
+          "Authors contributed equally"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e8cb4f687fe4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I19820366",
+        "institution_name": "Chinese Academy of Sciences",
+        "works": 16,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "Beijing Institute of Nanoenergy and Nanosystems, Chinese Academy of Sciences, Beijing 100085, China",
+          "Beijing Institute of Nanoenergy and Nanosystems, Chinese Academy of Sciences, National Center for Nanoscience and Technology (NCNST), Beijing, 100083 China",
+          "Beijing Key Laboratory of Micro-Nano Energy and Sensor, Center for High-Entropy Energy and Systems, Beijing Institute of Nanoenergy and Nanosystems, Chinese Aca"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-32210379ba3b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I21370196",
+        "institution_name": "Aristotle University of Thessaloniki",
+        "works": 16,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "Georgia Tsintzou Laboratory of Organic Chemical Technology, Department of Chemistry, Aristotle University of Thessaloniki, Thessaloniki, Greece",
+          "Laboratory of Organic Chemical Technology, Department of Chemistry, Aristotle University of Thessaloniki, Thessaloniki Greece"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-213551bb15ce",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I4405272861",
+        "institution_name": "Renewable Bioproducts Institute",
+        "works": 13,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "Center for Bits and Atoms, Massachusetts Institute of Technology, Cambridge, MA 02139, USA",
+          "Department of Chemical and Biomolecular Engineering, Georgia Institute of Technology, Atlanta, GA 30332, USA",
+          "Georgia Institute of Technology, Atlanta, United States"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dc13f4ae905c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I97018004",
+        "institution_name": "Stanford University",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "Center for Education Integrating Science,",
+          "College of Sciences at Georgia Institute of Technology",
+          "Georgia Institute of Technology"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f7531f44b329",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I122690471",
+        "institution_name": "Skidaway Institute of Oceanography",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "Georgia Institute of Technology",
+          "Skidaway Institute of Oceanography",
+          "Skidaway Institute of Oceanography (Savannah, United States of America)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a33ecdd87c7a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I150468666",
+        "institution_name": "Emory University",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          ". Emory University Nell Hodgson Woodruff School of Nursing, Georgia, USA",
+          "Department of Environmental Health Sciences, Emory University, Atlanta, Georgia, United States of America",
+          "Department of Epidemiology, Rollins School of Public Health, Emory University, Atlanta, Georgia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dfe013a9fac6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I1336096307",
+        "institution_name": "United States Department of Agriculture",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "A.R.S., U.S.D.A., Southeast Poultry Research Laboratory, 934 College Station Road, P.O. Box 1072, Athens, Georgia 30601"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4072925efa16",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I55732556",
+        "institution_name": "Arizona State University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "Mechanical Engineering, College of Engineering, University of Georgia (UGA), 302 E. Campus Rd., Athens ,Georgia30602,United States",
+          "School of Manufacturing Systems and Networks (MSN), Ira A. Fulton Schools of Engineering, Arizona State University (ASU), Mesa, Arizona 85212, United States"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-99b31e4ecfc9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I111599522",
+        "institution_name": "Jiangnan University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "College of Textile Science & Engineering, Jiangnan University, Wuxi, 214122 Jiangsu, China",
+          "College of Textile Science and Engineering, Jiangnan University, Wuxi, Jiangsu, 214122 China",
+          "College of Textile Science and Engineering, Jiangnan University, Wuxi, Jiangsu, 214122, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8c0ac3bd2a5b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I4210165038",
+        "institution_name": "University of Chinese Academy of Sciences",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "CAS Center for Excellence in Nanoscience, Beijing Key Laboratory of Micro-Nano Energy and Sensor, Beijing Institute of Nanoenergy and Nanosystems, Chinese Acade",
+          "CAS Center for Excellence in Nanoscience, Beijing Key Laboratory of Micro‑Nano Energy and Sensor, Beijing Institute of Nanoenergy and Nanosystems, Chinese Acade",
+          "School of Material Science and Engineering, Georgia Institute of Technology, Atlanta, GA, 30332‑0245, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f893f5fee428",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I72951846",
+        "institution_name": "Washington State University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "College of Agriculture and Environmental Sciences – Cooperative Extension, Department of Crop and Soil Sciences, University of Georgia, Athens, GA, 30602, USA",
+          "Department of Crop & Soil Sciences, University of Georgia, Athens and Tifton, GA, USA",
+          "Department of Crop & Soil Sciences, University of Georgia, Athens and Tifton, GA, USA; Puyallup Research & Extension Center, Washington State University, Puyall"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bd26775455c6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I130438778",
+        "institution_name": "Memorial University of Newfoundland",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "Civic Laboratory for Environmental Action Research (CLEAR), Memorial University, St. John's, Newfoundland and Labrador, Canada",
+          "Department of Anthropology, University of Georgia, Athens, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f36154274056",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I143593769",
+        "institution_name": "East China University of Science and Technology",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "School of Materials Science & Engineering, Georgia Institute of Technology, Atlanta, GA, 30332, USA",
+          "School of Materials Science and Engineering, Georgia Institute of Technology, Atlanta, GA, 30332 USA",
+          "Sports Materials R&D Center East China University of Science and Technology Shanghai 200037 China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-80f44caf71df",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I145311948",
+        "institution_name": "Johns Hopkins University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "Office of Global Health, Centers for Disease Control and Prevention, Atlanta, Georgia, USA, bJohns Hopkins School of Hygiene and Public Health, Baltimore, Maryl"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c06a9a2dd0ee",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I185261750",
+        "institution_name": "University of Toronto",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "College of Engineering, University of Georgia, Athens, GA, USA",
+          "College of Engineering, University of Georgia, Athens, Georgia, USA",
+          "David H. Smith Conservation Research Program, Society for Conservation Biology, Washington, DC"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a79de5afea15",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I200777214",
+        "institution_name": "National and Kapodistrian University of Athens",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"georgia\""
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ca52acc25a74",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I4210133436",
+        "institution_name": "Beijing Institute of Nanoenergy and Nanosystems",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "Beijing Institute of Nanoenergy and Nanosystems, Chinese Academy of Sciences, Beijing 100085, China",
+          "Beijing Institute of Nanoenergy and Nanosystems, Chinese Academy of Sciences, National Center for Nanoscience and Technology (NCNST), Beijing, 100083 China",
+          "Beijing Key Laboratory of Micro-Nano Energy and Sensor, Center for High-Entropy Energy and Systems, Beijing Institute of Nanoenergy and Nanosystems, Chinese Aca"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-10a0c52187b2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I75027704",
+        "institution_name": "University of Tennessee at Knoxville",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "College of Agriculture and Environmental Sciences – Cooperative Extension, Department of Crop and Soil Sciences, University of Georgia, Athens, GA, 30602, USA",
+          "Department of Biosystems Engineering and Soil Science, University of Tennessee, 2506 E.J. Chapman Drive, Knoxville, TN, 37996-4531, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0ba5b004a2f8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I1289490764",
+        "institution_name": "Centers for Disease Control and Prevention",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "Centers for Disease Control and Prevention, Atlanta, Georgia, USA",
+          "Division of Environmental Health Science and Practice, National Center for Environmental Health, Centers for Disease Control and Prevention, Atlanta, Georgia, U",
+          "Emergency Management, Radiation, and Chemical Branch, Division of Environmental Health Science and Practice, National Center for Environmental Health, Centers f"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e2e18ce7d703",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I136199984",
+        "institution_name": "Harvard University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "Georgia Institute of Technology Harvard University"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-380a68560163",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I25041050",
+        "institution_name": "Augusta University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "Allergy-Immunology and Rheumatology",
+          "Department of Cellular Biology and Anatomy, Medical College of Georgia, Augusta University, Augusta, GA 30912, United States",
+          "Department of Chemical Sciences, Kings University, Odeomu, Osun State, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9c80fa117e4b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I2800884089",
+        "institution_name": "Society for Conservation Biology",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "Andrew Young School of Policy Studies, Department of Economics, Georgia State University",
+          "Andrew Young School of Policy Studies, Department of Economics, Georgia State University, 33 Gilmer Street SE, Atlanta, Georgia 30303, United States",
+          "Authors contributed equally"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dea1189b109f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I4210135564",
+        "institution_name": "National Geographic Society",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "College of Engineering, University of Georgia, Athens, GA, USA",
+          "National Geographic Society, Washington, DC, USA",
+          "National Geographic Society, Washington, DC, USA; University of Georgia, Athens, GA, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-73d36f4d33e8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I12469534",
+        "institution_name": "Quaid-i-Azam University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "Department of Crop and Soil Sciences, University of Georgia, Griffin, GA, 30223, USA",
+          "Department of Plant Sciences, Quaid-i-Azam University, Islamabad, 45320, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-32086eda7884",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I12834331",
+        "institution_name": "University of Wyoming",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "Departments of Chemical and Petroleum Engineering, University of Wyoming, Laramie, WY, 82071, USA",
+          "School of Civil and Environmental Engineering, Georgia Institute of Technology, Atlanta, GA, 30332, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8a083e6b3e26",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I1294671590",
+        "institution_name": "Centre National de la Recherche Scientifique",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "CentraleSupelec, Metz, France",
+          "Georgia Institute of Technology [Lorraine, France] (2 Rue Marconi 57070 Metz, France - France)",
+          "Georgia Institute of Technology, Atlanta, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1504a31fbaae",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I1302368450",
+        "institution_name": "Environmental Protection Agency",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "ORD/CEMM, US Environmental Protection Agency, Athens, Georgia, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0306c5ef56f7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I155781252",
+        "institution_name": "University of South Carolina",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "Georgia Institute of Technology",
+          "University of South Carolina"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9061d7e0a10c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I157725225",
+        "institution_name": "University of Illinois Urbana-Champaign",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "School of Earth and Atmospheric Sciences, Georgia Institute of Technology, Atlanta, GA, USA",
+          "now at: Department of Civil and Environmental Engineering, University of Illinois Urbana-Champaign, Champaign, IL, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bed56d8ef2cb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I172675005",
+        "institution_name": "Nanyang Technological University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "Nanyang Environment Water Research Institute (NEWRI) Nanyang Technological University Singapore Singapore",
+          "School of Civil and Environmental Engineering College of Engineering, Georgia Institute of Technology Atlanta Georgia USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c0f72d4af166",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I24185976",
+        "institution_name": "Sichuan University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "Department of Materials Science and Engineering, Georgia Institute of Technology, Atlanta, GA, 30332 USA",
+          "State Key Laboratory of Polymer Materials Engineering, Polymer Research Institute at Sichuan University, Chengdu, 610065 China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e70901acaa86",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I25254941",
+        "institution_name": "Beijing Normal University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "School of Civil and Environmental Engineering and the Brook Byers Institute for Sustainable Systems, Georgia Institute of Technology, Atlanta, GA, 30332, USA",
+          "State Key Laboratory of Water Environment Simulation, School of Environment, Beijing Normal University, Beijing, 100875, PR China",
+          "State Key Laboratory of Water Environment Simulation, School of Environment, Beijing Normal University, Beijing, 100875, PR China; School of Civil and Environme"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ffa62e126338",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I33213144",
+        "institution_name": "University of Florida",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "AESL, University of Georgia, Athens, GA, USA;",
+          "Indian River Research and Education Center, University of Florida-IFAS, Fort Pierce, FL, USA;"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8072bb6be05a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I4210129342",
+        "institution_name": "Kimberly-Clark (United States)",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "Corporate Research, Kimberly-Clark Corp, Roswell, Georgia, USA",
+          "Global Research and Development, Kimberly Clark Corp, Roswell, Georgia, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f7f97cda51e1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I4405269644",
+        "institution_name": "Brook Byers Institute for Sustainable Systems",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "Brook Byers Institute for Sustainable Systems and the School of Chemical and Biomolecular Engineering, Georgia Institute of Technology, Atlanta, GA 30332 USA",
+          "Brook Byers Institute of Sustainable Systems and Department of Civil & Environmental Engineering, Georgia Institute of Technology, Atlanta, GA, USA",
+          "Brook Byers Institute of Sustainable Systems and School of Chemical and Biomolecular Engineering, Georgia Institute of Technology, Atlanta, GA, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2ac78a502bac",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I4405272231",
+        "institution_name": "Georgia Aquarium",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "Georgia Aquarium, Atlanta, GA, USA",
+          "Georgia Aquarium, Conservation Field Station, St. Augustine, FL, USA",
+          "Georgia Aquarium, IUCN Center for Species Survival, 225 Baker Street NW, Atlanta, GA, 30313, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9077ad7122e0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I63072094",
+        "institution_name": "University of Portsmouth",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Georgia\"",
+          "author country GE"
+        ],
+        "affiliation_examples": [
+          "I. Javakhishvili Tbilisi State University, Andronikashvili Institute of Physics, Tbilisi, Georgia",
+          "School of Pharmacy and Biomedical Sciences, University of Portsmouth, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a524d32014eb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I91045830",
+        "institution_name": "Texas A&M University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "Center On Conflict and Development, Texas A&M University, College Station, TX, USA",
+          "Warnell School of Forestry and Natural Resources, University of Georgia, Athens, Georgia, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-13239ae95872",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I923003605",
+        "institution_name": "Jashore University of Science and Technology",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "Department of Textile Engineering, Jashore University of Science and Technology, Jashore 7408, Bangladesh",
+          "Department of Textiles, Merchandising, and Interiors, University of Georgia, Athens, GA 30602, USA",
+          "Department of Textiles, Merchandising, and Interiors, University of Georgia, Athens, Georgia 30602, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3fa4da12d8ec",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I111088046",
+        "institution_name": "Boston University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "Center on Forced Displacement, Boston University, Boston, MA, USA",
+          "Department of Biomedical Engineering, Boston University, Boston, MA, USA",
+          "Odum School of Ecology, University of Georgia, Athens, GA, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-39a29765015d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I122411786",
+        "institution_name": "California Institute of Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "Center for Education Integrating Science,",
+          "College of Sciences at Georgia Institute of Technology",
+          "Georgia Institute of Technology"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0475099b3d4e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I12315562",
+        "institution_name": "Texas Tech University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "Department of Civil, Environmental, and Construction Engineering, Texas Tech University, Lubbock, TX, United States",
+          "Department of Crop and Soil Science, University of Georgia, Griffin, GA, United States",
+          "Georgia Institute of Technology, Atlanta, GA, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a4031e869f6c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I1343871089",
+        "institution_name": "Los Alamos National Laboratory",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "Materials Science and Technology Division, Los Alamos National Laboratory, Los Alamos, NM, 87545, USA",
+          "Materials Science and Technology Division, Los Alamos National Laboratory, Los Alamos, USA",
+          "School of Materials Science and Engineering, Georgia Institute of Technology, Atlanta, GA, 30332, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7d5d7e1dcf9e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I138220800",
+        "institution_name": "Georgia College & State University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "Department of Biological and Environmental Sciences, Georgia College and State University, Milledgeville, GA 31061",
+          "Department of Chemistry, Physics & Astronomy, Georgia College, Milledgeville, Georgia, USA",
+          "Georgia College, 231 W Hancock St, CPO 1799, Milledgeville, GA 31061"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-11b545c71444",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I159289790",
+        "institution_name": "Savannah State University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "Savannah State University, Savannah, Georgia 31404-9705, United States"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c887405b4afa",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I162868743",
+        "institution_name": "Tianjin University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "Collaborative Innovation Center of Chemical Science and Engineering (Tianjin), Tianjin University, Tianjin, China",
+          "Frontier Science Center for Synthetic Biology and Key Laboratory of Systems Bioengineering (Ministry of Education), School of Chemical Engineering and Technolog",
+          "Georgia Tech Shenzhen Institute, Tianjin University, Tangxing Road 133, Nanshan District, Shenzhen, 518071 China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b7c8ec9f542b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I172980758",
+        "institution_name": "Kennesaw State University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "Author Affiliations: Wellstar School of Nursing, Kennesaw State University, Kennesaw, Georgia (C. Nwozichi)",
+          "Kennesaw State University Kennesaw, Georgia",
+          "Oncology Nursing Society of Nigeria (O. Salako)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4a8011d9dc81",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I199145359",
+        "institution_name": "Agency for Toxic Substances and Disease Registry",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "Agency for Toxic Substances and Disease Registry, Office of Innovation and Analytics, Atlanta, Georgia, USA",
+          "Agency for Toxic Substances and Disease Registry, Office of the Associate Director of Science, Atlanta, Georgia, USA",
+          "Office of Innovation and Analytics, Agency for Toxic Substances and Disease Registry, Centers for Disease Control and Prevention, Atlanta, Georgia, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e70b6f7802ee",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I4210092468",
+        "institution_name": "National Center for Environmental Health",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "Division of Environmental Health Science and Practice, National Center for Environmental Health, Centers for Disease Control and Prevention, Atlanta, Georgia, U",
+          "Emergency Management, Radiation, and Chemical Branch, Division of Environmental Health Science and Practice, National Center for Environmental Health, Centers f",
+          "National Center for Environmental Health, Centers for Disease Control and Prevention, Atlanta, Georgia, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-60616b2a84d4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I4210119942",
+        "institution_name": "Wuhan Textile University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "Georgia Institute of Technology, School of Materials Science & Engineering, Atlanta, GA 30332-0295, USA",
+          "Key Laboratory of Biomass Fibers and Eco-Dyeing & Finishing in Hubei Province, Wuhan Textile University, Wuhan 430073, China",
+          "Key Laboratory of Eco-Textile, Ministry of Education, School of Textiles and Clothing, Jiangnan University, Wuxi 214122, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e30ffd863651",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I5950314",
+        "institution_name": "University of West Georgia",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "Georgia Institute of Technology",
+          "Skidaway Institute of Oceanography",
+          "University of West Georgia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9b8470cc41da",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I63966007",
+        "institution_name": "Massachusetts Institute of Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "Center for Bits and Atoms, Massachusetts Institute of Technology, Cambridge, MA 02139, USA",
+          "Renewable Bioproducts Institute, Georgia Institute of Technology, Atlanta, GA 30332, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a66d7379c09e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I78927796",
+        "institution_name": "Georgia Gwinnett College",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "Department of Biological Sciences, School of Science and Technology, Georgia Gwinnett College, 1000 University Center Lane, Lawrenceville, GA, 30043, USA",
+          "Department of Economic, Marketing, and Supply Chain Management, Georgia Gwinnett College, Lawrenceville, Georgia, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4bc4ffe2758d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I107639228",
+        "institution_name": "University of Notre Dame",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "Computer Science and Engineering, University of Notre Dame, Notre Dame, Georgia, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c16f36f9f5da",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I113508548",
+        "institution_name": "Albany State University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "The Georgia Water Planning and Policy Center at Albany State University, Albany, Georgia, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fdb5a49773b6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I118458328",
+        "institution_name": "Spelman College",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "Spelman College, 350 Spelman Lane Southwest, Atlanta, Georgia 30314, U.S.A"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fc93af242835",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I1288198617",
+        "institution_name": "American Cancer Society",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "American Cancer Society",
+          "Economic and Health Policy Research, American Cancer Society, Atlanta, Georgia, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6575a33c8409",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I1288283403",
+        "institution_name": "Georgia Tech-Europe",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "CentraleSupelec, Metz, France",
+          "Georgia Institute of Technology [Lorraine, France] (2 Rue Marconi 57070 Metz, France - France)",
+          "Georgia Institute of Technology, Atlanta, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-25957c184303",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I1306727919",
+        "institution_name": "Georgia Department of Natural Resources",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "Georgia Department of Natural Resources, Nongame Wildlife Conservation, 1 Conservation Way, Brunswick, GA 31520"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dd967469ce60",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I1312732213",
+        "institution_name": "Coca Cola (United States)",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "Coca-Cola Company, Atlanta, Georgia 30301, USA",
+          "The Coca‐Cola Company , PO Drawer 1734, Atlanta, 30301, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-54e366c10c89",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I134113660",
+        "institution_name": "University of Nevada, Reno",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "Dept. of Mechanical Engineering, Georgia Southern University, Statesboro, GA 30458, USA",
+          "Dept. of Mechanical Engineering, University of Nevada-Reno, Reno, NV 89503, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a5b8f2c0464f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I138689650",
+        "institution_name": "University of Padua",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "ImmuneNano‐lab Department of Biomedical Sciences University of Padua Padua 35131 Italy",
+          "Immunology Center of Georgia Augusta University Augusta 30912 United States"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2fe2b48eeeca",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I166088655",
+        "institution_name": "Montclair State University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "Montclair State University, 1 Normal Avenue, Montclair, NJ 07043, USA",
+          "The Georgia Sea Turtle Center, Jekyll Island Authority, 214 Stable Road, Jekyll Island, GA 31527, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c41273ecd779",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I177725633",
+        "institution_name": "Chinese University of Hong Kong",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "Department of Materials Science and Engineering, Georgia Institute of Technology, Atlanta, GA, 30332 USA",
+          "Department of Mechanical and Automation Engineering, The Chinese University of Hong Kong, Shatin, N.T., HongKongSAR, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-019ca9b8c39a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I180664298",
+        "institution_name": "Federal University of Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "Federal University of Technology Akure , Ondo State , Nigeria",
+          "Georgia State University, Atlanta, United States"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7c7049639213",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I187531555",
+        "institution_name": "Lund University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Lund University , Lund 221 00, Sweden",
+          "School of Chemical and Biomolecular Engineering, Georgia Institute of Technology , Atlanta, GA 30332, United States",
+          "School of Chemistry and Biochemistry, Georgia Institute of Technology , Atlanta, GA 30332, United States"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a372b36a70d0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I24027795",
+        "institution_name": "University of Johannesburg",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "School of Tourism and Hospitality, University of Johannesburg, Athens, USA",
+          "Warnell School of Forestry and Natural Resources, University of Georgia, Athens, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fb3cf8360864",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I26538001",
+        "institution_name": "San Diego State University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "Department of Geology, University of Georgia, Athens, GA 30602, USA",
+          "School of Public Health, San Diego State University, San Diego, CA 92182, USA",
+          "School of Public Health, San Diego State University, San Diego, CA 92182, USA; Department of Geology, University of Georgia, Athens, GA 30602, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dbfbde302305",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I2799909505",
+        "institution_name": "Savannah River National Laboratory",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "Savannah River National Laboratory, Aiken, SC, USA",
+          "The University of Georgia, Athens, GA, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4b9551401076",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I2802612298",
+        "institution_name": "The Wallace H. Coulter Department of Biomedical Engineering",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "Wallace H. Coulter Department of Biomedical Engineering, Georgia Tech and Emory University, Atlanta, GA, 30332, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cf1293fdf683",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I3131980151",
+        "institution_name": "University of Barishal",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "Department of Agricultural and Applied Economics, University of Georgia, Athens, GA 30602, United States of America",
+          "Department of Economics, University of Barishal, Barishal-8254, Bangladesh"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c6925ef5fa3e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I32389192",
+        "institution_name": "University of Alabama at Birmingham",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "Department of Mechanical and Materials Engineering , Materials Processing and Applications Development Center , University of Alabama at Birmingham , Birmingham",
+          "School of Materials Science and Engineering , Georgia Institute of Technology , Atlanta , GA 30332 , USA;"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3bd82dcb4c59",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I4210085872",
+        "institution_name": "Georgia Sea Grant",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "University of Georgia Marine Extension and GA Sea Grant"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3e0328664180",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I4210087454",
+        "institution_name": "Augusta University Health",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "Georgia Cancer Center Integrated Genomics core Augusta University Augusta 30912 United States",
+          "Immunology Center of Georgia Augusta University Augusta 30912 United States"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-97785e26ea84",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I4210089931",
+        "institution_name": "Georgia Tech-CNRS Laboratory",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "CentraleSupelec, Metz, France",
+          "Georgia Institute of Technology [Lorraine, France] (2 Rue Marconi 57070 Metz, France - France)",
+          "Georgia Institute of Technology, Atlanta, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7f157d47caa6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I4210107720",
+        "institution_name": "CentraleSupélec",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "CentraleSupelec, Metz, France",
+          "Georgia Tech Lorraine [Metz] (Metz Technopôle 2-3 rue Marconi 57070 METZ - France)",
+          "GeorgiaTech Europe - IRL2958 GT-CNRS, Metz, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-58fce3028c6a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I4210111827",
+        "institution_name": "CMCC Foundation - Euro-Mediterranean Center on Climate Change",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "CMCC Foundation, Euro-Mediterranean Center on Climate Change, Milan, Italy",
+          "School of Earth and Atmospheric Science, Georgia Institute of Technology, Atlanta, GA, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0a404182a996",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I4210128168",
+        "institution_name": "The Jones Center at Ichauway",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "The Jones Center at Ichauway, Newton, Georgia, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-85833b9292d3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I4210135521",
+        "institution_name": "Max Planck Institute for Intelligent Systems",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "Center for Education Integrating Science,",
+          "College of Sciences at Georgia Institute of Technology",
+          "Georgia Institute of Technology"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dd50fc020b32",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I4210141483",
+        "institution_name": "National Center for Nanoscience and Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "Beijing Institute of Nanoenergy and Nanosystems, Chinese Academy of Sciences, National Center for Nanoscience and Technology (NCNST), Beijing, 100083 China",
+          "Department of Materials Science and Engineering, Georgia Institute of Technology, Atlanta, GA, 30332 USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-04b215b3ca0d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I4210144275",
+        "institution_name": "Dhaka University of Engineering & Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "Department of Textile Engineering, Dhaka University of Engineering and Technology, Gazipur, Bangladesh",
+          "Department of Textiles, Merchandising and Interiors, University of Georgia, Athens, GA, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f09703deecae",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I4210146983",
+        "institution_name": "Children's Healthcare of Atlanta",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "Division of Pediatric Infectious Disease, Children’s Healthcare of Atlanta , Atlanta, Georgia",
+          "Division of Pharmacy, Children’s Healthcare of Atlanta , Atlanta, Georgia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5f006d6a0352",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I4210151209",
+        "institution_name": "Collaborative Innovation Center of Chemical Science and Engineering Tianjin",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "Collaborative Innovation Center of Chemical Science and Engineering (Tianjin), Tianjin University, Tianjin, China",
+          "Frontier Science Center for Synthetic Biology and Key Laboratory of Systems Bioengineering (Ministry of Education), School of Chemical Engineering and Technolog",
+          "Georgia Tech Shenzhen Institute, Tianjin University, Tangxing Road 133, Nanshan District, Shenzhen, 518071 China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ee0b21035977",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I4210163399",
+        "institution_name": "Shandong First Medical University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "Interdisciplinary Toxicology Program and Department of Environmental Health Science, College of Public Health, University of Georgia, Athens, GA, 30602, USA",
+          "Shandong Academy of Occupational Health and Occupational Medicine, Shandong First Medical University and Shandong Academy of Medical Sciences, Jinan, 250062, Sh"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fce8769196ea",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I4388482740",
+        "institution_name": "Georgia Tech Research Institute",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "Georgia Inst. of Technology, Atlanta, GA (United States). Georgia Tech Research Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-29abafe99e39",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I4389425366",
+        "institution_name": "Oak Ridge Institute for Science and Education",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "Water, Food, and Environmental Health Services Branch, Division of Environmental Health Science and Practice, National Center for Environmental Health, Centers"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-59fba585135b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I4405255216",
+        "institution_name": "State Key Laboratory of Polymer Materials Engineering",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "Department of Materials Science and Engineering, Georgia Institute of Technology, Atlanta, GA, 30332 USA",
+          "State Key Laboratory of Polymer Materials Engineering, Polymer Research Institute at Sichuan University, Chengdu, 610065 China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-644af18a3f6c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I4405265380",
+        "institution_name": "Institute of Food and Agricultural Sciences",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "AESL, University of Georgia, Athens, GA, USA;",
+          "Indian River Research and Education Center, University of Florida-IFAS, Fort Pierce, FL, USA;"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ad1e2089da49",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I4405265904",
+        "institution_name": "Kings University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Sciences, Kings University, Odeomu, Osun State, Nigeria",
+          "Department of Physiology, Medical College of Georgia, Augusta University, Augusta, GA, United States"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1e87f916ba9b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I62916508",
+        "institution_name": "Technical University of Munich",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Technical University of Munich, Lichtenbergstrasse 4, Garching 85748, Germany",
+          "School of Chemical & Biomolecular Engineering, Georgia Institute of Technology, Atlanta, Georgia 30332, United States"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-327124b1ccd6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I7449891",
+        "institution_name": "College of Coastal Georgia",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "College of Coastal Georgia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c03604fe61b5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I76130692",
+        "institution_name": "Zhejiang University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "Institute of Biotechnology, Ministry of Agriculture Key Lab of Molecular Biology of Crop Pathogens and Insects, Zhejiang Key Laboratory of Biology and Ecologica",
+          "School of Civil and Environmental Engineering, Georgia Institute of Technology, Atlanta, 30332, United States"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9b375e472da8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Georgia?",
+      "evidence": {
+        "institution_id": "I90183372",
+        "institution_name": "Université de Lorraine",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Georgia\""
+        ],
+        "affiliation_examples": [
+          "Georgia Institute of Technology [Lorraine, France] (2 Rue Marconi 57070 Metz, France - France)",
+          "Georgia Institute of Technology, Atlanta, USA",
+          "GeorgiaTech Europe - IRL2958 GT-CNRS, Metz, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

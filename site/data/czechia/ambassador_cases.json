@@ -1,0 +1,4172 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-11-29T11:01:00Z",
+  "region": "czechia",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 105,
+    "institution_type": 0,
+    "local_language_relevance": 125,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 105,
+    "institution_type": 0,
+    "local_language_relevance": 125,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-90039d2f9521",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I3124150290",
+        "institution_name": "Universidad San Sebastián",
+        "works": 20,
+        "signals": [
+          "affiliation mentions \"Czechia\"",
+          "author country CZ"
+        ],
+        "affiliation_examples": [
+          "Facultad de Ingeniería, Arquitectura y Diseño, Universidad San Sebastián, Lientur 1457, Concepción, Chile",
+          "Facultad de Ingeniería, Arquitectura y Diseño, Universidad San Sebastián, Lientur 1457, Concepción, Chile; RECETOX, Faculty of Science, Masaryk University, Kotl",
+          "Faculty of Engineering and Technology, San Sebastián University, Concepción, Chile"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-06bb87aca033",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I138689650",
+        "institution_name": "University of Padua",
+        "works": 15,
+        "signals": [
+          "affiliation mentions \"Czechia\"",
+          "author country CZ"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Sciences, University of Padua, Padova 35131, Italy; Department of Environmental and Biological Sciences, University of Eastern Finland, J",
+          "Department of Chemical Sciences, University of Padua, Padova, Italy",
+          "Department of Plankton and Microbial Ecology, Leibniz-Institute of Freshwater Ecology and Inland Fisheries (IGB), Stechlin, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d096ef50fa04",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I175532246",
+        "institution_name": "University of Eastern Finland",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Czechia\"",
+          "author country CZ"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Sciences, University of Padua, Padova 35131, Italy; Department of Environmental and Biological Sciences, University of Eastern Finland, J"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-16195bbd11fe",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I4210116314",
+        "institution_name": "Leibniz Institute of Freshwater Ecology and Inland Fisheries",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Czechia\"",
+          "author country CZ"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Sciences, University of Padua, Padova, Italy",
+          "Department of Plankton and Microbial Ecology, Leibniz-Institute of Freshwater Ecology and Inland Fisheries (IGB), Stechlin, Germany",
+          "Institute for Nanomaterials, Advanced Technologies, and Innovation, Technical University of Liberec, Liberec, Czechia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d23a99402127",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I4210155236",
+        "institution_name": "National Research Council",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Czechia\"",
+          "author country CZ"
+        ],
+        "affiliation_examples": [
+          "Department of Optics, Faculty of Science, Palacky University, 17. listopadu 12, 77146 Olomouc, Czechia",
+          "Institute of Applied Sciences and Intelligent Systems “E. Caianiello”, National Research Council (ISASI-CNR), via Campi Flegrei 34, 80078 Pozzuoli, Napoli, Ital"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c98fa17997f6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I60858718",
+        "institution_name": "University of Aveiro",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Czechia\"",
+          "author country CZ"
+        ],
+        "affiliation_examples": [
+          "CICECO Aveiro Institute of Materials, Physics department, University of Aveiro, 3810-193 Aveiro, Portugal",
+          "VSB-Technical University of Ostrava, Department of Physics, Faculty of Electrical Engineering and Computer Science, Ostrava, Czechia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b624da4e395a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I99464096",
+        "institution_name": "KU Leuven",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Czechia\"",
+          "author country CZ"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, KU Leuven, Celestijnenlaan 200F, B-3001 Leuven, Belgium",
+          "Department of Chemical and Biochemical Engineering, Korea University, 145 Anam-Ro, Sungbuk-Gu, Seoul 02841, Republic of Korea",
+          "Nanotechnology Centre, CEET, VSB-Technical University of Ostrava, 17 listopadu 2172/15, 708 00 Ostrava-Poruba, Czechia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8b4ce30e48aa",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I197347611",
+        "institution_name": "Korea University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Czechia\"",
+          "author country CZ"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, KU Leuven, Celestijnenlaan 200F, B-3001 Leuven, Belgium",
+          "Department of Chemical and Biochemical Engineering, Korea University, 145 Anam-Ro, Sungbuk-Gu, Seoul 02841, Republic of Korea",
+          "Nanotechnology Centre, CEET, VSB-Technical University of Ostrava, 17 listopadu 2172/15, 708 00 Ostrava-Poruba, Czechia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b071d0179366",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I87653560",
+        "institution_name": "VTT Technical Research Centre of Finland",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Czechia\"",
+          "author country CZ"
+        ],
+        "affiliation_examples": [
+          "Institute of Plasma Physics of the Czech Academy of Sciences, Za Slovankou 1782/3 182 00, Prague 8, Czechia",
+          "VTT Technical Research Center of Finland Ltd., Ruukinmestarintie 2, Espoo 02330, Finland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ae5f99d7fabe",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I4210091512",
+        "institution_name": "Institute of Applied Science and Intelligent Systems",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Czechia\"",
+          "author country CZ"
+        ],
+        "affiliation_examples": [
+          "Department of Optics, Faculty of Science, Palacky University, 17. listopadu 12, 77146 Olomouc, Czechia",
+          "Institute of Applied Sciences and Intelligent Systems “E. Caianiello”, National Research Council (ISASI-CNR), via Campi Flegrei 34, 80078 Pozzuoli, Napoli, Ital"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-64fb666d1488",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I4210107786",
+        "institution_name": "Netherlands Institute of Ecology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Czechia\"",
+          "author country CZ"
+        ],
+        "affiliation_examples": [
+          "Biology Centre CAS, Na Sádkách 7, 370 05 České Budějovice, Czechia",
+          "Department of Microbial Ecology, Netherlands Institute of Ecology (NIOO-KNAW), 6700 AB Wageningen, The Netherlands"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-72607e18eaae",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I153976015",
+        "institution_name": "University of Ljubljana",
+        "works": 48,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d86a747581fe",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I2802939387",
+        "institution_name": "Norwegian Institute for Water Research",
+        "works": 46,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5357a2ff73f7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I19820366",
+        "institution_name": "Chinese Academy of Sciences",
+        "works": 24,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c060e9baaf4b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I184693016",
+        "institution_name": "China Medical University",
+        "works": 19,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d311ffa1d506",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I4210126829",
+        "institution_name": "China Medical University Hospital",
+        "works": 19,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-17efd702e40e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I315729180",
+        "institution_name": "Noakhali Science and Technology University",
+        "works": 16,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1a8737343525",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I865915315",
+        "institution_name": "Vrije Universiteit Amsterdam",
+        "works": 15,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2e2b05edf963",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I145847075",
+        "institution_name": "TU Wien",
+        "works": 14,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-479ccb88e1b8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I92869138",
+        "institution_name": "BOKU University",
+        "works": 12,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-725c84a40bfd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I193775966",
+        "institution_name": "Yonsei University",
+        "works": 11,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2937659ea4b2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I37696226",
+        "institution_name": "University of Maribor",
+        "works": 9,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b06be045691d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I40120149",
+        "institution_name": "University of Oxford",
+        "works": 8,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-70ee5662dbb9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I170230895",
+        "institution_name": "Warsaw University of Life Sciences",
+        "works": 7,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1958822b960b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I207624831",
+        "institution_name": "Slovak Academy of Sciences",
+        "works": 7,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2bfeff1ae06f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I128193699",
+        "institution_name": "Slovak University of Agriculture in Nitra",
+        "works": 6,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-288a5cbabad1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I4210086403",
+        "institution_name": "Polymer Institute of the Slovak Academy of Sciences",
+        "works": 6,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d776afa23d05",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I47996466",
+        "institution_name": "University of Warmia and Mazury in Olsztyn",
+        "works": 6,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-901fd7bc3c3b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I54009628",
+        "institution_name": "University of Bayreuth",
+        "works": 6,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9eaa0c8e1411",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I34250744",
+        "institution_name": "University of Łódź",
+        "works": 5,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ecad007ef2b0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I38685851",
+        "institution_name": "Universidad Católica de la Santísima Concepción",
+        "works": 5,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cfa636ea25ca",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I46597724",
+        "institution_name": "Poznań University of Technology",
+        "works": 5,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-760b6df26d9b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I74788687",
+        "institution_name": "Comenius University Bratislava",
+        "works": 5,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-35102841c148",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I150540706",
+        "institution_name": "University of Veterinary Medicine Vienna",
+        "works": 4,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2aa0df874972",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I16076960",
+        "institution_name": "COMSATS University Islamabad",
+        "works": 4,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-27ff9ddb5eb5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I161597582",
+        "institution_name": "Recep Tayyip Erdoğan University",
+        "works": 4,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2de0fbda6c46",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I30849647",
+        "institution_name": "Tomsk Polytechnic University",
+        "works": 4,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9c5fdd3bec69",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I32597200",
+        "institution_name": "Ghent University",
+        "works": 4,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8bc0ef781d30",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I4210133311",
+        "institution_name": "Shoolini University",
+        "works": 4,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b04c0e7b4cd3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I4405286083",
+        "institution_name": "COMSATS University Islamabad, Lahore Campus",
+        "works": 4,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a3e10cbd5c83",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I59411706",
+        "institution_name": "Adam Mickiewicz University in Poznań",
+        "works": 4,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-42be4ec771da",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I9300472",
+        "institution_name": "Bournemouth University",
+        "works": 4,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5cf47ce8858f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I196699116",
+        "institution_name": "Wuhan University of Technology",
+        "works": 3,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fd555ad406fb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I23946033",
+        "institution_name": "University of Tehran",
+        "works": 3,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-71745abc4d2e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I241749",
+        "institution_name": "University of Cambridge",
+        "works": 3,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a05ef819ecfd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I3006985408",
+        "institution_name": "Jožef Stefan Institute",
+        "works": 3,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e44971da6b39",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I35440088",
+        "institution_name": "ETH Zurich",
+        "works": 3,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-763670863b4c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I39063666",
+        "institution_name": "University of Catania",
+        "works": 3,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3d3079c2562c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I4210114429",
+        "institution_name": "Leibniz Institute for Catalysis",
+        "works": 3,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e9a57c6590d7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I4210117288",
+        "institution_name": "Central European Institute of Technology",
+        "works": 3,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b6b7d8acd28c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I4210120696",
+        "institution_name": "South China Botanical Garden",
+        "works": 3,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6f8233036b7b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I4210154694",
+        "institution_name": "Institute for Chemical and Physical Processes",
+        "works": 3,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8a7e3d3ee8b1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I50441567",
+        "institution_name": "Universitat de les Illes Balears",
+        "works": 3,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-aa35f37cc5d7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I55143463",
+        "institution_name": "University of Turin",
+        "works": 3,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fa2b01aa364f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I117965899",
+        "institution_name": "University of Hawaiʻi at Mānoa",
+        "works": 2,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-acdd915e2ce1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I119476548",
+        "institution_name": "Agricultural University of Iceland",
+        "works": 2,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bf9c2c1bef55",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I141568987",
+        "institution_name": "Hong Kong Baptist University",
+        "works": 2,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-39841b013979",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I143578492",
+        "institution_name": "Asia University",
+        "works": 2,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-db434215d465",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I149851306",
+        "institution_name": "National Academy of Sciences of Ukraine",
+        "works": 2,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b97070d591ad",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I151221077",
+        "institution_name": "Chung Yuan Christian University",
+        "works": 2,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0e0d447c5140",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I179311214",
+        "institution_name": "Gulf University for Science & Technology",
+        "works": 2,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-34edf242c668",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I2802565870",
+        "institution_name": "Senckenberg Research Institute and Natural History Museum Frankfurt/M",
+        "works": 2,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-26f447d834eb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I3122011922",
+        "institution_name": "University of Žilina",
+        "works": 2,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7fb9d9938192",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I3132702812",
+        "institution_name": "Uttaranchal University",
+        "works": 2,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3229020f13e9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I4210089584",
+        "institution_name": "Institute of Hydrobiology",
+        "works": 2,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c23031b3085e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I4210103266",
+        "institution_name": "Deltares",
+        "works": 2,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ca3e9c7d4296",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I4391767798",
+        "institution_name": "State Key Laboratory of Advanced Technology For Materials Synthesis and Processing",
+        "works": 2,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ac9a2b2d38d1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I45084792",
+        "institution_name": "University of Florence",
+        "works": 2,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-62fccd1280b6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I62916508",
+        "institution_name": "Technical University of Munich",
+        "works": 2,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-441e7e45e534",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I71267560",
+        "institution_name": "University of Naples Federico II",
+        "works": 2,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-589a0babbb11",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I75705878",
+        "institution_name": "Institute of Physics",
+        "works": 2,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8451f24c7ee7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I8204097",
+        "institution_name": "Ludwig-Maximilians-Universität München",
+        "works": 2,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fac29c514baf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I83579964",
+        "institution_name": "Széchenyi István University",
+        "works": 2,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-18df79bec777",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I864159182",
+        "institution_name": "University of Silesia in Katowice",
+        "works": 2,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ce56efc06800",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I98461037",
+        "institution_name": "Tecnológico de Monterrey",
+        "works": 2,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a5eb7f08c7d0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I102134673",
+        "institution_name": "Linköping University",
+        "works": 1,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-53bc52408064",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I102322142",
+        "institution_name": "Rutgers, The State University of New Jersey",
+        "works": 1,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-13ae7a8b7638",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I110166357",
+        "institution_name": "University of Delhi",
+        "works": 1,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0276f624103a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I114112103",
+        "institution_name": "Leibniz University Hannover",
+        "works": 1,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-840c6984d850",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I12649496",
+        "institution_name": "INTI International University",
+        "works": 1,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8e88bb208858",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I165339363",
+        "institution_name": "Universidad de Oviedo",
+        "works": 1,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e12025b6ca05",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I172675005",
+        "institution_name": "Nanyang Technological University",
+        "works": 1,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-330c4c0bb7ec",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I172901346",
+        "institution_name": "St Petersburg University",
+        "works": 1,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4e61f0c64a20",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I253829411",
+        "institution_name": "Davao Oriental State University",
+        "works": 1,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-76e789ea9f67",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I26437253",
+        "institution_name": "Örebro University",
+        "works": 1,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-66fd0b762e97",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I27765905",
+        "institution_name": "North-West University",
+        "works": 1,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bde20ba1ea13",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I2801148265",
+        "institution_name": "Bio Base Europe",
+        "works": 1,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3344081292b4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I287756978",
+        "institution_name": "Busitema University",
+        "works": 1,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-822d539e150b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I29770179",
+        "institution_name": "Budapest University of Technology and Economics",
+        "works": 1,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ee5197cb160f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I4210087982",
+        "institution_name": "Fachhochschule Salzburg",
+        "works": 1,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b6ebae66e26e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I4210100283",
+        "institution_name": "Laboratoire des Sciences de l'Ingénieur, de l'Informatique et de l'Imagerie",
+        "works": 1,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8ec72fb19ff3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I4210101684",
+        "institution_name": "Institute of Soil Science and Plant Cultivation",
+        "works": 1,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2d24dee34157",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I4210102412",
+        "institution_name": "Yan'an University",
+        "works": 1,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-52e29cc681e7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I4210104611",
+        "institution_name": "GenØk",
+        "works": 1,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-da69974fe7bb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I4210156920",
+        "institution_name": "Slovak Centre of Scientific and Technical Information",
+        "works": 1,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-04be20ad6dca",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I4210158097",
+        "institution_name": "Institute of Botany",
+        "works": 1,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-326d1e00c877",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I43337087",
+        "institution_name": "Hebei University",
+        "works": 1,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0406a6fa6325",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I4405257012",
+        "institution_name": "Institute of Biogeochemistry and Pollutant Dynamics",
+        "works": 1,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c30c31f96ff3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I4800084",
+        "institution_name": "Southwest Jiaotong University",
+        "works": 1,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c46da1062272",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I5023651",
+        "institution_name": "McGill University",
+        "works": 1,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7549f10eaa4c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I56306041",
+        "institution_name": "Lebanese American University",
+        "works": 1,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c27e2c1a9c24",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I68947357",
+        "institution_name": "Université de Strasbourg",
+        "works": 1,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-66024236649c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I72951846",
+        "institution_name": "Washington State University",
+        "works": 1,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cc6ec9b70af4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I90340485",
+        "institution_name": "Sher-e-Bangla Agricultural University",
+        "works": 1,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-010114f30ac7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Czechia?",
+      "evidence": {
+        "institution_id": "I95634034",
+        "institution_name": "Gazi University",
+        "works": 1,
+        "signals": [
+          "author country CZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-be38ebfbdd26",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2234672666",
+        "title": "Biologicky rozložitelné polymery",
+        "language": "sk"
+      },
+      "current_value": "language sk",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-85c5ec320949",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2246955541",
+        "title": "Biodegradabilní obalové materiály",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c9195e429c9c",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2280739869",
+        "title": "Recyklace plastových odpadů",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-135f218b5448",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2463311225",
+        "title": "Plastové odpady jejich úprava, zhodnocení a odstranění se zaměřením na biologicky rozložitelné plasty",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a4a894bb3d5c",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2577108685",
+        "title": "Analýza biodegradability plastových materiálů v laboratorních a reálných podmínkách kompostování",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1ba766acd123",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2580643401",
+        "title": "Vliv užití separované hovězí kejdy jako plastického organického steliva na zdravotní stav, reprodukční ukazatele a kvalitu mléka ustájených krav a mikroklima stáje.",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b22bf88c78cd",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2597211080",
+        "title": "Analýza možnosti zvýhodnění občanů při nakládání s plastovými odpady formou Studie proveditelnosti",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a26449e74429",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2786123152",
+        "title": "Environmentální management firmy Greiner Packaging Slušovice, s.r.o. a jeho vyhodnocení",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4659df790c8c",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2926899811",
+        "title": "Littering v obchodních centrech Prahy",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0e97ed5c6438",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2943060642",
+        "title": "Význam plastů a důsledky plastového odpadu: Sociologický pohled na možnosti řešení akumulace plastového odpadu v oceánech",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c564a8bfe95f",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2950840513",
+        "title": "Hodnocení rozkladu různých typů degradovatelných plastů v laboratorních podmínkách kompostování",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e0e8c8727b84",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3008484376",
+        "title": "Kvantitativní srovnání publikací v oblasti znečištění prostředí mikroplasty a výdajů na výzkum a vývoj ve vybraných zemích EU",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2aee650811f9",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3044697817",
+        "title": "Nakládání s plastovým odpadem na Bali",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1ff7defeb523",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3096779754",
+        "title": "Porovnání environmentálních dopadů různých typů jogurtových kelímků",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-19cec5ceeb2c",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3116534137",
+        "title": "Zavádění analytické metody pro kvalitativní stanovení mikroplastů ve vodách",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f2708e7bb56b",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3162755301",
+        "title": "CSR marketing a odpovědnost české populace v používání jednorázových plastových obalů",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a566f5c35b7e",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3186343292",
+        "title": "Hodnocení rozkladu biologicky rozložitelných plastů v podmínkách domácího kompostování",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2beee0639e89",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4246420795",
+        "title": "Environmentální aspekty výuky geografie na 2. stupni základních škol",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8b5bf1ec0ab7",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W566879613",
+        "title": "Recyklační technologie v odpadovém hospodářství",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ad23d0d5f118",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7112086465",
+        "title": "Návrh drtiče plastů",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-10b813a29844",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7112130594",
+        "title": "Charakterizace částic mikroplastů připravených z plastových výrobků",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a38547638f20",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7112531596",
+        "title": "LCA plastového odpadu",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0b63730fe352",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7113085100",
+        "title": "Udržitelnost a cirkulární ekonomika v podniku z odvětví výroby potravinářských výrobků",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-22f52c39cbb3",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7113354322",
+        "title": "Vliv polykarbonátových mikroplastů na rostliny",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c15ad35e0615",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7113385767",
+        "title": "Proces vzniku mikroplastů při degradaci plastů v modelových podmínkách",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6bcaa01a593f",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7113558873",
+        "title": "Jednorázové plasty a dopad na životní prostředí",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-72243227aad7",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7126929001",
+        "title": "Možnosti využití mikroorganismů pro rozklad plastového odpadu",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-22122f1e98e4",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7127085023",
+        "title": "Microplastics in the digestive tracts of 7 whale species",
+        "language": "zh"
+      },
+      "current_value": "language zh",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c1c5cf404169",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7128323420",
+        "title": "Disposable plastic products on the Czech market",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fb01db707fa6",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7128325620",
+        "title": "Evaluation of the incidence of mastitis in dairy cows in loose housing.",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b3ce9fa672d2",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7128329853",
+        "title": "Development of a 2D sidescrolling video game for Windows in Unity",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2e19ec06db7d",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7128330707",
+        "title": "Detection and visualization of native and artificial chondrogenous tissue using biophysical methods",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3bea591837ed",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7128335900",
+        "title": "Bioplastics and their use on market",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8ad66006bb70",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7128346374",
+        "title": "Influence of application separated cattle slurry as plastic bedding on the cleanness of body surface and ethological display stabled cows and selected parameters of stable#x2019;s environment.",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a1416d093db8",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135431995",
+        "title": "Vliv mikroplastů na živočišný organismus",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6b560bc9bf62",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135439392",
+        "title": "Long-term impact of plastic pollution on sea turtles in Indonesia",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-68ea9c607f32",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135445306",
+        "title": "Plasty a jejich dopad na životní prostředí",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-51d02fbd818c",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135449007",
+        "title": "Microplastics in drinking water",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dcec9c3804f4",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135476246",
+        "title": "3D systémy kultivace jako nástroj pro studium dendritických buněk",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9d09d425d89d",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135501537",
+        "title": "Regulation of Depository-Refund System for Beverage Containers",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9cf94a03c9e2",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135506040",
+        "title": "Ekonomické aspekty zálohování vratných plastových obalů v ČR",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-516c59d6f677",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135507021",
+        "title": "Studie nakládání s čistírenským kalem na vybrané čistírně odpadních vod",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ec8ecef3b07a",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135526020",
+        "title": "Removal of microplastics from water",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b21ed30e26e5",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135529099",
+        "title": "MANAGEMENT OF BIOWASTE",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-14aadb7c8255",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135532064",
+        "title": "Microplastics in solid matrices of the environment",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-08480aa12c17",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135554956",
+        "title": "Methods for monitoring microbial degradation of bioplastics",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ecc0b4849b0f",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135555639",
+        "title": "Microplastics and plastics from a legal perspective",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b57cc2f2b196",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135555804",
+        "title": "Návrh nábytkového prvku s využitím recyklovaného plastu",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2fff638c7cc8",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135556925",
+        "title": "Rozložitelnost plastů v aerobním a anaerobním prostředí",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e9918c3a1c7d",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135566606",
+        "title": "Microplastics and their effects on the metabolism of animal cells",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ae98dcdda33d",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135566787",
+        "title": "Separation of microplastics from sewage sludge using heavy liquids",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5e568f4dfa99",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135569534",
+        "title": "Stanovení obsahu plastů v mořských a jezerních sedimentech",
+        "language": "sk"
+      },
+      "current_value": "language sk",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bc5612ec3a88",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135572652",
+        "title": "Snahy o zníženie kontaminácie vodného prostredia plastmi prostredníctvom obmedzenia používania mikroperličiek",
+        "language": "sk"
+      },
+      "current_value": "language sk",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e06207835f42",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135576108",
+        "title": "3D tisk v oblasti potravinových obalů",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5e99c1298fa9",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135583456",
+        "title": "Využití vybraných druhů recyklovaných plastů a jejich zpracováni",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bcc928d75984",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135584784",
+        "title": "Zdroje mikroplastů v odpadní vodě",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fec60e923976",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135593489",
+        "title": "Toxicity of microplastics and nanoplastics",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-92d72f67db0a",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135607769",
+        "title": "Bioplasty a jejich vliv na životní prostředí",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a18f89400861",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135609346",
+        "title": "Detection of microplastics in the environment",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-259930e155e3",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135617608",
+        "title": "Návrh nábytkového prvku inspirovaného 60. lety",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ea74a1b4630b",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135629367",
+        "title": "Analysis of Conditions for the Implementation of Dynamic Points in the Chemistry Curriculum as a General Education Subject - Microplastics",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b01dae03a861",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135629669",
+        "title": "Hodnocení rozkladu různých typů rozložitelných plastů v laboratorních podmínkách kompostování",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f2a6f5af3b54",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135643526",
+        "title": "Mikroplasty a jejich vliv na životní prostředí",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-54baed430220",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135644976",
+        "title": "Rozklad vybraných biologicky rozložitelných materiálů v reálných podmínkách kompostování gastroodpadů",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9a30a2bfafd2",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135647781",
+        "title": "Methods for the detection of microplastics in environmental samples.",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c8779ff92993",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135650879",
+        "title": "Advantages and disadvantages of vermicomposting toilets",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b818a266eecc",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135655174",
+        "title": "Occurrence and removal of polluting organic substances during drinking water treatment",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d955f4767a20",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135656948",
+        "title": "Genové úpravy sinic pro degradaci plastů",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-06119c0633fb",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135663666",
+        "title": "Nakládání s plasty, případová studie Ghana",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f2cab3624567",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135670223",
+        "title": "Effects of microplastics on earthworm gut microbiome, their immunity system and metabolome",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bd461d2a939f",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135677158",
+        "title": "Effects of the use of separated bovine manure as organic plastic litter on the state of health, reproductive performance and quality of milk cows and kept stable microclimate.",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-243aa0e5ff0d",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135680932",
+        "title": "Analysis of Littering in the protected areas of the Czech Republic",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-da93ea6ad239",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135709764",
+        "title": "Biodegradable plastics in the waste management system",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8db9f4c04033",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135712403",
+        "title": "Preparation of textiles from hyaluronan, its derivatives and other biopolymers for medical applications",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1f07a4a4790a",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135717099",
+        "title": "Ekomateriály na báze plastických hmôt v nábytkárstve",
+        "language": "sk"
+      },
+      "current_value": "language sk",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-598b0c9483bf",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135719124",
+        "title": "Characterisation and elimination of compounds difficult to remove during water treatment",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-61c557f145fa",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135733566",
+        "title": "Stanovení obsahu plastů v kompostech",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1665d3d41554",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135734223",
+        "title": "Zhodnocení přítomnosti plastového odpadu v jeskyních Moravského krasu",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-008ef8eb3c9a",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135739971",
+        "title": "The issue of microplastics in the aquatic environment",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-63e7174b0924",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135743561",
+        "title": "Transport of microplastic in porous media",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e8482e6be40f",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135748839",
+        "title": "Mikroplasty v mořských plodech a jejich dopad na lidské zdraví",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c5006f381940",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135750866",
+        "title": "Pevnost rohových spojů úložného nábytku z recyklovaných materiálů ovlivněných extrémním působením tepla",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e2e22cb13823",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135753959",
+        "title": "Diversity of soil microbial communities in relation to biodegradation of polymers",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-01c87be62d3c",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135754750",
+        "title": "Vývoj materiálů v odvětví udržitelné módy v rámci cirkulární ekonomiky EU",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6e08772763c3",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135757038",
+        "title": "Biodegradabilní materiály a jejich možný vliv na odpadové hospodářství",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8435ad20520c",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135766059",
+        "title": "THE INFLUENCE OF SEPARATED CATTLE SLURRY UTILISATION AS PLASTIC ORGANIC LITTER ON THE CLEANNESS OF BODY SURFACE AND ETHOLOGICAL DISPLAYS STABLED COWS ANG SELECTED PARAMETRS OF STABLE´S ENVIRONMENT",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f8b2d23de1a2",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135784548",
+        "title": "Stanovení obsahu plastů v mořských a jezerních sedimentech",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7ad18918e846",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135787238",
+        "title": "Microplastics in deep-sea fish",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3ea5031944f8",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135787376",
+        "title": "Biologicky rozložitelné materiály a jejich vliv na odpadové hospodářství",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b73b74a29ecd",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135796344",
+        "title": "Effect of current climate change on ecosystems of mountain lakes",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ac7c02fd7388",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135797620",
+        "title": "Application of environmental product declaration of moulded plastic parts",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5569af7bd148",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135805837",
+        "title": "Waste art, distinct triviality",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7d6c64aca862",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135810048",
+        "title": "The Siso Sperm Whale - The Face of Illegal Fishing in the Mediterranean Sea",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-71b25c4f2906",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135815968",
+        "title": "Biodegradability assessment of new types of lightweight polyurethanes",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3b8b28bd54e2",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135834988",
+        "title": "Rostliny jako zdroj biodegradovatelných plastů – genetické aspekty",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6c4cae437d31",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135838465",
+        "title": "COLLECTION SCHEME OF MOBILE PHONES AND ITS IMPACT ON ENVIRONMENT",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ee19ac4ce05d",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135841512",
+        "title": "Optimalizace izolace RNA v kontextu plastového znečištění u akvatických mikroorganismů",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ad5357d87645",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135841598",
+        "title": "Biodegradabilní plasty - jejich výroba a ekonomické zhodnocení",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9e1a462ade3c",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135867352",
+        "title": "COLLECTION SCHEME OF MOBILE PHONES AND ITS IMPACT ON ENVIRONMENT",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4fb199194b13",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135868174",
+        "title": "Optimalizace MALDI-TOF hmotnostní spektrometrie pro detekci plastových částic",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-eb98fc0db3da",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135869014",
+        "title": "Marketingová analýza nábytkářského trhu ve vybraném regionu",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9c34c910f51b",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135870332",
+        "title": "Biodegradabilní plasty a přírodní materiály, jejich zhodnocení a odstranění",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3846c4b179a9",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135883580",
+        "title": "Low-energy recycling of poly(ethylen terephthalate) waste",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f87b960e33f0",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135908781",
+        "title": "Microplastics in General Secondary Chemistry Education",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b97e5b734e38",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135909622",
+        "title": "Zatěžování konstrukce rohových spojů exteriérového nábytku vystaveného působení tepla",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d376d580a4c8",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135912393",
+        "title": "Možnosti zpracování bioplastů",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dbac0aa8113c",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135929746",
+        "title": "Application of analytical pyrolysis for the detection of plastics and microplastics in the environment",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3a027c4f405a",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135943589",
+        "title": "Plasty jako zdroj znečištění",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dd42fa96a349",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135959176",
+        "title": "Molecular mechanisms of microplastics toxicity",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7202ad1ea048",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135977698",
+        "title": "Influence of microplastics on aquatic organisms - an overview study",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-649fdcc54495",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7135992712",
+        "title": "Study of sorption of pharmaceuticals and compounds from personal care products to microplastics underfield conditions",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4955f330c9f6",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7136002693",
+        "title": "Využitie biorozložiteľných plastov v potravinárskom priemysle",
+        "language": "sk"
+      },
+      "current_value": "language sk",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-58ff0be31c10",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7136002885",
+        "title": "Influence of bovine manure separator used as a plastic litter on selected indicators of animal welfare",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5a9921523294",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7136009313",
+        "title": "Biodegradabilní plasty a jejich vliv na odpadové hospodářství",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c63f22014035",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7153011496",
+        "title": "Co přinesla velká voda?",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-73a3bfe32800",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7162557407",
+        "title": "Optimizing Extensive Wastewater Treatment Technologies to Enhance the Quality of Discharged Wastewater in Response to Rising Demands",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-432639188b75",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7163096402",
+        "title": "Factors influencing microplastic – metal interactions",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d62cd36a4e02",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7163600371",
+        "title": "Chemical recycling of PET-G for the preparation of polyols for use in pultrusion technology of polyurethane matrix composites",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b323a595628a",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7164258972",
+        "title": "Design of plastic recycling machine from 3D printers",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4ecd2d297187",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7164717252",
+        "title": "The study of microplastic – risk elements interactions",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cb38ba5319a5",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7207961362",
+        "title": "Znečišťující látky antropogenního původu a jejich akutní toxicita pro vybrané sladkovodní organismy",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1310f5c5cafa",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7208388682",
+        "title": "Vliv urbanizace na kvalitu vody v malých tocích: Případová studie z ČR a Španělska se zaměřením na mikroplasty",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c61d961f1e18",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7208550728",
+        "title": "Biodegradace PET mikroplastů v testovacím médiu",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-eabd809ba9d8",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7208674814",
+        "title": "Vliv kontaminace půdy mikroplasty na fyziologii rostlin",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8333151ec3f2",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7223221718",
+        "title": "Částice emitované z pneumatik v průběhu testu automobilů na válcové stolici",
+        "language": "cs"
+      },
+      "current_value": "language cs",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

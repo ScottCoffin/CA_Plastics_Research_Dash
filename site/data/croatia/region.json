@@ -1,0 +1,648 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "croatia",
+  "name": "Croatia",
+  "iso": "HR",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 313,
+    "first_year": 2003,
+    "last_complete_year": 2025,
+    "works_with_pmid": 99
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1971,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1972,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1973,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1974,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1975,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1976,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1977,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1978,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1979,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1980,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1981,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1982,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1983,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1984,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1985,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1986,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1987,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1988,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1989,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1990,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1991,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1992,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1993,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1994,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1995,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1996,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1997,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1998,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1999,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2000,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2001,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2002,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2003,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2004,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2005,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2006,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2007,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2008,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2009,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2010,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2011,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2012,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2013,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2014,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2015,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2016,
+      "count": 5,
+      "partial": false
+    },
+    {
+      "year": 2017,
+      "count": 5,
+      "partial": false
+    },
+    {
+      "year": 2018,
+      "count": 8,
+      "partial": false
+    },
+    {
+      "year": 2019,
+      "count": 11,
+      "partial": false
+    },
+    {
+      "year": 2020,
+      "count": 18,
+      "partial": false
+    },
+    {
+      "year": 2021,
+      "count": 17,
+      "partial": false
+    },
+    {
+      "year": 2022,
+      "count": 40,
+      "partial": false
+    },
+    {
+      "year": 2023,
+      "count": 34,
+      "partial": false
+    },
+    {
+      "year": 2024,
+      "count": 43,
+      "partial": false
+    },
+    {
+      "year": 2025,
+      "count": 61,
+      "partial": false
+    },
+    {
+      "year": 2026,
+      "count": 56,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 199
+    },
+    {
+      "id": "T10389",
+      "name": "Polymer crystallization and properties",
+      "count": 10
+    },
+    {
+      "id": "T10661",
+      "name": "biodegradable polymer synthesis and properties",
+      "count": 9
+    },
+    {
+      "id": "T11108",
+      "name": "Municipal Solid Waste Management",
+      "count": 6
+    },
+    {
+      "id": "T10079",
+      "name": "Nanoparticles: synthesis and applications",
+      "count": 5
+    },
+    {
+      "id": "T10686",
+      "name": "Effects and risks of endocrine disrupting chemicals",
+      "count": 5
+    },
+    {
+      "id": "T10036",
+      "name": "Advanced Neural Network Applications",
+      "count": 4
+    },
+    {
+      "id": "T10513",
+      "name": "Natural Fiber Reinforced Composites",
+      "count": 3
+    },
+    {
+      "id": "T10898",
+      "name": "Pro-Environmental Behavior and Attitudes",
+      "count": 3
+    },
+    {
+      "id": "T12414",
+      "name": "Coastal and Marine Management",
+      "count": 3
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I181343428",
+      "name": "University of Zagreb",
+      "ror": "https://ror.org/00mv6sv71",
+      "type": "education",
+      "works": 146
+    },
+    {
+      "id": "I4210123216",
+      "name": "Ruđer Bošković Institute",
+      "ror": "https://ror.org/02mw21745",
+      "type": "facility",
+      "works": 59
+    },
+    {
+      "id": "I51314090",
+      "name": "University of Osijek",
+      "ror": "https://ror.org/05sw4wc49",
+      "type": "education",
+      "works": 25
+    },
+    {
+      "id": "I154347574",
+      "name": "University of Rijeka",
+      "ror": "https://ror.org/05r8dqr10",
+      "type": "education",
+      "works": 22
+    },
+    {
+      "id": "I4210156528",
+      "name": "Institute of Oceanography and Fisheries",
+      "ror": "https://ror.org/04ma0p518",
+      "type": "facility",
+      "works": 22
+    },
+    {
+      "id": "I92251255",
+      "name": "University of Split",
+      "ror": "https://ror.org/00m31ft63",
+      "type": "education",
+      "works": 20
+    },
+    {
+      "id": "I4210147716",
+      "name": "Institute for Medical Research and Occupational Health",
+      "ror": "https://ror.org/052zr0n46",
+      "type": "facility",
+      "works": 16
+    },
+    {
+      "id": "I4387154256",
+      "name": "Faculty of Mechanical Engineering and Naval Architecture in Zagreb",
+      "ror": "https://ror.org/00j5kgp20",
+      "type": "education",
+      "works": 16
+    },
+    {
+      "id": "I180629606",
+      "name": "University of Dubrovnik",
+      "ror": "https://ror.org/05yptqp13",
+      "type": "education",
+      "works": 12
+    },
+    {
+      "id": "I4210098658",
+      "name": "Hrvatski zavod za javno zdravstvo",
+      "ror": "https://ror.org/00h4fkb86",
+      "type": "other",
+      "works": 10
+    },
+    {
+      "id": "I4210112525",
+      "name": "Croatian Veterinary Institute",
+      "ror": "https://ror.org/01svwyw14",
+      "type": "facility",
+      "works": 10
+    },
+    {
+      "id": "I4210105025",
+      "name": "University North",
+      "ror": "https://ror.org/01afbkc02",
+      "type": "education",
+      "works": 8
+    },
+    {
+      "id": "I56033108",
+      "name": "University of Zadar",
+      "ror": "https://ror.org/00t89vb53",
+      "type": "education",
+      "works": 8
+    },
+    {
+      "id": "I25607154",
+      "name": "Juraj Dobrila University of Pula",
+      "ror": "https://ror.org/006ks2460",
+      "type": "education",
+      "works": 7
+    },
+    {
+      "id": "I4390039327",
+      "name": "Faculty of Electrical Engineering and Computing in Zagreb",
+      "ror": "https://ror.org/04e90ca47",
+      "type": "education",
+      "works": 5
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5035380375",
+      "name": "Martina Miloloža",
+      "works": 18
+    },
+    {
+      "id": "A5057807107",
+      "name": "Dajana Kučić Grgić",
+      "works": 18
+    },
+    {
+      "id": "A5065254515",
+      "name": "Pero Tutman",
+      "works": 15
+    },
+    {
+      "id": "A5076103569",
+      "name": "Šime Ukić",
+      "works": 14
+    },
+    {
+      "id": "A5010261267",
+      "name": "Ivana Vinković Vrček",
+      "works": 13
+    },
+    {
+      "id": "A5043937131",
+      "name": "Tomislav Bolanča",
+      "works": 13
+    },
+    {
+      "id": "A5004731358",
+      "name": "Matija Cvetnić",
+      "works": 12
+    },
+    {
+      "id": "A5044672685",
+      "name": "Hrvoje Kušić",
+      "works": 11
+    },
+    {
+      "id": "A5006603799",
+      "name": "Kristina Bule",
+      "works": 10
+    },
+    {
+      "id": "A5059637292",
+      "name": "Vlado Cuculić",
+      "works": 10
+    },
+    {
+      "id": "A5085265547",
+      "name": "Dubravka Bojanić Varezić",
+      "works": 10
+    },
+    {
+      "id": "A5021701966",
+      "name": "Vesna Ocelić Bulatović",
+      "works": 9
+    },
+    {
+      "id": "A5028728717",
+      "name": "Zlata Hrnjak‐Murgić",
+      "works": 9
+    },
+    {
+      "id": "A5037836527",
+      "name": "Nikolina Peranić",
+      "works": 9
+    },
+    {
+      "id": "A5044074517",
+      "name": "Lucija Božičević",
+      "works": 9
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "IT",
+      "name": "Italy",
+      "works": 41
+    },
+    {
+      "iso": "SI",
+      "name": "Slovenia",
+      "works": 37
+    },
+    {
+      "iso": "DE",
+      "name": "Germany",
+      "works": 21
+    },
+    {
+      "iso": "FR",
+      "name": "France",
+      "works": 17
+    },
+    {
+      "iso": "CN",
+      "name": "China",
+      "works": 15
+    },
+    {
+      "iso": "ES",
+      "name": "Spain",
+      "works": 15
+    },
+    {
+      "iso": "GR",
+      "name": "Greece",
+      "works": 14
+    },
+    {
+      "iso": "NO",
+      "name": "Norway",
+      "works": 13
+    },
+    {
+      "iso": "AU",
+      "name": "Australia",
+      "works": 11
+    },
+    {
+      "iso": "NL",
+      "name": "Netherlands",
+      "works": 11
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in Croatia.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Croatia can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in Croatia.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Croatia can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in Croatia.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Croatia can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in Croatia.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Croatia can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from Croatia beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Croatia can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in Croatia.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Croatia can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}

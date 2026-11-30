@@ -1,0 +1,648 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "ecuador",
+  "name": "Ecuador",
+  "iso": "EC",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 350,
+    "first_year": 2005,
+    "last_complete_year": 2025,
+    "works_with_pmid": 97
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1971,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1972,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1973,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1974,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1975,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1976,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1977,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1978,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1979,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1980,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1981,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1982,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1983,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1984,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1985,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1986,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1987,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1988,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1989,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1990,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1991,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1992,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1993,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1994,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1995,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1996,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1997,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1998,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1999,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2000,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2001,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2002,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2003,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2004,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2005,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2006,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2007,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2008,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2009,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2010,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2011,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2012,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2013,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2014,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2015,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2016,
+      "count": 4,
+      "partial": false
+    },
+    {
+      "year": 2017,
+      "count": 4,
+      "partial": false
+    },
+    {
+      "year": 2018,
+      "count": 4,
+      "partial": false
+    },
+    {
+      "year": 2019,
+      "count": 6,
+      "partial": false
+    },
+    {
+      "year": 2020,
+      "count": 18,
+      "partial": false
+    },
+    {
+      "year": 2021,
+      "count": 24,
+      "partial": false
+    },
+    {
+      "year": 2022,
+      "count": 28,
+      "partial": false
+    },
+    {
+      "year": 2023,
+      "count": 44,
+      "partial": false
+    },
+    {
+      "year": 2024,
+      "count": 40,
+      "partial": false
+    },
+    {
+      "year": 2025,
+      "count": 75,
+      "partial": false
+    },
+    {
+      "year": 2026,
+      "count": 99,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 172
+    },
+    {
+      "id": "T10661",
+      "name": "biodegradable polymer synthesis and properties",
+      "count": 23
+    },
+    {
+      "id": "T10513",
+      "name": "Natural Fiber Reinforced Composites",
+      "count": 14
+    },
+    {
+      "id": "T10488",
+      "name": "Nanocomposite Films for Food Packaging",
+      "count": 11
+    },
+    {
+      "id": "T10389",
+      "name": "Polymer crystallization and properties",
+      "count": 10
+    },
+    {
+      "id": "T14179",
+      "name": "Waste Management and Recycling",
+      "count": 10
+    },
+    {
+      "id": "T10435",
+      "name": "Environmental Impact and Sustainability",
+      "count": 6
+    },
+    {
+      "id": "T10088",
+      "name": "Thermochemical Biomass Conversion Processes",
+      "count": 5
+    },
+    {
+      "id": "T11108",
+      "name": "Municipal Solid Waste Management",
+      "count": 5
+    },
+    {
+      "id": "T10089",
+      "name": "Avian ecology and behavior",
+      "count": 3
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I2135383",
+      "name": "Escuela Superior Politecnica del Litoral",
+      "ror": "https://ror.org/04qenc566",
+      "type": "education",
+      "works": 48
+    },
+    {
+      "id": "I69094615",
+      "name": "Universidad San Francisco de Quito",
+      "ror": "https://ror.org/01r2c3v86",
+      "type": "education",
+      "works": 40
+    },
+    {
+      "id": "I4210133958",
+      "name": "Universidad Técnica de Manabí",
+      "ror": "https://ror.org/02qgahb88",
+      "type": "education",
+      "works": 33
+    },
+    {
+      "id": "I2405095",
+      "name": "University of Guayaquil",
+      "ror": "https://ror.org/047kyg834",
+      "type": "education",
+      "works": 30
+    },
+    {
+      "id": "I4210141827",
+      "name": "Universidad Ecotec",
+      "ror": "https://ror.org/04pe1sa24",
+      "type": "education",
+      "works": 22
+    },
+    {
+      "id": "I4210091861",
+      "name": "Universidad UTE",
+      "ror": "https://ror.org/00dmdt028",
+      "type": "education",
+      "works": 20
+    },
+    {
+      "id": "I4210161473",
+      "name": "Universidad Regional Amazónica IKIAM",
+      "ror": "https://ror.org/05xedqd83",
+      "type": "education",
+      "works": 18
+    },
+    {
+      "id": "I70764802",
+      "name": "National Polytechnic School",
+      "ror": "https://ror.org/01gb99w41",
+      "type": "education",
+      "works": 16
+    },
+    {
+      "id": "I118946981",
+      "name": "Universidad de las Fuerzas Armadas ESPE",
+      "ror": "https://ror.org/05j136930",
+      "type": "education",
+      "works": 15
+    },
+    {
+      "id": "I4210137344",
+      "name": "Escuela Superior Politécnica de Chimborazo",
+      "ror": "https://ror.org/02zyw2q61",
+      "type": "education",
+      "works": 14
+    },
+    {
+      "id": "I3132940433",
+      "name": "Politecnica Salesiana University",
+      "ror": "https://ror.org/00f11af73",
+      "type": "education",
+      "works": 13
+    },
+    {
+      "id": "I4405269405",
+      "name": "Galapagos Science Center",
+      "ror": "https://ror.org/042d7en90",
+      "type": "facility",
+      "works": 13
+    },
+    {
+      "id": "I39398033",
+      "name": "Pontificia Universidad Católica del Ecuador",
+      "ror": "https://ror.org/02qztda51",
+      "type": "education",
+      "works": 11
+    },
+    {
+      "id": "I4210102282",
+      "name": "Universidad de Las Américas",
+      "ror": "https://ror.org/0198j4566",
+      "type": "education",
+      "works": 10
+    },
+    {
+      "id": "I189914110",
+      "name": "University of Cuenca",
+      "ror": "https://ror.org/04r23zn56",
+      "type": "education",
+      "works": 9
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5078421218",
+      "name": "Rafael Luque",
+      "works": 18
+    },
+    {
+      "id": "A5080826465",
+      "name": "Naga Raju Maddela",
+      "works": 13
+    },
+    {
+      "id": "A5004274007",
+      "name": "Juan Pablo Muñoz‐Pérez",
+      "works": 10
+    },
+    {
+      "id": "A5020135573",
+      "name": "Marcela Cabrera",
+      "works": 10
+    },
+    {
+      "id": "A5048714922",
+      "name": "Alexis Debut",
+      "works": 9
+    },
+    {
+      "id": "A5023164190",
+      "name": "Andrés F. Rigail-Cedeño",
+      "works": 8
+    },
+    {
+      "id": "A5023443669",
+      "name": "Iván Roberto González-Puetate",
+      "works": 8
+    },
+    {
+      "id": "A5035717594",
+      "name": "Daniela Alarcón‐Ruales",
+      "works": 8
+    },
+    {
+      "id": "A5083083070",
+      "name": "Sebastián Ponce",
+      "works": 8
+    },
+    {
+      "id": "A5023483486",
+      "name": "José R. Mora",
+      "works": 7
+    },
+    {
+      "id": "A5042732387",
+      "name": "Lourdes Vela",
+      "works": 7
+    },
+    {
+      "id": "A5070020000",
+      "name": "Gustavo A. Domínguez",
+      "works": 7
+    },
+    {
+      "id": "A5082279475",
+      "name": "Haci Baykara",
+      "works": 7
+    },
+    {
+      "id": "A5025024708",
+      "name": "Ariel Riofrio",
+      "works": 6
+    },
+    {
+      "id": "A5030721886",
+      "name": "María Antonieta Riera",
+      "works": 6
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "ES",
+      "name": "Spain",
+      "works": 59
+    },
+    {
+      "iso": "US",
+      "name": "United States",
+      "works": 51
+    },
+    {
+      "iso": "CL",
+      "name": "Chile",
+      "works": 23
+    },
+    {
+      "iso": "IT",
+      "name": "Italy",
+      "works": 20
+    },
+    {
+      "iso": "MX",
+      "name": "Mexico",
+      "works": 19
+    },
+    {
+      "iso": "IN",
+      "name": "India",
+      "works": 17
+    },
+    {
+      "iso": "AU",
+      "name": "Australia",
+      "works": 16
+    },
+    {
+      "iso": "PE",
+      "name": "Peru",
+      "works": 16
+    },
+    {
+      "iso": "BR",
+      "name": "Brazil",
+      "works": 15
+    },
+    {
+      "iso": "GB",
+      "name": "United Kingdom",
+      "works": 15
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in Ecuador.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Ecuador can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in Ecuador.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Ecuador can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in Ecuador.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Ecuador can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in Ecuador.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Ecuador can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from Ecuador beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Ecuador can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in Ecuador.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Ecuador can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}

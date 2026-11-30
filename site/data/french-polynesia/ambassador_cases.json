@@ -1,0 +1,602 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-11-29T11:37:17Z",
+  "region": "french-polynesia",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 24,
+    "institution_type": 0,
+    "local_language_relevance": 1,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 24,
+    "institution_type": 0,
+    "local_language_relevance": 1,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-c9dcc69a560c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in French Polynesia?",
+      "evidence": {
+        "institution_id": "I154202486",
+        "institution_name": "Ifremer",
+        "works": 33,
+        "signals": [
+          "affiliation mentions \"French Polynesia\"",
+          "author country PF"
+        ],
+        "affiliation_examples": [
+          "Conservatoire d’Espaces naturels d’Occitanie, Montpellier, France",
+          "EIO - Ecosystèmes Insulaires Océaniens (UMR 241) (BP 6570 - 98 702 FAA'A - French Polynesia)",
+          "IFREMER - Institut Français de Recherche pour l'Exploitation de la Mer (France)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5bff2571ae68",
+      "kind": "institution_in_region",
+      "question": "Is this institution in French Polynesia?",
+      "evidence": {
+        "institution_id": "I1294671590",
+        "institution_name": "Centre National de la Recherche Scientifique",
+        "works": 21,
+        "signals": [
+          "affiliation mentions \"French Polynesia\"",
+          "author country PF"
+        ],
+        "affiliation_examples": [
+          "CRIOBE - Centre de recherches insulaires et observatoire de l'environnement (BP 1013 Papetoiai 98729 PAPETOAI - France)",
+          "EIO - Ecosystèmes Insulaires Océaniens (UMR 241) (BP 6570 - 98 702 FAA'A - French Polynesia)",
+          "EPHE, PSL Research University, USR3278 UPVD-CNRS, CRIOBE, Moorea, French Polynesia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1b7b7ec76ee4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in French Polynesia?",
+      "evidence": {
+        "institution_id": "I4210166444",
+        "institution_name": "Institut de Recherche pour le Développement",
+        "works": 20,
+        "signals": [
+          "affiliation mentions \"French Polynesia\"",
+          "author country PF"
+        ],
+        "affiliation_examples": [
+          "Conservatoire d’Espaces naturels d’Occitanie, Montpellier, France",
+          "EIO - Ecosystèmes Insulaires Océaniens (UMR 241) (BP 6570 - 98 702 FAA'A - French Polynesia)",
+          "IFREMER - Institut Français de Recherche pour l'Exploitation de la Mer (France)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-20dfd295d7c6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in French Polynesia?",
+      "evidence": {
+        "institution_id": "I2746051580",
+        "institution_name": "Université Paris Sciences et Lettres",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"French Polynesia\"",
+          "author country PF"
+        ],
+        "affiliation_examples": [
+          "CRIOBE - Centre de recherches insulaires et observatoire de l'environnement (BP 1013 Papetoiai 98729 PAPETOAI - France)",
+          "EPHE, PSL Research University, USR3278 UPVD-CNRS, CRIOBE, Moorea, French Polynesia",
+          "Environment Laboratories, International Atomic Energy Agency, 4a Quai Antoine 1er, MC-98000 Monaco"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bccc4f90dba6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in French Polynesia?",
+      "evidence": {
+        "institution_id": "I159885104",
+        "institution_name": "École Pratique des Hautes Études",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"French Polynesia\"",
+          "author country PF"
+        ],
+        "affiliation_examples": [
+          "CRIOBE - Centre de recherches insulaires et observatoire de l'environnement (BP 1013 Papetoiai 98729 PAPETOAI - France)",
+          "Functional and Evolutionary Morphology Lab, University of Liège, Belgium",
+          "International Atomic Energy Agency, Environment Laboratories, 4a, Quai Antoine 1er, Principality of Monaco, Monaco"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6bc066822bf6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in French Polynesia?",
+      "evidence": {
+        "institution_id": "I4210162872",
+        "institution_name": "Laboratoire des Sciences de l'Environnement Marin",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"French Polynesia\"",
+          "author country PF"
+        ],
+        "affiliation_examples": [
+          "EIO - Ecosystèmes Insulaires Océaniens (UMR 241) (BP 6570 - 98 702 FAA'A - French Polynesia)",
+          "Ifremer, Institut Louis-Malardé, IRD, Univ Polynésie Française, EIO, F-98719, Taravao, Tahiti, Polynésie française, France; Univ Brest, Ifremer, CNRS, IRD, LEMA",
+          "LEMAR - Laboratoire des Sciences de l'Environnement Marin (LEMAR) (IUEM Technopôle Brest-Iroise - rue Dumont d'Urville - 29280 Plouzané - FRANCE - France)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a02817a3fcb5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in French Polynesia?",
+      "evidence": {
+        "institution_id": "I1281029379",
+        "institution_name": "International Atomic Energy Agency",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"French Polynesia\"",
+          "author country PF"
+        ],
+        "affiliation_examples": [
+          "EPHE, PSL Research University, USR3278 UPVD-CNRS, CRIOBE, Moorea, French Polynesia",
+          "Environment Laboratories, International Atomic Energy Agency, 4a Quai Antoine 1er, MC-98000 Monaco",
+          "International Atomic Energy Agency - Environment Laboratories, 4a Quai Antoine Ier, 98000, Principality of Monaco, Monaco"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-613b1112e4cb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in French Polynesia?",
+      "evidence": {
+        "institution_id": "I151295451",
+        "institution_name": "Université de Perpignan",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"French Polynesia\"",
+          "author country PF"
+        ],
+        "affiliation_examples": [
+          "CRIOBE - Centre de recherches insulaires et observatoire de l'environnement (BP 1013 Papetoiai 98729 PAPETOAI - France)",
+          "Laboratoire d'Excellence \"CORAIL\", Papetoai, Moorea, French Polynesia",
+          "PSL Research University, EPHE-UPVD-CNRS, UAR 3278 CRIOBE, Université de Perpignan, 58 Avenue Paul Alduy, 66860, Perpignan Cedex, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ae8228589db6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in French Polynesia?",
+      "evidence": {
+        "institution_id": "I4210099501",
+        "institution_name": "International Atomic Energy Agency",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"French Polynesia\"",
+          "author country PF"
+        ],
+        "affiliation_examples": [
+          "EPHE, PSL Research University, USR3278 UPVD-CNRS, CRIOBE, Moorea, French Polynesia",
+          "International Atomic Energy Agency, Environment Laboratories, 4a, Quai Antoine 1er, MC-98000, Monaco",
+          "International Atomic Energy Agency, Environment Laboratories, 4a, Quai Antoine 1er, MC-98000, Monaco; EPHE, PSL Research University, USR3278 UPVD-CNRS, CRIOBE,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-66aa582d2a24",
+      "kind": "institution_in_region",
+      "question": "Is this institution in French Polynesia?",
+      "evidence": {
+        "institution_id": "I4210109151",
+        "institution_name": "Labex Corail",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"French Polynesia\"",
+          "author country PF"
+        ],
+        "affiliation_examples": [
+          "CRIOBE - Centre de recherches insulaires et observatoire de l'environnement (BP 1013 Papetoiai 98729 PAPETOAI - France)",
+          "IRD, University of French Polynesia-IFREMER-ILM, SECOPOL UMR 241, Tahiti, French Polynesia",
+          "Laboratoire d'Excellence \"CORAIL\", Papetoai, Moorea, French Polynesia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b8362a8c3cbd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in French Polynesia?",
+      "evidence": {
+        "institution_id": "I4210157108",
+        "institution_name": "Institut Universitaire Européen de la Mer",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"French Polynesia\"",
+          "author country PF"
+        ],
+        "affiliation_examples": [
+          "EIO - Ecosystèmes Insulaires Océaniens (UMR 241) (BP 6570 - 98 702 FAA'A - French Polynesia)",
+          "Ifremer, Institut Louis-Malardé, IRD, Univ Polynésie Française, EIO, F-98719, Taravao, Tahiti, Polynésie française, France; Univ Brest, Ifremer, CNRS, IRD, LEMA",
+          "LEMAR - Laboratoire des Sciences de l'Environnement Marin (LEMAR) (IUEM Technopôle Brest-Iroise - rue Dumont d'Urville - 29280 Plouzané - FRANCE - France)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-49d5833c473a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in French Polynesia?",
+      "evidence": {
+        "institution_id": "I4210158228",
+        "institution_name": "Laboratoire d’Océanographie de Villefranche",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"French Polynesia\"",
+          "author country PF"
+        ],
+        "affiliation_examples": [
+          "Laboratoire Terre-Océan, Université de la Polynésie Française, BP 6570 Faaa, Faaa 98702, Tahiti French Polynesia, France",
+          "Laboratoire d'Océanographie de Villefranche (LOV), CNRS UMR 7093, Université Pierre et Marie Curie, BP 08, 06 238 Villefranche sur Mer, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-811fcdb19ab7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in French Polynesia?",
+      "evidence": {
+        "institution_id": "I4405264447",
+        "institution_name": "Université Pierre-et-Marie-Curie",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"French Polynesia\"",
+          "author country PF"
+        ],
+        "affiliation_examples": [
+          "Laboratoire Terre-Océan, Université de la Polynésie Française, BP 6570 Faaa, Faaa 98702, Tahiti French Polynesia, France",
+          "Laboratoire d'Océanographie de Villefranche (LOV), CNRS UMR 7093, Université Pierre et Marie Curie, BP 08, 06 238 Villefranche sur Mer, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-03413593ec55",
+      "kind": "institution_in_region",
+      "question": "Is this institution in French Polynesia?",
+      "evidence": {
+        "institution_id": "I157674565",
+        "institution_name": "University of Liège",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"French Polynesia\"",
+          "author country PF"
+        ],
+        "affiliation_examples": [
+          "Functional and Evolutionary Morphology Lab, University of Liège, Belgium",
+          "PSL Research University, EPHE-UPVD-CNRS, USR3278 CRIOBE, 98729 Papetoai, Moorea, French Polynesia",
+          "PSL Research University, EPHE-UPVD-CNRS, USR3278 CRIOBE, 98729 Papetoai, Moorea, French Polynesia; Functional and Evolutionary Morphology Lab, University of Liè"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4510648cfcc7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in French Polynesia?",
+      "evidence": {
+        "institution_id": "I4210088668",
+        "institution_name": "Institut National de Recherche pour l'Agriculture, l'Alimentation et l'Environnement",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"French Polynesia\"",
+          "author country PF"
+        ],
+        "affiliation_examples": [
+          "EIO - Ecosystèmes Insulaires Océaniens (UMR 241) (BP 6570 - 98 702 FAA'A - French Polynesia)",
+          "Univ. Polynesie Francaise, IFREMER, ILM, IRD, EIO UMR 241, Tahiti, French Polynesia",
+          "VIM (UR 0892) - Virologie et Immunologie Moléculaires (INRAE Domaine de Vilvert F-78352 Jouy-en-Josas cedex - France)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e9256a8667ff",
+      "kind": "institution_in_region",
+      "question": "Is this institution in French Polynesia?",
+      "evidence": {
+        "institution_id": "I4210114484",
+        "institution_name": "Virologie et Immunologie Moléculaires",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"French Polynesia\"",
+          "author country PF"
+        ],
+        "affiliation_examples": [
+          "EIO - Ecosystèmes Insulaires Océaniens (UMR 241) (BP 6570 - 98 702 FAA'A - French Polynesia)",
+          "Univ. Polynesie Francaise, IFREMER, ILM, IRD, EIO UMR 241, Tahiti, French Polynesia",
+          "VIM (UR 0892) - Virologie et Immunologie Moléculaires (INRAE Domaine de Vilvert F-78352 Jouy-en-Josas cedex - France)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d8974388b3c9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in French Polynesia?",
+      "evidence": {
+        "institution_id": "I4405258278",
+        "institution_name": "Conservatoire d'espaces naturels d'Occitanie",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"French Polynesia\"",
+          "author country PF"
+        ],
+        "affiliation_examples": [
+          "Conservatoire d’Espaces naturels d’Occitanie, Montpellier, France",
+          "Univ. Polynesie Francaise, IFREMER, ILM, IRD, EIO UMR 241, Tahiti, French Polynesia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c3b2223ae707",
+      "kind": "institution_in_region",
+      "question": "Is this institution in French Polynesia?",
+      "evidence": {
+        "institution_id": "I32956416",
+        "institution_name": "Université catholique de l'ouest",
+        "works": 1,
+        "signals": [
+          "author country PF"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4b4e6312fd1d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in French Polynesia?",
+      "evidence": {
+        "institution_id": "I4210097148",
+        "institution_name": "World Wildlife Fund",
+        "works": 1,
+        "signals": [
+          "author country PF"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fc6958b17a72",
+      "kind": "institution_in_region",
+      "question": "Is this institution in French Polynesia?",
+      "evidence": {
+        "institution_id": "I4210107247",
+        "institution_name": "Centre de Formation et de Recherche sur les Environnements Méditerranéens",
+        "works": 1,
+        "signals": [
+          "author country PF"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a8cf2e4d838e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in French Polynesia?",
+      "evidence": {
+        "institution_id": "I4210126179",
+        "institution_name": "ARC Centre of Excellence for Coral Reef Studies",
+        "works": 1,
+        "signals": [
+          "author country PF"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d4d8177effa1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in French Polynesia?",
+      "evidence": {
+        "institution_id": "I46247651",
+        "institution_name": "University of Manitoba",
+        "works": 1,
+        "signals": [
+          "author country PF"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f895fd1b3186",
+      "kind": "institution_in_region",
+      "question": "Is this institution in French Polynesia?",
+      "evidence": {
+        "institution_id": "I86467917",
+        "institution_name": "James Cook University",
+        "works": 1,
+        "signals": [
+          "author country PF"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-591894d953d7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in French Polynesia?",
+      "evidence": {
+        "institution_id": "I887064364",
+        "institution_name": "University of Amsterdam",
+        "works": 1,
+        "signals": [
+          "author country PF"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-43085e6db749",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4289420530",
+        "title": "Increased plastic ingestion by fish in the South Pacific oceanic accumulation zone",
+        "language": "fr"
+      },
+      "current_value": "language fr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-11-29T10:25:00Z",
+  "region": "cambodia",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 4,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 4,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-88fdb5363b3d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cambodia?",
+      "evidence": {
+        "institution_id": "I114531698",
+        "institution_name": "Tokyo Institute of Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Cambodia\"",
+          "author country KH"
+        ],
+        "affiliation_examples": [
+          "Department of Civil and Environmental Engineering, Tokyo Institute of Technology, 2-12-1-M1-4 Ookayama, Meguro-ku, Tokyo 152-8550, Japan",
+          "Department of Civil and Environmental Engineering, Tokyo Institute of Technology, 2-12-1-M1-4 Ookayama, Meguro-ku, Tokyo 152-8550, Japan; Faculty of Hydrology a",
+          "Faculty of Hydrology and Water Resources Engineering, Institute of Technology of Cambodia, Russian Federation Blvd., P.O. Box 86, Phnom Penh, Cambodia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5db9c4fee5a0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cambodia?",
+      "evidence": {
+        "institution_id": "I121980950",
+        "institution_name": "Utah State University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Cambodia\"",
+          "author country KH"
+        ],
+        "affiliation_examples": [
+          "Department of Watershed Sciences, Utah State University, Logan, UT 84322, USA",
+          "Graduate School, Chea Sim University of Kamchaymear, No. 157, Preah Norodom Blvd., Khan Chamkarmorn, Phnom Penh 12300, Cambodia",
+          "Wonders of the Mekong Project, c/o IFReDI, Fisheries Administration, No. 186, Preah Norodom Blvd., Khan Chamkar Morn, Phnom Penh 12300, Cambodia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f2baca5a43a8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cambodia?",
+      "evidence": {
+        "institution_id": "I4210109013",
+        "institution_name": "Fondation Mérieux",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Cambodia\""
+        ],
+        "affiliation_examples": [
+          "Fondation Mérieux, Phnom Penh, Cambodia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d95761b7e6ae",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cambodia?",
+      "evidence": {
+        "institution_id": "I150744194",
+        "institution_name": "Waseda University",
+        "works": 1,
+        "signals": [
+          "author country KH"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

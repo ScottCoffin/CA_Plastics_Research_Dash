@@ -1,0 +1,980 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-11-29T10:58:53Z",
+  "region": "cyprus",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 41,
+    "institution_type": 1,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 41,
+    "institution_type": 1,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-c3583f2f9d83",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cyprus?",
+      "evidence": {
+        "institution_id": "I98805295",
+        "institution_name": "University of the Aegean",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Cyprus\"",
+          "author country CY"
+        ],
+        "affiliation_examples": [
+          "Cyprus Univ. of Technology (Cyprus)",
+          "Univ. of the Aegean (Greece)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5d22d0c5e6e1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cyprus?",
+      "evidence": {
+        "institution_id": "I23923803",
+        "institution_name": "University of Exeter",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Cyprus\"",
+          "author country CY"
+        ],
+        "affiliation_examples": [
+          "Centre for Ecology and Conservation, University of Exeter, Penryn Campus, Penryn, Cornwall TR10 9EZ, United Kingdom",
+          "Centre for Ecology and Conservation, University of Exeter, Penryn Campus, Penryn, Cornwall TR10 9EZ, United Kingdom; Society for Protection of Turtles, Levent D",
+          "Faculty of Veterinary Medicine, Near East University, Nicosia, Cyprus"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c2c9d6204495",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cyprus?",
+      "evidence": {
+        "institution_id": "I45129253",
+        "institution_name": "University College London",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Cyprus\"",
+          "author country CY"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, Cyprus University of Technology, 57 Corner of Athinon and Anexartisias, 3036, Limassol, Cyprus",
+          "Department of Chemical Engineering, University College London (UCL), London, WCIE 7JE, UK",
+          "Department of Chemical Engineering, University College London, London, WCIE 7JE, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3d815f5497d7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cyprus?",
+      "evidence": {
+        "institution_id": "I145722265",
+        "institution_name": "University of Thessaly",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Cyprus\"",
+          "author country CY"
+        ],
+        "affiliation_examples": [
+          "Business School, University of Nicosia, 46 Makedonitissas Avenue, Nicosia 2417, Cyprus",
+          "Department of Information Technologies, University of Limassol, 46 Makedonitissas Avenue, Limassol 3020, Cyprus",
+          "Mathematics, Computer Science and Artificial Intelligence Laboratory, University of Thessaly, V. Griva 13, 43131 Karditsa, Greece"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-80792c4f0985",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cyprus?",
+      "evidence": {
+        "institution_id": "I174458059",
+        "institution_name": "National Technical University of Athens",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Cyprus\"",
+          "author country CY"
+        ],
+        "affiliation_examples": [
+          "Department of ChemInformatics, NovaMechanics Ltd., Nicosia 1070, Cyprus",
+          "Department of ChemoInformatics, NovaMechanics Ltd., Nicosia CY-1070, Cyprus",
+          "NovaMechanics Ltd, Nicosia 1070, Cyprus"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-eae01cc0e04d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cyprus?",
+      "evidence": {
+        "institution_id": "I91203450",
+        "institution_name": "University of Haifa",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Cyprus\"",
+          "author country CY"
+        ],
+        "affiliation_examples": [
+          "Department of Maritime Civilizations & Recanati Institute for Maritime Studies, University of Haifa, Haifa, Israel",
+          "Ecological Movement Cyprus, PO Box 28948, 2024, Strovolos, Nicosia, Cyprus",
+          "Marine & Environmental Research Lab Ltd (Cyprus)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e970ccd83af1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cyprus?",
+      "evidence": {
+        "institution_id": "I174183983",
+        "institution_name": "Maria Curie-Skłodowska University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Cyprus\"",
+          "author country CY"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, University of Cyprus, P.O. Box 20537, 1678 Nicosia, Cyprus, Cyprus",
+          "Institute of Chemical Sciences, Faculty of Chemistry, Maria Curie-Sklodowska University, Maria Curie Sklodowska Sq. 3, 20-031 Lublin, Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9f7a84c9937b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cyprus?",
+      "evidence": {
+        "institution_id": "I200845125",
+        "institution_name": "Nanjing University of Information Science and Technology",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Cyprus\"",
+          "author country CY"
+        ],
+        "affiliation_examples": [
+          "Nanjing University of Information Science & Technology, Nanjing, China, 210044",
+          "The Cyprus Institute, Nicosia, Cyprus, 2121"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bacd05f507ea",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cyprus?",
+      "evidence": {
+        "institution_id": "I28257850",
+        "institution_name": "London South Bank University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Cyprus\"",
+          "author country CY"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, Cyprus University of Technology, 57 Corner of Athinon and Anexartisias, 3036, Limassol, Cyprus",
+          "Department of Chemical Engineering, University College London, London, WCIE 7JE, UK",
+          "Division of Chemical & Petroleum Engineering, School of Engineering, London South Bank University, London, SE1 0AA, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-39c7390d43e6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cyprus?",
+      "evidence": {
+        "institution_id": "I79619799",
+        "institution_name": "University of Birmingham",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Cyprus\"",
+          "author country CY"
+        ],
+        "affiliation_examples": [
+          "Department of ChemInformatics, NovaMechanics Ltd., Nicosia 1070, Cyprus",
+          "Entelos Institute, Larnaca CY-6059, Cyprus",
+          "Entelos Institute, Nicosia 2102, Cyprus"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0c38d264c0d1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cyprus?",
+      "evidence": {
+        "institution_id": "I201799495",
+        "institution_name": "Middle East Technical University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Cyprus\""
+        ],
+        "affiliation_examples": [
+          "Board of Graduate Programs, Middle East Technical University, Northern Cyprus Campus",
+          "Sustainable Environment and Energy Systems, Middle East Technical University, Northern Cyprus Campus, Kalkanli, Guzelyurt, North Cyprus, Turkey"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5c8c7e533fa4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cyprus?",
+      "evidence": {
+        "institution_id": "I29891158",
+        "institution_name": "University of Sharjah",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Cyprus\"",
+          "author country CY"
+        ],
+        "affiliation_examples": [
+          "Department of Medical Diagnostic Imaging, College of Health Sciences, University of Sharjah, P.O. Box 27272, Sharjah, United Arab Emirates",
+          "Operational Research Centre in Healthcare, Near East University, Nicosia, Cyprus",
+          "Research Institute for Medical and Health Sciences, University of Sharjah, P.O. Box 27272, Sharjah, United Arab Emirates"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3e25dea08d64",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cyprus?",
+      "evidence": {
+        "institution_id": "I116528569",
+        "institution_name": "European University of Lefke",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Cyprus\""
+        ],
+        "affiliation_examples": [
+          "Boğaziçi University, Institute of Environmental Sciences, Bebek, 34342 Istanbul, Turkey",
+          "Boğaziçi University, Institute of Environmental Sciences, Bebek, 34342 Istanbul, Turkey; European University of Lefke, Gemikonagi, Lefke, Cyprus",
+          "European University of Lefke, Gemikonagi, Lefke, Cyprus"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f9a3a441788f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cyprus?",
+      "evidence": {
+        "institution_id": "I122534668",
+        "institution_name": "Marche Polytechnic University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Cyprus\""
+        ],
+        "affiliation_examples": [
+          "C.I.I./Dipartimento di Ingegneria dell’Informazione, Università Politecnica delle Marche, Via Brecce Bianche 12, Ancona, 60131, Italy",
+          "EUAbout, Bruxelles, 1000, Belgium",
+          "EnviTech (Environmental Technology) Ltd, Galilaiou Galilei 11, 5280, Paralimni-Deryneia, Cyprus"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-87346021b87b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cyprus?",
+      "evidence": {
+        "institution_id": "I4405392",
+        "institution_name": "Boğaziçi University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Cyprus\""
+        ],
+        "affiliation_examples": [
+          "Boğaziçi University, Institute of Environmental Sciences, Bebek, 34342 Istanbul, Turkey",
+          "Boğaziçi University, Institute of Environmental Sciences, Bebek, 34342 Istanbul, Turkey; European University of Lefke, Gemikonagi, Lefke, Cyprus",
+          "European University of Lefke, Gemikonagi, Lefke, Cyprus"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ce1334ecce31",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cyprus?",
+      "evidence": {
+        "institution_id": "I51780484",
+        "institution_name": "Mersin Üniversitesi",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Cyprus\"",
+          "author country CY"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-060b704071a6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cyprus?",
+      "evidence": {
+        "institution_id": "I55143463",
+        "institution_name": "University of Turin",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Cyprus\"",
+          "author country CY"
+        ],
+        "affiliation_examples": [
+          "Department of Management “Valter Cantino” University of Turin Turin Italy",
+          "Gnosis: Mediterranean Institute for Management Science, School of Business University of Nicosia Nicosia Cyprus"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-92f3a322f050",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cyprus?",
+      "evidence": {
+        "institution_id": "I107720978",
+        "institution_name": "Ain Shams University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Cyprus\""
+        ],
+        "affiliation_examples": [
+          "Department of Biotechnology and Genetic Engineering, Faculty of Agriculture, Ain Shams University, Cairo, 11566, Egypt",
+          "Head of Biotechnology and Merging of Sciences and Technologies, CXAI Technology Company, Limassol, Cyprus",
+          "Vice Head of Biotechnology and Merging of Sciences and Technologies, International Colleges of Physicians and Surgeons, Chicago, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-24bb4a408111",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cyprus?",
+      "evidence": {
+        "institution_id": "I195460627",
+        "institution_name": "University of Aberdeen",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Cyprus\"",
+          "author country CY"
+        ],
+        "affiliation_examples": [
+          "School of Biological Sciences, University of Aberdeen, Cruickshank Building, St. Machar Drive, Aberdeen, AB24 3UU, Scotland, UK; Oceanography Center, University"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3c2a2caf3bbb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cyprus?",
+      "evidence": {
+        "institution_id": "I203339264",
+        "institution_name": "Université de Lyon",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Cyprus\"",
+          "author country CY"
+        ],
+        "affiliation_examples": [
+          "Department of ChemoInformatics, NovaMechanics Ltd., Nicosia CY-1070, Cyprus",
+          "Entelos Institute, Larnaca CY-6059, Cyprus",
+          "LEHNA - Laboratoire d'ecologie des hydrosystemes naturels et anthropises, University of Lyon, Lyon, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f8864f8e3037",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cyprus?",
+      "evidence": {
+        "institution_id": "I227306068",
+        "institution_name": "Ondokuz Mayıs University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Cyprus\""
+        ],
+        "affiliation_examples": [
+          "Cyprus Wildlife Research Institute, Taşkent, Cyprus",
+          "Ondokuz Mayıs University, Samsun, Türkiye"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f2ba3308cd15",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cyprus?",
+      "evidence": {
+        "institution_id": "I4210086371",
+        "institution_name": "Azerbaijan State University of Economics",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Cyprus\"",
+          "author country CY"
+        ],
+        "affiliation_examples": [
+          "ARUCAD Research Centre, Arkin University of Creative Arts and Design Northern Cyprus, Mersin 10 Turkey",
+          "National University of Science and Technology Politehnica Bucharest Pitesti Romania",
+          "UNEC Research Methods Application Center, Azerbaijan State University of Economics (UNEC) Baku Azerbaijan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f0b051edb483",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cyprus?",
+      "evidence": {
+        "institution_id": "I4210116314",
+        "institution_name": "Leibniz Institute of Freshwater Ecology and Inland Fisheries",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Cyprus\"",
+          "author country CY"
+        ],
+        "affiliation_examples": [
+          "Department of Biological Sciences, University of Cyprus, Nicosia, Cyprus",
+          "Department of Evolutionary and Integrative Ecology, Leibniz Institute of Freshwater Ecology and Inland Fisheries, Berlin, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5529ce18affb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cyprus?",
+      "evidence": {
+        "institution_id": "I4387154282",
+        "institution_name": "Laboratoire d'Ecologie des Hydrosystèmes Naturels et Anthropisés",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Cyprus\"",
+          "author country CY"
+        ],
+        "affiliation_examples": [
+          "Department of ChemoInformatics, NovaMechanics Ltd., Nicosia CY-1070, Cyprus",
+          "Entelos Institute, Larnaca CY-6059, Cyprus",
+          "LEHNA - Laboratoire d'ecologie des hydrosystemes naturels et anthropises, University of Lyon, Lyon, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c84fa86fd9a0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cyprus?",
+      "evidence": {
+        "institution_id": "I61641377",
+        "institution_name": "Universitatea Națională de Știință și Tehnologie Politehnica București",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Cyprus\"",
+          "author country CY"
+        ],
+        "affiliation_examples": [
+          "ARUCAD Research Centre, Arkin University of Creative Arts and Design Northern Cyprus, Mersin 10 Turkey",
+          "National University of Science and Technology Politehnica Bucharest Pitesti Romania",
+          "UNEC Research Methods Application Center, Azerbaijan State University of Economics (UNEC) Baku Azerbaijan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-58648b8bb2e4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cyprus?",
+      "evidence": {
+        "institution_id": "I89506807",
+        "institution_name": "University of Western Macedonia",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Cyprus\"",
+          "author country CY"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, University of Western Macedonia, GR-50132, Kozani, Greece",
+          "Department of Chemical Engineering, University of Western Macedonia, GR-50132, Kozani, Greece; School of Sciences and Engineering, University of Nicosia, 2417,",
+          "School of Sciences and Engineering, University of Nicosia, 2417, Nicosia, Cyprus"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f5df04961c2f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cyprus?",
+      "evidence": {
+        "institution_id": "I98358874",
+        "institution_name": "Delft University of Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Cyprus\"",
+          "author country CY"
+        ],
+        "affiliation_examples": [
+          "The Cyprus Institute / Delft University of Technology"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-447564af822a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cyprus?",
+      "evidence": {
+        "institution_id": "I59725666",
+        "institution_name": "University of Reggio Calabria",
+        "works": 4,
+        "signals": [
+          "author country CY"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-65aeacca5ab5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cyprus?",
+      "evidence": {
+        "institution_id": "I56306041",
+        "institution_name": "Lebanese American University",
+        "works": 3,
+        "signals": [
+          "author country CY"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-efa16a2e6a49",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cyprus?",
+      "evidence": {
+        "institution_id": "I197347611",
+        "institution_name": "Korea University",
+        "works": 2,
+        "signals": [
+          "author country CY"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b72027244e50",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cyprus?",
+      "evidence": {
+        "institution_id": "I4387153466",
+        "institution_name": "Weill Cornell Medicine",
+        "works": 2,
+        "signals": [
+          "author country CY"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-22df36eb649c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cyprus?",
+      "evidence": {
+        "institution_id": "I50357001",
+        "institution_name": "Universidad Carlos III de Madrid",
+        "works": 2,
+        "signals": [
+          "author country CY"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4696d4a13921",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cyprus?",
+      "evidence": {
+        "institution_id": "I74899385",
+        "institution_name": "Central Queensland University",
+        "works": 2,
+        "signals": [
+          "author country CY"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e3a196bf232a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cyprus?",
+      "evidence": {
+        "institution_id": "I113330528",
+        "institution_name": "Khazar University",
+        "works": 1,
+        "signals": [
+          "author country CY"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b5a7dcfc9fc4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cyprus?",
+      "evidence": {
+        "institution_id": "I41832843",
+        "institution_name": "University of Tabriz",
+        "works": 1,
+        "signals": [
+          "author country CY"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d20d80130ee4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cyprus?",
+      "evidence": {
+        "institution_id": "I4210092610",
+        "institution_name": "VIZJA University",
+        "works": 1,
+        "signals": [
+          "author country CY"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ed913f5f4467",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cyprus?",
+      "evidence": {
+        "institution_id": "I4210121987",
+        "institution_name": "Amfissa General Hospital",
+        "works": 1,
+        "signals": [
+          "author country CY"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ced0d0c8d536",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cyprus?",
+      "evidence": {
+        "institution_id": "I4210127735",
+        "institution_name": "SIMAD University",
+        "works": 1,
+        "signals": [
+          "author country CY"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b3b4400b3e47",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cyprus?",
+      "evidence": {
+        "institution_id": "I4210151290",
+        "institution_name": "Islamic University of Madinah",
+        "works": 1,
+        "signals": [
+          "author country CY"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8d378f26c46c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cyprus?",
+      "evidence": {
+        "institution_id": "I4405252933",
+        "institution_name": "Kofu Municipal Hospital",
+        "works": 1,
+        "signals": [
+          "author country CY"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-61b413bb8b35",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Cyprus?",
+      "evidence": {
+        "institution_id": "I85461943",
+        "institution_name": "Saveetha University",
+        "works": 1,
+        "signals": [
+          "author country CY"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-98badd1207c9",
+      "kind": "institution_type",
+      "question": "Is this institution's type right?",
+      "evidence": {
+        "institution_id": "I148518341",
+        "institution_name": "Cyprus Institute",
+        "works": 3
+      },
+      "current_value": "other",
+      "options": [
+        "education",
+        "government",
+        "nonprofit",
+        "facility",
+        "company",
+        "healthcare",
+        "archive",
+        "other",
+        "unsure"
+      ]
+    }
+  ]
+}

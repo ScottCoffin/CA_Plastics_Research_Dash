@@ -1,0 +1,2773 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-11-29T11:12:19Z",
+  "region": "ecuador",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 85,
+    "institution_type": 0,
+    "local_language_relevance": 44,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 85,
+    "institution_type": 0,
+    "local_language_relevance": 44,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-953e83051d94",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I23923803",
+        "institution_name": "University of Exeter",
+        "works": 13,
+        "signals": [
+          "affiliation mentions \"Ecuador\"",
+          "author country EC"
+        ],
+        "affiliation_examples": [
+          "Biosciences, College of Life and Environmental Sciences, University of Exeter, Exeter EX4 4QD, UK",
+          "Colegio de Ciencias e Ingeniería, AQUA-BIO Lab, Universidad San Francisco de Quito USFQ, Diego de Robles y Vía Interoceánica, Quito 17-1200-841, Ecuador"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-af4f637dc62e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I114027177",
+        "institution_name": "University of North Carolina at Chapel Hill",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Ecuador\"",
+          "author country EC"
+        ],
+        "affiliation_examples": [
+          "Applied Ocean Physics & Engineering Woods Hole Oceanographic Institution (WHOI), Woods Hole, MA, United States",
+          "Colegio de Ciencias Biológicas y Ambientales (COCIBA), Universidad San Francisco de Quito (USFQ), Puerto Baquerizo Moreno, Galápagos, Ecuador",
+          "Colegio de Ciencias Biológicas y Ambientales (COCIBA), Universidad San Francisco de Quito USFQ, Quito, Ecuador"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5d61a19afe14",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I8961855",
+        "institution_name": "Universidad Nacional Autónoma de México",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Ecuador\"",
+          "author country EC"
+        ],
+        "affiliation_examples": [
+          "Facultad de Ciencias de la Tierra y Agua, Universidad Regional Amazónica Ikiam, Tena 150150, Ecuador",
+          "Facultad de Ciencias de la Tierra y Agua, Universidad Regional Amazónica Ikiam, Tena, Napo, Ecuador",
+          "Instituto de Ciencias del Mar y Limnología-Estación El Carmen, Universidad Nacional Autónoma de México, Ciudad del Carmen 24157, Mexico"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ab9dac740829",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I174025329",
+        "institution_name": "University of the Sunshine Coast",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"Ecuador\"",
+          "author country EC"
+        ],
+        "affiliation_examples": [
+          "Applied Ocean Physics & Engineering Woods Hole Oceanographic Institution (WHOI), Woods Hole, MA, United States",
+          "Colegio de Ciencias Biológicas and Ambientales (COCIBA), Universidad San Francisco de Quito USFQ, Galápagos, Ecuador",
+          "Colegio de Ciencias Biológicas y Ambientales (COCIBA), Universidad San Francisco de Quito (USFQ), Puerto Baquerizo Moreno, Galápagos, Ecuador"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-779cddba76fd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I4405269384",
+        "institution_name": "Instituto de Ciencias del Mar y Limnología",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Ecuador\"",
+          "author country EC"
+        ],
+        "affiliation_examples": [
+          "Facultad de Ciencias de la Tierra y Agua, Universidad Regional Amazónica Ikiam, Tena 150150, Ecuador",
+          "Facultad de Ciencias de la Tierra y Agua, Universidad Regional Amazónica Ikiam, Tena, Napo, Ecuador",
+          "Instituto de Ciencias del Mar y Limnología-Estación El Carmen, Universidad Nacional Autónoma de México, Ciudad del Carmen 24157, Mexico"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-20d775e8e948",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I10457146",
+        "institution_name": "Universidad de Santiago de Chile",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Ecuador\""
+        ],
+        "affiliation_examples": [
+          "Departamento de Ciencia y Tecnología de Alimentos, Facultad Tecnológica, Universidad de Santiago de Chile, Avda. Ecuador 3769, Santiago, Chile",
+          "Departamento de Ciencia y Tecnológía de Alimentos, Facultad Tecnológica, Universidad de Santiago de Chile, Avda, Ecuador 3769, Santiago, Chile",
+          "Departamento de Ciencias de la Construcción, Facultad de Ciencias de la Construcción y Ordenamiento Territorial, Universidad Tecnológica Metropolitana, Santiago"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1b5e7cebd5e6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I141945490",
+        "institution_name": "University of British Columbia",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Ecuador\""
+        ],
+        "affiliation_examples": [
+          "Fundación Ecuatoriana para el Estudio de Mamíferos Marinos (FEMM), Guayaquil, Ecuador",
+          "Institute for the Oceans and Fisheries, University of British Columbia, Vancouver, BC, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-07bf92543e76",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I151201029",
+        "institution_name": "Consejo Nacional de Investigaciones Científicas y Técnicas",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Ecuador\"",
+          "author country EC"
+        ],
+        "affiliation_examples": [
+          "Grupo de Estudios del Mar Profundo de Argentina (GEMPA)",
+          "Grupo de Estudios del Mar Profundo de Argentina (GEMPA), Argentina",
+          "Instituto de Biología de Organismos Marinos (IBIOMAR, CCT-CONICET CENPAT), Puerto Madryn, Argentina"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d1cb411f1270",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I39147953",
+        "institution_name": "Universidad de Cádiz",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Ecuador\"",
+          "author country EC"
+        ],
+        "affiliation_examples": [
+          "Department of Earth Sciences, Faculty of Marine and Environmental Sciences, University of Cádiz, 11510 Puerto Real, Spain",
+          "Escuela Superior Politécnica de Chimborazo, Facultad de Recursos Naturales, Puerto Francisco de Orellana, Orellana, Ecuador",
+          "Facultad de Ciencias del Mar y Ambientales, Universidad de Cádiz, Polígono Río San Pedro s/n, 11510 Puerto Real, Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a10c154f5cf0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I123044942",
+        "institution_name": "Universitat Autònoma de Barcelona",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Ecuador\"",
+          "author country EC"
+        ],
+        "affiliation_examples": [
+          "Facultad de Ciencias de La Salud, Eugenio Espejo. Universidad UTE, Avenida Occidental y Mariana de Jesús, Quito, Ecuador",
+          "Facultad de Ciencias de la Salud Eugenio Espejo, Universidad UTE, Quito 170527, Ecuador",
+          "Faculty of Health Sciences Eugenio Espejo, Universidad UTE, Quito 170508, Ecuador"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-67a35d7f9f10",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I126527374",
+        "institution_name": "Peoples' Friendship University of Russia",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Ecuador\"",
+          "author country EC"
+        ],
+        "affiliation_examples": [
+          "Peoples Friendship University of Russia (RUDN University), 6 Miklukho Maklaya Str., 117198 Moscow, Russia",
+          "Peoples Friendship University of Russia (RUDN University), 6 Miklukho Maklaya Str., Moscow, 117198, Russian Federation",
+          "Peoples Friendship University of Russia (RUDN University), 6 Miklukho Maklaya str., 117198 Moscow, Russian Federation"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e101c0cfc47e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I2802166871",
+        "institution_name": "Universidad Católica del Norte",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Ecuador\"",
+          "author country EC"
+        ],
+        "affiliation_examples": [
+          "Facultad de Ciencias del Mar, Universidad Católica del Norte, Larrondo 1281, Coquimbo, Chile; MarineGEO Program, Smithsonian Environmental Research Center, Edge",
+          "Orcatec, Charles Binford N. 104 and Las Ninfas, 200350 Puerto Ayora, Ecuador",
+          "Pontificia Universidad Católica del Ecuador - Sede Manabí (PUCESM), Manabí, Ecuador"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-26eeee40263c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I60053951",
+        "institution_name": "Universitat Politècnica de València",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Ecuador\"",
+          "author country EC"
+        ],
+        "affiliation_examples": [
+          "Departamento de Ciencia de Alimentos y Biotecnología, Facultad de Ingeniería Química y Agroindustria, Escuela Politécnica Nacional, 170517, Quito, Ecuador",
+          "Department of Food Science and Biotechnology, Faculty of Chemical and Agroindustrial Engineering, National Polytechnic School, 170517 Quito, Ecuador",
+          "Escuela Politécnica Nacional, Ladrón de Guevara E11-253, Quito 17-01-2759, Ecuador"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-34d9e8f6b8b3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I85461943",
+        "institution_name": "Saveetha University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Ecuador\"",
+          "author country EC"
+        ],
+        "affiliation_examples": [
+          "Department of Biomaterials, Saveetha Dental College and Hospital, Saveetha Institute of Medical and Technical Sciences, Chennai 600 077, India",
+          "Department of Biomaterials, Saveetha Dental College and Hospital, Saveetha Institute of Medical and Technical Sciences, Chennai 600077, India",
+          "Department of Biomaterials, Saveetha Dental College and Hospital, Saveetha Institute of Medical and Technical Sciences, Chennai, 600077 India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-465a7c080dc8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I9617848",
+        "institution_name": "Universitat Politècnica de Catalunya",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Ecuador\"",
+          "author country EC"
+        ],
+        "affiliation_examples": [
+          "Civil and Environmental Engineering Department, Universitat Politècnica de Catalunya (BarcelonaTECH), Barcelona, Spain",
+          "Department of Sustainability, Polytechnic University of Catalonia, 08034 Barcelona, Spain",
+          "Faculty of Engineering in Earth Sciences, ESPOL Polytechnic University, Campus Gustavo Galindo, Km. 30.5 Vía Perimetral, Guayaquil, 090902, Ecuador"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-56f8216cdf65",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I1294671590",
+        "institution_name": "Centre National de la Recherche Scientifique",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Ecuador\"",
+          "author country EC"
+        ],
+        "affiliation_examples": [
+          "Grenoble Alpes University, CNRS, Grenoble INP, G-SCOP, 46 Avenue Félix Viallet, 38000, Grenoble, France",
+          "IC2MP (UMR CNRS 7285), Université de Poitiers, 1 rue Marcel Doré, 86000 Poitiers, France; Department of Green Chemistry and Technology, Ghent University, Coupur",
+          "Institut de Chimie des Milieux et des Matériaux IC2MP UMR 7285 CNRS, Université de Poitiers, France; Facultad del Mar y Medio Ambiente, Universidad Del Pacifico"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3d6630d09e3e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I32597200",
+        "institution_name": "Ghent University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Ecuador\"",
+          "author country EC"
+        ],
+        "affiliation_examples": [
+          "Facultad Del Mar y Medio Ambiente, Universidad Del Pacifico, Guayaquil, Ecuador",
+          "Faculty of Bioscience Engineering, Ghent University, Ghent, Belgium",
+          "Faculty of the Sea and Environment, Universidad Del Pacífico, Guayaquil, Ecuador"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b0acc18e6599",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I88060688",
+        "institution_name": "Universidad Politécnica de Madrid",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Ecuador\"",
+          "author country EC"
+        ],
+        "affiliation_examples": [
+          "Department of Energy and Fuels, Escuela Técnica Superior de Ingenieros de Minas y Energía, Universidad Politécnica de Madrid, Calle Ríos Rosas 21 28003, Madrid",
+          "Department of Environmental Engineering, Universidad San Francisco de Quito, Diego de Robles s/n, 170901 Quito, Ecuador"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8fe065de6f8c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I11019714",
+        "institution_name": "Universidade da Coruña",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Ecuador\"",
+          "author country EC"
+        ],
+        "affiliation_examples": [
+          "Universidad de Guayaquil, Facultad de Ingeniería Industrial, Av. Dr. Jiménez Lince y Av. Juan Tanca Marengo, 090501 Guayaquil, Ecuador",
+          "Universidade da Coruña, Facultade de Ciencias, Rúa da Fraga 10, 15008 A Coruña, Galiza, España",
+          "Universidade da Coruña, Facultade de Ciencias, Rúa da Fraga 10, 15008 A Coruña, Galiza, España, Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1a6a9e3f9c0f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I1281029379",
+        "institution_name": "International Atomic Energy Agency",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Ecuador\"",
+          "author country EC"
+        ],
+        "affiliation_examples": [
+          "ESPOL Polytechnic University, Escuela Superior Politécnica del Litoral ESPOL, Facultad de Ingeniería Marítima y Ciencias del Mar. Campus Gustavo Galindo, Guayaq",
+          "Galapagos Marine Research and Exploration, GMaRE. Joint ESPOL-CDF program, Charles Darwin Research Station, Galapagos Islands, Ecuador",
+          "International Atomic Energy Agency, Marine Environment Laboratories, Principality of Monaco, 98000, Monaco"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-28bc54deff05",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I4210099501",
+        "institution_name": "International Atomic Energy Agency",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Ecuador\"",
+          "author country EC"
+        ],
+        "affiliation_examples": [
+          "ESPOL Polytechnic University, Escuela Superior Politécnica del Litoral ESPOL, Facultad de Ingeniería Marítima y Ciencias del Mar. Campus Gustavo Galindo, Guayaq",
+          "Facultad de Ingeniería Marítima y Ciencias del Mar, Escuela Superior Politécnica del Litoral ESPOL, Campus Gustavo Galindo, Guayaquil, Ecuador",
+          "Galapagos Marine Research and Exploration, GMaRE, Joint ESPOL-CDF program, Charles Darwin Research Station, Galapagos Islands, Ecuador"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8adba2c5db1d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I4210116314",
+        "institution_name": "Leibniz Institute of Freshwater Ecology and Inland Fisheries",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Ecuador\"",
+          "author country EC"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-412210bf91bd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I4210154133",
+        "institution_name": "Instituto de Ecología",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Ecuador\"",
+          "author country EC"
+        ],
+        "affiliation_examples": [
+          "Facultad de Ciencias de la Tierra y Agua, Universidad Regional Amazónica Ikiam, Tena, Napo, Ecuador",
+          "Facultad de Ciencias de la Tierra y Agua, Universidad Regional Amazónica Ikiam, Tena, Napo, Ecuador; Instituto de Ecología A.C, Xalapa, Mexico",
+          "Instituto de Ecología A.C, Xalapa, Mexico"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b984caf81409",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I53110688",
+        "institution_name": "University of Córdoba",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Ecuador\"",
+          "author country EC"
+        ],
+        "affiliation_examples": [
+          "Departamento de Química Organica, Campus de Rabanales, Universidad de Cordoba, Edificio Marie Curie (C-3), Ctra. N-IV Km. 396, Cordoba, 14014, Spain",
+          "Universidad ECOTEC, Km. 13.5 Samborondón, Samborondón, EC092302, Ecuador"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8317a3da154c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I121748325",
+        "institution_name": "Universidad Complutense de Madrid",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Ecuador\"",
+          "author country EC"
+        ],
+        "affiliation_examples": [
+          "Charles Darwin Foundation, Charles Darwin Avenue, Santa Cruz, 200350, Galapagos Islands, Ecuador",
+          "Complutense University of Madrid, Veterinary Faculty, Puerta de Hierro Av, Madrid, 28040, Spain",
+          "Saint Louis Zoo Institute for Conservation Medicine, One Government Drive, Saint Louis, MO, 63110, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ddca6e99ffc8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I137902535",
+        "institution_name": "North Carolina State University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Ecuador\"",
+          "author country EC"
+        ],
+        "affiliation_examples": [
+          "Colegio de Ciencias Biológicas y Ambientales (COCIBA), Universidad San Francisco de Quito (USFQ), Puerto Baquerizo Moreno, Galápagos, Ecuador",
+          "Colegio de Ciencias Biológicas y Ambientales (COCIBA), Universidad San Francisco de Quito USFQ, Quito, Ecuador",
+          "Colegio de Ciencias Biológicas y Ambientales (COCIBA), Universidad San Francisco de Quito USFQ, Quito, Ecuador; USFQ-& UNC-Chapel Hill Galápagos Science Center"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2437adc85808",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I18014758",
+        "institution_name": "Simon Fraser University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Ecuador\""
+        ],
+        "affiliation_examples": [
+          "Fundacion Ecuatoriana para el Estudio de Mamíferos Marinos (FEMM), Guayaquil, Ecuador",
+          "School of Resource and Environmental Management, Faculty of Environment, Simon Fraser University, 8888 University Drive, Burnaby, BC, Canada, V5A 1S6"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-85d476f01603",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I197347611",
+        "institution_name": "Korea University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Ecuador\"",
+          "author country EC"
+        ],
+        "affiliation_examples": [
+          "Faculty of Management, Shinawatra University, Pathum Thani 12160, Thailand",
+          "Graduate School of Energy and Environment, Korea University, Seoul 02481, Republic of Korea",
+          "LL Liminal Lab Research Group, Architecture Department, Faculty of Architecture and Urbanism, UTE University, Quito 170527, Ecuador"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dfe4afc992be",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I59361560",
+        "institution_name": "Instituto Politécnico Nacional",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Ecuador\"",
+          "author country EC"
+        ],
+        "affiliation_examples": [
+          "Instituto Politécnico Nacional, Centro Interdisciplinario de Ciencias Marinas, La Paz, Baja California Sur, Mexico; Universidad San Francisco de Quito, Galapago"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a6853bdee90c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I61641377",
+        "institution_name": "Universitatea Națională de Știință și Tehnologie Politehnica București",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Ecuador\"",
+          "author country EC"
+        ],
+        "affiliation_examples": [
+          "Advanced Polymer Materials Group, Faculty of Chemical Engineering and Biotechnologies, Department of Bioresources and Polymer Science National University of Sci",
+          "National University of Science and Technology POLITEHNICA Bucharest, 1-7 Gh. Polizu str., Bucharest, Romania",
+          "Universidad ECOTEC Samborondón Ecuador"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a7f5662551a2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I66958751",
+        "institution_name": "Woods Hole Oceanographic Institution",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Ecuador\"",
+          "author country EC"
+        ],
+        "affiliation_examples": [
+          "Applied Ocean Physics & Engineering Woods Hole Oceanographic Institution (WHOI), Woods Hole, MA, United States",
+          "Colegio de Ciencias Biológicas y Ambientales (COCIBA), Universidad San Francisco de Quito (USFQ), Puerto Baquerizo Moreno, Galápagos, Ecuador",
+          "Fundación EquilibrioAzul, Puerto López, Ecuador"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1fec091782af",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I15881080",
+        "institution_name": "Universidad Nacional de Cuyo",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ecuador\"",
+          "author country EC"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Processes, Food, and Biotechnology, Faculty of Engineering and Applied Sciences, Technical University of Manabí, Portoviejo 130104, Ecuad",
+          "Doctorado en Ingeniería Industrial, Universidad Nacional de Cuyo, Mendoza, Argentina",
+          "Facultad de Ciencias Matemáticas, Físicas y Químicas, Departamento de Procesos Químicos, Alimentos y Biotecnología. Universidad Técnica de Manabí, Portoviejo, E"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-34fbacdea707",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I173304897",
+        "institution_name": "Universidad de Granada",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ecuador\"",
+          "author country EC"
+        ],
+        "affiliation_examples": [
+          "Department of Construction Engineering and Projects of Engineering, University of Granada, Severo Ochoa s/n, Granada 18071, Spain",
+          "Facultad de Ingeniería, Universidad Católica de Santiago de Guayaquil, Av. Carlos Julio Arosemena Km 1 1/2, P.O. Box, Guayaquil 10369, Ecuador"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-03e2d5ff55e0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I189268942",
+        "institution_name": "Universidad de Alcalá",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ecuador\"",
+          "author country EC"
+        ],
+        "affiliation_examples": [
+          "Facultad de Arquitectura e Ingenierías, Universidad Internacional SEK, Albert Einstein s/n and 5th, Quito 170302, Ecuador",
+          "Facultad de Ciencias Técnicas, Universidad Internacional Del Ecuador UIDE, Quito 170411, Ecuador",
+          "Universidad de Alcalá, Escuela Politécnica, Departamento de Teoría de la Señal y Comunicación, Área de Ingeniería Mecánica, 28805 Alcalá de Henares, Madrid, Esp"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-350466d59a28",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I192513696",
+        "institution_name": "National University of San Marcos",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"ECUADOR\"",
+          "author country EC"
+        ],
+        "affiliation_examples": [
+          "Universidad Nacional Mayor San Marcos, Lima, PERU also with Universidad Técnica de Cotopaxi, Latacunga, ECUADOR"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d524e7baf291",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I32881790",
+        "institution_name": "Université de Poitiers",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ecuador\"",
+          "author country EC"
+        ],
+        "affiliation_examples": [
+          "IC2MP (UMR CNRS 7285), Université de Poitiers, 1 rue Marcel Doré, 86000 Poitiers, France; Department of Green Chemistry and Technology, Ghent University, Coupur",
+          "Institut de Chimie des Milieux et des Matériaux IC2MP UMR 7285 CNRS, Université de Poitiers, France; Facultad del Mar y Medio Ambiente, Universidad Del Pacifico"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9acc8668c8f4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I4210087837",
+        "institution_name": "Institut de Chimie des Milieux et des Matériaux de Poitiers",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ecuador\"",
+          "author country EC"
+        ],
+        "affiliation_examples": [
+          "IC2MP (UMR CNRS 7285), Université de Poitiers, 1 rue Marcel Doré, 86000 Poitiers, France; Department of Green Chemistry and Technology, Ghent University, Coupur",
+          "Institut de Chimie des Milieux et des Matériaux IC2MP UMR 7285 CNRS, Université de Poitiers, France; Facultad del Mar y Medio Ambiente, Universidad Del Pacifico"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0c19e02876dd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I4210121220",
+        "institution_name": "Institut des Géosciences de l'Environnement",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ecuador\""
+        ],
+        "affiliation_examples": [
+          "Insitut des Geosciences de L'Environnement (IGE, UMR 5001), 38000 Grenoble, France",
+          "Insitut des Géosciences de L’Environnement (IGE, UMR 5001), 38000, Grenoble, France",
+          "Instituto Nacional de Metereología e Hidrología (INAMHI), Iñaquito, N36-14 y, Corea, Quito, Ecuador"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b14f74ac217d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I4210142366",
+        "institution_name": "Centro Científico Tecnológico Patagónico",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ecuador\"",
+          "author country EC"
+        ],
+        "affiliation_examples": [
+          "Grupo de Estudios del Mar Profundo de Argentina (GEMPA)",
+          "Grupo de Estudios del Mar Profundo de Argentina (GEMPA), Argentina",
+          "Instituto de Biología de Organismos Marinos (IBIOMAR, CCT-CONICET CENPAT), Puerto Madryn, Argentina"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ec7206f068f2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I4210144223",
+        "institution_name": "Universidad Tecnológica Metropolitana",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ecuador\""
+        ],
+        "affiliation_examples": [
+          "Departamento de Ciencias de la Construcción, Facultad de Ciencias de la Construcción y Ordenamiento Territorial, Universidad Tecnológica Metropolitana, Santiago",
+          "Departamento de Ingeniería en Obras Civiles, Universidad de Santiago de Chile, Av. Ecuador 3659, Estación Central, Santiago, Chile"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-573678decc24",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I4210155236",
+        "institution_name": "National Research Council",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ecuador\"",
+          "author country EC"
+        ],
+        "affiliation_examples": [
+          "CNR-IPCF, Istituto per i Processi Chimico-Fisici, I-98158, Messina, Italy",
+          "Colegio de Ciencias e Ingeniera, Universidad San Francisco de Quito, Quito, Ecuador"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d4ab627df88e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I4405256283",
+        "institution_name": "Instituto de Biología de Organismos Marinos",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ecuador\"",
+          "author country EC"
+        ],
+        "affiliation_examples": [
+          "Grupo de Estudios del Mar Profundo de Argentina (GEMPA)",
+          "Grupo de Estudios del Mar Profundo de Argentina (GEMPA), Argentina",
+          "Instituto de Biología de Organismos Marinos (IBIOMAR, CCT-CONICET CENPAT), Puerto Madryn, Argentina"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-aeb855e987c9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I46080048",
+        "institution_name": "Jahangirnagar University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ecuador\"",
+          "author country EC"
+        ],
+        "affiliation_examples": [
+          "Department of Geography and Environment, Jahangirnagar University, Savar, Dhaka-1342, Bangladesh",
+          "Universidad Técnica de Manabí. Facultad de Ciencias Veterinarias. Departamento de Acuicultura, Pesca y Recursos Naturales Renovables. Grupo de Investigación en"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4b4599adfb4f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I52218309",
+        "institution_name": "Smithsonian Environmental Research Center",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ecuador\""
+        ],
+        "affiliation_examples": [
+          "Facultad de Ciencias del Mar, Universidad Católica del Norte, Larrondo 1281, Coquimbo, Chile; MarineGEO Program, Smithsonian Environmental Research Center, Edge",
+          "Orcatec, Charles Binford N. 104 and Las Ninfas, 200350 Puerto Ayora, Ecuador"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e869de7eb812",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I71920554",
+        "institution_name": "King Abdullah University of Science and Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ecuador\"",
+          "author country EC"
+        ],
+        "affiliation_examples": [
+          "Biological and Environmental Science and Engineering, King Abdullah University of Science and Technology, Thuwal, Saudi Arabia",
+          "School of Biological Sciences and Engineering, Universidad Yachay Tech, Urcuquí, Ecuador"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a6268228f526",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I99464096",
+        "institution_name": "KU Leuven",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ecuador\"",
+          "author country EC"
+        ],
+        "affiliation_examples": [
+          "Center for Economics and Corporate Sustainability (CEDON), KU Leuven, Warmoesberg 26, 1000, Brussels, Belgium",
+          "Center for Environmental Studies, University of Cuenca, Campus Quinta Balzay, Av. Victor Manuel Albornoz, Cuenca, Ecuador",
+          "Colegio de Ciencias e Ingeniería, AQUA-BIO Lab, Universidad San Francisco de Quito USFQ, Diego de Robles y Vía Interoceánica, Quito 17-1200-841, Ecuador"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c1cc6d51cf24",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I106785703",
+        "institution_name": "Institut polytechnique de Grenoble",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ecuador\"",
+          "author country EC"
+        ],
+        "affiliation_examples": [
+          "Grenoble Alpes University, CNRS, Grenoble INP, G-SCOP, 46 Avenue Félix Viallet, 38000, Grenoble, France",
+          "Universidad de Guayaquil, Facultad de Ingeniería Industrial, Avenida Las Aguas y Juan Tanca Marengo, 090150, Guayaquil, Ecuador"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-29b7b18a71dd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I122558511",
+        "institution_name": "Universidade Federal de Mato Grosso do Sul",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ecuador\"",
+          "author country EC"
+        ],
+        "affiliation_examples": [
+          "Universidade Federal de Mato Grosso do Sul, Campo Grande, Mato Grosso do Sul, Brazil / Instituto Nacional de Biodiversidad, Quito, Ecuador"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9bf6486e652f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I142617266",
+        "institution_name": "University of Crete",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ecuador\"",
+          "author country EC"
+        ],
+        "affiliation_examples": [
+          "Biomedical Science and Technology Park, Sechenov I.M., First State Medical University, 119991 Moscow, Russia",
+          "Biomedical Science and Technology Park, Universidad ECOTEC, Km 13.5 Samborondón, Samborondon 092302, Ecuador",
+          "Center of Toxicology & Science Applications, Medical School, University of Crete, 71003 Heraklion, Greece"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b4e3042005e6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I147280213",
+        "institution_name": "Universidad Veracruzana",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ecuador\"",
+          "author country EC"
+        ],
+        "affiliation_examples": [
+          "Departamento Central de Investigación, ULEAM, Circunvalación and Calle 12, Vía San Mateo, Manta 130212, Manabí, Ecuador",
+          "Instituto de Ciencias Marinas y Pesquerías, Universidad Veracruzana, Hidalgo 617, Río Jamapa, Boca del Río 94290, Veracruz, Mexico"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8fbf0c2eff00",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I160253776",
+        "institution_name": "University of Cienfuegos",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ecuador\"",
+          "author country EC"
+        ],
+        "affiliation_examples": [
+          "Convenio Universidad Metropolitana del Ecuador- Universidad de Cienfuegos “Carlos Rafael Rodríguez”, Cuba"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6d27ff44f24b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I163340411",
+        "institution_name": "Hohai University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ecuador\"",
+          "author country EC"
+        ],
+        "affiliation_examples": [
+          "College of Civil and Transportation Engineering, Hohai University, Nanjing 210024, China",
+          "Department of Civil Engineering, Universidad Técnica Particular de Loja, Loja 1101608, Ecuador",
+          "Research Institute of Geotechnical Engineering, Hohai University, Nanjing 210024, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e112780f29e7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I170238339",
+        "institution_name": "Duy Tan University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ecuador\"",
+          "author country EC"
+        ],
+        "affiliation_examples": [
+          "Department of Biomaterials, Saveetha Dental College and Hospital, Saveetha Institute of Medical and Technical Sciences, Chennai, 600077, India",
+          "Facultad de Arquitectura y Urbanismo, Universidad UTE, Calle Rumipamba S/N y Bourgeois, 170147, Quito, Ecuador",
+          "Institute of Research and Development, Duy Tan University, Da Nang, 550000, Vietnam"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ad3befe6275d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I17877952",
+        "institution_name": "Sechenov University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ecuador\"",
+          "author country EC"
+        ],
+        "affiliation_examples": [
+          "Biomedical Science and Technology Park, Sechenov I.M., First State Medical University, 119991 Moscow, Russia",
+          "Biomedical Science and Technology Park, Universidad ECOTEC, Km 13.5 Samborondón, Samborondon 092302, Ecuador",
+          "Center of Toxicology & Science Applications, Medical School, University of Crete, 71003 Heraklion, Greece"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2153ba56be2c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I181635417",
+        "institution_name": "Shinawatra University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ecuador\"",
+          "author country EC"
+        ],
+        "affiliation_examples": [
+          "Faculty of Management, Shinawatra University, Pathum Thani 12160, Thailand",
+          "Graduate School of Energy and Environment, Korea University, Seoul 02481, Republic of Korea",
+          "LL Liminal Lab Research Group, Architecture Department, Faculty of Architecture and Urbanism, UTE University, Quito 170527, Ecuador"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e51570f94645",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I19630809",
+        "institution_name": "Mario Negri Institute for Pharmacological Research",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ecuador\"",
+          "author country EC"
+        ],
+        "affiliation_examples": [
+          "Grupo de Investigación en Bio-Quimioinformática, Carrera de Ingeniería Agroindustrial, Facultad de Ingeniería y Ciencias Aplicadas, Universidad de Las Américas",
+          "Mario Negri Alumni, 20156 Milan, Lombardy, Italy"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-de95c4403d89",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I221450849",
+        "institution_name": "Universidad del Bío-Bío",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ecuador\"",
+          "author country EC"
+        ],
+        "affiliation_examples": [
+          "Laboratory of Gas Chromatography and Analytical Pyrolysis, Fac. of Engineering, Universidad del Bío-Bío (UBB), Concepción, Chile",
+          "Universidad ECOTEC, Km. 13.5 Samborondón, Samborondón, EC092302, Ecuador"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1ef7e8341ce8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I25010766",
+        "institution_name": "Haliç University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ecuador\"",
+          "author country EC"
+        ],
+        "affiliation_examples": [
+          "Department of Biomaterials, Saveetha Dental College and Hospital, Saveetha Institute of Medical and Technical Sciences, Chennai, India",
+          "Department of Mechanical Engineering, Faculty of Engineering, Haliç University, Istanbul, Turkey",
+          "Facultad de Arquitectura y Urbanismo, Universidad UTE, Calle Rumipamba S/N y Bourgeois, 170147, Quito, Ecuador"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-059364b27f14",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I4210086371",
+        "institution_name": "Azerbaijan State University of Economics",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ecuador\"",
+          "author country EC"
+        ],
+        "affiliation_examples": [
+          "Department of Applied Economics I, Universidad de Castilla-La Mancha, Ciudad Real, Castile-La Mancha, Spain",
+          "Department of Digital technologies and Applied Informatics, Azerbaijan State University of Economics (UNEC), Baku, Azerbaijan",
+          "Universidad Ecotec, Km. 13.5 Samborondón, Samborondón, Ecuador"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-61cef18bba18",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I4210086410",
+        "institution_name": "Universidad Bernardo O'Higgins",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ecuador\"",
+          "author country EC"
+        ],
+        "affiliation_examples": [
+          "Centro de Investigación y Desarrollo en Ciencias de la Ingeniería-CIDCI, Escuela de Ciencias Digitales y Tecnologías Avanzadas, Facultad de Ingeniería, Ciencia",
+          "Laboratorio Funcionamiento de Agroecosistemas y Cambio Climático—FAGROCLIM, Departamento de Ciencias Agronómicas, Facultad de Ingenierías Agroambientales, Unive",
+          "Laboratorio Funcionamiento de Agroecosistemas y Cambio Climático—FAGROCLIM, Departamento de Ciencias Agrícolas, Facultad de Ingeniería Agrícola, Universidad Téc"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-baba1439f902",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I4210094718",
+        "institution_name": "Laboratoire des Sciences pour la Conception, l'Optimisation et la Production",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ecuador\"",
+          "author country EC"
+        ],
+        "affiliation_examples": [
+          "Grenoble Alpes University, CNRS, Grenoble INP, G-SCOP, 46 Avenue Félix Viallet, 38000, Grenoble, France",
+          "Universidad de Guayaquil, Facultad de Ingeniería Industrial, Avenida Las Aguas y Juan Tanca Marengo, 090150, Guayaquil, Ecuador"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-80aadf5378ca",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I4210094839",
+        "institution_name": "Instituto de Ciencia de Materiales de Sevilla",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ecuador\"",
+          "author country EC"
+        ],
+        "affiliation_examples": [
+          "Institute of Materials Science of Sevilla, University of Sevilla, Prof. García González Street, zip code 41012, Sevilla-Spain",
+          "Laboratory of Nanotechnology, Pontifical Catholic University of Ecuador, 12 de Octubre 1076 Avenue, zip code 170525, Quito-Ecuador"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ea9f43e85166",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I4210119109",
+        "institution_name": "Indiana University Bloomington",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ecuador\"",
+          "author country EC"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Health, School of Public Health, Indiana University, Bloomington, IN 47405, USA",
+          "Instituto de Investigaciones en Biomedicina, Universidad Central del Ecuador, Quito, EC 170201, Ecuador",
+          "Proyecto Prometeo, Secretaria de Educacion Superior, Ciencia y Tecnologia (SENESCYT), Quito, EC 170526, Ecuador"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9baef3db7392",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I4210129839",
+        "institution_name": "Saint Louis Zoo",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ecuador\"",
+          "author country EC"
+        ],
+        "affiliation_examples": [
+          "Charles Darwin Foundation, Charles Darwin Avenue, Santa Cruz, 200350, Galapagos Islands, Ecuador",
+          "Charles Darwin Foundation, Charles Darwin Avenue, Santa Cruz, 200350, Galapagos Islands, Ecuador; Saint Louis Zoo Institute for Conservation Medicine, One Gover",
+          "Complutense University of Madrid, Veterinary Faculty, Puerta de Hierro Av, Madrid, 28040, Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4b12f8fee027",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I4210132758",
+        "institution_name": "Universidad Nacional de Tumbes",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ecuador\"",
+          "author country EC"
+        ],
+        "affiliation_examples": [
+          "Faculty of Chemical Sciences, University of Guayaquil, Guayaquil, Ecuador",
+          "Posgraduate School, National University of Tumbes, Tumbes, Peru"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2fd897db268e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I4210150661",
+        "institution_name": "Latin University of Costa Rica",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ecuador\"",
+          "author country EC"
+        ],
+        "affiliation_examples": [
+          "Facultad de Ciencias de la Salud, Universidad Latina de Costa Rica, San José, Costa Rica",
+          "One Health Research Group, Universidad de las Américas, Quito, Ecuador"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b98e5a341642",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I4210154694",
+        "institution_name": "Institute for Chemical and Physical Processes",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ecuador\"",
+          "author country EC"
+        ],
+        "affiliation_examples": [
+          "CNR-IPCF, Istituto per i Processi Chimico-Fisici, I-98158, Messina, Italy",
+          "Colegio de Ciencias e Ingeniera, Universidad San Francisco de Quito, Quito, Ecuador"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-266bbf529c03",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I4210159164",
+        "institution_name": "CAF – Development Bank of Latin America",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ecuador\""
+        ],
+        "affiliation_examples": [
+          "Development Bank for Latin America and the Caribbean (CAF), Quito, Ecuador"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f3dcf48d5a34",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I4210160110",
+        "institution_name": "Deutsche Meeresmuseum",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ecuador\"",
+          "author country EC"
+        ],
+        "affiliation_examples": [
+          "Galapagos Science Centre, Universidad San Francisco de Quito, Quito, Ecuador",
+          "Geman Ocean Museum, Stralsund, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8695290712ee",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I43879129",
+        "institution_name": "Government College University, Lahore",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ecuador\"",
+          "author country EC"
+        ],
+        "affiliation_examples": [
+          "Faculty of Management, Shinawatra University, Pathum Thani 12160, Thailand",
+          "Graduate School of Energy and Environment, Korea University, Seoul 02481, Republic of Korea",
+          "LL Liminal Lab Research Group, Architecture Department, Faculty of Architecture and Urbanism, UTE University, Quito 170527, Ecuador"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1f07ae613551",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I4392021095",
+        "institution_name": "Imagerie et Stratégies Thérapeutiques pour les Cancers et Tissus cérébraux",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ecuador\"",
+          "author country EC"
+        ],
+        "affiliation_examples": [
+          "Central Technic Higher Technological Institute (ISTCT), Industrial Mechanics & Electronics, Ecuador",
+          "Chimborazo Higher Polytechnic School (ESPOCH), Maintenance Research GROUP (GIMAN), Ecuador",
+          "Escuela Superior Politécnica de Chimborazo , Grupo de Investigación de Mantenimiento , Riobamba -Ecuador ;"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-587509967bdb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I4392738073",
+        "institution_name": "American Bird Conservancy",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ecuador\""
+        ],
+        "affiliation_examples": [
+          "American Bird Conservancy, Ecuador"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b4d35c5b11d7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I4405259425",
+        "institution_name": "Bird Conservancy of the Rockies",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ecuador\""
+        ],
+        "affiliation_examples": [
+          "American Bird Conservancy, Ecuador"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-337cca9dc5f3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I592451",
+        "institution_name": "Indiana University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ecuador\"",
+          "author country EC"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Health, School of Public Health, Indiana University, Bloomington, IN 47405, USA",
+          "Instituto de Investigaciones en Biomedicina, Universidad Central del Ecuador, Quito, EC 170201, Ecuador",
+          "Proyecto Prometeo, Secretaria de Educacion Superior, Ciencia y Tecnologia (SENESCYT), Quito, EC 170526, Ecuador"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-76e29d8658f8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I71838634",
+        "institution_name": "San Francisco State University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ecuador\"",
+          "author country EC"
+        ],
+        "affiliation_examples": [
+          "Colegio de Ciencias Biológicas y Ambientales Universidad San Francisco de Quito Laboratorio de Biología Evolutiva Diego de Robles y Pampite Quito Ecuador",
+          "Department of Biology, San Francisco State University, San Francisco, CA, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-71ca54d5acf5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I79189158",
+        "institution_name": "University of Castilla-La Mancha",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ecuador\"",
+          "author country EC"
+        ],
+        "affiliation_examples": [
+          "Department of Applied Economics I, Universidad de Castilla-La Mancha, Ciudad Real, Castile-La Mancha, Spain",
+          "Department of Digital technologies and Applied Informatics, Azerbaijan State University of Economics (UNEC), Baku, Azerbaijan",
+          "Universidad Ecotec, Km. 13.5 Samborondón, Samborondón, Ecuador"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-21c46230e477",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I79238269",
+        "institution_name": "Universidad de Sevilla",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ecuador\"",
+          "author country EC"
+        ],
+        "affiliation_examples": [
+          "Institute of Materials Science of Sevilla, University of Sevilla, Prof. García González Street, zip code 41012, Sevilla-Spain",
+          "Laboratory of Nanotechnology, Pontifical Catholic University of Ecuador, 12 de Octubre 1076 Avenue, zip code 170525, Quito-Ecuador"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2d9e58a72644",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I82767444",
+        "institution_name": "Universidad de Málaga",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ecuador\"",
+          "author country EC"
+        ],
+        "affiliation_examples": [
+          "Charles Darwin Research Station, Charles Darwin Foundation, Santa Cruz, Galápagos, 200102, Ecuador",
+          "University of Málaga, Faculty of Sciences, Department of Botany and Plant Physiology (Botany Area), 29010 Málaga, Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-aefd8105df07",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I82951845",
+        "institution_name": "RMIT University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ecuador\""
+        ],
+        "affiliation_examples": [
+          "Canada Argentina Brazil Chile Colombia Peru Atlantic Ocean USA South Africa Japan Italy Australia Spain Portugal Croatia Slovenia",
+          "Global Artificial Mussel Pollution Watch Program, Australia",
+          "Nigeria Moorea Hawaii Rapa Nui Ecuador Galapagos Ethiopia Tanzania Tunisia Iran Antarctic Ocean France Belgium Poland Saudi Arabia Sweden Thailand Fiji Vanuatu"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d9dead25873a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I899635006",
+        "institution_name": "Université Grenoble Alpes",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ecuador\"",
+          "author country EC"
+        ],
+        "affiliation_examples": [
+          "Grenoble Alpes University, CNRS, Grenoble INP, G-SCOP, 46 Avenue Félix Viallet, 38000, Grenoble, France",
+          "Universidad de Guayaquil, Facultad de Ingeniería Industrial, Avenida Las Aguas y Juan Tanca Marengo, 090150, Guayaquil, Ecuador"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-98b0f9535b7b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I124055696",
+        "institution_name": "University of Copenhagen",
+        "works": 5,
+        "signals": [
+          "author country EC"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b8d3772635b0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I131155284",
+        "institution_name": "Alagappa University",
+        "works": 2,
+        "signals": [
+          "author country EC"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8148e0796350",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I894293524",
+        "institution_name": "University of Chittagong",
+        "works": 2,
+        "signals": [
+          "author country EC"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d4d703e8e13c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I129774422",
+        "institution_name": "University of Vienna",
+        "works": 1,
+        "signals": [
+          "author country EC"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b42a900ff59a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ecuador?",
+      "evidence": {
+        "institution_id": "I4210149706",
+        "institution_name": "New College",
+        "works": 1,
+        "signals": [
+          "author country EC"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-770b20a2d789",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W1488462114",
+        "title": "Propuesta de un modelo para la creación de una empresa de reciclaje de basura y desechos sólidos en el Municipio de Riobamba",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-10e6d36cb7e7",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W232163997",
+        "title": "Efecto del fuego sobre la estructura, microclima y funciones ecosistémicas de los bosques introducidos de eucalipto (Eucalyptus globulus.; Myrtaceae) en el Distrito metropolitano de Quito (DMQ)-Ecuador",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9dfc820e23b2",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2612172179",
+        "title": "Análisis y optimización de un molino de trituración para envases desechables PET",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-64b2266685fd",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2796207480",
+        "title": "Obtención de polihidroxialcanoatos a partir del suero lácteo por cultivos microbianos mixtos.",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dc827669ec4b",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2911448726",
+        "title": "Diseño y construcción de un prototipo de trituradora de polipropileno (PP), polietileno tereftalato (PET), y aluminio para la elaboración de material compuesto dentro de un proceso de supra-reciclaje",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-10cdfd468bcb",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2952282641",
+        "title": "Common birds of Jambelí Island (Ecuador)",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-88966cb9ad1f",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2972612445",
+        "title": "APLICACIÓN DE BIOELEMENTOS PARA EL MEJORAMIENTO PRODUCTIVO DEL CULTIVO DE PAPA MEDIANTE LA UTILIZACIÓN DE ACOLCHADOS",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6177ed058d2f",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3029505512",
+        "title": "Caracterización en cultura medio ambiental de las bananeras en la provincia de El Oro",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-263be63f2315",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3161792867",
+        "title": "Diseño y construcción de un prototipo recolector de residuos marinos para el muelle de la ciudad de Manta",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9eb806bd772f",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3215246481",
+        "title": "Almidones de Cáscara de Yuca (Manihot Esculenta) y Papa (Solanum Tuberosum) para Producción de Bioplásticos: Propiedades Mecánicas y Efecto Gelatinizante",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-742b86131b59",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3215526695",
+        "title": "Gestión operativa del departamento de investigación y desarrollo y su impacto económico en Proyectos Agricolas de la Empresa favorita Fruit Company. Periodo 2013 - 2015.",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5e2fdf63e7c5",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4288368157",
+        "title": "Ácido poliláctico: una revisión de los métodos de producción y sus aplicaciones // Polylactic acid: a review of production methods and their applications",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-89e3d42df38d",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4297997976",
+        "title": "Ladrillo prefabricado con plástico y vidrio reciclado apto para la construcción de viviendas económicas y sociales = Prefabricated brick with plastic and recycled glass suitable for the construction of affordable and social housing",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-952287b48507",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4386492172",
+        "title": "Las islas de plástico su vinculación ambiental en el Ecuador",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-50374a5ed6ca",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4405800832",
+        "title": "Evaluación de microplásticos presentes en agua y arena en playas de Pacoche y de Tarqui",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5dcdf6479f1f",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4405800845",
+        "title": "Valoración de la presencia de microplásticos en la playa de San Vicente de la provincia de Manabí – Ecuador",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-779f0ae744ae",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4406076074",
+        "title": "Impacto de la Contaminación Plástica en los Ecosistemas Marinos y su Panorama Actual",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fc65d3884236",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4411676062",
+        "title": "Estudio de la obtención de bioplásticos a partir de residuos vegetales: Una revisión bibliográfica",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0288aa238bf0",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4412716143",
+        "title": "Elaboración y caracterización de bioplásticos a partir de cáscaras de yuca (Manihot esculenta) para la envoltura de alimentos",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6a716736eac2",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4413817368",
+        "title": "Proceso de fabricación de prótesis y órtesis mediante impresión 3D con materiales plásticos reciclados.",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6814f24e22a2",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4414799922",
+        "title": "De residuos a biopolímeros: fermentación anaeróbica como ruta sostenible para la producción de polihidroxialcanoatos",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-25bc8ad742f0",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7117551111",
+        "title": "Bioacumulación y transmisión vertical de microplásticos dentro de la cadena agroalimentaria avícola en Guayas, Ecuador",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-eab116dbefb2",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7122509114",
+        "title": "On encrusted soil and mud: a preliminary phylogenetic analysis of the mud spider family Paratropididae Simon, 1889 (Araneae: Mygalomorphae) brings to light new species and genera",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3059b677b9ae",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7127182074",
+        "title": "Revisión bibliográfica sobre la relación entre la contaminación plástica y la mortalidad de la fauna marina en las costas de Ecuador",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-089b1069067d",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7161068518",
+        "title": "DERECHO A UN AMBIENTE SANO FRENTE AL CONSUMO SOSTENIBLE DE PLÁSTICOS DE UN SOLO USO: CASO ECUADOR",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5e8883e6818d",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7162428459",
+        "title": "Validation of sediment granulometry as a key factor in microplastic accumulation: Comparative analysis between the Tena and Pano rivers, ecuadorian Amazon",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b419396e964d",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7163145902",
+        "title": "Comparative analysis of microplastic release under real-use simulations in disposable polystyrene containers",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-50564df225b1",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7164314752",
+        "title": "Presencia de microplásticos en pequeños rumiantes de sistemas pastoriles del litoral ecuatoriano",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1249b8cf7fcd",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7167905557",
+        "title": "Presencia de microplásticos en heces de Lontra annectens(Major, 1897) (Carnivora: Mustelidae) en la Costa de Ecuador",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-96fd551d402f",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7171862047",
+        "title": "Impactos ambientales, bioacumulación y estratégias de mitigación de los microplásticos en ecosistemas acuáticos.",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-052cb74b04d0",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7214998380",
+        "title": "Reactivación y mejora de la iluminación en la planta de reciclaje ASERECIME mediante Aprendizaje-Servicio",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-57a420dab68f",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7215976813",
+        "title": "Análisis de los hechos relevantes de contaminación del agua en Ecuador",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1c9c06172412",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7216403986",
+        "title": "Encofrados de plástico reciclado para columnas circulares de hormigón",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ac28b5cf4a6a",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7216607500",
+        "title": "Modelación del flujo de microplásticos y la interacción de contaminantes químicos orgánicos en sistemas acuáticos",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c22147a64e9a",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7217334372",
+        "title": "Obtención de combustibles a partir de pirólisis de material plástico reciclado de polietileno de alta densidad (PEAD)",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-22a26bc9f6d8",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7218158457",
+        "title": "Obtención y caracterización de un bioplástico a base de cáscara de coco y papaya",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e4c98a868ee1",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7218185639",
+        "title": "Diseño de una planta de molienda de residuos plásticos y neumáticos",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-41777f76fb53",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7219200920",
+        "title": "Brechas normativas sobre los plásticos de un solo uso en diferentes contextos regionales",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-95056919c072",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7220144584",
+        "title": "Turismo aquático sustentável e valorização cênica: uma proposta para a Amazônia Centro-Norte do Equador",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-69ecb8ecf55b",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7220199465",
+        "title": "Contaminación ambiental por desechos plásticos en la ciudad de Babahoyo, Ecuador",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4916e190723d",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7220400199",
+        "title": "Efectos de los microplásticos sobre la salud humana y métodos de detección: revisión sistemática",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-803fa840bbc1",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7220846683",
+        "title": "Presencia de microplásticos en tres especies de bivalvos en el borde costero de Bajo Alto, El Guabo, Ecuador",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d0072a22ff38",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7221734779",
+        "title": "Skin Grafts vs. Dermal Substitutes in Pediatric Burns",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ebf586dd2f4e",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7225860302",
+        "title": "Obtención de carbono a base de arcilla y hojarasca de pino (Pinus sylvestris), para el control de malos olores dentro del Camal Municipal del Puyo",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

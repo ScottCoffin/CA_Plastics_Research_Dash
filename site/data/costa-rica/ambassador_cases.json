@@ -1,0 +1,290 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-11-29T10:49:51Z",
+  "region": "costa-rica",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 11,
+    "institution_type": 0,
+    "local_language_relevance": 1,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 11,
+    "institution_type": 0,
+    "local_language_relevance": 1,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-7ca8ecae5cf6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Costa Rica?",
+      "evidence": {
+        "institution_id": "I176453806",
+        "institution_name": "University of Potsdam",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Costa Rica\"",
+          "author country CR"
+        ],
+        "affiliation_examples": [
+          "Central American Institute for Studies on Toxic Substances (IRET), Universidad Nacional, Campus Omar Dengo, P.O. Box 86-3000, Heredia, Costa Rica",
+          "Central American Institute for Studies on Toxic Substances, Universidad Nacional, Campus Omar Dengo, P.O. Box 86-3000, Heredia, Costa Rica",
+          "Department of Experimental Limnology, Leibniz Institute of Freshwater Ecology and Inland Fisheries, Alte Fischerhuette 2, 16775 Stechlin, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6ef317f184ea",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Costa Rica?",
+      "evidence": {
+        "institution_id": "I4210116314",
+        "institution_name": "Leibniz Institute of Freshwater Ecology and Inland Fisheries",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Costa Rica\"",
+          "author country CR"
+        ],
+        "affiliation_examples": [
+          "Central American Institute for Studies on Toxic Substances (IRET), Universidad Nacional, Campus Omar Dengo, P.O. Box 86-3000, Heredia, Costa Rica",
+          "Central American Institute for Studies on Toxic Substances, Universidad Nacional, Campus Omar Dengo, P.O. Box 86-3000, Heredia, Costa Rica",
+          "Department of Experimental Limnology, Leibniz Institute of Freshwater Ecology and Inland Fisheries, Alte Fischerhuette 2, 16775 Stechlin, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6ae50a7a2047",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Costa Rica?",
+      "evidence": {
+        "institution_id": "I2802166871",
+        "institution_name": "Universidad Católica del Norte",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Costa Rica\"",
+          "author country CR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-064b12b289fb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Costa Rica?",
+      "evidence": {
+        "institution_id": "I33213144",
+        "institution_name": "University of Florida",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Costa Rica\""
+        ],
+        "affiliation_examples": [
+          "Archie Carr Center for Sea Turtle Research and Department of Biology, University of Florida, Gainesville, FL, 32611, USA",
+          "Turtle Love, Barra de Parismina, Limón, Costa Rica"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ea2e6414111c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Costa Rica?",
+      "evidence": {
+        "institution_id": "I913481162",
+        "institution_name": "Wageningen University & Research",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Costa Rica\"",
+          "author country CR"
+        ],
+        "affiliation_examples": [
+          "Department of Social Sciences, Wageningen University and Research, The Netherlands",
+          "Economics and Environment for Development Research Program, CATIE, Costa Rica"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-245cef5f7f80",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Costa Rica?",
+      "evidence": {
+        "institution_id": "I173888879",
+        "institution_name": "SINTEF",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Costa Rica\"",
+          "author country CR"
+        ],
+        "affiliation_examples": [
+          "Materials Science and Engineering Research Center (CICIMA), University of Costa Rica, San Pedro 11501-2060, Costa Rica",
+          "SINTEF Helgeland AS, Halvor Heyerdahls vei 33, Mo i Rana 8626, Norway"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0e8d77ca08fe",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Costa Rica?",
+      "evidence": {
+        "institution_id": "I4210102282",
+        "institution_name": "Universidad de Las Américas",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Costa Rica\"",
+          "author country CR"
+        ],
+        "affiliation_examples": [
+          "Facultad de Ciencias de la Salud, Universidad Latina de Costa Rica, San José, Costa Rica",
+          "One Health Research Group, Universidad de las Américas, Quito, Ecuador"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0966135be9d6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Costa Rica?",
+      "evidence": {
+        "institution_id": "I98461037",
+        "institution_name": "Tecnológico de Monterrey",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Costa Rica\"",
+          "author country CR"
+        ],
+        "affiliation_examples": [
+          "National Laboratory of Nanotechnology, National Center of High Technology, San Jose, Costa Rica",
+          "Tecnologico de Monterrey, Escuela de Ingeniería y Ciencias, Puebla, Mexico"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-51bd081070d0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Costa Rica?",
+      "evidence": {
+        "institution_id": "I91732220",
+        "institution_name": "Universidad del Valle",
+        "works": 2,
+        "signals": [
+          "author country CR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-39802d0d9874",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Costa Rica?",
+      "evidence": {
+        "institution_id": "I178450904",
+        "institution_name": "Universidad Nacional de Educación a Distancia",
+        "works": 1,
+        "signals": [
+          "author country CR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-572550a9e274",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Costa Rica?",
+      "evidence": {
+        "institution_id": "I4210127437",
+        "institution_name": "Universidad del Valle",
+        "works": 1,
+        "signals": [
+          "author country CR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bc26ee411758",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3118349204",
+        "title": "Valoración económica y microbiológica del uso de toallas y paños durante el ordeño",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

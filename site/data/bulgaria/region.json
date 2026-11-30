@@ -1,0 +1,648 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "bulgaria",
+  "name": "Bulgaria",
+  "iso": "BG",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 132,
+    "first_year": 1997,
+    "last_complete_year": 2025,
+    "works_with_pmid": 27
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1971,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1972,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1973,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1974,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1975,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1976,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1977,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1978,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1979,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1980,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1981,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1982,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1983,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1984,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1985,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1986,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1987,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1988,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1989,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1990,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1991,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1992,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1993,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1994,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1995,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1996,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1997,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1998,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1999,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2000,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2001,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2002,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2003,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2004,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2005,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2006,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2007,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2008,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2009,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2010,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2011,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2012,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2013,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2014,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2015,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2016,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2017,
+      "count": 7,
+      "partial": false
+    },
+    {
+      "year": 2018,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2019,
+      "count": 4,
+      "partial": false
+    },
+    {
+      "year": 2020,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2021,
+      "count": 10,
+      "partial": false
+    },
+    {
+      "year": 2022,
+      "count": 7,
+      "partial": false
+    },
+    {
+      "year": 2023,
+      "count": 16,
+      "partial": false
+    },
+    {
+      "year": 2024,
+      "count": 19,
+      "partial": false
+    },
+    {
+      "year": 2025,
+      "count": 21,
+      "partial": false
+    },
+    {
+      "year": 2026,
+      "count": 37,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 75
+    },
+    {
+      "id": "T10661",
+      "name": "biodegradable polymer synthesis and properties",
+      "count": 6
+    },
+    {
+      "id": "T10484",
+      "name": "Wood Treatment and Properties",
+      "count": 3
+    },
+    {
+      "id": "T10004",
+      "name": "Soil Carbon and Nitrogen Dynamics",
+      "count": 2
+    },
+    {
+      "id": "T12414",
+      "name": "Coastal and Marine Management",
+      "count": 2
+    },
+    {
+      "id": "T14179",
+      "name": "Waste Management and Recycling",
+      "count": 2
+    },
+    {
+      "id": "T10030",
+      "name": "Electrocatalysts for Energy Conversion",
+      "count": 1
+    },
+    {
+      "id": "T10032",
+      "name": "Marine Plankton and Biogeochemistry",
+      "count": 1
+    },
+    {
+      "id": "T10089",
+      "name": "Avian ecology and behavior",
+      "count": 1
+    },
+    {
+      "id": "T10171",
+      "name": "Biofuel production and bioconversion",
+      "count": 1
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I24768866",
+      "name": "Bulgarian Academy of Sciences",
+      "ror": "https://ror.org/01x8hew03",
+      "type": "government",
+      "works": 49
+    },
+    {
+      "id": "I4210158346",
+      "name": "Institute of Oceanology",
+      "ror": "https://ror.org/058sshm54",
+      "type": "facility",
+      "works": 16
+    },
+    {
+      "id": "I58918642",
+      "name": "Sofia University \"St. Kliment Ohridski\"",
+      "ror": "https://ror.org/02jv3k292",
+      "type": "education",
+      "works": 15
+    },
+    {
+      "id": "I4210160857",
+      "name": "Institute of Neurobiology",
+      "ror": "https://ror.org/05q9yze82",
+      "type": "facility",
+      "works": 13
+    },
+    {
+      "id": "I192878625",
+      "name": "Plovdiv University",
+      "ror": "https://ror.org/0545p3742",
+      "type": "education",
+      "works": 10
+    },
+    {
+      "id": "I170627324",
+      "name": "University of Forestry",
+      "ror": "https://ror.org/033t8gt11",
+      "type": "education",
+      "works": 8
+    },
+    {
+      "id": "I4210127464",
+      "name": "Institute of Biodiversity and Ecosystem Research",
+      "ror": "https://ror.org/03eywck07",
+      "type": "facility",
+      "works": 8
+    },
+    {
+      "id": "I4210163436",
+      "name": "Agricultural Academy",
+      "ror": "https://ror.org/05cka2t18",
+      "type": "government",
+      "works": 8
+    },
+    {
+      "id": "I147527907",
+      "name": "Technical University of Varna",
+      "ror": "https://ror.org/03zrwm897",
+      "type": "education",
+      "works": 7
+    },
+    {
+      "id": "I4210108077",
+      "name": "Prof. Assen Zlatarov University",
+      "ror": "https://ror.org/020ak9w19",
+      "type": "education",
+      "works": 7
+    },
+    {
+      "id": "I147017597",
+      "name": "Medical University of Varna",
+      "ror": "https://ror.org/03jkshc47",
+      "type": "education",
+      "works": 5
+    },
+    {
+      "id": "I297557266",
+      "name": "Vasil Levski National Military University",
+      "ror": "https://ror.org/00a9b0g29",
+      "type": "education",
+      "works": 5
+    },
+    {
+      "id": "I4210138677",
+      "name": "Institute of Soil Science “Nikola Poushkarov”",
+      "ror": "https://ror.org/04m4eyr93",
+      "type": "facility",
+      "works": 5
+    },
+    {
+      "id": "I39995536",
+      "name": "Shumen University",
+      "ror": "https://ror.org/03yht3k11",
+      "type": "education",
+      "works": 4
+    },
+    {
+      "id": "I4210117426",
+      "name": "Institute of Biology and Immunology of Reproduction",
+      "ror": "https://ror.org/02c2e2v80",
+      "type": "facility",
+      "works": 4
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5009511445",
+      "name": "Madlena Andreeva",
+      "works": 9
+    },
+    {
+      "id": "A5087764866",
+      "name": "Albena Alexandrova",
+      "works": 9
+    },
+    {
+      "id": "A5031339028",
+      "name": "Elina R. Tsvetanova",
+      "works": 8
+    },
+    {
+      "id": "A5001010268",
+      "name": "Violin Raykov",
+      "works": 5
+    },
+    {
+      "id": "A5001708925",
+      "name": "Svetlana Mihova",
+      "works": 5
+    },
+    {
+      "id": "A5057585469",
+      "name": "Valentina G. Doncheva",
+      "works": 5
+    },
+    {
+      "id": "A5133243289",
+      "name": "Hristiyana Kanzova",
+      "works": 5
+    },
+    {
+      "id": "A5002864946",
+      "name": "Milena Kercheva",
+      "works": 4
+    },
+    {
+      "id": "A5003716712",
+      "name": "Dimitrina Kiryakova",
+      "works": 4
+    },
+    {
+      "id": "A5008210916",
+      "name": "Anna Simeonova",
+      "works": 4
+    },
+    {
+      "id": "A5017649306",
+      "name": "Nikolay Todorov Dolchinkov",
+      "works": 4
+    },
+    {
+      "id": "A5021579141",
+      "name": "Emil Vassilev Stanev",
+      "works": 4
+    },
+    {
+      "id": "A5030936181",
+      "name": "Georgi Pramatarov",
+      "works": 4
+    },
+    {
+      "id": "A5038086961",
+      "name": "Rozalina Zlateva Chuturkova",
+      "works": 4
+    },
+    {
+      "id": "A5042623704",
+      "name": "Kremena Blagovestova Stefanova",
+      "works": 4
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "DE",
+      "name": "Germany",
+      "works": 12
+    },
+    {
+      "iso": "IT",
+      "name": "Italy",
+      "works": 8
+    },
+    {
+      "iso": "PL",
+      "name": "Poland",
+      "works": 8
+    },
+    {
+      "iso": "NL",
+      "name": "Netherlands",
+      "works": 7
+    },
+    {
+      "iso": "AT",
+      "name": "Austria",
+      "works": 6
+    },
+    {
+      "iso": "FR",
+      "name": "France",
+      "works": 6
+    },
+    {
+      "iso": "SI",
+      "name": "Slovenia",
+      "works": 6
+    },
+    {
+      "iso": "CN",
+      "name": "China",
+      "works": 5
+    },
+    {
+      "iso": "ES",
+      "name": "Spain",
+      "works": 5
+    },
+    {
+      "iso": "IN",
+      "name": "India",
+      "works": 5
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in Bulgaria.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Bulgaria can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in Bulgaria.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Bulgaria can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in Bulgaria.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Bulgaria can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in Bulgaria.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Bulgaria can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from Bulgaria beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Bulgaria can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in Bulgaria.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Bulgaria can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}

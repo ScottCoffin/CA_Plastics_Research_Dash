@@ -1,0 +1,301 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-11-29T10:51:38Z",
+  "region": "cote-d-ivoire",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 11,
+    "institution_type": 0,
+    "local_language_relevance": 2,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 11,
+    "institution_type": 0,
+    "local_language_relevance": 2,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-761506078af4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Côte d'Ivoire?",
+      "evidence": {
+        "institution_id": "I1294671590",
+        "institution_name": "Centre National de la Recherche Scientifique",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Côte d'Ivoire\"",
+          "author country CI"
+        ],
+        "affiliation_examples": [
+          "CRO Abidjan Côte d'Ivoire",
+          "MARBEC University of Montpellier, CNRS, Ifremer, IRD Montpellier France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e5bcfc660e6d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Côte d'Ivoire?",
+      "evidence": {
+        "institution_id": "I4210166444",
+        "institution_name": "Institut de Recherche pour le Développement",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Côte d'Ivoire\"",
+          "author country CI"
+        ],
+        "affiliation_examples": [
+          "CRO Abidjan Côte d'Ivoire",
+          "MARBEC University of Montpellier, CNRS, Ifremer, IRD Montpellier France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b3b6365fab41",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Côte d'Ivoire?",
+      "evidence": {
+        "institution_id": "I43406934",
+        "institution_name": "Université Laval",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Côte d'Ivoire\"",
+          "author country CI"
+        ],
+        "affiliation_examples": [
+          "Chemical Engineering, Université Laval, Canada",
+          "Department of Chemical Engineering and CERMA, Université Laval, Quebec City, Canada, G1V 0A6",
+          "Laboratory of Physical Chemistry, Université Félix Houphouët-Boigny, 22 BP 582, Abidjan 22, Côte d'Ivoire"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e849cd379da3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Côte d'Ivoire?",
+      "evidence": {
+        "institution_id": "I154202486",
+        "institution_name": "Ifremer",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Côte d'Ivoire\"",
+          "author country CI"
+        ],
+        "affiliation_examples": [
+          "CRO Abidjan Côte d'Ivoire",
+          "MARBEC University of Montpellier, CNRS, Ifremer, IRD Montpellier France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cfeb86196799",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Côte d'Ivoire?",
+      "evidence": {
+        "institution_id": "I19894307",
+        "institution_name": "Université de Montpellier",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Côte d'Ivoire\"",
+          "author country CI"
+        ],
+        "affiliation_examples": [
+          "CRO Abidjan Côte d'Ivoire",
+          "MARBEC University of Montpellier, CNRS, Ifremer, IRD Montpellier France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3010602ec562",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Côte d'Ivoire?",
+      "evidence": {
+        "institution_id": "I4210149887",
+        "institution_name": "Marine Biodiversity Exploitation and Conservation",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Côte d'Ivoire\"",
+          "author country CI"
+        ],
+        "affiliation_examples": [
+          "CRO Abidjan Côte d'Ivoire",
+          "MARBEC University of Montpellier, CNRS, Ifremer, IRD Montpellier France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-53bc05b148ee",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Côte d'Ivoire?",
+      "evidence": {
+        "institution_id": "I59606676",
+        "institution_name": "Universidade Federal do Pará",
+        "works": 4,
+        "signals": [
+          "author country CI"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-49e788067313",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Côte d'Ivoire?",
+      "evidence": {
+        "institution_id": "I4210109968",
+        "institution_name": "Institut de Chimie Physique",
+        "works": 1,
+        "signals": [
+          "author country CI"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f459ed84dca2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Côte d'Ivoire?",
+      "evidence": {
+        "institution_id": "I4210135868",
+        "institution_name": "Institut de Chimie et Procédés pour l'Energie, l'Environnement et la Santé",
+        "works": 1,
+        "signals": [
+          "author country CI"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f6b5ebf64de8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Côte d'Ivoire?",
+      "evidence": {
+        "institution_id": "I4405261141",
+        "institution_name": "Institut Facultaire des sciences Agronomiques de Yangambi",
+        "works": 1,
+        "signals": [
+          "author country CI"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-23cda8765119",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Côte d'Ivoire?",
+      "evidence": {
+        "institution_id": "I68947357",
+        "institution_name": "Université de Strasbourg",
+        "works": 1,
+        "signals": [
+          "author country CI"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8ae5ffc49df9",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4382795268",
+        "title": "Evaluation de la Qualité de l’Eau des Milieux Lacustres Urbain et Périurbain du Moronou",
+        "language": "fr"
+      },
+      "current_value": "language fr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e6e2d9c441d7",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7140223035",
+        "title": "Environmental Metagenomic shotgun water and sediment sample",
+        "language": "fr"
+      },
+      "current_value": "language fr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

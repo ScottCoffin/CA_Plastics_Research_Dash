@@ -1,0 +1,2712 @@
+{
+  "schema": "amb-v1",
+  "generated_at": "2026-11-29T10:13:56Z",
+  "region": "brazil",
+  "rule": "An institution is eligible when at least 3 plastics works in this region's corpus have an author at it, and its OpenAlex type is education, government, nonprofit or facility. Domains come from the institution's homepage and ROR website, reduced to the registrable domain (the last two labels, or three under a two-level suffix such as ca.gov); subdomains are accepted. Free-mail and generic domains are never listed. Owner overrides add or remove domains. An institution with no known domain is listed with needs_domain true. An institution an owner or region lead approved as a proposal is listed with its domain, without the works minimum (source approved_proposal).",
+  "min_works": 3,
+  "eligible_types": [
+    "education",
+    "government",
+    "nonprofit",
+    "facility"
+  ],
+  "trusted_email_suffixes": [],
+  "institutions": [
+    {
+      "id": "I17974374",
+      "name": "Universidade de São Paulo",
+      "type": "education",
+      "works": 492,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/036rp1748",
+      "acronyms": [
+        "IOUSP",
+        "USP"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I879563668",
+      "name": "Universidade Estadual Paulista (Unesp)",
+      "type": "education",
+      "works": 260,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00987cb86",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I122140584",
+      "name": "Universidade Federal do Rio de Janeiro",
+      "type": "education",
+      "works": 217,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03490as77",
+      "acronyms": [
+        "UFRJ"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I177909021",
+      "name": "Universidade Federal de São Carlos",
+      "type": "education",
+      "works": 176,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00qdc6m37",
+      "acronyms": [
+        "UFSCAR"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I25112270",
+      "name": "Universidade Federal de Pernambuco",
+      "type": "education",
+      "works": 167,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/047908t24",
+      "acronyms": [
+        "UFPE"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I181391015",
+      "name": "Universidade Estadual de Campinas (UNICAMP)",
+      "type": "education",
+      "works": 153,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04wffgt70",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I161127581",
+      "name": "Universidade Federal Fluminense",
+      "type": "education",
+      "works": 149,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02rjhbb08",
+      "acronyms": [
+        "UFF"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I59606676",
+      "name": "Universidade Federal do Pará",
+      "type": "education",
+      "works": 123,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03q9sr818",
+      "acronyms": [
+        "UFPA"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I126460647",
+      "name": "Universidade Federal do Rio Grande",
+      "type": "education",
+      "works": 123,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05hpfkn88",
+      "acronyms": [
+        "FURG"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I130442723",
+      "name": "Universidade Federal do Rio Grande do Sul",
+      "type": "education",
+      "works": 122,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/041yk2d64",
+      "acronyms": [
+        "UFRGS"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I40034438",
+      "name": "Universidade do Estado do Rio de Janeiro",
+      "type": "education",
+      "works": 120,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0198v2949",
+      "acronyms": [
+        "UERJ"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I243754102",
+      "name": "Universidade Federal do Ceará",
+      "type": "education",
+      "works": 119,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03srtnf24",
+      "acronyms": [
+        "UFC"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I68106152",
+      "name": "Universidade Federal de Goiás",
+      "type": "education",
+      "works": 116,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0039d5757",
+      "acronyms": [
+        "UFG",
+        "UFGO"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I88273585",
+      "name": "Universidade Federal de São Paulo",
+      "type": "education",
+      "works": 115,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02k5swt12",
+      "acronyms": [
+        "UNIFESP"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I52418104",
+      "name": "Universidade Federal do Paraná",
+      "type": "education",
+      "works": 109,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05syd6y78",
+      "acronyms": [
+        "UFPR"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4104125",
+      "name": "Universidade Federal de Santa Catarina",
+      "type": "education",
+      "works": 108,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/041akq887",
+      "acronyms": [
+        "UFSC"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I1283613182",
+      "name": "Universidade Tecnológica Federal do Paraná",
+      "type": "education",
+      "works": 100,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/002v2kq79",
+      "acronyms": [
+        "UTFPR"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I51235708",
+      "name": "Universidade Federal do Espírito Santo",
+      "type": "education",
+      "works": 99,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05sxf4h28",
+      "acronyms": [
+        "UFES"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I3020668385",
+      "name": "Instituto Federal Goiano",
+      "type": "education",
+      "works": 93,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0036c6m19",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I80850581",
+      "name": "Universidade Federal de Uberlândia",
+      "type": "education",
+      "works": 81,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04x3wvr31",
+      "acronyms": [
+        "UFU"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I126158947",
+      "name": "Universidade Federal da Bahia",
+      "type": "education",
+      "works": 68,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03k3p7647",
+      "acronyms": [
+        "UFBA"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I35046152",
+      "name": "Universidade Federal do Rio Grande do Norte",
+      "type": "education",
+      "works": 66,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04wn09761",
+      "acronyms": [
+        "UFRN"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I33501960",
+      "name": "Universidade Federal de Santa Maria",
+      "type": "education",
+      "works": 58,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01b78mz79",
+      "acronyms": [
+        "UFSM"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I146165071",
+      "name": "Universidade Federal de Viçosa",
+      "type": "education",
+      "works": 57,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0409dgb37",
+      "acronyms": [
+        "UFV"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I62921916",
+      "name": "Universidade Federal Rural de Pernambuco",
+      "type": "education",
+      "works": 55,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02ksmb993",
+      "acronyms": [
+        "UFRPE"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210123613",
+      "name": "Universidade Santa Cecília",
+      "type": "education",
+      "works": 49,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02rrha849",
+      "acronyms": [
+        "UNISANTA"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210111762",
+      "name": "Instituto de Pesquisas Energéticas e Nucleares",
+      "type": "facility",
+      "works": 48,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01senny43",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I71715416",
+      "name": "Universidade Federal do ABC",
+      "type": "education",
+      "works": 48,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/028kg9j04",
+      "acronyms": [
+        "UFABC"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I150729083",
+      "name": "Universidade de Brasília",
+      "type": "education",
+      "works": 47,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02xfp8v59",
+      "acronyms": [
+        "UNB"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I169045520",
+      "name": "Universidade Federal da Paraíba",
+      "type": "education",
+      "works": 47,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00p9vpz11",
+      "acronyms": [
+        "UFPB"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I110200422",
+      "name": "Universidade Federal de Minas Gerais",
+      "type": "education",
+      "works": 47,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0176yjw32",
+      "acronyms": [
+        "UFMG"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I79889768",
+      "name": "Universidade Federal de Alagoas",
+      "type": "education",
+      "works": 46,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00dna7t83",
+      "acronyms": [
+        "UFAL"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I127110123",
+      "name": "Universidade Estadual de Londrina",
+      "type": "education",
+      "works": 43,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01585b035",
+      "acronyms": [
+        "UEL"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I3130050927",
+      "name": "State University of Norte Fluminense",
+      "type": "education",
+      "works": 42,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00xb6aw94",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I32725510",
+      "name": "Universidade Federal de Mato Grosso",
+      "type": "education",
+      "works": 42,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01mqvjv41",
+      "acronyms": [
+        "UFMT"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I164790352",
+      "name": "Universidade do Estado de Santa Catarina",
+      "type": "education",
+      "works": 40,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03ztsbk67",
+      "acronyms": [
+        "UDESC"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I123443094",
+      "name": "Universidade Estadual de Maringá",
+      "type": "education",
+      "works": 39,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04bqqa360",
+      "acronyms": [
+        "UEM"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I1315085146",
+      "name": "Universidade Federal de Lavras",
+      "type": "education",
+      "works": 37,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0122bmm03",
+      "acronyms": [
+        "UFLA"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I52325",
+      "name": "Fundação Oswaldo Cruz",
+      "type": "facility",
+      "works": 30,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04jhswv08",
+      "acronyms": [
+        "FIOCRUZ"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I161460629",
+      "name": "Universidade Federal Rural do Rio de Janeiro",
+      "type": "education",
+      "works": 29,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00xwgyp12",
+      "acronyms": [
+        "UFRRJ"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I84554738",
+      "name": "Universidade Federal Rural do Semi-Árido",
+      "type": "education",
+      "works": 29,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05x2svh05",
+      "acronyms": [
+        "UFERSA"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I1329807341",
+      "name": "Serviço Nacional de Aprendizagem Industrial",
+      "type": "nonprofit",
+      "works": 28,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/035c3nf67",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I62885914",
+      "name": "Universidade Federal do Amazonas",
+      "type": "education",
+      "works": 28,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02263ky35",
+      "acronyms": [
+        "UFAM"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I45643870",
+      "name": "Pontifícia Universidade Católica do Rio Grande do Sul",
+      "type": "education",
+      "works": 26,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/025vmq686",
+      "acronyms": [
+        "PUCRS"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I169248161",
+      "name": "Universidade Federal de Pelotas",
+      "type": "education",
+      "works": 26,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05msy9z54",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I83648350",
+      "name": "Universidade Federal do Estado do Rio de Janeiro",
+      "type": "education",
+      "works": 26,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04tec8z30",
+      "acronyms": [
+        "UNIRIO"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I47327664",
+      "name": "Universidade Federal do Maranhão",
+      "type": "education",
+      "works": 26,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/043fhe951",
+      "acronyms": [
+        "UFMA"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I190085865",
+      "name": "Universidade Federal de Sergipe",
+      "type": "education",
+      "works": 25,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/028ka0n85",
+      "acronyms": [
+        "UFS"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210111188",
+      "name": "Universidade Paulista",
+      "type": "education",
+      "works": 24,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/020v13m88",
+      "acronyms": [
+        "UNIP"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405282978",
+      "name": "Embrapa Instrumentação",
+      "type": "government",
+      "works": 23,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00s9y8q63",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I61722147",
+      "name": "Universidade do Vale do Rio dos Sinos",
+      "type": "education",
+      "works": 23,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05ctmmy43",
+      "acronyms": [
+        "UNISINOS"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I193876067",
+      "name": "Universidade Estadual do Oeste do Paraná",
+      "type": "education",
+      "works": 22,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05ne20t07",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I41455075",
+      "name": "Universidade Federal de Campina Grande",
+      "type": "education",
+      "works": 21,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00eftnx64",
+      "acronyms": [
+        "UFCG"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I41458283",
+      "name": "Universidade Federal do Tocantins",
+      "type": "education",
+      "works": 21,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/053xy8k29",
+      "acronyms": [
+        "UFT"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I187079419",
+      "name": "Instituto Nacional de Pesquisas da Amazônia",
+      "type": "facility",
+      "works": 20,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01xe86309",
+      "acronyms": [
+        "INPA"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I68207295",
+      "name": "Universidade Estadual de Ponta Grossa",
+      "type": "education",
+      "works": 20,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/027s08w94",
+      "acronyms": [
+        "UEPG"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I3121799822",
+      "name": "Universidade Federal do Piauí",
+      "type": "education",
+      "works": 20,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00kwnx126",
+      "acronyms": [
+        "UFPI"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210097716",
+      "name": "Coordenação de Aperfeicoamento de Pessoal de Nível Superior",
+      "type": "government",
+      "works": 19,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00x0ma614",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405286966",
+      "name": "Instituto Oswaldo Cruz",
+      "type": "facility",
+      "works": 19,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03pww0c55",
+      "acronyms": [
+        "IOC"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I76248293",
+      "name": "National Nuclear Energy Commission",
+      "type": "government",
+      "works": 19,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03ycms792",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I224309722",
+      "name": "Instituto Federal do Paraná",
+      "type": "education",
+      "works": 18,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02znfhp50",
+      "acronyms": [
+        "IFPR"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I16371252",
+      "name": "Universidade de Passo Fundo",
+      "type": "education",
+      "works": 18,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01cwd8p12",
+      "acronyms": [
+        "UPF"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I123001628",
+      "name": "Universidade Federal de Rondônia",
+      "type": "education",
+      "works": 18,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02842cb31",
+      "acronyms": [
+        "UNIR"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I199691007",
+      "name": "Embrapa",
+      "type": "government",
+      "works": 17,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0482b5b22",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I3130823459",
+      "name": "Universidade Federal Rural da Amazônia",
+      "type": "education",
+      "works": 17,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02j71c790",
+      "acronyms": [
+        "UFRA"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210090181",
+      "name": "Instituto de Tecnologia de Alimentos",
+      "type": "education",
+      "works": 16,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0099s0h07",
+      "acronyms": [
+        "ITAL"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I3130004620",
+      "name": "Universidade Federal da Fronteira Sul",
+      "type": "education",
+      "works": 16,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03z9wm572",
+      "acronyms": [
+        "UFFS"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I122558511",
+      "name": "Universidade Federal de Mato Grosso do Sul",
+      "type": "education",
+      "works": 16,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0366d2847",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I187420256",
+      "name": "Universidade Federal da Grande Dourados",
+      "type": "education",
+      "works": 15,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0310smc09",
+      "acronyms": [
+        "UFGD"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I10824318",
+      "name": "Universidade Federal de Ouro Preto",
+      "type": "education",
+      "works": 15,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/056s65p46",
+      "acronyms": [
+        "UFOP"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210139426",
+      "name": "Instituto Chico Mendes de Conservação da Biodiversidade",
+      "type": "government",
+      "works": 14,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04s5p1a35",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I3018325552",
+      "name": "Instituto Federal de Educação, Ciência e Tecnologia do Ceará",
+      "type": "government",
+      "works": 14,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02225fd27",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210100389",
+      "name": "Universidade da Região de Joinville",
+      "type": "education",
+      "works": 14,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00je1p681",
+      "acronyms": [
+        "UNIVILLE"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I23925101",
+      "name": "Universidade Federal de Alfenas",
+      "type": "education",
+      "works": 14,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/034vpja60",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405256755",
+      "name": "Universidade SENAI CIMATEC",
+      "type": "education",
+      "works": 14,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04gkha250",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405281895",
+      "name": "Embrapa Agroindústria Tropical",
+      "type": "government",
+      "works": 13,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/051ecfr29",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210136482",
+      "name": "Federal Center for Technological Education of Minas Gerais",
+      "type": "education",
+      "works": 13,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04ch49185",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I166595947",
+      "name": "Federal University of São João del-Rei",
+      "type": "education",
+      "works": 13,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03vrj4p82",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I3122449915",
+      "name": "Universidade Estadual de Santa Cruz",
+      "type": "education",
+      "works": 13,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01zwq4y59",
+      "acronyms": [
+        "UESC"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210142765",
+      "name": "Instituto de Pesquisas Tecnológicas",
+      "type": "facility",
+      "works": 12,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/041mvdf76",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405263178",
+      "name": "Instituto de Química de São Carlos",
+      "type": "education",
+      "works": 12,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03kh8rv18",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I2699952",
+      "name": "Pontifícia Universidade Católica do Rio de Janeiro",
+      "type": "education",
+      "works": 12,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01dg47b60",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I101100930",
+      "name": "Universidade Federal de Juiz de Fora",
+      "type": "education",
+      "works": 12,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04yqw9c44",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210096578",
+      "name": "Universidade Federal do Sul da Bahia",
+      "type": "education",
+      "works": 12,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00ajzsc28",
+      "acronyms": [
+        "UFSB"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405267372",
+      "name": "Instituto de Física de São Carlos",
+      "type": "education",
+      "works": 11,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02f1crb75",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I1293487690",
+      "name": "Ministry of Education",
+      "type": "government",
+      "works": 11,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04d0xx942",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I30338065",
+      "name": "Universidade de Caxias do Sul",
+      "type": "education",
+      "works": 11,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05rpzs058",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I1316675753",
+      "name": "Universidade do Estado da Bahia",
+      "type": "education",
+      "works": 11,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/015n1m812",
+      "acronyms": [
+        "UNEB"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210147543",
+      "name": "Universidade Estadual do Amapá",
+      "type": "education",
+      "works": 11,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04m21mw32",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I72872986",
+      "name": "Universidade Federal do Pampa",
+      "type": "education",
+      "works": 11,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/003qt4p19",
+      "acronyms": [
+        "UNIPAMPA"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210100888",
+      "name": "Universidade Tiradentes",
+      "type": "education",
+      "works": 11,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/015xjsg96",
+      "acronyms": [
+        "UNIT"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405268832",
+      "name": "Centro de Pesquisa do Pantanal",
+      "type": "nonprofit",
+      "works": 10,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/026vd3c97",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4403928426",
+      "name": "Instituto de Estudos Avançados da Universidade de São Paulo",
+      "type": "education",
+      "works": 10,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04t6wsp57",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I130913789",
+      "name": "Instituto Federal da Bahia",
+      "type": "education",
+      "works": 10,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01tzdej37",
+      "acronyms": [
+        "IFBA"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I345918524",
+      "name": "Southwest Bahia State University",
+      "type": "education",
+      "works": 10,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02rg6ka44",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I219826191",
+      "name": "Universidade do Estado de Minas Gerais",
+      "type": "education",
+      "works": 10,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05c84j393",
+      "acronyms": [
+        "UEMG"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I136754270",
+      "name": "Universidade Estadual da Paraíba",
+      "type": "education",
+      "works": 10,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02cm65z11",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210148707",
+      "name": "Universidade Estadual do Maranhão",
+      "type": "education",
+      "works": 10,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04ja5n907",
+      "acronyms": [
+        "UEMA"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I129192303",
+      "name": "Universidade Federal do Recôncavo da Bahia",
+      "type": "education",
+      "works": 10,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/057mvv518",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I145689991",
+      "name": "Universidade Feevale",
+      "type": "education",
+      "works": 10,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05gefd119",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I3018588415",
+      "name": "Centro Universitário Cesumar",
+      "type": "education",
+      "works": 9,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03byjr489",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210119805",
+      "name": "Instituto de Pesca",
+      "type": "facility",
+      "works": 9,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02gcdp811",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I2800363144",
+      "name": "Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco",
+      "type": "education",
+      "works": 9,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02y7zaj23",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I2801049591",
+      "name": "Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul",
+      "type": "education",
+      "works": 9,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/008p1v134",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I3018965473",
+      "name": "Instituto Federal Fluminense",
+      "type": "education",
+      "works": 9,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0009eqg37",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I71437568",
+      "name": "Universidade de Pernambuco",
+      "type": "education",
+      "works": 9,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00gtcbp88",
+      "acronyms": [
+        "UPE"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210147594",
+      "name": "Universidade do Estado do Amazonas",
+      "type": "education",
+      "works": 9,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04j5z3x06",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I211891151",
+      "name": "Universidade do Estado do Pará",
+      "type": "education",
+      "works": 9,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/042r36z33",
+      "acronyms": [
+        "UEPA"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210147816",
+      "name": "Instituto Federal do Maranhão",
+      "type": "education",
+      "works": 8,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05rm1p636",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I3020002803",
+      "name": "Instituto Federal do Rio Grande do Norte",
+      "type": "education",
+      "works": 8,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04je48v27",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210088940",
+      "name": "Instituto Federal do Sertão Pernambucano",
+      "type": "education",
+      "works": 8,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00aj4th23",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I3131263933",
+      "name": "São Paulo State Technological College",
+      "type": "education",
+      "works": 8,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04z64b609",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I77063049",
+      "name": "Universidade do Extremo Sul Catarinense",
+      "type": "education",
+      "works": 8,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/052z2q786",
+      "acronyms": [
+        "UNESC"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210112140",
+      "name": "Universidade Estadual do Rio Grande do Sul",
+      "type": "education",
+      "works": 8,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01vxwy461",
+      "acronyms": [
+        "UERGS"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210118133",
+      "name": "Universidade Federal dos Vales do Jequitinhonha e Mucuri",
+      "type": "education",
+      "works": 8,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02gen2282",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210094040",
+      "name": "Centro de Tecnologia Mineral",
+      "type": "facility",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00n4vrp79",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I158509141",
+      "name": "Federal Center for Technological Education Celso Suckow da Fonseca",
+      "type": "education",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03j8tnm47",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210118451",
+      "name": "Instituto Federal Catarinense",
+      "type": "facility",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02f8h1m78",
+      "acronyms": [
+        "IFC"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I240808814",
+      "name": "Instituto Federal de Educação, Ciência e Tecnologia Baiano",
+      "type": "education",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01dv63r93",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210160371",
+      "name": "Instituto Federal do Espírito Santo",
+      "type": "government",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05rshs160",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I270441400",
+      "name": "Instituto Federal do Rio de Janeiro",
+      "type": "government",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/007qd1t98",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I24871856",
+      "name": "Universidade Católica de Brasília",
+      "type": "education",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0058wy590",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I221977067",
+      "name": "Universidade Católica de Pernambuco",
+      "type": "education",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02ktfmz27",
+      "acronyms": [
+        "UNICAP"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I21606457",
+      "name": "Universidade Estadual de Feira de Santana",
+      "type": "education",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04ygk5j35",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210106570",
+      "name": "Universidade Federal do Triângulo Mineiro",
+      "type": "education",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01av3m334",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I139221136",
+      "name": "Centro Universitário FEI",
+      "type": "education",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/007kf5222",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210089926",
+      "name": "Centro Universitário Lusíada",
+      "type": "education",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00amt5186",
+      "acronyms": [
+        "UNILUS"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405285241",
+      "name": "Embrapa Agroindústria de Alimentos",
+      "type": "government",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/052116s12",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4387153105",
+      "name": "Instituto de Biofísica Carlos Chagas Filho",
+      "type": "facility",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/051xsx468",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I3018006580",
+      "name": "Instituto Federal de Educação Ciência e Tecnologia da Paraíba",
+      "type": "education",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01xc5jm57",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210132153",
+      "name": "Instituto Federal de Goiás",
+      "type": "education",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03gq9pd80",
+      "acronyms": [
+        "IFG"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I41870",
+      "name": "Military Institute of Engineering",
+      "type": "education",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03veakt65",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210119971",
+      "name": "Universidade de Sorocaba",
+      "type": "education",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02hnvfm11",
+      "acronyms": [
+        "UNISO"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210103065",
+      "name": "Universidade do Estado do Rio Grande do Norte",
+      "type": "education",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01ee0g236",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210144729",
+      "name": "Universidade do Vale do Itajaí",
+      "type": "education",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/041pjwa23",
+      "acronyms": [
+        "UNIVALI"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I3129565396",
+      "name": "Universidade Estadual de Goiás",
+      "type": "education",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03ta25k06",
+      "acronyms": [
+        "UEG"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210133832",
+      "name": "Universidade Estadual do Centro-Oeste",
+      "type": "education",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03cxsty68",
+      "acronyms": [
+        "UNICENTRO"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I8165072",
+      "name": "Universidade Federal de Itajubá",
+      "type": "education",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00235nr42",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I1314665148",
+      "name": "Universidade Federal do Oeste do Pará",
+      "type": "education",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04603xj85",
+      "acronyms": [
+        "UFOPA"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I184779318",
+      "name": "Anhembi Morumbi University",
+      "type": "education",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00ay50243",
+      "acronyms": [
+        "UAM"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210106422",
+      "name": "Brazilian Synchrotron Light Laboratory",
+      "type": "facility",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01p6gzq21",
+      "acronyms": [
+        "LNLS"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210125245",
+      "name": "Centro Brasileiro de Pesquisas Físicas",
+      "type": "facility",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02wnmk332",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I107371206",
+      "name": "Federal Institute of São Paulo",
+      "type": "education",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/005pn5z34",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210086706",
+      "name": "Instituto de Estudos do Mar Almirante Paulo Moreira",
+      "type": "government",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0033xm087",
+      "acronyms": [
+        "IEAPM"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210160819",
+      "name": "Instituto de Pesquisas Cananéia",
+      "type": "nonprofit",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05642yh85",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210122720",
+      "name": "Instituto de Tecnologia e Pesquisa",
+      "type": "nonprofit",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02s5x7p23",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I47403697",
+      "name": "Instituto Federal de Educação, Ciência e Tecnologia de Santa Catarina",
+      "type": "education",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00fcpmw49",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I40891861",
+      "name": "Instituto Nacional de Metrologia, Qualidade e Tecnologia",
+      "type": "government",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01f8vhd41",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210107052",
+      "name": "Instituto Nacional de Tecnologia",
+      "type": "government",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/012ang229",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4392738254",
+      "name": "Instituto Politécnico do Rio de Janeiro",
+      "type": "education",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01g0jwx42",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4391767796",
+      "name": "Laboratório Nacional de Nanotecnologia",
+      "type": "government",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03e51yr27",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I3019322962",
+      "name": "Universidade Brasil",
+      "type": "education",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04031z735",
+      "acronyms": [
+        "UB"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I1331278255",
+      "name": "Universidade de Ribeirão Preto",
+      "type": "education",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00ey54k21",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I142340749",
+      "name": "Universidade de Taubaté",
+      "type": "education",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01gt7sg63",
+      "acronyms": [
+        "UNITAU"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210088382",
+      "name": "Universidade do Sul de Santa Catarina",
+      "type": "education",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/006qssd78",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210110660",
+      "name": "Universidade Estadual da Região Tocantina do Maranhão",
+      "type": "education",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01sz1js42",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210135412",
+      "name": "Universidade Federal do Amapá",
+      "type": "education",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/031va9m79",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4387153031",
+      "name": "Universidade Federal do Delta do Parnaíba",
+      "type": "education",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/014n7xm98",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210142333",
+      "name": "Centro de Tecnologia da Informação Renato Archer",
+      "type": "government",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/044nfga98",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I3019843814",
+      "name": "Community University of Chapecó Region - Unochapecó",
+      "type": "education",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00crnyv53",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I11385950",
+      "name": "Conselho Nacional de Desenvolvimento Científico e Tecnológico",
+      "type": "government",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03swz6y49",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405291533",
+      "name": "Faculdade de Ciências e Tecnologia - Câmpus de Presidente Prudente",
+      "type": "education",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/040xpna55",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I44202434",
+      "name": "Fundação Getulio Vargas",
+      "type": "education",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01evzkn27",
+      "acronyms": [
+        "FGV"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210155484",
+      "name": "Instituto Federal de Educação, Ciência e Tecnologia de Alagoas",
+      "type": "education",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/040ys9e84",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I107428990",
+      "name": "Instituto Tecnológico de Aeronáutica",
+      "type": "education",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05vh67662",
+      "acronyms": [
+        "ITA"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210149661",
+      "name": "R3 Animal",
+      "type": "nonprofit",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04nzya351",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I207417044",
+      "name": "Universidade de Santa Cruz do Sul",
+      "type": "education",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04zayvt43",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I102939073",
+      "name": "Universidade Estadual do Ceará",
+      "type": "education",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00sec1m50",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I134363262",
+      "name": "Universidade Federal de Ciências da Saúde de Porto Alegre",
+      "type": "education",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00x0nkm13",
+      "acronyms": [
+        "UFCSPA"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I2802951768",
+      "name": "Universidade Federal do Oeste da Bahia",
+      "type": "education",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03raeyn57",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I226123470",
+      "name": "Universidade Franciscana",
+      "type": "education",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00wbge811",
+      "acronyms": [
+        "UFN"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210105683",
+      "name": "Universidade Regional de Blumenau",
+      "type": "education",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01nsn0t21",
+      "acronyms": [
+        "FURB"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210162876",
+      "name": "Universidade Regional do Cariri",
+      "type": "education",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05y26ar20",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210149719",
+      "name": "Universidade Regional Integrada do Alto Uruguai e das Missões",
+      "type": "education",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05bnh4739",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210137548",
+      "name": "Centro Universitário Cesmac",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03rzfjh59",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210118874",
+      "name": "Centro Universitário Fundação Santo André",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02pj7we23",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405283886",
+      "name": "Embrapa Meio Ambiente",
+      "type": "government",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02fjvyj03",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4400600936",
+      "name": "Escola de Administração de Empresas de São Paulo",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02c0rrp38",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210131460",
+      "name": "Escola Nacional de Saúde Pública Sergio Arouca",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02xm1d907",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210147329",
+      "name": "Instituto de Desenvolvimento Sustentável Mamirauá",
+      "type": "facility",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04encyw73",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405256628",
+      "name": "Instituto de Pesquisas Científicas e Tecnológicas do Estado do Amapá",
+      "type": "government",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04cc84y45",
+      "acronyms": [
+        "IEPA"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210126826",
+      "name": "Instituto de Tecnologia de Pernambuco",
+      "type": "facility",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0366k5v88",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I140062455",
+      "name": "Instituto Federal de Educação, Ciência e Tecnologia de Minas Gerais",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0553w5c95",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210112416",
+      "name": "Instituto Federal de Educação, Ciência e Tecnologia do Pará",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02239nd21",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210148508",
+      "name": "Instituto Federal do Amazonas",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/045nsn047",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210127128",
+      "name": "Instituto Federal do Piauí",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/033qmpy33",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405270873",
+      "name": "Instituto Nacional de Ciência e Tecnologia de Bioanalítica",
+      "type": "facility",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01fhkj796",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I80849659",
+      "name": "Instituto Nacional de Pesquisas Espaciais",
+      "type": "facility",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04xbn6x09",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210142725",
+      "name": "Nuclear Engineering Institute",
+      "type": "facility",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/040bdaa45",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I43727914",
+      "name": "Pontifícia Universidade Católica de Goiás",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02a7yfb86",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I98466806",
+      "name": "Pontifícia Universidade Católica de São Paulo",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00sfmx060",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210122181",
+      "name": "Unichristus",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02kt6vs55",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210126848",
+      "name": "Universidade Ceuma",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/044g0p936",
+      "acronyms": [
+        "CEUMA"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I3125581668",
+      "name": "Universidade de Fortaleza",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02ynbzc81",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I3017928408",
+      "name": "Universidade do Estado de Mato Grosso",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02cbymn47",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210089278",
+      "name": "Universidade do Oeste Paulista",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00ccec020",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I3130788380",
+      "name": "Universidade Estadual da Zona Oeste",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/015g1jn89",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4387153844",
+      "name": "Universidade Estadual de Alagoas",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03d0s8302",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I2802295813",
+      "name": "Universidade Estadual de Mato Grosso do Sul",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02ggt9460",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I3020652664",
+      "name": "Universidade Estadual do Paraná",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/049rrx986",
+      "acronyms": [
+        "UNESPAR"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210144834",
+      "name": "Universidade Federal de Roraima",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03ehp1h78",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I1317776637",
+      "name": "Universidade Federal do Acre",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05hag2y10",
+      "acronyms": [
+        "UFAC"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I3017888287",
+      "name": "Universidade Nove de Julho",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/005mpbw70",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I187576290",
+      "name": "Universidade Paranaense",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0084z7g54",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I18167132",
+      "name": "Universidade Presbiteriana Mackenzie",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/006nc8n95",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I44314228",
+      "name": "Universidade Salvador",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01afz2176",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210159009",
+      "name": "University Alto Vale do Rio do Peixe",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05b5kg436",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I3130695932",
+      "name": "University for International Integration of the Afro-Brazilian Lusophony",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02p928v94",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210161302",
+      "name": "Vale Technological Institute",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05wnasr61",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    }
+  ]
+}
