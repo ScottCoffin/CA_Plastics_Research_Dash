@@ -1,9 +1,9 @@
 {
   "schema_version": "bq3-v1",
-  "generated_at": "2026-11-29T20:55:20+00:00",
+  "generated_at": "2026-11-30T23:30:21+00:00",
   "source": {
     "index": "site/data/california/index.json",
-    "index_build_timestamp": "2026-11-29T18:46:03+00:00",
+    "index_build_timestamp": "2026-11-30T23:29:06+00:00",
     "institutions": "site/data/california/institutions.json"
   },
   "method": {
@@ -71,8 +71,8 @@
             "p90": 14.0,
             "max": 129.0
           },
-          "communities": 219,
-          "modularity": 0.8818,
+          "communities": 217,
+          "modularity": 0.8831,
           "cross_institution": {
             "fraction": 0.2528,
             "edges_considered": 6262
@@ -82,7 +82,7 @@
             "edges_considered": 5591
           },
           "out_of_region": {
-            "fraction": 0.3548,
+            "fraction": 0.3571,
             "edges_considered": 6513
           }
         },
@@ -123,7 +123,7 @@
             "edges_considered": 333
           },
           "out_of_region": {
-            "fraction": 0.5194,
+            "fraction": 0.5323,
             "edges_considered": 387
           }
         },
@@ -164,7 +164,7 @@
             "edges_considered": 875
           },
           "out_of_region": {
-            "fraction": 0.4782,
+            "fraction": 0.4791,
             "edges_considered": 1031
           }
         },
@@ -205,7 +205,7 @@
             "edges_considered": 3365
           },
           "out_of_region": {
-            "fraction": 0.3847,
+            "fraction": 0.3839,
             "edges_considered": 3993
           }
         },
@@ -246,7 +246,7 @@
             "edges_considered": 1350
           },
           "out_of_region": {
-            "fraction": 0.1181,
+            "fraction": 0.1285,
             "edges_considered": 1448
           }
         }
