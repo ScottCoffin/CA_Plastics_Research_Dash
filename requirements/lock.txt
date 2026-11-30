@@ -2,7 +2,7 @@
 #    uv pip compile pyproject.toml --extra dev --universal --python-version 3.11 -o requirements/lock.txt
 # Regenerate after any pyproject.toml change; see docs/SECURITY.md (Dependency policy).
 # Use as a constraint: python -m pip install -c requirements/lock.txt -e ".[dev]"
-certifi==2026.10.23
+certifi==2026.11.20
     # via
     #   pyogrio
     #   pyproj
@@ -10,7 +10,7 @@ cffi==2.1.1 ; platform_python_implementation != 'PyPy'
     # via cryptography
 cfgv==3.5.0
     # via pre-commit
-charset-normalizer==3.5.2
+charset-normalizer==3.5.3
     # via pdfminer-six
 colorama==0.4.6 ; sys_platform == 'win32'
     # via pytest
@@ -26,15 +26,15 @@ defusedxml==0.7.1
     # via ca-plastics-atlas (pyproject.toml)
 distlib==0.4.4
     # via virtualenv
-duckdb==2.0.0
+duckdb==2.0.1
     # via ca-plastics-atlas (pyproject.toml)
 et-xmlfile==2.0.0
     # via openpyxl
-filelock==4.2.10
+filelock==4.3.1
     # via
     #   python-discovery
     #   virtualenv
-fonttools==4.68.0
+fonttools==4.69.1
     # via matplotlib
 geopandas==1.2.0
     # via ca-plastics-atlas (pyproject.toml)
@@ -70,7 +70,7 @@ numpy==2.5.4 ; python_full_version >= '3.12'
     #   shapely
 openpyxl==3.1.5
     # via ca-plastics-atlas (pyproject.toml)
-packaging==26.3
+packaging==26.4
     # via
     #   geopandas
     #   matplotlib
@@ -83,7 +83,7 @@ pdfminer-six==20260107
     # via ca-plastics-atlas (pyproject.toml)
 pillow==13.0.0
     # via matplotlib
-platformdirs==4.14.5
+platformdirs==4.14.8
     # via virtualenv
 pluggy==1.7.0
     # via pytest
@@ -111,13 +111,13 @@ python-dateutil==4.0.0
     # via
     #   matplotlib
     #   pandas
-python-discovery==1.9.5
+python-discovery==1.9.7
     # via virtualenv
-pyyaml==6.0.3
+pyyaml==6.0.4
     # via
     #   ca-plastics-atlas (pyproject.toml)
     #   pre-commit
-ruff==0.17.4
+ruff==0.17.6
     # via ca-plastics-atlas (pyproject.toml)
 shapely==2.2.0
     # via
@@ -127,9 +127,9 @@ tzdata==2026.6
     # via
     #   pandas
     #   python-dateutil
-virtualenv==21.15.6
+virtualenv==21.15.13
     # via pre-commit
-scikit-learn==1.8.0
+scikit-learn==1.9.1
     # via ca-plastics-research-atlas (pyproject.toml, optional ml extra)
 sentence-transformers==5.4.1
     # via ca-plastics-research-atlas (pyproject.toml, optional ml extra)
