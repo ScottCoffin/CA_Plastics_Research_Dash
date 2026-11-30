@@ -24,6 +24,7 @@ import argparse
 import json
 import re
 import sys
+import unicodedata
 from pathlib import Path
 from typing import Any
 
@@ -49,6 +50,12 @@ ALWAYS_KEYS = ("id", "name", "type")
 STATUS_OPEN = "open_to_ambassadors"
 LISTED_STATUSES = ("active", "planned")
 SLUG_PATTERN = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
+
+
+def _fold(name: str) -> str:
+    """Case- and accent-insensitive sort key."""
+    decomposed = unicodedata.normalize("NFKD", name)
+    return "".join(c for c in decomposed if not unicodedata.combining(c)).casefold()
 
 
 def worker_regions(path: Path = DEPLOYED_REGIONS) -> frozenset[str]:
@@ -91,7 +98,8 @@ def build(registry: dict[str, Any], accepted: frozenset[str] | None = None) -> d
                 "page": f"./{slug}/",
             }
         )
-    regions.sort(key=lambda r: r["name"])
+    # Accent-folded name order, so "Côte d'Ivoire" sorts with C, before "Croatia".
+    regions.sort(key=lambda r: (_fold(r["name"]), r["slug"]))
     return {
         "schema": SCHEMA,
         "source": "regions/_registry.yml (status active or planned, with a page)",
