@@ -12,19 +12,23 @@ import {mountV4Trend} from "./v4_trend.js";
 import {mountHeatmap} from "./ev_heatmap.js";
 import {labelSummary} from "./ev_heatmap_model.js";
 import {mountWorksTable} from "./ev_table.js";
-import {attachJournalMetrics, normaliseRows} from "./ev_table_model.js";
+import {attachJournalMetrics, isMatrixTag, normaliseRows} from "./ev_table_model.js";
 import {
   JOURNAL_FACET,
+  MATRIX_FACET,
   andBits,
   emptyState,
   formatHash,
+  hasFacetLabel,
   journalBits,
   journalOptions,
   matchesJournalQuery,
   parseHash,
   sanitizeState,
   selectionFor,
-  tallyJournals
+  tallyJournals,
+  toggleFacetLabel,
+  valueBits
 } from "./evidence_model.js";
 import {sectorLabel, workTypeLabel} from "./shared/labels.js";
 
@@ -69,6 +73,8 @@ const app = {
   total: 0,
   // VD-34: work_id -> journal name (from works_detail), for the journal filter and its counts.
   journalOf: new Map(),
+  // Matrix tags per work_id (facet_tags with the matrix: prefix), for the matrix filter set from the table.
+  matrixOf: new Map(),
   table: null,
   heatmap: null
 };
@@ -184,10 +190,18 @@ function syncControls() {
   filterJournalOptions();
 }
 
-// Works whose journal is ticked, as a bit-set over the bundle's works (undefined when no journal is ticked).
-function journalFilterBits() {
-  const labels = app.state.facets[JOURNAL_FACET];
-  return labels && labels.length ? journalBits(app.index.workIds, app.journalOf, labels, app.index.W) : undefined;
+// Works whose journal or matrix tag is set, as a bit-set over the bundle's works (undefined when none is set).
+// skipJournal leaves the journal out (a journal's own count ignores the journal filter).
+function attributeFilterBits({skipJournal = false} = {}) {
+  const journals = app.state.facets[JOURNAL_FACET];
+  const matrices = app.state.facets[MATRIX_FACET];
+  const journalSet = !skipJournal && journals && journals.length
+    ? journalBits(app.index.workIds, app.journalOf, journals, app.index.W)
+    : undefined;
+  const matrixSet = matrices && matrices.length
+    ? valueBits(app.index.workIds, app.matrixOf, matrices, app.index.W)
+    : undefined;
+  return andBits(journalSet, matrixSet);
 }
 
 // Shows the journal options that match the search text. A ticked journal always stays visible.
@@ -214,11 +228,13 @@ function render() {
   // A region has no relevance review, so its works are not filtered by the plastic facet.
   const {sel, impossible} = selectionFor(app.state, app.yearLabels, {plastic: isRegion() ? null : undefined});
   const text = app.state.q ? app.index.searchBits(app.state.q) : undefined;
-  // The journal filter is a bit-set over the bundle's works, so every count and list below respects it.
-  const extra = andBits(text, journalFilterBits());
+  // The journal and matrix filters are bit-sets over the bundle's works, so every count and list below respects them.
+  const extra = andBits(text, attributeFilterBits());
   const result = impossible ? {total: 0, counts: {}} : app.index.counts(sel, extra);
   // A journal's count ignores the journal filter itself, as a facet's count ignores its own facet.
-  const journals = impossible ? new Map() : tallyJournals(app.index.selectedIds(sel, text), app.journalOf);
+  const journals = impossible
+    ? new Map()
+    : tallyJournals(app.index.selectedIds(sel, andBits(text, attributeFilterBits({skipJournal: true}))), app.journalOf);
   for (const row of app.rows) {
     const count =
       row.facet === JOURNAL_FACET
@@ -230,8 +246,21 @@ function render() {
   app.current = {sel, impossible, extra};
   app.total = result.total;
   renderHeadline();
+  if (app.table) app.table.setActiveFilters(activeFilterList());
   notifyViews();
 }
+
+// Tag and journal filters set from the publication table; the table shows them as removable chips.
+const TABLE_FILTER_KEYS = ["topic", MATRIX_FACET, "type", JOURNAL_FACET];
+function activeFilterList() {
+  return TABLE_FILTER_KEYS.flatMap((key) => (app.state.facets[key] || []).map((label) => ({key, label})));
+}
+
+// A tag, journal or chip press in the table: toggles that filter. The hash and the sidebar follow the state.
+function onTableFilter({key, label}) {
+  setState(toggleFacetLabel(app.state, key, label), {sync: true});
+}
+const isTableFilterOn = (key, label) => hasFacetLabel(app.state, key, label);
 
 // The headline names the heatmap selection too, once one exists.
 function renderHeadline() {
@@ -374,6 +403,10 @@ async function loadBundle() {
   const journals = journalOptions(plasticRows);
   app.journalOf = detail ? new Map([...detail].map(([id, row]) => [id, row.journal])) : new Map();
   app.known[JOURNAL_FACET] = new Set(journals.map((item) => item.label));
+  // Matrix tags come from the works' facet_tags; the table's matrix buttons set these labels.
+  const matrixTags = (row) => row.facet_tags.filter(isMatrixTag);
+  app.matrixOf = detail ? new Map([...detail].map(([id, row]) => [id, matrixTags(row)])) : new Map();
+  app.known[MATRIX_FACET] = new Set(plasticRows.flatMap(matrixTags));
   if (!bound) {
     buildFilterGroups($("evidence-groups"), index);
     if (journals.length) buildJournalGroup($("evidence-groups"), journals);
@@ -436,6 +469,8 @@ async function mountViews(index) {
     initialRows: attachJournalMetrics(plasticWorks, journals),
     metricsColumn: !isRegion(),
     newOnly: app.state.newOnly === true,
+    onFilter: onTableFilter,
+    isFilterOn: isTableFilterOn,
     // The chip is a table filter, so only the hash changes; nothing else needs a redraw.
     onNewChange: (on) => {
       const next = {...app.state};
@@ -445,6 +480,7 @@ async function mountViews(index) {
       history.replaceState(null, "", `${location.pathname}${location.search}${formatHash(app.state)}`);
     }
   });
+  app.table.setActiveFilters(activeFilterList());
   app.views.push(({rows}) => app.heatmap.update(rows), () => applyTable());
   notifyViews();
   try {

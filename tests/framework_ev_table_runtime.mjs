@@ -18,11 +18,13 @@ import {
   filterRows,
   isNewWork,
   newRows,
+  isMatrixTag,
   noAbstractText,
   normaliseRows,
   pageInfo,
   pageRows,
   resolveWorksRows,
+  rowFilters,
   safeHttpUrl,
   sortRows,
   toCsv
@@ -366,6 +368,23 @@ assert.equal(escapeHtml(null), "");
   assert.equal(noAbstractText("norway"), "Abstract not shown for this region yet.");
   assert.equal(noAbstractText("belgium"), "Abstract not shown for this region yet.");
   assert.equal(noAbstractText("california"), "No abstract available");
+}
+
+// Clickable row metadata: which filters a row's tags, type and journal set.
+{
+  assert.equal(isMatrixTag("matrix:freshwater"), true);
+  assert.equal(isMatrixTag("occurrence_and_monitoring"), false);
+  assert.equal(isMatrixTag(undefined), false);
+  const row = work({domain_tags: ["air", "air"], facet_tags: ["matrix:freshwater", "plastisphere"], type: "review"});
+  assert.deepEqual(rowFilters(row), [
+    {key: "topic", label: "air"},
+    {key: "matrix", label: "matrix:freshwater"},
+    {key: "topic", label: "plastisphere"},
+    {key: "type", label: "review"},
+    {key: "journal", label: "Water Research"}
+  ], "matrix tags are a matrix filter; other tags are topics; duplicates are dropped");
+  assert.deepEqual(rowFilters(work({domain_tags: [], facet_tags: [], type: "", journal: ""})), []);
+  assert.deepEqual(rowFilters(null), []);
 }
 
 console.log("framework_ev_table_runtime: all checks passed");

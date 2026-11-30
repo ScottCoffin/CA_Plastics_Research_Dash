@@ -6,9 +6,11 @@ import {createRequire} from "node:module";
 import {fileURLToPath} from "node:url";
 import {
   JOURNAL_FACET,
+  MATRIX_FACET,
   andBits,
   emptyState,
   formatHash,
+  hasFacetLabel,
   journalBits,
   journalOptions,
   matchesJournalQuery,
@@ -17,7 +19,9 @@ import {
   sanitizeState,
   selectionFor,
   stripEntries,
-  tallyJournals
+  tallyJournals,
+  toggleFacetLabel,
+  valueBits
 } from "../framework/src/components/evidence_model.js";
 
 const require = createRequire(import.meta.url);
@@ -239,6 +243,47 @@ const {BitmaskIndex} = require(fileURLToPath(new URL("../site/assets/facets.js",
   assert.equal(tally.get("Chemosphere"), 2);
   assert.equal(tally.get("Water Research"), 1);
   assert.equal(tally.has(""), false);
+}
+
+// Table tag and journal filters (EV-TABLE clickable metadata): hash round trip, toggle, and the selection rules.
+{
+  const journal = "Journal of Plastic Studies, Vol. 2 & more";
+  const state = {...emptyState(), facets: {[JOURNAL_FACET]: [journal], [MATRIX_FACET]: ["matrix:freshwater"]}};
+  const hash = formatHash(state);
+  assert.ok(hash.includes("journal=Journal%20of%20Plastic%20Studies%2C%20Vol.%202%20%26%20more"));
+  assert.ok(hash.includes("matrix=matrix%3Afreshwater"));
+  assert.deepEqual(parseHash(hash).facets[JOURNAL_FACET], [journal], "a comma and an ampersand survive the hash");
+  assert.deepEqual(parseHash(hash).facets[MATRIX_FACET], ["matrix:freshwater"]);
+  assert.equal(parseHash("#journal=A%2CB").facets.journal[0], "A,B", "a literal comma in a journal name is not a separator");
+
+  // Topic, matrix and journal tags toggle on and off; the hash keys are fixed.
+  let next = toggleFacetLabel(emptyState(), "topic", "air");
+  assert.equal(formatHash(next), "#topic=air");
+  assert.equal(hasFacetLabel(next, "topic", "air"), true);
+  next = toggleFacetLabel(next, "topic", "air");
+  assert.equal(formatHash(next), "", "a second press removes the tag and leaves no empty key");
+  assert.equal(hasFacetLabel(next, "topic", "air"), false);
+  next = toggleFacetLabel({...emptyState(), q: "pla", newOnly: true}, JOURNAL_FACET, "Water Research");
+  assert.equal(formatHash(next), "#journal=Water%20Research&q=pla&new=1", "toggle keeps search and the New chip");
+  assert.equal(toggleFacetLabel(next, MATRIX_FACET, "matrix:marine").facets.matrix[0], "matrix:marine");
+  assert.equal(formatHash(toggleFacetLabel(next, JOURNAL_FACET, "Water Research")).includes("journal"), false);
+
+  // Unknown labels are dropped by sanitizeState, as for every facet.
+  const known = {[JOURNAL_FACET]: new Set(["Water Research"]), [MATRIX_FACET]: new Set(["matrix:marine"])};
+  assert.deepEqual(sanitizeState({facets: {journal: ["Water Research", "Nope"]}}, known).facets.journal, ["Water Research"]);
+  assert.equal(sanitizeState({facets: {matrix: ["matrix:air"]}}, known).facets.matrix, undefined);
+
+  // The matrix filter is a bit-set (not a selection key), so it never reaches the engine's selection.
+  const {sel} = selectionFor({...emptyState(), facets: {[MATRIX_FACET]: ["matrix:marine"], topic: ["air"]}}, []);
+  assert.equal(Object.hasOwn(sel, MATRIX_FACET), false);
+  assert.deepEqual(sel.topic, ["air"]);
+
+  // valueBits marks the works whose matrix list includes a selected tag (AT-4 layout: bit i = work i).
+  const ids = ["W1", "W2", "W3"];
+  const matrixOf = new Map([["W1", ["matrix:marine"]], ["W2", ["matrix:air", "matrix:marine"]], ["W3", []]]);
+  const bits = valueBits(ids, matrixOf, ["matrix:marine"], 1);
+  assert.equal(bits[0], 0b011, "W1 and W2 carry matrix:marine");
+  assert.equal(andBits(bits, journalBits(ids, new Map([["W2", "J"]]), ["J"], 1))[0], 0b010, "AND with a journal set");
 }
 
 console.log("framework_evidence_runtime: all checks passed");

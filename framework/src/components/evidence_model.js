@@ -4,11 +4,15 @@
 
 // "plastic" is not a state key: the page always lists plastic-related works only (see selectionFor),
 // so a hash that carries plastic=... is ignored.
-export const FACET_KEYS = ["topic", "ca_led", "sector", "type", "oa", "institution", "journal"];
+export const FACET_KEYS = ["topic", "matrix", "ca_led", "sector", "type", "oa", "institution", "journal"];
 export const PLASTIC_ONLY = {plastic: ["yes"]};
 // VD-34: the journal filter is not an AT-4 bundle facet. It is applied as a bit-set over the bundle's
 // works (journalBits), so selectionFor leaves it out of the selection.
 export const JOURNAL_FACET = "journal";
+// Matrix tags ("matrix:freshwater", from facet_tags) are a second dimension with no sidebar group. They are
+// set by clicking a tag in the publication table, and applied as a bit-set like the journal filter.
+export const MATRIX_FACET = "matrix";
+export const BITSET_FACETS = [JOURNAL_FACET, MATRIX_FACET];
 export const LINKOUT_NOTE = "External resource; the Atlas links to it and does not copy its data.";
 
 export function emptyState() {
@@ -106,7 +110,7 @@ export function selectionFor(state, yearLabels = [], {plastic = PLASTIC_ONLY.pla
   const clean = normalizeState(state);
   const sel = plastic ? {plastic: [...plastic]} : {};
   for (const [key, labels] of Object.entries(clean.facets)) {
-    if (key !== JOURNAL_FACET) sel[key] = labels;
+    if (!BITSET_FACETS.includes(key)) sel[key] = labels;
   }
   let impossible = false;
   if (clean.yearFrom !== null || clean.yearTo !== null) {
@@ -167,6 +171,35 @@ export function journalBits(workIds, journalOf, labels, words) {
     if (wanted.has(journalOf.get(id))) out[i >>> 5] |= (1 << (i & 31)) >>> 0;
   });
   return out;
+}
+
+// Bit-set for works whose values (a string or an array of strings per work_id, from valuesOf) include one of
+// labels. The same AT-4 layout as journalBits.
+export function valueBits(workIds, valuesOf, labels, words) {
+  const wanted = new Set(labels || []);
+  const out = new Uint32Array(words);
+  workIds.forEach((id, i) => {
+    const values = valuesOf.get(id);
+    const hit = Array.isArray(values) ? values.some((value) => wanted.has(value)) : wanted.has(values);
+    if (hit) out[i >>> 5] |= (1 << (i & 31)) >>> 0;
+  });
+  return out;
+}
+
+// Adds label to facet key when absent, removes it when present (a table tag click). Returns a clean state.
+export function toggleFacetLabel(state, key, label) {
+  const clean = normalizeState(state);
+  const current = clean.facets[key] || [];
+  const labels = current.includes(label) ? current.filter((item) => item !== label) : [...current, label];
+  const facets = {...clean.facets};
+  if (labels.length) facets[key] = labels;
+  else delete facets[key];
+  return {...clean, facets};
+}
+
+// True when the clean state filters facet key to label.
+export function hasFacetLabel(state, key, label) {
+  return (normalizeState(state).facets[key] || []).includes(label);
 }
 
 // Works per journal name for the ids given (a Map). Works without a journal are not counted.

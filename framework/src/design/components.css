@@ -555,7 +555,7 @@
   accent-color: var(--pv-coral-ink);
 }
 
-#observablehq-main #evidence-root button:not(.ev-sort) {
+#observablehq-main #evidence-root button:not(.ev-sort):not(.ev-tag) {
   min-height: 2.5rem;
   padding: 0 1rem;
   border: 1px solid var(--pv-ink);
@@ -566,17 +566,17 @@
   transition: background-color 120ms ease, border-color 120ms ease, color 120ms ease;
 }
 
-#observablehq-main #evidence-root button:not(.ev-sort):hover {
+#observablehq-main #evidence-root button:not(.ev-sort):not(.ev-tag):hover {
   background: var(--pv-ink);
   color: var(--pv-paper);
 }
 
-#observablehq-main #evidence-root button:not(.ev-sort):active {
+#observablehq-main #evidence-root button:not(.ev-sort):not(.ev-tag):active {
   background: var(--pv-coral-ink);
   color: var(--pv-paper);
 }
 
-#observablehq-main #evidence-root button:not(.ev-sort):disabled {
+#observablehq-main #evidence-root button:not(.ev-sort):not(.ev-tag):disabled {
   border-color: var(--pv-line);
   background: var(--pv-wash);
   color: var(--pv-ink-2);

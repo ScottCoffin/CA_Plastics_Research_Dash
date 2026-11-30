@@ -186,6 +186,10 @@ assert.equal(currentAffiliationHtml(nowSummaries[2]), "", "unknown: no badge");
 const outsideRow = expertRowHtml(nowSummaries[0], 0, 232, "plastic_citations");
 assert.ok(outsideRow.includes('<p class="card-meta expert-affil" title="') && outsideRow.includes('</span> <span class="detail-meta">· last California affiliation 2019</span> · '), outsideRow);
 assert.ok(!expertRowHtml(nowSummaries[1], 0, 232, "plastic_citations").includes("now-badge"), "in-California row has no badge");
+// EM-SCOPE-3 phase 2: region rows carry no California-affiliation facts (fallback, basis, badge).
+const regionRow = expertRowHtml(nowSummaries[0], 0, 232, "plastic_citations", {isCalifornia: false});
+assert.ok(!regionRow.includes("No California affiliation") && !regionRow.includes("now-badge") && !regionRow.includes("Now outside California"), "region row has no CA wording");
+assert.ok(regionRow.includes("in recent 5 years") && regionRow.includes(`${nowSummaries[0].first_year}–${nowSummaries[0].last_year}`), "region row keeps years and recent works");
 
 // Page numbers: 1-based in the URL, omitted for page 1, anything malformed reads as page 1.
 assert.equal(pageIndex(null), 0);

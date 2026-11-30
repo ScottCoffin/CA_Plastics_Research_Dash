@@ -282,7 +282,7 @@ function renderVirtualRows() {
     return;
   }
   const {start, end} = virtualWindow({scrollTop: list.scrollTop, clientHeight: list.clientHeight, rowHeight: state.rowHeight, count: state.filteredAuthors.length, overscan: OVERSCAN});
-  rows.innerHTML = state.filteredAuthors.slice(start, end).map((author, offset) => expertRowHtml(author, start + offset, state.rowHeight, state.filters.sort)).join("");
+  rows.innerHTML = state.filteredAuthors.slice(start, end).map((author, offset) => expertRowHtml(author, start + offset, state.rowHeight, state.filters.sort, {isCalifornia: regionSlug() === "california"})).join("");
   rows.querySelectorAll(".expert-card").forEach((card) => {
     card.classList.add("atlas-card");
     card.querySelector(".expert-card-actions .chip")?.classList.add("atlas-badge", "atlas-badge--muted");

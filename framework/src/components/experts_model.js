@@ -436,12 +436,15 @@ export function expertTopicsHtml(author) {
   return author.topicsHtml;
 }
 
-export function expertRowHtml(author, index, rowHeight, sortKey) {
+// EM-SCOPE-3 phase 2: California-affiliation facts (the CA-only fallback, the CA basis and the
+// "Now outside California" badge) appear only on the California scope; region rows omit them.
+export function expertRowHtml(author, index, rowHeight, sortKey, {isCalifornia = true} = {}) {
   const years = author.first_year && author.last_year ? `${author.first_year}–${author.last_year}` : "Year unavailable";
   const primary = primaryAffiliationText(author);
-  const affiliation = primary || (author.caInstitutions.length ? author.caInstitutions.map((institution) => institution.name).join(", ") : "No California affiliation");
-  const meta = `${affiliation} · ${years} · ${author.recentCount} in recent 5 years · ${author.basis}`;
-  const badge = currentAffiliationHtml(author);
+  const caFallback = author.caInstitutions.length ? author.caInstitutions.map((institution) => institution.name).join(", ") : "No California affiliation";
+  const affiliation = primary || (isCalifornia ? caFallback : "");
+  const meta = [affiliation, years, `${author.recentCount} in recent 5 years`, isCalifornia ? author.basis : ""].filter(Boolean).join(" · ");
+  const badge = isCalifornia ? currentAffiliationHtml(author) : "";
   const orcid = author.orcid ? ` · <a href="${escapeHtml(author.orcid)}" target="_blank" rel="noreferrer">ORCID</a>` : "";
   return `<div class="virtual-row" role="listitem" style="transform:translateY(${index * rowHeight}px);height:${rowHeight}px"><div class="card expert-card"><div class="card-header"><h3><button class="expert-link" type="button" data-author-id="${escapeHtml(author.author_id)}">${escapeHtml(author.name || "Unnamed author")}</button></h3><span class="expert-card-actions"><a class="expert-page-link" href="${escapeHtml(expertPageUrl(author.author_id))}" title="Open the full profile page">Full profile</a><span class="chip">${escapeHtml(author.ca_works_count ?? author.work_count ?? 0)} tagged works</span></span></div>${expertTopicsHtml(author)}<p class="expert-metrics">${expertMetricsHtml(author, sortKey)}${orcid}</p><p class="card-meta expert-affil" title="${escapeHtml(meta)}">${badge ? `${badge} · ` : ""}${escapeHtml(meta)}</p></div></div>`;
 }

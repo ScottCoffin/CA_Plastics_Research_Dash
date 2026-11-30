@@ -99,17 +99,19 @@ def test_journal_filter_is_wired_into_the_shared_state() -> None:
     model = (FW_SRC / "components" / "evidence_model.js").read_text(encoding="utf-8")
     source = (FW_SRC / "components" / "evidence.js").read_text(encoding="utf-8")
     facet_keys = (
-        'FACET_KEYS = ["topic", "ca_led", "sector", "type", "oa", "institution", "journal"]'
+        'FACET_KEYS = ["topic", "matrix", "ca_led", "sector", "type", "oa", '
+        '"institution", "journal"]'
     )
     assert facet_keys in model
     assert 'export const JOURNAL_FACET = "journal";' in model
     # The journal bit-set rides on the AT-4 extra bits: counts, heatmap, trend and table agree.
-    assert "journalBits(app.index.workIds, app.journalOf, labels, app.index.W)" in source
-    assert "andBits(text, journalFilterBits())" in source
-    assert "const journals = impossible ? new Map() : tallyJournals(" in source
+    assert "journalBits(app.index.workIds, app.journalOf, journals, app.index.W)" in source
+    assert "andBits(text, attributeFilterBits())" in source
+    assert "const journals = impossible" in source
+    assert "andBits(text, attributeFilterBits({skipJournal: true}))" in source
     assert 'search.dataset.role = "journal-search";' in source
     # Journal names are not bundle labels, so selectionFor keeps them out of the engine's selection.
-    assert "if (key !== JOURNAL_FACET) sel[key] = labels;" in model
+    assert "if (!BITSET_FACETS.includes(key)) sel[key] = labels;" in model
 
 
 def test_journal_metrics_load_is_optional_and_only_the_evidence_table_shows_the_column() -> None:

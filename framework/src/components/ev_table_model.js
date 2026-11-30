@@ -368,3 +368,27 @@ export function toCsv(rows) {
   }
   return `${lines.join("\r\n")}\r\n`;
 }
+
+// Clickable metadata (EV-TABLE tags). Matrix tags ("matrix:*") from facet_tags are one filter kind; every other
+// topic tag from domain_tags or facet_tags is another. Study type is the work type; the journal is the journal.
+export function isMatrixTag(tag) {
+  return String(tag ?? "").startsWith("matrix:");
+}
+
+// The filters a row's tags and metadata can set: [{key, label}] in display order, without duplicates.
+// key is a hash facet (topic, matrix, type or journal); label is the raw value the bundle indexes.
+export function rowFilters(row) {
+  const out = [];
+  const seen = new Set();
+  const add = (key, label) => {
+    const id = `${key}\u0000${label}`;
+    if (label && !seen.has(id)) {
+      seen.add(id);
+      out.push({key, label});
+    }
+  };
+  for (const tag of allTags(row || {})) add(isMatrixTag(tag) ? "matrix" : "topic", textOf(tag));
+  add("type", textOf(row && row.type));
+  add("journal", textOf(row && row.journal));
+  return out;
+}

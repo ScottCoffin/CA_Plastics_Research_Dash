@@ -40,7 +40,7 @@ def test_view_exports_mount_and_recent_callout() -> None:
         r"export\s+function\s+mountWorksTable\s*\(\s*container,"
         r"\s*\{\s*today\s*=\s*new Date\(\),\s*hint\s*=\s*DEFAULT_HINT,"
         r"\s*initialRows,\s*metricsColumn\s*=\s*false,\s*newOnly\s*=\s*false,"
-        r"\s*onNewChange\s*=\s*null\s*\}\s*=\s*\{\}\s*\)"
+        r"\s*onNewChange\s*=\s*null,\s*onFilter\s*=\s*null,\s*isFilterOn\s*=\s*\(\)\s*=>\s*false\s*\}\s*=\s*\{\}\s*\)"
     )
     assert re.search(mount, text)
     assert "renderRecentCallout" not in text

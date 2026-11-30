@@ -1,7 +1,10 @@
 // Publication table for the Evidence map (EV-TABLE). New works are flagged rows plus a filter chip (EM-SCOPE-2).
 // Plain DOM; the filtering, sorting and paging rules live in ev_table_model.js.
+// Topic, matrix and work-type tags and journal names are buttons that set a page filter (onFilter); the page
+// owns the filter state and the URL hash, and passes back which filters are on (isFilterOn).
 import "./shared/topics.js";
-import {loadJson, pageUrl, regionSlug} from "./atlas.js";
+import {loadJson, pageUrl, regionSlug, siteRoot} from "./atlas.js";
+import {workTypeLabel} from "./shared/labels.js";
 import {
   DEFAULT_DIRS,
   authorIdsByName,
@@ -11,12 +14,14 @@ import {
   dateLabel,
   escapeHtml,
   filterRows,
+  isMatrixTag,
   isNewWork,
   noAbstractText,
   normaliseRows,
   pageInfo,
   pageRows,
   resolveWorksRows,
+  rowFilters,
   sortRows,
   toCsv
 } from "./ev_table_model.js";
@@ -34,6 +39,8 @@ const METRIC_OPTION = ["two_yr_mean_citedness", "2-yr mean citedness (OpenAlex)"
 const METRIC_TIP = "Average citations received this year by the journal's works from the previous two years, "
   + "the open analogue of the impact factor.";
 const COLUMN_COUNT = 6;
+// Filter kinds as the names read in labels and announcements.
+const KIND_NAMES = {topic: "topic", matrix: "matrix", type: "work type", journal: "journal"};
 
 // Abstracts are a large file, so they load once, on the first "Abstract" expand, and are shared.
 let abstractsPromise = null;
@@ -54,11 +61,39 @@ function topicApi() {
   return typeof window !== "undefined" ? window.AtlasTopics || null : null;
 }
 
-function topicChips(row) {
-  const tags = [...row.domain_tags, ...row.facet_tags];
+// The readable value of a filter: a topic or matrix name, a work type, or the journal itself.
+function filterText(key, label) {
+  if (key === "topic" || key === "matrix") {
+    const api = topicApi();
+    return api ? api.label(label) : label;
+  }
+  if (key === "type") return workTypeLabel(label);
+  return label;
+}
+
+// A row tag as a button that sets (or, when on, clears) its page filter. The visible content is inner.
+function tagButton(row, key, label, inner, ctx) {
+  const on = ctx.isOn(key, label);
+  return `<button type="button" class="ev-tag" data-filter-key="${key}" data-filter-label="${escapeHtml(label)}"`
+    + ` data-work-id="${escapeHtml(row.work_id)}" aria-pressed="${on ? "true" : "false"}"`
+    + ` aria-label="${escapeHtml(`Filter by ${KIND_NAMES[key]} ${filterText(key, label)}`)}">${inner}</button>`;
+}
+
+function topicChips(row, ctx) {
+  const tags = [...new Set([...row.domain_tags, ...row.facet_tags])];
   const api = topicApi();
-  if (!api) return tags.map((tag) => escapeHtml(tag)).join(" ");
-  return api.sortTags(tags).map((tag) => api.chip(tag)).join(" ");
+  const sorted = api ? api.sortTags(tags) : tags;
+  return sorted.map((tag) => {
+    const key = isMatrixTag(tag) ? "matrix" : "topic";
+    const inner = api ? api.chip(tag) : escapeHtml(tag);
+    return tagButton(row, key, tag, inner, ctx);
+  }).join(" ");
+}
+
+// The work type (the study type of the work) as a tag button; blank when the work has no type.
+function typeTag(row, ctx) {
+  if (!row.type) return "";
+  return tagButton(row, "type", row.type, `<span class="ev-type-name">${escapeHtml(workTypeLabel(row.type))}</span>`, ctx);
 }
 
 function linkLinks(row) {
@@ -87,34 +122,37 @@ function citednessHtml(row) {
   return text ? escapeHtml(text) : `<span class="ev-none">&ndash;<span class="ev-sr-only"> no value</span></span>`;
 }
 
-// Region pages link author names to their profile (expert.html) when the region index lists the author.
-function expertHref(authorId) {
-  return pageUrl(`expert.html#author=${encodeURIComponent(authorId)}`);
+// Author profile targets, the same ones the Authors page uses: the California Authors page opens the author's
+// drawer; every other region links to the global author profile.
+function authorHref(authorId) {
+  const id = encodeURIComponent(authorId);
+  if (regionSlug() === "california") return pageUrl(`authors#author=${id}`);
+  return new URL(`author#author=${id}`, siteRoot()).href;
 }
 
-// Resolves to the name -> author_id map. California keeps plain names; a failed index load leaves them
-// unlinked and the table still loads.
+// Resolves to the name -> author_id map from the region index. A name shared by two different authors is left
+// out. A failed index load leaves the names unlinked and the table still loads.
 function authorIdsReady() {
-  if (regionSlug() === "california") return Promise.resolve(new Map());
   return loadJson("index.json", {optional: true})
     .then((payload) => authorIdsByName(payload && payload.authors))
     .catch(() => new Map());
 }
 
-function rowHtml(row, isNew, metricsColumn = false, authorIds = null) {
+// ctx: {authorIds, isOn(key, label)} from the mounted table.
+function rowHtml(row, isNew, metricsColumn, ctx) {
   const title = row.title || "Untitled work";
   const added = addedLabel(row);
   const badge = isNew
     ? ` <span class="ev-badge"${added ? ` title="Added ${escapeHtml(added)}"` : ""}>New`
       + `${added ? `<span class="ev-sr-only"> added ${escapeHtml(added)}</span>` : ""}</span>`
     : "";
-  const journal = row.journal ? escapeHtml(row.journal) : "";
+  const journal = row.journal ? tagButton(row, "journal", row.journal, escapeHtml(row.journal), ctx) : "";
   return `<tr>`
     + `<td>${escapeHtml(dateLabel(row))}</td>`
     + `<td><span class="ev-title">${escapeHtml(title)}</span>${badge}`
-    + `<div class="ev-authors">${authorLineHtml(row, authorIds, expertHref)}</div>${abstractHtml(row, title)}</td>`
+    + `<div class="ev-authors">${authorLineHtml(row, ctx.authorIds, authorHref)}</div>${abstractHtml(row, title)}</td>`
     + `<td>${journal}</td>`
-    + `<td><div class="topic-chips">${topicChips(row)}</div></td>`
+    + `<td><div class="topic-chips">${typeTag(row, ctx)}${topicChips(row, ctx)}</div></td>`
     + `<td class="num">${row.cited_by_count.toLocaleString("en-US")}</td>`
     + (metricsColumn ? `<td class="num">${citednessHtml(row)}</td>` : "")
     + `<td>${linkLinks(row)}</td>`
@@ -149,7 +187,8 @@ function shellHtml(hint = DEFAULT_HINT, metricsColumn = false) {
     + `<button type="button" class="ev-btn" data-role="dir">Descending</button>`
     + `<button type="button" class="ev-btn" data-role="csv">Download CSV</button>`
     + `</div>`
-    + `<p class="ev-status" data-role="status" aria-live="polite">Loading works…</p>`
+    + `<div class="ev-active-filters" data-role="active" role="group" aria-label="Tag and journal filters" hidden></div>`
+    + `<p class="ev-status" data-role="status" aria-live="polite" tabindex="-1">Loading works…</p>`
     + `<div class="ev-table-scroll"><table class="ev-works">`
     + `<caption>${regionSlug() === "california" ? "Published works with a California author" : "Works found by the Atlas search"}</caption>`
     + `<thead><tr>${header("pub_date", "Published")}${header("title", "Title")}${header("journal", "Journal")}`
@@ -167,9 +206,20 @@ function shellHtml(hint = DEFAULT_HINT, metricsColumn = false) {
 // limits the table to those work_ids; null shows all.
 // hint: the line above the controls (default: the Evidence map heatmap hint; "" for none).
 // metricsColumn: adds the 2-yr mean citedness column and sort (rows then need two_yr_mean_citedness).
+// onFilter({key, label}) is called when a tag, journal or active-filter chip is pressed; the page toggles it.
+// isFilterOn(key, label) tells the table whether that filter is on (aria-pressed).
 export function mountWorksTable(
   container,
-  {today = new Date(), hint = DEFAULT_HINT, initialRows, metricsColumn = false, newOnly = false, onNewChange = null} = {}
+  {
+    today = new Date(),
+    hint = DEFAULT_HINT,
+    initialRows,
+    metricsColumn = false,
+    newOnly = false,
+    onNewChange = null,
+    onFilter = null,
+    isFilterOn = () => false
+  } = {}
 ) {
   container.classList.add("ev-table-root");
   container.innerHTML = shellHtml(hint, metricsColumn);
@@ -184,14 +234,28 @@ export function mountWorksTable(
     sort: q("sort"),
     dir: q("dir"),
     csv: q("csv"),
+    active: q("active"),
     status: q("status"),
     rows: q("rows"),
     prev: q("prev"),
     next: q("next"),
     range: q("range")
   };
-  const state = {loaded: false, rows: [], ids: null, authorIds: new Map(), sortKey: "pub_date", sortDir: DEFAULT_DIRS.pub_date, page: 1};
+  const state = {
+    loaded: false,
+    rows: [],
+    ids: null,
+    authorIds: new Map(),
+    sortKey: "pub_date",
+    sortDir: DEFAULT_DIRS.pub_date,
+    page: 1,
+    // Announcement for the last tag click ("Filtered by X."), shown in the status line until the next change.
+    note: "",
+    announcing: false
+  };
   const openIds = new Set();
+  // Where focus goes after a tag click re-renders the table: {key, label, workId} of the pressed control.
+  let pendingFocus = null;
 
   state.newOnly = newOnly === true;
 
@@ -204,6 +268,7 @@ export function mountWorksTable(
 
   const baseRows = () => (state.ids ? state.rows.filter((row) => state.ids.has(row.work_id)) : state.rows);
   const visibleRows = () => sortRows(filterRows(baseRows(), filters(), today), state.sortKey, state.sortDir);
+  const ctx = {authorIds: state.authorIds, isOn: (key, label) => isFilterOn(key, label) === true};
 
   // The chip counts new works under every other filter, so it says how many a click would show.
   function syncNewChip() {
@@ -237,6 +302,41 @@ export function mountWorksTable(
     });
   }
 
+  // Puts focus back on the control the user pressed: the same tag in the same row, else the matching
+  // toolbar chip, else the status line.
+  function restoreFocus() {
+    if (!pendingFocus) return;
+    const {key, label, workId} = pendingFocus;
+    pendingFocus = null;
+    const selector = (extra = "") => `[data-filter-key="${key}"][data-filter-label="${CSS.escape(label)}"]${extra}`;
+    const target = el.rows.querySelector(selector(`[data-work-id="${CSS.escape(workId)}"]`))
+      || el.rows.querySelector(selector())
+      || el.active.querySelector(selector());
+    (target || el.status).focus();
+  }
+
+  // Toolbar chips for the active tag and journal filters, each one removes its filter.
+  function setActiveFilters(list = []) {
+    const items = Array.isArray(list) ? list : [];
+    el.active.replaceChildren();
+    el.active.hidden = items.length === 0;
+    for (const {key, label} of items) {
+      const text = filterText(key, label);
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = "ev-active-filter";
+      button.dataset.filterKey = key;
+      button.dataset.filterLabel = label;
+      button.setAttribute("aria-label", `Remove ${KIND_NAMES[key]} filter ${text}`);
+      button.textContent = `${KIND_NAMES[key].charAt(0).toUpperCase()}${KIND_NAMES[key].slice(1)}: ${text} `;
+      const cross = document.createElement("span");
+      cross.setAttribute("aria-hidden", "true");
+      cross.textContent = "×";
+      button.append(cross);
+      el.active.append(button);
+    }
+  }
+
   function render() {
     if (!state.loaded) return;
     const all = visibleRows();
@@ -244,7 +344,7 @@ export function mountWorksTable(
     state.page = info.page;
     const items = pageRows(all, info.page);
     el.rows.innerHTML = items.length
-      ? items.map((row) => rowHtml(row, isNewWork(row, today), metricsColumn, state.authorIds)).join("")
+      ? items.map((row) => rowHtml(row, isNewWork(row, today), metricsColumn, ctx)).join("")
       : `<tr><td class="ev-empty" colspan="${columnCount}">No works match these filters.</td></tr>`;
     el.rows.querySelectorAll("details.ev-abstract").forEach((details) => {
       details.addEventListener("toggle", () => {
@@ -258,9 +358,10 @@ export function mountWorksTable(
       if (openIds.has(details.dataset.id)) details.open = true;
     });
     el.range.textContent = info.total ? `Showing ${info.start}–${info.end} of ${info.total}` : "Showing 0 of 0";
-    el.status.textContent = info.total
+    const count = info.total
       ? `${info.total} ${info.total === 1 ? "work matches" : "works match"} the current filters.`
       : "";
+    el.status.textContent = state.note ? `${state.note} ${count}`.trim() : count;
     el.prev.disabled = info.page <= 1;
     el.next.disabled = info.page >= info.pages;
     syncSortControls();
@@ -273,6 +374,7 @@ export function mountWorksTable(
   }
 
   function setSort(key) {
+    state.note = "";
     if (state.sortKey === key) {
       state.sortDir = state.sortDir === "asc" ? "desc" : "asc";
     } else {
@@ -280,6 +382,25 @@ export function mountWorksTable(
       state.sortDir = DEFAULT_DIRS[key];
     }
     resetAndRender();
+  }
+
+  // A tag, journal or chip press: announce the change, then let the page toggle the filter. The page redraws
+  // the table through update(), which keeps the announcement.
+  function pressFilter(key, label, workId) {
+    const on = ctx.isOn(key, label);
+    const text = filterText(key, label);
+    state.note = on ? `Removed filter ${text}.` : `Filtered by ${text}.`;
+    pendingFocus = {key, label, workId};
+    if (onFilter) {
+      state.announcing = true;
+      try {
+        onFilter({key, label});
+      } finally {
+        state.announcing = false;
+      }
+    }
+    // The page may redraw the table more than once while it applies the filter, so focus moves last.
+    restoreFocus();
   }
 
   function downloadCsv() {
@@ -295,19 +416,29 @@ export function mountWorksTable(
     setTimeout(() => URL.revokeObjectURL(url), 1000);
   }
 
-  el.tools.addEventListener("input", resetAndRender);
-  el.tools.addEventListener("change", resetAndRender);
+  // Typing and the table's own controls end any announcement.
+  el.tools.addEventListener("input", () => {
+    state.note = "";
+    resetAndRender();
+  });
+  el.tools.addEventListener("change", () => {
+    state.note = "";
+    resetAndRender();
+  });
   el.sort.addEventListener("change", () => {
+    state.note = "";
     state.sortKey = el.sort.value;
     state.sortDir = DEFAULT_DIRS[state.sortKey];
     resetAndRender();
   });
   el.dir.addEventListener("click", () => {
+    state.note = "";
     state.sortDir = state.sortDir === "asc" ? "desc" : "asc";
     resetAndRender();
   });
   el.csv.addEventListener("click", downloadCsv);
   el.newChip.addEventListener("click", () => {
+    state.note = "";
     state.newOnly = !state.newOnly;
     resetAndRender();
     if (onNewChange) onNewChange(state.newOnly);
@@ -319,6 +450,15 @@ export function mountWorksTable(
   el.next.addEventListener("click", () => {
     state.page += 1;
     render();
+  });
+  // Tag and journal buttons in the rows, and the removable chips in the toolbar.
+  el.rows.addEventListener("click", (event) => {
+    const button = event.target.closest("button[data-filter-key]");
+    if (button) pressFilter(button.dataset.filterKey, button.dataset.filterLabel, button.dataset.workId);
+  });
+  el.active.addEventListener("click", (event) => {
+    const button = event.target.closest("button[data-filter-key]");
+    if (button) pressFilter(button.dataset.filterKey, button.dataset.filterLabel, "");
   });
   container.querySelectorAll("th .ev-sort").forEach((button) => {
     button.addEventListener("click", () => setSort(button.dataset.sort));
@@ -333,6 +473,7 @@ export function mountWorksTable(
   const ready = Promise.all([resolveWorksRows(initialRows, loadJson), authorIdsReady()])
     .then(([rows, authorIds]) => {
       state.authorIds = authorIds;
+      ctx.authorIds = authorIds;
       setLoadedRows(rows);
     })
     .catch(() => {
@@ -349,7 +490,12 @@ export function mountWorksTable(
       state.newOnly = next;
       resetAndRender();
     },
+    // The removable chips above the table: [{key, label}] for each active tag or journal filter.
+    setActiveFilters(list) {
+      setActiveFilters(list);
+    },
     update(workIds) {
+      if (!state.announcing) state.note = "";
       state.ids = workIds === null || workIds === undefined ? null : new Set(Array.from(workIds, String));
       resetAndRender();
     }

@@ -94,3 +94,32 @@
    scrolls inside .ev-table-scroll, so a fixed minimum width cannot widen the page. */
 .ev-table-root table.ev-works th:first-child,
 .ev-table-root table.ev-works td:first-child { min-width: 7.5rem; white-space: nowrap; font-variant-numeric: tabular-nums; }
+
+/* Clickable metadata (tags and journal names are buttons that set a filter). Buttons reset to text look. */
+.ev-table-root button.ev-tag,
+.ev-table-root button.ev-tag:hover,
+.ev-table-root button.ev-tag[aria-pressed] {
+  font: inherit; color: inherit; background: none; border: 0; border-radius: 0; box-shadow: none;
+  padding: 0; margin: 0; min-height: 0; min-width: 0; cursor: pointer; text-align: left;
+  max-width: 100%; overflow-wrap: break-word; word-break: normal; hyphens: auto; display: inline;
+}
+.ev-table-root .ev-tag:hover .topic-chip,
+.ev-table-root .ev-tag:hover .ev-type-name { text-decoration: underline; text-underline-offset: 2px; }
+.ev-table-root .ev-tag[aria-pressed="true"] .topic-chip,
+.ev-table-root .ev-tag[aria-pressed="true"].ev-journal-tag,
+.ev-table-root .ev-tag[aria-pressed="true"] .ev-type-name { font-weight: 700; text-decoration: underline; text-underline-offset: 2px; }
+.ev-table-root .ev-journal-tag { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 2px; }
+.ev-table-root .ev-type-name {
+  display: inline-block; border: 1px solid var(--pv-ink-2); border-radius: 999px; padding: 0 0.45rem;
+  font-size: 0.8rem; margin-right: 0.25rem;
+}
+.ev-table-root .ev-active-filters { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0 0 0.75rem; }
+.ev-table-root .ev-active-filter {
+  display: inline-flex; align-items: center; gap: 0.35rem; max-width: 100%; padding: 0.2rem 0.55rem;
+  border: 1px solid var(--pv-ink); border-radius: 999px; background: var(--pv-paper); color: var(--pv-ink);
+  font: inherit; font-size: 0.85rem; text-align: left; overflow-wrap: break-word; cursor: pointer;
+}
+.ev-table-root .ev-active-filter:hover { background: var(--pv-wash); }
+.ev-table-root .ev-status:focus { outline: 2px solid var(--pv-coral-ink); outline-offset: 3px; }
+.ev-table-root button.ev-tag[aria-pressed="true"] { color: var(--pv-ink); }
+.ev-table-root button.ev-tag:focus-visible { outline: 2px solid var(--pv-coral-ink); outline-offset: 2px; }

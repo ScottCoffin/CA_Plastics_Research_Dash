@@ -161,7 +161,8 @@
 /* EM-SCOPE-3: the overview inside the shared shell (global top bar, scope bar, Framework main column). */
 .rg { background: transparent; }
 .rg-hero { padding-top: 0; }
-.rg-sub { margin: 2px 0 0; color: var(--pv-ink-2); font-size: 13px; }
+/* The PubMed caption sits under the years as small sans text; .rg-stat dd would otherwise set 28px mono. */
+.rg-stat .rg-sub { margin: 6px 0 0; font: 400 13px/1.4 var(--pv-sans); color: var(--pv-ink-2); overflow-wrap: anywhere; }
 .rg-kv { display: grid; gap: 16px; margin: 16px 0 0; max-width: 820px; }
 .rg-kv dt { font-weight: 700; }
 .rg-kv dd { margin: 4px 0 0; }
