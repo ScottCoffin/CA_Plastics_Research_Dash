@@ -1,0 +1,11 @@
+{
+  "name": "graph-layout",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Build-time global ForceAtlas2 + noverlap for the author graph",
+  "dependencies": {
+    "graphology": "0.26.0",
+    "graphology-layout-forceatlas2": "0.10.1",
+    "graphology-layout-noverlap": "0.4.2"
+  }
+}

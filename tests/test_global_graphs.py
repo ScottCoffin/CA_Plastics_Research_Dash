@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import gzip
 import json
+import math
 from pathlib import Path
 from typing import Any
 
@@ -23,10 +24,12 @@ from atlas.build.global_graphs import (
     PHONE_GRAPH_NAME,
     SCHEMA_VERSION,
     author_tables,
+    aware_community_layout,
     build_author_graph,
     build_graphs,
     check_outputs,
     co_occurrence,
+    place_communities,
     read_backbone,
     read_raw_works,
     thin_edges,
@@ -483,3 +486,28 @@ def test_check_outputs_covers_author_files(tmp_path: Path) -> None:
     assert check_outputs(out) == []
     (out / FILE_NAMES["authors_layout"]).write_bytes(b"\x00" * 4)
     assert any("authors layout" in problem for problem in check_outputs(out))
+
+
+def test_place_communities_is_deterministic_and_non_overlapping() -> None:
+    sizes = [9, 4, 4, 1, 1]
+    links = {(0, 1): 30.0, (1, 2): 5.0}
+    first = place_communities(sizes, links)
+    assert first == place_communities(sizes, links)
+    centres, radii = first
+    for a in range(len(sizes)):
+        for b in range(a + 1, len(sizes)):
+            gap = (
+                (centres[a][0] - centres[b][0]) ** 2 + (centres[a][1] - centres[b][1]) ** 2
+            ) ** 0.5
+            assert gap >= (radii[a] + radii[b]) * 0.98
+    # the largest community is central; an isolated singleton is not nearer the middle
+    assert math.hypot(*centres[0]) <= math.hypot(*centres[4])
+
+
+def test_aware_layout_toy_graph_fits_unit_square_and_is_stable() -> None:
+    comms = [[0, 1, 2, 3], [4, 5, 6], [7]]
+    edges = [(0, 1, 2.0), (1, 2, 1.0), (2, 3, 1.0), (4, 5, 1.0), (5, 6, 1.0), (3, 4, 1.0)]
+    one = aware_community_layout(8, edges, comms, iterations=10)
+    assert one == aware_community_layout(8, edges, comms, iterations=10)
+    assert len(one) == 8
+    assert all(-1.0 - 1e-9 <= v <= 1.0 + 1e-9 for p in one for v in p)

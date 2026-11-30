@@ -559,9 +559,27 @@ affiliation strings, ORCIDs and abstracts are never written.
 - **Component, cap, thinning.** Same rules as section 16: largest connected component, top 20,000
   authors by works (ties by id), desktop budget 60,000 edges (k starts at 8); phone top 5,000 with
   a 15,000 budget (k starts at 3, phone subset alone).
-- **Communities and layout.** Louvain (seed 42) on the thinned desktop graph; ForceAtlas2 per
-  community, packed as in section 16. Positions are float32 pairs in `layout_authors.bin`; the
-  phone file uses the first 5,000 entries.
+- **Communities.** Louvain (seed 42) on the thinned desktop graph, as in section 16.
+- **Layout (community-aware, changed 2026-11-29, NET-SCALE d2).** The institutions layout keeps the
+  section 16 method; the author layout no longer packs isolated discs. Same text as the manifest
+  `layout_method`: (1) communities are placed from the community graph: a seeded weighted spring layout
+  (`networkx.spring_layout`, seed 42, 300 iterations; node = community, edge weight = log(1 + summed
+  author-pair weight between two communities)) plus a fixed hub at the centre that pulls each
+  community in proportion to log(size), so large communities are central, linked ones are
+  neighbours and small or isolated ones sit at the edge. Footprints have radius 1.3 * sqrt(size) and
+  are packed largest first, each at the free spot nearest its spring position (outward ring search,
+  deterministic), so none overlap. (2) Inside a community, ForceAtlas2 (log-linear attraction, gravity 1, no strong
+  gravity, scaling ratio 2, node mass 1 + weighted degree) from seeded random points, iterations
+  150 plus up to 450 more for large communities (size / 10), then fitted into the footprint
+  by its largest radius, so chains, cores and hubs keep their own shapes. (3) Bridge pull: an author
+  with links to other communities moves toward the direction of its partner communities' centres
+  by 0.6 * footprint radius * (share of its link weight that leaves the community), clamped to the
+  footprint. The whole layout is scaled to [-1, 1]. Positions are float32 pairs in
+  `layout_authors.bin`; the phone file uses the first 5,000 entries. Distances between communities
+  are a force-directed approximation and not a measure of link strength; circular footprints
+  leave gaps between communities. A global ForceAtlas2 over the whole thinned graph (Barnes-Hut,
+  log-linear, graphology; `tools/graph-layout/`) was tried on 2026-11-29 and rejected: it gives a
+  hairball with spokes and no readable communities, and noverlap on 20,000 nodes takes about 10 min.
 - **Fields.** Node rows `[id, display_name, country_code, works, community]`; edge rows
   `[source, target, weight]`. No other person-level fields. `check_outputs` rejects any forbidden
   key (`email`, `affiliations`, `raw_affiliation_strings`, `orcid`, `observed_orcids`) in the
@@ -583,9 +601,11 @@ Layout `layout_authors.bin` 0.16 MB raw. Communities on the thinned desktop grap
 files). Full build (both graphs, including the second raw read for the backbone): about 11 min
 (the institution-only build of section 16 took about 5.5 min).
 
+Author layout runtime: about 4 min for the layout step on the 20,000-author graph (1,226 communities; placement about 70 s, ForceAtlas2 inside communities the rest).
+
 Known limits: the author graph is the backbone's strongest co-authorship links, not the full
 network; the cap of 20,000 takes the top authors by backbone works and can cut the giant component
-into pieces. Layout is not visually checked. Matching is a local approximation of OpenAlex's search.
+into pieces. Matching is a local approximation of OpenAlex's search.
 
 ## 16c. Global works graph (BQ-V.1 slice 3)
 

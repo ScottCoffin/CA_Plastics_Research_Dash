@@ -55,6 +55,7 @@ AUTHOR_PHONE_NODE_CAP = 5_000
 MAX_INSTITUTIONS_PER_WORK = 50
 MAX_AUTHORS_PER_WORK = 25
 SEED = 42
+GRAVITY = 1.0
 LAYOUT_ITERATIONS = 150
 LAYOUT_SCALING_RATIO = 10.0
 DESKTOP_EDGE_BUDGET = 60_000
@@ -136,6 +137,22 @@ LAYOUT_METHOD = (
     "random points; each community is scaled by the square root of its size and the communities "
     "are placed on a sunflower spiral (largest at the centre); the whole layout is scaled to "
     "[-1, 1]. Edges between communities do not shape the layout."
+)
+AUTHOR_LAYOUT_METHOD = (
+    "Community-aware layout. (1) Communities are placed from the community graph: a weighted "
+    "spring layout (networkx, seed 42; one node per Louvain community, edge weight = log(1 + "
+    "summed author-pair weight between two communities)) with a fixed hub at the centre that "
+    "pulls each community in proportion to the log of its size, so linked communities are near "
+    "each other, large ones are central and small or isolated ones drift outward. Each community "
+    "gets a circular footprint of radius 1.3 * sqrt(size); footprints are packed largest first, "
+    "each at the free spot nearest its spring position, so none overlap. (2) Inside a community, "
+    "ForceAtlas2 (networkx, log-linear attraction, gravity 1 without strong gravity, scaling "
+    "ratio 2, node mass 1 + weighted degree) runs from seeded random points for the stated "
+    "iterations (more for large communities) and is fitted into the footprint without forcing it "
+    "into a disc. (3) An author with links to other communities is shifted toward the side where "
+    "those partner communities lie, in proportion to the share of the author's link weight that "
+    "leaves the community. The whole layout is scaled to [-1, 1]. Distances between communities "
+    "are a force-directed approximation, not a measure of link strength."
 )
 LAYOUT_FORMAT = (
     "little-endian float32 pairs (x, y) in node order; node i occupies bytes 8*i to 8*i+7. "
@@ -473,6 +490,189 @@ def community_layout(
     return [fitted[i] for i in range(size)]
 
 
+def place_communities(
+    sizes: Sequence[int],
+    links: Mapping[tuple[int, int], float],
+    *,
+    pad: float = 1.3,
+) -> tuple[list[tuple[float, float]], list[float]]:
+    """Centres and footprint radii for communities from the community graph.
+
+    ``links`` maps community pairs (a < b) to summed weights. A seeded weighted spring layout
+    puts linked communities near each other, with a fixed hub pulling large communities in; circles
+    of radius ``pad * sqrt(size)`` are then packed largest first, each at the free spot nearest
+    its spring position, so no footprints overlap.
+    """
+    import networkx as nx  # lazy, as in atlas.build.network
+    import numpy as np
+
+    count = len(sizes)
+    radii = np.asarray([pad * math.sqrt(max(1, n)) for n in sizes], dtype=float)
+    if count == 0:
+        return [], []
+    if count == 1:
+        return [(0.0, 0.0)], [float(radii[0])]
+    cg = nx.Graph()
+    cg.add_nodes_from(range(count))
+    cg.add_weighted_edges_from((a, b, math.log1p(w)) for (a, b), w in sorted(links.items()))
+    # A fixed hub at the origin pulls communities in proportion to log(size): large, well-linked
+    # communities end up central, tiny and isolated ones are left to drift outward.
+    hub = count
+    cg.add_node(hub)
+    cg.add_weighted_edges_from(
+        (i, hub, GRAVITY * math.log(n)) for i, n in enumerate(sizes) if n > 1
+    )
+    spring = nx.spring_layout(
+        cg,
+        weight="weight",
+        seed=SEED,
+        iterations=300,
+        k=2.0 / math.sqrt(count),
+        pos={hub: (0.0, 0.0)},
+        fixed=[hub],
+    )
+    pos = np.asarray([spring[i] for i in range(count)], dtype=float)  # hub sits at the origin
+    # Scale so the 90th-percentile distance from the hub matches the radius of a disc holding all
+    # circles; far outliers (isolated communities) are clipped to 1.6 times that radius.
+    area = float(np.sum(math.pi * radii**2))
+    disc = math.sqrt(area / math.pi)
+    dist = np.hypot(pos[:, 0], pos[:, 1])
+    unit = float(np.percentile(dist, 90)) or 1.0
+    pos = pos * (disc / unit)
+    dist = np.hypot(pos[:, 0], pos[:, 1])
+    pos = pos * np.minimum(1.0, 1.6 * disc / np.maximum(dist, 1e-12))[:, None]
+    # Greedy packing, largest first: each circle takes the free spot nearest its spring position
+    # (outward spiral search), so big communities keep the middle and small ones fill around them.
+    order = sorted(range(count), key=lambda i: (-sizes[i], i))
+    placed = np.zeros((count, 2))
+    done = np.zeros(count, dtype=bool)
+    for i in order:
+        target = pos[i]
+        spot = target
+        others, others_r = placed[done], radii[done] + radii[i]
+        offset = np.hypot(others[:, 0] - target[0], others[:, 1] - target[1])
+        for ring in range(100_000):
+            rho = 0.5 * radii[i] * ring
+            if not others.size:
+                break
+            near = np.abs(offset - rho) < others_r  # only circles that can touch this ring
+            if not near.any():
+                spot = target + rho * np.array([math.cos(0.7 * ring), math.sin(0.7 * ring)])
+                break
+            points = max(1, math.ceil(2.0 * math.pi * rho / radii[i]))
+            theta = 2.0 * math.pi * np.arange(points) / points + 0.7 * ring
+            cand = target + rho * np.stack([np.cos(theta), np.sin(theta)], axis=1)
+            gap = (
+                np.hypot(
+                    cand[:, None, 0] - others[near][None, :, 0],
+                    cand[:, None, 1] - others[near][None, :, 1],
+                )
+                - others_r[near][None, :]
+            )
+            free = np.flatnonzero(gap.min(axis=1) >= 0.0)
+            if free.size:
+                spot = cand[free[0]]
+                break
+        placed[i] = spot
+        done[i] = True
+    pos = placed
+    return [(float(x), float(y)) for x, y in pos], [float(r) for r in radii]
+
+
+def _local_layout(
+    sub: Any, start: Mapping[int, tuple[float, float]], iterations: int
+) -> dict[int, tuple[float, float]]:
+    """ForceAtlas2 (log-linear, no strong gravity) inside one community, centred, max radius 1."""
+    import networkx as nx
+    import numpy as np
+
+    mass = {n: 1.0 + float(w) for n, w in sub.degree(weight="weight")}
+    raw = nx.forceatlas2_layout(
+        sub,
+        pos={n: np.asarray(p, dtype=float) for n, p in start.items()},
+        max_iter=iterations,
+        jitter_tolerance=1.0,
+        scaling_ratio=2.0,
+        gravity=1.0,
+        strong_gravity=False,
+        linlog=True,
+        node_mass=mass,
+        weight="weight",
+    )
+    nodes = list(sub.nodes)
+    xy = np.asarray([raw[n] for n in nodes], dtype=float)
+    if not np.isfinite(xy).all():
+        raise ValueError("ForceAtlas2 produced non-finite positions")
+    xy = xy - xy.mean(axis=0)
+    reach = float(np.sqrt((xy**2).sum(axis=1)).max()) or 1.0
+    return {n: (float(x / reach), float(y / reach)) for n, (x, y) in zip(nodes, xy, strict=True)}
+
+
+def aware_community_layout(
+    size: int,
+    edges: Sequence[tuple[int, int, float]],
+    communities: Sequence[Sequence[int]],
+    *,
+    iterations: int,
+) -> list[tuple[float, float]]:
+    """Community-aware positions (see ``AUTHOR_LAYOUT_METHOD``) for nodes ``0..size-1``."""
+    import networkx as nx  # lazy, as in atlas.build.network
+
+    graph = nx.Graph()
+    graph.add_nodes_from(range(size))
+    graph.add_weighted_edges_from(edges)
+    comm_of = {n: k for k, members in enumerate(communities) for n in members}
+    links: dict[tuple[int, int], float] = defaultdict(float)
+    for a, b, w in edges:
+        ka, kb = comm_of[a], comm_of[b]
+        if ka != kb:
+            links[(min(ka, kb), max(ka, kb))] += w
+    centres, radii = place_communities([len(c) for c in communities], links)
+    rng = random.Random(SEED)
+    positions: dict[int, tuple[float, float]] = {}
+    for k, members in enumerate(communities):
+        nodes = sorted(members)
+        cx, cy = centres[k]
+        if len(nodes) == 1:
+            positions[nodes[0]] = (cx, cy)
+            continue
+        sub = graph.subgraph(nodes).copy()
+        start = {n: (rng.gauss(0.0, 1.0), rng.gauss(0.0, 1.0)) for n in nodes}
+        its = iterations + min(3 * iterations, len(nodes) // 10)
+        local = _local_layout(sub, start, its)
+        for n in nodes:
+            positions[n] = (cx + radii[k] * local[n][0], cy + radii[k] * local[n][1])
+    pulled = dict(positions)
+    for node in range(size):
+        k = comm_of[node]
+        inside = outside = vx = vy = 0.0
+        for nbr, data in graph[node].items():
+            w = float(data.get("weight", 1.0))
+            j = comm_of[nbr]
+            if j == k:
+                inside += w
+                continue
+            dx, dy = centres[j][0] - centres[k][0], centres[j][1] - centres[k][1]
+            norm = math.hypot(dx, dy) or 1.0
+            vx += w * dx / norm
+            vy += w * dy / norm
+            outside += w
+        norm = math.hypot(vx, vy)
+        if outside <= 0 or norm <= 0:
+            continue
+        share = outside / (outside + inside)
+        cx, cy = centres[k]
+        reach = radii[k]
+        x = positions[node][0] + 0.6 * share * reach * vx / norm
+        y = positions[node][1] + 0.6 * share * reach * vy / norm
+        dist = math.hypot(x - cx, y - cy)
+        if dist > reach:
+            x, y = cx + (x - cx) * reach / dist, cy + (y - cy) * reach / dist
+        pulled[node] = (x, y)
+    fitted = _unit_fit(pulled)
+    return [fitted[i] for i in range(size)]
+
+
 def thin_edges(
     edges: Sequence[tuple[int, int, int]],
     node_count: int,
@@ -557,6 +757,7 @@ def _cap_and_layout(
     edge_budget: int,
     start_k: int,
     layout_iterations: int,
+    community_aware: bool = False,
 ) -> dict[str, Any]:
     """Component, node cap, thinning, communities and positions for a weighted pair graph."""
     import networkx as nx  # lazy, as in atlas.build.network
@@ -576,7 +777,8 @@ def _cap_and_layout(
     if kept_ids:
         louvain = nx.algorithms.community.louvain_communities(graph, weight="weight", seed=SEED)
         ordered = sorted((sorted(c) for c in louvain), key=lambda c: (-len(c), c[0]))
-        positions = community_layout(len(kept_ids), thinned, ordered, iterations=layout_iterations)
+        lay = aware_community_layout if community_aware else community_layout
+        positions = lay(len(kept_ids), thinned, ordered, iterations=layout_iterations)
     else:
         ordered, positions = [], []
     community_of = {node: k for k, members in enumerate(ordered) for node in members}
@@ -633,6 +835,7 @@ def build_author_graph(
         edge_budget=edge_budget,
         start_k=start_k,
         layout_iterations=layout_iterations,
+        community_aware=True,
     )
     built["names"] = [tables.names.get(i) for i in built["ids"]]
     built["countries"] = [primary_country(tables.countries.get(i)) for i in built["ids"]]
@@ -852,7 +1055,7 @@ def build_graphs(
                 "community_method": COMMUNITY_METHOD,
                 "layout_file": FILE_NAMES["authors_layout"],
                 "layout_bytes": sizes["authors_layout"],
-                "layout_method": LAYOUT_METHOD,
+                "layout_method": AUTHOR_LAYOUT_METHOD,
                 "layout_iterations": layout_iterations,
                 "layout_format": LAYOUT_FORMAT,
             },
