@@ -24,13 +24,6 @@ Last updated: 2026-11-29.
 
 ### H43 is done (2026-11-25): OpenAlex keys added to this machine's `.env`; `gh auth login` done.
 
-### H76. Set the two alerts secrets (ALERTS-GLOBAL, before slice 3, about 5 minutes)
-Done 2026-12-01: you created the EU database `plastiverse-alerts` (213c9816-...); the lead added its binding (own migrations folder) and applied the alerts migration; `/alerts/*` stays closed (`ALERTS_OPEN = "false"`). Left: two secrets. Your PowerShell `wrangler secret put` failed with "No access to the specified resource" while the same OAuth login works from Git Bash, so that PowerShell session most likely has a `CLOUDFLARE_API_TOKEN` variable (for example the R2 token) that overrides the login.
-1. In PowerShell in `worker/`: `Remove-Item Env:CLOUDFLARE_API_TOKEN -ErrorAction SilentlyContinue` (this session only), then `npx wrangler whoami` should say "logged in with an OAuth Token".
-2. `py -3.14 -c "import secrets;print(secrets.token_hex(32))"`, then `npx wrangler secret put ALERTS_HASH_KEY` and paste it.
-3. Generate a second value the same way, run `npx wrangler secret put ALERTS_UPLOAD_SECRET` and paste it, and add the same value as the GitHub Actions secret `ALERTS_UPLOAD_SECRET` (`gh secret set ALERTS_UPLOAD_SECRET`, then paste).
-4. Reply **"H76 done"**.
-
 ### H64. Decide on the LLM tagging pilot (deferred by the owner 2026-11-26: no budget yet; ask again when a budget exists)
 You asked what it would cost for an inexpensive LLM with web search to fill in the community groups. Findings: `docs/GROUP_LLM_ENRICHMENT.md` (all 2,673 groups about $60-$130; a 100-group pilot about $10-$25). The pilot can only start once ambassadors have tagged about 100 groups, but the decisions can be made now. Reply in one line, for example **"H64: pilot OK, $50 cap, Gemini paid tier, suggestions only, ambassadors check quotes, gold 100"**, or change any part:
 1. Spend cap for the pilot (suggested $50) and the provider to test first (suggested Gemini Flash-Lite on the paid tier, so prompts are not used for Google training).
@@ -254,6 +247,7 @@ leak-check works wait for S5.7.
 
 ## Done
 
+- H76 (2026-12-01): owner created the EU D1 `plastiverse-alerts` (213c9816-470b-456d-a75d-429bba3ff3c7) and set `ALERTS_HASH_KEY` and `ALERTS_UPLOAD_SECRET` (Worker, via the dashboard after the CLI refused) plus the GitHub secret `ALERTS_UPLOAD_SECRET`; the lead bound the database (own migrations folder), applied the alerts migration and kept `/alerts/*` closed with `ALERTS_OPEN = "false"`.
 - H69 (2026-11-30): owner approved the revised Get updates design (prototype `.impeccable/sketches/alerts.html`, `docs/ALERTS_GLOBAL_DESIGN.md`) including the recommended defaults for section 10 items 8 (journal screen off by default, optional 1.0 citedness suggestion, unknown values kept) and 9 (abstracts up to 80 words / 1,200 bytes with Read more). ALERTS-GLOBAL build is eligible per section 9.
 - H75 (2026-11-29): owner approved the scope-shell prototype with conditions: every scope keeps California's interconnectivity (authors and institutions link to full profiles, work tags clickable), the Authors page keeps the full California design (filters, sorting, tags, drawer), fix the evidence-table year overflow. EM-SCOPE-3 phase 1 started.
 - H74 (2026-11-29): owner approved the defaults; items 6-7 applied (story captions now "Region pages zoom in..." and "California and dozens of countries are live; every country is on the way."; ambassador terms say Plastiverse Live / evidence map).
