@@ -96,11 +96,6 @@
 /* Rows must keep their natural height inside the capped, scrolling list; shrinking them made long journal names
    spill over the next row. */
 #evidence-root .ev-journal-list > .ev-option { flex-shrink: 0; }
-#evidence-root .ev-journal-box { border: 1px solid var(--pv-line); background: var(--pv-paper); }
-#evidence-root .ev-journal-box > summary { cursor: pointer; min-height: 2.75rem; display: flex; align-items: center; gap: 0.35rem; padding: 0 0.75rem; font-weight: 650; }
-#evidence-root .ev-journal-box > .ev-journal-group { margin: 0; border: 0; border-top: 1px solid var(--pv-line); }
-#evidence-root .ev-journal-box > .ev-journal-group > legend { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-#evidence-root .ev-journal-picked { font-weight: 400; color: var(--pv-ink-2); }
 #evidence-root .ev-option[hidden] { display: none; }
 #evidence-root .ev-journal-search { margin-top: 0.2rem; }
 /* Long facet lists show their largest options first; the toggle reveals the rest. */

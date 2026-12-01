@@ -261,10 +261,10 @@ def test_filter_column_stays_short_and_journal_rows_do_not_overlap() -> None:
     css = EVIDENCE_CSS.read_text(encoding="utf-8")
     assert "flex-shrink: 0" in _rule(css, "#evidence-root .ev-journal-list > .ev-option")
     source = EVIDENCE_JS.read_text(encoding="utf-8")
-    assert 'box.className = "ev-journal-box"' in source
-    assert 'document.createElement("details")' in source
-    assert "if (picked) box.open = true;" in source
-    assert "const LONG_GROUP = 8;" in source
-    assert "const LONG_GROUP_SHOWN = 6;" in source
+    # Owner: journal and work type show their top 3 with a Show more button; topics stay in full.
+    assert "addLongGroupToggle(fieldset, JOURNAL_FACET, list);" in source
+    assert "const LONG_GROUP = 4;" in source
+    assert "const LONG_GROUP_SHOWN = 3;" in source
     assert 'ui.key !== "topic" && labels.length > LONG_GROUP' in source
-    assert "r.row.hidden = collapsed && !shown.has(r) && !r.input.checked" in source
+    assert "else r.row.hidden = collapsed && !shown.has(r);" in source
+    assert "Show more (" in source

@@ -12,6 +12,7 @@
 //   assets/world/world.json             country outlines for the #regions map (loaded lazily)
 // Captions are real DOM text in the stage; the canvas is aria-hidden. Text never overlaps a visual:
 // layout() measures the caption text boxes and places every visual in a safe zone (spec 4.10).
+import {fillRegionsPops} from "./regions_pop.js";
 import {globalDataUrl, siteRoot} from "./atlas.js";
 
 // ---- timeline -----------------------------------------------------------------------------
@@ -1020,7 +1021,7 @@ export async function mountLandingStory(root) {
 }
 
 // ---- header and region pickers ----------------------------------------------------------------
-const PICKER_HTML = `<div class="plv-pk-h">Pick a region <span>2 regions</span></div>
+const PICKER_HTML = `<div class="plv-pk-h">Pick a region</div>
 <a class="plv-row live" href="./california/"><div class="plv-sw l"></div><div><b>California</b><br><small>live region page, daily build</small></div><div class="plv-go">Open region page <svg width="14" height="10" viewBox="0 0 14 10" aria-hidden="true"><path d="M1 5h11M8 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></div></a>
 <a class="plv-row" href="./ambassadors"><div class="plv-sw s"></div><div>Norway<br><small>in preparation</small></div><div class="plv-go quiet">Help build it</div></a>
 <a class="plv-row" href="./ambassadors"><div class="plv-sw r"></div><div>Your region<br><small>opens on request</small></div><div class="plv-go quiet">Request</div></a>
@@ -1028,6 +1029,8 @@ const PICKER_HTML = `<div class="plv-pk-h">Pick a region <span>2 regions</span><
 
 export function mountPickers(root) {
   root.querySelectorAll("[data-plv='picker']").forEach((el) => (el.innerHTML = PICKER_HTML));
+  // The static picker is a fallback; the live list (count, search, every region page) replaces it.
+  fillRegionsPops(root.querySelectorAll("[data-plv='picker']"), {variant: "plv"}).catch((error) => console.error("regions menu:", error));
   const button = root.querySelector("#plv-regions-btn"), panel = root.querySelector("#plv-hdr-picker");
   if (!button || !panel) return;
   const set = (open) => { panel.hidden = !open; button.setAttribute("aria-expanded", String(open)); };

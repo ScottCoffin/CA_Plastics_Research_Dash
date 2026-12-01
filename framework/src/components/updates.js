@@ -5,6 +5,7 @@
 // address bar; after each save the new token is kept in memory only.
 import {API_BASE, TURNSTILE_SCRIPT, TURNSTILE_SITE_KEY} from "./api_config.js";
 import * as M from "./updates_model.js";
+import {fillRegionsPops} from "./regions_pop.js";
 
 export const esc = (value) => String(value ?? "").replace(/[&<>"']/g, (c) => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"})[c]);
 
@@ -349,7 +350,7 @@ function followChip(kind, id, label) {
 export const PRIVACY_NOTICE = `<details class="upd-notice" id="upd-privacy-notice">
       <summary>How we handle your data</summary>
       <ul>
-        <li><strong>Who runs this.</strong> Plastiverse Live, created and run by Scott Coffin. Contact: theplastiverse@gmail.com.</li>
+        <li><strong>Who runs this.</strong> Plastiverse Live, created and run by Scott Coffin. It is an unfunded community service project; no monetary gain is sought or expected. Contact: theplastiverse@gmail.com.</li>
         <li><strong>Why.</strong> To send the weekly research-update emails you asked for, and nothing else.</li>
         <li><strong>What we hold.</strong> Your email address, your choices, the time you agreed and the wording version you saw, and delivery records.</li>
         <li><strong>Who helps us.</strong> Cloudflare runs the Worker and a database in the EU jurisdiction. Resend delivers the email. Cloudflare Turnstile does the bot check at sign-up.</li>
@@ -744,6 +745,9 @@ export function mountShellMenu(doc = document) {
   const button = doc.getElementById("upd-regions-btn");
   const pop = doc.getElementById("upd-regions-pop");
   if (!button || !pop) return () => {};
+  if (doc.location) {
+    fillRegionsPops([pop], {root: M.siteRootUrl(doc.location.href)}).catch((error) => console.error("regions menu:", error));
+  }
   const events = new AbortController();
   const close = () => { pop.hidden = true; button.setAttribute("aria-expanded", "false"); };
   button.addEventListener("click", () => {

@@ -50,7 +50,7 @@ head: |
 </details>
 </header>
 <div class="pop" id="groups-regions-pop" hidden style="right:var(--pv-gut);top:64px;position:fixed;width:min(420px, calc(100vw - 32px))">
-  <div class="pop-h">Regional views <span>2 regions</span></div>
+  <div class="pop-h">Regional views</div>
   <a class="opt live" href="./california/"><i class="sw live"></i><span>California<small>live evidence map view, daily build</small></span><span class="go">Open view</span></a>
   <a class="opt" href="./ambassadors"><i class="sw prep"></i><span>Norway<small>in preparation</small></span><span class="go quiet">Help build it</span></a>
   <a class="opt" href="./ambassadors"><i class="sw ask"></i><span>Your region<small>opens on request</small></span><span class="go quiet">Request</span></a>
@@ -149,4 +149,9 @@ void invalidation.then(() => {
   groupsMap?.dispose();
   updateScopePanels.dispose?.();
 });
+```
+
+```js
+import {fillRegionsPops} from "./components/regions_pop.js";
+fillRegionsPops([document.getElementById("groups-regions-pop")]).catch((error) => console.error("regions menu:", error));
 ```

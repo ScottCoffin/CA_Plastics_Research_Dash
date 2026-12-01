@@ -124,36 +124,47 @@ function buildFilterGroups(container, index) {
     }
     // A long list (work type can have a dozen options) shows its largest options and a toggle, so the filter
     // column does not leave a tall gap beside a short heatmap. Topics always show in full.
-    if (ui.key !== "topic" && labels.length > LONG_GROUP) {
-      fieldset.classList.add("ev-group--long");
-      fieldset.dataset.collapsed = "true";
-      const toggle = document.createElement("button");
-      toggle.type = "button";
-      toggle.className = "ev-more";
-      toggle.dataset.role = "group-toggle";
-      toggle.setAttribute("aria-expanded", "false");
-      toggle.addEventListener("click", () => {
-        fieldset.dataset.collapsed = fieldset.dataset.collapsed === "true" ? "false" : "true";
-        applyLongGroup(fieldset);
-      });
-      fieldset.append(toggle);
-      app.longGroups.push({fieldset, facet: ui.key});
-    }
+    if (ui.key !== "topic" && labels.length > LONG_GROUP) addLongGroupToggle(fieldset, ui.key, fieldset);
     container.append(fieldset);
   }
 }
 
-const LONG_GROUP = 8;
-const LONG_GROUP_SHOWN = 6;
-// Collapsed: the options with the most matching works plus any ticked one; expanded: every option.
-function applyLongGroup(fieldset) {
-  const rows = app.rows.filter((r) => r.row.parentElement === fieldset);
+// Lists longer than LONG_GROUP (work type, sector, journal; never topics) show their LONG_GROUP_SHOWN largest
+// options plus any ticked one, with a Show more toggle (owner 2026-12-01: top 3 for journal and work type).
+const LONG_GROUP = 4;
+const LONG_GROUP_SHOWN = 3;
+function addLongGroupToggle(fieldset, facet, rowParent) {
+  fieldset.classList.add("ev-group--long");
+  fieldset.dataset.collapsed = "true";
+  const toggle = document.createElement("button");
+  toggle.type = "button";
+  toggle.className = "ev-more";
+  toggle.dataset.role = "group-toggle";
+  toggle.setAttribute("aria-expanded", "false");
+  toggle.addEventListener("click", () => {
+    fieldset.dataset.collapsed = fieldset.dataset.collapsed === "true" ? "false" : "true";
+    applyLongGroup(app.longGroups.find((g) => g.fieldset === fieldset));
+  });
+  fieldset.append(toggle);
+  app.longGroups.push({fieldset, facet, rowParent});
+}
+
+// Collapsed: the largest options plus ticked ones; expanded: every option. A journal search shows every match.
+function applyLongGroup(group) {
+  const {fieldset, facet, rowParent} = group;
+  const rows = app.rows.filter((r) => r.facet === facet && r.row.parentElement === rowParent);
   const collapsed = fieldset.dataset.collapsed === "true";
-  const ranked = [...rows].sort((a, b) => (b.n ?? 0) - (a.n ?? 0) || 0);
+  const query = facet === JOURNAL_FACET ? (fieldset.querySelector("[data-role='journal-search']")?.value ?? "").trim() : "";
+  const ranked = [...rows].sort((a, b) => (b.n ?? 0) - (a.n ?? 0));
   const shown = new Set(ranked.slice(0, LONG_GROUP_SHOWN));
-  for (const r of rows) r.row.hidden = collapsed && !shown.has(r) && !r.input.checked;
+  for (const r of rows) {
+    if (r.input.checked) r.row.hidden = false;
+    else if (query) r.row.hidden = !matchesJournalQuery(r.label, query);
+    else r.row.hidden = collapsed && !shown.has(r);
+  }
   const toggle = fieldset.querySelector("[data-role='group-toggle']");
-  toggle.textContent = collapsed ? `Show all ${formatCount(rows.length)}` : "Show fewer";
+  toggle.hidden = Boolean(query) || rows.length <= LONG_GROUP_SHOWN;
+  toggle.textContent = collapsed ? `Show more (${formatCount(rows.length - LONG_GROUP_SHOWN)})` : "Show fewer";
   toggle.setAttribute("aria-expanded", collapsed ? "false" : "true");
 }
 
@@ -192,25 +203,11 @@ function buildJournalGroup(container, options) {
     app.rows.push({facet: JOURNAL_FACET, label, row, input, count: countEl});
   }
   fieldset.append(legend, search, list);
-  // The long journal list is collapsed by default so the filter column does not push the publication table far
-  // below the heatmap; it opens by itself when a journal is ticked (syncControls) and the summary counts ticks.
-  const box = document.createElement("details");
-  box.className = "ev-journal-box";
-  box.dataset.role = "journal-box";
-  const summary = document.createElement("summary");
-  summary.innerHTML = `Journal <span class="ev-journal-picked" data-role="journal-picked"></span>`;
-  box.append(summary, fieldset);
-  container.append(box);
+  // Like the other long lists, the journal list shows its 3 largest options (plus ticked ones) and a
+  // Show more toggle, so the filter column stays short beside the heatmap (owner 2026-12-01).
+  addLongGroupToggle(fieldset, JOURNAL_FACET, list);
+  container.append(fieldset);
   search.addEventListener("input", filterJournalOptions);
-}
-
-// The collapsed journal box shows how many journals are ticked and stays open while any is.
-function syncJournalBox() {
-  const box = $("evidence-groups").querySelector("[data-role='journal-box']");
-  if (!box) return;
-  const picked = (app.state.facets[JOURNAL_FACET] || []).length;
-  box.querySelector("[data-role='journal-picked']").textContent = picked ? `(${formatCount(picked)} selected)` : "";
-  if (picked) box.open = true;
 }
 
 // Writes the form's controls back into a state object; hidden facets keep their hash values.
@@ -238,7 +235,6 @@ function syncControls() {
   $("evidence-year-to").value = app.state.yearTo ?? "";
   $("evidence-search").value = app.state.q;
   filterJournalOptions();
-  syncJournalBox();
 }
 
 // Works whose journal or matrix tag is set, as a bit-set over the bundle's works (undefined when none is set).
@@ -257,20 +253,13 @@ function attributeFilterBits({skipJournal = false} = {}) {
 
 // Shows the journal options that match the search text. A ticked journal always stays visible.
 function filterJournalOptions() {
-  const search = $("evidence-groups").querySelector("[data-role='journal-search']");
-  if (!search) return;
-  for (const row of app.rows) {
-    if (row.facet === JOURNAL_FACET) {
-      row.row.hidden = !row.input.checked && !matchesJournalQuery(row.label, search.value);
-    }
-  }
+  for (const group of app.longGroups) if (group.facet === JOURNAL_FACET) applyLongGroup(group);
 }
 
 // The one place state changes: sanitize, mirror into the hash, then redraw.
 function setState(next, {sync = false} = {}) {
   app.state = sanitizeState(next, app.known);
   if (sync) syncControls();
-  else syncJournalBox();
   if (app.table) app.table.setNewOnly(app.state.newOnly === true);
   history.replaceState(null, "", `${location.pathname}${location.search}${formatHash(app.state)}`);
   render();
@@ -296,7 +285,7 @@ function render() {
     row.n = count;
     row.row.classList.toggle("ev-zero", count === 0);
   }
-  for (const group of app.longGroups) applyLongGroup(group.fieldset);
+  for (const group of app.longGroups) applyLongGroup(group);
   app.current = {sel, impossible, extra};
   app.total = result.total;
   renderHeadline();

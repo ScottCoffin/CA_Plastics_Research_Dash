@@ -34,7 +34,7 @@ head: |
   </nav>
 </header>
 <div class="pop" id="regions-pop" hidden style="right:var(--pv-gut);top:64px;position:fixed;width:min(420px, calc(100vw - 32px))">
-  <div class="pop-h">Region pages <span>2 regions</span></div>
+  <div class="pop-h">Region pages</div>
   <a class="opt live" href="./california/"><i class="sw live"></i><span>California<small>live region page, daily build</small></span><span class="go">Open region page <svg class="i" viewBox="0 0 14 10" aria-hidden="true"><path d="M1 5h11M8 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span></a>
   <a class="opt" href="./ambassadors"><i class="sw prep"></i><span>Norway<small>in preparation</small></span><span class="go quiet">Help build it</span></a>
   <a class="opt" href="./ambassadors"><i class="sw ask"></i><span>Your region<small>opens on request</small></span><span class="go quiet">Request</span></a>
@@ -76,4 +76,9 @@ head: |
 ```js
 import {mountExplore} from "./components/explore.js";
 mountExplore(document.querySelector(".gx")).catch((error) => console.error("explore:", error));
+```
+
+```js
+import {fillRegionsPops} from "./components/regions_pop.js";
+fillRegionsPops([document.getElementById("regions-pop")]).catch((error) => console.error("regions menu:", error));
 ```
