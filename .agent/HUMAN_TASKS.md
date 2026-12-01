@@ -12,11 +12,18 @@ spreadsheet to edit by hand. Small reviews (10 or fewer) may stay as a file edit
 All commands run from the repository folder in Git Bash:
 `cd ~/R_new/CA_Plastics_Research_Dash`
 
-Last updated: 2026-11-29.
+Last updated: 2026-12-01.
 
 ---
 
 ## Do now
+
+### H77. Re-set the research-update upload secret on both sides (2 minutes)
+The weekly test run on 2026-12-01 found the GitHub secret `ALERTS_UPLOAD_SECRET` exists but is empty, so the week was built (421 works) but not uploaded. A Worker secret cannot be read back, so make one new value and put it in both places:
+1. In Git Bash: `py -3.14 -c "import secrets;print(secrets.token_urlsafe(32))"` and copy the output.
+2. GitHub: repo Settings > Secrets and variables > Actions > `ALERTS_UPLOAD_SECRET` > Update, paste, save.
+3. Cloudflare dashboard: Workers & Pages > `plastiverse-ambassadors` > Settings > Variables and Secrets > `ALERTS_UPLOAD_SECRET` > Edit, paste, Deploy.
+4. Tell the agent **"H77 done"**. The agent reruns the weekly workflow to confirm the upload (about 53 OpenAlex credits; nothing is emailed while updates are closed).
 
 ### H31 is done (2026-11-17): the owner revoked the exposed OpenAI key; the new key is only in the ignored `.env`.
 

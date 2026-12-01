@@ -3,6 +3,11 @@
 ## Secrets
 
 - `OPENALEX_API_KEY`
+- `ALERTS_UPLOAD_SECRET` (weekly research-update upload; the same value is the Worker secret of that name)
+
+## Worker secrets (Cloudflare, `plastiverse-ambassadors`)
+
+Research updates add `ALERTS_HASH_KEY` and `ALERTS_UPLOAD_SECRET`. Values never go in the repo.
 
 ## Variables
 

@@ -188,6 +188,11 @@ The canonical product and implementation contract is `spec.md` v1.0 (2026-11-05)
   (CA-affiliated authors only, `ca_works_count > 0`), commits `site/data` and dispatches
   `build_deploy.yml`. Grants `plastic_related`: short-title rule plus reviewed overrides in
   `curation/grant_relevance.csv`; abstract-only mentions default to false.
+- Research updates (ALERTS-GLOBAL): `alerts_weekly.yml` (Mon 13:17 UTC) runs `fetch_alert_week.py` then
+  `upload_alert_week.py` to `api.plastiverse.live/alerts/feed/*` (Bearer `ALERTS_UPLOAD_SECRET`). EU D1
+  `plastiverse-alerts` (binding `ALERTS_DB`) uses its own `worker/migrations_alerts/` (apply with
+  `wrangler d1 migrations apply ALERTS_DB --remote`; 0001-0002 applied). Every subscriber route answers 503
+  until `[vars] ALERTS_OPEN = "true"`; the */15 send cron also checks it.
 - `.github/workflows/ci.yml` runs lint, tests, and the build on pushes, pull
   requests, and manual dispatches.
 - The ambassador export workflow rebuilds the public group files when approved tags or affiliations change. Use `scripts/build_groups_roster.py --apply-curation` to apply approved removals without a raw roster cache, then `scripts/build_groups.py`. See `docs/AMBASSADOR_EXPORT.md`.

@@ -79,3 +79,12 @@ Still open before opening (`ALERTS_OPEN = "true"`): slice 4 site pages (`/update
 `/updates/manage`, `/updates/unsubscribe`) and entry points; an owner-only test send (DKIM, one-click headers,
 plain text); Resend plan and privacy check; D1/CPU measurement with a full cohort; a purge job for expired
 tokens and old deliveries.
+
+## Live deploy and workflow run (2026-12-01)
+
+- Worker version `ece04102` deployed from `ee434b72e` (H70): bindings `DB`, `ALERTS_DB`, `ALERTS_OPEN = "false"`;
+  crons `17 3 * * *` and `*/15 * * * *`. Live: `POST /alerts/subscribe` answers 503 `alerts_not_open`;
+  `POST /alerts/feed/publish` without a token answers 401.
+- `alerts_weekly.yml` dispatched (run 46600201945): fetch `complete`, 421 works for 2026-11-23..29, 53 credits.
+  The upload step found the GitHub secret `ALERTS_UPLOAD_SECRET` empty and skipped with a notice, as designed;
+  owner task H77 re-sets the value on both sides, then the run is repeated to prove the upload.
