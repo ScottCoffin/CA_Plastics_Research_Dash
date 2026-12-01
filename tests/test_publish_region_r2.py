@@ -120,3 +120,23 @@ def test_pilot_cli_requires_trial_and_defaults_to_offline(tmp_path, monkeypatch,
     assert "Offline dry run" in output
     assert "fiji:" in output
     assert not counter.exists()
+
+
+def test_parallel_workers_put_every_shard_then_the_manifest_last(tmp_path):
+    folder = tmp_path / "export"
+    make_export(folder)
+    slug = "sample-country"
+    prior = region_r2.build_manifest(folder, slug)
+    for key in ("bundle/facets.bin", "index.json", "authors/A2.json", "institution_works/I1.json"):
+        (folder / key).write_bytes(b"changed " + key.encode())
+    requests = []
+    target = make_target(folder, slug, prior, requests)
+    counter = tmp_path / "r2_writes.json"
+    (plan,) = r2.publish_many([target], counter, apply=True, clock=lambda: NOW, workers=4)
+    marker = f"regions/{slug}/"
+    puts = [req.full_url.rsplit(marker, 1)[1] for req in requests if req.method == "PUT"]
+    assert sorted(puts[:-1]) == sorted(plan.shards)
+    assert puts[-1] == "manifest.json"
+    assert json.loads(counter.read_bytes()) == {"2026-11": plan.write_count}
+    with pytest.raises(ValueError):
+        r2.publish_many([target], counter, apply=False, workers=0)

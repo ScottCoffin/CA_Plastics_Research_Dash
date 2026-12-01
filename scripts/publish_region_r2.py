@@ -71,6 +71,9 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--counter", type=Path, help="default: data/interim/r2_writes.json")
     parser.add_argument("--ceiling", type=int, default=DEFAULT_CEILING)
     parser.add_argument("--max-writes", type=int, help="aggregate PUT attempt cap for this run")
+    parser.add_argument(
+        "--workers", type=int, default=1, help="parallel PUT threads per region (default 1)"
+    )
     parser.add_argument("--full-rewrite", action="store_true", help="republish all current objects")
     args = parser.parse_args(argv)
     if args.trial and (not args.region or len(args.region) != 1 or args.region[0] not in PILOTS):
@@ -154,6 +157,7 @@ def main(argv: list[str] | None = None) -> int:
             ceiling=args.ceiling,
             max_writes=args.max_writes,
             report=report,
+            workers=args.workers,
         )
     except (PublishError, ValueError) as exc:
         print(f"Publish stopped: {exc}", file=sys.stderr)

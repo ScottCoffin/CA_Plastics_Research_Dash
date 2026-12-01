@@ -7,8 +7,10 @@ import json
 import os
 import re
 import tempfile
+import threading
 import time
 from collections.abc import Callable, Iterator, Mapping, Sequence
+from concurrent.futures import ThreadPoolExecutor
 from contextlib import contextmanager, nullcontext
 from dataclasses import dataclass
 from datetime import UTC, datetime
@@ -424,8 +426,15 @@ def publish_many(
     max_writes: int | None = None,
     report: Callable[[PublishTarget, PublishPlan], None] = lambda target, plan: None,
     clock: Callable[[], datetime] = utc_now,
+    workers: int = 1,
 ) -> tuple[PublishPlan, ...]:
-    """Preflight every target before any PUT and charge attempts to one shared counter."""
+    """Preflight every target before any PUT and charge attempts to one shared counter.
+
+    ``workers`` > 1 uploads a target's shards in parallel threads (the counter is charged under a
+    lock); the manifest is still written last, only after every shard succeeded.
+    """
+    if workers < 1:
+        raise ValueError("workers must be at least 1")
     if apply and any(target.client is None for target in targets):
         raise PublishError("R2 credentials are required for upload.")
     with _publish_lock(counter) if apply else nullcontext():
@@ -441,14 +450,28 @@ def publish_many(
                 if plan.write_count:
                     budget.preflight(plan.write_count)
                     _atomic_write(pending, marker.encode("ascii"))
-                    for key in plan.shards:
+                    lock = threading.Lock()
+
+                    def charge() -> None:
+                        with lock:
+                            budget.reserve_attempt()
+
+                    def put_shard(key: str, target: PublishTarget = target) -> None:
                         body = (target.folder / key).read_bytes()
                         info = target.manifest.objects[key]
                         if len(body) != info.bytes or sha256(body).hexdigest() != info.sha256:
                             raise PublishError(
                                 "A local shard differs from the manifest. Rebuild the shards."
                             )
-                        client.put(key, body, budget.reserve_attempt)
+                        target.client.put(key, body, charge)  # type: ignore[union-attr]
+
+                    if workers == 1:
+                        for key in plan.shards:
+                            put_shard(key)
+                    else:
+                        with ThreadPoolExecutor(max_workers=workers) as pool:
+                            # list() re-raises the first failure; the manifest is then not written.
+                            list(pool.map(put_shard, plan.shards))
                     client.put(MANIFEST_KEY, target.manifest.body, budget.reserve_attempt)
                 pending.unlink(missing_ok=True)
         return tuple(plan for plan, _, _ in ready)
