@@ -38,16 +38,36 @@ export {
   minimumBox, nextActive, placeRows, searchPlaces, wheelFactor, wheelZooms, zoomView,
 } from "./world_map.js";
 
+// Listed regions (regions.json, schema regions-v1) keyed by ISO2. California's entry is "US-CA", so it never
+// matches the US country here and keeps its own panel.
+const REGIONS_SCHEMA = "regions-v1";
+export function regionsByIso(payload) {
+  const byIso = new Map();
+  if (payload?.schema_version !== REGIONS_SCHEMA || !Array.isArray(payload.regions)) return byIso;
+  for (const r of payload.regions) if (r?.iso && r.slug) byIso.set(r.iso, r);
+  return byIso;
+}
+// The region pages a listed country links to: [label, route] in menu order (region_templates/routes.json).
+export const REGION_PAGE_LINKS = Object.freeze([["Overview", ""], ["Evidence", "evidence"], ["Authors", "authors"], ["Institutions", "institutions"], ["Network", "network"]]);
+// A region page URL under the site root (siteRoot), never a hard-coded host.
+export function regionPageUrl(slug, route = "", root = siteRoot()) {
+  const folder = String(slug).replace(/[^a-z0-9_-]/g, "");
+  return new URL(route ? `${folder}/${route}` : `${folder}/`, root).href;
+}
+
 export async function mountExplore(root) {
-  const [response, placesResponse, worldResponse] = await Promise.all([
+  const [response, placesResponse, worldResponse, regionsResponse] = await Promise.all([
     fetch(globalDataUrl("explore.json"), {cache: "no-cache"}),
     fetch(globalDataUrl("places.json"), {cache: "no-cache"}).catch(() => null),
     fetch(new URL("assets/world/world.json", siteRoot()), {cache: "no-cache"}).catch(() => null),
+    fetch(globalDataUrl("regions.json"), {cache: "no-cache"}).catch(() => null),
   ]);
   if (!response.ok) throw new Error(`explore.json returned HTTP ${response.status}`);
   const D = await response.json();
   // places.json is optional: without it the search falls back to the countries in explore.json.
   const PLACES = placesResponse?.ok ? await placesResponse.json().catch(() => null) : null;
+  // regions.json is optional: without it every country gets the plain rollout note.
+  const REGION_BY_ISO = regionsByIso(regionsResponse?.ok ? await regionsResponse.json().catch(() => null) : null);
   const PLACE_ROWS = placeRows(PLACES);
   const PLACE_GEO = Object.fromEntries(PLACE_ROWS.filter((r) => r.kind === "country").map((r) => [r.iso, r.geom]));
   const PLACE_NAME = Object.fromEntries(PLACE_ROWS.filter((r) => r.kind === "country").map((r) => [r.iso, r.name]));
@@ -595,7 +615,18 @@ export async function mountExplore(root) {
       return link && i.iso ? `<button type="button" class="hb" data-iso="${i.iso}">${inner}</button>` : `<div class="hb">${inner}</div>`;
     }).join("");
   }
+  // A listed country (regions.json) links to its region pages; an unlisted country gets the rollout note.
+  function regionNotice(region) {
+    const name = esc(region.name);
+    const links = REGION_PAGE_LINKS.map(([label, route]) => `<a class="btn" href="${regionPageUrl(region.slug, route)}">${label}</a>`).join("");
+    return `<div class="notice region-links"><p><b>Open the ${name} region page.</b> It has <span class="m">${fmt(region.works)}</span> works, <span class="m">${fmt(region.authors)}</span> authors and <span class="m">${fmt(region.institutions)}</span> institutions.</p><nav class="row2" aria-label="${name} region pages">${links}</nav></div>`;
+  }
   function previewNotice(what) {
+    if (scope.kind === "country") {
+      const region = REGION_BY_ISO.get(scope.iso);
+      if (region) return regionNotice(region);
+      return `<div class="notice"><p><b>${what} for ${esc(scopeName())} are not ready yet.</b> This country's page is coming with the rollout.</p></div>`;
+    }
     return `<div class="notice"><p><b>${what} for ${esc(scopeName())} arrive with the global build.</b> This preview carries full profiles for three countries.</p><div class="row2">${PREVIEW.map((i) => `<button type="button" class="btn" data-go="${i}">${C[i].name}</button>`).join("")}</div></div>`;
   }
   function wireGo(el) { el.querySelectorAll("[data-go]").forEach((b) => b.addEventListener("click", () => go({kind: "country", iso: b.dataset.go}))); el.querySelectorAll("button.hb[data-iso]").forEach((b) => b.addEventListener("click", () => go({kind: "country", iso: b.dataset.iso}))); }
@@ -615,9 +646,16 @@ export async function mountExplore(root) {
     if (countryFile === undefined) loadCountryFile().then(() => { if (el.isConnected && tab === "countries" && scope.kind === "country") overview(el); });
     const series = countryFile ? countrySeries(countryFile, scope.iso) : null;
     const c = C[scope.iso], s = S[scope.iso], partners = partnersOf(scope.iso), at = ATLAS[scope.iso];
-    const atlas = at ? (at.status === "live"
+    const region = REGION_BY_ISO.get(scope.iso);
+    // A listed region page replaces the "in preparation" box (Norway is listed). The United States shows its own
+    // region page and keeps the California box, since California is a live region inside it.
+    const liveBox = at?.status === "live"
       ? `<a class="atlasbox" href="${at.href}"><i class="sw live"></i><span><b>California has a live region page.</b><small>Authors, institutions, monitoring, funding and policy, rebuilt daily · <span class="m">${fmt(at.works)}</span> works</small></span><span class="go">Open region page ${ARROW}</span></a>`
-      : `<a class="atlasbox prep" href="${at.href}"><i class="sw prep"></i><span><b>A Norway region page is in preparation.</b><small>Local researchers check institutions, monitoring and policy before it goes live.</small></span><span class="go quiet">Help build it ${ARROW}</span></a>`) : "";
+      : "";
+    const prepBox = at && at.status !== "live" && !region
+      ? `<a class="atlasbox prep" href="${at.href}"><i class="sw prep"></i><span><b>A Norway region page is in preparation.</b><small>Local researchers check institutions, monitoring and policy before it goes live.</small></span><span class="go quiet">Help build it ${ARROW}</span></a>`
+      : "";
+    const atlas = (region ? regionNotice(region) : "") + liveBox + prepBox;
     // Yearly counts: the countries.json series when the country is in the file (the same series as the Trend
     // tab); otherwise the fixed-seed sample, labelled as a sample.
     const ovSeries = series ? [...series.rows, ...(series.partial ? [series.partial] : [])] : null;

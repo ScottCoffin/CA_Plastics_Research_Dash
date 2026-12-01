@@ -250,6 +250,7 @@ html:has(.gx) { scroll-padding-top: calc(60px + 52px + 12px); } /* header 60px, 
 .gx .notice p { margin: 0; color: var(--pv-ink-2); }
 .gx .notice b { color: var(--pv-ink); font-weight: 500; }
 .gx .notice .row2 { display: flex; flex-wrap: wrap; gap: 8px; }
+.gx .notice .row2 a.btn { text-decoration: none; color: var(--pv-ink); }
 
 /* Charts */
 .gx .chart { position: relative; }
