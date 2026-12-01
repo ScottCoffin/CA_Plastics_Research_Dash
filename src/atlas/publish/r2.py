@@ -306,7 +306,16 @@ def _atomic_write(path: Path, data: bytes) -> None:
         stream.flush()
         os.fsync(stream.fileno())
     try:
-        temporary.replace(path)
+        # On Windows a reader that has the target open (for example a progress check of the
+        # write counter) makes replace() fail briefly with PermissionError; retry a few times.
+        for attempt in range(6):
+            try:
+                temporary.replace(path)
+                break
+            except PermissionError:
+                if attempt == 5:
+                    raise
+                time.sleep(0.05 * 2**attempt)
     finally:
         temporary.unlink(missing_ok=True)
 

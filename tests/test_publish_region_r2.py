@@ -140,3 +140,22 @@ def test_parallel_workers_put_every_shard_then_the_manifest_last(tmp_path):
     assert json.loads(counter.read_bytes()) == {"2026-11": plan.write_count}
     with pytest.raises(ValueError):
         r2.publish_many([target], counter, apply=False, workers=0)
+
+
+def test_atomic_write_retries_a_briefly_locked_target(tmp_path, monkeypatch):
+    target = tmp_path / "r2_writes.json"
+    target.write_text("{}", encoding="utf-8")
+    real_replace = Path.replace
+    calls = {"n": 0}
+
+    def flaky_replace(self, other):
+        calls["n"] += 1
+        if calls["n"] < 3:
+            raise PermissionError("locked by a reader")
+        return real_replace(self, other)
+
+    monkeypatch.setattr(Path, "replace", flaky_replace)
+    monkeypatch.setattr(r2.time, "sleep", lambda seconds: None)
+    r2._atomic_write(target, b'{"2026-12": 1}')
+    assert target.read_bytes() == b'{"2026-12": 1}'
+    assert calls["n"] == 3
