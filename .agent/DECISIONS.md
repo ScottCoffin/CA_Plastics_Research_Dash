@@ -1008,3 +1008,9 @@ The optional public name correction uses the stable group ID and goes through th
 - H71: California before/after visuals approved; SITE-HARMONIZE slice 35 closed with the committed GP-1 contract unchanged.
 - Network round 4 (owner): the global viewer must keep California's re-draw-on-current-view, full screen and node dragging; author search must work in the community view; Focus must show which communities co-authors belong to; greyed nodes must never cover highlighted ones; the global layout must show heterogeneous, interconnected clusters, not uniform circles.
 - Tooling: "use whatever tools necessary to do this work right. install whatever software/packages you need. don't compromise." Installing pinned packages for quality is pre-authorized; record each in pyproject/package.json or a tools README and here.
+
+## ADR-ALERTS-GLOBAL-DESIGN-2026-11-30
+
+Status: accepted (owner H69, 2026-11-30).
+
+The global "Get updates" design in `docs/ALERTS_GLOBAL_DESIGN.md` (prototype `.impeccable/sketches/alerts.html`) is approved, with section 10 decisions 1-7 as recorded there and the recommended defaults for 8 (journal screening off by default; optional minimum OpenAlex two-year mean citedness, suggested 1.0; works with no metric stay eligible unless their journal is excluded; up to 20 excluded journals) and 9 (abstract excerpts up to 80 words and 1,200 UTF-8 bytes with a Read more link). ALERTS-GLOBAL is built in the section 9 slices.

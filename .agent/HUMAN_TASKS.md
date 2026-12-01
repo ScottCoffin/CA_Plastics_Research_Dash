@@ -24,12 +24,6 @@ Last updated: 2026-11-29.
 
 ### H43 is done (2026-11-25): OpenAlex keys added to this machine's `.env`; `gh auth login` done.
 
-### H69. Review the revised "Get updates" design (ALERTS-GLOBAL, about 10 minutes)
-Your 2026-11-29 feedback is applied by Codex Sol: whole-world places with a drill-down map and a search picker, the heading "Stay informed with custom research alerts" aligned with the two cards, condensed topic chips with "Show more topics", the email box and button on one row, the sample email collapsed, abstracts (up to 80 words) and a weekly summary in each email, and journal screening (exclude up to 20 journals by name, or an optional minimum OpenAlex citedness, suggested 1.0; off by default; works with no metric are kept).
-1. Open the prototype: from the repo folder run `py -3.14 -m http.server 8890 --bind 127.0.0.1`, then visit http://127.0.0.1:8890/.impeccable/sketches/alerts.html (desktop and phone width).
-2. Read `docs/ALERTS_GLOBAL_DESIGN.md` section 10 (the new journal-screen and abstract decisions have recommended defaults).
-3. Reply **"H69 approved"**, or list what to change.
-
 ### H64. Decide on the LLM tagging pilot (deferred by the owner 2026-11-26: no budget yet; ask again when a budget exists)
 You asked what it would cost for an inexpensive LLM with web search to fill in the community groups. Findings: `docs/GROUP_LLM_ENRICHMENT.md` (all 2,673 groups about $60-$130; a 100-group pilot about $10-$25). The pilot can only start once ambassadors have tagged about 100 groups, but the decisions can be made now. Reply in one line, for example **"H64: pilot OK, $50 cap, Gemini paid tier, suggestions only, ambassadors check quotes, gold 100"**, or change any part:
 1. Spend cap for the pilot (suggested $50) and the provider to test first (suggested Gemini Flash-Lite on the paid tier, so prompts are not used for Google training).
@@ -253,6 +247,7 @@ leak-check works wait for S5.7.
 
 ## Done
 
+- H69 (2026-11-30): owner approved the revised Get updates design (prototype `.impeccable/sketches/alerts.html`, `docs/ALERTS_GLOBAL_DESIGN.md`) including the recommended defaults for section 10 items 8 (journal screen off by default, optional 1.0 citedness suggestion, unknown values kept) and 9 (abstracts up to 80 words / 1,200 bytes with Read more). ALERTS-GLOBAL build is eligible per section 9.
 - H75 (2026-11-29): owner approved the scope-shell prototype with conditions: every scope keeps California's interconnectivity (authors and institutions link to full profiles, work tags clickable), the Authors page keeps the full California design (filters, sorting, tags, drawer), fix the evidence-table year overflow. EM-SCOPE-3 phase 1 started.
 - H74 (2026-11-29): owner approved the defaults; items 6-7 applied (story captions now "Region pages zoom in..." and "California and dozens of countries are live; every country is on the way."; ambassador terms say Plastiverse Live / evidence map).
 - H71 (2026-11-29): owner approved the California before/after visuals; GP-1 candidate differed only where intended (Institutions paged: 144 articles vs 171, min 136; text lengths), so the committed contract stays and the approved shots are the visual baseline (SITE-HARMONIZE slice 35 done).
