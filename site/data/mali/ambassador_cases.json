@@ -1,0 +1,241 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T04:29:31Z",
+  "region": "mali",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 10,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 10,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-f335d11dc087",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mali?",
+      "evidence": {
+        "institution_id": "I1306099058",
+        "institution_name": "Geological Survey of Slovenia",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"mali\""
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6309179ba3a1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mali?",
+      "evidence": {
+        "institution_id": "I68618741",
+        "institution_name": "Polytechnic University of Bari",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"mali\""
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3a6b3f63c51a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mali?",
+      "evidence": {
+        "institution_id": "I4210140619",
+        "institution_name": "National Institute of Biology",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"mali\""
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f9efc80cee84",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mali?",
+      "evidence": {
+        "institution_id": "I4210109136",
+        "institution_name": "International Crops Research Institute for the Semi-Arid Tropics",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Mali\"",
+          "author country ML"
+        ],
+        "affiliation_examples": [
+          "International Crops Research Institute for the Semi-Arid Tropics (ICRISAT), Bamako, Mali"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-eee4ce78451b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mali?",
+      "evidence": {
+        "institution_id": "I157169809",
+        "institution_name": "University of Sciences and Technology Houari Boumediene",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mali\"",
+          "author country ML"
+        ],
+        "affiliation_examples": [
+          "African Membrane Society (AMSIC), Ecole Nationale d’Ingénieurs du Mali Abderhamane Baba Touré, Bamako, Mali",
+          "University of Sciences and Technology Houari Boumediene, Algiers, Algeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b9318ed7caee",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mali?",
+      "evidence": {
+        "institution_id": "I4210100735",
+        "institution_name": "West African Science Service Centre on Climate Change and Adapted Land Use",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mali\""
+        ],
+        "affiliation_examples": [
+          "West African Science Service Centre on Climate Change and Adapted Land Use, Bamako, Mali"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8c991283db5f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mali?",
+      "evidence": {
+        "institution_id": "I4210107488",
+        "institution_name": "International Institute for Water and Environmental Engineering",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mali\"",
+          "author country ML"
+        ],
+        "affiliation_examples": [
+          "African Membrane Society (AMSIC), Ecole Nationale d’Ingénieurs du Mali Abderhamane Baba Touré, Bamako, Mali",
+          "Laboratoire Eaux Hydro-Systèmes et Agriculture (LEHSA), Institut International d’ingénierie de l’Eau et de l’Environnement (2iE), Ouagadougou, Burkina Faso"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d5b325ad1d8c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mali?",
+      "evidence": {
+        "institution_id": "I68916915",
+        "institution_name": "University of Gabès",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mali\"",
+          "author country ML"
+        ],
+        "affiliation_examples": [
+          "African Membrane Society (AMSIC), Ecole Nationale d’Ingénieurs du Mali Abderhamane Baba Touré, Bamako, Mali",
+          "Research Unit Advanced Materials, Applied Mechanics, Innovative Processes and Environment (UR22ES04), Higher Institute of Applied Sciences and Technology of Gab"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-427247fdd06b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mali?",
+      "evidence": {
+        "institution_id": "I4210163774",
+        "institution_name": "International Crops Research Institute for the Semi-Arid Tropics",
+        "works": 1,
+        "signals": [
+          "author country ML"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-082118944bb4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mali?",
+      "evidence": {
+        "institution_id": "I79619799",
+        "institution_name": "University of Birmingham",
+        "works": 1,
+        "signals": [
+          "author country ML"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

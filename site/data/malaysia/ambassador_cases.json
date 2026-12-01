@@ -1,0 +1,4988 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T04:25:43Z",
+  "region": "malaysia",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 274,
+    "institution_type": 0,
+    "local_language_relevance": 5,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 200,
+    "institution_type": 0,
+    "local_language_relevance": 5,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-546bb9f840c0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I205133468",
+        "institution_name": "Universitas Airlangga",
+        "works": 58,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Department of Aquaculture, Faculty of Fisheries and Marine Science, Airlangga University. Jl. Mulyosari, Surabaya 60113, East Java, Indonesia",
+          "Department of Aquaculture, Faculty of Fisheries and Marine, Universitas Airlangga, Surabaya, Indonesia",
+          "Department of Biology , Faculty of Science and Technology , University of Airlangga , Indonesia;"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9b2ccdaee159",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I4387154144",
+        "institution_name": "National Research and Innovation Agency",
+        "works": 56,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Advanced Engineering Materials and Composites Research Centre (AEMC), Department of Mechanical and Manufacturing Engineering, Universiti Putra Malaysia, UPM, Se",
+          "Environmental Engineering Program, Department of Civil and Construction Engineering, Faculty of Engineering and Science, Curtin University Malaysia, CDT 250, Mi",
+          "Research Center for Biomass and Bioproduct, National Research and Innovation Agency (BRIN), Cibinong Bogor, Jawa Barat, 16911, Indonesia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-aa3c593308dd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I205640436",
+        "institution_name": "Curtin University",
+        "works": 50,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Centre of New and Sustainable Energy Research and Ventures (CoNSERV), Curtin University Malaysia Lot 13149, Block 5 Kuala Baram Land District, CDT 250, Miri, Sa",
+          "Centre of New and Sustainable Energy Research and Ventures (CoNSERV), Curtin University Malaysia, CDT 250, 98009, Miri, Sarawak, Malaysia",
+          "Department of Applied Geology, Curtin University Malaysia Miri, Sarawak, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f386b00a0fde",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I85461943",
+        "institution_name": "Saveetha University",
+        "works": 43,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "BIOSES Research Interest Group, Faculty of Science and Marine Environment, Universiti Malaysia Terengganu, 21030, Kuala Nerus, Malaysia",
+          "Center for Global Health Research (CGHR), Saveetha Medical College, Saveetha Institute of Medical and Technical Sciences (SIMATS), Saveetha University, Chennai,",
+          "Center for Global Health Research, Saveetha Medical College and Hospital, Saveetha Institute of Medical and Technical Sciences (SIMATS), Thandalam, Chennai, Tam"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-85f379437fef",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I28022161",
+        "institution_name": "King Saud University",
+        "works": 34,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Chemistry Department, College of Science, King Saud University, Riyadh, 11451, Saudi Arabia",
+          "Faculty of Science and Technology, School of Applied Physics, University Kebangsaan Malaysia, 43600 Bangi, Selangor Malaysia",
+          "International Research Centre of Nanotechnology for Himalayan Sustainability (IRCNHS), Shoolini University, Solan, Himachal Pradesh 173212 India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dc71780c7e47",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I165932596",
+        "institution_name": "National University of Singapore",
+        "works": 33,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Asia Research Institute, National University of Singapore, Singapore",
+          "BioProcess Engineering and Research Centre, Department of Chemical Engineering, School of Engineering, University of San Carlos, Cebu City 6000, Philippines",
+          "Centre for Research in Biotechnology for Agriculture (CEBAR), University of Malaya, 50603 Kuala Lumpur, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7750a7031565",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I142263535",
+        "institution_name": "University of Nottingham",
+        "works": 32,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Chemical and Environmental Engineering, The University of Nottingham, 43500, Malaysia",
+          "College of Materials and Chemical Engineering, Heilongjiang Institute of Technology, Harbin, 150050, People's Republic of China",
+          "College of Materials and Chemical Engineering, Heilongjiang Institute of Technology, Harbin, 150050, People's Republic of China; Department of Chemical and Envi"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-02a94c3804b0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I11855966",
+        "institution_name": "Diponegoro University",
+        "works": 28,
+        "signals": [
+          "affiliation mentions \"Malaysia\""
+        ],
+        "affiliation_examples": [
+          "Department of Oceanography, Faculty of Fisheries and Marine Science, Diponegoro University, Semarang 50275, Indonesia",
+          "Department of Oceanography, Faculty of Fisheries and Marine Science, Universitas Diponegoro, Semarang 50275, Indonesia",
+          "Environmental Engineering Program, Faculty of Engineering and Science, Curtin University Malaysia, CDT 250 Miri, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d341f3e4d8a9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I177055848",
+        "institution_name": "University of Brawijaya",
+        "works": 25,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Brawijaya University, Department of Environment, Malaysia",
+          "Department Aquatic Resources Management, Faculty of Fisheries and Marine Science Universitas Brawijaya Malang East Java Indonesia",
+          "Department of Allied Sciences, School of Health Sciences and Technology, UPES, Dehradun, 248007, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bb0148235f14",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I29617571",
+        "institution_name": "University of Indonesia",
+        "works": 25,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Departemen Teknik Kimia, Fakultas Teknik, Universitas Indonesia, Jalan Prof. Dr. Sudjono D. Pusponegoro, Kampus UI, Depok, Jawa Barat, 16424, Indonesia",
+          "Department of Chemical Engineering, Faculty of Engineering and Science, Curtin University Malaysia, CDT 250, 98009, Miri, Sarawak, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-49bff7f97769",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I158708052",
+        "institution_name": "Chulalongkorn University",
+        "works": 24,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Agro-Biotechnology Institute, National Institute of Biotechnology Malaysia (NIBM), 43400 Serdang, Selangor, Malaysia",
+          "Centre for Advance Composite Materials (CACM), Faculty of Engineering, Universiti Teknologi Malaysia, Johor Bahru, 81310, Malaysia",
+          "Chulalongkorn Centre of Excellence for Parkinson’s Disease & Related Disorders, Department of Medicine, Faculty of Medicine, Chulalongkorn University and King C"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5648c4ea1fb4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I315729180",
+        "institution_name": "Noakhali Science and Technology University",
+        "works": 24,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Department of Fisheries and Marine Science, Faculty of Science, Noakhali Science and Technology University, Noakhali, Bangladesh",
+          "Department of Fisheries and Marine Science, Noakhali Science and Technology University, Noakhali 3814, Bangladesh",
+          "Department of Fisheries and Marine Science, Noakhali Science and Technology University, Noakhali, 3814, Bangladesh"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-95ce56836bba",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I191208505",
+        "institution_name": "Xiamen University",
+        "works": 23,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Center of Excellence for NaNo Energy & Catalysis Technology (CONNECT) Xiamen University Malaysia Selangor Darul Ehsan 43900 Malaysia",
+          "Center of Excellence for NaNo Energy & Catalysis Technology (CONNECT) Xiamen University Malaysia Selangor Darul Ehsan Malaysia",
+          "Center of Excellence for NaNo Energy & Catalysis Technology (CONNECT) Xiamen University Malaysia Sepang Selangor Darul Ehsan 43900 Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dcea966a5bac",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I131868736",
+        "institution_name": "Prince of Songkla University",
+        "works": 20,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "ALÖKI Kft. , Budapest , Hungary",
+          "Centre for River and Coastal Engineering (CRCE), Universiti Teknologi Malaysia (UTM), 81310 Johor Bahru, Malaysia",
+          "Coastal Oceanography and Climate Change Research Center Prince of Songkla University Songkhla 90110 Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c569a1467a1e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I189462010",
+        "institution_name": "Universiti Brunei Darussalam",
+        "works": 20,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Department of Fisheries and Marine Science, Noakhali Science and Technology University, Noakhali-3814, Bangladesh",
+          "East Coast Environmental Research Institute, Universiti Sultan Zainal Abidin, Gong Badak Campus, 21300, Kuala Nerus, Terengganu Darul Iman, Malaysia",
+          "Environmental and Life Sciences Programme, Faculty of Science, Universiti Brunei Darussalam, Jalan Tungku Link, Gadong, BE1410, Brunei Darussalam"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2573085c788c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I166843116",
+        "institution_name": "Institut Teknologi Sepuluh Nopember",
+        "works": 19,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical and Bioprocess Engineering, Faculty of Engineering and Built Environment, Universiti Kebangsaan Malaysia, 43600 UKM Bangi, Selangor, Mala",
+          "Department of Environmental Engineering, Faculty of Civil, Environmental and Geo Engineering, Institut Teknologi Sepuluh Nopember, Kampus ITS Keputih, Sukolilo,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ec8950db33fe",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I11701301",
+        "institution_name": "Griffith University",
+        "works": 18,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Department of Fisheries and Marine Science, Faculty of Science, Noakhali Science and Technology University, Noakhali, Bangladesh",
+          "Department of Fisheries and Marine Science, Noakhali Science and Technology University, Noakhali 3814, Bangladesh",
+          "Department of Fisheries and Marine Science, Noakhali Science and Technology University, Noakhali, 3814, Bangladesh"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6855181b6c64",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I82952536",
+        "institution_name": "King Khalid University",
+        "works": 18,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, College of Engineering, King Khalid University, 61411, Abha, Kingdom of Saudi Arabia",
+          "Faculty of Science and Technology, School of Applied Physics, University Kebangsaan Malaysia, 43600 Bangi, Selangor Malaysia",
+          "Research Laboratory of Processes, Energetics, Environment and Electrical Systems, National School of Engineers, Gabes University, 6072 Gabes, Tunisia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-617b728de940",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I101407740",
+        "institution_name": "Chandigarh University",
+        "works": 17,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Automotive Development Centre (ADC), Institute for Vehicle Systems and Engineering (IVeSE), Universiti Teknologi Malaysia (UTM), Johor Bahru 81310, Johor, Malay",
+          "Department of Biotechnology, University Centre for Research and Development, Chandigarh University, India",
+          "Department of Chemistry, University Centre for Research and Development, Chandigarh University, Gharuan, Mohali, Punjab, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-724ca490ebfc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I56590836",
+        "institution_name": "Monash University",
+        "works": 17,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Chemical Engineering Department, Monash University, 3180 Victoria, Australia",
+          "Jeffrey Cheah School of Medicine & Health Sciences, Monash University, No. 3 Jalan Masjid Abu Bakar, Johor Bahru 80100, Malaysia",
+          "Multidisciplinary Platform of Advanced Engineering, Chemical Engineering Discipline, School of Engineering, Monash University, Jalan Lagoon Selatan, Bandar Sunw"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e7b26209a8ee",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I99908691",
+        "institution_name": "Yuan Ze University",
+        "works": 16,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Centre for Research and Graduate Studies, University of Cyberjaya, Persiaran Bestari, 63000, Cyberjaya, Selangor, Malaysia",
+          "Department of Biotechnology, Saveetha School of Engineering, Saveetha Institute of Medical and Technical Sciences, Chennai, 602105, India",
+          "Department of Chemical Engineering and Materials Science, Yuan Ze University, Taoyuan, Taiwan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-674710c0f943",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I46529539",
+        "institution_name": "Chinese Academy of Fishery Sciences",
+        "works": 15,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Heilongjiang River Fisheries Research Institute, Chinese Academy of Fishery Science, Harbin, China",
+          "Higher Institution Centre of Excellence (HICOE), Institute of Tropical Aquaculture and Fisheries, Universiti Malaysia Terengganu, Kuala Nerus, Terengganu, Malay"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-819c59389cc9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I82951845",
+        "institution_name": "RMIT University",
+        "works": 15,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Civil and Infrastructure Engineering, RMIT University, Melbourne, Australia",
+          "Civil and Infrastructure Engineering, Royal Melbourne Institute of Technology (RMIT) University, 376-392 Swanston St., Melbourne, VIC, 3000, Australia",
+          "Faculty of Civil Engineering Technology, Universiti Malaysia Perlis (UniMAP), Perlis, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-28c61257dcf7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I894293524",
+        "institution_name": "University of Chittagong",
+        "works": 15,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Centre for Environment and Sustainability, Presidency Education, Chittagong, 420, Bangladesh",
+          "Faculty of Fisheries and Food Science, Universiti Malaysia Terengganu, Terengganu, 21030, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b6d1224c9585",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I254887060",
+        "institution_name": "Universitas Sumatera Utara",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Department of Physics, Universitas Sumatera Utara, Medan, 20155, Indonesia",
+          "School of Chemical Sciences, Universiti Sains Malaysia, 11800, Pulau Pinang, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-021fdc1f3027",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I172675005",
+        "institution_name": "Nanyang Technological University",
+        "works": 13,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "College of Advanced Interdisciplinary Science and Technology, Henan University of Technology, 100 Lianhua Street, Zhengzhou 450001, China",
+          "Faculty of Science and Marine Environment, Universiti Malaysia Terengganu, 21030 Kuala Nerus, Terengganu, Malaysia",
+          "Multidisciplinary Platform of Advanced Engineering, Department of Chemical Engineering, School of Engineering, Monash University Malaysia, Jalan Lagoon Selatan,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f6d0fa0d521f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I197347611",
+        "institution_name": "Korea University",
+        "works": 13,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Applied Physics Radiation Technologies Group, CCDCU, Faculty of Engineering and Technology, Sunway University, Bandar Sunway, Selangor, 47500, Malaysia",
+          "Center for Population Health (CePH), Department of Social and Preventive Medicine, Faculty of Medicine, Universiti Malaya, Kuala Lumpur 50603, Malaysia; Departm",
+          "Center for Population Health (CePH), Department of Social and Preventive Medicine, Faculty of Medicine, Universiti Malaya, Kuala Lumpur, 50603, Malaysia; Depart"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-77977a7f0549",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I211433327",
+        "institution_name": "Ministry of Natural Resources",
+        "works": 13,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Institute for Advanced Studies, Universiti Malaya, Federal Territory of Kuala Lumpur, 50603 Kuala Lumpur, Malaysia",
+          "Third Institute of Oceanography, Ministry of Natural Resources, Xiamen 361005, PR China",
+          "Third Institute of Oceanography, Ministry of Natural Resources, Xiamen 361005, PR China; Institute for Advanced Studies, Universiti Malaya, Federal Territory of"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4bae70603ef0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I55892964",
+        "institution_name": "Andalas University",
+        "works": 13,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Cluster of Green Biopolymer, Coatings & Packaging, School of Industrial Technology, Universiti Sains Malaysia, Minden, Pulau Pinang, Malaysia",
+          "Division of Bioresource Technology, School of Industrial Technology, Universiti Sains Malaysia, Gelugor, Malaysia",
+          "Research Collaboration Center for Nanocellulose, BRIN-Andalas University, Padang, Indonesia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9523dcea27a2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I5847235",
+        "institution_name": "University of Petroleum and Energy Studies",
+        "works": 13,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Department of Allied Sciences, School of Health Sciences and Technology, UPES, Dehradun, 248007, India",
+          "Department of Mechanical Engineering, Faculty of Engineering, Brawijaya University, MT Haryono 167, Malang, 65145, Indonesia",
+          "Higher Institution Centre of Excellence (HICoE), Institute of Tropical Aquaculture and Fisheries (AKUATROP), Universiti Malaysia Terengganu, 21030, Kuala Nerus,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-37c3737431a9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I114017466",
+        "institution_name": "University of Technology Sydney",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Australian Research Centre in Complementary and Integrative Medicine, Faculty of Health, University of Technology Sydney, P.O. Box 123, Ultimo, NSW 2007, Austra",
+          "Graduate Institute of Cancer Biology and Drug Discovery, College of Medical Science and Technology, Taipei Medical University, 12F, Teaching & Research Building",
+          "School of Civil and Environmental Engineering, Faculty of Engineering and Information Technology, University of Technology Sydney, Sydney, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a187deeca0f8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I176601375",
+        "institution_name": "Khalifa University of Science and Technology",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Center for Separation Science & Technology (CSST), Department of Chemical Engineering, Faculty of Engineering, University of Malaya, Kuala Lumpur, Malaysia",
+          "Department of Chemical Engineering, Khalifa University, Abu Dhabi, United Arab Emirates",
+          "Department of Chemical Engineering, Khalifa University, P.O. Box 127788, Abu Dhabi, United Arab Emirates"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bb24ce1c8763",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I65837984",
+        "institution_name": "Kobe University",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Department of Biology, Faculty of Science, Universiti Putra Malaysia, UPM Serdang, Serdang 43400, Selangor, Malaysia",
+          "Graduate School of Maritime Sciences, Kobe University, Fukaeminami-machi, Higashinada-ku, Kobe 658-0022, Japan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-66333cafe169",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I74319210",
+        "institution_name": "Chitkara University",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Centre of Research Impact and Outcome, Chitkara University Institute of Engineering and Technology, Chitkara University, Punjab, 140401, India",
+          "Manipal Institute of Technology, Manipal Academy of Higher Education, Manipal, 576104, Karnataka, India",
+          "Sunway Centre for Electrochemical Energy and Sustainable Technology (SCEEST), School of Engineering and Technology, Sunway University, No. 5 Jalan Universiti, B"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a750c4e0dee3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I151221077",
+        "institution_name": "Chung Yuan Christian University",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Advanced Environmental Ultra Research Laboratory (ADVENTURE) & Department of Environmental Engineering , Chung Yuan Christian University , Taoyuan 320314 , Taiw",
+          "Advanced Environmental Ultra Research Laboratory (ADVENTURE) and Department of Environmental Engineering, Chung Yuan Christian University, Taoyuan 320314, Taiwa",
+          "Faculty of Civil Engineering Technology , Universiti Malaysia Pahang Al-Sultan Abdullah , Gambang 26300 , Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a0d84f11217b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I134085113",
+        "institution_name": "King Fahd University of Petroleum and Minerals",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Advanced Engineering Materials and Composites (AEMC) Research Centre, Department of Mechanical and Manufacturing Engineering, Universiti Putra Malaysia, 43400 U",
+          "Faculty of Electrical Engineering, Universiti Teknologi Malaysia, 81310, UTM Johor Bahru, Johor, Malaysia",
+          "Interdisciplinary Research Center for Advanced Materials, King Fahd University of Petroleum and Minerals, Dhahran 31261, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d6a9a9c3efd6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I16076960",
+        "institution_name": "COMSATS University Islamabad",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, COMSATS University Islamabad (CUI), Lahore Campus, Lahore, Punjab, 54000, Pakistan",
+          "Department of Civil Engineering, COMSATS University Islamabad, Abbottabad Campus 22060, Pakistan",
+          "Department of Civil Engineering, COMSATS University Islamabad, Abbottabad Campus, 22060, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-527d8c9c87c8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I200859690",
+        "institution_name": "Universiti Teknologi Brunei",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Institute of Biodiversity and Environmental Conservation, Universiti Malaysia Sarawak, 94300 Kota Samarahan, Sarawak, Malaysia",
+          "Institute of Biodiversity and Environmental Conservation, Universiti Malaysia Sarawak, 94300 Kota Samarahan, Sarawak, Malaysia ag The Institute of Marine Ecolog"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b99d27ca8b61",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I3130850664",
+        "institution_name": "Malikussaleh University",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, Faculty of Engineering, University of Malaya, 50603 Kuala Lumpur, Malaysia",
+          "Department of Chemical Engineering, Faculty of Engineering, University of Malikussaleh, Lhokseumawe 24351, Indonesia",
+          "Department of Marine Science, Faculty of Agriculture, Malikussaleh University, Aceh Utara, Indonesia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8eb40cb71b0b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I37574244",
+        "institution_name": "Sichuan Agricultural University",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Universiti Sains Malaysia, Minden, Penang, 11800, Malaysia; College of Animal Science and Technology, Sichuan Agricultural University, Chengdu, Sichuan, 611130,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a34b8f51926d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I69356397",
+        "institution_name": "Xi’an Jiaotong-Liverpool University",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Department of Health and Environmental Sciences, Xi'an Jiaotong-Liverpool University, Suzhou, China",
+          "School of Medical Sciences, Universiti Sains Malaysia, Kota Bharu, Malaysia",
+          "School of Medical Sciences, Universiti Sains Malaysia, Kubang Kerian, Kelantan, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cfd1793a66e2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I167027274",
+        "institution_name": "Nanjing Forestry University",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Co-Innovation Center of Efficient Processing and Utilization of Forestry Resources, College of Materials Science and Engineering, Nanjing Forestry University, N",
+          "Higher Institution Centre of Excellence (HICoE), Institute of Tropical Aquaculture and Fisheries (AKUATROP), Universiti Malaysia Terengganu, 21030, Kuala Nerus,",
+          "Higher Institution Centre of Excellence (HICoE), Institute of Tropical Aquaculture and Fisheries (AKUATROP), University Malaysia Terengganu, 21030, Kuala Nerus,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5f30c386ea9f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I28407311",
+        "institution_name": "University of Manchester",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Department of Geography, The University of Manchester, Manchester, UK",
+          "Department of Health and Human Services,\" Public Health Service, (USA: Rockville, MA 1981)",
+          "Division of Cardiovascular Sciences, Faculty of Biology, Medicine and Health, The University of Manchester, Manchester, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-78a985f146a6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I4210141426",
+        "institution_name": "Agricultural Research & Education Organization",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Biofuel Research Team (BRTeam), Karaj, Iran",
+          "Biofuel Research Team (BRTeam), Terengganu, Malaysia",
+          "Faculty of Plantation and Agrotechnology, University Technology MARA (UiTM), 40450, Shah Alam, Selangor, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-73c79719b4e1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I4750791",
+        "institution_name": "Henan Agricultural University",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Biofuel Research Team (BRTeam), Terengganu, Malaysia",
+          "Centre for Research of Innovation and Sustainable Development, University of Technology Sarawak, No. 1, Jalan Universiti, 96000, Sibu, Sarawak, Malaysia",
+          "China-UK Low Carbon College, Shanghai Jiao Tong University, Lingang, Shanghai, 201306, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ceef8d2d453e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I74801974",
+        "institution_name": "The University of Tokyo",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Atmosphere and Ocean Research Institute, The University of Tokyo, Kashiwa, Chiba, Japan",
+          "Department of Aquatic Bioscience, Graduate School of Agricultural and Life Sciences, The University of Tokyo, Yayoi, Bunkyo-ku, Tokyo 113-8657, Japan",
+          "Department of Aquatic Bioscience, Graduate School of Agricultural and Life Sciences, The University of Tokyo, Yayoi, Bunkyo-ku, Tokyo 113-8657, Japan; Faculty o"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3ee3f4f34858",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I145286018",
+        "institution_name": "SRM Institute of Science and Technology",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Department of Biotechnology, Faculty of Science and Humanities , SRM Institute of Science and Technology-Ramapuram Campus , Chennai , Tamil Nadu , India",
+          "Life Science Division, Faculty of Health and Life Sciences , INTI International University , Nilai , Malaysia",
+          "Life Science Division, Faculty of Health and Life Sciences, INTI International University, 71800, Nilai, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3970d500697f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I146620803",
+        "institution_name": "Wenzhou University",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, Khalifa University, P.O. Box 127788, Abu Dhabi, United Arab Emirates",
+          "Department of Chemical and Environmental Engineering, Faculty Science and Engineering, University of Nottingham, 43500 Semenyih, Selangor Darul Ehsan, Malaysia",
+          "Department of Chemical and Environmental Engineering, Faculty Science and Engineering, University of Nottingham, 43500 Semenyih, Selangor Darul Ehsan, Malaysia;"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-84e678b85365",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I183067930",
+        "institution_name": "Shanghai Jiao Tong University",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "China-UK Low Carbon College, Shanghai Jiao Tong University, Lingang, Shanghai, 201306, China",
+          "Pyrolysis Technology Research Group, School of Ocean Engineering, Universiti Malaysia Terengganu, 21030, Kuala Terengganu, Terengganu, Malaysia",
+          "School of Forestry, Henan Agricultural University, Zhengzhou, 450002, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2f45c26b728a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I198105771",
+        "institution_name": "Kasetsart University",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Experimental Marine Ecology Laboratory, Department of Biological Sciences, National University of Singapore, 16 Science Drive 4, 117558, Singapore",
+          "Jeffrey Sachs Centre on Sustainable Development, Sunway University, Selangor Darul Ehsan 47500, Malaysia",
+          "Omics Center for Agriculture, Bioresources, Food and Health, Kasetsart University (OmiKU), Bangkok 10900, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-79f761dac793",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I200606013",
+        "institution_name": "Daffodil International University",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Center for Global Health Research, Saveetha Medical College and Hospital, Saveetha Institute of Medical and Technical Sciences (SIMATS), Thandalam, Chennai, Tam",
+          "Centre for Applied Physics and Radiation Technologies, School of Engineering and Technology, Sunway University, 47500 Bandar Sunway, Selangor, Malaysia",
+          "Centre for Applied Physics and Radiation Technologies, School of Engineering and Technology, Sunway University, 47500 Bandar Sunway, Selangor, Malaysia; Departm"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-27cbc6d25575",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I201726411",
+        "institution_name": "United Arab Emirates University",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Chemical and Petroleum Engineering Department, College of Engineering, United Arab Emirates University (UAEU), PO Box 15551, Al Ain, United Arab Emirates",
+          "FiberStrong Pvt Ltd, INTROP, Universiti Putra Malaysia, UPM, 43400, Serdang, Selangor, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ae50a62b493d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I31746571",
+        "institution_name": "UNSW Sydney",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, Centre for Separation Science and Technology, University of Malaya, 50603, Kuala Lumpur, Malaysia",
+          "Gut Research Group, Faculty of Medicine, National University of Malaysia, Kuala Lumpur, Malaysia",
+          "School of Chemical Engineering, The University of New South Wales, Sydney, NSW, 2052, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d4f79bcb3ecb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I4387153245",
+        "institution_name": "Government College Women University Sialkot",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Department of Botany, Faculty of Natural Sciences, Government College Women University, Sialkot, Punjab, Pakistan",
+          "Department of Botany, Government College Women University Sialkot, Sialkot, Pakistan",
+          "Department of Botany, Government College Women University, Sialkot, 51310, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a22c988ee34e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I4387155854",
+        "institution_name": "Universitas Nahdlatul Ulama Surabaya",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Curtin University, Miri, Malaysia",
+          "Department of Health Sciences, Faculty of Humanities and Health Sciences, Curtin University, Miri, 98000, Malaysia",
+          "Department of Public Health, Faculty of Health, Universitas Nahdlatul Ulama Surabaya, 60237 Surabaya, Indonesia; Department of Health Sciences, Faculty of Human"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-de0892c33363",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I64952554",
+        "institution_name": "University of Sulaimani",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Department of Manufacturing and Materials Engineering, Faculty of Engineering, International Islamic University of Malaysia, Gombak 53100, Malaysia",
+          "Hameed Majid Advanced Polymeric Materials Research Lab., Department of Physics, College of Science, University of Sulaimani, Sulaimani 46001, Kurdistan Regional"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7e737abd1a41",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I76661892",
+        "institution_name": "Federal University of Technology Minna",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Centre for Research in Waste Management, Faculty of Science, University of Malaya, 50603 Kuala Lumpur, Malaysia",
+          "Centre for Research in Waste Management, Faculty of Science, University of Malaya, 50603 Kuala Lumpur, Malaysia; Department of Microbiology, Federal University",
+          "Centre for Research in Waste Management, Faculty of Science, University of Malaya, Kuala Lumpur, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f7dba436438e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I102893293",
+        "institution_name": "State University of Malang",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Faculty of Mathematics and Natural Sciences, Universitas Negeri Malang, Malang, 65145, Indonesia",
+          "Department of Chemistry, Faculty of Science and Technology, Universiti Kebangsaan Malaysia UKM Bangi, Selangor, 43600, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-aa298997e05c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I164861460",
+        "institution_name": "Manipal Academy of Higher Education",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Centre of Research Impact and Outcome, Chitkara University Institute of Engineering and Technology, Chitkara University, Punjab, 140401, India",
+          "Department of Aeronautical and Automobile Engineering, Manipal Institute of Technology, Manipal Academy of Higher Education, Manipal 576104, Karnataka, India",
+          "Department of Aerospace Engineering, Faculty of Engineering, Universiti Putra Malaysia, Serdang, 43400, Selangor, Darul Ehsan, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bd0994e661c8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I207014233",
+        "institution_name": "Kyushu Institute of Technology",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Collaborative Research Centre for Green Materials on Environmental Technology, Graduate School of Life Science and Systems Engineering, Kyushu Institute of Tech",
+          "Department of Bioprocess Technology, Faculty of Biotechnology and Biomolecular Sciences, Selangor, Malaysia",
+          "Universiti Putra Malaysia, UPM Serdang, Selangor, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9f48b46f1090",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I23923803",
+        "institution_name": "University of Exeter",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Institute of Biodiversity and Environmental Conservation, Universiti Malaysia Sarawak, 94300 Kota Samarahan, Sarawak, Malaysia",
+          "Institute of Biodiversity and Environmental Conservation, Universiti Malaysia Sarawak, 94300 Kota Samarahan, Sarawak, Malaysia ag The Institute of Marine Ecolog"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fe7710db8c3e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I25399158",
+        "institution_name": "Mahidol University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dcdb6b30736f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I2608206482",
+        "institution_name": "Universitas Ahmad Dahlan",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Department of Industrial Engineering, Universitas Ahmad Dahlan, Jalan Jendral Ahmad Yani, Bantul 55166, Indonesia",
+          "Fakulti Kejuruteraan Pembuatan, University Teknikal Malaysia Melaka, Jalan Hang Tuah Jaya Durian Tunggal, Melaka 76100, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f32b0bc4c983",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I305407034",
+        "institution_name": "Patuakhali Science and Technology University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Centre for River and Coastal Engineering (CRCE), Universiti Teknologi Malaysia (UTM), 81310 Johor Bahru, Malaysia",
+          "Department of Soil Science, Patuakhali Science and Technology University, Dumki, Patuakhali 8602, Bangladesh",
+          "Department of Soil Science, Patuakhali Science and Technology University, Dumki, Patuakhali, 8602, Bangladesh"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b62fcd7d652b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I60587646",
+        "institution_name": "Brno University of Technology",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, COMSATS University Islamabad (CUI), Lahore Campus, Lahore, Punjab, 54000, Pakistan",
+          "Faculty of Mechanical Engineering, INTI International University, Putra Nilai, 71800 Nilai, Negeri Sembilan, Malaysia",
+          "Sustainable Process Integration Laboratory, SPIL, NETME Centre, Faculty of Mechanical Engineering, Brno University of Technology, VUT Brno, Technická 2896/2, 61"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ee03992ea5af",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I84884186",
+        "institution_name": "Newcastle University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Newcastle University, Newcastle Upon Tyne, NE2 4HH, UK; Universiti Sains Malaysia, Minden, Penang, 11800, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6dbecf88c10c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I99574509",
+        "institution_name": "Bangladesh Atomic Energy Commission",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Department of Bioprocess Technology, Faculty of Biotechnology and Biomolecular Sciences, Universiti Putra Malaysia, 43400 Serdang, Selangor, Malaysia",
+          "Institute of Radiation and Polymer Technology, AERE, Bangladesh Atomic Energy Commission (BAEC)",
+          "Microbiology and Industrial Irradiation Division, Institute of Food and Radiation Biology, Bangladesh Atomic Energy Commission, Dhaka 1000, Bangladesh"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6518337e74fd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I12789410",
+        "institution_name": "Ahmadu Bello University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Ahmadu Bello University, 810107, Zaria. Nigeria",
+          "Department of Fundamental and Applied Sciences, Universiti Teknologi PETRONAS, 32610 Seri Iskandar, Perak Darul Ridzuan, Malaysia",
+          "Department of Fundamental and Applied Sciences, Universiti Teknologi PETRONAS, 32610 Seri Iskandar, Perak Darul Ridzuan, Malaysia; Department of Chemistry, Ahma"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bb014b1e024d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I142974352",
+        "institution_name": "National Sun Yat-sen University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Institute of Biodiversity and Environmental Conservation, Universiti Malaysia Sarawak, 94300 Kota Samarahan, Sarawak, Malaysia",
+          "Institute of Biodiversity and Environmental Conservation, Universiti Malaysia Sarawak, 94300 Kota Samarahan, Sarawak, Malaysia ag The Institute of Marine Ecolog"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3111519820a1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I204983213",
+        "institution_name": "Harbin Institute of Technology",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical and Environmental Engineering, Faculty of Science and Engineering, University of Nottingham Malaysia, Jalan Broga, 43500, Semenyih, Selan",
+          "State Key Laboratory of Urban Water Resources and Environment, School of Environment, Harbin Institute of Technology, Harbin 150090, P.R. China",
+          "State Key Laboratory of Urban Water Resources and Environment, School of Environment, Harbin Institute of Technology, Harbin 150090, P.R. China; Department of C"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-512167ac67d9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I57093077",
+        "institution_name": "Swinburne University of Technology",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Research Centre for Sustainable Technologies, Faculty of Engineering, Computing and Science, Swinburne University of Technology, Jalan Simpang Tiga, 93350 Kuchi"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-20cf086350a8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I7882870",
+        "institution_name": "University of Glasgow",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "(University of Glasgow),",
+          "Gut Research Group, Faculty of Medicine, Universiti Kebangsaan Malaysia, Kuala Lumpur, Malaysia",
+          "Professor of Medicine,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0b4a0f4c6069",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I87074743",
+        "institution_name": "University of the Philippines Diliman",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "The Marine Science Institute, Velasquez St., University of the Philippines, Diliman, Quezon City 1101, Philippines",
+          "The Marine Science Institute, Velasquez St., University of the Philippines, Diliman, Quezon City 1101, Philippines af Jeffrey Sachs Centre on Sustainable Develo"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-127416a265cd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I99464096",
+        "institution_name": "KU Leuven",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "BioTeC+ - Chemical and Biochemical Process Technology and Control, Department of Chemical Engineering, KU Leuven, Gebroeders De Smetstraat 1, 9000 Gent, Belgium",
+          "BioTeC+ - Chemical and Biochemical Process Technology and Control, KU Leuven, Ghent, Belgium",
+          "BioTeC+ – Chemical and Biochemical Process Technology and Control, Department of Chemical Engineering, KU Leuven, Gebroeders De Smetstraat 1, 9000 Gent, Belgium"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-91a7bed803f5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I130828816",
+        "institution_name": "University of Leeds",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Department of Mechanical Engineering, Faculty of Engineering Technology Universiti Tun Hussein Onn Malaysia 84600 Pagoh, Muar Johor Malaysia",
+          "School of Design University of Leeds Leeds LS2 9JT UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a4f982c2f695",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I182083151",
+        "institution_name": "Universidad Rey Juan Carlos",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Dpto. Matemática Aplicada, Ciencia e Ingeniería de Materiales y Tecnología Electrónica, Universidad Rey Juan Carlos, C/ Tulipán s/n, 28933, Móstoles, Madrid, Sp",
+          "Dpto. Matemática Aplicada, Ciencia e Ingeniería de Materiales y Tecnología Electrónica, Universidad Rey Juan Carlos, C/ Tulipán s/n, Móstoles, 28933, Madrid, Sp",
+          "Faculty of Engineering, School of Chemical and Energy Engineering, Universiti Teknologi Malaysia, 81310, Skudai, Johor, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2228472ef197",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I187531555",
+        "institution_name": "Lund University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Faculty of Science, Universiti Putra Malaysia, 43400 Serdang, Selangor, Malaysia",
+          "Medical Microspectroscopy Research Group, Department of Experimental Medical Science, Lund University, 22180 Lund, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-15ffc8da2088",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I192619145",
+        "institution_name": "University of the Witwatersrand",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Chemistry Department, College of Science, King Saud University, Riyadh, 11451, Saudi Arabia",
+          "Faculty of Science and Technology, School of Applied Physics, University Kebangsaan Malaysia, 43600 Bangi, Selangor Malaysia",
+          "International Research Centre of Nanotechnology for Himalayan Sustainability (IRCNHS), Shoolini University, Solan, Himachal Pradesh 173212 India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7618a06f01bf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I207227095",
+        "institution_name": "Nnamdi Azikiwe University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Department of Polymer and Textile Engineering, Faculty of Engineering, Nnamdi Azikiwe University, Awka, Anambra State, Nigeria",
+          "Enhanced Polymer Engineering Group, Faculty of Chemical Engineering, Universiti Teknologi Malaysia, 81310, Skudai, Johor, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-caa735c2475c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I226567900",
+        "institution_name": "Muhammadiyah University of Yogyakarta",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Malaysia\""
+        ],
+        "affiliation_examples": [
+          "Department of Health and Human Services,\" Public Health Service, (USA: Rockville, MA 1981)",
+          "Djambatan, 1994), 150-152",
+          "Faculty of Law, Universitas Muhammadiyah Yogyakarta, Indonesia,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b5b859ec396c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I2802007472",
+        "institution_name": "Kurdistan Regional Government",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Department of Manufacturing and Materials Engineering, Faculty of Engineering, International Islamic University of Malaysia, Gombak 53100, Malaysia",
+          "Hameed Majid Advanced Polymeric Materials Research Lab., Department of Physics, College of Science, University of Sulaimani, Sulaimani 46001, Kurdistan Regional"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e33eb0e5ffe7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I4210113643",
+        "institution_name": "The Federal Polytechnic, Ado-Ekiti",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Building Technology Department, Federal Polytechnic Ado, Ado Ekiti, Ekiti, +234, Nigeria",
+          "Department of Building Technology, Federal Polytechnic Ado Ekiti, Ekiti State, Nigeria",
+          "School of Housing Building and Planning, Universiti Sains Malaysia, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-624a6e9d871b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I45998257",
+        "institution_name": "Sohar University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Faculty of Engineering, Sohar University, PO Box:44, PC:311, Sohar, Oman",
+          "Higher Institution Centre of Excellence (HICoE), Institute of Tropical Aquaculture and Fisheries (AKUATROP), Universiti Malaysia Terengganu, 21030, Kuala Nerus,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d1146be250b0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I64351976",
+        "institution_name": "University of Maiduguri",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Department of Fisheries Faculty of Agriculture University of Maiduguri Maiduguri Borno Nigeria",
+          "Department of Microbiology, Faculty of Science, University of Maiduguri, Borno State, Nigeria",
+          "Microalgae Biota Technology Group and Innovation Group (ALBIC) Department of Aquaculture Faculty of Agriculture Universiti Putra Malaysia Serdang Selangor Malay"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c363d8aaa184",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I66906201",
+        "institution_name": "University of Yamanashi",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Department of Civil and Construction Engineering, Faculty of Engineering and Science Curtin University Malaysia Miri Malaysia",
+          "Graduate Faculty of Interdisciplinary Research University of Yamanashi Takeda Kofu Yamanashi Japan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8722d1fcaaa3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I67415387",
+        "institution_name": "Lancaster University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Department of Engineering, Lancaster University, Lancaster LA1 4YW, UK",
+          "Research Centre for Carbon Dioxide Capture and Utilisation (CCDCU), School of Engineering and Techno logy, Sunway University, No. 5 Jalan Universiti, Bandar Sun",
+          "Research Centre for Carbon Dioxide Capture and Utilisation (CCDCU), School of Engineering and Technology, Sunway University, No. 5 Jalan Universiti, Bandar Sunw"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7a913780f0a1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I98499257",
+        "institution_name": "Kalasalingam Academy of Research and Education",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Centre for Advanced Composite Materials (CACM), Universiti Teknologi Malaysia, Skudai, Johor Bahru 81310, Johor, Malaysia",
+          "Department of Mechanical Engineering, INTI International University, Persiaran Perdana BBN, Putra Nilai, Nilai 71800, Negeri Sembilan, Malaysia",
+          "Department of Mechanical Engineering, Kalasalingam Academy of Research and Education, Coimbatore 626126, Tamil Nadu, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7ffc8a3a872a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I102782458",
+        "institution_name": "Chittagong University of Engineering & Technology",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Faculty of Civil Engineering Technology, Universiti Malaysia Pahang Al-Sultan Abdullah (UMPSA), 26300 Kuantan, Pahang, Malaysia",
+          "Institute of River, Harbor and Environmental Science, Chittagong University of Engineering and Technology (CUET), 4349 Chattogram, Bangladesh"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-de2901eb06a2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I124644866",
+        "institution_name": "Northwest Minzu University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Malaysia\""
+        ],
+        "affiliation_examples": [
+          "China-Malaysia National Joint Laboratory, Biomedical Research Center, Northwest MinZu University, Lanzhou, 730000, China",
+          "China-Malaysia National Joint Laboratory, Biomedical Research Center, Northwest MinZu University, Lanzhou, 730000, China; Key Laboratory for Utility of Environm",
+          "China-Malaysia National Joint Laboratory, Biomedical Research Center, Northwest Minzu University, Lanzhou, 730000, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c90d96bc16a5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I127251866",
+        "institution_name": "Alfred-Wegener-Institut Helmholtz-Zentrum für Polar- und Meeresforschung",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Department of Microbial Ecology, Biologische Anstalt Helgoland, Alfred Wegener Institute Helmholtz Center for Polar and Marine Research, 27498 Helgoland, German",
+          "Faculty of Engineering, Computing, and Science, Swinburne University of Technology, Sarawak Campus, 93350 Kuching, Sarawak, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a951d1e4198c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I143578492",
+        "institution_name": "Asia University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Department of Medical Research, China Medical University, Taichung, Taiwan",
+          "Faculty of Economics and Management, Universiti Kebangsaan Malaysia, Malaysia",
+          "Institute of Innovation and Circular Economy, Asia University, Taichung, Taiwan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8df0dec098c1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I184693016",
+        "institution_name": "China Medical University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Department of Medical Research, China Medical University, Taichung, Taiwan",
+          "Faculty of Economics and Management, Universiti Kebangsaan Malaysia, Malaysia",
+          "Institute of Innovation and Circular Economy, Asia University, Taichung, Taiwan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0bae93dc49a9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I215927",
+        "institution_name": "University of Madras",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Department of Biotechnology, Dwaraka Doss Goverdhan Doss Vaishnav College, (Affiliated to University of Madras), Chennai, Tamil Nadu, India",
+          "INTI International University, Putra Nilai, Nilai, Negeri Sembilan, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-921849276c90",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I3132702812",
+        "institution_name": "Uttaranchal University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Graphene & Advanced 2D Materials Research Group (GAMRG), School of Engineering and Technology, Sunway University, No. 5, Jalan Universiti, Bandar Sunway, 47500,",
+          "Graphene and Advanced 2D Materials Research Group (GAMRG), School of Engineering and Technology, Sunway University, No. 5, Jalan University, Bandar Sunway, Peta",
+          "School of Applied and Life Sciences, Uttaranchal University, Dehradun 248007, Uttarakhand, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ff945a5ec7d6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I33586908",
+        "institution_name": "Pandit Deendayal Energy University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, School of Technology, Pandit Deendayal Energy University, Gandhinagar, Gujarat, 382426, India",
+          "Department of Chemistry, School of Technology, Pandit Deendayal Energy University, Gandhinagar, Gujarat, India",
+          "Faculty of Applied Sciences, Universiti Teknologi MARA Cawangan Negeri Sembilan, Kampus Kuala Pilah, 40450, Kuala Pilah, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f74504275bb0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I38706770",
+        "institution_name": "Guilin University of Technology",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Collaborative Innovation Center for Water Pollution Control and Water Safety in Karst Area, Guilin University of Technology, Guilin, 541004, China",
+          "College of Environmental Science and Engineering, Guilin University of Technology, Guilin 541004, China",
+          "College of Environmental Science and Engineering, Guilin University of Technology, Guilin, 541004, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2860b86a865c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I4210101365",
+        "institution_name": "City of Scientific Research and Technological Applications",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "City of Scientific Research and Technological Applications, New Burg Al Arab 21934, Alexandria, Egypt",
+          "City of Scientific Research and Technology Applications, New Burg Al Arab, Alexandria, Egypt",
+          "City of Scientific Research and Technology Applications, New Burg Al-Arab, Alexandria 21934, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8fda8c3f8f54",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I4210112611",
+        "institution_name": "Universitas Serambi Mekkah",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "1) Department of Natural Resources and Environmental Management, Universitas Serambi Mekkah, Banda Aceh 23245, Indonesia. 2) Centre for Automotive Engineering,",
+          "Centre for Advanced Mobility and Aerospace, Universiti Malaysia Pahang Al-Sultan Abdullah, Pahang, 26600, Malaysia",
+          "Department of Natural Resources and Environmental Management, Universitas Serambi Mekkah, Banda Aceh, 23245, Indonesia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3c34f183576f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I4405253803",
+        "institution_name": "TKM College of Engineering",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "INTI International University (INTI-IU), Persiaran Perdana BBN, Nilai 71800, Negeri Sembilan, Malaysia",
+          "TKM College of Engineering (Thangal Kunju Musaliar College of Engineering), Kollam, Kerala, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bae04aacc8b1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I60342839",
+        "institution_name": "Qatar University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Department of Electrical Engineering, College of Engineering, Qatar University, Doha, Qatar",
+          "Faculty of Electrical Engineering, Universiti Teknologi Malaysia, 81310, UTM Johor Bahru, Johor, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0fb324c3e64b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I71270174",
+        "institution_name": "Victoria University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, Curtin University, CDT 250, 98009, Miri, Sarawak, Malaysia",
+          "Institute for Sustainable Industries and Liveable Cities, Victoria University, PO Box 14428, Melbourne, Victoria 8001, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b537db934084",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I74899385",
+        "institution_name": "Central Queensland University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5a8378349516",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I87780372",
+        "institution_name": "Chongqing Medical University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Faculty of Science and Marine Environment, University Malaysia Terengganu, 21030, Kuala Nerus, Terengganu, Malaysia",
+          "School of Public Health, Chongqing Medical University, Chongqing, 400016, China",
+          "School of Public Health, Chongqing Medical University, Chongqing, 400016, China; Faculty of Science and Marine Environment, University Malaysia Terengganu, 2103"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-24915692a7ac",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I91045830",
+        "institution_name": "Texas A&M University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Department of Mechanical Engineering, Texas A&M University (TAMU), College Station, TX, 77843, USA",
+          "Department of Mechanical and Manufacturing Engineering, Universiti Kebangsaan Malaysia (UKM), Bangi, 43600, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f494bb689712",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I103911934",
+        "institution_name": "University of the Philippines System",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "The Marine Science Institute, Velasquez St., University of the Philippines, Diliman, Quezon City 1101, Philippines",
+          "The Marine Science Institute, Velasquez St., University of the Philippines, Diliman, Quezon City 1101, Philippines af Jeffrey Sachs Centre on Sustainable Develo"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c3cef4cacb42",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I117222138",
+        "institution_name": "Abu Dhabi University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental and Public Health, Abu Dhabi University, Abu Dhabi, 59911, United Arab Emirates",
+          "School of Engineering, Monash University, Subang Jaya, 47500, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8b46566cb051",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I12213908",
+        "institution_name": "Ming Chi University of Technology",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Battery Research Center of Green Energy, Ming Chi University of Technology, New Taipei City 243303, Taiwan, ROC",
+          "Center for Advanced Intelligent Materials, Universiti Malaysia Pahang Al-Sultan Abdullah, Kuantan, Pahang 26300, Malaysia",
+          "Faculty of Industrial Sciences and Technology, Universiti Malaysia Pahang Al-Sultan Abdullah, Kuantan, Pahang 26300, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3f6ff9794f93",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I1321067030",
+        "institution_name": "Zoological Society of London",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Mangrove Research Unit (MARU), Institute of Oceanography and Environment (INOS), Universiti Malaysia Terengganu (UMT), Kuala Nerus 21300, Malaysia",
+          "Mangrove Specialist Group (MSG), Species Survival Commission (SSC), International Union for the Conservation of Nature (IUCN), c/o Zoological Society of London,",
+          "Systems Ecology and Resource Management Research Unit (SERM), Université Libre de Bruxelles-ULB, 1050 Brussels, Belgium"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-55c36367d18f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I13469542",
+        "institution_name": "Vrije Universiteit Brussel",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Department of Biology, Faculty of Math, Physics and Natural Sciences, Universita degli Studi di Firenze (UniFi), 50121 Firenze, Italy",
+          "Faculty of Science and Marine Environment, Universiti Malaysia Terengganu, Kuala Nerus 21030, Malaysia",
+          "Research Group of Microbiology, Department of Bioengineering Sciences, Vrije Universiteit Brussel (VUB), 1050 Brussels, Belgium"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0e649ea42a81",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I142204992",
+        "institution_name": "University of Lahore",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Sciences, The University of Lahore, Lahore, Pakistan",
+          "Faculty of Engineering and Quantity Surveying, INTI International University, Nilai, 71800, Negeri Sembilan, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d8a309b5e405",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I143719379",
+        "institution_name": "Balochistan University of Information Technology, Engineering and Management Sciences",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Faculty of Science, Balochistan University of Information Technology, Engineering and Management Sciences, Quetta, Pakistan",
+          "Department of Chemistry, Faculty of Science, Universiti Malaya, 50603 Kuala Lumpur, Malaysia; Department of Chemistry, Faculty of Science, Balochistan Universit",
+          "Department of Chemistry, Faculty of Science, Universiti Malaya, 50603, Kuala Lumpur, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3121af799396",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I160968435",
+        "institution_name": "University of Sargodha",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Department of Food Science, Faculty of Food Science and Technology, Universiti Putra Malaysia, Serdang, Selangor, Malaysia",
+          "Department of Food Science, Faculty of Food Science and Technology, University Putra Malaysia, Serdang, Selangor, Malaysia",
+          "Faculty of Health Sciences, Shinawatra University, Pathum Thani, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c4d0a3689d2c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I161548249",
+        "institution_name": "Bangor University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "The Biocomposites Centre, Bangor University, Bangor, Gwynedd, LL57 2UW, UK",
+          "UPM Serdang , Selangor , Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-38b92b823380",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I166455938",
+        "institution_name": "University of Babylon",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Faculty of Engineering and Built Environment, Research Centre for Sustainable Process Technology (CESPRO), Universiti Kebangsaan Malaysia, Bangi, Malaysia",
+          "Faculty of Engineering and Technology, School of Civil Engineering and Built Environment, Liverpool John Moores University (LJMU), Liverpool, UK",
+          "University of Babylon, Babylon, Iraq"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-42cd8f976d80",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I169864488",
+        "institution_name": "Abubakar Tafawa Balewa University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Biofuel and Biochemical Research Group, Department of Chemical Engineering, Universiti Teknologi, PETRONAS, Seri Iskandar 32610, Malaysia",
+          "Department of Chemistry, Abubakar Tafawa Balewa University, Gubi Campus, 740102, Bauchi, Nigeria",
+          "Department of Chemistry, Abubakar Tafawa Balewa University, Gubi Campus, 740102, Bauchi, Nigeria; Biofuel and Biochemical Research Group, Department of Chemical"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-aa9b252a8037",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I173093425",
+        "institution_name": "Chang Gung University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Department of Biomedical Sciences, College of Medicine, Chang Gung University, Guishan 333, Taoyuan, Taiwan",
+          "Faculty of Science and Marine Environment, Universiti Malaysia Terengganu, 21030 Kuala Nerus, Terengganu, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-18a382391bc8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I181086730",
+        "institution_name": "Islamic University of Gaza",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Civil Engineering Department, Faculty of Engineering, Islamic University of Gaza, Gaza, Palestine",
+          "Civil Engineering Department, Faculty of Engineering, Islamic University of Gaza, Palestine",
+          "School of Civil Engineering, Engineering Campus, Universiti Sains Malaysia, Pulau Pinang, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ed0194d69520",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I181635417",
+        "institution_name": "Shinawatra University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Department of Food Science, Faculty of Food Science and Technology, Universiti Putra Malaysia, Serdang, Selangor, Malaysia",
+          "Faculty of Health Sciences, Shinawatra University, Pathum Thani, Thailand",
+          "Institute of Chemistry, University of Sargodha, Sargodha, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f0ef2b111ed4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I193670377",
+        "institution_name": "University of Karachi",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "HEJ Research Institute of Chemistry, International Center for Chemical and Biological Sciences, University of Karachi, Karachi, Pakistan",
+          "Industrial Chemistry Programme, Faculty of Science and Technology, Universiti Malaysia Sabah, Kota Kinabalu, Sabah, Malaysia",
+          "Sonophotochemistry Research Group, Faculty of Science and Technology, Universiti Malaysia Sabah, Kota Kinabalu, Sabah, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3448d2ebf585",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I196829312",
+        "institution_name": "La Trobe University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Advanced Polymer and Composite Materials Laboratory, Department of Engineering, School of Computing, Engineering and Mathematical Sciences, La Trobe University,",
+          "Department of Applied Physics, Faculty of Science and Technology, Universiti Kebangsaan Malaysia, UKM Bangi, Selangor Darul Ehsan 43600, Malaysia",
+          "Eco-Technology Program , Faculty of Applied Sciences , Universiti Teknologi MARA 40450 Shah Alam Selangor , Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9f38eda0d6c9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I202539009",
+        "institution_name": "Industrial University of Ho Chi Minh City",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Faculty of Business Administration, Industrial University of Ho Chi Minh City, Ho Chi Minh City 700000, Vietnam",
+          "Faculty of Business Administration, Industrial University of Ho Chi Minh City, Ho Chi Minh City, Vietnam",
+          "Faculty of Industrial Management, Universiti Malaysia Pahang Al-Sultan Abdullah, Gambang 26300, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9edd88d604e0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I216286881",
+        "institution_name": "Botswana International University of Science and Technology",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Department of Biological Sciences and Biotechnology, Botswana International University of Science and Technology, Palapye, Botswana",
+          "Department of Biological Sciences and Biotechnology, Botswana International University of Science and Technology, Palapye, Botswana; School of Science, Monash U",
+          "School of Science, Monash University Malaysia, 47500 Bandar Sunway, Selangor Darul Ehsan, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-29fd50f45a77",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I220840466",
+        "institution_name": "Chettinad Academy of Research and Education",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5d98efc0c869",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I22299242",
+        "institution_name": "Kyoto University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Faculty of Science and Environmental Studies, Universiti Putra Malaysia, Serdang, Malaysia",
+          "Laboratory of Forest Ecology, Graduate School of Agriculture, Kyoto University, Kyoto 606–8502, Japan;"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6ad189af7c4c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I2799449666",
+        "institution_name": "State Ethnic Affairs Commission",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Malaysia\""
+        ],
+        "affiliation_examples": [
+          "China-Malaysia National Joint Laboratory, Biomedical Research Center, Northwest Minzu University, Lanzhou, 730000, China; Key Laboratory of Environment-Friendly"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f3845623c8cd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I2799850029",
+        "institution_name": "Dongguan University of Technology",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Department of Applied Physics, Faculty of Science and Technology, Universiti Kebangsaan Malaysia, UKM Bangi, Selangor Darul Ehsan 43600, Malaysia",
+          "Research Centre for Eco-Environmental Engineering, Dongguan University of Technology, Dongguan, Guangdong 523808, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9f50f6751016",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I3020192730",
+        "institution_name": "Trường ĐH Nguyễn Tất Thành",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Institute of Environmental Sciences, Nguyen Tat Thanh University, Ho Chi Minh City, Vietnam",
+          "School of Chemical Engineering, Universiti Sains Malaysia, Engineering Campus, 14300 Nibong Tebal, Penang Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-476f955633b1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I4210088963",
+        "institution_name": "University of Ha'il",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Biotechnology Program, Institute of Biological Science, Faculty of Science, University of Malaya, Kuala Lumpur, Malaysia",
+          "Department of Biology, Program of Biotechnology, Faculty of Science, University of Hail, KSA and Program of Biotechnology, ISB, Faculty of Science, University o",
+          "Program of Biotechnology, Department of Biology, Faculty of Science, University of Hail, Hail 2440, KSA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-efaa0e82286a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I4210098357",
+        "institution_name": "International Union for Conservation of Nature (United Kingdom)",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "IUCN Species Survival Commission Seahorse, Pipefish and Seadragon Specialist Group",
+          "Mangrove Research Unit (MARU), Institute of Oceanography and Environment (INOS), Universiti Malaysia Terengganu (UMT), Kuala Nerus 21300, Malaysia",
+          "Mangrove Specialist Group (MSG), Species Survival Commission (SSC), International Union for the Conservation of Nature (IUCN), c/o Zoological Society of London,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-840dec0db6c8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I4210127460",
+        "institution_name": "Ningxia Medical University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "School of Chemistry and Environment, Faculty of Applied Sciences, Universiti Teknologi MARA 40450 Shah Alam, Selangor, Malaysia and School of Public Health, Nin"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-98f51c9ffa51",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I4210133311",
+        "institution_name": "Shoolini University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Chemistry Department, College of Science, King Saud University, Riyadh, 11451, Saudi Arabia",
+          "Faculty of Science and Technology, School of Applied Physics, University Kebangsaan Malaysia, 43600 Bangi, Selangor Malaysia",
+          "International Research Centre of Nanotechnology for Himalayan Sustainability (IRCNHS), Shoolini University, Solan, Himachal Pradesh 173212 India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7185d8edfa5d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I4210143651",
+        "institution_name": "Northern Technical University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Faculty of Chemical Engineering, University Technology MARA, Malaysia and Northern Technical University, Hawija Technical Institute, Renewable Energy Research U"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-da510e7279db",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I4210145257",
+        "institution_name": "Agricultural Biotechnology Research Institute of Iran",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Biofuel Research Team (BRTeam), Karaj, Iran",
+          "Biofuel Research Team (BRTeam), Terengganu, Malaysia",
+          "Faculty of Plantation and Agrotechnology, University Technology MARA (UiTM), 40450, Shah Alam, Selangor, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ba4db233fe69",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I4210151290",
+        "institution_name": "Islamic University of Madinah",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Bioresource Technology Division, School of Industrial Technology, Universiti Sains Malaysia, Minden campus, Jalan Sungai Dua, Penang 11800, Malaysia",
+          "Department of Chemistry, Faculty of Science, Islamic University of Madinah, Madinah 42351, Saudi Arabia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d7659199b250",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I4210161504",
+        "institution_name": "International Union for Conservation of Nature",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "IUCN Species Survival Commission Seahorse, Pipefish and Seadragon Specialist Group",
+          "Mangrove Research Unit (MARU), Institute of Oceanography and Environment (INOS), Universiti Malaysia Terengganu (UMT), Kuala Nerus 21300, Malaysia",
+          "Mangrove Specialist Group (MSG), Species Survival Commission (SSC), International Union for the Conservation of Nature (IUCN), c/o Zoological Society of London,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9cd856ac8c14",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I43777268",
+        "institution_name": "Nagasaki University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Malaysia\""
+        ],
+        "affiliation_examples": [
+          "Institute of Integrated Science and Technology, Malaysia",
+          "Institute of Integrated Science and Technology, Nagasaki University, Nagasaki 8528521, Japan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a7002c657f2c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I4405257157",
+        "institution_name": "IUCN Species Survival Commission",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "IUCN Species Survival Commission Seahorse, Pipefish and Seadragon Specialist Group",
+          "Mangrove Research Unit (MARU), Institute of Oceanography and Environment (INOS), Universiti Malaysia Terengganu (UMT), Kuala Nerus 21300, Malaysia",
+          "Mangrove Specialist Group (MSG), Species Survival Commission (SSC), International Union for the Conservation of Nature (IUCN), c/o Zoological Society of London,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-91275eff12e5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I4405259941",
+        "institution_name": "University of Khorfakkan",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "College of Marine Science and Aquatic Biology, University of Khorfakkan, Sharjah, United Arab Emirates",
+          "Environmental Technology, School of Industrial Technology, Universiti Sains Malaysia, 11800 Pulau Pinang, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a6c8b80e1c23",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I4405277390",
+        "institution_name": "Nanjing First Hospital",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Department of Cardiothoracic surgery, Nanjing First Hospital, Nanjing Medical University"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9e274e48c598",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I4405280606",
+        "institution_name": "Chongqing College of Architecture and Technology",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Faculty of Science and Natural Resources, Universiti Malaysia Sabah, Jalan UMS, Kota Kinabalu, 88400, Sabah, Malaysia",
+          "Industrial Chemistry Programme, Faculty of Science and Natural Resources, Universiti Malaysia Sabah, 88400, Kota Kinabalu, Sabah, Malaysia",
+          "School of Intelligent Manufacturing Engineering, Chongqing College of Architecture and Technology, Chongqing 400044, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7d163ae6badb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I4405286083",
+        "institution_name": "COMSATS University Islamabad, Lahore Campus",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, COMSATS University Islamabad (CUI), Lahore Campus, Lahore, Punjab, 54000, Pakistan",
+          "Faculty of Mechanical Engineering, INTI International University, Putra Nilai, 71800 Nilai, Negeri Sembilan, Malaysia",
+          "Sustainable Process Integration Laboratory, SPIL, NETME Centre, Faculty of Mechanical Engineering, Brno University of Technology, VUT Brno, Technická 2896/2, 61"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e0e38303fce3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I4405287608",
+        "institution_name": "Atmosphere and Ocean Research Institute, The University of Tokyo",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Atmosphere and Ocean Research Institute, The University of Tokyo, Kashiwa, Chiba, Japan",
+          "Institute of Planetary Survival for Sustainable Well-being, International Islamic University Malaysia, Kuantan, Pahang, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-edeada46bec0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I45084792",
+        "institution_name": "University of Florence",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Department of Biology, Faculty of Math, Physics and Natural Sciences, Universita degli Studi di Firenze (UniFi), 50121 Firenze, Italy",
+          "Faculty of Science and Marine Environment, Universiti Malaysia Terengganu, Kuala Nerus 21030, Malaysia",
+          "Research Group of Microbiology, Department of Bioengineering Sciences, Vrije Universiteit Brussel (VUB), 1050 Brussels, Belgium"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7dc75ece33b4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I69416788",
+        "institution_name": "South African Institute for Aquatic Biodiversity",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "School of Science, Monash University Malaysia, Jalan Lagoon Selatan, 47500 Bandar Sunway, Selangor Darul Ehsan, Malaysia",
+          "School of Science, Monash University Malaysia, Jalan Lagoon Selatan, 47500 Bandar Sunway, Selangor Darul Ehsan, Malaysia; South African Institute for Aquatic Bi",
+          "South African Institute for Aquatic Biodiversity, P Bag 1015, Grahamstown 6140, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-aa49de301cdf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I83519826",
+        "institution_name": "Nanjing Medical University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Department of Cardiothoracic surgery, Nanjing First Hospital, Nanjing Medical University"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e74b91c52e29",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I874055015",
+        "institution_name": "Teesside University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "National HiCoE Thermochemical Conversion of Biomass Processing Lab, Centre for Biofuel and Biochemical Research, Institute of Sustainable Living, Chemical Engin",
+          "School of Computing, Engineering and Digital Technologies, Teesside University, Middlesbrough TS1 3BX, United Kingdom"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5b939b883275",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I126541806",
+        "institution_name": "Lagos State University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Lagos State University, Faculty of Science , Department of Fisheries , 102101 Ojo, Lagos , Nigeria",
+          "Universiti Putra Malaysia, Institute of Bioscience , Laboratory of Aquatic Animal Health and Therapeutics , 43400 UPM Serdang, Selangor , Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c7d9cc881455",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I132053463",
+        "institution_name": "Université Libre de Bruxelles",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Mangrove Research Unit (MARU), Institute of Oceanography and Environment (INOS), Universiti Malaysia Terengganu (UMT), Kuala Nerus 21300, Malaysia",
+          "Mangrove Specialist Group (MSG), Species Survival Commission (SSC), International Union for the Conservation of Nature (IUCN), c/o Zoological Society of London,",
+          "Systems Ecology and Resource Management Research Unit (SERM), Université Libre de Bruxelles-ULB, 1050 Brussels, Belgium"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6e712bae4aef",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I134542131",
+        "institution_name": "University of Ilorin",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Universiti Sains Malaysia",
+          "University of Ilorin"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-20a5119542c7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I138876546",
+        "institution_name": "Vels University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Department of Automobile Engineering, Vels Institute of Science, Technology & Advanced Studies, Chennai, India",
+          "Research Fellow, INTI International University, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bdbab497fcff",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I147791725",
+        "institution_name": "Universitas Jambi",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Faculty of Agriculture, Jambi University, Jambi-Sumatera, Indonesia",
+          "Institute of Biological Sciences, Faculty of Science, Universiti Malaya, Kuala Lumpur, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7d0dd32c5588",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I178232147",
+        "institution_name": "Guizhou University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "College of Resources and Environmental Engineering, Guizhou University, Guiyang, China,",
+          "Faculty of Science and Natural Resources, Universiti Malaysia Sabah, Kota Kinabalu, Sabah, Malaysia,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5244a9863fed",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I184937672",
+        "institution_name": "Chubu University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Chubu Institute for Advanced Studies, Chubu University, Kasugai, Aichi, Japan",
+          "Institute for Tropical Biology and Conservation, Universiti Malaysia Sabah, Kota Kinabalu, Sabah, Malaysia",
+          "Wildlife Research Center, Kyoto University, Kyoto, Japan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ef56b5eaabb6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I187152970",
+        "institution_name": "Benue State University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Faculty of Sciences, Benue State University, P.M.B 102119, Makurdi, Benue State, Nigeria",
+          "Faculty of Engineering, School of Chemical and Energy Engineering, Universiti Teknologi Malaysia, 81310, Skudai, Johor, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-641b829ae5cc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I190632392",
+        "institution_name": "Luleå University of Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, School of Engineering, Monash University Malaysia, Jalan Lagoon Selatan, 47500 Bandar Sunway, Selangor, Malaysia",
+          "Department of Civil, Environmental and Natural Resources Engineering, Luleå University of Technology, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7ca294287d50",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I2722730",
+        "institution_name": "Inner Mongolia University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Faculty of Civil Engineering Technology, Universiti Malaysia Pahang Al-Sultan Abdullah, Lebuhraya Persiaran Tun Khalil Yaakob, Gambang 26300, Pahang, Malaysia",
+          "Inner Mongolia University - Key Laboratory of Environmental Pollution Control and Remediation"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-425c6bea6eed",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I28290843",
+        "institution_name": "University of Surrey",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Centre for Applied Physics and Radiation Technologies, School of Engineering and Technology, Sunway University, 47500, Bandar Sunway, Selangor, Malaysia",
+          "Department of Physics, University of Surrey, Guildford, GU2 7XH, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-272586b79844",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I28653996",
+        "institution_name": "Adekunle Ajasin University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Department of Earth Sciences, Adekunle Ajasin University, 001 Akungba-Akoko, Ondo State, Nigeria",
+          "Geophysics Programme, School of Physics, Universiti Sains Malaysia, Penang, 11800 USM, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c306c63269bc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I307268238",
+        "institution_name": "Kaduna State University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Department of Microbiology, Kaduna State University, Kaduna PMB 2339, Nigeria",
+          "Department of Microbiology, Kaduna State University, P.M.B. 2339, Kaduna 800283, Nigeria",
+          "School of Biological Sciences, Universiti Sains Malaysia, Gelugor 11800, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-695841c6c0e6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I3132710747",
+        "institution_name": "Universitas Trunodjoyo Madura",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Department of Mechanical Engineering, Universitas Trunojoyo Madura, Bangkalan 69162, Indonesia",
+          "Research Centre for Carbon Dioxide Capture and Utilisation (CCDCU), School of Engineering and Technology, Sunway University, No. 5 Jalan Universiti, Bandar Sunw"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c2c72beb82a1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I36152291",
+        "institution_name": "Henan University of Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "College of Advanced Interdisciplinary Science and Technology, Henan University of Technology, 100 Lianhua Street, Zhengzhou 450001, China",
+          "Multidisciplinary Platform of Advanced Engineering, Department of Chemical Engineering, School of Engineering, Monash University Malaysia, Jalan Lagoon Selatan,",
+          "School of Chemistry, Chemical Engineering and Biotechnology, Nanyang Technological University, 21 Nanyang Link, Singapore 637371, Singapore"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bb4c1717da73",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I4210110718",
+        "institution_name": "Nanyang Normal University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "College of Life Science and Agricultural Engineering, Nanyang Normal University, 1638 Wolong Road, Nanyang 473061, China",
+          "College of Life Science, Research Center of Henan Provincial Agricultural Biomass Resource Engineering and Technology, Nanyang Normal University, Nanyang 473061",
+          "Department of Biological Sciences & Biotechnology, Faculty of Science & Technology, Universiti Kebangsaan Malaysia, 43600 Bangi, Selangor, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bba49ef8bc09",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I4210117859",
+        "institution_name": "Muhammadiyah University of Ponorogo",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Department of Mechanical Engineering, Sekolah Tinggi Teknologi Industri Bontang, Indonesia",
+          "Department of Mechanical Engineering, Universitas Muhammadiyah Ponorogo, Indonesia",
+          "Faculty of Informatic and Computing, Universiti Sultan Zainal Abidin, Terengganu, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5255cedde652",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I4210132231",
+        "institution_name": "International University of Business Agriculture and Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Faculty of Engineering, Computing and Science, Swinburne University of Technology, Sarawak Campus, 93350 Kuching, Sarawak, Malaysia",
+          "Faculty of Engineering, Computing and Science, Swinburne University of Technology, Sarawak Campus, 93350 Kuching, Sarawak, Malaysia; International University of",
+          "International University of Business, Agriculture and Technology (IUBAT), Uttara, Dhaka 1230, Bangladesh"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2bca978d0612",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I4210132591",
+        "institution_name": "Biofuel Research Team",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Biofuel Research Team (BRTeam), Karaj, Iran",
+          "Biofuel Research Team (BRTeam), Universiti Malaysia Terengganu, Kuala Nerus, Terengganu, Malaysia",
+          "Faculty of Plantation and Agrotechnology, University Technology MARA (UiTM), 40450, Shah Alam, Selangor, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ab5567ff053f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I4210146027",
+        "institution_name": "Leibniz Institute for Agricultural Engineering and Bioeconomy",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Department of Food Technology, Faculty of Food Science and Technology, Universiti Putra Malaysia, 43400 UPM Serdang, Selangor, Malaysia",
+          "Department of Systems Process Engineering, Leibniz Institute for Agricultural Engineering and Bioeconomy (ATB), Potsdam, Germany",
+          "Halal Products Research Institute, Universiti Putra Malaysia, 43400 UPM Serdang, Selangor, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7e91b286199c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I4210146542",
+        "institution_name": "Department of Marine and Coastal Resources",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Coastal Oceanography and Climate Change Research Center Prince of Songkla University Songkhla 90110 Thailand",
+          "Department of Marine and Coastal Resources Bangkok 10210 Thailand",
+          "Department of Marine and Coastal Resources, Bangkok 10210, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1c7016ca1c74",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I4210148832",
+        "institution_name": "Federal University Kashere",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Centre for Research in Waste Management, Faculty of Science, University of Malaya, Kuala Lumpur, Malaysia",
+          "Department of Biological Sciences, Federal University, Kashere, Gombe, Nigeria",
+          "Institute of Biological Sciences, Faculty of Science, University of Malaya, Kuala Lumpur, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-45cde9218e22",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I4210161260",
+        "institution_name": "WWF-Indonesia",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Higher Institution Centre of Excellence (HICoE) Borneo Marine Research Institute, Universiti Malaysia Sabah Kota Kinabalu Sabah Malaysia",
+          "WWF‐Malaysia Petaling Jaya Selangor Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-abcf8f1732ad",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I4391767770",
+        "institution_name": "State Key Laboratory of Urban Water Resources and Water Environment",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical and Environmental Engineering, Faculty of Science and Engineering, University of Nottingham Malaysia, Jalan Broga, 43500, Semenyih, Selan",
+          "State Key Laboratory of Urban Water Resources and Environment, School of Environment, Harbin Institute of Technology, Harbin 150090, P.R. China",
+          "State Key Laboratory of Urban Water Resources and Environment, School of Environment, Harbin Institute of Technology, Harbin 150090, P.R. China; Department of C"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c88aeb2f234d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I4391767883",
+        "institution_name": "State Key Laboratory of Marine Environmental Science",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "China-ASEAN College of Marine Sciences, Xiamen University Malaysia, Sepang 43900, Malaysia",
+          "State Key Laboratory of Marine Environmental Science, College of Ocean and Earth Sciences, Xiamen University, Xiamen 361102, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c14e90555f6e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I4400600929",
+        "institution_name": "Federal University Wukari",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Faculty of Engineering, Federal University Wukari, Wukari 670101, Taraba State, Nigeria",
+          "School of Chemical Engineering, Engineering Campus, Universiti Sains Malaysia, 14300 Nibong Tebal, Penang, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7892f6ade215",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I4403928290",
+        "institution_name": "National Institute of Textile Engineering and Research",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Advanced Engineering Materials and Composite Research Centre (AEMC), Department of Mechanical and Manufacturing Engineering, Universiti Putra Malaysia, UPM Serd",
+          "National Institute of Textile Engineering and Research (NITER), Savar, Dhaka-1350, Bangladesh"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ca630d66b773",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I4405258546",
+        "institution_name": "Third Institute of Oceanography",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Institute for Advanced Studies, Universiti Malaya, Federal Territory of Kuala Lumpur, 50603 Kuala Lumpur, Malaysia",
+          "Third Institute of Oceanography, Ministry of Natural Resources, Xiamen 361005, PR China",
+          "Third Institute of Oceanography, Ministry of Natural Resources, Xiamen 361005, PR China; Institute for Advanced Studies, Universiti Malaya, Federal Territory of"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7293f51d98e0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I4405261251",
+        "institution_name": "The Hong Kong University of Science and Technology (Guangzhou)",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Carbon Neutrality and Climate Change Thrust, Society Hub, Guangzhou, China",
+          "School of Energy and Chemical Engineering, Xiamen University Malaysia, Jalan Sunsuria, Bandar Sunsuria, Sepang, Selangor 43900, Malaysia",
+          "The Hong Kong University of Science and Technology (Guangzhou), Guangzhou, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c5887d6937e0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I4405262614",
+        "institution_name": "Benazir Bhutto Shaheed University of Technology and Skill Development",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Benazir Bhutto Sheheed University of Technology and Skill Development",
+          "University Tun Hussein Onn Malaysia (UTHM)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-edcfcb78526c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I4405263365",
+        "institution_name": "Kerala University of Digital Sciences, Innovation and Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Center for Advanced Intelligent Materials, Universiti Malaysia Pahang Al-Sultan Abdullah, Kuantan, Pahang 26300, Malaysia",
+          "Faculty of Industrial Sciences and Technology, Universiti Malaysia Pahang Al-Sultan Abdullah, Kuantan, Pahang 26300, Malaysia",
+          "Kerala University of Digital Sciences, Innovation and Technology (Digital University Kerala), Thiruvananthapuram, Kerala 695317, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-26ce42089969",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I4405272457",
+        "institution_name": "Guangxi Key Laboratory of Environmental Pollution Control Theory and Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Collaborative Innovation Center for Water Pollution Control and Water Safety in Karst Area, Guilin University of Technology, Guilin, 541004, China",
+          "College of Environmental Science and Engineering, Guilin University of Technology, Guilin 541004, China",
+          "Department of Environmental Engineering, Faculty of Engineering and Green Technology, Universiti Tunku Abdul Rahman, 31900 Kampar, Perak, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d38ed57a1929",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I44738892",
+        "institution_name": "Joseph Sarwuan Tarka University Makurdi",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Department of Fisheries and Aquaculture, Joseph Sarwuan Tarka University (Formerly, Federal University of Agriculture Makurdi), P.M.B.2373, Makurdi, Benue, Nige",
+          "Department of Fisheries and Aquaculture, Joseph Sarwuan Tarka University (formerly, Federal University of agriculture Makurdi), Makurdi, P.M.B.2373, Benue State",
+          "Higher Institution Centre of Excellence (HICoE), Institute of Tropical Aquaculture and Fisheries, Universiti Malaysia Terengganu, 21030 Kuala Nerus, Terengganu,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-609fe677d239",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I51532219",
+        "institution_name": "University of Lincoln",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Lincoln Centre for Water and Planetary Health, University of Lincoln, Lincoln, UK",
+          "School of Environmental and Geographical Sciences, University of Nottingham Malaysia, Semenyih, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-667a4938e818",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I52158045",
+        "institution_name": "China Agricultural University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Chemical and Environmental Engineering, The University of Nottingham, 43500, Malaysia",
+          "Engineering Laboratory for AgroBiomass Recycling & Valorizing, College of Engineering, China Agricultural University, Beijing 100083, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e5ca837e560e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I63072094",
+        "institution_name": "University of Portsmouth",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "The Marine Science Institute, Velasquez St., University of the Philippines, Diliman, Quezon City 1101, Philippines",
+          "The Marine Science Institute, Velasquez St., University of the Philippines, Diliman, Quezon City 1101, Philippines af Jeffrey Sachs Centre on Sustainable Develo"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7d91eb225d8a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I63098007",
+        "institution_name": "Liverpool John Moores University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Built Environment and Sustainable Technology Institution (BEST), Faculty of Engineering and Technology, Liverpool John Moores University, Liverpool, L3 3AF, UK",
+          "Faculty of Engineering and Built Environment, Research Centre for Sustainable Process Technology (CESPRO), Universiti Kebangsaan Malaysia, Bangi, Malaysia",
+          "Faculty of Engineering and Technology, School of Civil Engineering and Built Environment, Liverpool John Moores University (LJMU), Liverpool, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-eeffe4294a2c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I87445476",
+        "institution_name": "Xi'an Jiaotong University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Center of Excellence for Research, Value Innovation and Entrepreneurship (CERVIE), UCSI University, Kuala Lumpur, 56000, Malaysia",
+          "State Key Laboratory of Multiphase Flow in Power Engineering, International Research Center for Renewable Energy, Xi’an Jiaotong University, Xi’an, 710049, Shaa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1b56d2fc8630",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I89652312",
+        "institution_name": "Northwest A&F University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Catalysis Science and Technology Research Centre, Faculty of Science, Universiti Malaysia Sabah, Serdang, Selangor, Malaysia,",
+          "College of Natural Resources and Environment, Northwest A&F University, Xianyang, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2177b9e3c387",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I98243723",
+        "institution_name": "Kwara State University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Department of Biochemistry , Kwara State University , Malete , Nigeria",
+          "Department of Chemistry and Industrial Chemistry, Kwara State University, Malete, P.M.B 1530, Ilorin, Nigeria",
+          "Department of Toxicology, Advanced Medical and Dental Institute , Universiti Sains Malaysia , Kepala Batas , , Penang , Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-086f4e44d77c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I100116408",
+        "institution_name": "University of Port Harcourt",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Chemical Engineering Department, Faculty of Engineering, University of Port-Harcourt, Port-Harcourt, Nigeria",
+          "School of Chemical and Energy Engineering, Faculty of Engineering, Universiti Teknologi Malaysia, 81310, Skudai, JohorBahru, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d39c73c9538b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I104941359",
+        "institution_name": "Al-Ahliyya Amman University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9b474b68e4fc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I106157433",
+        "institution_name": "University of Kassel",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Centre for Research and Innovation, International College of Auckland, Auckland, New Zealand",
+          "Department of Civil Engineering, Faculty of Engineering, University Putra Malaysia, Seri Kembangan, Malaysia",
+          "Department of Civil Engineering, School of Engineering, Abdu Gusau Polytechnic, Talata Mafara, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c53a82219456",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I109935558",
+        "institution_name": "Ningbo University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Malaysia\""
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3b7e7079e3ec",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I121797337",
+        "institution_name": "Leiden University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Fakulti Pengurusan Teknologi & Teknousahawan, Universiti Teknikal Malaysia, Melaka, Malaysia",
+          "LUCAS, Leiden University, Leiden, The Netherlands"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bdf8b376d2fb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I12393601",
+        "institution_name": "Huaihua University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Institute for Advanced Studies (IAS), Universiti Malaya, 50603, Kuala Lumpur, Malaysia",
+          "Institute of Art and Design, Huaihua University, Huaihua, 418000, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c658d9fe25cf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I1288051870",
+        "institution_name": "Organisation de Coopération et de Développement Economiques",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Malaysia\""
+        ],
+        "affiliation_examples": [
+          "Myanmar",
+          "OECD countries , Japan , Korea , Singapore Yes No Indonesia , Malaysia , Philippines , Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-80b3db4f80db",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I129708740",
+        "institution_name": "Fujian Medical University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Center for Population Health (CePH), Department of Social and Preventive Medicine, Faculty of Medicine, Universiti Malaya, Kuala Lumpur 50603, Malaysia; Departm",
+          "Center for Population Health (CePH), Department of Social and Preventive Medicine, Faculty of Medicine, Universiti Malaya, Kuala Lumpur, 50603, Malaysia; Depart"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d83dd53faef5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I1297332423",
+        "institution_name": "Thai Red Cross Society",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Chulalongkorn Centre of Excellence for Parkinson’s Disease & Related Disorders, Department of Medicine, Faculty of Medicine, Chulalongkorn University and King C",
+          "Department of Medicine, Faculty of Medicine and Health Sciences, Universiti Malaysia Sabah (UMS), Jalan UMS, Kota Kinabalu, Sabah, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-23f96a0b990d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I1299022934",
+        "institution_name": "United States Department of Health and Human Services",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Malaysia\""
+        ],
+        "affiliation_examples": [
+          "Department of Health and Human Services,\" Public Health Service, (USA: Rockville, MA 1981)",
+          "Djambatan, 1994), 150-152",
+          "Faculty of Law, Universitas Muhammadiyah Yogyakarta, Indonesia,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f46d1dd4ca17",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I1343180700",
+        "institution_name": "Intel (United States)",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Cloud Software Development Engineer Data Insight Automation, Software and Advanced Technology Group, Intel Corporation, Penang, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-35f47ac3123e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I135905480",
+        "institution_name": "Shanghai Polytechnic University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Faculty of Engineering, Universiti Malaysia Sabah, Kota Kinabalu, Sabah, Malaysia,",
+          "School of Resources and Environmental Engineering, Shanghai Polytechnic University, Shanghai, China,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-61a773580bc1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I13591777",
+        "institution_name": "University of Nottingham Ningbo China",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical and Environmental Engineering, University of Nottingham Malaysia, Jalan Broga, 43500, Semenyih, Selangor Darul Ehsan, Malaysia",
+          "Department of Chemical and Environmental Engineering, University of Nottingham Ningbo China, Ningbo, 315100, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bd7826b5033c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malaysia?",
+      "evidence": {
+        "institution_id": "I142732210",
+        "institution_name": "University of Engineering and Technology Lahore",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Malaysia\"",
+          "author country MY"
+        ],
+        "affiliation_examples": [
+          "Center for Energy Science, Department of Mechanical Engineering, University of Malaya, Kuala Lumpur, Malaysia",
+          "Department of Mechanical Engineering, University of Engineering and Technology, Lahore, Punjab, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7fc0a3cf5c75",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3169712022",
+        "title": "POTENSI KITAR SEMULA BAHAN BUANGAN PLASTIK BAGI PENGHASILAN PRODUK KREATIF",
+        "language": "id"
+      },
+      "current_value": "language id",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d1662057d066",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4390967967",
+        "title": "Spatiotemporal Study of Microplastics on Tioman Island",
+        "language": "eo"
+      },
+      "current_value": "language eo",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4853d5258094",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4407939029",
+        "title": "The distribution of microplastic in soil at Lata Renyok, Jeli",
+        "language": "pl"
+      },
+      "current_value": "language pl",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-af63f44757f4",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4413449706",
+        "title": "Micro/nanoplastics and kidney—Letter to the Editor",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-73842a403efe",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7213448961",
+        "title": "PEMETAAN DAN ANALISIS TABURAN SISA PEPEJAL DOMESTIK MENGGUNAKAN GIS: KAJIAN KES TELUK LIKAS, SABAH",
+        "language": "ms"
+      },
+      "current_value": "language ms",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

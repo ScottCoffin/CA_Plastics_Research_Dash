@@ -1,0 +1,4605 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T03:41:56Z",
+  "region": "ireland",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 191,
+    "institution_type": 0,
+    "local_language_relevance": 1,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 191,
+    "institution_type": 0,
+    "local_language_relevance": 1,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-7f0b79a10da3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I126231945",
+        "institution_name": "Queen's University Belfast",
+        "works": 68,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Agri-Food and Biosciences Institute, Hillsborough, Co. Down, Northern Ireland BT16 6DR, UK",
+          "Biogeochemistry Research Group, Geography Department, School of Natural Sciences, Trinity College Dublin, Dublin, Ireland",
+          "Business Development and International Business, IVL Swedish Environmental Research Institute, Stockholm, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dd210e6fa2a0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I897542642",
+        "institution_name": "University of Plymouth",
+        "works": 28,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Centre for Research on the Ecological Impacts of Coastal Cities, A11 School of Biological Sciences, University of Sydney, NSW 2006, Australia",
+          "Centre for Research on the Ecological Impacts of Coastal Cities, Marine Ecology Laboratories, A11, School of Biological Sciences, University of Sydney, NSW 2006",
+          "Marine Biology & Ecology Research Group, School of Marine Science & Engineering, University of Plymouth, Plymouth PL4 8AA, United Kingdom"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d6cebddc849b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I1294671590",
+        "institution_name": "Centre National de la Recherche Scientifique",
+        "works": 27,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Earth Institute & School of Biology and Environmental Science, University College Dublin, Dublin, Ireland",
+          "Takuvik International Research Laboratory, CNRS/Université Laval/Sorbonne Université, Québec, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9ec1b57a4c73",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I23923803",
+        "institution_name": "University of Exeter",
+        "works": 25,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "British Antarctic Survey, High Cross, Madingley Rd, Cambridge CB3 0ET, United Kingdom of Great Britain and Northern Ireland",
+          "Centre for Research on the Ecological Impacts of Coastal Cities, Marine Ecology Laboratories, A11, School of Biological Sciences, University of Sydney, NSW 2006",
+          "College of Engineering, Mathematics and Physical Sciences, University of Exeter, United Kingdom of Great Britain and Ireland, United Kingdom"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4f188e0782af",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I45129253",
+        "institution_name": "University College London",
+        "works": 18,
+        "signals": [
+          "affiliation mentions \"Ireland\""
+        ],
+        "affiliation_examples": [
+          "Centre for Behaviour Change, Department of Clinical, Education and Health Psychology, University College London, London, United Kingdom of Great Britian and Nor",
+          "Department of Chemical Engineering, University College London, London, United Kingdom of Great Britain and Northern Ireland",
+          "Department of Mechanical Engineering, University College London, London, United Kingdom of Great Britain and Northern Ireland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-faccf0b85cda",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I134820265",
+        "institution_name": "Consejo Superior de Investigaciones Científicas",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"Ireland\""
+        ],
+        "affiliation_examples": [
+          "Department of Planetology and Habitability, Astrobiology Centre (CSIC-INTA), 28850, Torrejón de Ardoz, Madrid, Spain",
+          "Institute for Global Food Security, Queen's University, Belfast, 18-30 Malone Road, BT9 5BN, Northern Ireland, United Kingdom",
+          "Institute for Global Food Security, Queen's University, Belfast, 18-30 Malone Road, BT9 5BN, Northern Ireland, United Kingdom; Department of Planetology and Hab"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-494c2b1e764f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I138801177",
+        "institution_name": "University of Ulster",
+        "works": 13,
+        "signals": [
+          "affiliation mentions \"Ireland\""
+        ],
+        "affiliation_examples": [
+          "Built Environment Research Institute, Ulster University, Shore Road, County Antrim, BT37 OQB, Coleraine, Northern Ireland",
+          "Centre for Sustainable Technologies, Belfast School of Architecture and the Built Environment, Ulster University, Newtownabbey BT370QB, Northern Ireland, UK",
+          "Discipline of Geology, University of KwaZulu-Natal, Durban, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4342efbd484c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I161548249",
+        "institution_name": "Bangor University",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Dept. of Civil, Structural & Environmental Engineering, Trinity College Dublin, The University of Dublin, Dublin, Ireland",
+          "Plant and Agri-biosciences Centre, Ryan Institute, NUI Galway, Galway, Ireland",
+          "School of Engineering, University of Limerick, Limerick, V94 T9PX, Ireland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ea81b49c500b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I47508984",
+        "institution_name": "Imperial College London",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"IRELAND\""
+        ],
+        "affiliation_examples": [
+          "Centre for Environmental Policy , Imperial College London, Exhibition Road, South Kensington, London, SW7 2AZ, UNITED KINGDOM OF GREAT BRITAIN AND NORTHERN IREL",
+          "Department of Chemical Engineering Imperial College London South Kensington Campus London SW7 2AZ UK",
+          "Imperial College London - South Kensington Campus: Imperial College London Chemical Engineering UNITED KINGDOM OF GREAT BRITAIN AND NORTHERN IRELAND"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-11aabcebe337",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I176790772",
+        "institution_name": "Murdoch University",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Hawkesbury Institute for the Environment, Western Sydney University, Penrith, NSW, 2751, Australia",
+          "Soils West, Centre for Sustainable Farming Systems, Food Futures Institute, Murdoch University, Murdoch, WA, 6105, Australia",
+          "Soils West, Centre for Sustainable Farming Systems, Food Futures Institute, Murdoch University, Murdoch, WA, 6105, Australia; Teagasc, Environment, Soils and La"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-37c14dca5c34",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I40120149",
+        "institution_name": "University of Oxford",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"IRELAND\"",
+          "affiliation mentions \"Ireland\""
+        ],
+        "affiliation_examples": [
+          ": University of Oxford Department of Engineering Science, Engineering Science, UNITED KINGDOM OF GREAT BRITAIN AND NORTHERN IRELAND",
+          "Department of Chemistry Chemistry Research Laboratory University of Oxford 12 Mansfield Rd Oxford OX1 3TA UK",
+          "Department of Chemistry University of Oxford Mansfield Rd Oxford OX1 3TA UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5ce7ef4d42b5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I43439940",
+        "institution_name": "University of Southampton",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "3GAU-Radioanalytics, School of Ocean and Earth Science, National Oceanography Centre,University of Southampton,United Kingdom of Great Britain and Northern Irel",
+          "Centre for Environmental Science, School of Geography & Environmental Science,University of Southampton,United Kingdom of Great Britain and Northern Ireland",
+          "Faculty of Engineering and Life Sciences,University of Southampton,United Kingdom of Great Britain and Northern Ireland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f0e16b3627d7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I83558840",
+        "institution_name": "Universidade Nova de Lisboa",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "MARE - Marine and Environmental Sciences Centre, Department of Science and Environmental Engineering, FCT, Universidade NOVA de Lisboa, Caparica, 2829-516 Capar",
+          "MARE - Marine and Environmental Sciences Centre, Faculdade de Ciências e Tecnologia, Universidade NOVA de Lisboa, Campus da Caparica, 2829-516 Caparica, Portuga",
+          "MFRC - Marine and Freshwater Research Centre, Galway-Mayo Institute of Technology, Dublin Road, Galway, Ireland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dcf5c160d001",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I115891769",
+        "institution_name": "Universidade dos Açores",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "IMAR – Instituto do Mar, Departamento de Oceanografia e Pescas, Universidade dos Açores, 9901-862 Horta, Portugal",
+          "MFRC - Marine and Freshwater Research Centre, Galway-Mayo Institute of Technology (GMIT), Dublin Road, Galway, Ireland; IMAR - Instituto do Mar, Departamento de",
+          "MFRC – Marine and Freshwater Research Centre, Galway-Mayo Institute of Technology (GMIT), Dublin Road, Galway, Ireland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-95fe413f3f50",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I143804889",
+        "institution_name": "Loughborough University",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"IRELAND\"",
+          "affiliation mentions \"Ireland\""
+        ],
+        "affiliation_examples": [
+          "Chemistry Department, School of Science Loughborough University Loughborough LE11 3TU UK",
+          "Loughborough University School of Science epinal way loughborough UNITED KINGDOM OF GREAT BRITAIN AND NORTHERN IRELAND",
+          "Loughborough University School of Science, epinal way, loughborough, UNITED KINGDOM OF GREAT BRITAIN AND NORTHERN IRELAND"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-17ea47a97c11",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I2802566253",
+        "institution_name": "Plymouth Marine Laboratory",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"IRELAND\"",
+          "affiliation mentions \"Ireland\""
+        ],
+        "affiliation_examples": [
+          "PML - Plymouth Marine Laboratory (Prospect Place The Hoe Plymouth PL1 3DH - United Kingdom)",
+          "Plymouth Marine Laboratory (PML), Earth Observation Science and Applications, Plymouth, United Kingdom of Great Britain and Northern Ireland",
+          "Plymouth Marine Laboratory, PML, Plymouth, PL1 3DH, UNITED KINGDOM OF GREAT BRITAIN AND NORTHERN IRELAND"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8c2ae8607e83",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I39555362",
+        "institution_name": "University of Warwick",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"IRELAND\"",
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Biogeochemistry Research Group, Geography Department, School of Natural Sciences, Trinity College Dublin, Dublin 2, Ireland",
+          "Biogeochemistry Research Group, Geography Department, School of Natural Sciences, Trinity College Dublin, Dublin, Ireland",
+          "Department of Chemistry School of Engineering and Sciences SRM University AP Neerukonda (P.O.), Guntur (dist) 522 240 Andhra Pradesh India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-50c363c6cfbb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I1319328641",
+        "institution_name": "British Antarctic Survey",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "British Antarctic Survey, High Cross Madingley Road, Cambridge CB3 0ET, United Kingdom of Great Britain and Northern Ireland",
+          "British Antarctic Survey, High Cross, Madingley Rd, Cambridge CB3 0ET, United Kingdom of Great Britain and Northern Ireland",
+          "British Antarctic Survey, Natural Environment Research Council, Cambridge, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5d7816aa93bd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I4210155175",
+        "institution_name": "Agri Food and Biosciences Institute",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Ireland\""
+        ],
+        "affiliation_examples": [
+          "Agri-Food and Biosciences Institute, 18a Newforge Lane, Belfast BT9 5PX, Northern Ireland, U.K",
+          "Agri-Food and Biosciences Institute, 18a Newforge Lane, Belfast, BT9 5PX, Northern Ireland, UK",
+          "Agri-Food and Biosciences Institute, Belfast, Northern Ireland, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9fa439c9515e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I76130692",
+        "institution_name": "Zhejiang University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "AMBER Research Centre and Centre for Research on Adaptive Nanostructures and Nanodevices (CRANN), Trinity College Dublin, Dublin, Ireland",
+          "Huanjiang Laboratory, Zhejiang University, Zhuji, 311816, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-61bbdd75114a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I90610280",
+        "institution_name": "South China University of Technology",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Academy of Contemporary Food Engineering, South China University of Technology, Guangzhou Higher Education Mega Center, Guangzhou 510006, China",
+          "Academy of Contemporary Food Engineering, South China University of Technology, Guangzhou Higher Education Mega Center, Guangzhou, China",
+          "Academy of Contemporary Food Engineering, South China University of Technology, Guangzhou Higher Education Mega Centre, Guangzhou 510006, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-264b613962ef",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I1118541",
+        "institution_name": "University of East Anglia",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Centre for Ecology, Evolution and Conservation, School of Environmental Sciences, University of East Anglia, NR4 7TJ, Norwich, England",
+          "Centre for Ecology, Evolution and Conservation, School of Environmental Sciences, University of East Anglia, Norwich, England",
+          "Department of ERM, Faculty of Agriculture, University College Dublin, Dublin, Ireland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c9cbe636522f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I129801699",
+        "institution_name": "University of Tasmania",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Centre for Marine Socioecology, University of Tasmania, Hobart, Australia",
+          "UCC School of Law, University College Cork, Cork, Ireland",
+          "University College Cork"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3668fce2e56f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I1332124652",
+        "institution_name": "Centre for Environment, Fisheries and Aquaculture Science",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Ireland\""
+        ],
+        "affiliation_examples": [
+          "Centre for Environment, Fisheries and Aquaculture Science, Lowestoft Laboratory, Pakefield Road, Lowestoft, Suffolk NR33 0HT, England, United Kingdom of Great B"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8801e69fe89c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I146655781",
+        "institution_name": "University of Liverpool",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"IRELAND\""
+        ],
+        "affiliation_examples": [
+          "University of Liverpool (Liverpool L69 3BX, United Kingdom - United Kingdom)",
+          "University of Liverpool, Dpt of Earth and Environmental Sciences, Liverpool, L69 3BX, UNITED KINGDOM OF GREAT BRITAIN AND NORTHERN IRELAND"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7d653176817e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I182083151",
+        "institution_name": "Universidad Rey Juan Carlos",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Ireland\""
+        ],
+        "affiliation_examples": [
+          "Department of Chemical and Environmental Engineering, Universidad Rey Juan Carlos, C/Tulipán s/n, 28933 Móstoles, Madrid, Spain",
+          "Department of Chemical and Environmental Engineering, Universidad Rey Juan Carlos, C/Tulipán s/n, 28933 Móstoles, Madrid, Spain; Prophotonix IRL LTD, 3020 Euro",
+          "Department of Chemical and Environmental Technology, ESCET, Universidad Rey Juan Carlos, C/Tulipán S/n, 28933, Móstoles, Madrid, Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7696d8089588",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I197940685",
+        "institution_name": "National Oceanography Centre",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "3GAU-Radioanalytics, School of Ocean and Earth Science, National Oceanography Centre,University of Southampton,United Kingdom of Great Britain and Northern Irel",
+          "National Oceanography Centre, European Way, Southampton SO14 3ZH, UK",
+          "National Oceanography Centre, European Way, Southampton SO14 3ZH, UK; University of Southampton, University Road, Southampton SO17 1BJ, UK; University of Galway"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2d88a690ec88",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I200284239",
+        "institution_name": "Universidade de Santiago de Compostela",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "CRETUS Research Center, Nonlinear Physics Group, Faculty of Physics, University of Santiago de Compostela, Spain",
+          "Department of Chemical Engineering, Institute of Technology, University of Santiago de Compostela, Santiago de Compostela, Spain",
+          "Department of Microbiology, School of Natural Sciences and Ryan Institute, National University of Ireland, Galway, Ireland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-07f5065703c1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I200763008",
+        "institution_name": "Justus-Liebig-Universität Gießen",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Institute of Plant Ecology, Justus Liebig University Giessen, Heinrich-Buff-Ring 26, 35392 Giessen, Germany",
+          "Institute of Plant Ecology, Justus-Liebig University Giessen, Heinrich-Buff-Ring 26, 35392, Giessen, Germany",
+          "Liebig Centre for Agroecology and Climate Impact Research, Institute of Plant Ecology, Justus Liebig University, Giessen 35392, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-34c6b69632e1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I28290843",
+        "institution_name": "University of Surrey",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"IRELAND\""
+        ],
+        "affiliation_examples": [
+          "School of Engineering University of Surrey Stag Hill Campus Guildford GU2 7XH UK",
+          "University of Surrey Faculty of Engineering and Physical Sciences School of Engineering School of Engineering Stag Hill Campus GU2 7XH GUILDFORD UNITED KINGDOM",
+          "University of Surrey Faculty of Engineering and Physical Sciences School of Engineering UNITED KINGDOM OF GREAT BRITAIN AND NORTHERN IRELAND"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cb8a6992434b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I28407311",
+        "institution_name": "University of Manchester",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Ireland\""
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-74b9f2c21e10",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I32597200",
+        "institution_name": "Ghent University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Ghent University, Faculty of Veterinary Medicine, Department of Veterinary Public Health and Food Safety, Laboratory of Chemical Analysis, Merelbeke, Belgium",
+          "Queen's University, School of Biological Sciences, Molecular Biosciences, Institute for Global Food Security, Belfast, Northern Ireland, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7943965369e7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I52099693",
+        "institution_name": "University of York",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Ireland\""
+        ],
+        "affiliation_examples": [
+          "Department of Archaeology, University of York, York, England, United Kingdom of Great Britain and Northern Ireland",
+          "Department of Scientific Research, The British Museum, London, England, United Kingdom of Great Britain and Northern Ireland",
+          "York Institute of Tropical Ecosystems, Department of Environment and Geography, University of York, United Kingdom of Great Britain, and Northern Ireland, Unite"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2be7cdab4521",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I59433898",
+        "institution_name": "Brunel University of London",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Brunel University",
+          "College of Engineering, Design and Physical Sciences, Brunel University London, Kingston Ln, London, Uxbridge, UB8 3PH, United Kingdom of Great Britain and Nort",
+          "University College Dublin, School of Sociology, College of Social Sciences and Law, Dublin, --- Select One ---, Ireland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-13cd87f25cde",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I63098007",
+        "institution_name": "Liverpool John Moores University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Ireland\""
+        ],
+        "affiliation_examples": [
+          "Institute for Global Food Security, School of Biological Sciences, Queen's University Belfast, 19 Chlorine Gardens, Belfast BT9 5DL, Northern Ireland, UK",
+          "Institute for Global Food Security, School of Biological Sciences, Queen's University Belfast, 19 Chlorine Gardens, Belfast BT9 5DL, Northern Ireland, UK; Queen",
+          "Liverpool John Moores University , , 3 Byrom Sreett, Liverpool, U.K., L3 3AF"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0f733676b3b3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I66862912",
+        "institution_name": "Chalmers University of Technology",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Ireland\""
+        ],
+        "affiliation_examples": [
+          "BiOrbic Research Ireland Centre for Bioeconomy, Dublin, Ireland",
+          "Consorzio Italbiotec, 20126, Milan, Italy",
+          "Department of Environmental and Energy Sciences, Division of Environmental Systems Analysis, Chalmers University of Technology, 412 96, Gothenburg, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5737a3031ba4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I79619799",
+        "institution_name": "University of Birmingham",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"IRELAND\"",
+          "affiliation mentions \"Ireland\""
+        ],
+        "affiliation_examples": [
+          "School of Chemistry University of Birmingham Birmingham B15 2TT UK",
+          "School of Chemistry University of Birmingham Edgbaston B15 2TT UK",
+          "University of Birmingham School of Chemistry Edgbaston B15 2TT Birmingham UNITED KINGDOM OF GREAT BRITAIN AND NORTHERN IRELAND"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1a2b9ae64a62",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I97018004",
+        "institution_name": "Stanford University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Brain Capital Alliance, San Francisco, CA, USA",
+          "Brain Capital Alliance, San Francisco, CA, USA; Center for Health and Biosciences, The Baker Institute for Public Policy, Rice University, Houston, TX 77005, US",
+          "Center for Health and Biosciences, The Baker Institute for Public Policy, Rice University, Houston, TX 77005, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c529a0bbfa21",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I129604602",
+        "institution_name": "The University of Sydney",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Centre for Research on the Ecological Impacts of Coastal Cities, A11 School of Biological Sciences, University of Sydney, NSW 2006, Australia",
+          "Centre for Research on the Ecological Impacts of Coastal Cities, Marine Ecology Laboratories, A11, School of Biological Sciences, University of Sydney, NSW 2006",
+          "Marine Biology & Ecology Research Group, School of Marine Science & Engineering, University of Plymouth, Plymouth PL4 8AA, United Kingdom"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-73a90d251f4c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I136199984",
+        "institution_name": "Harvard University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Department of Humanities, Institute of Technology Carlow, Kilkenny road, R93 V960 Carlow, Ireland",
+          "School of Engineering and Applied Sciences, Harvard University, Cambridge, MA 02138, USA",
+          "School of Mechanical and Material Engineering, University College Dublin, Belfield, D04V1W8 Dublin 4, Ireland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-662022c1a2ef",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I162827531",
+        "institution_name": "Indian Institute of Technology Bombay",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, Indian Institute of Technology Bombay, Mumbai, India",
+          "Department of Civil, Structural and Environmental Engineering, Trinity College Dublin, Dublin, Ireland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2448bac21590",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I191240316",
+        "institution_name": "University of Hull",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Ireland\""
+        ],
+        "affiliation_examples": [
+          "Coastal Marine Ecosystems Research Centre, Central Queensland University, Gladstone, QLD 4680, Australia",
+          "Department of Biological and Marine Sciences, University of Hull, Hull HU6 7RX, England, United Kingdom of Great Britain and Northern Ireland",
+          "Department of Biological and Marine Sciences, University of Hull, Hull HU6 7RX, England, United Kingdom of Great Britain and Northern Ireland; Coastal Marine Ec"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-eb4b60d991fd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I205051169",
+        "institution_name": "Kingston University London",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Ireland\""
+        ],
+        "affiliation_examples": [
+          "Kingston University, Penrhyn Road, Kingston Upon Thames, Surrey KT1 2EE, United Kingdom of Great Britain and Northern Ireland",
+          "University College London, Gower St, London WC1E 6BT, United Kingdom of Great Britain and Northern Ireland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-089a80d439dd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I76903346",
+        "institution_name": "University of Coimbra",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Ireland\""
+        ],
+        "affiliation_examples": [
+          "Almac Sciences, Department of Biocatalysis and Isotope Chemistry, Almac House, 20 Seagoe Industrial Estate, Craigavon, BT63 5QD, Northern Ireland UK",
+          "CNC -Center for Neuroscience and Cell Biology, Institute for Interdisciplinary Research (IIIUC), University of Coimbra, 3004-504 Coimbra, Portugal",
+          "] CICECO -Aveiro Institute of Materials, 3810-193 Aveiro, Portugal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0ede7b64cb1e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I7882870",
+        "institution_name": "University of Glasgow",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Ireland\""
+        ],
+        "affiliation_examples": [
+          "University of Glasgow, United Kingdom of Great Britain and Northern Ireland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f1a17bfa5662",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I79510175",
+        "institution_name": "Cardiff University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Ireland\""
+        ],
+        "affiliation_examples": [
+          "Cardiff University, Cardiff, United Kingdom, Cardiff, CF10 3AT, United Kingdom of Great Britain and Northern Ireland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-49ee8059bb68",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I1284762954",
+        "institution_name": "Zhejiang A & F University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "AMBER Research Centre and Centre for Research on Adaptive Nanostructures and Nanodevices (CRANN), Trinity College Dublin, Dublin 2, Dublin D02PN40, Ireland",
+          "AMBER Research Centre and Centre for Research on Adaptive Nanostructures and Nanodevices (CRANN), Trinity College Dublin, Dublin, Ireland",
+          "College of Environmental and Resources Sciences, Zhejiang Agriculture and Forestry University, Hangzhou, 311300, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e247a51537b9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I130828816",
+        "institution_name": "University of Leeds",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Ireland\""
+        ],
+        "affiliation_examples": [
+          "Economic Division,University of Leeds Faculty of Business,United Kingdom of Great Britain and Northern Ireland",
+          "University of Leeds School of Geography, Leeds, United Kingdom of Great Britain and Northern Ireland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0456582c55f6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I131249849",
+        "institution_name": "Oregon State University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Department of Biological and Ecological Engineering, Oregon State University, Corvallis, Oregon 97331, United States",
+          "Environmental Research Institute, MaREI centre, University College Cork, Cork, Ireland",
+          "School of Engineering, University College Cork, Cork, Ireland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d28401c787bf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I138690464",
+        "institution_name": "University of Ghana",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Department of Agricultural Economics and Agribusiness, College of Basic and Applied Sciences, University of Ghana, Accra, Ghana",
+          "Socio-Economic Marine Research Unit (SEMRU), Whitaker Institute, National University of Ireland, Galway, Ireland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-62bfd15479a8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I153297377",
+        "institution_name": "Medical University of South Carolina",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Ireland\""
+        ],
+        "affiliation_examples": [
+          "Department of Medicine, Medical University of South Carolina, Charleston, SC, 29425, USA",
+          "Department of Medicine, Medical University of South Carolina, Charleston, South Carolina 29425, United States",
+          "Department of Medicine, Medical University of South Carolina, Charleston, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c79d756c0975",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I180670191",
+        "institution_name": "University of California, San Francisco",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Brain Capital Alliance, San Francisco, CA, USA",
+          "Brain Capital Alliance, San Francisco, CA, USA; Center for Health and Biosciences, The Baker Institute for Public Policy, Rice University, Houston, TX 77005, US",
+          "Center for Health and Biosciences, The Baker Institute for Public Policy, Rice University, Houston, TX 77005, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-90b6e0d55be5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I189575948",
+        "institution_name": "South Valley University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Ireland\""
+        ],
+        "affiliation_examples": [
+          "Chemistry Department, Faculty of Science, South Valley University, Qena, 83523, Egypt",
+          "Nanocomposite Catalysts Lab, Chemistry Department, Faculty of Science at Qena, South Valley University, Qena, 83523, Egypt",
+          "School of Chemistry and Chemical Engineering, Queen’s University Belfast, Belfast, BT9 5AG, Northern Ireland, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bd7fc04d08ab",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I192365124",
+        "institution_name": "Sri Lanka Institute of Information Technology",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, Sri Lanka Institute of Information Technology, Sri Lanka",
+          "Department of Civil Engineering, Sri Lanka Institute of Information Technology, Sri Lanka; Department of Process, Energy and Transport Engineering, Munster Tech",
+          "Department of Process, Energy and Transport Engineering, Munster Technological University, Ireland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8d1ed6acca4f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I3018483916",
+        "institution_name": "University Medical Center Utrecht",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0a84c7662d85",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I3923682",
+        "institution_name": "Soochow University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Centre of Micro/Nano Manufacturing Technology (MNMT-Dublin), School of Mechanical & Materials Engineering, University College Dublin, Belfield, Dublin 4D04 KW52",
+          "National Engineering Laboratory for Modern Silk, China National Textile and Apparel Council Key Laboratory of Natural Dyes, College of Textile and Clothing Engi"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9b97d1c568b7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I4210090489",
+        "institution_name": "State Key Laboratory of Pollution Control and Resource Reuse",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Department of Civil, Structural and Environmental Engineering, Trinity College Dublin, D02, Dublin, PN40, Ireland",
+          "State Key Laboratory of Pollution Control and Resource Reuse, School of the Environment, Nanjing University, Nanjing, 210093, Jiangsu, People’s Republic of Chin"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c79e3915d3dd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I4210114607",
+        "institution_name": "IVL Swedish Environmental Research Institute",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Ireland\""
+        ],
+        "affiliation_examples": [
+          "Business Development and International Business, IVL Swedish Environmental Research Institute, Stockholm, Sweden",
+          "IVL Swedish Environmental Research Institute , Stockholm , Sweden",
+          "Queen's University of Belfast , Belfast , Northern Ireland of UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c8c43cab6b31",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I4210126248",
+        "institution_name": "Jiyang College of Zhejiang A&F University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "AMBER Research Centre and Centre for Research on Adaptive Nanostructures and Nanodevices (CRANN), Trinity College Dublin, Dublin 2, Dublin D02PN40, Ireland",
+          "AMBER Research Centre and Centre for Research on Adaptive Nanostructures and Nanodevices (CRANN), Trinity College Dublin, Dublin, Ireland",
+          "College of Environmental and Resources Sciences, Zhejiang Agriculture and Forestry University, Hangzhou, 311300, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1c1e111d68eb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I51216347",
+        "institution_name": "Anglia Ruskin University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Biogeochemistry Research Group, Geography Department, School of Natural Sciences, Trinity College Dublin, Dublin 2, Ireland",
+          "Department of Life Sciences, Anglia Ruskin University, Cambridge, United Kingdom, CB11PT",
+          "School of Life Sciences, Gibbet Hill Campus, University of Warwick, Coventry, United Kingdom, CV47AL"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-464b5227e772",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I51601045",
+        "institution_name": "University of Bath",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"IRELAND\"",
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, University of Bath, Claverton Down, Bath, BA27AY, UK",
+          "Department of Chemistry University of Bath Claverton Down Bath BA2 7AY UK",
+          "Institute of Sustainability and Climate Change University of Bath Claverton Down Bath BA2 7AY UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c023e0c1446a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I84884186",
+        "institution_name": "Newcastle University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Ireland\""
+        ],
+        "affiliation_examples": [
+          "Faculty of Health and Life Sciences, Northumbria University, Newcastle upon Tyne NE7 7YT, United Kingdom of Great Britain and Northern Ireland",
+          "The Dove Marine Laboratory, School of Natural and Environmental Sciences: Marine Sciences, Newcastle University, Cullercoats, North Shields NE30 4PZ, United Kin"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8faee3f31f8e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I12093191",
+        "institution_name": "University of Stirling",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Ireland\""
+        ],
+        "affiliation_examples": [
+          "University of Stirling, United Kingdom of Great Britain and Northern Ireland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-768e063e48f8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I1289431368",
+        "institution_name": "Marine Scotland",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Ireland\""
+        ],
+        "affiliation_examples": [
+          "Marine Scotland Science, Marine Laboratory, Aberdeen AB11 9DB, United Kingdom of Great Britain and Northern Ireland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3282b567fd05",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I130343225",
+        "institution_name": "Universiti Putra Malaysia",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Centre for Research and Innovation, International College of Auckland, Auckland, New Zealand",
+          "Department of Civil Engineering, Faculty of Engineering, University Putra Malaysia, Seri Kembangan, Malaysia",
+          "Department of Civil Engineering, School of Engineering, Abdu Gusau Polytechnic, Talata Mafara, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c987dcee54b9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I141816643",
+        "institution_name": "Natural Environment Research Council",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "British Antarctic Survey, Natural Environment Research Council, Cambridge, UK",
+          "British Antarctic Survey, Natural Environment Research Council, High Cross, Cambridge, CB3 OET, U.K. and University College Cork, Cork, Ireland",
+          "Department of Zoology and Animal Ecology, University College Cork, Cork, Ireland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-842a32259737",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I145722265",
+        "institution_name": "University of Thessaly",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Department of Respiratory Medicine, University Hospital of Larissa, Faculty of Medicine, School of Health Sciences, University of Thessaly, 41110 Larissa, Greec",
+          "School of Medicine, University College Dublin, D04V1W8 Dublin, Ireland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-032200a4e482",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I154851008",
+        "institution_name": "Indian Institute of Technology Roorkee",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Bernal Institute, University of Limerick, V94 T9PX Limerick, Ireland",
+          "Department of Polymer and Process Engineering, Indian Institute of Technology, Roorkee 247 667, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0ae846d71c5b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I159176309",
+        "institution_name": "Universität Hamburg",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "School of Biomolecular and Biomedical Sciences, Centre for Synthesis and Chemical Biology, Conway Institute for Biomolecular and Biomedical Research, Ardmore Ho"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-acf4b96e50ac",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I165932596",
+        "institution_name": "National University of Singapore",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Asia Research Institute, National University of Singapore, Singapore",
+          "Omics Center for Agriculture, Bioresources, Food and Health, Kasetsart University (OmiKU), Bangkok 10900, Thailand",
+          "School of Law and Government, Dublin City University, Dublin"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ecfa4da359f4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I177877127",
+        "institution_name": "The University of Western Australia",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Centre for Eye Research Ireland, Environmental Sustainability and Health Institute, Technological University Dublin, Dublin, Ireland",
+          "Centre for Ophthalmology and Visual Science (Incorporating Lion's Eye Institute), University of Western Australia, Perth, Australia",
+          "University of Western Australia, WA School of Agriculture and Environment, Perth, WA 6009, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a42895234364",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I184558857",
+        "institution_name": "Royal Holloway University of London",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Ireland\""
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1623bb509dc1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I197347611",
+        "institution_name": "Korea University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Division of Environmental Science and Ecological Engineering, Korea University, Seoul, 02841, Republic of Korea",
+          "School of Biosystems and Food Engineering, University College Dublin, Belfield, Dublin 4, Ireland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-98b2f3093f0b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I32062511",
+        "institution_name": "Heriot-Watt University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Ireland\""
+        ],
+        "affiliation_examples": [
+          "Central Queensland University, Coastal Marine Ecosystems Research Centre, Gladstone, QLD 4680, Australia",
+          "Heriot- Watt University, International Centre for Island Technology, Stromness, Orkney KW16 3AW, Scotland, United Kingdom of Great Britain and Northern Ireland",
+          "Heriot- Watt University, International Centre for Island Technology, Stromness, Orkney KW16 3AW, Scotland, United Kingdom of Great Britain and Northern Ireland;"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6db74739b0d4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I4210131919",
+        "institution_name": "Xi'an University of Technology",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Department of Civil, Structural and Environmental Engineering, Trinity College, Dublin, Ireland",
+          "Department of Municipal and Environmental Engineering, School of Water Resources and Hydroelectric Engineering, Xi'an University of Technology, Xi'an, 710048, P",
+          "State Key Laboratory of Eco-Hydraulics in Northwest Arid Region, Xi'an University of Technology, Xi'an, 710048, PR China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5d28635fff97",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I61057504",
+        "institution_name": "Fujian Agriculture and Forestry University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Engineering Research Centre of Fujian-Taiwan Special Marine Food Processing and Nutrition, Ministry of Education, Fuzhou, 350002, China; College of Food Science"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c86a1227452d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I63072094",
+        "institution_name": "University of Portsmouth",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"IRELAND\"",
+          "affiliation mentions \"Ireland\""
+        ],
+        "affiliation_examples": [
+          "Department of Research & Innovation, Portsmouth Hospitals University NHS Trust, Lancaster House, Queen Alexandra Hospital, Cosham, Portsmouth PO6 3LY, United Ki",
+          "Department of Research , Portsmouth Hospitals University NHS Trust, Lancaster House, Queen Alexandra Hospital, Cosham, Portsmouth, PO6 3LY, Portsmouth, PO6 3LY,",
+          "School of Electrical and Mechanical Engineering, University of Portsmouth Faculty of Technology, Portsmouth, UK, Portsmouth, England, PO1 3AH, United Kingdom of"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-674e8df1565c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I63525965",
+        "institution_name": "Western Sydney University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Hawkesbury Institute for the Environment, Western Sydney University, Penrith, NSW 2751, Australia",
+          "Hawkesbury Institute for the Environment, Western Sydney University, Penrith, NSW, 2751, Australia",
+          "Soils West, Centre for Sustainable Farming Systems, Food Futures Institute, Murdoch University, Murdoch, WA, 6105, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cd03cfc187d5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I69416788",
+        "institution_name": "South African Institute for Aquatic Biodiversity",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Ireland\""
+        ],
+        "affiliation_examples": [
+          "Institute for Global Food Security, School of Biological Sciences, Queen's University Belfast, BT9 5DL, Belfast, Northern Ireland, UK",
+          "South African Institute for Aquatic Biodiversity, Makhanda, 6140, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4f782d97448b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I71052956",
+        "institution_name": "University of Reading",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Ireland\""
+        ],
+        "affiliation_examples": [
+          "Ecology and Evolutionary Biology, School of Biological Sciences, University of Reading, Harborne Building, Reading RG6 6AS, England, United Kingdom of Great Bri",
+          "Ecology and Evolutionary Biology, School of Biological Sciences, University of Reading, Reading RG6 6AS, England, United Kingdom",
+          "Institute for Global Food Security, School of Biological Sciences, Queen's University Belfast, Medical Biology Centre, Belfast BT9 7BL, Northern Ireland, United"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b761a6ea5f32",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I71637028",
+        "institution_name": "University of Brighton",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Ireland\""
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8b9ba665bdaa",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I74899385",
+        "institution_name": "Central Queensland University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Ireland\""
+        ],
+        "affiliation_examples": [
+          "Central Queensland University, Coastal Marine Ecosystems Research Centre, Gladstone, QLD 4680, Australia",
+          "Coastal Marine Ecosystems Research Centre, Central Queensland University, Gladstone, QLD 4680, Australia",
+          "Department of Biological and Marine Sciences, University of Hull, Hull HU6 7RX, England, United Kingdom of Great Britain and Northern Ireland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e4449d57bd4e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I92614990",
+        "institution_name": "Tokyo University of Agriculture and Technology",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, University of Galway, University Road, Galway H91 TK33, Ireland",
+          "Global Innovation Research Institute, Tokyo University of Agriculture and Technology, 3-8-1 Harumi-Cho, Fuchu, Tokyo 185-8538, Japan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e8099b8453c7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I122140584",
+        "institution_name": "Universidade Federal do Rio de Janeiro",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Departamento de Microbiologia e Parasitologia, Instituto Biomédico, Universidade Federal Fluminense, Niterói, Brazil",
+          "Instituto de Microbiologia Paulo de Góes, Universidade Federal do Rio de Janeiro, Rio de Janeiro, Brazil",
+          "School of Microbiology, University College Cork, Cork, Ireland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9a672f1b7c75",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I127165138",
+        "institution_name": "University of Suffolk",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ireland\""
+        ],
+        "affiliation_examples": [
+          "Suffolk Sustainability Research Institute (SSI), University of Suffolk, Waterfront Building, Ipswich, Suffolk IP4 1QJ, United Kingdom of Great Britain and North"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4f029dd7fd3b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I1281029379",
+        "institution_name": "International Atomic Energy Agency",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "INRS–Armand‐Frappier Health Biotechnology Research Centre, Research Laboratories in Sciences, Applied to Food (RESALA), MAPAQ Research Chair in Food Safety and",
+          "School of Food Science and Environmental Health, College of Sciences and Health Technological University Dublin Dublin Ireland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4ac231ba8b0a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I134085113",
+        "institution_name": "King Fahd University of Petroleum and Minerals",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Chemistry Department, King Fahd University of Petroleum and Minerals, Dharan, Saudi Arabia",
+          "College of Science, School of Physics, University College Dublin (UCD), Belfield, Dublin, Ireland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-529fb6e32aec",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I149704539",
+        "institution_name": "Deakin University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Brain Capital Alliance, San Francisco, CA, USA",
+          "Brain Capital Alliance, San Francisco, CA, USA; Center for Health and Biosciences, The Baker Institute for Public Policy, Rice University, Houston, TX 77005, US",
+          "Center for Health and Biosciences, The Baker Institute for Public Policy, Rice University, Houston, TX 77005, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d0b0af2467ff",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I157227730",
+        "institution_name": "University of East London",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ireland\""
+        ],
+        "affiliation_examples": [
+          "Department of Bioscience, University of East London, Stratford Campus, London E15 4LZ, United Kingdom of Great Britain and Northern Ireland",
+          "Department of Bioscience, University of East London, Water Lane, London E15 4LZ, United Kingdom of Great Britain and Northern Ireland",
+          "Department of Engineering & Construction, University of East London, Docklands Campus, 4-6 University Way, London E16 2RD, United Kingdom of Great Britain and N"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cb5cecc5224d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I184903800",
+        "institution_name": "Environment Agency",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ireland\""
+        ],
+        "affiliation_examples": [
+          "Environment Agency, Bristol, United Kingdom of Great Britain and Northern Ireland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b9aeaa5091dc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I188455399",
+        "institution_name": "Scottish Environment Protection Agency",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ireland\""
+        ],
+        "affiliation_examples": [
+          "Scottish Environment Protection Agency, United Kingdom of Great Britain, and Northern Ireland, United Kingdom",
+          "Scottish Environmental Protection Agency, United Kingdom of Great Britain and Northern Ireland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-12441b8c8732",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I260719752",
+        "institution_name": "Scotland's Rural College",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Biorefining and Advanced Materials Research Center, SRUC, Kings Buildings, West Mains Road, Edinburgh EH9 3JG, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0a297aae133d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I2800296018",
+        "institution_name": "South West College",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ireland\""
+        ],
+        "affiliation_examples": [
+          "School of Mechanical and Aerospace Engineering, Queen’s University Belfast, Belfast, BT9 5AH, Northern Ireland, UK",
+          "School of Mechanical and Aerospace Engineering, Queen’s University Belfast, Stranmillis Road, Belfast, Northern Ireland, BT9 5AH, UK",
+          "South West College, Cookstown, Co. Tyrone, BT80 8DN, Northern Ireland, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b64d2372cdd6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I3130228804",
+        "institution_name": "Heliopolis University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Centre for Polymer Sustainability, PRISM Research Institute, Technological University of the Shannon: Midlands Midwest, University Road, Athlone N37 HD68, Co. W",
+          "PRISM Research Institute, Technological University of the Shannon Midlands Midwest, Athlone, N37HD68, Ireland",
+          "Pharmaceutical Chemistry Department, Faculty of Pharmacy, Heliopolis University, Cairo - Belbeis Desert Road, El Salam, Cairo 11777, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0f8a62914926",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I39147953",
+        "institution_name": "Universidad de Cádiz",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Departamento de Biologia, Facultad de Ciencias del Mar y Ambientales, Universidad de Cádiz, Spain",
+          "Earth and Ocean Sciences, School of Natural Sciences and Ryan Institute, National University of Ireland Galway, Ireland",
+          "Earth and Ocean Sciences, School of Natural Sciences and Ryan Institute, National University of Ireland Galway, Ireland; Departamento de Biologia, Facultad de C"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4053158db81f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I4210088717",
+        "institution_name": "University of the West Indies",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Department of Life Sciences, The University of the West Indies, St. Augustine, Trinidad and Tobago",
+          "Marine and Freshwater Research Centre, Galway Mayo Institute of Technology, Dublin Road, Galway, Ireland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c3ac4f8d201b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I4210089289",
+        "institution_name": "Estación Biológica de Doñana",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Estación Biológica de Doñana (EBD) , CSIC , 41092 Sevilla , Spain",
+          "School of Biological, Earth and Environmental Sciences , University College Cork , Distillery Fields , North Mall , Cork , Ireland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8041d8185040",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I4210107217",
+        "institution_name": "University Hospital of Larissa",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Department of Respiratory Medicine, University Hospital of Larissa, Faculty of Medicine, School of Health Sciences, University of Thessaly, 41110 Larissa, Greec",
+          "School of Medicine, University College Dublin, D04V1W8 Dublin, Ireland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-833a4f7a4da3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I4210108042",
+        "institution_name": "IVL Swedish Environmental Research Institute",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ireland\""
+        ],
+        "affiliation_examples": [
+          "Business Development and International Business, IVL Swedish Environmental Research Institute, Stockholm, Sweden",
+          "School of Chemistry & Chemical Engineering, Queen's University of Belfast, Belfast, Northern Ireland, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-21f0b848a747",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I4210118312",
+        "institution_name": "Centre for Marine Socioecology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Centre for Marine Socioecology, University of Tasmania, Hobart, Australia",
+          "UCC School of Law, University College Cork, Cork, Ireland",
+          "University College Cork"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4b1f574d898d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I43406934",
+        "institution_name": "Université Laval",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Earth Institute & School of Biology and Environmental Science, University College Dublin, Dublin, Ireland",
+          "Takuvik International Research Laboratory, CNRS/Université Laval/Sorbonne Université, Québec, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6bf02bf49348",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I4387155845",
+        "institution_name": "Galapagos Conservation Trust",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ireland\""
+        ],
+        "affiliation_examples": [
+          "Galapagos Conservation Trust, London, England, United Kingdom of Great Britain and Northern Ireland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-55dbf4584949",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I4405258862",
+        "institution_name": "Université de Toulouse",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "School of Chemical and Bioprocess Engineering, University College Dublin, Belfield, Dublin 4, Ireland",
+          "School of Chemical and Bioprocess Engineering, University College Dublin, Belfield, Dublin 4, Ireland; INP, ENSIACET, F-31432 Toulouse, France",
+          "Université de Toulouse, INPT, ENSIACET, F-31432 Toulouse, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4a10a4f3ddd5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I4405268571",
+        "institution_name": "Institute of Global Innovation Research (Tokyo University of Agriculture and Technology)",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, University of Galway, University Road, Galway H91 TK33, Ireland",
+          "Global Innovation Research Institute, Tokyo University of Agriculture and Technology, 3-8-1 Harumi-Cho, Fuchu, Tokyo 185-8538, Japan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0082268d4121",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I4405269916",
+        "institution_name": "Asia Research Institute",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Asia Research Institute, National University of Singapore, Singapore",
+          "Omics Center for Agriculture, Bioresources, Food and Health, Kasetsart University (OmiKU), Bangkok 10900, Thailand",
+          "School of Law and Government, Dublin City University, Dublin"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3d6486efa92c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I51452335",
+        "institution_name": "Panjab University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ireland\""
+        ],
+        "affiliation_examples": [
+          "SAIF/CIL, Panjab University, Chandigarh 160014, India; School of Pharmacy, Queens University Belfast, 97 Lisburn Road, Belfast BT9 7BL, Northern Ireland, United"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1a142998a75e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I67357951",
+        "institution_name": "KIIT University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "School of Biotechnology, KIIT Deemed to be University, Bhubaneswar, Odisha, 751024, India; UCD School of Chemical and Bioprocess Engineering, University College"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-08645e7363a9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I72565114",
+        "institution_name": "Luoyang Institute of Science and Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Luoyang Institute of Science and Technology, China",
+          "Software Research Institute, Technological University of the Shannon: Midlands Midwest, Ireland",
+          "Software Research Institute, Technological University of the Shannon: Midlands, Ireland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b7b3316ca1da",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I80180929",
+        "institution_name": "Universidad de Murcia",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Interdisciplinary Laboratory of Clinical Analysis Interlab-UMU, Regional Campus of International Excellence Mare Nostrum, University of Murcia, Espinardo, Murci",
+          "Moorepark Animal and Grassland Research Center, Teagasc, Irish Agriculture and Food Development Authority, P61 C996 Cork, Ireland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fe17de4fed04",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I879563668",
+        "institution_name": "Universidade Estadual Paulista (Unesp)",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "PRISM Research Institute, Technological University of the Shannon: Midlands Midwest, N37HD68 Athlone, Ireland",
+          "PRISM Research Institute, Technological University of the Shannon: Midlands Midwest, N37HD68 Athlone, Ireland; Universidade Estadual Paulista, 47 Engeneering Fa",
+          "Universidade Estadual Paulista, 47 Engeneering Faculty, 12516-410 Guaratingueta, Sao Paulo, Brazil"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c9080ce2f754",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I881766915",
+        "institution_name": "Nanjing University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Department of Civil, Structural and Environmental Engineering, Trinity College Dublin, D02, Dublin, PN40, Ireland",
+          "State Key Laboratory of Pollution Control and Resource Reuse, School of the Environment, Nanjing University, Nanjing, 210093, Jiangsu, People’s Republic of Chin"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-915146bfdae4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I889458895",
+        "institution_name": "University of Hong Kong",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "The Swire Institute of Marine Science, Hong Kong Special Administrative Region; School of Biological Sciences, The University of Hong Kong, Hong Kong Special Ad"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c3a9dde11038",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I909854389",
+        "institution_name": "London School of Economics and Political Science",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ireland\""
+        ],
+        "affiliation_examples": [
+          "Centre for Philosophy of Natural and Social Science, London School of Economics and Political Science, London WC2A 2AE, UK",
+          "Institute for Global Food Security, School of Biological Sciences, Queen's University Belfast, BT9 5DL, Northern Ireland, UK",
+          "Institute for Global Food Security, School of Biological Sciences, Queen's University Belfast, BT9 5DL, Northern Ireland, UK; Centre for Philosophy of Natural a"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ec630f9579b9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I95023434",
+        "institution_name": "University of KwaZulu-Natal",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ireland\""
+        ],
+        "affiliation_examples": [
+          "Discipline of Geology, University of KwaZulu-Natal, Durban, South Africa",
+          "Geography & Environmental Sciences, Ulster University, Coleraine, Co. Londonderry, N. Ireland BT52 1SA, UK",
+          "Geography & Environmental Sciences, Ulster University, Coleraine, Co. Londonderry, N. Ireland BT52 1SA, UK; Discipline of Geology, University of KwaZulu-Natal,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8f883288cc9b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I104628220",
+        "institution_name": "Lions Eye Institute",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Centre for Eye Research Ireland, Environmental Sustainability and Health Institute, Technological University Dublin, Dublin, Ireland",
+          "Centre for Ophthalmology and Visual Science (Incorporating Lion's Eye Institute), University of Western Australia, Perth, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fde4655a04c7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I106157433",
+        "institution_name": "University of Kassel",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Centre for Research and Innovation, International College of Auckland, Auckland, New Zealand",
+          "Department of Civil Engineering, Faculty of Engineering, University Putra Malaysia, Seri Kembangan, Malaysia",
+          "Department of Civil Engineering, School of Engineering, Abdu Gusau Polytechnic, Talata Mafara, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-752a92a92e31",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I108108428",
+        "institution_name": "Thammasat University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ireland\""
+        ],
+        "affiliation_examples": [
+          "Center of Excellence in Global Food Security, Thammasat University, PathumThani, Thailand",
+          "School of Biological Sciences and Institute for Global Food Security, Queen’s University Belfast, Belfast, Northern Ireland, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-db316f2f606e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I124601658",
+        "institution_name": "University of Parma",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ireland\""
+        ],
+        "affiliation_examples": [
+          "BiOrbic Research Ireland Centre for Bioeconomy, Dublin, Ireland",
+          "Consorzio Italbiotec, 20126, Milan, Italy",
+          "Department of Environmental and Energy Sciences, Division of Environmental Systems Analysis, Chalmers University of Technology, 412 96, Gothenburg, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0a0df371265b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I128993996",
+        "institution_name": "University of South Wales",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Dublin City University, Dublin, Ireland",
+          "University of South Wales, Cardiff, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-81d3626aca07",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I1295435021",
+        "institution_name": "British Museum",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ireland\""
+        ],
+        "affiliation_examples": [
+          "Department of Archaeology, University of York, York, England, United Kingdom of Great Britain and Northern Ireland",
+          "Department of Scientific Research, The British Museum, London, England, United Kingdom of Great Britain and Northern Ireland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f909e813ecc7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I1295876152",
+        "institution_name": "Houston Methodist",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Brain Capital Alliance, San Francisco, CA, USA",
+          "Brain Capital Alliance, San Francisco, CA, USA; Center for Health and Biosciences, The Baker Institute for Public Policy, Rice University, Houston, TX 77005, US",
+          "Center for Health and Biosciences, The Baker Institute for Public Policy, Rice University, Houston, TX 77005, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5373d6642b37",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I1307569355",
+        "institution_name": "Minnesota Department of Transportation",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ireland\""
+        ],
+        "affiliation_examples": [
+          ". Performing Organization Name and Address 10. Project/Task/Work Unit No . University of Minnesota -Duluth Department of Civil Engineering",
+          "Minnesota Department of Transportation Office of Research & Innovation 395 John Ireland Boulevard , MS 330 St. Paul , Minnesota 55155-1899"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1c15b81ceb75",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I132157203",
+        "institution_name": "Barwon Health",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Brain Capital Alliance, San Francisco, CA, USA",
+          "Brain Capital Alliance, San Francisco, CA, USA; Center for Health and Biosciences, The Baker Institute for Public Policy, Rice University, Houston, TX 77005, US",
+          "Center for Health and Biosciences, The Baker Institute for Public Policy, Rice University, Houston, TX 77005, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-769d45b43867",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I1326116301",
+        "institution_name": "Natural England",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ireland\""
+        ],
+        "affiliation_examples": [
+          "Natural England, Lancaster House, Hampshire Court, Monarch Road, Newcastle upon Tyne NE4 7YH, United Kingdom of Great Britain and Northern Ireland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-476ec7e290ac",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I138193747",
+        "institution_name": "Association of Anaesthetists of Great Britain and Ireland",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ireland\""
+        ],
+        "affiliation_examples": [
+          "Association of Anaesthetists of Great Britain and Ireland Foundation",
+          "Lifebox Foundation, London, UK",
+          "The authors report no conflicts of interest"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-adb6f28bcb3b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I161127581",
+        "institution_name": "Universidade Federal Fluminense",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Departamento de Microbiologia e Parasitologia, Instituto Biomédico, Universidade Federal Fluminense, Niterói, Brazil",
+          "Instituto de Microbiologia Paulo de Góes, Universidade Federal do Rio de Janeiro, Rio de Janeiro, Brazil",
+          "School of Microbiology, University College Cork, Cork, Ireland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cb3f546a7f18",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I163753206",
+        "institution_name": "Chungbuk National University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Department of Agricultural Chemistry, College of Agriculture, Life & Environment Sciences, Chungbuk National University, 28644, Cheongju, Korea (Republic of)",
+          "Department of Natural Resources and The Environment, School of Science and Computing, Atlantic Technological University, Dublin Road, H91 T8NW, Galway, Ireland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9da83586b2a6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I166337079",
+        "institution_name": "Queen Mary University of London",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "School of Biological and Chemical Sciences, Queen Mary University of London, London, E14NS, United Kingdom",
+          "School of Biological, Earth and Environmental Sciences, University College Cork, Cork, Ireland",
+          "School of Biological, Earth and Environmental Sciences, University College Cork, Cork, Ireland; School of Biological and Chemical Sciences, Queen Mary Universit"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5ed8aff9d045",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I174306211",
+        "institution_name": "Technion – Israel Institute of Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Centre for Environmental Humanities, School of Histories and Humanities, Trinity College, Dublin 2, Ireland",
+          "Technion - Israel Institute of Technology, Faculty of Architecture and Town Planning, Technion City, Haifa 3200003, Israel"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-54570138ea84",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I177463362",
+        "institution_name": "University of West London",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ireland\""
+        ],
+        "affiliation_examples": [
+          "University of West London, School of Computing and Engineering, United Kingdom of Great Britain and Northern Ireland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c02ee1e2e731",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I178535277",
+        "institution_name": "University of the West of England",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ireland\""
+        ],
+        "affiliation_examples": [
+          "University of the West of England Bristol, U.K",
+          "University of the West of England, Bristol, United Kingdom of Great Britain and Northern Ireland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1d964ac79deb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I181547552",
+        "institution_name": "Baylor College of Medicine",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Brain Capital Alliance, San Francisco, CA, USA",
+          "Brain Capital Alliance, San Francisco, CA, USA; Center for Health and Biosciences, The Baker Institute for Public Policy, Rice University, Houston, TX 77005, US",
+          "Center for Health and Biosciences, The Baker Institute for Public Policy, Rice University, Houston, TX 77005, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b0ff39ef8b2d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I184746854",
+        "institution_name": "Lincoln University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ireland\""
+        ],
+        "affiliation_examples": [
+          "Lincoln University, New Zealand",
+          "New Zealand United Kingdom of Great Britain and Northern Ireland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0bdca2f58e57",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I195740183",
+        "institution_name": "University of Moratuwa",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Department of Textile and Apparel Engineering, University of Moratuwa, Katubedda, Moratuwa, 10400, Sri Lanka",
+          "School of Electronic Engineering, Dublin City University, Collins Ave Ext, Whitehall, Dublin, 9, Ireland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fe6717c52abf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I195939026",
+        "institution_name": "Glasgow Caledonian University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Department of Civil, Structural and Environmental Engineering, Trinity College Dublin, Dublin, Ireland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-631e80398ca1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I198105771",
+        "institution_name": "Kasetsart University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Asia Research Institute, National University of Singapore, Singapore",
+          "Omics Center for Agriculture, Bioresources, Food and Health, Kasetsart University (OmiKU), Bangkok 10900, Thailand",
+          "School of Law and Government, Dublin City University, Dublin"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b95a796659f8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I205747304",
+        "institution_name": "Institut National Polytechnique de Toulouse",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "School of Chemical and Bioprocess Engineering, University College Dublin, Belfield, Dublin 4, Ireland",
+          "School of Chemical and Bioprocess Engineering, University College Dublin, Belfield, Dublin 4, Ireland; INP, ENSIACET, F-31432 Toulouse, France",
+          "Université de Toulouse, INPT, ENSIACET, F-31432 Toulouse, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e119d8353cff",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I21067949",
+        "institution_name": "Universidad Adolfo Ibáñez",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Brain Capital Alliance, San Francisco, CA, USA",
+          "Brain Capital Alliance, San Francisco, CA, USA; Center for Health and Biosciences, The Baker Institute for Public Policy, Rice University, Houston, TX 77005, US",
+          "Center for Health and Biosciences, The Baker Institute for Public Policy, Rice University, Houston, TX 77005, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3e42f2efcf33",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I211055903",
+        "institution_name": "Dr. Yashwant Singh Parmar University of Horticulture and Forestry",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Circular Bioeconomy Research Group (CIRCBIO), Munster Technological University South Campus, Tralee, Ireland",
+          "Department of Food Science and Technology, Dr. Yashwant Singh Parmar University of Horticulture and Forestry, Solan, Himachal Pradesh, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a6cff0461864",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I24871856",
+        "institution_name": "Universidade Católica de Brasília",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Bioscience Research Institute, Technological University of the Shannon - Midlands Midwest, N37 F6D7, Ireland; Post-Graduate Program in Genomic Sciences and Biot",
+          "Bioscience Research Institute, Technological University of the Shannon – Midlands Midwest, N37 F6D7, Ireland",
+          "Post-Graduate Program in Genomic Sciences and Biotechnology, Catholic University of Brasilia, 71966-700, Brazil"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e037ced1c683",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I2799300731",
+        "institution_name": "Norwich Research Park",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ireland\""
+        ],
+        "affiliation_examples": [
+          "Plymouth Marine Laboratory, Prospect Place, Plymouth PL1 3DH, United Kingdom of Great Britain and Northern Ireland",
+          "Plymouth Marine Laboratory, Prospect Place, Plymouth PL1 3DH, United Kingdom of Great Britain and Northern Ireland; School of Environmental Sciences, University",
+          "School of Environmental Sciences, University of East Anglia, Norwich Research Park, Norwich, Norfolk NR4 7TJ, United Kingdom of Great Britain and Northern Irela"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ea77603af3ad",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I2799781006",
+        "institution_name": "Government of Northern Ireland",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ireland\""
+        ],
+        "affiliation_examples": [
+          "Department of Industrial and Forensic Science, Ministry of Commerce, Government of Northern Ireland,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2dc6ce95c1a7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I2800820451",
+        "institution_name": "Musgrove Park Hospital",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ireland\""
+        ],
+        "affiliation_examples": [
+          "Honorary Senior Lecturer, Faculty of Health and Life Sciences University of Exeter Heavitree Road Exeter EX1 2LU United Kingdom of Great Britain and Northern Ir",
+          "Somerset NHS Foundation Trust, Gynaecological Oncology GRACE Centre, Musgrove Park Hospital Taunton TA1 5DA United Kingdom of Great Britain and Northern Ireland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4afef3fd07de",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I2802802402",
+        "institution_name": "Queen Alexandra Hospital",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"IRELAND\""
+        ],
+        "affiliation_examples": [
+          "Department of Research & Innovation, Portsmouth Hospitals University NHS Trust, Lancaster House, Queen Alexandra Hospital, Cosham, Portsmouth PO6 3LY, United Ki",
+          "Department of Research , Portsmouth Hospitals University NHS Trust, Lancaster House, Queen Alexandra Hospital, Cosham, Portsmouth, PO6 3LY, Portsmouth, PO6 3LY,",
+          "School of Pharmacy and Biomedical Sciences, University of Portsmouth, Portsmouth PO1 2DT, United Kingdom"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3bd84a36171f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I2802808109",
+        "institution_name": "Belfast City Hospital",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ireland\""
+        ],
+        "affiliation_examples": [
+          "Northern Ireland Public Health Laboratory, Department of Bacteriology, Belfast City Hospital, Lisburn Road, Belfast, Northern Ireland, BT9 7AD, UK",
+          "Northern Ireland Public Health Laboratory, Department of Bacteriology, Belfast City Hospital, Lisburn Road, Belfast, Northern Ireland, BT9 7AD, UK; School of Bi",
+          "School of Biomedical Sciences, Ulster University, Cromore Road, Coleraine, BT52 1SA, Northern Ireland, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0c317f948c1e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I28257850",
+        "institution_name": "London South Bank University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Centre for Research and Innovation, International College of Auckland, Auckland, New Zealand",
+          "Department of Civil Engineering, Faculty of Engineering, University Putra Malaysia, Seri Kembangan, Malaysia",
+          "Department of Civil Engineering, School of Engineering, Abdu Gusau Polytechnic, Talata Mafara, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1048a552605d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I32394136",
+        "institution_name": "Northumbria University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ireland\""
+        ],
+        "affiliation_examples": [
+          "Faculty of Health and Life Sciences, Northumbria University, Newcastle upon Tyne NE7 7YT, United Kingdom of Great Britain and Northern Ireland",
+          "The Dove Marine Laboratory, School of Natural and Environmental Sciences: Marine Sciences, Newcastle University, Cullercoats, North Shields NE30 4PZ, United Kin"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-169b2739a144",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I33213144",
+        "institution_name": "University of Florida",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Department of Biological Sciences, School of Natural Sciences, University of Limerick, Limerick, Ireland",
+          "Whitney Laboratory for Marine Bioscience and Sea Turtle Hospital, University of Florida, St. Augustine, FL, United States"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0fd97687c070",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I337868014",
+        "institution_name": "Klaipėda University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ireland\""
+        ],
+        "affiliation_examples": [
+          "Klaipeda University, Marine Research Institute, Klaipeda, Lithuania",
+          "Marine Organism Investigations, Killaloe, Ireland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b2cc54866a41",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I39481719",
+        "institution_name": "Institut National de la Recherche Scientifique",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "INRS–Armand‐Frappier Health Biotechnology Research Centre, Research Laboratories in Sciences, Applied to Food (RESALA), MAPAQ Research Chair in Food Safety and",
+          "School of Food Science and Environmental Health, College of Sciences and Health Technological University Dublin Dublin Ireland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0184ddaac8ab",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I4210090003",
+        "institution_name": "Portsmouth Hospitals NHS Trust",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"IRELAND\""
+        ],
+        "affiliation_examples": [
+          "Department of Research & Innovation, Portsmouth Hospitals University NHS Trust, Lancaster House, Queen Alexandra Hospital, Cosham, Portsmouth PO6 3LY, United Ki",
+          "Department of Research , Portsmouth Hospitals University NHS Trust, Lancaster House, Queen Alexandra Hospital, Cosham, Portsmouth, PO6 3LY, Portsmouth, PO6 3LY,",
+          "School of Pharmacy and Biomedical Sciences, University of Portsmouth, Portsmouth PO1 2DT, United Kingdom"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0ffe319dbe2b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I4210096842",
+        "institution_name": "Fondation FondaMental",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Brain Capital Alliance, San Francisco, CA, USA",
+          "Brain Capital Alliance, San Francisco, CA, USA; Center for Health and Biosciences, The Baker Institute for Public Policy, Rice University, Houston, TX 77005, US",
+          "Center for Health and Biosciences, The Baker Institute for Public Policy, Rice University, Houston, TX 77005, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5b6f50d69a7c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I4210097829",
+        "institution_name": "\"Institute\" Energosetproject\"",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "\"Institute\" Energosetproject\"",
+          "\"National Medical Research Center for Rehabilitation and Balneology\" of the Ministry of Health of the Russian Federation",
+          "\"VNIINM\" named after AA Bochvar"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d74f4ef4437e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I4210100463",
+        "institution_name": "SRM University, Andhra Pradesh",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"IRELAND\""
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry School of Engineering and Sciences SRM University AP Neerukonda (P.O.), Guntur (dist) 522 240 Andhra Pradesh India",
+          "University of Warwick - Coventry Campus: University of Warwick, Chemistry, UNITED KINGDOM OF GREAT BRITAIN AND NORTHERN IRELAND"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-47e3b04c52a9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I4210111180",
+        "institution_name": "Lifebox",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ireland\""
+        ],
+        "affiliation_examples": [
+          "Association of Anaesthetists of Great Britain and Ireland Foundation",
+          "Lifebox Foundation, London, UK",
+          "The authors report no conflicts of interest"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bb165b759589",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I4210115145",
+        "institution_name": "University of Minnesota, Duluth",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ireland\""
+        ],
+        "affiliation_examples": [
+          ". Performing Organization Name and Address 10. Project/Task/Work Unit No . University of Minnesota -Duluth Department of Civil Engineering",
+          "Minnesota Department of Transportation Office of Research & Innovation 395 John Ireland Boulevard , MS 330 St. Paul , Minnesota 55155-1899"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0b0cf9d08125",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I4210125256",
+        "institution_name": "Jerzy Haber Institute of Catalysis and Surface Chemistry, Polish Academy of Sciences",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Jerzy Haber Institute of Catalysis and Surface Chemistry Polish Academy of Sciences, 30-239 Kraków, Poland",
+          "School of Biomolecular and Biomedical Sciences, BiOrbic Bioeconomy SFI Research Centre, UCD O'Brien Centre for Science, University College Dublin, Belfield, Dub"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f291b73711da",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I4210129022",
+        "institution_name": "Centro de Astrobiología",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ireland\""
+        ],
+        "affiliation_examples": [
+          "Department of Planetology and Habitability, Astrobiology Centre (CSIC-INTA), 28850, Torrejón de Ardoz, Madrid, Spain",
+          "Institute for Global Food Security, Queen's University, Belfast, 18-30 Malone Road, BT9 5BN, Northern Ireland, United Kingdom",
+          "Institute for Global Food Security, Queen's University, Belfast, 18-30 Malone Road, BT9 5BN, Northern Ireland, United Kingdom; Department of Planetology and Hab"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9bda6de7d0f5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I4210134732",
+        "institution_name": "\"National Medical Research Center for Rehabilitation and Balneology\" of the Ministry of Health of the Russian Federation",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "\"Institute\" Energosetproject\"",
+          "\"National Medical Research Center for Rehabilitation and Balneology\" of the Ministry of Health of the Russian Federation",
+          "\"VNIINM\" named after AA Bochvar"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f771851e5d68",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I4210137931",
+        "institution_name": "Almac (United Kingdom)",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ireland\""
+        ],
+        "affiliation_examples": [
+          "Almac Sciences, Department of Biocatalysis and Isotope Chemistry, Almac House, 20 Seagoe Industrial Estate, Craigavon, BT63 5QD, Northern Ireland UK",
+          "CNC -Center for Neuroscience and Cell Biology, Institute for Interdisciplinary Research (IIIUC), University of Coimbra, 3004-504 Coimbra, Portugal",
+          "] CICECO -Aveiro Institute of Materials, 3810-193 Aveiro, Portugal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-23ab72c1a07f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I4210139692",
+        "institution_name": "\"VNIINM\" named after AA Bochvar",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "\"Institute\" Energosetproject\"",
+          "\"National Medical Research Center for Rehabilitation and Balneology\" of the Ministry of Health of the Russian Federation",
+          "\"VNIINM\" named after AA Bochvar"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d9283130102b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I4210144839",
+        "institution_name": "Hamad bin Khalifa University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Qatar Environment and Energy Research Institute, Hamad Bin Khalifa University, Doha, Qatar",
+          "School of Biotechnology and DCU Water Institute, Dublin City University, DCU Glasnevin Campus, Dublin 9, Ireland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-88cf502f9c66",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I4210149126",
+        "institution_name": "Ministère de l'Agriculture, des Pêcheries et de l'Alimentation",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "INRS–Armand‐Frappier Health Biotechnology Research Centre, Research Laboratories in Sciences, Applied to Food (RESALA), MAPAQ Research Chair in Food Safety and",
+          "School of Food Science and Environmental Health, College of Sciences and Health Technological University Dublin Dublin Ireland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-30ec9a7d3d7e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I4210151001",
+        "institution_name": "Blue Marine Foundation",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ireland\""
+        ],
+        "affiliation_examples": [
+          "Blue Marine Foundation, 3rd Floor South Building, Somerset House, Strand, London, United Kingdom of Great Britain and Northern Ireland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-66753e32e3fe",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I4210155142",
+        "institution_name": "+H2O (Poland)",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "\"Institute\" Energosetproject\"",
+          "\"National Medical Research Center for Rehabilitation and Balneology\" of the Ministry of Health of the Russian Federation",
+          "\"VNIINM\" named after AA Bochvar"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6c40a14daffc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I4210156041",
+        "institution_name": "Global Brain Health Institute",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Brain Capital Alliance, San Francisco, CA, USA",
+          "Brain Capital Alliance, San Francisco, CA, USA; Center for Health and Biosciences, The Baker Institute for Public Policy, Rice University, Houston, TX 77005, US",
+          "Center for Health and Biosciences, The Baker Institute for Public Policy, Rice University, Houston, TX 77005, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5b7364ba12d4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I4210158820",
+        "institution_name": "'s Heeren Loo",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "\"Institute\" Energosetproject\"",
+          "\"National Medical Research Center for Rehabilitation and Balneology\" of the Ministry of Health of the Russian Federation",
+          "\"VNIINM\" named after AA Bochvar"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bfd8fa5c01a3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I42317466",
+        "institution_name": "Altınbaş University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "LIFE Research Institute, Technological University of the Shannon: Midlands Midwest, University Rd, Athlone N37 HD68, Co. Westmeath, Ireland",
+          "Mechanical Engineering Department, Engineering and Architecture Faculty, Altinbas University, Bagcilar, Istanbul 34218, Turkiye",
+          "PRISM Research Institute, Centre for Polymer Sustainability, Technological University of the Shannon: Midlands Midwest, University Rd, Athlone N37 HD68, Co. Wes"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7827de983555",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I4387152622",
+        "institution_name": "(ISC)²",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "\"Institute\" Energosetproject\"",
+          "\"National Medical Research Center for Rehabilitation and Balneology\" of the Ministry of Health of the Russian Federation",
+          "\"VNIINM\" named after AA Bochvar"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1c82590927f5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I4387152624",
+        "institution_name": "Takuvik Joint International Laboratory",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Earth Institute & School of Biology and Environmental Science, University College Dublin, Dublin, Ireland",
+          "Takuvik International Research Laboratory, CNRS/Université Laval/Sorbonne Université, Québec, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-780763a0de04",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I4387154389",
+        "institution_name": "China National Textile and Apparel Council",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Centre of Micro/Nano Manufacturing Technology (MNMT-Dublin), School of Mechanical & Materials Engineering, University College Dublin, Belfield, Dublin 4D04 KW52",
+          "National Engineering Laboratory for Modern Silk, China National Textile and Apparel Council Key Laboratory of Natural Dyes, College of Textile and Clothing Engi"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-eefb5c5dec32",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I4391767835",
+        "institution_name": "Department of Agriculture, Environment and Rural Affairs of Northern Ireland",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ireland\""
+        ],
+        "affiliation_examples": [
+          "Chief Scientific Adviser's Office, Department of Agriculture, Environment and Rural Affairs for Northern Ireland, Belfast, United Kingdom"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e1bca01526c5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I4401726752",
+        "institution_name": "Somerset NHS Foundation Trust",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ireland\""
+        ],
+        "affiliation_examples": [
+          "Honorary Senior Lecturer, Faculty of Health and Life Sciences University of Exeter Heavitree Road Exeter EX1 2LU United Kingdom of Great Britain and Northern Ir",
+          "Somerset NHS Foundation Trust, Gynaecological Oncology GRACE Centre, Musgrove Park Hospital Taunton TA1 5DA United Kingdom of Great Britain and Northern Ireland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c5b2dc7c8698",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I4403386529",
+        "institution_name": "Laboratório Associado CICECO – Instituto de Materiais de Aveiro",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ireland\""
+        ],
+        "affiliation_examples": [
+          "Almac Sciences, Department of Biocatalysis and Isotope Chemistry, Almac House, 20 Seagoe Industrial Estate, Craigavon, BT63 5QD, Northern Ireland UK",
+          "CNC -Center for Neuroscience and Cell Biology, Institute for Interdisciplinary Research (IIIUC), University of Coimbra, 3004-504 Coimbra, Portugal",
+          "] CICECO -Aveiro Institute of Materials, 3810-193 Aveiro, Portugal"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b8f96c124f77",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I4403386705",
+        "institution_name": "Instituto do Mar",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "IMAR – Instituto do Mar, Departamento de Oceanografia e Pescas, Universidade dos Açores, 9901-862 Horta, Portugal",
+          "MFRC - Marine and Freshwater Research Centre, Galway-Mayo Institute of Technology (GMIT), Dublin Road, Galway, Ireland; IMAR - Instituto do Mar, Departamento de",
+          "MFRC – Marine and Freshwater Research Centre, Galway-Mayo Institute of Technology (GMIT), Dublin Road, Galway, Ireland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8b7324e42805",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I4405256082",
+        "institution_name": "Institut sur la nutrition et les aliments fonctionnels (INAF)",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "INRS–Armand‐Frappier Health Biotechnology Research Centre, Research Laboratories in Sciences, Applied to Food (RESALA), MAPAQ Research Chair in Food Safety and",
+          "School of Food Science and Environmental Health, College of Sciences and Health Technological University Dublin Dublin Ireland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a358dac15577",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I4405260289",
+        "institution_name": "Ulster University, Derry-Londonderry Campus",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ireland\""
+        ],
+        "affiliation_examples": [
+          "Discipline of Geology, University of KwaZulu-Natal, Durban, South Africa",
+          "Geography & Environmental Sciences, Ulster University, Coleraine, Co. Londonderry, N. Ireland BT52 1SA, UK",
+          "Geography & Environmental Sciences, Ulster University, Coleraine, Co. Londonderry, N. Ireland BT52 1SA, UK; Discipline of Geology, University of KwaZulu-Natal,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2667e095bdcf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I4405260454",
+        "institution_name": "iSea",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ireland\""
+        ],
+        "affiliation_examples": [
+          "iSea, Environmental Organisation for the Preservation of the Aquatic Ecosystems, Thessaloniki, Greece; Queen's University, Belfast, United Kingdom of Great Brit"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c36f48586bd9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I4405261703",
+        "institution_name": "Finnish Society for Science Fiction and Fantasy Research",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "\"Institute\" Energosetproject\"",
+          "\"National Medical Research Center for Rehabilitation and Balneology\" of the Ministry of Health of the Russian Federation",
+          "\"VNIINM\" named after AA Bochvar"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f47491089c73",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I4405287452",
+        "institution_name": "Centre Armand-Frappier Santé Biotechnologie",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "INRS–Armand‐Frappier Health Biotechnology Research Centre, Research Laboratories in Sciences, Applied to Food (RESALA), MAPAQ Research Chair in Food Safety and",
+          "School of Food Science and Environmental Health, College of Sciences and Health Technological University Dublin Dublin Ireland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e7adefd7593c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I45294948",
+        "institution_name": "Post Graduate Institute of Medical Education and Research",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Department of Community Medicine and School of Public Health, Post Graduate Institute of Medical Education and Research, Chandigarh, India",
+          "School of Medicine, Faculty of Education & Health Sciences, University of Limerick, Limerick, Ireland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0c595057f089",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I55060895",
+        "institution_name": "University of Greenwich",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "BiOrbic Bioeconomy SFI Research Centre, University College Dublin, Dublin, Ireland",
+          "School of Chemical and Bioprocess Engineering, University College Dublin, Belfield, Dublin 4, Ireland",
+          "School of Chemical and Bioprocess Engineering, University College Dublin, Belfield, Dublin 4, Ireland; BiOrbic Bioeconomy SFI Research Centre, University Colleg"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-810bd1dfe068",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I74775410",
+        "institution_name": "Rice University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Brain Capital Alliance, San Francisco, CA, USA",
+          "Brain Capital Alliance, San Francisco, CA, USA; Center for Health and Biosciences, The Baker Institute for Public Policy, Rice University, Houston, TX 77005, US",
+          "Center for Health and Biosciences, The Baker Institute for Public Policy, Rice University, Houston, TX 77005, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-490f5430f418",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I919571938",
+        "institution_name": "The University of Texas Health Science Center at Houston",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Brain Capital Alliance, San Francisco, CA, USA",
+          "Brain Capital Alliance, San Francisco, CA, USA; Center for Health and Biosciences, The Baker Institute for Public Policy, Rice University, Houston, TX 77005, US",
+          "Center for Health and Biosciences, The Baker Institute for Public Policy, Rice University, Houston, TX 77005, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-63174dc9eda5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I929597975",
+        "institution_name": "National University of Sciences and Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ireland\"",
+          "author country IE"
+        ],
+        "affiliation_examples": [
+          "Department of Civil, Structural and Environmental Engineering, Munster Technological University, Bishopstown, Cork, Ireland",
+          "NUST Institute of Civil Engineering, School of Civil and Environmental Engineering, National University of Sciences and Technology (NUST), Sector H-12, Islamaba"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7e497bb85d35",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I1302368450",
+        "institution_name": "Environmental Protection Agency",
+        "works": 6,
+        "signals": [
+          "author country IE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-71f07e203806",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I4210114340",
+        "institution_name": "Istituto di Scienze Marine del Consiglio Nazionale delle Ricerche",
+        "works": 6,
+        "signals": [
+          "author country IE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d66ed6fc53bc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I4405288268",
+        "institution_name": "Fisheries and Marine Institute of Memorial University of Newfoundland",
+        "works": 2,
+        "signals": [
+          "author country IE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9346d02af482",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I182185646",
+        "institution_name": "Environmental Protection Agency",
+        "works": 1,
+        "signals": [
+          "author country IE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-856d3867d159",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I4210132186",
+        "institution_name": "Environmental Protection Agency",
+        "works": 1,
+        "signals": [
+          "author country IE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0ea50ffcaf07",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ireland?",
+      "evidence": {
+        "institution_id": "I47251452",
+        "institution_name": "Wake Forest University",
+        "works": 1,
+        "signals": [
+          "author country IE"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d0a887a22d26",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2991247370",
+        "title": "It’s Not You, It’s Me",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

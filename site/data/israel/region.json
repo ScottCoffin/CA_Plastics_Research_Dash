@@ -1,0 +1,648 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "israel",
+  "name": "Israel",
+  "iso": "IL",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 251,
+    "first_year": 1959,
+    "last_complete_year": 2025,
+    "works_with_pmid": 108
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1971,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1972,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1973,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1974,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1975,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1976,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1977,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1978,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1979,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1980,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1981,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1982,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1983,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1984,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1985,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1986,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1987,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1988,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1989,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1990,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1991,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1992,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1993,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1994,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1995,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1996,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1997,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1998,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1999,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2000,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2001,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2002,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2003,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2004,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2005,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2006,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2007,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2008,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2009,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2010,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2011,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2012,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2013,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2014,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2015,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2016,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2017,
+      "count": 8,
+      "partial": false
+    },
+    {
+      "year": 2018,
+      "count": 5,
+      "partial": false
+    },
+    {
+      "year": 2019,
+      "count": 14,
+      "partial": false
+    },
+    {
+      "year": 2020,
+      "count": 15,
+      "partial": false
+    },
+    {
+      "year": 2021,
+      "count": 13,
+      "partial": false
+    },
+    {
+      "year": 2022,
+      "count": 23,
+      "partial": false
+    },
+    {
+      "year": 2023,
+      "count": 23,
+      "partial": false
+    },
+    {
+      "year": 2024,
+      "count": 30,
+      "partial": false
+    },
+    {
+      "year": 2025,
+      "count": 54,
+      "partial": false
+    },
+    {
+      "year": 2026,
+      "count": 44,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 120
+    },
+    {
+      "id": "T10661",
+      "name": "biodegradable polymer synthesis and properties",
+      "count": 16
+    },
+    {
+      "id": "T10898",
+      "name": "Pro-Environmental Behavior and Attitudes",
+      "count": 6
+    },
+    {
+      "id": "T12414",
+      "name": "Coastal and Marine Management",
+      "count": 6
+    },
+    {
+      "id": "T10197",
+      "name": "Membrane Separation Technologies",
+      "count": 5
+    },
+    {
+      "id": "T10078",
+      "name": "Advanced Photocatalysis Techniques",
+      "count": 4
+    },
+    {
+      "id": "T10435",
+      "name": "Environmental Impact and Sustainability",
+      "count": 4
+    },
+    {
+      "id": "T10088",
+      "name": "Thermochemical Biomass Conversion Processes",
+      "count": 3
+    },
+    {
+      "id": "T10419",
+      "name": "Pharmaceutical and Antibiotic Environmental Impacts",
+      "count": 3
+    },
+    {
+      "id": "T10686",
+      "name": "Effects and risks of endocrine disrupting chemicals",
+      "count": 3
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I174306211",
+      "name": "Technion – Israel Institute of Technology",
+      "ror": "https://ror.org/03qryx823",
+      "type": "education",
+      "works": 54
+    },
+    {
+      "id": "I91203450",
+      "name": "University of Haifa",
+      "ror": "https://ror.org/02f009v59",
+      "type": "education",
+      "works": 44
+    },
+    {
+      "id": "I124227911",
+      "name": "Ben-Gurion University of the Negev",
+      "ror": "https://ror.org/05tkyf982",
+      "type": "education",
+      "works": 43
+    },
+    {
+      "id": "I16391192",
+      "name": "Tel Aviv University",
+      "ror": "https://ror.org/04mhzgx49",
+      "type": "education",
+      "works": 34
+    },
+    {
+      "id": "I197251160",
+      "name": "Hebrew University of Jerusalem",
+      "ror": "https://ror.org/03qxff017",
+      "type": "education",
+      "works": 28
+    },
+    {
+      "id": "I53964585",
+      "name": "Weizmann Institute of Science",
+      "ror": "https://ror.org/0316ej306",
+      "type": "education",
+      "works": 22
+    },
+    {
+      "id": "I4210154993",
+      "name": "Israel Oceanographic and Limnological Research",
+      "ror": "https://ror.org/05rpsf244",
+      "type": "facility",
+      "works": 18
+    },
+    {
+      "id": "I376102",
+      "name": "Agricultural Research Organization",
+      "ror": "https://ror.org/05hbrxp80",
+      "type": "government",
+      "works": 16
+    },
+    {
+      "id": "I13955877",
+      "name": "Bar-Ilan University",
+      "ror": "https://ror.org/03kgsv495",
+      "type": "education",
+      "works": 11
+    },
+    {
+      "id": "I52170813",
+      "name": "Ariel University",
+      "ror": "https://ror.org/03nz8qe97",
+      "type": "education",
+      "works": 10
+    },
+    {
+      "id": "I2802112877",
+      "name": "Ruppin Academic Center",
+      "ror": "https://ror.org/0361c8163",
+      "type": "education",
+      "works": 7
+    },
+    {
+      "id": "I231622532",
+      "name": "Braude College of Engineering Karmiel",
+      "ror": "https://ror.org/004af2v94",
+      "type": "education",
+      "works": 6
+    },
+    {
+      "id": "I192238737",
+      "name": "Jerusalem College of Technology",
+      "ror": "https://ror.org/002kenh51",
+      "type": "education",
+      "works": 5
+    },
+    {
+      "id": "I4210102368",
+      "name": "Interuniversity Institute for Marine Sciences in Eilat",
+      "ror": "https://ror.org/00pvs0d78",
+      "type": "education",
+      "works": 5
+    },
+    {
+      "id": "I4210108418",
+      "name": "Ministry of Environmental Protection",
+      "ror": "https://ror.org/01t70kc94",
+      "type": "government",
+      "works": 3
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5021596267",
+      "name": "Dror L. Angel",
+      "works": 18
+    },
+    {
+      "id": "A5021194062",
+      "name": "Ines Zucker",
+      "works": 14
+    },
+    {
+      "id": "A5051036800",
+      "name": "Shai Arnon",
+      "works": 11
+    },
+    {
+      "id": "A5067446240",
+      "name": "Matan Oren",
+      "works": 10
+    },
+    {
+      "id": "A5000480097",
+      "name": "Andrey Ethan Rubin",
+      "works": 9
+    },
+    {
+      "id": "A5030472793",
+      "name": "Benny Chefetz",
+      "works": 9
+    },
+    {
+      "id": "A5049658576",
+      "name": "Keren Davidov",
+      "works": 9
+    },
+    {
+      "id": "A5071278672",
+      "name": "Evyatar Ben Mordechay",
+      "works": 9
+    },
+    {
+      "id": "A5088584173",
+      "name": "Sheli Shlomo Itzahri",
+      "works": 8
+    },
+    {
+      "id": "A5085898406",
+      "name": "Galia Pasternak",
+      "works": 7
+    },
+    {
+      "id": "A5088470944",
+      "name": "Noa Shenkar",
+      "works": 7
+    },
+    {
+      "id": "A5068898692",
+      "name": "Eric A. Ben-David",
+      "works": 6
+    },
+    {
+      "id": "A5002593425",
+      "name": "Xi Gao",
+      "works": 5
+    },
+    {
+      "id": "A5008299813",
+      "name": "Sabrina Spatari",
+      "works": 5
+    },
+    {
+      "id": "A5039659189",
+      "name": "Verena Levy Sturm",
+      "works": 5
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "US",
+      "name": "United States",
+      "works": 39
+    },
+    {
+      "iso": "CN",
+      "name": "China",
+      "works": 26
+    },
+    {
+      "iso": "IT",
+      "name": "Italy",
+      "works": 21
+    },
+    {
+      "iso": "IN",
+      "name": "India",
+      "works": 18
+    },
+    {
+      "iso": "DE",
+      "name": "Germany",
+      "works": 17
+    },
+    {
+      "iso": "GB",
+      "name": "United Kingdom",
+      "works": 14
+    },
+    {
+      "iso": "FR",
+      "name": "France",
+      "works": 13
+    },
+    {
+      "iso": "AU",
+      "name": "Australia",
+      "works": 10
+    },
+    {
+      "iso": "ES",
+      "name": "Spain",
+      "works": 10
+    },
+    {
+      "iso": "NO",
+      "name": "Norway",
+      "works": 9
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in Israel.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Israel can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in Israel.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Israel can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in Israel.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Israel can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in Israel.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Israel can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from Israel beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Israel can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in Israel.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Israel can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}

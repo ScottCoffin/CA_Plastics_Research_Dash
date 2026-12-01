@@ -1,0 +1,790 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T02:53:31Z",
+  "region": "ghana",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 33,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 33,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-be91b23569ad",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ghana?",
+      "evidence": {
+        "institution_id": "I98358874",
+        "institution_name": "Delft University of Technology",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Ghana\""
+        ],
+        "affiliation_examples": [
+          "Department of Water Management, Faculty of Civil Engineering & Geosciences, Delft University of Technology, Delft, Netherlands,",
+          "Trans-African Hydro-Meteorological Observatory (TAHMO), Accra, Ghana,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bff761ccb453",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ghana?",
+      "evidence": {
+        "institution_id": "I203238179",
+        "institution_name": "Rhodes University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Ghana\"",
+          "author country GH"
+        ],
+        "affiliation_examples": [
+          "Department of Fisheries and Aquatic Sciences, Africa Ocean Institute, University of Cape Coast, PMB Cape Coast, Ghana",
+          "Department of Fisheries and Aquatic Sciences, University of Cape Coast, Cape Coast, Ghana",
+          "Institute for Water Research, Rhodes University, Makhanda, 6140, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1c3254ec41ee",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ghana?",
+      "evidence": {
+        "institution_id": "I24027795",
+        "institution_name": "University of Johannesburg",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Ghana\"",
+          "author country GH"
+        ],
+        "affiliation_examples": [
+          "Department of Hospitality and Tourism Management, University of Cape Coast, Cape Coast, Ghana",
+          "Department of Hospitality and Tourism Management, University of Cape Coast, Ghana",
+          "Department of Hospitality and Tourism Management, University of Cape Coast, Ghana School of Tourism & Hospitality, University of Johannesburg, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f1bdf5636754",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ghana?",
+      "evidence": {
+        "institution_id": "I126541806",
+        "institution_name": "Lagos State University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Ghana\"",
+          "author country GH"
+        ],
+        "affiliation_examples": [
+          "Centre for Coastal Management (CCM)/ Africa Centre of Excellence in Coastal Resilience (ACECoR), Africa Ocean Institute, University of Cape Coast, PMB Cape Coas",
+          "Fisheries Department, Lagos State University, Ojo, P.O. Box 001, LASU, Lagos, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-de20d91d5d1c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ghana?",
+      "evidence": {
+        "institution_id": "I141945490",
+        "institution_name": "University of British Columbia",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Ghana\"",
+          "author country GH"
+        ],
+        "affiliation_examples": [
+          "Centre for Coastal Management (CCM)/ Africa Centre of Excellence in Coastal Resilience (ACECoR), Africa Ocean Institute, University of Cape Coast, PMB Cape Coas",
+          "Sea Around Us, Institute for the Ocean and Fisheries, University of British Columbia, Vancouver, B.C., Canada, V6T 1Z4"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6476080b66c5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ghana?",
+      "evidence": {
+        "institution_id": "I14243506",
+        "institution_name": "Hong Kong Polytechnic University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Ghana\"",
+          "author country GH"
+        ],
+        "affiliation_examples": [
+          "Department of Industrial Art, Kwame Nkrumah University of Science and Technology, Kumasi, Ghana",
+          "Institute of Textiles and Clothing (ITC), The Hong Kong Polytechnic University, Hong Kong, P. R. China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3354c454f45c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ghana?",
+      "evidence": {
+        "institution_id": "I192619145",
+        "institution_name": "University of the Witwatersrand",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Ghana\"",
+          "author country GH"
+        ],
+        "affiliation_examples": [
+          "Department of Economics, Ashesi University, 1 University Avenue, Berekuso, PMB CT3, Ghana",
+          "School of Economics and Finance, Faculty of Commerce, Law, and Management, University of Witwatersrand, 1 Jan Smuts Avenue, Braamfontein, Johannesburg, 2000, So"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-46778549bb2c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ghana?",
+      "evidence": {
+        "institution_id": "I43439940",
+        "institution_name": "University of Southampton",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Ghana\"",
+          "author country GH"
+        ],
+        "affiliation_examples": [
+          "School of Public Health, University of Ghana, Accra, Ghana",
+          "Social Statistics and Demography, University of Southampton, Southampton, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-98e378bd9add",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ghana?",
+      "evidence": {
+        "institution_id": "I160993911",
+        "institution_name": "Queensland University of Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ghana\"",
+          "author country GH"
+        ],
+        "affiliation_examples": [
+          "Radiological and Medical Sciences Research Institute, Ghana Atomic Energy Commission, P.O. Box LG80, Legon, Accra, Ghana",
+          "Science and Engineering Faculty, Queensland University of Technology (QUT), P.O. Box 2434, Brisbane, Qld, 4001, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e87f7fea663c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ghana?",
+      "evidence": {
+        "institution_id": "I4210122296",
+        "institution_name": "International Water Management Institute",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ghana\""
+        ],
+        "affiliation_examples": [
+          "International Water Management Institute , West Africa Office , PMB CT 112 , Cantonments , Accra , Ghana",
+          "International Water Management Institute, PMB CT 112, Cantonments, Accra, Ghana"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-558c4b31695f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ghana?",
+      "evidence": {
+        "institution_id": "I4405271075",
+        "institution_name": "United Nations Conference on Trade and Development",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Ghana\""
+        ],
+        "affiliation_examples": [
+          "Resource Transformation Ghana, 53 Adjetey Katamanso Avenue, Accra GD-199-7275, Ghana",
+          "UN Trade and Development, 1211 Geneva, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fca704deb94d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ghana?",
+      "evidence": {
+        "institution_id": "I116067653",
+        "institution_name": "University of Rome Tor Vergata",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ghana\"",
+          "author country GH"
+        ],
+        "affiliation_examples": [
+          "Chemical Nanoengineering Section, Department of Industrial Engineering, School of Engineering, Tor Vergata University of Rome, Rome, Italy",
+          "Industrial Chemistry Section, Department of Chemistry, School of Physical Sciences, College of Agriculture and Natural Sciences, University of Cape Coast, Cape"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e7e8dca1a975",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ghana?",
+      "evidence": {
+        "institution_id": "I161057412",
+        "institution_name": "University of New Hampshire",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ghana\"",
+          "author country GH"
+        ],
+        "affiliation_examples": [
+          "Department of Marine and Fisheries Sciences, University of Ghana, Accra, Ghana",
+          "School of Marine Science and Ocean Engineering, University of New Hampshire, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c57667da78be",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ghana?",
+      "evidence": {
+        "institution_id": "I182377803",
+        "institution_name": "University of Sierra Leone",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ghana\"",
+          "author country GH"
+        ],
+        "affiliation_examples": [
+          "Department of Applied Economics, University of Cape Coast, Cape Coast, Ghana",
+          "Institute of Marine Biology and Oceanography, Fourabay College, University of Sierra Leone, Freetown, Sierra Leone"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4c2a4a3d0fe5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ghana?",
+      "evidence": {
+        "institution_id": "I188760350",
+        "institution_name": "Ollscoil na Gaillimhe – University of Galway",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ghana\"",
+          "author country GH"
+        ],
+        "affiliation_examples": [
+          "Department of Agricultural Economics and Agribusiness, College of Basic and Applied Sciences, University of Ghana, Accra, Ghana",
+          "Socio-Economic Marine Research Unit (SEMRU), Whitaker Institute, National University of Ireland, Galway, Ireland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e8ac40f7ff0f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ghana?",
+      "evidence": {
+        "institution_id": "I193207422",
+        "institution_name": "Deutsche Gesellschaft für Internationale Zusammenarbeit",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ghana\""
+        ],
+        "affiliation_examples": [
+          "Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ), GmbH, Accra, Ghana"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-96087bb976a9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ghana?",
+      "evidence": {
+        "institution_id": "I4210095035",
+        "institution_name": "Deutsche Gesellschaft für Internationale Zusammenarbeit",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ghana\""
+        ],
+        "affiliation_examples": [
+          "Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ), GmbH, Accra, Ghana"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cf9f4c019843",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ghana?",
+      "evidence": {
+        "institution_id": "I4210113655",
+        "institution_name": "Université de Parakou",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ghana\"",
+          "author country GH"
+        ],
+        "affiliation_examples": [
+          "Centre for Coastal Management (Africa Centre of Excellence in Coastal Resilience, ACECoR), University of Cape Coast, Cape Coast, Ghana",
+          "Centre for Coastal Management (Africa Centre of Excellence in Coastal Resilience, ACECoR), University of Cape Coast, Cape Coast, Ghana; Research Laboratory in A",
+          "Research Laboratory in Aquaculture and Aquatic Ecotoxicology (LaRAEAq), Faculty of Agronomy, University of Parakou, Parakou, Benin"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ad498c802913",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ghana?",
+      "evidence": {
+        "institution_id": "I4210114884",
+        "institution_name": "Eberswalde University for Sustainable Development",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ghana\"",
+          "author country GH"
+        ],
+        "affiliation_examples": [
+          "Biosphere Reserves Institute, Eberswalde University for Sustainable Development (HNEE), Eberswalde, Germany",
+          "Department of Geography and Sustainability Science, University of Energy and Natural Resources, Sunyani, Ghana"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-643d4d18e343",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ghana?",
+      "evidence": {
+        "institution_id": "I4210141933",
+        "institution_name": "Jilin Agricultural Science and Technology University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ghana\"",
+          "author country GH"
+        ],
+        "affiliation_examples": [
+          "College of Animal Science and Technology, Jilin Agricultural Science and Technology University, Jilin, China",
+          "Department of Medical Laboratory Science, School of Allied Health Sciences, College of Health and Allied Sciences, University of Cape Coast, Cape Coast, Ghana"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dedbc4fe37e4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ghana?",
+      "evidence": {
+        "institution_id": "I4210147344",
+        "institution_name": "Malaysia University of Science and Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ghana\""
+        ],
+        "affiliation_examples": [
+          "Department of Supply Chain and Innovation Systems, Centre for Applied Research and Innovation in Supply Chain–Africa (CARISCA), Kumasi, Ghana",
+          "Institute of Postgraduate Studies, Malaysia University of Science and Technology, Petaling Jaya, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-acac0dac0e35",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ghana?",
+      "evidence": {
+        "institution_id": "I4405253308",
+        "institution_name": "Biosphere Reserves Institute",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ghana\"",
+          "author country GH"
+        ],
+        "affiliation_examples": [
+          "Biosphere Reserves Institute, Eberswalde University for Sustainable Development (HNEE), Eberswalde, Germany",
+          "Department of Geography and Sustainability Science, University of Energy and Natural Resources, Sunyani, Ghana"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e5548a8d87fd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ghana?",
+      "evidence": {
+        "institution_id": "I54108979",
+        "institution_name": "Norwegian University of Life Sciences",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ghana\"",
+          "author country GH"
+        ],
+        "affiliation_examples": [
+          "Department of Paraclinical Sciences, Faculty of Veterinary Medicine, Norwegian University of Life Sciences, 1433 Ås, Norway",
+          "School of Veterinary Sciences, University for Development Studies, P.O. Box TL 1350, Tamale, Ghana"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3beec02d0dd2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ghana?",
+      "evidence": {
+        "institution_id": "I76569877",
+        "institution_name": "Southeast University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ghana\"",
+          "author country GH"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, Sunyani Technical University, Sunyani, Ghana",
+          "School of Transportation, Southeast University, Nanjing, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ba8840140563",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ghana?",
+      "evidence": {
+        "institution_id": "I76661892",
+        "institution_name": "Federal University of Technology Minna",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ghana\"",
+          "author country GH"
+        ],
+        "affiliation_examples": [
+          "Civil Engineering Department, Bolgatanga Technical University, Bolgatanga, Ghana",
+          "School of Physical Science, Graduate Research Programme in Climate Change and Human Habitat, Federal University of Technology Minna, Minna, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-604e5bddac73",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ghana?",
+      "evidence": {
+        "institution_id": "I82951845",
+        "institution_name": "RMIT University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ghana\""
+        ],
+        "affiliation_examples": [
+          "Canada Argentina Brazil Chile Colombia Peru Atlantic Ocean USA South Africa Japan Italy Australia Spain Portugal Croatia Slovenia",
+          "Global Artificial Mussel Pollution Watch Program, Australia",
+          "Nigeria Moorea Hawaii Rapa Nui Ecuador Galapagos Ethiopia Tanzania Tunisia Iran Antarctic Ocean France Belgium Poland Saudi Arabia Sweden Thailand Fiji Vanuatu"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0c4d4f45fc30",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ghana?",
+      "evidence": {
+        "institution_id": "I84524832",
+        "institution_name": "Alexandria University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ghana\"",
+          "author country GH"
+        ],
+        "affiliation_examples": [
+          "College of Environmental Studies, Institute of Graduate Studies and Research, Alexandria University, Alexandria, Egypt",
+          "Department of Medical Laboratory Science, School of Allied Health Sciences, College of Health and Allied Sciences, University of Cape Coast, Cape Coast, Ghana"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f3eb2c7a1f0e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ghana?",
+      "evidence": {
+        "institution_id": "I96268669",
+        "institution_name": "Okan University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Ghana\""
+        ],
+        "affiliation_examples": [
+          "PhD Student , Istanbul Okan University , Graduate School of Science , Department of Architecture , Istanbul , Turkey ,",
+          "location Turkey India Algeria India Ghana Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6c97cc694d09",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ghana?",
+      "evidence": {
+        "institution_id": "I1302368450",
+        "institution_name": "Environmental Protection Agency",
+        "works": 1,
+        "signals": [
+          "author country GH"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0bc4281a05ee",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ghana?",
+      "evidence": {
+        "institution_id": "I130359222",
+        "institution_name": "Université Abdou Moumouni",
+        "works": 1,
+        "signals": [
+          "author country GH"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-45f1f3d37605",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ghana?",
+      "evidence": {
+        "institution_id": "I4210132186",
+        "institution_name": "Environmental Protection Agency",
+        "works": 1,
+        "signals": [
+          "author country GH"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c061a9602f2e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ghana?",
+      "evidence": {
+        "institution_id": "I4210159480",
+        "institution_name": "Environmental Protection Agency",
+        "works": 1,
+        "signals": [
+          "author country GH"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4722a1b99019",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Ghana?",
+      "evidence": {
+        "institution_id": "I47251452",
+        "institution_name": "Wake Forest University",
+        "works": 1,
+        "signals": [
+          "author country GH"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

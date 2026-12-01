@@ -1,0 +1,82 @@
+{
+  "schema": "amb-v1",
+  "generated_at": "2026-12-01T04:22:42Z",
+  "region": "malawi",
+  "rule": "An institution is eligible when at least 3 plastics works in this region's corpus have an author at it, and its OpenAlex type is education, government, nonprofit or facility. Domains come from the institution's homepage and ROR website, reduced to the registrable domain (the last two labels, or three under a two-level suffix such as ca.gov); subdomains are accepted. Free-mail and generic domains are never listed. Owner overrides add or remove domains. An institution with no known domain is listed with needs_domain true. An institution an owner or region lead approved as a proposal is listed with its domain, without the works minimum (source approved_proposal).",
+  "min_works": 3,
+  "eligible_types": [
+    "education",
+    "government",
+    "nonprofit",
+    "facility"
+  ],
+  "trusted_email_suffixes": [],
+  "institutions": [
+    {
+      "id": "I2800088668",
+      "name": "Malawi University of Science and Technology",
+      "type": "education",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/027vmhf17",
+      "acronyms": [
+        "MUST"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210101907",
+      "name": "Lilongwe University of Agriculture and Natural Resources",
+      "type": "education",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0188qm081",
+      "acronyms": [
+        "LUANAR"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I157591606",
+      "name": "University of Malawi",
+      "type": "education",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04vtx5s55",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4403928428",
+      "name": "Kamuzu University of Health Sciences",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00khnq787",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4388482734",
+      "name": "Malawi University of Business and Applied Sciences",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05vatjr87",
+      "acronyms": [
+        "MUBAS"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    }
+  ]
+}

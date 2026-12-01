@@ -1,0 +1,181 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T03:49:55Z",
+  "region": "jamaica",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 7,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 7,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-b8a9ac845e49",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jamaica?",
+      "evidence": {
+        "institution_id": "I202262619",
+        "institution_name": "United Nations Environment Programme",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Jamaica\""
+        ],
+        "affiliation_examples": [
+          "Cartagena Convention Secretariat, United Nations Environment Programme, Kingston, Jamaica",
+          "UNEP Cartagena Convention Secretariat , 14–16 Port Royal Street, Kingston , Jamaica"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7d71bfbb48ac",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jamaica?",
+      "evidence": {
+        "institution_id": "I119942284",
+        "institution_name": "Missouri State University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Jamaica\""
+        ],
+        "affiliation_examples": [
+          "Missouri State University and",
+          "Ozarks Environmental and Water Resource Institute Coastal geology of Bluefields Bay, Westmoreland Parish, Jamaica",
+          "Ozarks Environmental and Water Resource Institute, Missouri State University, 901 S. National Ave., Springfield, MO 65897"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-66de8b90b0ea",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jamaica?",
+      "evidence": {
+        "institution_id": "I205133468",
+        "institution_name": "Universitas Airlangga",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Jamaica\"",
+          "author country JM"
+        ],
+        "affiliation_examples": [
+          "School of Dentistry, Faculty of Medical Sciences, The University of The West Indies, Mona Campus, Jamaica, West Indies",
+          "⁠Department of Oral Medicine, Faculty of Dental Medicine, Airlangga University, Surabaya, Indonesia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e026c911900d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jamaica?",
+      "evidence": {
+        "institution_id": "I307262595",
+        "institution_name": "University of Belize",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Jamaica\"",
+          "author country JM"
+        ],
+        "affiliation_examples": [
+          "Basic Medical Sciences, Faculty of Medical Sciences University of the West Indies Mona Mona Jamaica",
+          "School of Medicine, University of Belize Belmopan Belize"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-25f2a163ffec",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jamaica?",
+      "evidence": {
+        "institution_id": "I4210119572",
+        "institution_name": "Caribbean Environmental Health Institute",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Jamaica\""
+        ],
+        "affiliation_examples": [
+          "Caribbean Environmental Health Institute, P.O. Box 1111, Castries, St. Lucia, West Indies Jamaica"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b88c0e7035d0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jamaica?",
+      "evidence": {
+        "institution_id": "I4210088717",
+        "institution_name": "University of the West Indies",
+        "works": 2,
+        "signals": [
+          "author country JM"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d0bbd7c1ee60",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jamaica?",
+      "evidence": {
+        "institution_id": "I4210158067",
+        "institution_name": "University of the West Indies",
+        "works": 2,
+        "signals": [
+          "author country JM"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

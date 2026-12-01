@@ -1,0 +1,648 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "ghana",
+  "name": "Ghana",
+  "iso": "GH",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 236,
+    "first_year": 2008,
+    "last_complete_year": 2025,
+    "works_with_pmid": 54
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1971,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1972,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1973,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1974,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1975,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1976,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1977,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1978,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1979,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1980,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1981,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1982,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1983,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1984,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1985,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1986,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1987,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1988,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1989,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1990,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1991,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1992,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1993,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1994,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1995,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1996,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1997,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1998,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1999,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2000,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2001,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2002,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2003,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2004,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2005,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2006,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2007,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2008,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2009,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2010,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2011,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2012,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2013,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2014,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2015,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2016,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2017,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2018,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2019,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2020,
+      "count": 14,
+      "partial": false
+    },
+    {
+      "year": 2021,
+      "count": 19,
+      "partial": false
+    },
+    {
+      "year": 2022,
+      "count": 32,
+      "partial": false
+    },
+    {
+      "year": 2023,
+      "count": 25,
+      "partial": false
+    },
+    {
+      "year": 2024,
+      "count": 30,
+      "partial": false
+    },
+    {
+      "year": 2025,
+      "count": 53,
+      "partial": false
+    },
+    {
+      "year": 2026,
+      "count": 47,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 96
+    },
+    {
+      "id": "T14179",
+      "name": "Waste Management and Recycling",
+      "count": 23
+    },
+    {
+      "id": "T11108",
+      "name": "Municipal Solid Waste Management",
+      "count": 17
+    },
+    {
+      "id": "T11672",
+      "name": "Recycling and utilization of industrial and municipal waste in materials production",
+      "count": 7
+    },
+    {
+      "id": "T10088",
+      "name": "Thermochemical Biomass Conversion Processes",
+      "count": 6
+    },
+    {
+      "id": "T10898",
+      "name": "Pro-Environmental Behavior and Attitudes",
+      "count": 6
+    },
+    {
+      "id": "T10661",
+      "name": "biodegradable polymer synthesis and properties",
+      "count": 4
+    },
+    {
+      "id": "T13485",
+      "name": "Coastal Fisheries and Human Impacts",
+      "count": 4
+    },
+    {
+      "id": "T10016",
+      "name": "Adsorption and biosorption for pollutant removal",
+      "count": 3
+    },
+    {
+      "id": "T10055",
+      "name": "Diverse Aspects of Tourism Research",
+      "count": 3
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I138690464",
+      "name": "University of Ghana",
+      "ror": "https://ror.org/01r22mr83",
+      "type": "education",
+      "works": 61
+    },
+    {
+      "id": "I28046988",
+      "name": "Kwame Nkrumah University of Science and Technology",
+      "ror": "https://ror.org/00cb23x68",
+      "type": "education",
+      "works": 60
+    },
+    {
+      "id": "I133771110",
+      "name": "University of Cape Coast",
+      "ror": "https://ror.org/0492nfe34",
+      "type": "education",
+      "works": 49
+    },
+    {
+      "id": "I27031042",
+      "name": "University of Mines and Technology",
+      "ror": "https://ror.org/00br9cf93",
+      "type": "education",
+      "works": 14
+    },
+    {
+      "id": "I4210137126",
+      "name": "Council for Scientific and Industrial Research",
+      "ror": "https://ror.org/03ad6kn10",
+      "type": "facility",
+      "works": 14
+    },
+    {
+      "id": "I37622773",
+      "name": "Ghana Atomic Energy Commission",
+      "ror": "https://ror.org/010w37e28",
+      "type": "nonprofit",
+      "works": 12
+    },
+    {
+      "id": "I4210131222",
+      "name": "Takoradi Technical University",
+      "ror": "https://ror.org/03kbmhj98",
+      "type": "education",
+      "works": 11
+    },
+    {
+      "id": "I291863076",
+      "name": "University of Energy and Natural Resources",
+      "ror": "https://ror.org/05r9rzb75",
+      "type": "education",
+      "works": 10
+    },
+    {
+      "id": "I83291730",
+      "name": "University for Development Studies",
+      "ror": "https://ror.org/052nhnq73",
+      "type": "education",
+      "works": 9
+    },
+    {
+      "id": "I145876445",
+      "name": "University of Education, Winneba",
+      "ror": "https://ror.org/00y1ekh28",
+      "type": "education",
+      "works": 8
+    },
+    {
+      "id": "I254651091",
+      "name": "University of Health and Allied Sciences",
+      "ror": "https://ror.org/054tfvs49",
+      "type": "education",
+      "works": 7
+    },
+    {
+      "id": "I2801516365",
+      "name": "Kumasi Technical University",
+      "ror": "https://ror.org/00qgpp207",
+      "type": "education",
+      "works": 5
+    },
+    {
+      "id": "I2803198",
+      "name": "Ho Technical University",
+      "ror": "https://ror.org/00j7bab93",
+      "type": "education",
+      "works": 5
+    },
+    {
+      "id": "I3132438211",
+      "name": "Regional Maritime University",
+      "ror": "https://ror.org/03791dn70",
+      "type": "education",
+      "works": 5
+    },
+    {
+      "id": "I4387154669",
+      "name": "University of Skills Training and Entrepreneurial Development",
+      "ror": "https://ror.org/031d6ey43",
+      "type": "education",
+      "works": 5
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5068750235",
+      "name": "Edem Mahu",
+      "works": 8
+    },
+    {
+      "id": "A5059543939",
+      "name": "Charles Mario Boateng",
+      "works": 7
+    },
+    {
+      "id": "A5065180357",
+      "name": "Issahaku Adam",
+      "works": 7
+    },
+    {
+      "id": "A5052886176",
+      "name": "Eric Neebo Wiah",
+      "works": 6
+    },
+    {
+      "id": "A5088332484",
+      "name": "John Awuah Addor",
+      "works": 6
+    },
+    {
+      "id": "A5029306630",
+      "name": "Kofi Ferni Anyan",
+      "works": 5
+    },
+    {
+      "id": "A5048214903",
+      "name": "Sika Abrokwah",
+      "works": 5
+    },
+    {
+      "id": "A5048337555",
+      "name": "Samuel Kofi Tulashie",
+      "works": 5
+    },
+    {
+      "id": "A5006741004",
+      "name": "Ivy S.G. Akuoko",
+      "works": 4
+    },
+    {
+      "id": "A5009601934",
+      "name": "Ebenezer Ebo Yahans Amuah",
+      "works": 4
+    },
+    {
+      "id": "A5019277033",
+      "name": "Harriet Danso-Abbeam",
+      "works": 4
+    },
+    {
+      "id": "A5027255345",
+      "name": "Kofi Adu‐Boahen",
+      "works": 4
+    },
+    {
+      "id": "A5048529792",
+      "name": "David Azanu",
+      "works": 4
+    },
+    {
+      "id": "A5057037475",
+      "name": "Collins Prah Duodu",
+      "works": 4
+    },
+    {
+      "id": "A5073666300",
+      "name": "David Dodoo‐Arhin",
+      "works": 4
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "US",
+      "name": "United States",
+      "works": 28
+    },
+    {
+      "iso": "NG",
+      "name": "Nigeria",
+      "works": 23
+    },
+    {
+      "iso": "GB",
+      "name": "United Kingdom",
+      "works": 22
+    },
+    {
+      "iso": "CA",
+      "name": "Canada",
+      "works": 13
+    },
+    {
+      "iso": "CN",
+      "name": "China",
+      "works": 13
+    },
+    {
+      "iso": "ZA",
+      "name": "South Africa",
+      "works": 13
+    },
+    {
+      "iso": "DE",
+      "name": "Germany",
+      "works": 12
+    },
+    {
+      "iso": "AU",
+      "name": "Australia",
+      "works": 10
+    },
+    {
+      "iso": "FR",
+      "name": "France",
+      "works": 9
+    },
+    {
+      "iso": "KE",
+      "name": "Kenya",
+      "works": 8
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in Ghana.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Ghana can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in Ghana.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Ghana can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in Ghana.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Ghana can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in Ghana.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Ghana can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from Ghana beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Ghana can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in Ghana.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Ghana can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}

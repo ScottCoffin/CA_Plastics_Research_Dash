@@ -1,0 +1,287 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T03:01:40Z",
+  "region": "greenland",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 11,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 11,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-d15e9293c89a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greenland?",
+      "evidence": {
+        "institution_id": "I2801979204",
+        "institution_name": "Geological Survey of Denmark and Greenland",
+        "works": 17,
+        "signals": [
+          "affiliation mentions \"Greenland\""
+        ],
+        "affiliation_examples": [
+          "Department of Geochemistry, Geological Survey of Denmark and Greenland, 1350, Copenhagen, Denmark",
+          "Department of Geochemistry, Geological Survey of Denmark and Greenland, Copenhagen, Denmark",
+          "Department of Geochemistry, Geological, Survey of Denmark and Greenland, Copenhagen K, Denmark"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-42cd0c5b6c19",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greenland?",
+      "evidence": {
+        "institution_id": "I204337017",
+        "institution_name": "Aarhus University",
+        "works": 15,
+        "signals": [
+          "affiliation mentions \"Greenland\"",
+          "author country GL"
+        ],
+        "affiliation_examples": [
+          "Department of Bioscience, Aarhus University, Frederiksborgvej 399, 4000 Roskilde, Denmark",
+          "Department of Biosciences, Aarhus University, Roskilde, Denmark",
+          "Department of Biosciences, Aarhus University, Roskilde, Denmark; Greenland Institute of Natural Resources, Nuuk, Greenland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0771faea9936",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greenland?",
+      "evidence": {
+        "institution_id": "I172828483",
+        "institution_name": "University of Sri Jayewardenepura",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Greenland\""
+        ],
+        "affiliation_examples": [
+          "Department of Geochemistry, Geological Survey of Denmark and Greenland, Copenhagen, Denmark",
+          "Ecosphere Resilience Research Center, Faculty of Applied Sciences, University of Sri Jayewardenepura, Nugegoda, Sri Lanka; Department of Geochemistry, Geologica",
+          "Ecosphere Resilience Research Center, University of Sri Jayewardenepura, Nugegoda, Sri Lanka / Department of Geochemistry, Geological Survey of Denmark and Gree"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e9c4657962f1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greenland?",
+      "evidence": {
+        "institution_id": "I96673099",
+        "institution_name": "Technical University of Denmark",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Greenland\""
+        ],
+        "affiliation_examples": [
+          "Arctic DTU Sisimiut -Ilinniarfeqar ik Sisimiut, Siimuup Aqqutaa 32, 3911 Sisimiut, Greenland",
+          "Arctic DTU Sisimiut – Ilinniarfeqarfik Sisimiut, Siimuup Aqqutaa 32, 3911 Sisimiut, Greenland",
+          "DTU Sustain, Department of Environmental and Resource Engineering, Bygningstorvet, Building 115, 2800 Kgs. Lyngby, Denmark"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c1519b9923a4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greenland?",
+      "evidence": {
+        "institution_id": "I177877127",
+        "institution_name": "The University of Western Australia",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Greenland\""
+        ],
+        "affiliation_examples": [
+          "Department of Geochemistry, Geological Survey of Denmark and Greenland, Copenhagen, Denmark",
+          "Ecosphere Resilience Research Centre, Faculty of Applied Sciences, University of Sri Jayewardenepura, Nugegoda, Sri Lanka",
+          "Ecosphere Resilience Research Centre, Faculty of Applied Sciences, University of Sri Jayewardenepura, Nugegoda, Sri Lanka / Department of Geochemistry, Geologic"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-be39880a5185",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greenland?",
+      "evidence": {
+        "institution_id": "I184903800",
+        "institution_name": "Environment Agency",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Greenland\""
+        ],
+        "affiliation_examples": [
+          "(Danish Maritime Authority),",
+          "(Denmark/Greenland),",
+          "(Denmark/Greenland), Mr"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2e556791a118",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greenland?",
+      "evidence": {
+        "institution_id": "I2800020546",
+        "institution_name": "Norwegian Environment Agency",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Greenland\""
+        ],
+        "affiliation_examples": [
+          "(Danish Maritime Authority),",
+          "(Denmark/Greenland),",
+          "(Denmark/Greenland), Mr"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ad248f33169c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greenland?",
+      "evidence": {
+        "institution_id": "I2800646544",
+        "institution_name": "Danish Maritime Authority",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Greenland\""
+        ],
+        "affiliation_examples": [
+          "(Danish Maritime Authority),",
+          "(Denmark/Greenland),",
+          "(Denmark/Greenland), Mr"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f2d4ac22fd0e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greenland?",
+      "evidence": {
+        "institution_id": "I4210094348",
+        "institution_name": "Environment Agency of Iceland",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Greenland\""
+        ],
+        "affiliation_examples": [
+          "(Danish Maritime Authority),",
+          "(Denmark/Greenland),",
+          "(Denmark/Greenland), Mr"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d371a092f329",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greenland?",
+      "evidence": {
+        "institution_id": "I57825437",
+        "institution_name": "University of Neuchâtel",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Greenland\"",
+          "author country GL"
+        ],
+        "affiliation_examples": [
+          "Biodiversity Genomics Laboratory, Institute of Biology, University of Neuchâtel, Switzerland",
+          "Department of Birds and Mammals, Greenland Institute of Natural Resources, 3900 Nuuk, Greenland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a7b891fbbdf4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greenland?",
+      "evidence": {
+        "institution_id": "I5847235",
+        "institution_name": "University of Petroleum and Energy Studies",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Greenland\""
+        ],
+        "affiliation_examples": [
+          "Ecosphere Resilience Research Centre, Faculty of Applied Sciences, University of Sri Jayewardenepura, Nugegoda, Sri Lanka / Department of Geochemistry, Geologic"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

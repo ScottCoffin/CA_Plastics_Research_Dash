@@ -1,0 +1,648 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "greece",
+  "name": "Greece",
+  "iso": "GR",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 919,
+    "first_year": 1994,
+    "last_complete_year": 2025,
+    "works_with_pmid": 297
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1971,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1972,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1973,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1974,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1975,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1976,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1977,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1978,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1979,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1980,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1981,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1982,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1983,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1984,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1985,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1986,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1987,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1988,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1989,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1990,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1991,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1992,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1993,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1994,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1995,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1996,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1997,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1998,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1999,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2000,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2001,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2002,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2003,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2004,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2005,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2006,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2007,
+      "count": 11,
+      "partial": false
+    },
+    {
+      "year": 2008,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2009,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2010,
+      "count": 4,
+      "partial": false
+    },
+    {
+      "year": 2011,
+      "count": 5,
+      "partial": false
+    },
+    {
+      "year": 2012,
+      "count": 9,
+      "partial": false
+    },
+    {
+      "year": 2013,
+      "count": 8,
+      "partial": false
+    },
+    {
+      "year": 2014,
+      "count": 6,
+      "partial": false
+    },
+    {
+      "year": 2015,
+      "count": 8,
+      "partial": false
+    },
+    {
+      "year": 2016,
+      "count": 9,
+      "partial": false
+    },
+    {
+      "year": 2017,
+      "count": 16,
+      "partial": false
+    },
+    {
+      "year": 2018,
+      "count": 21,
+      "partial": false
+    },
+    {
+      "year": 2019,
+      "count": 41,
+      "partial": false
+    },
+    {
+      "year": 2020,
+      "count": 56,
+      "partial": false
+    },
+    {
+      "year": 2021,
+      "count": 78,
+      "partial": false
+    },
+    {
+      "year": 2022,
+      "count": 92,
+      "partial": false
+    },
+    {
+      "year": 2023,
+      "count": 101,
+      "partial": false
+    },
+    {
+      "year": 2024,
+      "count": 107,
+      "partial": false
+    },
+    {
+      "year": 2025,
+      "count": 154,
+      "partial": false
+    },
+    {
+      "year": 2026,
+      "count": 171,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 460
+    },
+    {
+      "id": "T10661",
+      "name": "biodegradable polymer synthesis and properties",
+      "count": 70
+    },
+    {
+      "id": "T10389",
+      "name": "Polymer crystallization and properties",
+      "count": 34
+    },
+    {
+      "id": "T10488",
+      "name": "Nanocomposite Films for Food Packaging",
+      "count": 17
+    },
+    {
+      "id": "T10435",
+      "name": "Environmental Impact and Sustainability",
+      "count": 15
+    },
+    {
+      "id": "T12414",
+      "name": "Coastal and Marine Management",
+      "count": 12
+    },
+    {
+      "id": "T10088",
+      "name": "Thermochemical Biomass Conversion Processes",
+      "count": 10
+    },
+    {
+      "id": "T14179",
+      "name": "Waste Management and Recycling",
+      "count": 10
+    },
+    {
+      "id": "T11108",
+      "name": "Municipal Solid Waste Management",
+      "count": 9
+    },
+    {
+      "id": "T10513",
+      "name": "Natural Fiber Reinforced Composites",
+      "count": 8
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I21370196",
+      "name": "Aristotle University of Thessaloniki",
+      "ror": "https://ror.org/02j61yw88",
+      "type": "education",
+      "works": 186
+    },
+    {
+      "id": "I174458059",
+      "name": "National Technical University of Athens",
+      "ror": "https://ror.org/03cx6bg69",
+      "type": "education",
+      "works": 126
+    },
+    {
+      "id": "I174878644",
+      "name": "University of Patras",
+      "ror": "https://ror.org/017wvtq80",
+      "type": "education",
+      "works": 112
+    },
+    {
+      "id": "I4210131924",
+      "name": "Hellenic Centre for Marine Research",
+      "ror": "https://ror.org/038kffh84",
+      "type": "facility",
+      "works": 109
+    },
+    {
+      "id": "I200777214",
+      "name": "National and Kapodistrian University of Athens",
+      "ror": "https://ror.org/04gnjpq42",
+      "type": "education",
+      "works": 83
+    },
+    {
+      "id": "I98805295",
+      "name": "University of the Aegean",
+      "ror": "https://ror.org/03zsp3p94",
+      "type": "education",
+      "works": 71
+    },
+    {
+      "id": "I109954829",
+      "name": "Agricultural University of Athens",
+      "ror": "https://ror.org/03xawq568",
+      "type": "education",
+      "works": 61
+    },
+    {
+      "id": "I194019607",
+      "name": "University of Ioannina",
+      "ror": "https://ror.org/01qg3j183",
+      "type": "education",
+      "works": 51
+    },
+    {
+      "id": "I145722265",
+      "name": "University of Thessaly",
+      "ror": "https://ror.org/04v4g9h31",
+      "type": "education",
+      "works": 48
+    },
+    {
+      "id": "I142617266",
+      "name": "University of Crete",
+      "ror": "https://ror.org/00dr28g20",
+      "type": "education",
+      "works": 46
+    },
+    {
+      "id": "I55741626",
+      "name": "Technical University of Crete",
+      "ror": "https://ror.org/03f8bz564",
+      "type": "education",
+      "works": 41
+    },
+    {
+      "id": "I147962203",
+      "name": "Democritus University of Thrace",
+      "ror": "https://ror.org/03bfqnx40",
+      "type": "education",
+      "works": 38
+    },
+    {
+      "id": "I183898223",
+      "name": "International Hellenic University",
+      "ror": "https://ror.org/00708jp83",
+      "type": "education",
+      "works": 38
+    },
+    {
+      "id": "I28710699",
+      "name": "Hellenic Mediterranean University",
+      "ror": "https://ror.org/039ce0m20",
+      "type": "education",
+      "works": 34
+    },
+    {
+      "id": "I4210094138",
+      "name": "University of West Attica",
+      "ror": "https://ror.org/00r2r5k05",
+      "type": "education",
+      "works": 29
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5019216041",
+      "name": "Dimitrios Ν. Bikiaris",
+      "works": 40
+    },
+    {
+      "id": "A5060867110",
+      "name": "Dimitris S. Achilias",
+      "works": 38
+    },
+    {
+      "id": "A5029225023",
+      "name": "Hrissi K. Karapanagioti",
+      "works": 31
+    },
+    {
+      "id": "A5042643531",
+      "name": "Konstantinos Topouzelis",
+      "works": 30
+    },
+    {
+      "id": "A5064943796",
+      "name": "Dimitra A. Lambropoulou",
+      "works": 30
+    },
+    {
+      "id": "A5040508009",
+      "name": "Catherine Tsangaris",
+      "works": 26
+    },
+    {
+      "id": "A5078233618",
+      "name": "George Z. Kyzas",
+      "works": 26
+    },
+    {
+      "id": "A5015047748",
+      "name": "George N Papatheodorou",
+      "works": 24
+    },
+    {
+      "id": "A5019710168",
+      "name": "Christina Zeri",
+      "works": 23
+    },
+    {
+      "id": "A5003890641",
+      "name": "Nina Maria Ainali",
+      "works": 19
+    },
+    {
+      "id": "A5019508917",
+      "name": "Demetres Briassoulis",
+      "works": 19
+    },
+    {
+      "id": "A5020998463",
+      "name": "Helen Kaberi",
+      "works": 18
+    },
+    {
+      "id": "A5071874908",
+      "name": "Evangelos Topakas",
+      "works": 18
+    },
+    {
+      "id": "A5074976897",
+      "name": "Thomais Vlachogianni",
+      "works": 17
+    },
+    {
+      "id": "A5020105326",
+      "name": "Ioannis P. Anastopoulos",
+      "works": 16
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "IT",
+      "name": "Italy",
+      "works": 146
+    },
+    {
+      "iso": "GB",
+      "name": "United Kingdom",
+      "works": 80
+    },
+    {
+      "iso": "ES",
+      "name": "Spain",
+      "works": 74
+    },
+    {
+      "iso": "FR",
+      "name": "France",
+      "works": 73
+    },
+    {
+      "iso": "US",
+      "name": "United States",
+      "works": 62
+    },
+    {
+      "iso": "DE",
+      "name": "Germany",
+      "works": 56
+    },
+    {
+      "iso": "NL",
+      "name": "Netherlands",
+      "works": 48
+    },
+    {
+      "iso": "BE",
+      "name": "Belgium",
+      "works": 47
+    },
+    {
+      "iso": "CY",
+      "name": "Cyprus",
+      "works": 45
+    },
+    {
+      "iso": "CN",
+      "name": "China",
+      "works": 41
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in Greece.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Greece can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in Greece.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Greece can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in Greece.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Greece can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in Greece.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Greece can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from Greece beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Greece can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in Greece.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Greece can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}

@@ -1,0 +1,3301 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T04:47:28Z",
+  "region": "mongolia",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 138,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 138,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-0427103272ca",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I120379545",
+        "institution_name": "Inner Mongolia Agricultural University",
+        "works": 70,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f3d336edc503",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I2722730",
+        "institution_name": "Inner Mongolia University",
+        "works": 46,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "College of Chemistry and Chemical Engineering Inner Mongolia University 010021 Hohhot China",
+          "College of Chemistry and Chemical Engineering, Hohhot, China",
+          "College of Chemistry and Chemical Engineering, Inner Mongolia University, Hohhot 010021, PR China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fc3960dfeb47",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I19820366",
+        "institution_name": "Chinese Academy of Sciences",
+        "works": 28,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fdc5a6a94f2d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I55654194",
+        "institution_name": "Inner Mongolia University of Technology",
+        "works": 27,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "College of Chemical Engineering Inner Mongolia University of Technology Inner Mongolia Key Laboratory of Green Chemical Engineering Hohhot China",
+          "College of Chemical Engineering, Inner Mongolia University of Technology",
+          "College of Chemical Engineering, Inner Mongolia University of Technology, Hohhot 010051, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6b533c33f46b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I31637741",
+        "institution_name": "Inner Mongolia University of Science and Technology",
+        "works": 26,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Autonomous Region Level Ecological Protection and Comprehensive Utilization Cooperative Innovation Center for the Inner Mongolia Section of the Yellow River Bas",
+          "Beijing Key Laboratory of Resource-Oriented Treatment of Industrial Pollutants, University of Science & Technology Beijing, Beijing 100083, China",
+          "College of Energy and Environment, Inner Mongolia University of Science and Technology, 014010 Baotou, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-75297e21bc12",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I22046295",
+        "institution_name": "Inner Mongolia Normal University",
+        "works": 22,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "CHINA",
+          "Chemistry and Environmental Science College, Inner Mongolia Normal University, Inner Mongolia, 81 Zhaowudalu, Hohhot, 010022, China",
+          "College of Chemistry & Environmental Science, Inner Mongolia Normal University, Hohhot, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-944933a3d24c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I204983213",
+        "institution_name": "Harbin Institute of Technology",
+        "works": 13,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "National Engineering Research Center for Safe Disposal and Resources Recovery of Sludge, Harbin Institute of Technology, Harbin 150090, China",
+          "National Engineering Research Center for Safe Disposal and Resources Recovery of Sludge, Harbin Institute of Technology, Harbin, 150090, China; State Key Labora",
+          "State Key Laboratory of Urban-rural Water Resource and Environment, Harbin Institute of Technology, Harbin 150090, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-128bfe60a9d7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I4405269216",
+        "institution_name": "Ordos Laboratory",
+        "works": 13,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering Tsinghua University Beijing China",
+          "Department of Chemical Engineering, Tsinghua University, Beijing 100084, China",
+          "Department of Chemical Engineering, Tsinghua University, Beijing, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-de675024b362",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I99065089",
+        "institution_name": "Tsinghua University",
+        "works": 13,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d59f6b69d0e6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I4210165038",
+        "institution_name": "University of Chinese Academy of Sciences",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5cfdcabbd993",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I4210144289",
+        "institution_name": "Research Center for Eco-Environmental Sciences",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "College of Resources and Environment Engineering, Inner Mongolia University of Technology, Hohhot 010051, China",
+          "Key Laboratory of Environmental Pollution Control and Remediation at Universities of Inner Mongolia Autonomous Region, College of Resources and Environmental en",
+          "State Key Laboratory of Environmental Aquatic Chemistry, Research Center for Eco-Environmental Sciences, Chinese Academy of Sciences, Beijing 100085, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-528d5b2b6072",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I4210138501",
+        "institution_name": "Chinese Academy of Agricultural Sciences",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1458c837a519",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I4210151987",
+        "institution_name": "Ministry of Agriculture and Rural Affairs",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "College of Animal Science, Inner Mongolia Agricultural University, Hohhot 010018, China",
+          "Inner Mongolia Autonomous Region Industrial Technology Engineering Center for Product Quality Regulation of Livestock Products, Hohhot 010031, China",
+          "Inner Mongolia Key Laboratory of Environmental Pollution Control & Waste Resource Reuse, School of Ecology and Environment, Inner Mongolia University, Hohhot 01"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-38f7bd76e961",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I4210156332",
+        "institution_name": "Chinese Research Academy of Environmental Sciences",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "School of Ecology and Environment, Inner Mongolia University, Hohhot 010021, China",
+          "State Key Laboratory of Environmental Criteria and Risk Assessment, Chinese Research Academy of Environmental Sciences, Beijing 100012, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5b95bc57188f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I4210156066",
+        "institution_name": "State Key Laboratory of Chemical Engineering",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Ordos Laboratory, Ordos, China",
+          "Ordos Laboratory, Ordos, Inner Mongolia 017000, China",
+          "Ordos Laboratory, Ordos, Inner Mongolia, 017000, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a6851ef3696a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I76130692",
+        "institution_name": "Zhejiang University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0b10c95dc34d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I133731052",
+        "institution_name": "University of Helsinki",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "College of Environment and Energy Resources, Inner Mongolia University of Science and Technology, Baotou 014010, China",
+          "College of Environment and Energy Resources, Inner Mongolia University of Science and Technology, Baotou, 014010, China",
+          "Cooperative Innovation Center of Ecological Protection and Comprehensive Utilization in Inner Mongolia Section of the Yellow River Basin, Baotou 014010, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ef43643fe7f6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I44673925",
+        "institution_name": "Inner Mongolia Medical University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Affiliated Hospital of Inner Mongolia Medical University, Hohhot, Inner Mongolia, China",
+          "Central Laboratory of Organ Transplantation, Affiliated Hospital of Inner Mongolia Medical University, Hohhot, China",
+          "College of Pharmacy, Inner Mongolia Medical University, Hohhot, 010110, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f9b52ac87d7b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I89652312",
+        "institution_name": "Northwest A&F University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "College of Natural Resources and Environment, Northwest A&F University Yangling China",
+          "College of Natural Resources and Environment, Yangling, China",
+          "College of Resources and Environment, Inner Mongolia Agricultural University Hohhot China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f95198c09994",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I101479585",
+        "institution_name": "South China Agricultural University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8a81b1a396a0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I170897317",
+        "institution_name": "Duke University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Inner Mongolia University of Finance and Economics, Hohhot, Inner Mongolia 010051, China",
+          "Integrated Toxicology & Environmental Health Program, Nicholas School of the Environment, Duke University, Durham, NC 27708, USA",
+          "Integrated Toxicology & Environmental Health Program, Nicholas School of the Environment, Duke University, Durham, NC 27708, USA; Inner Mongolia University of F"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-554da48e6e34",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I196699116",
+        "institution_name": "Wuhan University of Technology",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "College of Resources and Environmental Sciences, Hohhot, China",
+          "College of Resources and Environmental Sciences, Inner Mongolia Agricultural University, Hohhot, 010018, China",
+          "College of Resources and Environmental Sciences, Inner Mongolia Agricultural University, Hohhot, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0c171c56710d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I20231570",
+        "institution_name": "Peking University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Ministry of Education Key Laboratory of Ecology and Resource Use of the Mongolian Plateau, Inner Mongolia Key Laboratory of Grassland Ecology, and School of Eco",
+          "State Key Laboratory of Vegetation Structure, Function and Construction (VegLab), Ministry of Education Key Laboratory of Earth Surface Processes, and College o"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4b103c393c90",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I4210143868",
+        "institution_name": "Institute of Environment and Sustainable Development in Agriculture",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Institute of Environment and Sustainable Development in Agriculture, Chinese Academy of Agricultural Sciences, Beijing 100081, China; Key Laboratory of Agro-Env"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7078bc470392",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I4210160794",
+        "institution_name": "Baotou Medical College",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Department of general surgery, The Second Affiliated Hospital of Baotou Medical College, Inner Mongolia University of Science and Technology, Baotou, 014010 Chi",
+          "School of Public Health Baotou Medical College Baotou Inner Mongolia China",
+          "School of Public Health, Baotou Medical College, Baotou, Inner Mongolia, 014040, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-590dac020026",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I111599522",
+        "institution_name": "Jiangnan University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Engineering Research Center of Dairy Quality and Safety Control Technology, Ministry of Education, Inner Mongolia University, Hohhot 010021, Inner Mongolia Auto",
+          "Engineering Research Center of Dairy Quality and Safety Control Technology, Ministry of Education, Inner Mongolia University, No.235 Daxue West Road, Hohhot 010",
+          "Joint International Research Laboratory of Food Safety, Jiangnan University, No. 1800 Lihu Avenue, Wuxi 214122, Jiangsu Province, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ef2b87a6e2cf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I205237279",
+        "institution_name": "Nankai University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Department of Medical, Tianjin Stomatological Hospital, School of Medicine, Nankai University, Tianjin 300041, China",
+          "Department of Occupational and Environmental Health, School of Public Health, Tianjin Medical University, Tianjin 300070, China",
+          "Department of Safety Engineering, College of Chemical Engineering, Inner Mongolia University of Technology, Hohhot 010051, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-78b6413e83f6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I4210092459",
+        "institution_name": "Hetao College",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "College of Chemistry and Environmental Science, Inner Mongolia Key Laboratory of Environmental Chemistry, Inner Mongolia Normal University, 81 Zhaowudalu, Hohho",
+          "College of Chemistry and Environmental Science, Inner Mongolia Normal University, 81 Zhaowudalu, Hohhot, 010022, China",
+          "College of Chemistry and Environmental Science, Inner Mongolia Normal University, Hohhot 010022, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c859cc5f7e1e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I1327237609",
+        "institution_name": "Ministry of Education of the People's Republic of China",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-426c3e1b73c3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I194450716",
+        "institution_name": "Jilin University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-78b2d16f5f49",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I31683504",
+        "institution_name": "Beijing Forestry University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "State Key Laboratory of Efficient Production of Forest Resources & MOE Key Laboratory of Wooden Material Science and Application, Beijing Forestry University, B"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-87257fbdd9d8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I3923682",
+        "institution_name": "Soochow University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "College of Natural Resources and Environment, Northwest A&F University Yangling China",
+          "College of Resources and Environment, Inner Mongolia Agricultural University Hohhot China",
+          "Inner Mongolia Key Laboratory of Soil Quality and Nutrient Resources, College of Resources and Environment, Inner Mongolia Agricultural University, Hohhot 01001"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2a6eb138e325",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I4210105888",
+        "institution_name": "Inner Mongolia Academy of Agricultural & Animal Husbandry Sciences",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "College of Animal Science, Inner Mongolia Agricultural University, Hohhot 010018, China",
+          "Inner Mongolia Autonomous Region Industrial Technology Engineering Center for Product Quality Regulation of Livestock Products, Hohhot 010031, China",
+          "Inner Mongolia Key Laboratory of Herbivore Nutrition Science, Hohhot 010031, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ae0e8de970e0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I4210152154",
+        "institution_name": "State Key Laboratory of Food Science and Technology",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Engineering Research Center of Dairy Quality and Safety Control Technology, Ministry of Education, Inner Mongolia University, Hohhot 010021, Inner Mongolia Auto",
+          "Engineering Research Center of Dairy Quality and Safety Control Technology, Ministry of Education, Inner Mongolia University, No.235 Daxue West Road, Hohhot 010",
+          "Joint International Research Laboratory of Food Safety, Jiangnan University, No. 1800 Lihu Avenue, Wuxi 214122, Jiangsu Province, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c2c3fa6ecd47",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I92403157",
+        "institution_name": "University of Science and Technology Beijing",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Beijing Key Laboratory of Resource-Oriented Treatment of Industrial Pollutants, University of Science & Technology Beijing, Beijing 100083, China",
+          "School of Energy and Environment, Inner Mongolia University of Science and Technology, Baotou 014010, China",
+          "School of Energy and Environmental Engineering, University of Science & Technology Beijing, Beijing 100083, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c55dca965c03",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I102913810",
+        "institution_name": "Universiti Malaysia Pahang Al-Sultan Abdullah",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Faculty of Civil Engineering Technology, Universiti Malaysia Pahang Al-Sultan Abdullah, Lebuhraya Persiaran Tun Khalil Yaakob, Gambang 26300, Pahang, Malaysia",
+          "Inner Mongolia University - Key Laboratory of Environmental Pollution Control and Remediation"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-597f4629388a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I116953780",
+        "institution_name": "Tongji University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0118aad07bc6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I139264467",
+        "institution_name": "Seoul National University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Mongolia\"",
+          "author country MN"
+        ],
+        "affiliation_examples": [
+          "Department of Internal Medicine, Seoul National University Bundang Hospital, Seongnam, Korea",
+          "Department of Internal Medicine, Seoul National University College of Medicine, Seoul, Korea",
+          "Department of Molecular Biology and Genetics, School of Biomedicine, Mongolian National University of Medical Sciences, Ulaanbaatar, Mongolia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-23db7cab21ab",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I149594827",
+        "institution_name": "Xidian University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Life Sciences Research Center, School of Life Science and Technology, Xidian University, Xi'an, 710071, Shaanxi, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-000b1c62ed50",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I154099455",
+        "institution_name": "Shandong University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-009ed0752223",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I162868743",
+        "institution_name": "Tianjin University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "School of Civil Engineering, Inner Mongolia University of Technology, Hohhot, 010051, China",
+          "School of Civil Engineering, Tianjin University, Tianjin, 300350, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a6a426bba3da",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I173759888",
+        "institution_name": "Hunan Normal University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-97cbdf92e0ca",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I183067930",
+        "institution_name": "Shanghai Jiao Tong University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ec56f927cb0e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I183519381",
+        "institution_name": "Capital Medical University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-36b1f8762169",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I191208505",
+        "institution_name": "Xiamen University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Key Laboratory of the Ministry of Education for Coastal and Wetland Ecosystems/College of the Environment & Ecology, Xiamen University, Xiamen 361102, China; Ke"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a9b5a080c43d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I204823248",
+        "institution_name": "Huazhong Agricultural University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-957cedf39330",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I24185976",
+        "institution_name": "Sichuan University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f6c2c7e14a67",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I3124059619",
+        "institution_name": "China University of Geosciences",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Excellence College of Engineering, China University of Geosciences (Wuhan), Wuhan 430074, China",
+          "MOE Key Laboratory of Groundwater Quality and Health & School of Environmental Studies, China University of Geosciences, Wuhan 430074, China; Inner Mongolia Ins",
+          "Ordos Solid Waste and Soil Ecological Environment Technology Center, Ordos, Inner Mongolia 017000, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b17a0166688f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I4210104681",
+        "institution_name": "Tongliao Academy of Agricultural Sciences",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Agricultural College of Inner Mongolia Minzu University, Tongliao, 028000, China",
+          "Research Center of Forage Crop Engineering Technology, Tongliao, 028000, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-40d5d74db38b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I4210134523",
+        "institution_name": "State Forestry and Grassland Administration",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-315f794c80a3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I4210160206",
+        "institution_name": "Hebei Academy of Agriculture and Forestry Sciences",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Inner Mongolia Key Laboratory of Environmental Pollution Control & Waste Resource Reuse, School of Ecology and Environment, Inner Mongolia University, Hohhot 01",
+          "Plant Protection Institute, Hebei Academy of Agriculture and Forestry Sciences/Key Laboratory of Integrated Pest Management on Crops in Northern Region of North"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f07e3f9fa530",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I5740404",
+        "institution_name": "Tianjin Medical University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Department of Medical, Tianjin Stomatological Hospital, School of Medicine, Nankai University, Tianjin 300041, China",
+          "Department of Occupational and Environmental Health, School of Public Health, Tianjin Medical University, Tianjin 300070, China",
+          "Department of Safety Engineering, College of Chemical Engineering, Inner Mongolia University of Technology, Hohhot 010051, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5d58b95861f1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I59028903",
+        "institution_name": "Ocean University of China",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c203bf5a236f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I61623833",
+        "institution_name": "University of Agriculture Faisalabad",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Department of Physics, University of Agriculture-38040, Faisalabad, Pakistan",
+          "School of Chemistry and Chemical Engineering, Inner Mongolia Normal University, Hohhot 010018, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4cae49d76418",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I76214153",
+        "institution_name": "Lanzhou University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f80e88f6a893",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I102208913",
+        "institution_name": "Shihezi University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a41357329f02",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I10660446",
+        "institution_name": "Kunming University of Science and Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "School of Materials and Metallurgy, Inner Mongolia University of Science and Technology, Baotou 014010, Inner Mongolia, China",
+          "State Key Laboratory of Clean Utilization of Complex Nonferrous Metal Resources, Kunming University of Science and Technology, Kunming 650093, Yunnan, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a096ab10daca",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I108743333",
+        "institution_name": "Inner Mongolia University for Nationalities",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Inner Mongolia Key Laboratory of Toxicant Monitoring and Toxicant and Toxicology, Collage of Animal Science and Technology, Inner Mongolia University for Nation"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2338fb0d882c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I111381250",
+        "institution_name": "Hebei Medical University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Department of Environmental and Occupational Health, School of Public Health, Inner Mongolia Medical University, Hohhot 010000, China",
+          "Department of Occupational Health and Environmental Health, School of Public Health, Hebei Medical University, Shijiazhuang 050017, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a8cc3a309f26",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I115592961",
+        "institution_name": "Jiangsu University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "School of Ecology and Environment, Inner Mongolia University, Hohhot 010021, China",
+          "School of Environment and Safety Engineering, Jiangsu University, Zhenjiang 212013, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-011b213b4cc2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I11701301",
+        "institution_name": "Griffith University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b12841d35807",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I129708740",
+        "institution_name": "Fujian Medical University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1308ddc4156e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I133868755",
+        "institution_name": "Shanghai Medical College of Fudan University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c99030d6824b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I1343551460",
+        "institution_name": "The University of Texas MD Anderson Cancer Center",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9c4350e7b55f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I134687103",
+        "institution_name": "Nanjing Tech University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Ordos Laboratory, Ordos, Inner Mongolia, 017010, China",
+          "School of Chemistry and Molecular Engineering, Nanjing Tech University, Nanjing 211816, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-449890315428",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I135836153",
+        "institution_name": "Shenyang Agricultural University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5d2a13af919f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I139660479",
+        "institution_name": "Central South University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1e516ea3566d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I145311948",
+        "institution_name": "Johns Hopkins University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cbd2fd9438d7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I146620803",
+        "institution_name": "Wenzhou University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "College of Life and Environmental Science, Wenzhou University, Wenzhou 325035, China",
+          "Inner Mongolia Xingyuan New Material Technology Company Ltd., Alxa League 750336, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c8634919da13",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I156144747",
+        "institution_name": "Harbin Medical University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-012176e8e00a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I157773358",
+        "institution_name": "Sun Yat-sen University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-06455cc2a8ef",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I176834541",
+        "institution_name": "Guangdong Medical College",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-32c5ef3a1982",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I178232147",
+        "institution_name": "Guizhou University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "College of Resources and Environmental Sciences, Inner Mongolia Agricultural University, Hohhot, 010018, China",
+          "Key Laboratory of Green Utilization of Critical Non-metallic Mineral Resources, Ministry of Education, Wuhan University of Technology, Wuhan 430070, China",
+          "State Key Laboratory of Green Pesticide, Center for R&D of Fine Chemicals of Guizhou University, Guiyang 550025, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-070a50d927b4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I180857899",
+        "institution_name": "Pfizer (United States)",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8bea0e16cd0e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I181679659",
+        "institution_name": "Shanghai University of Finance and Economics",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d7939bb23410",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I189196454",
+        "institution_name": "The University of Texas at Arlington",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a785b3a1d43a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I197869895",
+        "institution_name": "Anhui Medical University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dd7d12b9984f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I200296433",
+        "institution_name": "Chinese Academy of Medical Sciences & Peking Union Medical College",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-35bb923da2dc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I204710742",
+        "institution_name": "Ministry of Ecology and Environment",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "MOE Key Laboratory of Groundwater Quality and Health & School of Environmental Studies, China University of Geosciences, Wuhan 430074, China; Inner Mongolia Ins"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-50acd2e247c3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I228616957",
+        "institution_name": "Inner Mongolia University of Finance and Economics",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Inner Mongolia University of Finance and Economics, Hohhot, Inner Mongolia 010051, China",
+          "Integrated Toxicology & Environmental Health Program, Nicholas School of the Environment, Duke University, Durham, NC 27708, USA",
+          "Integrated Toxicology & Environmental Health Program, Nicholas School of the Environment, Duke University, Durham, NC 27708, USA; Inner Mongolia University of F"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-093558b536ef",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I2750212522",
+        "institution_name": "Cold Spring Harbor Laboratory",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f474acfcac20",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I27781120",
+        "institution_name": "Wenzhou Medical University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a25232d5e1e5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I27804330",
+        "institution_name": "Brown University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-75a48d7bba63",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I2799449666",
+        "institution_name": "State Ethnic Affairs Commission",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Agricultural College of Inner Mongolia Minzu University, Tongliao, 028000, China; Key Laboratory of Horqin Sandy Land Ecological Agriculture of the State Ethnic"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d66285b3b1c4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I2802734952",
+        "institution_name": "First Affiliated Hospital of Xinjiang Medical University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-08e764d8a12f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I2802939634",
+        "institution_name": "Chinese PLA General Hospital",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-37dcd056ba2c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I2803058125",
+        "institution_name": "Seoul National University Bundang Hospital",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\"",
+          "author country MN"
+        ],
+        "affiliation_examples": [
+          "Department of Internal Medicine, Seoul National University Bundang Hospital, Seongnam, Korea",
+          "Department of Internal Medicine, Seoul National University College of Medicine, Seoul, Korea",
+          "Department of Molecular Biology and Genetics, School of Biomedicine, Mongolian National University of Medical Sciences, Ulaanbaatar, Mongolia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5d4291050985",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I32399674",
+        "institution_name": "Shenyang Normal University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Institute of Catalysis for Energy and Environment, College of Chemistry and Chemical Engineering, Shenyang Normal University, Shenyang, 110034, China",
+          "School of Chemistry and Chemical Engineering, Inner Mongolia Normal University, Hohhot, 010018, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-19263d4cc029",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I34949971",
+        "institution_name": "University of Jinan",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b79ef023b6d2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I38877650",
+        "institution_name": "Zhengzhou University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d3bde20c25c4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I4210089228",
+        "institution_name": "West China Second University Hospital of Sichuan University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c7bc1378556f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I4210089761",
+        "institution_name": "West China Hospital of Sichuan University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8d02acf51dbf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I4210093194",
+        "institution_name": "Fudan University Shanghai Cancer Center",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-91ee1bd223b9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I4210095020",
+        "institution_name": "Yingkou Institute of Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Liaoning Provincial Key Laboratory of Energy Storage and Utilization, Yingkou Institute of Technology, Yingkou, 115014, China",
+          "School of Energy and Environment, Inner Mongolia University of Science and Technology, Baotou, 014010, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ae2981a0ecdd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I4210098008",
+        "institution_name": "Autism & Developmental Medicine Institute",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-142f6de3c32f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I4210098034",
+        "institution_name": "Key Laboratory of Guangdong Province",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c99476255536",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I4210100976",
+        "institution_name": "BOE Technology Group (China)",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8c61025d7038",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I4210106451",
+        "institution_name": "Jinan Central Hospital",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b432119ac3bc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I4210110024",
+        "institution_name": "Institute of Applied Ecology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2a8cac554dc5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I4210113277",
+        "institution_name": "Chaohu Hospital of Anhui Medical University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1676bdf44c39",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I4210115494",
+        "institution_name": "Baogang Group (China)",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Baotou Steel Hefa Rare Earth Company Limited of Inner Mongolia, PR China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-81229ee100b0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I4210119469",
+        "institution_name": "Institute of Vegetables and Flowers",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-34e611ca775f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I4210125137",
+        "institution_name": "First Hospital of Jilin University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4472355c5fcf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I4210126078",
+        "institution_name": "Institute of Wetland Research",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Beijing Key Laboratory of Wetland Services and Restoration, Institute of Wetland Research, Chinese Academy of Forestry, Beijing 100091, China",
+          "Chahannaoer National Wetland Ecosystem Research Station, Inner Mongolia 013450, China",
+          "Institute of Ecological Conservation and Restoration, Chinese Academy of Forestry, Beijing 100091, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-efec504383d9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I4210128615",
+        "institution_name": "Chinese Academy of Forestry",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Beijing Key Laboratory of Wetland Services and Restoration, Institute of Wetland Research, Chinese Academy of Forestry, Beijing 100091, China",
+          "Chahannaoer National Wetland Ecosystem Research Station, Inner Mongolia 013450, China",
+          "Institute of Ecological Conservation and Restoration, Chinese Academy of Forestry, Beijing 100091, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-111a9c37e59f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I4210128921",
+        "institution_name": "The First Affiliated Hospital, Sun Yat-sen University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c1c82771e68c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I4210130949",
+        "institution_name": "Inner Mongolia Medical College Hospital",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Department of Endocrinology, Affiliated Hospital of Inner Mongolia Medical University, Hohhot, Inner Mongolia, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-83abbbc9f971",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I4210136021",
+        "institution_name": "Tianjin Stomatological Hospital",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Department of Medical, Tianjin Stomatological Hospital, School of Medicine, Nankai University, Tianjin 300041, China",
+          "Department of Occupational and Environmental Health, School of Public Health, Tianjin Medical University, Tianjin 300070, China",
+          "Department of Safety Engineering, College of Chemical Engineering, Inner Mongolia University of Technology, Hohhot 010051, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4ad9c0766889",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I4210136596",
+        "institution_name": "First Affiliated Hospital of Anhui Medical University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5ae92a3d5163",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I4210146711",
+        "institution_name": "Sun Yat-sen University Cancer Center",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d2f3da785aab",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I4210149132",
+        "institution_name": "Shuguang Hospital",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a5f6cb4d7e98",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I4210152119",
+        "institution_name": "Jiangsu Province Hospital",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7260088051a8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I4210153612",
+        "institution_name": "Chongqing Public Health Medical Center",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4bf8bea323a2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I4210156612",
+        "institution_name": "Baotou Research Institute of Rare Earths",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Inner Mongolia University, College of Chemistry and Chemical Engineering, Hohhot 010021, China",
+          "State Key Laboratory of Baiyunobo Rare Earth Resource Researches and Comprehensive Utilization, Baotou Research Institute of Rare Earths, Baotou 014030, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7a40093e3b82",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I4210158318",
+        "institution_name": "Second Affiliated Hospital of Zhejiang University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3e2c98ff6de9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I4210160222",
+        "institution_name": "Liaocheng People's Hospital",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f9026aac4bdb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I4210160531",
+        "institution_name": "Chinese People's Liberation Army",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e43e9ad4fea0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I4210161151",
+        "institution_name": "Beijing Center for Disease Prevention and Control",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-206573f471b6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I4210161402",
+        "institution_name": "Shanghai Municipal Center For Disease Control Prevention",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-16bfb2e4dcc0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I4210162136",
+        "institution_name": "National Institute of Metrology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f3dc11260208",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I4210162753",
+        "institution_name": "First Affiliated Hospital of Jinan University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8fc906b4c869",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I4210163492",
+        "institution_name": "First Hospital of Lanzhou University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-412a553d32e7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I4210163928",
+        "institution_name": "First Hospital of Xi'an",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b80536a48c78",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I4391767671",
+        "institution_name": "State Key Laboratory of Clean Energy Utilization",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Inner Mongolia Daqingshan Laboratory, Hohhot 017000, China",
+          "Ningbo Global Innovation Center, Zhejiang University, Ningbo 315100, China",
+          "State Key Laboratory of Clean Energy Utilization, Zhejiang University, Hangzhou 310027, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-668c9056b10a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I4391767824",
+        "institution_name": "State Key Laboratory of Baiyunobo Rare Earth Resource Researches and Comprehensive Utilization",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Inner Mongolia University, College of Chemistry and Chemical Engineering, Hohhot 010021, China",
+          "State Key Laboratory of Baiyunobo Rare Earth Resource Researches and Comprehensive Utilization, Baotou Research Institute of Rare Earths, Baotou 014030, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-49cd42dd620f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I4391767827",
+        "institution_name": "State Key Laboratory of Silicate Materials for Architecture",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "College of Resources and Environmental Sciences, Inner Mongolia Agricultural University, Hohhot, China",
+          "Key Laboratory of Green Utilization of Critical Non-metallic Mineral Resources, Ministry of Education, Wuhan University of Technology, Wuhan, China",
+          "State Key Laboratory of Silicate Materials for Architectures, Wuhan University of Technology, Wuhan, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-551291bd1878",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I43922553",
+        "institution_name": "Wuhan University of Science and Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cafe8743c252",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I4405271140",
+        "institution_name": "Education Department of Inner Mongolia Autonomous Region",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "College of Chemistry & Environmental Science, Inner Mongolia Normal University, Hohhot, China",
+          "Key Laboratory of Advanced Materials Chemistry and Devices (AMCD Lab) of the Department of Education Inner Mongolia Autonomous Region, Hohhot, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a7020b12d479",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I4405279923",
+        "institution_name": "Ordos Institute of Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering , Ordos Institute of Technology , Ordos 017000 , Inner Mongolia Autonomous Region , China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-563645b78663",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I4750791",
+        "institution_name": "Henan Agricultural University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8aa8aafe37a3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I47720641",
+        "institution_name": "Huazhong University of Science and Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-18dfe5528473",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I57206974",
+        "institution_name": "New York University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e5ca3d69950d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I58200834",
+        "institution_name": "Southern Medical University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a3d283c324f2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I76569877",
+        "institution_name": "Southeast University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7b2b95e840fd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I79731167",
+        "institution_name": "Hainan Medical University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c666446ac434",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I83519826",
+        "institution_name": "Nanjing Medical University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-92b5bdf7257d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I901861585",
+        "institution_name": "Vanderbilt University Medical Center",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b8ea7c9aee87",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mongolia?",
+      "evidence": {
+        "institution_id": "I9916479",
+        "institution_name": "Air Force Medical University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mongolia\""
+        ],
+        "affiliation_examples": [
+          "Air Force Medical University",
+          "Anhui Medical University",
+          "Autism & Developmental Medicine Institute"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

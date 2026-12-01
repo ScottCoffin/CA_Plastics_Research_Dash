@@ -1,0 +1,180 @@
+{
+  "schema": "amb-v1",
+  "generated_at": "2026-12-01T04:13:02Z",
+  "region": "lithuania",
+  "rule": "An institution is eligible when at least 3 plastics works in this region's corpus have an author at it, and its OpenAlex type is education, government, nonprofit or facility. Domains come from the institution's homepage and ROR website, reduced to the registrable domain (the last two labels, or three under a two-level suffix such as ca.gov); subdomains are accepted. Free-mail and generic domains are never listed. Owner overrides add or remove domains. An institution with no known domain is listed with needs_domain true. An institution an owner or region lead approved as a proposal is listed with its domain, without the works minimum (source approved_proposal).",
+  "min_works": 3,
+  "eligible_types": [
+    "education",
+    "government",
+    "nonprofit",
+    "facility"
+  ],
+  "trusted_email_suffixes": [],
+  "institutions": [
+    {
+      "id": "I337868014",
+      "name": "Klaipėda University",
+      "type": "education",
+      "works": 73,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/027sdcz20",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I172574986",
+      "name": "Kaunas University of Technology",
+      "type": "education",
+      "works": 53,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01me6gb93",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I167420956",
+      "name": "Vilnius Gediminas Technical University",
+      "type": "education",
+      "works": 31,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02x3e4q36",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210087412",
+      "name": "Center for Physical Sciences and Technology",
+      "type": "facility",
+      "works": 30,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/010310r32",
+      "acronyms": [
+        "FTMC"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I173212132",
+      "name": "Vilnius University",
+      "type": "education",
+      "works": 25,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03nadee84",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210127143",
+      "name": "Lithuanian Energy Institute",
+      "type": "nonprofit",
+      "works": 23,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0350e0c50",
+      "acronyms": [
+        "LEI"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I188730046",
+      "name": "Vytautas Magnus University",
+      "type": "education",
+      "works": 12,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04y7eh037",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210133736",
+      "name": "State Scientific Research Institute Nature Research Centre",
+      "type": "government",
+      "works": 9,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0468tgh79",
+      "acronyms": [
+        "NRC"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210154491",
+      "name": "Lithuanian Research Centre for Agriculture and Forestry",
+      "type": "facility",
+      "works": 8,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0480smc83",
+      "acronyms": [
+        "LAMMC"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I131736796",
+      "name": "Lithuanian University of Health Sciences",
+      "type": "education",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0069bkg23",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210105707",
+      "name": "Klaipėdos valstybinė kolegija / Higher Education Institution",
+      "type": "education",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01cm4sr79",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I146583814",
+      "name": "Mykolas Romeris University",
+      "type": "education",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0052k0e03",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210102467",
+      "name": "State Research Institute Centre for Innovative Medicine",
+      "type": "facility",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00zqn6a72",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    }
+  ]
+}

@@ -1,0 +1,532 @@
+{
+  "schema": "amb-v1",
+  "generated_at": "2026-12-01T02:58:56Z",
+  "region": "greece",
+  "rule": "An institution is eligible when at least 3 plastics works in this region's corpus have an author at it, and its OpenAlex type is education, government, nonprofit or facility. Domains come from the institution's homepage and ROR website, reduced to the registrable domain (the last two labels, or three under a two-level suffix such as ca.gov); subdomains are accepted. Free-mail and generic domains are never listed. Owner overrides add or remove domains. An institution with no known domain is listed with needs_domain true. An institution an owner or region lead approved as a proposal is listed with its domain, without the works minimum (source approved_proposal).",
+  "min_works": 3,
+  "eligible_types": [
+    "education",
+    "government",
+    "nonprofit",
+    "facility"
+  ],
+  "trusted_email_suffixes": [],
+  "institutions": [
+    {
+      "id": "I21370196",
+      "name": "Aristotle University of Thessaloniki",
+      "type": "education",
+      "works": 186,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02j61yw88",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I174458059",
+      "name": "National Technical University of Athens",
+      "type": "education",
+      "works": 126,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03cx6bg69",
+      "acronyms": [
+        "NTUA"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I174878644",
+      "name": "University of Patras",
+      "type": "education",
+      "works": 112,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/017wvtq80",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210131924",
+      "name": "Hellenic Centre for Marine Research",
+      "type": "facility",
+      "works": 109,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/038kffh84",
+      "acronyms": [
+        "HCMR"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I200777214",
+      "name": "National and Kapodistrian University of Athens",
+      "type": "education",
+      "works": 83,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04gnjpq42",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I98805295",
+      "name": "University of the Aegean",
+      "type": "education",
+      "works": 71,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03zsp3p94",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I109954829",
+      "name": "Agricultural University of Athens",
+      "type": "education",
+      "works": 61,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03xawq568",
+      "acronyms": [
+        "AUA"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I194019607",
+      "name": "University of Ioannina",
+      "type": "education",
+      "works": 51,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01qg3j183",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I145722265",
+      "name": "University of Thessaly",
+      "type": "education",
+      "works": 48,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04v4g9h31",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I142617266",
+      "name": "University of Crete",
+      "type": "education",
+      "works": 46,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00dr28g20",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I55741626",
+      "name": "Technical University of Crete",
+      "type": "education",
+      "works": 41,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03f8bz564",
+      "acronyms": [
+        "TUC"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I147962203",
+      "name": "Democritus University of Thrace",
+      "type": "education",
+      "works": 38,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03bfqnx40",
+      "acronyms": [
+        "DUTH"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I183898223",
+      "name": "International Hellenic University",
+      "type": "education",
+      "works": 38,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00708jp83",
+      "acronyms": [
+        "IHU"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I28710699",
+      "name": "Hellenic Mediterranean University",
+      "type": "education",
+      "works": 34,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/039ce0m20",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210094138",
+      "name": "University of West Attica",
+      "type": "education",
+      "works": 29,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00r2r5k05",
+      "acronyms": [
+        "UNIWA"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I8901234",
+      "name": "Foundation for Research and Technology Hellas",
+      "type": "facility",
+      "works": 22,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/052rphn09",
+      "acronyms": [
+        "FORTH"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210134249",
+      "name": "Centre for Research and Technology Hellas",
+      "type": "facility",
+      "works": 21,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03bndpq63",
+      "acronyms": [
+        "CERTH"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210092128",
+      "name": "Mediterranean Information Office for Environment Culture and Sustainable Development",
+      "type": "nonprofit",
+      "works": 18,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00dcstt96",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I231025917",
+      "name": "Hellenic Open University",
+      "type": "education",
+      "works": 17,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02kq26x23",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I187792471",
+      "name": "Ionian University",
+      "type": "education",
+      "works": 15,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01xm4n520",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210127348",
+      "name": "FORTH Institute of Electronic Structure and Laser",
+      "type": "facility",
+      "works": 11,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02a3mhk13",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I89506807",
+      "name": "University of Western Macedonia",
+      "type": "education",
+      "works": 11,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00a5pe906",
+      "acronyms": [
+        "UOWM"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I203474044",
+      "name": "National Centre of Scientific Research \"Demokritos\"",
+      "type": "facility",
+      "works": 10,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/038jp4m40",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210127711",
+      "name": "National Hellenic Research Foundation",
+      "type": "nonprofit",
+      "works": 9,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/033m02g29",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405257300",
+      "name": "Hellenic Agricultural Organization - DIMITRA",
+      "type": "government",
+      "works": 8,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0542gd495",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I73142707",
+      "name": "Athens University of Economics and Business",
+      "type": "education",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03s262162",
+      "acronyms": [
+        "AUEB"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210123829",
+      "name": "FORTH Institute of Chemical Engineering Sciences",
+      "type": "facility",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03e5bsk66",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I32762134",
+      "name": "Harokopio University of Athens",
+      "type": "education",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02k5gp281",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I154757721",
+      "name": "University of Piraeus",
+      "type": "education",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02qs84g94",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I158716096",
+      "name": "University of Peloponnese",
+      "type": "education",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04d4d3c02",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210156054",
+      "name": "Athena Research and Innovation Center In Information Communication & Knowledge Technologies",
+      "type": "facility",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0576by029",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210093649",
+      "name": "Information Technologies Institute",
+      "type": "nonprofit",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0069akp70",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405260454",
+      "name": "iSea",
+      "type": "nonprofit",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03s9nma38",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I24897511",
+      "name": "Hellenic Military Academy",
+      "type": "education",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01esc8r67",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210122450",
+      "name": "Benaki Phytopathological Institute",
+      "type": "facility",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02jf59571",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210121753",
+      "name": "Dimitra",
+      "type": "nonprofit",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02zdssw25",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4392021221",
+      "name": "General Chemical State Laboratory",
+      "type": "government",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01zzvcj05",
+      "acronyms": [
+        "GCSL"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4387155569",
+      "name": "Institute of Nanoscience and Nanotechnology",
+      "type": "facility",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/022j9ve58",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4387155365",
+      "name": "Institute of Nuclear & Radiological Sciences and Technology, Energy & Safety",
+      "type": "facility",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00tq5n859",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210118731",
+      "name": "National Observatory of Athens",
+      "type": "facility",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03dtebk39",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I177144353",
+      "name": "Panteion University",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/056ddyv20",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    }
+  ]
+}

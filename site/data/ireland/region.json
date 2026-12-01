@@ -1,0 +1,648 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "ireland",
+  "name": "Ireland",
+  "iso": "IE",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 667,
+    "first_year": 1995,
+    "last_complete_year": 2025,
+    "works_with_pmid": 270
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1971,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1972,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1973,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1974,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1975,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1976,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1977,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1978,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1979,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1980,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1981,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1982,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1983,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1984,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1985,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1986,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1987,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1988,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1989,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1990,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1991,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1992,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1993,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1994,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1995,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1996,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1997,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1998,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 1999,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2000,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2001,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2002,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2003,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2004,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2005,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2006,
+      "count": 5,
+      "partial": false
+    },
+    {
+      "year": 2007,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2008,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2009,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2010,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2011,
+      "count": 4,
+      "partial": false
+    },
+    {
+      "year": 2012,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2013,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2014,
+      "count": 8,
+      "partial": false
+    },
+    {
+      "year": 2015,
+      "count": 12,
+      "partial": false
+    },
+    {
+      "year": 2016,
+      "count": 19,
+      "partial": false
+    },
+    {
+      "year": 2017,
+      "count": 16,
+      "partial": false
+    },
+    {
+      "year": 2018,
+      "count": 24,
+      "partial": false
+    },
+    {
+      "year": 2019,
+      "count": 28,
+      "partial": false
+    },
+    {
+      "year": 2020,
+      "count": 59,
+      "partial": false
+    },
+    {
+      "year": 2021,
+      "count": 49,
+      "partial": false
+    },
+    {
+      "year": 2022,
+      "count": 61,
+      "partial": false
+    },
+    {
+      "year": 2023,
+      "count": 58,
+      "partial": false
+    },
+    {
+      "year": 2024,
+      "count": 88,
+      "partial": false
+    },
+    {
+      "year": 2025,
+      "count": 105,
+      "partial": false
+    },
+    {
+      "year": 2026,
+      "count": 107,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 317
+    },
+    {
+      "id": "T10661",
+      "name": "biodegradable polymer synthesis and properties",
+      "count": 60
+    },
+    {
+      "id": "T10488",
+      "name": "Nanocomposite Films for Food Packaging",
+      "count": 29
+    },
+    {
+      "id": "T10435",
+      "name": "Environmental Impact and Sustainability",
+      "count": 25
+    },
+    {
+      "id": "T10389",
+      "name": "Polymer crystallization and properties",
+      "count": 12
+    },
+    {
+      "id": "T12920",
+      "name": "Healthcare and Environmental Waste Management",
+      "count": 10
+    },
+    {
+      "id": "T10513",
+      "name": "Natural Fiber Reinforced Composites",
+      "count": 8
+    },
+    {
+      "id": "T12414",
+      "name": "Coastal and Marine Management",
+      "count": 8
+    },
+    {
+      "id": "T10088",
+      "name": "Thermochemical Biomass Conversion Processes",
+      "count": 5
+    },
+    {
+      "id": "T10539",
+      "name": "Sustainable Supply Chain Management",
+      "count": 5
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I100930933",
+      "name": "University College Dublin",
+      "ror": "https://ror.org/05m7pjf47",
+      "type": "education",
+      "works": 153
+    },
+    {
+      "id": "I205274468",
+      "name": "Trinity College Dublin",
+      "ror": "https://ror.org/02tyrky19",
+      "type": "education",
+      "works": 109
+    },
+    {
+      "id": "I27577105",
+      "name": "University College Cork",
+      "ror": "https://ror.org/03265fv13",
+      "type": "education",
+      "works": 94
+    },
+    {
+      "id": "I188760350",
+      "name": "Ollscoil na Gaillimhe – University of Galway",
+      "ror": "https://ror.org/03bea9k73",
+      "type": "education",
+      "works": 75
+    },
+    {
+      "id": "I63871047",
+      "name": "Galway-Mayo Institute of Technology",
+      "ror": "https://ror.org/024j9sx72",
+      "type": "education",
+      "works": 53
+    },
+    {
+      "id": "I42934936",
+      "name": "Dublin City University",
+      "ror": "https://ror.org/04a1a1e81",
+      "type": "education",
+      "works": 38
+    },
+    {
+      "id": "I4210112033",
+      "name": "Advanced Materials and BioEngineering Research",
+      "ror": "https://ror.org/01c4rxk68",
+      "type": "facility",
+      "works": 36
+    },
+    {
+      "id": "I4387152698",
+      "name": "Atlantic Technological University",
+      "ror": "https://ror.org/0458dap48",
+      "type": "education",
+      "works": 36
+    },
+    {
+      "id": "I4387152804",
+      "name": "Technological University of the Shannon: Midlands Midwest",
+      "ror": "https://ror.org/04efm0253",
+      "type": "education",
+      "works": 32
+    },
+    {
+      "id": "I4210144925",
+      "name": "Technological University Dublin",
+      "ror": "https://ror.org/04t0qbt32",
+      "type": "education",
+      "works": 31
+    },
+    {
+      "id": "I230495080",
+      "name": "University of Limerick",
+      "ror": "https://ror.org/00a0n9e72",
+      "type": "education",
+      "works": 30
+    },
+    {
+      "id": "I4210155205",
+      "name": "Marine Institute",
+      "ror": "https://ror.org/05581wm82",
+      "type": "government",
+      "works": 19
+    },
+    {
+      "id": "I151939572",
+      "name": "Athlone Institute of Technology",
+      "ror": "https://ror.org/02dyxwz31",
+      "type": "education",
+      "works": 15
+    },
+    {
+      "id": "I4405272103",
+      "name": "SFI Research Centre for Energy, Climate and Marine",
+      "ror": "https://ror.org/03jjxf446",
+      "type": "facility",
+      "works": 14
+    },
+    {
+      "id": "I141766778",
+      "name": "Teagasc - The Irish Agriculture and Food Development Authority",
+      "ror": "https://ror.org/03sx84n71",
+      "type": "facility",
+      "works": 12
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5050708046",
+      "name": "João P.G.L. Frias",
+      "works": 41
+    },
+    {
+      "id": "A5036627793",
+      "name": "Jun‐Li Xu",
+      "works": 26
+    },
+    {
+      "id": "A5043078189",
+      "name": "Kevin  Edward O’Connor",
+      "works": 25
+    },
+    {
+      "id": "A5026947435",
+      "name": "Ian O’Connor",
+      "works": 24
+    },
+    {
+      "id": "A5035868762",
+      "name": "Róisín Nash",
+      "works": 24
+    },
+    {
+      "id": "A5008288324",
+      "name": "Aoife Gowen",
+      "works": 23
+    },
+    {
+      "id": "A5034762775",
+      "name": "Tanja Narančić",
+      "works": 19
+    },
+    {
+      "id": "A5007563469",
+      "name": "Brett G Duane",
+      "works": 17
+    },
+    {
+      "id": "A5040177882",
+      "name": "Liwen Xiao",
+      "works": 15
+    },
+    {
+      "id": "A5017244959",
+      "name": "Yunhong Shi",
+      "works": 14
+    },
+    {
+      "id": "A5074585625",
+      "name": "Margaret Brennan Fournet",
+      "works": 14
+    },
+    {
+      "id": "A5090979301",
+      "name": "Dunzhu Li",
+      "works": 14
+    },
+    {
+      "id": "A5035395158",
+      "name": "Jing Jing Wang",
+      "works": 13
+    },
+    {
+      "id": "A5040710018",
+      "name": "Amy Lusher",
+      "works": 13
+    },
+    {
+      "id": "A5021183267",
+      "name": "Kathrin Köpke",
+      "works": 12
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "GB",
+      "name": "United Kingdom",
+      "works": 127
+    },
+    {
+      "iso": "CN",
+      "name": "China",
+      "works": 72
+    },
+    {
+      "iso": "ES",
+      "name": "Spain",
+      "works": 63
+    },
+    {
+      "iso": "DE",
+      "name": "Germany",
+      "works": 60
+    },
+    {
+      "iso": "IT",
+      "name": "Italy",
+      "works": 49
+    },
+    {
+      "iso": "US",
+      "name": "United States",
+      "works": 49
+    },
+    {
+      "iso": "FR",
+      "name": "France",
+      "works": 45
+    },
+    {
+      "iso": "AU",
+      "name": "Australia",
+      "works": 39
+    },
+    {
+      "iso": "IN",
+      "name": "India",
+      "works": 39
+    },
+    {
+      "iso": "PT",
+      "name": "Portugal",
+      "works": 39
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in Ireland.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Ireland can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in Ireland.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Ireland can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in Ireland.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Ireland can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in Ireland.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Ireland can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from Ireland beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Ireland can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in Ireland.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Ireland can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}

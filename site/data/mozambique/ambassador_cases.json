@@ -1,0 +1,240 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T04:53:42Z",
+  "region": "mozambique",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 9,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 9,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-18434b93a429",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mozambique?",
+      "evidence": {
+        "institution_id": "I177909021",
+        "institution_name": "Universidade Federal de São Carlos",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Mozambique\"",
+          "author country MZ"
+        ],
+        "affiliation_examples": [
+          "Institute of Rural Development and Biosciences (ISDRB), Rovuma University, Fax: 27128928, P.O. Box No. 4, Lichinga, Mozambique",
+          "Postgraduate Program in Biotechnology and Environmental Monitoring, Federal University of São Carlos (UFSCar), Rod João Leme Santos,110, Sorocaba, São Paulo, 18"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-60acafc03bb5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mozambique?",
+      "evidence": {
+        "institution_id": "I60858718",
+        "institution_name": "University of Aveiro",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Mozambique\""
+        ],
+        "affiliation_examples": [
+          "Centre for Environmental and Marine Studies (CESAM), Department of Environment and Planning, University of Aveiro, 3810-193 Aveiro, Portugal",
+          "Instituto de Investigação em Águas, Ministério da Ciência, Tecnologia e Ensino Superior, Maputo 1100, Mozambique"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bcf8fc5c5d8f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mozambique?",
+      "evidence": {
+        "institution_id": "I137265193",
+        "institution_name": "University of Chester",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Mozambique\""
+        ],
+        "affiliation_examples": [
+          "School of Natural Sciences, University of Chester, Chester, United Kingdom",
+          "Underwater Africa, Inhambane, Mozambique"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1e77c25efd82",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mozambique?",
+      "evidence": {
+        "institution_id": "I4104125",
+        "institution_name": "Universidade Federal de Santa Catarina",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Mozambique\"",
+          "author country MZ"
+        ],
+        "affiliation_examples": [
+          "Center for Studies in Science and Technology (NECET), Instituto Superior de Desenvolvimento Rural e Biociências (ISDRB), University of Rovuma, Lichinga, Niassa",
+          "Department of Chemical and Food Engineering, Federal University of Santa Catarina (UFSC), Florianópolis, SC, Brazil",
+          "Department of Science, Engineering, Technology and Mathematics, University of Rovuma, Lichinga, Niassa, Mozambique"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-be123b463625",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mozambique?",
+      "evidence": {
+        "institution_id": "I4387155229",
+        "institution_name": "Centro de Estudos do Ambiente e do Mar",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Mozambique\""
+        ],
+        "affiliation_examples": [
+          "Centre for Environmental and Marine Studies (CESAM), Department of Environment and Planning, University of Aveiro, 3810-193 Aveiro, Portugal",
+          "Instituto de Investigação em Águas, Ministério da Ciência, Tecnologia e Ensino Superior, Maputo 1100, Mozambique"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1d0559d35e19",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mozambique?",
+      "evidence": {
+        "institution_id": "I124055696",
+        "institution_name": "University of Copenhagen",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mozambique\"",
+          "author country MZ"
+        ],
+        "affiliation_examples": [
+          "Center for Macroecology, Evolution and Climate, Globe Institute, University of Copenhagen, P.O. Box 2100, Copenhagen, Denmark",
+          "Faculty of Natural Sciences, Lúrio University, P.O. Box 958, Pemba, Mozambique",
+          "Faculty of Natural Sciences, Lúrio University, P.O. Box 958, Pemba, Mozambique; Center for Macroecology, Evolution and Climate, Globe Institute, University of C"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-44b46d9c1e79",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mozambique?",
+      "evidence": {
+        "institution_id": "I4210097751",
+        "institution_name": "Tanzania Food and Nutrition Center",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mozambique\"",
+          "author country MZ"
+        ],
+        "affiliation_examples": [
+          "Departament of Chemical Engineering, Faculty of Engineering, University of Eduardo Mondlane, Maputo, 257, Mozambique",
+          "Department of Food Science and Nutrition, Tanzania Food and Nutrition Centre, P.O. Box 977, Dar Es Salaam, Tanzania"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b5416391d651",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mozambique?",
+      "evidence": {
+        "institution_id": "I80850581",
+        "institution_name": "Universidade Federal de Uberlândia",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mozambique\""
+        ],
+        "affiliation_examples": [
+          "District Service of Education, Youth and Technology of Bilene, 0304-02, Macia, Gaza, Mozambique",
+          "Faculty of Natural and Exact Sciences, Save University, 0301-01, Chongoene, Gaza, Mozambique",
+          "Institute of Chemistry, Federal University of Uberlândia, 38400-902, Uberlândia, MG, Brazil"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bc98d0704520",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mozambique?",
+      "evidence": {
+        "institution_id": "I881427289",
+        "institution_name": "University of Gothenburg",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mozambique\"",
+          "author country MZ"
+        ],
+        "affiliation_examples": [
+          "Center for Macroecology, Evolution and Climate, Globe Institute, University of Copenhagen, P.O. Box 2100, Copenhagen, Denmark",
+          "Faculty of Natural Sciences, Lúrio University, P.O. Box 958, Pemba, Mozambique",
+          "Faculty of Natural Sciences, Lúrio University, P.O. Box 958, Pemba, Mozambique; Center for Macroecology, Evolution and Climate, Globe Institute, University of C"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

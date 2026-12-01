@@ -1,0 +1,488 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T04:03:38Z",
+  "region": "latvia",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 18,
+    "institution_type": 0,
+    "local_language_relevance": 1,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 18,
+    "institution_type": 0,
+    "local_language_relevance": 1,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-3ad0a5bc2518",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Latvia?",
+      "evidence": {
+        "institution_id": "I111112146",
+        "institution_name": "Tallinn University of Technology",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Latvia\"",
+          "author country LV"
+        ],
+        "affiliation_examples": [
+          "Aalborg University",
+          "Department of Geography, University of Latvia, Riga, Latvia",
+          "Department of Geology, Tallinn University of Technology, Tallinn, Estonia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4eff1b84b51f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Latvia?",
+      "evidence": {
+        "institution_id": "I40413290",
+        "institution_name": "University of Gdańsk",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Latvia\"",
+          "author country LV"
+        ],
+        "affiliation_examples": [
+          "Aalborg University",
+          "Latvian Institute of Aquatic Ecology",
+          "Latvian Institute of Aquatic Ecology Natalja Buhhalko Tallinn University of Technology Normunds Stivrins University of Latvia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8d88a2ca253f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Latvia?",
+      "evidence": {
+        "institution_id": "I155660961",
+        "institution_name": "University of Turku",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Latvia\"",
+          "author country LV"
+        ],
+        "affiliation_examples": [
+          "Aalborg University",
+          "Latvian Institute of Aquatic Ecology",
+          "Latvian Institute of Aquatic Ecology Natalja Buhhalko Tallinn University of Technology Normunds Stivrins University of Latvia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-20d70dc0d820",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Latvia?",
+      "evidence": {
+        "institution_id": "I891191580",
+        "institution_name": "Aalborg University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Latvia\"",
+          "author country LV"
+        ],
+        "affiliation_examples": [
+          "Aalborg University",
+          "Latvian Institute of Aquatic Ecology",
+          "Latvian Institute of Aquatic Ecology Natalja Buhhalko Tallinn University of Technology Normunds Stivrins University of Latvia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ec73bbc9ac72",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Latvia?",
+      "evidence": {
+        "institution_id": "I204778367",
+        "institution_name": "Norwegian University of Science and Technology",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Latvia\"",
+          "author country LV"
+        ],
+        "affiliation_examples": [
+          "ASEMlab – Laboratory of Advanced and Sustainable Engineering Materials, Department of Manufacturing and Civil Engineering, NTNU – Norwegian University of Scienc",
+          "Latvia University of Life Sciences and Technologies, Faculty of Forest and Environmental Sciences, Institute of Civil Engineering and Woodworking, MEI Core Grou"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7192867b3ac8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Latvia?",
+      "evidence": {
+        "institution_id": "I32686375",
+        "institution_name": "Danish Meteorological Institute",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Latvia\"",
+          "author country LV"
+        ],
+        "affiliation_examples": [
+          "Denmarks Meteorological Institute (DMI), Research and Development, Copenhagen, Denmark",
+          "Department for Weather Research, Danish Meteorological Institute, Copenhagen, Denmark",
+          "Department of Research and Development, Danish Meteorological Institute, Copenhagen, Denmark"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d7cbeb1685df",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Latvia?",
+      "evidence": {
+        "institution_id": "I165779595",
+        "institution_name": "The University of Melbourne",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Latvia\"",
+          "author country LV"
+        ],
+        "affiliation_examples": [
+          "Centre of Excellence for Future Assistive Technologies, Faculty of Natural Sciences and Technology, Riga Technical University, Riga, LV-1048, Latvia",
+          "Department of Chemical Engineering, The University of Melbourne, Parkville, VIC, 3010, Australia",
+          "Department of Chemical and Environmental Engineering, RMIT University, Melbourne, VIC, 3000, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-72d92da42852",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Latvia?",
+      "evidence": {
+        "institution_id": "I260719752",
+        "institution_name": "Scotland's Rural College",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Latvia\"",
+          "author country LV"
+        ],
+        "affiliation_examples": [
+          "Biorefining and Advanced Materials Research Center, SRUC, Kings Buildings, Edinburgh EH9 3JG, UK",
+          "Department of Mechanical Engineering, School of Engineering, Shiv Nadar University, Uttar Pradesh 201314, India",
+          "Enhanced Composites and Structures Center, School of Aerospace, Transport and Manufacturing, Cranfield University, Bedfordshire MK43 0AL, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-40ba9a463e68",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Latvia?",
+      "evidence": {
+        "institution_id": "I82951845",
+        "institution_name": "RMIT University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Latvia\"",
+          "author country LV"
+        ],
+        "affiliation_examples": [
+          "Centre of Excellence for Future Assistive Technologies, Faculty of Natural Sciences and Technology, Riga Technical University, Riga, LV-1048, Latvia",
+          "Department of Chemical Engineering, The University of Melbourne, Parkville, VIC, 3010, Australia",
+          "Department of Chemical and Environmental Engineering, RMIT University, Melbourne, VIC, 3000, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-171339912ff5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Latvia?",
+      "evidence": {
+        "institution_id": "I9360294",
+        "institution_name": "University of Bologna",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Latvia\"",
+          "author country LV"
+        ],
+        "affiliation_examples": [
+          "Department of Biotechnology, Latvian Institute of Organic Synthesis Riga Latvia",
+          "Department of Biotechnology, Latvian Institute of Organic Synthesis, Aizkraukles 21, LV-1006 Riga, Latvia",
+          "Department of Biotechnology, Latvian Institute of Organic Synthesis, Riga, Latvia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-70939da544a5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Latvia?",
+      "evidence": {
+        "institution_id": "I112090838",
+        "institution_name": "Academy of Sciences of Moldova",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Latvia\"",
+          "author country LV"
+        ],
+        "affiliation_examples": [
+          "Faculty of Chemistry, Riga Technical University, LV 2156 Riga, Latvia",
+          "Ghitu Institute of Electronic Engineering and Nanotechnologies, 373-22 Chisinau, Moldova",
+          "International Clean Water Institute, Manassas, VA 26250, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8aadbc9cdd12",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Latvia?",
+      "evidence": {
+        "institution_id": "I149851306",
+        "institution_name": "National Academy of Sciences of Ukraine",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Latvia\"",
+          "author country LV"
+        ],
+        "affiliation_examples": [
+          "Chief Operating Officer Earth Revival Technologies Ltd. Krāsotāju st. 6-1B, Riga, LV-1009, Latvia",
+          "Earth Revival Technologies Ltd.» вул. Krāsotāju, 6-1Б, Рига",
+          "Sciences, senior researcher Leading researcher State Institution «Market Institute and Economic-Ecological Research of the National Academy of Sciences of Ukrai"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-52c4989d663f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Latvia?",
+      "evidence": {
+        "institution_id": "I5847235",
+        "institution_name": "University of Petroleum and Energy Studies",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Latvia\"",
+          "author country LV"
+        ],
+        "affiliation_examples": [
+          "Biorefining and Advanced Materials Research Center, SRUC, Kings Buildings, Edinburgh EH9 3JG, UK",
+          "Department of Mechanical Engineering, School of Engineering, Shiv Nadar University, Uttar Pradesh 201314, India",
+          "Enhanced Composites and Structures Center, School of Aerospace, Transport and Manufacturing, Cranfield University, Bedfordshire MK43 0AL, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-abbc2915421b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Latvia?",
+      "evidence": {
+        "institution_id": "I93860229",
+        "institution_name": "Politecnico di Milano",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Latvia\"",
+          "author country LV"
+        ],
+        "affiliation_examples": [
+          "Department of Biotechnology, Latvian Institute of Organic Synthesis Riga Latvia",
+          "Department of Biotechnology, Latvian Institute of Organic Synthesis, Riga, Latvia",
+          "Department of Chemistry, Materials and Chemical Engineering “G. Natta”, Politecnico di Milano Milan Italy"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c390627ca6f1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Latvia?",
+      "evidence": {
+        "institution_id": "I26604189",
+        "institution_name": "Shiv Nadar University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Latvia\"",
+          "author country LV"
+        ],
+        "affiliation_examples": [
+          "Biorefining and Advanced Materials Research Center, SRUC, Kings Buildings, Edinburgh EH9 3JG, UK",
+          "Department of Mechanical Engineering, School of Engineering, Shiv Nadar University, Uttar Pradesh 201314, India",
+          "Enhanced Composites and Structures Center, School of Aerospace, Transport and Manufacturing, Cranfield University, Bedfordshire MK43 0AL, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b796007f6ddd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Latvia?",
+      "evidence": {
+        "institution_id": "I32062511",
+        "institution_name": "Heriot-Watt University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Latvia\"",
+          "author country LV"
+        ],
+        "affiliation_examples": [
+          "Faculty of Computer Science, Information Technology and Energy, Riga Technical University, Riga, Latvia",
+          "International Centre for Island Technology, School of Energy, Geoscience, Infrastructure, and Society, Heriot-Watt University, Stromness, Orkney, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-28ab6484ef4a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Latvia?",
+      "evidence": {
+        "institution_id": "I4400573173",
+        "institution_name": "State Organization \"Institute of Market and Economic&Ecological Researches of NAS of Ukraine\"",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Latvia\"",
+          "author country LV"
+        ],
+        "affiliation_examples": [
+          "Chief Operating Officer Earth Revival Technologies Ltd. Krāsotāju st. 6-1B, Riga, LV-1009, Latvia",
+          "Earth Revival Technologies Ltd.» вул. Krāsotāju, 6-1Б, Рига",
+          "Sciences, senior researcher Leading researcher State Institution «Market Institute and Economic-Ecological Research of the National Academy of Sciences of Ukrai"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4957c9b48732",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Latvia?",
+      "evidence": {
+        "institution_id": "I82284825",
+        "institution_name": "Cranfield University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Latvia\"",
+          "author country LV"
+        ],
+        "affiliation_examples": [
+          "Biorefining and Advanced Materials Research Center, SRUC, Kings Buildings, Edinburgh EH9 3JG, UK",
+          "Department of Mechanical Engineering, School of Engineering, Shiv Nadar University, Uttar Pradesh 201314, India",
+          "Enhanced Composites and Structures Center, School of Aerospace, Transport and Manufacturing, Cranfield University, Bedfordshire MK43 0AL, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a0073fca8029",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7166619065",
+        "title": "Environmental sustainability of offshore wind turbines: circular economy challenges",
+        "language": "uk"
+      },
+      "current_value": "language uk",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

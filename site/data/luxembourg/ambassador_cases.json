@@ -1,0 +1,325 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T04:14:55Z",
+  "region": "luxembourg",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 13,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 13,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-32dd6c4db588",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Luxembourg?",
+      "evidence": {
+        "institution_id": "I32597200",
+        "institution_name": "Ghent University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Luxembourg\"",
+          "author country LU"
+        ],
+        "affiliation_examples": [
+          "RDI Unit Life Cycle Sustainability and Risk Assessment (LiSRA), Department of Environmental Research & Innovation (ERIN), Luxembourg Institute of Science and Te",
+          "Research Group Environmental Organic Chemistry and Technology (EnVOC), Faculty of Bioscience Engineering, Ghent University, Coupure Links 653, B-9000 Ghent, Bel"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7a9cc7e4f4ed",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Luxembourg?",
+      "evidence": {
+        "institution_id": "I1294671590",
+        "institution_name": "Centre National de la Recherche Scientifique",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Luxembourg\"",
+          "author country LU"
+        ],
+        "affiliation_examples": [
+          "Department of Advanced Materials and Structures, Public Research Centre Henri Tudor, ZAE Robert Steichen, 5 Rue Bommel, L-4940 Hautcharage, Luxembourg",
+          "ICube Laboratory, University of Strasbourg/CNRS, 2 Rue Boussingault, 67000 Strasbourg, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-27ae5efd944a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Luxembourg?",
+      "evidence": {
+        "institution_id": "I71270174",
+        "institution_name": "Victoria University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Luxembourg\"",
+          "author country LU"
+        ],
+        "affiliation_examples": [
+          "Institute for Sustainability and Innovation, Victoria University, P.O. Box 14428, Melbourne, Victoria 8001, Australia",
+          "Paul Wurth Chair, Faculty of Science, Technology and Medicine, University of Luxembourg, 2, Avenue de l’Université, Esch-sur-Alzette L-4365, Luxembourg"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-78a53ce497f4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Luxembourg?",
+      "evidence": {
+        "institution_id": "I71824836",
+        "institution_name": "Empa",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Luxembourg\"",
+          "author country LU"
+        ],
+        "affiliation_examples": [
+          "Human Biomonitoring Research Unit, Department of Precision Health, Luxembourg Institute of Health (LIH), 1 A-B, Rue Thomas Edison, L-1445 Strassen, Luxembourg",
+          "Laboratory for Particles-Biology Interactions, Swiss Federal Laboratories for Materials Science and Technology (Empa), 9014 St. Gallen, Switzerland",
+          "Laboratory for Particles-Biology Interactions, Swiss Federal Laboratories for Materials Science and Technology (Empa), 9014 St. Gallen, Switzerland; Human Biomo"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3eea49398068",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Luxembourg?",
+      "evidence": {
+        "institution_id": "I114457229",
+        "institution_name": "University of Geneva",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Luxembourg\""
+        ],
+        "affiliation_examples": [
+          "BSCHEMA, Rue Principale 92, L-6990 Rameldange, Luxembourg",
+          "Institute F.-A. Forel, University of Geneva, Route de Suisse 10, CH-1290 Versoix, Switzerland",
+          "SCHEMA, Rue Principale 92, L-6990 Rameldange, Luxembourg"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8d48bf322b45",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Luxembourg?",
+      "evidence": {
+        "institution_id": "I119744171",
+        "institution_name": "Higher Colleges of Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Luxembourg\"",
+          "author country LU"
+        ],
+        "affiliation_examples": [
+          "Higher Colleges of Technology",
+          "University of Luxembourg"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-eb2c12d567dd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Luxembourg?",
+      "evidence": {
+        "institution_id": "I19630809",
+        "institution_name": "Mario Negri Institute for Pharmacological Research",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Luxembourg\"",
+          "author country LU"
+        ],
+        "affiliation_examples": [
+          "Centre of Preclinical Toxicology and Biochemistry , Istituto di Ricerche Farmacologiche Mario Negri IRCCS , Milano , Italy",
+          "Paolo Bigini Environmental Health Research , Luxembourg Institute of Science and Technology ;"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e5cf0411f14b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Luxembourg?",
+      "evidence": {
+        "institution_id": "I32062511",
+        "institution_name": "Heriot-Watt University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Luxembourg\"",
+          "author country LU"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8940327dfbee",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Luxembourg?",
+      "evidence": {
+        "institution_id": "I68947357",
+        "institution_name": "Université de Strasbourg",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Luxembourg\"",
+          "author country LU"
+        ],
+        "affiliation_examples": [
+          "Department of Advanced Materials and Structures, Public Research Centre Henri Tudor, ZAE Robert Steichen, 5 Rue Bommel, L-4940 Hautcharage, Luxembourg",
+          "ICube Laboratory, University of Strasbourg/CNRS, 2 Rue Boussingault, 67000 Strasbourg, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b4fe8770ec1e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Luxembourg?",
+      "evidence": {
+        "institution_id": "I86987016",
+        "institution_name": "KTH Royal Institute of Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Luxembourg\"",
+          "author country LU"
+        ],
+        "affiliation_examples": [
+          "Department of Sustainable Development, Environmental Science and Engineering, KTH Royal Institute of Technology; Stockholm, Sweden",
+          "Environmental Sustainability Assessment and Circularity, Luxembourg Institute of Science and Technology, Esch-sur Alzette, Luxembourg"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-361168303dce",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Luxembourg?",
+      "evidence": {
+        "institution_id": "I99464096",
+        "institution_name": "KU Leuven",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Luxembourg\"",
+          "author country LU"
+        ],
+        "affiliation_examples": [
+          "Department Health Protection, Laboratoire national de santé (LNS), Dudelange, Luxembourg; Centre for Environment and Health, Department of Public Health and Pri"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e8b3fa18862d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Luxembourg?",
+      "evidence": {
+        "institution_id": "I4210122424",
+        "institution_name": "Médecins Sans Frontières‎",
+        "works": 1,
+        "signals": [
+          "author country LU"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2974d478d54b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Luxembourg?",
+      "evidence": {
+        "institution_id": "I4210129271",
+        "institution_name": "Médecins Sans Frontières",
+        "works": 1,
+        "signals": [
+          "author country LU"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,648 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "malaysia",
+  "name": "Malaysia",
+  "iso": "MY",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 2550,
+    "first_year": 1965,
+    "last_complete_year": 2025,
+    "works_with_pmid": 567
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1971,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1972,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1973,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1974,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1975,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1976,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1977,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1978,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1979,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1980,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1981,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1982,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1983,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1984,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1985,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1986,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1987,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1988,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1989,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1990,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1991,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1992,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1993,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1994,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1995,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 1996,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1997,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1998,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1999,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2000,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2001,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2002,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2003,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2004,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2005,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2006,
+      "count": 6,
+      "partial": false
+    },
+    {
+      "year": 2007,
+      "count": 4,
+      "partial": false
+    },
+    {
+      "year": 2008,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2009,
+      "count": 5,
+      "partial": false
+    },
+    {
+      "year": 2010,
+      "count": 8,
+      "partial": false
+    },
+    {
+      "year": 2011,
+      "count": 14,
+      "partial": false
+    },
+    {
+      "year": 2012,
+      "count": 22,
+      "partial": false
+    },
+    {
+      "year": 2013,
+      "count": 21,
+      "partial": false
+    },
+    {
+      "year": 2014,
+      "count": 20,
+      "partial": false
+    },
+    {
+      "year": 2015,
+      "count": 29,
+      "partial": false
+    },
+    {
+      "year": 2016,
+      "count": 30,
+      "partial": false
+    },
+    {
+      "year": 2017,
+      "count": 50,
+      "partial": false
+    },
+    {
+      "year": 2018,
+      "count": 40,
+      "partial": false
+    },
+    {
+      "year": 2019,
+      "count": 72,
+      "partial": false
+    },
+    {
+      "year": 2020,
+      "count": 117,
+      "partial": false
+    },
+    {
+      "year": 2021,
+      "count": 222,
+      "partial": false
+    },
+    {
+      "year": 2022,
+      "count": 262,
+      "partial": false
+    },
+    {
+      "year": 2023,
+      "count": 330,
+      "partial": false
+    },
+    {
+      "year": 2024,
+      "count": 368,
+      "partial": false
+    },
+    {
+      "year": 2025,
+      "count": 469,
+      "partial": false
+    },
+    {
+      "year": 2026,
+      "count": 446,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 919
+    },
+    {
+      "id": "T10661",
+      "name": "biodegradable polymer synthesis and properties",
+      "count": 272
+    },
+    {
+      "id": "T10488",
+      "name": "Nanocomposite Films for Food Packaging",
+      "count": 186
+    },
+    {
+      "id": "T10513",
+      "name": "Natural Fiber Reinforced Composites",
+      "count": 116
+    },
+    {
+      "id": "T14179",
+      "name": "Waste Management and Recycling",
+      "count": 72
+    },
+    {
+      "id": "T10088",
+      "name": "Thermochemical Biomass Conversion Processes",
+      "count": 65
+    },
+    {
+      "id": "T10389",
+      "name": "Polymer crystallization and properties",
+      "count": 55
+    },
+    {
+      "id": "T11672",
+      "name": "Recycling and utilization of industrial and municipal waste in materials production",
+      "count": 40
+    },
+    {
+      "id": "T10610",
+      "name": "Advanced Cellulose Research Studies",
+      "count": 39
+    },
+    {
+      "id": "T11108",
+      "name": "Municipal Solid Waste Management",
+      "count": 36
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I139322472",
+      "name": "Universiti Sains Malaysia",
+      "ror": "https://ror.org/02rgb2k63",
+      "type": "education",
+      "works": 366
+    },
+    {
+      "id": "I130343225",
+      "name": "Universiti Putra Malaysia",
+      "ror": "https://ror.org/02e91jd64",
+      "type": "education",
+      "works": 284
+    },
+    {
+      "id": "I82724352",
+      "name": "Universiti Teknologi MARA",
+      "ror": "https://ror.org/05n8tts92",
+      "type": "education",
+      "works": 268
+    },
+    {
+      "id": "I4576418",
+      "name": "University of Technology Malaysia",
+      "ror": "https://ror.org/026w31v75",
+      "type": "education",
+      "works": 261
+    },
+    {
+      "id": "I157696592",
+      "name": "Universiti Malaysia Terengganu",
+      "ror": "https://ror.org/02474f074",
+      "type": "education",
+      "works": 226
+    },
+    {
+      "id": "I885383172",
+      "name": "National University of Malaysia",
+      "ror": "https://ror.org/00bw8d226",
+      "type": "education",
+      "works": 214
+    },
+    {
+      "id": "I4210138650",
+      "name": "Universiti Teknologi MARA System",
+      "ror": "https://ror.org/030847t23",
+      "type": "education",
+      "works": 201
+    },
+    {
+      "id": "I33849332",
+      "name": "University of Malaya",
+      "ror": "https://ror.org/00rzspn62",
+      "type": "education",
+      "works": 190
+    },
+    {
+      "id": "I102913810",
+      "name": "Universiti Malaysia Pahang Al-Sultan Abdullah",
+      "ror": "https://ror.org/01704wp68",
+      "type": "education",
+      "works": 130
+    },
+    {
+      "id": "I161371597",
+      "name": "Universiti of Malaysia Sabah",
+      "ror": "https://ror.org/040v70252",
+      "type": "education",
+      "works": 112
+    },
+    {
+      "id": "I65079550",
+      "name": "Universiti Malaysia Perlis",
+      "ror": "https://ror.org/00xmkb790",
+      "type": "education",
+      "works": 111
+    },
+    {
+      "id": "I930072361",
+      "name": "Tun Hussein Onn University of Malaysia",
+      "ror": "https://ror.org/01c5wha71",
+      "type": "education",
+      "works": 107
+    },
+    {
+      "id": "I4164984",
+      "name": "International Islamic University Malaysia",
+      "ror": "https://ror.org/03s9hs139",
+      "type": "education",
+      "works": 74
+    },
+    {
+      "id": "I203899302",
+      "name": "Universiti Teknologi Petronas",
+      "ror": "https://ror.org/048g2sh07",
+      "type": "education",
+      "works": 71
+    },
+    {
+      "id": "I84339108",
+      "name": "Sunway University",
+      "ror": "https://ror.org/04mjt7f73",
+      "type": "education",
+      "works": 68
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5047991690",
+      "name": "Yusof Shuaib Ibrahim",
+      "works": 44
+    },
+    {
+      "id": "A5066316734",
+      "name": "Sabiqah Tuan Anuar",
+      "works": 41
+    },
+    {
+      "id": "A5015489519",
+      "name": "Kumar Sudesh",
+      "works": 37
+    },
+    {
+      "id": "A5023407956",
+      "name": "Su Shiung Lam",
+      "works": 30
+    },
+    {
+      "id": "A5071946858",
+      "name": "R.A. Ilyas",
+      "works": 27
+    },
+    {
+      "id": "A5050380414",
+      "name": "S.M. Sapuan",
+      "works": 26
+    },
+    {
+      "id": "A5084355966",
+      "name": "Sarva Mangala Praveena",
+      "works": 24
+    },
+    {
+      "id": "A5004632471",
+      "name": "Kesaven Bhubalan",
+      "works": 20
+    },
+    {
+      "id": "A5062725575",
+      "name": "Khor Waiho",
+      "works": 18
+    },
+    {
+      "id": "A5061046804",
+      "name": "Wan Mohd Afiq Wan Mohd Khalik",
+      "works": 17
+    },
+    {
+      "id": "A5057827514",
+      "name": "Ahmad Zaharin Aris",
+      "works": 16
+    },
+    {
+      "id": "A5019211270",
+      "name": "Md. Rezaur Rahman",
+      "works": 15
+    },
+    {
+      "id": "A5023100997",
+      "name": "Mohamed Syazwan Osman",
+      "works": 15
+    },
+    {
+      "id": "A5045376334",
+      "name": "Noraini Marsi",
+      "works": 15
+    },
+    {
+      "id": "A5047902084",
+      "name": "Pau Loke Show",
+      "works": 15
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "ID",
+      "name": "Indonesia",
+      "works": 325
+    },
+    {
+      "iso": "CN",
+      "name": "China",
+      "works": 271
+    },
+    {
+      "iso": "IN",
+      "name": "India",
+      "works": 205
+    },
+    {
+      "iso": "GB",
+      "name": "United Kingdom",
+      "works": 148
+    },
+    {
+      "iso": "AU",
+      "name": "Australia",
+      "works": 133
+    },
+    {
+      "iso": "SA",
+      "name": "Saudi Arabia",
+      "works": 122
+    },
+    {
+      "iso": "JP",
+      "name": "Japan",
+      "works": 114
+    },
+    {
+      "iso": "US",
+      "name": "United States",
+      "works": 83
+    },
+    {
+      "iso": "TH",
+      "name": "Thailand",
+      "works": 82
+    },
+    {
+      "iso": "BD",
+      "name": "Bangladesh",
+      "works": 80
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in Malaysia.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Malaysia can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in Malaysia.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Malaysia can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in Malaysia.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Malaysia can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in Malaysia.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Malaysia can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from Malaysia beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Malaysia can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in Malaysia.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Malaysia can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}

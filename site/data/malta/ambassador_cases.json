@@ -1,0 +1,214 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T04:31:26Z",
+  "region": "malta",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 8,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 8,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-bfc14c097711",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malta?",
+      "evidence": {
+        "institution_id": "I207227095",
+        "institution_name": "Nnamdi Azikiwe University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Malta\"",
+          "author country MT"
+        ],
+        "affiliation_examples": [
+          "Department of Geological Sciences, Nnamdi Azikiwe University, Awka, Anambra State, Nigeria and Department of Geosciences, Marine Geology and Seafloor Surveying,",
+          "Department of Geological Sciences, Nnamdi Azikiwe University, Awka, Anambra State, Nigeria and Marine Geology & Seafloor Surveying, Department of Geosciences, U"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4ebce6a8dfd4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malta?",
+      "evidence": {
+        "institution_id": "I116067653",
+        "institution_name": "University of Rome Tor Vergata",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Malta\"",
+          "author country MT"
+        ],
+        "affiliation_examples": [
+          "From the Charité - Universitätsmedizin Berlin, corporate member of Freie Universität Berlin and Humboldt Universität zu Berlin, Department of Anaesthesiology an"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e83ebd9c3606",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malta?",
+      "evidence": {
+        "institution_id": "I4403928340",
+        "institution_name": "Environmental Protection Authority",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Malta\"",
+          "author country MT"
+        ],
+        "affiliation_examples": [
+          "Environment and Resource Authority , Malta ,",
+          "Institute for Climate Change and Sustainable Development, University of Malta, MSD 2080 Msida, Malta"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-649eea8f6511",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malta?",
+      "evidence": {
+        "institution_id": "I4405266982",
+        "institution_name": "South Australian Environment Protection Authority",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Malta\"",
+          "author country MT"
+        ],
+        "affiliation_examples": [
+          "Environment and Resource Authority , Malta ,",
+          "Institute for Climate Change and Sustainable Development, University of Malta, MSD 2080 Msida, Malta"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-83fda2b62dce",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malta?",
+      "evidence": {
+        "institution_id": "I4405273018",
+        "institution_name": "Keskkonnaagentuur",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Malta\"",
+          "author country MT"
+        ],
+        "affiliation_examples": [
+          "Environment and Resource Authority , Malta ,",
+          "Institute for Climate Change and Sustainable Development, University of Malta, MSD 2080 Msida, Malta"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c060e43a062a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malta?",
+      "evidence": {
+        "institution_id": "I55143463",
+        "institution_name": "University of Turin",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Malta\"",
+          "author country MT"
+        ],
+        "affiliation_examples": [
+          "From the Charité - Universitätsmedizin Berlin, corporate member of Freie Universität Berlin and Humboldt Universität zu Berlin, Department of Anaesthesiology an"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-79df969abf4e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malta?",
+      "evidence": {
+        "institution_id": "I65079550",
+        "institution_name": "Universiti Malaysia Perlis",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Malta\"",
+          "author country MT"
+        ],
+        "affiliation_examples": [
+          "Centre of Excellence Geopolymer & Green Technology (CEGeoGTech), Universiti Malaysia Perlis (UniMAP), Arau 02600, Malaysia",
+          "Department of Industrial and Manufacturing Engineering, University of Malta, MSD2080 Msida, Malta",
+          "Faculty of Chemical Engineering & Technology, Universiti Malaysia Perlis, Arau 02600, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0f6f314de5db",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malta?",
+      "evidence": {
+        "institution_id": "I7877124",
+        "institution_name": "Charité – Universitätsmedizin Berlin",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Malta\"",
+          "author country MT"
+        ],
+        "affiliation_examples": [
+          "From the Charité - Universitätsmedizin Berlin, corporate member of Freie Universität Berlin and Humboldt Universität zu Berlin, Department of Anaesthesiology an"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

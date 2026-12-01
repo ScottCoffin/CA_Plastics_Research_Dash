@@ -1,0 +1,1328 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T03:44:07Z",
+  "region": "israel",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 55,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 55,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-86e9b43605d7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Israel?",
+      "evidence": {
+        "institution_id": "I4210138813",
+        "institution_name": "Guangdong Technion-Israel Institute of Technology",
+        "works": 25,
+        "signals": [
+          "affiliation mentions \"Israel\"",
+          "author country IL"
+        ],
+        "affiliation_examples": [
+          "Biotechnology and Food Engineering Program, Guangdong Technion-Israel Institute of Technology, Shantou, 515063, China",
+          "Biotechnology and Food Engineering, Guangdong Technion-Israel Institute of Technology, Shantou, China",
+          "Department of Biotechnology and Food Engineering, Guangdong Technion - Israel Institute of Technology, 241 Daxue Road, Shantou, Guangdong 515063, PR China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-46e31c2c447d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Israel?",
+      "evidence": {
+        "institution_id": "I19820366",
+        "institution_name": "Chinese Academy of Sciences",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Israel\"",
+          "author country IL"
+        ],
+        "affiliation_examples": [
+          "Department of Natural Resources, Agricultural Research Organization, Institute of Plant Sciences, Gilat Research Center, Negev, 8531100, Israel",
+          "French Associates Institute for Agriculture and Biotechnology of Drylands, Ben-Gurion University of the Negev, Beer Sheva 849900, Israel",
+          "Guangdong-Hong Kong-Macao Joint Laboratory for Environmental Pollution and Control, Guangzhou Institute of Geochemistry, Chinese Academy of Sciences, Guangzhou"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ff24ada3a60a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Israel?",
+      "evidence": {
+        "institution_id": "I1316535847",
+        "institution_name": "Beth Israel Deaconess Medical Center",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Israel\""
+        ],
+        "affiliation_examples": [
+          "Beth Israel Deaconess Medical Center, Boston, MA, USA",
+          "Beth Israel Deaconess Medical Center, Harvard Medical School",
+          "Beth Israel Deaconess Medical Centr, Boston, Massachusetts, United States"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-566fba59c1fa",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Israel?",
+      "evidence": {
+        "institution_id": "I136199984",
+        "institution_name": "Harvard University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Israel\""
+        ],
+        "affiliation_examples": [
+          "Department of Surgery, Division of Vascular and Endovascular Surgery, Beth Israel Deaconess Medical Center, Harvard Medical School, Boston, MA, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-70d1cb900b0f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Israel?",
+      "evidence": {
+        "institution_id": "I34403800",
+        "institution_name": "GEOMAR Helmholtz Centre for Ocean Research Kiel",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Israel\"",
+          "author country IL"
+        ],
+        "affiliation_examples": [
+          "Fredy and Nadine Hermann Institute of Earth Sciences, The Hebrew University of Jerusalem, Jerusalem, Israel",
+          "Fredy and Nadine Hermann Institute of Earth Sciences, The Hebrew University of, Jerusalem, Israel",
+          "GEOMAR Helmholtz Centre for Ocean Research Kiel, Kiel, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ed5b0d2b8a33",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Israel?",
+      "evidence": {
+        "institution_id": "I4405269410",
+        "institution_name": "Centro de Investigación en Química Aplicada",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"israel\""
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cd7b8335e4b2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Israel?",
+      "evidence": {
+        "institution_id": "I55143463",
+        "institution_name": "University of Turin",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Israel\"",
+          "author country IL"
+        ],
+        "affiliation_examples": [
+          "University of Turin, Turin, Italy; 2Porter School of Earth and Environmental Studies, Faculty of Exact Sciences, Tel Aviv University, Tel Aviv, Israel; 3Departm"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3c056d3b8380",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Israel?",
+      "evidence": {
+        "institution_id": "I141945490",
+        "institution_name": "University of British Columbia",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Israel\"",
+          "author country IL"
+        ],
+        "affiliation_examples": [
+          "Department of Geography and Environmental Development, Ben Gurion University of the Negev, Beer Sheva, Israel",
+          "School of Community and Regional Planning, University of British Columbia, Vancouver, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fc1995695ca8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Israel?",
+      "evidence": {
+        "institution_id": "I154526488",
+        "institution_name": "Inserm",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Israel\"",
+          "author country IL"
+        ],
+        "affiliation_examples": [
+          "Department of Plant and Environmental Sciences, Weizmann Institute of Science, Rehovot, Israel",
+          "Université Paris Cité, INSERM U1284, Center for Research and Interdisciplinarity (CRI), Paris, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f7624fd15f2d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Israel?",
+      "evidence": {
+        "institution_id": "I16835326",
+        "institution_name": "University of St Andrews",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Israel\"",
+          "author country IL"
+        ],
+        "affiliation_examples": [
+          "School of Chemistry [University of St Andrews] (Purdie Building, St Andrews KY16 9ST, UK - United Kingdom)",
+          "The Weizmann Institute of Science, Rehovot, Israel, 76100",
+          "Weizmann Institute of Science [Rehovot, Israël] (234 Herzl Street, Rehovot 7610001 - Israel)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8eccb53c9653",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Israel?",
+      "evidence": {
+        "institution_id": "I204730241",
+        "institution_name": "Université Paris Cité",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Israel\"",
+          "author country IL"
+        ],
+        "affiliation_examples": [
+          "Department of Plant and Environmental Sciences, Weizmann Institute of Science, Rehovot, Israel",
+          "Université Paris Cité, INSERM U1284, Center for Research and Interdisciplinarity (CRI), Paris, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8a785d179082",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Israel?",
+      "evidence": {
+        "institution_id": "I241749",
+        "institution_name": "University of Cambridge",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Israel\"",
+          "author country IL"
+        ],
+        "affiliation_examples": [
+          "Centre for the Study of Existential Risk (CSER), University of Cambridge, Cambridge, CB2 1SB, United Kingdom",
+          "Department of Chemistry [Cambridge, UK] (Lensfield Road, Cambridge, CB2 1EW - United Kingdom)",
+          "School of Sustainability, Reichman University (IDC Herzliya), Herzliya, 4610101, Israel"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-50af5809dc55",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Israel?",
+      "evidence": {
+        "institution_id": "I24943067",
+        "institution_name": "Fudan University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Israel\"",
+          "author country IL"
+        ],
+        "affiliation_examples": [
+          "Department of Earth and Planetary Sciences, Rehovot, Israel",
+          "Department of Earth and Planetary Sciences, Weizmann Institute of Science, Rehovot, 76100, Israel",
+          "Fudan University, Shanghai, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-aacf58d614a2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Israel?",
+      "evidence": {
+        "institution_id": "I1289019353",
+        "institution_name": "Lahey Hospital and Medical Center",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Israel\""
+        ],
+        "affiliation_examples": [
+          "Division of Cardiovascular Medicine, Department of Medicine, Lahey Hospital & Medical Center, Beth Israel Lahey Health, Burlington, MA, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a6c253e79013",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Israel?",
+      "evidence": {
+        "institution_id": "I185261750",
+        "institution_name": "University of Toronto",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Israel\"",
+          "author country IL"
+        ],
+        "affiliation_examples": [
+          "Department of Nephrology and Hypertension, Tel Aviv Sourasky Medical Center, Tel Aviv, Israel",
+          "Division of Nephrology, St. Michael's Hospital, Toronto, Ontario, Canada",
+          "Division of Nephrology, University of Toronto, Toronto, Ontario, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c6b9cf6bd2de",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Israel?",
+      "evidence": {
+        "institution_id": "I193555791",
+        "institution_name": "Delta State University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Israel\""
+        ],
+        "affiliation_examples": [
+          "DELSU Joint Canada-Israel Neuroscience and Biopsychiatry Laboratory, Department of Pharmacology, Delta State University, Abraka, Delta State 330106, Nigeria",
+          "DELSU Joint Canada-Israel Neuroscience and Biopsychiatry Laboratory, Department of Pharmacology, Delta State University, Abraka, Delta State, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5fd1ef3ee178",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Israel?",
+      "evidence": {
+        "institution_id": "I205220096",
+        "institution_name": "Institute of Oceanology. PP Shirshov Russian Academy of Sciences",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Israel\"",
+          "author country IL"
+        ],
+        "affiliation_examples": [
+          "N.N.Zubov State Oceanographic Institute, Roshydromet, Moscow, Russia",
+          "Shirshov Institute of Oceanology RAS, Moscow, Russia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-63ec03506238",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Israel?",
+      "evidence": {
+        "institution_id": "I205274468",
+        "institution_name": "Trinity College Dublin",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Israel\"",
+          "author country IL"
+        ],
+        "affiliation_examples": [
+          "Centre for Environmental Humanities, School of Histories and Humanities, Trinity College, Dublin 2, Ireland",
+          "Technion - Israel Institute of Technology, Faculty of Architecture and Town Planning, Technion City, Haifa 3200003, Israel"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d08d2fa475cc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Israel?",
+      "evidence": {
+        "institution_id": "I4210106397",
+        "institution_name": "Lahey Medical Center",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Israel\""
+        ],
+        "affiliation_examples": [
+          "Division of Cardiovascular Medicine, Department of Medicine, Lahey Hospital & Medical Center, Beth Israel Lahey Health, Burlington, MA, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9a8cf95cbcaa",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Israel?",
+      "evidence": {
+        "institution_id": "I72816309",
+        "institution_name": "Drexel University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Israel\"",
+          "author country IL"
+        ],
+        "affiliation_examples": [
+          "Department of Civil, Architectural and Environmental Engineering, Drexel University, Philadelphia, Pennsylvania",
+          "Faculty of Civil and Environmental Engineering Technion – Israel Institute of Technology Haifa Israel"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-efcf4c3a13b5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Israel?",
+      "evidence": {
+        "institution_id": "I10660446",
+        "institution_name": "Kunming University of Science and Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Israel\"",
+          "author country IL"
+        ],
+        "affiliation_examples": [
+          "Kunming University of Science and Technology,China,Agricultural Research Organization - Volcani Centre, Israel,GB Pant University, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ebf727de3282",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Israel?",
+      "evidence": {
+        "institution_id": "I1282927834",
+        "institution_name": "Cedars-Sinai Medical Center",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Israel\"",
+          "author country IL"
+        ],
+        "affiliation_examples": [
+          "California",
+          "Department of Obstetrics and Gynecology, Cedars-Sinai Medical Center, Los Angeles, California; the Dr. Pinchas Bornstein Talpiot Medical Leadership Program, She"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-054412244f14",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Israel?",
+      "evidence": {
+        "institution_id": "I1297363086",
+        "institution_name": "St. Michael's Hospital",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Israel\"",
+          "author country IL"
+        ],
+        "affiliation_examples": [
+          "Department of Nephrology and Hypertension, Tel Aviv Sourasky Medical Center, Tel Aviv, Israel",
+          "Division of Nephrology, St. Michael's Hospital, Toronto, Ontario, Canada",
+          "Division of Nephrology, University of Toronto, Toronto, Ontario, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1c360692f6f7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Israel?",
+      "evidence": {
+        "institution_id": "I1317621060",
+        "institution_name": "Indian Institute of Technology Guwahati",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Israel\"",
+          "author country IL"
+        ],
+        "affiliation_examples": [
+          "Ben Gurion University of Negev 2 , Beer-Sheva 84105, Israel",
+          "Department of Civil Engineering, Indian Institute of Technology Guwahati 1 , Guwahati 781039 ,",
+          "Department of Civil Engineering, Indian Institute of Technology Guwahati 1 , Guwahati781039, India , https://orcid.org/0000-0001-5251-9494 (H.K.), https://orcid"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b29aa7ff8b10",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Israel?",
+      "evidence": {
+        "institution_id": "I151746483",
+        "institution_name": "University of Waterloo",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Israel\"",
+          "author country IL"
+        ],
+        "affiliation_examples": [
+          "Bar-Ilan Institute for Institute for Nanotechnology and Advanced Materials, Ramat Gan, 5290002, Israel",
+          "Department of Chemistry, University of Waterloo, Ontario, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ff05daad883c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Israel?",
+      "evidence": {
+        "institution_id": "I157725225",
+        "institution_name": "University of Illinois Urbana-Champaign",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Israel\"",
+          "author country IL"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, University of Illinois Urbana-Champaign, Urbana, IL, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-374096a0bc8b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Israel?",
+      "evidence": {
+        "institution_id": "I165916956",
+        "institution_name": "Indian Institute of Science Education and Research Mohali",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Israel\"",
+          "author country IL"
+        ],
+        "affiliation_examples": [
+          "Dr. Moses Strauss Department of Marine Geosciences, University of Haifa, Israel",
+          "Earth and Environmental Sciences, Indian Institute of Science Education and Research Mohali, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5bd9191237c6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Israel?",
+      "evidence": {
+        "institution_id": "I167576493",
+        "institution_name": "Colorado School of Mines",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Israel\""
+        ],
+        "affiliation_examples": [
+          "Colorado School of Mines, Golden, CO, 80401, USA",
+          "Shamir Research Institute, 1290000, Katzrin, Israel"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d0583427b880",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Israel?",
+      "evidence": {
+        "institution_id": "I169199633",
+        "institution_name": "Aston University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Israel\"",
+          "author country IL"
+        ],
+        "affiliation_examples": [
+          "College of Engineering and Physical Sciences Aston University Birmingham B4 7ET United Kingdom",
+          "Schulich Faculty of Chemistry Technion–Israel Institute of Technology Haifa 3200003 Israel"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-410c86d71d66",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Israel?",
+      "evidence": {
+        "institution_id": "I184983240",
+        "institution_name": "Northeast Normal University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Israel\"",
+          "author country IL"
+        ],
+        "affiliation_examples": [
+          "Department of Natural Resources, Agricultural Research Organization, Institute of Plant Sciences, Gilat Research Center, Negev, 8531100, Israel",
+          "Institute of Grassland Science/School of Life Science, Northeast Normal University, and Key Laboratory of Vegetation Ecology, Ministry of Education, Changchun,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4cf2909d4b5d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Israel?",
+      "evidence": {
+        "institution_id": "I204465549",
+        "institution_name": "Washington University in St. Louis",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Israel\""
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, Guangdong Technion-Israel Institute of Technology, Shantou, Guangdong, China",
+          "Department of Energy, Environmental and Chemical Engineering, Washington University in St. Louis, St. Louis, MO, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1de135a042b7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Israel?",
+      "evidence": {
+        "institution_id": "I2799883060",
+        "institution_name": "Leibniz Centre for Tropical Marine Research",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Israel\"",
+          "author country IL"
+        ],
+        "affiliation_examples": [
+          "Geoecology and Carbonate Sedimentology Group, Leibniz Centre for Tropical Marine Research (ZMT), Bremen, Germany",
+          "Inter-University Institute for Marine Sciences (IUI), Eilat, Israel"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5750f3a8495c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Israel?",
+      "evidence": {
+        "institution_id": "I2801259928",
+        "institution_name": "Royal London Hospital",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Israel\"",
+          "author country IL"
+        ],
+        "affiliation_examples": [
+          "* Department of Gastroenterology, Royal London Hospital, London, England; § Given Imaging Ltd., Yoqneam, Israel; ‡ Gastroenterology Institute, Hillel Yoffe Medi",
+          "*; **; B'nai Zion Medical Center, Haifa, Israel; Department of Diagnostic Radiology, Rambam Medical Center, Haifa, Israel; Department of Gastroenterology, Royal",
+          "Department of Gastroenterology, Royal London Hospital, London, England"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e1a49b73a5ea",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Israel?",
+      "evidence": {
+        "institution_id": "I3018690959",
+        "institution_name": "Guangzhou Institute of Geochemistry",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Israel\"",
+          "author country IL"
+        ],
+        "affiliation_examples": [
+          "French Associates Institute for Agriculture and Biotechnology of Drylands, Ben-Gurion University of the Negev, Beer Sheva 849900, Israel",
+          "Guangdong-Hong Kong-Macao Joint Laboratory for Environmental Pollution and Control, Guangzhou Institute of Geochemistry, Chinese Academy of Sciences, Guangzhou",
+          "National-Regional Joint Engineering Research Center for Soil Pollution Control and Remediation in South China, Guangdong Key Laboratory of Integrated Agro-envir"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8b66e5c7ea55",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Israel?",
+      "evidence": {
+        "institution_id": "I3045169105",
+        "institution_name": "Southern University of Science and Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Israel\""
+        ],
+        "affiliation_examples": [
+          "Department of Mechanical Engineering and Robotics, Guangdong Technion-Israel Institute of Technology 1 , Shantou 515000, China",
+          "Guangdong Provincial Key Laboratory of Turbulence Research and Applications, Department of Mechanical and Aerospace Engineering, Southern University of Science"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7c6144be4b80",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Israel?",
+      "evidence": {
+        "institution_id": "I3132702812",
+        "institution_name": "Uttaranchal University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Israel\"",
+          "author country IL"
+        ],
+        "affiliation_examples": [
+          "Casali Center for Applied Chemistry, Institute of Chemistry, The Hebrew University of Jerusalem, Jerusalem, 9190401, Israel",
+          "Department of Chemistry, Uttaranchal University, Dehradun, Uttarakhand, 248007, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ebb8c73add9e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Israel?",
+      "evidence": {
+        "institution_id": "I34771391",
+        "institution_name": "University of Cyprus",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Israel\"",
+          "author country IL"
+        ],
+        "affiliation_examples": [
+          "Department of Maritime Civilizations & Recanati Institute for Maritime Studies, University of Haifa, Haifa, Israel",
+          "Oceanography Centre, University of Cyprus, P.O. Box 20537, Nicosia 1678, Cyprus"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a8014474ee53",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Israel?",
+      "evidence": {
+        "institution_id": "I37802460",
+        "institution_name": "Northwest University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Israel\"",
+          "author country IL"
+        ],
+        "affiliation_examples": [
+          "Department of Plant and Environmental Sciences, Weizmann Institute of Science, Rehovot, Israel",
+          "Shaanxi Key Laboratory of Early Life & Environments and Department of Geology, State Key Laboratory of Continental Dynamics, Northwest University, 710069, Xi'an"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-be93673c7d6f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Israel?",
+      "evidence": {
+        "institution_id": "I4210098463",
+        "institution_name": "Learning Planet Institute",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Israel\"",
+          "author country IL"
+        ],
+        "affiliation_examples": [
+          "Department of Plant and Environmental Sciences, Weizmann Institute of Science, Rehovot, Israel",
+          "Université Paris Cité, INSERM U1284, Center for Research and Interdisciplinarity (CRI), Paris, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-af945b3bcf9a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Israel?",
+      "evidence": {
+        "institution_id": "I4210103115",
+        "institution_name": "Xinjiang Institute of Ecology and Geography",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Israel\"",
+          "author country IL"
+        ],
+        "affiliation_examples": [
+          "Department of Natural Resources, Agricultural Research Organization, Institute of Plant Sciences, Gilat Research Center, Negev, 8531100, Israel",
+          "State Key Laboratory of Desert and Oasis Ecology, Xinjiang Institute of Ecology and Geography, Chinese Academy of Sciences, Urumqi, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e80f2cc7beb3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Israel?",
+      "evidence": {
+        "institution_id": "I4210103524",
+        "institution_name": "Guangdong Academy of Sciences",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Israel\"",
+          "author country IL"
+        ],
+        "affiliation_examples": [
+          "French Associates Institute for Agriculture and Biotechnology of Drylands, Ben-Gurion University of the Negev, Beer Sheva 849900, Israel",
+          "Guangdong-Hong Kong-Macao Joint Laboratory for Environmental Pollution and Control, Guangzhou Institute of Geochemistry, Chinese Academy of Sciences, Guangzhou",
+          "National-Regional Joint Engineering Research Center for Soil Pollution Control and Remediation in South China, Guangdong Key Laboratory of Integrated Agro-envir"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-018c3aa5dd63",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Israel?",
+      "evidence": {
+        "institution_id": "I4210114607",
+        "institution_name": "IVL Swedish Environmental Research Institute",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Israel\"",
+          "author country IL"
+        ],
+        "affiliation_examples": [
+          "Faculty of Civil and Environmental Engineering, Technion– Israel Institute of Technology, Haifa, 3200003, Israel",
+          "IVL Swedish Environmental Research Institute, Valhallavägen 81, Stockholm, 11428, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3fcd980a9be7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Israel?",
+      "evidence": {
+        "institution_id": "I4210118772",
+        "institution_name": "Roshydromet",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Israel\"",
+          "author country IL"
+        ],
+        "affiliation_examples": [
+          "N.N.Zubov State Oceanographic Institute, Roshydromet, Moscow, Russia",
+          "Shirshov Institute of Oceanology RAS, Moscow, Russia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8f441bc288e9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Israel?",
+      "evidence": {
+        "institution_id": "I4210135391",
+        "institution_name": "Zubov State Oceanographic Institute",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Israel\"",
+          "author country IL"
+        ],
+        "affiliation_examples": [
+          "N.N.Zubov State Oceanographic Institute, Roshydromet, Moscow, Russia",
+          "Shirshov Institute of Oceanology RAS, Moscow, Russia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ed916cd8642f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Israel?",
+      "evidence": {
+        "institution_id": "I4391767698",
+        "institution_name": "State Key Laboratory of Continental Dynamics",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Israel\"",
+          "author country IL"
+        ],
+        "affiliation_examples": [
+          "Department of Plant and Environmental Sciences, Weizmann Institute of Science, Rehovot, Israel",
+          "Shaanxi Key Laboratory of Early Life & Environments and Department of Geology, State Key Laboratory of Continental Dynamics, Northwest University, 710069, Xi'an"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2f85180f6fee",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Israel?",
+      "evidence": {
+        "institution_id": "I4391767780",
+        "institution_name": "State Key Laboratory of Desert and Oasis Ecology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Israel\"",
+          "author country IL"
+        ],
+        "affiliation_examples": [
+          "Department of Natural Resources, Agricultural Research Organization, Institute of Plant Sciences, Gilat Research Center, Negev, 8531100, Israel",
+          "State Key Laboratory of Desert and Oasis Ecology, Xinjiang Institute of Ecology and Geography, Chinese Academy of Sciences, Urumqi, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-984fc9bf01d0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Israel?",
+      "evidence": {
+        "institution_id": "I4403386609",
+        "institution_name": "Evolution et ingénierie de systèmes dynamiques",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Israel\"",
+          "author country IL"
+        ],
+        "affiliation_examples": [
+          "Department of Plant and Environmental Sciences, Weizmann Institute of Science, Rehovot, Israel",
+          "Université Paris Cité, INSERM U1284, Center for Research and Interdisciplinarity (CRI), Paris, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6665fc447667",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Israel?",
+      "evidence": {
+        "institution_id": "I4405277275",
+        "institution_name": "Institute of Eco-environmental and Soil Sciences, Guangdong Academy of Sciences",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Israel\"",
+          "author country IL"
+        ],
+        "affiliation_examples": [
+          "French Associates Institute for Agriculture and Biotechnology of Drylands, Ben-Gurion University of the Negev, Beer Sheva 849900, Israel",
+          "Guangdong-Hong Kong-Macao Joint Laboratory for Environmental Pollution and Control, Guangzhou Institute of Geochemistry, Chinese Academy of Sciences, Guangzhou",
+          "National-Regional Joint Engineering Research Center for Soil Pollution Control and Remediation in South China, Guangdong Key Laboratory of Integrated Agro-envir"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-881c8f091a10",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Israel?",
+      "evidence": {
+        "institution_id": "I56590836",
+        "institution_name": "Monash University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Israel\"",
+          "author country IL"
+        ],
+        "affiliation_examples": [
+          "Department of Data Science and AI, Faculty of IT, Monash University, Wellington Road, Melbourne, Victoria 3800, Australia; Department for Information Systems, U"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1d576631d942",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Israel?",
+      "evidence": {
+        "institution_id": "I74897591",
+        "institution_name": "Marmara University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Israel\"",
+          "author country IL"
+        ],
+        "affiliation_examples": [
+          "Department of Earth and Planetary Sciences, Weizmann Institute of Science, Rehovot 7610001, Israel",
+          "Industrial Biotechnology and Systems Biology Research Group-IBSB, Department of Bioengineering, Marmara University, 34722 Istanbul, Turkey",
+          "Industrial Biotechnology and Systems Biology Research Group-IBSB, Department of Bioengineering, Marmara University, 34722 Istanbul, Turkey; Department of Earth"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-24713f811963",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Israel?",
+      "evidence": {
+        "institution_id": "I91136226",
+        "institution_name": "University of Sheffield",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Israel\"",
+          "author country IL"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry University of Sheffield Sheffield S3 7HF United Kingdom",
+          "Schulich Faculty of Chemistry Technion–Israel Institute of Technology Haifa 3200003 Israel"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a9a73c30327b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Israel?",
+      "evidence": {
+        "institution_id": "I913481162",
+        "institution_name": "Wageningen University & Research",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Israel\"",
+          "author country IL"
+        ],
+        "affiliation_examples": [
+          "Biometris, Wageningen University and Research, Wageningen, Netherlands",
+          "Zuckerberg Institute for Water Research, Jacob Blaustein Institutes for Desert Research, Ben Gurion University of the Negev, Midreshet Ben Gurion, Israel"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-12a5ecaed03b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Israel?",
+      "evidence": {
+        "institution_id": "I78577930",
+        "institution_name": "Columbia University",
+        "works": 3,
+        "signals": [
+          "author country IL"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0bc79bc8fe4c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Israel?",
+      "evidence": {
+        "institution_id": "I40036882",
+        "institution_name": "Institute for Advanced Study",
+        "works": 1,
+        "signals": [
+          "author country IL"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-77ca6a21fd8c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Israel?",
+      "evidence": {
+        "institution_id": "I4405254136",
+        "institution_name": "Marine & Environmental Research Lab Ltd (Cyprus)",
+        "works": 1,
+        "signals": [
+          "author country IL"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

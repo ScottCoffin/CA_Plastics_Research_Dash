@@ -1,0 +1,176 @@
+{
+  "schema": "amb-v1",
+  "generated_at": "2026-12-01T03:27:52Z",
+  "region": "hong-kong",
+  "rule": "An institution is eligible when at least 3 plastics works in this region's corpus have an author at it, and its OpenAlex type is education, government, nonprofit or facility. Domains come from the institution's homepage and ROR website, reduced to the registrable domain (the last two labels, or three under a two-level suffix such as ca.gov); subdomains are accepted. Free-mail and generic domains are never listed. Owner overrides add or remove domains. An institution with no known domain is listed with needs_domain true. An institution an owner or region lead approved as a proposal is listed with its domain, without the works minimum (source approved_proposal).",
+  "min_works": 3,
+  "eligible_types": [
+    "education",
+    "government",
+    "nonprofit",
+    "facility"
+  ],
+  "trusted_email_suffixes": [],
+  "institutions": [
+    {
+      "id": "I168719708",
+      "name": "City University of Hong Kong",
+      "type": "education",
+      "works": 323,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03q8dnn23",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I14243506",
+      "name": "Hong Kong Polytechnic University",
+      "type": "education",
+      "works": 294,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0030zas98",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I889458895",
+      "name": "University of Hong Kong",
+      "type": "education",
+      "works": 168,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02zhqgq86",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4391768037",
+      "name": "State Key Laboratory of Marine Pollution",
+      "type": "facility",
+      "works": 167,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03w60rc21",
+      "acronyms": [
+        "SKLMP"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I200769079",
+      "name": "Hong Kong University of Science and Technology",
+      "type": "education",
+      "works": 121,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00q4vv597",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210086892",
+      "name": "Education University of Hong Kong",
+      "type": "education",
+      "works": 119,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/000t0f062",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I141568987",
+      "name": "Hong Kong Baptist University",
+      "type": "education",
+      "works": 105,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0145fw131",
+      "acronyms": [
+        "HKBU"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I177725633",
+      "name": "Chinese University of Hong Kong",
+      "type": "education",
+      "works": 81,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00t33hh48",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405271094",
+      "name": "State Key Laboratory of Environmental and Biological Analysis",
+      "type": "facility",
+      "works": 45,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01vjmeb47",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I8679417",
+      "name": "Hong Kong Metropolitan University",
+      "type": "education",
+      "works": 44,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0349bsm71",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4400573269",
+      "name": "Technological and Higher Education Institute of Hong Kong",
+      "type": "education",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0209mnq24",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I2800550174",
+      "name": "Government of Hong Kong",
+      "type": "government",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/034179816",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210153806",
+      "name": "Innovation and Technology Commission",
+      "type": "government",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04vf9tr09",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    }
+  ]
+}

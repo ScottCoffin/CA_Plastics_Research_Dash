@@ -1,0 +1,1005 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T04:51:45Z",
+  "region": "morocco",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 39,
+    "institution_type": 1,
+    "local_language_relevance": 1,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 39,
+    "institution_type": 1,
+    "local_language_relevance": 1,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-bd5d81d4e792",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Morocco?",
+      "evidence": {
+        "institution_id": "I1294671590",
+        "institution_name": "Centre National de la Recherche Scientifique",
+        "works": 24,
+        "signals": [
+          "affiliation mentions \"Morocco\"",
+          "author country MA"
+        ],
+        "affiliation_examples": [
+          "Hassan II Academy of Science and Technology Rabat Morocco",
+          "Hassan II Academy of Science and Technology, Rabat 10100, Morocco",
+          "Hassan II Academy of Science and Technology, Rabat, Morocco"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b97fc04432f5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Morocco?",
+      "evidence": {
+        "institution_id": "I166928557",
+        "institution_name": "University of Monastir",
+        "works": 15,
+        "signals": [
+          "affiliation mentions \"Morocco\"",
+          "author country MA"
+        ],
+        "affiliation_examples": [
+          "Higher Institute of Biotechnology, University of Monastir, Tunisia",
+          "Laboratory of Agrobiodiversity and Ecotoxicology, Higher Institute of Agronomy, University of Sousse, Tunisia; Higher Institute of Biotechnology, University of",
+          "Laboratory of Agrobiodiversity and Ecotoxicology, Higher Institute of Agronomy, University of Sousse,Tunisia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5cf544230bb1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Morocco?",
+      "evidence": {
+        "institution_id": "I39147953",
+        "institution_name": "Universidad de Cádiz",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"Morocco\"",
+          "author country MA"
+        ],
+        "affiliation_examples": [
+          "Department of Analytical Chemistry, Faculty of Marine and Environmental Sciences, University of Cadiz, Puerto Real, Spain",
+          "Department of Chemistry, Laboratory of Chemical Engineering and Valorization of Resources, Faculty of Sciences and Technology, Abdelmalek Essaâdi University, Ta",
+          "Department of Chemistry, Laboratory of Valorization of Resources and Chemical Engineering, Abdelmalek Essaâdi University, Tangier, Morocco"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9f5cb3ea3f8e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Morocco?",
+      "evidence": {
+        "institution_id": "I8636806",
+        "institution_name": "University of Sousse",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"Morocco\"",
+          "author country MA"
+        ],
+        "affiliation_examples": [
+          "Higher Institute of Biotechnology, University of Monastir, Tunisia",
+          "Laboratory of Agrobio diversity and Ecotoxicology LR20AGR02, ISA, University of Sousse, Tunisia",
+          "Laboratory of Agrobiodiversity and Ecotoxicology, Higher Institute of Agronomy, University of Sousse, Tunisia; Higher Institute of Biotechnology, University of"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-420e0557b11c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Morocco?",
+      "evidence": {
+        "institution_id": "I112862951",
+        "institution_name": "University of Messina",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Morocco\"",
+          "author country MA"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical, Biological, Pharmaceutical and Environmental Sciences, University of Messina, Viale F. Stagno D'Alcontres 31, 98166 Messina, Italy",
+          "Department of Life Sciences, Polydisciplinary Faculty of Larache, Abdelmalek Essaadi University, 745 BP, 92004 Larache, Morocco",
+          "Department of Life Sciences, Polydisciplinary Faculty of Larache, Abdelmalek Essaadi University, 745 BP, 92004 Larache, Morocco; Department of Chemical, Biologi"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c823e08678df",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Morocco?",
+      "evidence": {
+        "institution_id": "I100532134",
+        "institution_name": "Lyon 1 Université",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Morocco\"",
+          "author country MA"
+        ],
+        "affiliation_examples": [
+          "Hassan II Academy of Science and Technology Rabat Morocco",
+          "Hassan II Academy of Science and Technology, Rabat 10100, Morocco",
+          "Hassan II Academy of Science and Technology, Rabat, Morocco"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9cff15e82e5f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Morocco?",
+      "evidence": {
+        "institution_id": "I4210115277",
+        "institution_name": "Ingenierie des Materiaux polymeres",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Morocco\"",
+          "author country MA"
+        ],
+        "affiliation_examples": [
+          "Hassan II Academy of Science and Technology Rabat Morocco",
+          "Hassan II Academy of Science and Technology, Rabat 10100, Morocco",
+          "Hassan II Academy of Science and Technology, Rabat, Morocco"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f70120e8e315",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Morocco?",
+      "evidence": {
+        "institution_id": "I71503853",
+        "institution_name": "University of Algarve",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Morocco\"",
+          "author country MA"
+        ],
+        "affiliation_examples": [
+          "CIMA, FCT-Gambelas Campus, University of Algarve, 8005-139 Faro, Portugal",
+          "Laboratory of Geoscience, Water and Environment, (LG2E-CERNE2D), Department of Earth Sciences, Faculty of Sciences, Mohammed V University of Rabat, Rabat 10000,",
+          "Murray Foundation, Brabners LLP, Horton House, Exchange Street, Liverpool L2 3YL, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6ba0e2ac3839",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Morocco?",
+      "evidence": {
+        "institution_id": "I48430043",
+        "institution_name": "Institut National des Sciences Appliquées de Lyon",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Morocco\"",
+          "author country MA"
+        ],
+        "affiliation_examples": [
+          "Hassan II Academy of Science and Technology Rabat Morocco",
+          "Hassan II Academy of Science and Technology, Rabat 10100, Morocco",
+          "Hassan II Academy of Science and Technology, Rabat, Morocco"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5eea874c2566",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Morocco?",
+      "evidence": {
+        "institution_id": "I4405259976",
+        "institution_name": "Université Jean Monnet",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Morocco\"",
+          "author country MA"
+        ],
+        "affiliation_examples": [
+          "Hassan II Academy of Science and Technology Rabat Morocco",
+          "Hassan II Academy of Science and Technology, Rabat 10100, Morocco",
+          "Hassan II Academy of Science and Technology, Rabat, Morocco"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ba88a99c0332",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Morocco?",
+      "evidence": {
+        "institution_id": "I86767153",
+        "institution_name": "Université Jean Monnet",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Morocco\"",
+          "author country MA"
+        ],
+        "affiliation_examples": [
+          "Hassan II Academy of Science and Technology Rabat Morocco",
+          "Hassan II Academy of Science and Technology, Rabat 10100, Morocco",
+          "Hassan II Academy of Science and Technology, Rabat, Morocco"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9ab4160b7be5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Morocco?",
+      "evidence": {
+        "institution_id": "I182534213",
+        "institution_name": "Universidade do Porto",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Morocco\"",
+          "author country MA"
+        ],
+        "affiliation_examples": [
+          "Associated Laboratory for Green Chemistry (LAQV)/Network of Chemistry and Technology (REQUIMTE), Departamento de Química e Bioquímica, Faculdade de Ciências Uni",
+          "Bioinformatics Laboratory, College of Computing, University Mohammed VI Polytechnic, Lot 660, Hay Moulay Rachid, Ben Guerir 43150, Morocco"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4d4f55a11627",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Morocco?",
+      "evidence": {
+        "institution_id": "I203339264",
+        "institution_name": "Université de Lyon",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Morocco\"",
+          "author country MA"
+        ],
+        "affiliation_examples": [
+          "Hassan II Academy of Science and Technology Rabat Morocco",
+          "Hassan II Academy of Science and Technology, Rabat 10100, Morocco",
+          "Hassan II Academy of Science and Technology, Rabat, Morocco"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-299b47a42a91",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Morocco?",
+      "evidence": {
+        "institution_id": "I71267560",
+        "institution_name": "University of Naples Federico II",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Morocco\"",
+          "author country MA"
+        ],
+        "affiliation_examples": [
+          "AgroBioSciences (AgBS) program, College of Agriculture and Environmental Sciences, Mohammed VI Polytechnic University, Ben Guerir 43150, Morocco",
+          "AgroBioSciences (AgBS) program, College of Agriculture and Environmental Sciences, Mohammed VI Polytechnic University, Ben Guerir 43150, Morocco; Department of",
+          "Department of Agricultural Sciences, University of Naples Federico II, 80055, Portici, (NA), Italy; Laboratory of Organic Synthesis, Extraction, and Valorizatio"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-29ec3b0cbdc5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Morocco?",
+      "evidence": {
+        "institution_id": "I108108428",
+        "institution_name": "Thammasat University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Morocco\"",
+          "author country MA"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Faculty of Science and Technology, Thammasat University, Pathumtani 12120, Thailand",
+          "Department of Chemistry, Faculty of Science and Technology, Thammasat University, Pathumtani, 12120, Thailand",
+          "Laboratory of Biotechnology, Agrifood, Materials, and Environment, Faculty of Science and Technology, Hassan II University of Casablanca, BP 146, Mohammedia 206"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-52bf5becd477",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Morocco?",
+      "evidence": {
+        "institution_id": "I142899784",
+        "institution_name": "University of Sfax",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Morocco\"",
+          "author country MA"
+        ],
+        "affiliation_examples": [
+          "IRDL - Institut de Recherche Dupuy de Lôme (Rue Saint-Maudé BP 92116 56321 LORIENT cedex - France)",
+          "LGME Lab, National Engineering School of Sfax, University of Sfax, Sfax, Tunisia",
+          "Laboratoire de Génie des matériaux et de l’environnement (LGME) (Faculté des Sciences Dhar EL Mehraz USMBA B.P : 1796 Atlas – Fès - Morocco)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-73fc67f95667",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Morocco?",
+      "evidence": {
+        "institution_id": "I45683168",
+        "institution_name": "Polytechnique Montréal",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Morocco\"",
+          "author country MA"
+        ],
+        "affiliation_examples": [
+          "Mohammed VI Polytechnic University (UM6P), Ben Guerir, Morocco",
+          "Process Engineering Advanced Research Lab, Department of Chemical Engineering, Polytechnique Montreal, P. O. Box 6079, Station Centre-Ville, Montreal, Quebec, H",
+          "Process Engineering Advanced Research Lab, Department of Chemical Engineering, Polytechnique Montreal, P.O. Box 6079, Station Centre-Ville, Montreal, Quebec H3C"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3b9591bed842",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Morocco?",
+      "evidence": {
+        "institution_id": "I10902133",
+        "institution_name": "Universitat Jaume I",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Morocco\"",
+          "author country MA"
+        ],
+        "affiliation_examples": [
+          "Lab Pharmacology, Neurobiology, Anthropobiology & Environment, Cadi Ayyad University, Marrakech, Morocco",
+          "Universitat Jaume I. Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ddf4d8e3c014",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Morocco?",
+      "evidence": {
+        "institution_id": "I124601658",
+        "institution_name": "University of Parma",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Morocco\"",
+          "author country MA"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Life Sciences and Environmental Sustainability, University of Parma, INSTM, UdR Parma, Parco Area delle Scienze 17/A, Parma, 43124, Ita",
+          "Laboratory of Materials, Nanotechnology, and Environment, Mohammed V University in Rabat, Faculty of Sciences, Av. Ibn Battouta, Agdal-Rabat, BP 1014, Morocco",
+          "Mohammed V University in Rabat, Ibn Batouta ave., Rabat, 10100, Morocco"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-99c4210dc3ab",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Morocco?",
+      "evidence": {
+        "institution_id": "I142910587",
+        "institution_name": "University of Salento",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Morocco\"",
+          "author country MA"
+        ],
+        "affiliation_examples": [
+          "Department of Biological and Environmental Sciences and Technologies, University of Salento, 73100 Lecce, Italy",
+          "School of Science and Engineering, Al Akhawayn University, Ifrane 53000, Morocco"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e16cea60b675",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Morocco?",
+      "evidence": {
+        "institution_id": "I2802076133",
+        "institution_name": "University of Koblenz and Landau",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Morocco\"",
+          "author country MA"
+        ],
+        "affiliation_examples": [
+          "Department of Physics, Faculty of Mathematics and Natural Sciences, University of Koblenz, Universitätsstr. 1, 56070 Koblenz, Germany",
+          "Institute of Integrated Natural Sciences, University Koblenz-Landau, Universitätsstr. 1, 56070, Koblenz, Germany",
+          "Material Science, Energy and Nano-Engineering Department, Mohammed VI Polytechnic University, Lot 660, Hay Moulay Rachid, Ben Guerir 43150, Morocco"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f088b8f828ae",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Morocco?",
+      "evidence": {
+        "institution_id": "I2802204017",
+        "institution_name": "Université de Bretagne Sud",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Morocco\"",
+          "author country MA"
+        ],
+        "affiliation_examples": [
+          "IRDL - Institut de Recherche Dupuy de Lôme (Rue Saint-Maudé BP 92116 56321 LORIENT cedex - France)",
+          "LGME Lab, National Engineering School of Sfax, University of Sfax, Sfax, Tunisia",
+          "Laboratoire de Génie des matériaux et de l’environnement (LGME) (Faculté des Sciences Dhar EL Mehraz USMBA B.P : 1796 Atlas – Fès - Morocco)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-24bca3466c60",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Morocco?",
+      "evidence": {
+        "institution_id": "I4210126368",
+        "institution_name": "Institut de Recherche Dupuy de Lôme",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Morocco\"",
+          "author country MA"
+        ],
+        "affiliation_examples": [
+          "IRDL - Institut de Recherche Dupuy de Lôme (Rue Saint-Maudé BP 92116 56321 LORIENT cedex - France)",
+          "LGME Lab, National Engineering School of Sfax, University of Sfax, Sfax, Tunisia",
+          "Laboratoire de Génie des matériaux et de l’environnement (LGME) (Faculté des Sciences Dhar EL Mehraz USMBA B.P : 1796 Atlas – Fès - Morocco)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-703c5f806993",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Morocco?",
+      "evidence": {
+        "institution_id": "I4210153413",
+        "institution_name": "Builders École d'ingénieurs",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"MOROCCO\"",
+          "affiliation mentions \"Morocco\"",
+          "author country MA"
+        ],
+        "affiliation_examples": [
+          "Laboratory of modeling and simulation of intelligent industrial systems, Higher normal school of technical education, University Hassan II of Casablanca, Mohamm",
+          "Modeling and Simulation of Intelligent Industrial Systems laboratory (M2S2I) of ENSET Mohammedia, Hassan II University, Casablanca - MOROCCO",
+          "Unité de recherche « Builders Lab » ComUE NE, Builders Ecole d’ingénieurs, Campus de Caen, Epron, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-aa3e761b729b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Morocco?",
+      "evidence": {
+        "institution_id": "I4387153937",
+        "institution_name": "Universität Koblenz",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Morocco\"",
+          "author country MA"
+        ],
+        "affiliation_examples": [
+          "Department of Physics, Faculty of Mathematics and Natural Sciences, University of Koblenz, Universitätsstr. 1, 56070 Koblenz, Germany",
+          "Institute of Integrated Natural Sciences, University Koblenz-Landau, Universitätsstr. 1, 56070, Koblenz, Germany",
+          "Material Science, Energy and Nano-Engineering Department, Mohammed VI Polytechnic University, Lot 660, Hay Moulay Rachid, Ben Guerir 43150, Morocco"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-93684b55f5f0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Morocco?",
+      "evidence": {
+        "institution_id": "I5023651",
+        "institution_name": "McGill University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Morocco\"",
+          "author country MA"
+        ],
+        "affiliation_examples": [
+          "Chair of Soil Sciences, Mohammed VI Polytechnic University, Ben Guerir, Morocco",
+          "Department of Natural Resource Sciences, McGill University, Montreal, Quebec H9X 3V9, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1108eb12e5de",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Morocco?",
+      "evidence": {
+        "institution_id": "I52357470",
+        "institution_name": "The Ohio State University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Morocco\"",
+          "author country MA"
+        ],
+        "affiliation_examples": [
+          "Department of Materials Science and Engineering, The Ohio State University, Columbus, OH, 43210, USA",
+          "Laboratory of Biotechnology, Materials and Environment, Faculty of Sciences, Ibn Zohr University, PO Box 8106, City Dakhla, Agadir, Morocco"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e384fde52bb7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Morocco?",
+      "evidence": {
+        "institution_id": "I119003972",
+        "institution_name": "Roma Tre University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Morocco\"",
+          "author country MA"
+        ],
+        "affiliation_examples": [
+          "Department of Sciences, University of Roma Tre, Rome, Italy",
+          "Research and Development Laboratory in Applied Geosciences, FST of Tangier, Abdelmalek Essaadi University, Tetouan, Morocco"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-29d553f22631",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Morocco?",
+      "evidence": {
+        "institution_id": "I130929987",
+        "institution_name": "University of Mons",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Morocco\"",
+          "author country MA"
+        ],
+        "affiliation_examples": [
+          "Laboratory of Environment, Oceanology and Natural Resources, Department of Earth Sciences, Faculty of Sciences and Technologies Tangier Abdelmalek Essaadi Unive",
+          "University of Mons (UMONS) ‐ Laboratory of Polymeric and Composite Materials (LPCM), Center of Innovation and Research in Materials and Polymers (CIRMAP) Mons B"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-798cf905cc34",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Morocco?",
+      "evidence": {
+        "institution_id": "I4210138594",
+        "institution_name": "Rede de Química e Tecnologia",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Morocco\"",
+          "author country MA"
+        ],
+        "affiliation_examples": [
+          "Associated Laboratory for Green Chemistry (LAQV)/Network of Chemistry and Technology (REQUIMTE), Departamento de Química e Bioquímica, Faculdade de Ciências Uni",
+          "Bioinformatics Laboratory, College of Computing, University Mohammed VI Polytechnic, Lot 660, Hay Moulay Rachid, Ben Guerir 43150, Morocco"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-918162b9efb3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Morocco?",
+      "evidence": {
+        "institution_id": "I4391767730",
+        "institution_name": "LAQV Requimte",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Morocco\"",
+          "author country MA"
+        ],
+        "affiliation_examples": [
+          "Associated Laboratory for Green Chemistry (LAQV)/Network of Chemistry and Technology (REQUIMTE), Departamento de Química e Bioquímica, Faculdade de Ciências Uni",
+          "Bioinformatics Laboratory, College of Computing, University Mohammed VI Polytechnic, Lot 660, Hay Moulay Rachid, Ben Guerir 43150, Morocco"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3bcbeb306873",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Morocco?",
+      "evidence": {
+        "institution_id": "I4405290955",
+        "institution_name": "Institut de recherche en biologie végétale",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Morocco\"",
+          "author country MA"
+        ],
+        "affiliation_examples": [
+          "African Genome Center, University Mohammed VI Polytechnic (UM6P), Ben Guerir, Morocco",
+          "Institut de Recherche en Biologie Végétale, Département de Sciences Biologiques, Université de Montréal, Montréal, QC, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ff6e4d93b870",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Morocco?",
+      "evidence": {
+        "institution_id": "I63548447",
+        "institution_name": "Lappeenranta-Lahti University of Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Morocco\"",
+          "author country MA"
+        ],
+        "affiliation_examples": [
+          "LIMOME Laboratory, Faculty of Sciences Dhar El Mehraz, Sidi Mohamed Ben Abdellah University, B.P. 1796, 30000, Atlas, Fes, Morocco",
+          "Laboratory of Separation Technology, Lappeenranta University of Technology, P.O. Box 20, 53851, Lappeenranta, Finland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cd197bd81d5e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Morocco?",
+      "evidence": {
+        "institution_id": "I70931966",
+        "institution_name": "Université de Montréal",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Morocco\"",
+          "author country MA"
+        ],
+        "affiliation_examples": [
+          "African Genome Center, University Mohammed VI Polytechnic (UM6P), Ben Guerir, Morocco",
+          "Institut de Recherche en Biologie Végétale, Département de Sciences Biologiques, Université de Montréal, Montréal, QC, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8f10b0f84313",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Morocco?",
+      "evidence": {
+        "institution_id": "I97565354",
+        "institution_name": "University of Lausanne",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Morocco\"",
+          "author country MA"
+        ],
+        "affiliation_examples": [
+          "African Genome Center, University Mohammed VI Polytechnic (UM6P), Ben Guerir, Morocco",
+          "Department of Ecology and Evolution, University of Lausanne, Lausanne, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-19d5051e76b9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Morocco?",
+      "evidence": {
+        "institution_id": "I205747304",
+        "institution_name": "Institut National Polytechnique de Toulouse",
+        "works": 1,
+        "signals": [
+          "author country MA"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-57a11a87552a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Morocco?",
+      "evidence": {
+        "institution_id": "I4210100912",
+        "institution_name": "Institut de Sciences des Matériaux de Mulhouse",
+        "works": 1,
+        "signals": [
+          "author country MA"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0f42404d0e3a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Morocco?",
+      "evidence": {
+        "institution_id": "I4210135817",
+        "institution_name": "Centre Interuniversitaire de Recherche et d’Ingénierie des Matériaux",
+        "works": 1,
+        "signals": [
+          "author country MA"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-01f93393377f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Morocco?",
+      "evidence": {
+        "institution_id": "I4405258862",
+        "institution_name": "Université de Toulouse",
+        "works": 1,
+        "signals": [
+          "author country MA"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a1faaf048ffd",
+      "kind": "institution_type",
+      "question": "Is this institution's type right?",
+      "evidence": {
+        "institution_id": "I4210136578",
+        "institution_name": "Institut National de Recherche Halieutique",
+        "works": 9
+      },
+      "current_value": "other",
+      "options": [
+        "education",
+        "government",
+        "nonprofit",
+        "facility",
+        "company",
+        "healthcare",
+        "archive",
+        "other",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2e35b2f5175b",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4410447666",
+        "title": "Recovery of Plastic Waste in the Production of Industrial Sludge-Based Geopolymer Mortars",
+        "language": "fr"
+      },
+      "current_value": "language fr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

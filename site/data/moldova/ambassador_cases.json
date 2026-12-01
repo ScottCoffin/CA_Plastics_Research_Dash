@@ -1,0 +1,98 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T04:43:33Z",
+  "region": "moldova",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 3,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 3,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-10c50df506da",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Moldova?",
+      "evidence": {
+        "institution_id": "I201787326",
+        "institution_name": "Riga Technical University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Moldova\"",
+          "author country MD"
+        ],
+        "affiliation_examples": [
+          "Faculty of Chemistry, Riga Technical University, LV 2156 Riga, Latvia",
+          "Ghitu Institute of Electronic Engineering and Nanotechnologies, 373-22 Chisinau, Moldova",
+          "Ghitu Institute of Electronic Engineering and Nanotechnologies, Academiei str., 3/3, Chisinau, Moldova"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d1e18dc0f4e8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Moldova?",
+      "evidence": {
+        "institution_id": "I1280179531",
+        "institution_name": "National Institute of Economic Research",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Moldova\"",
+          "author country MD"
+        ],
+        "affiliation_examples": [
+          "Academy of Economic Studies of Moldova https :// orcid .org",
+          "National Institute for Economic Research ,",
+          "National Institute for Economic Research, Academy of Economic Studies of Moldova"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d28b0e54b15a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Moldova?",
+      "evidence": {
+        "institution_id": "I138164181",
+        "institution_name": "Alexandru Ioan Cuza University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Moldova\"",
+          "author country MD"
+        ],
+        "affiliation_examples": [
+          "ICI RECENT AIR Center, Laboratory of Interdisciplinary Research on the Marine Environment and Marine Terrestrial Atmosphere Al. I. Cuza University of Iasi, Prof",
+          "Institute of Ecology and Geography, of the Moldova State University Chisinau Republic of Moldova"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,834 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T04:13:02Z",
+  "region": "lithuania",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 32,
+    "institution_type": 0,
+    "local_language_relevance": 2,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 32,
+    "institution_type": 0,
+    "local_language_relevance": 2,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-87a22afcb85d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lithuania?",
+      "evidence": {
+        "institution_id": "I2800614204",
+        "institution_name": "Leibniz Institute for Baltic Sea Research Warnemünde",
+        "works": 29,
+        "signals": [
+          "affiliation mentions \"Lithuania\"",
+          "author country LT"
+        ],
+        "affiliation_examples": [
+          "Coastal & Marine Management Group , Leibniz-Institute for Baltic Sea Research , Seestrasse 15 , D-18119 Rostock-Warnemünde , Germany;",
+          "Coastal & Marine Management Group, Leibniz-Institute for Baltic Sea Research, Seestrasse 15, 18119, Rostock-Warnemünde, Germany",
+          "Coastal & Marine Management Group, Leibniz-Institute for Baltic Sea Research, Seestrasse 15, D-18119 Rostock, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-487ac7ba7d65",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lithuania?",
+      "evidence": {
+        "institution_id": "I166459259",
+        "institution_name": "Shiraz University",
+        "works": 20,
+        "signals": [
+          "affiliation mentions \"Lithuania\"",
+          "author country LT"
+        ],
+        "affiliation_examples": [
+          "Centre for Environmental Studies and Emerging Pollutants (ZISTANO), Shiraz University, Shiraz, Iran",
+          "Department of Earth Sciences, College of Science, Shiraz University, Shiraz 71454, Iran",
+          "Department of Earth Sciences, College of Science, Shiraz University, Shiraz, Iran"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-56f817166d6e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lithuania?",
+      "evidence": {
+        "institution_id": "I1294671590",
+        "institution_name": "Centre National de la Recherche Scientifique",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Lithuania\"",
+          "author country LT"
+        ],
+        "affiliation_examples": [
+          "Centre for Environmental Studies and Emerging Pollutants (ZISTANO), Shiraz University, Shiraz, Iran",
+          "Department of Earth Sciences, College of Science, Shiraz University, Shiraz 71454, Iran",
+          "Department of Earth Sciences, College of Science, Shiraz University, Shiraz, Iran"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a89938c555ad",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lithuania?",
+      "evidence": {
+        "institution_id": "I4210164289",
+        "institution_name": "Géosciences Environnement Toulouse",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Lithuania\"",
+          "author country LT"
+        ],
+        "affiliation_examples": [
+          "Centre for Environmental Studies and Emerging Pollutants (ZISTANO), Shiraz University, Shiraz, Iran",
+          "Department of Earth Sciences, College of Science, Shiraz University, Shiraz 71454, Iran",
+          "Department of Earth Sciences, College of Science, Shiraz University, Shiraz, Iran"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b3940960209b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lithuania?",
+      "evidence": {
+        "institution_id": "I4405258862",
+        "institution_name": "Université de Toulouse",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Lithuania\"",
+          "author country LT"
+        ],
+        "affiliation_examples": [
+          "Centre for Environmental Studies and Emerging Pollutants (ZISTANO), Shiraz University, Shiraz, Iran",
+          "Department of Earth Sciences, College of Science, Shiraz University, Shiraz 71454, Iran",
+          "Department of Earth Sciences, College of Science, Shiraz University, Shiraz, Iran"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a0047b7a7c76",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lithuania?",
+      "evidence": {
+        "institution_id": "I4210166444",
+        "institution_name": "Institut de Recherche pour le Développement",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Lithuania\"",
+          "author country LT"
+        ],
+        "affiliation_examples": [
+          "Department of Earth Sciences, College of Science, Shiraz University, Shiraz 71454, Iran",
+          "Department of Earth Sciences, College of Science, Shiraz University, Shiraz, Iran",
+          "Department of Earth Sciences, School of Science, Shiraz University, Shiraz 71454, Iran"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-781ab86b76d9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lithuania?",
+      "evidence": {
+        "institution_id": "I97455420",
+        "institution_name": "Sohag University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Lithuania\"",
+          "author country LT"
+        ],
+        "affiliation_examples": [
+          "Center for Physical Sciences and Technology (FTMC), Lithuania Center for Physical Sciences and Technology (FTMC) , Saulėtekio Ave. 3, 10257, Vilnius ,",
+          "Center for Physical Sciences and Technology (FTMC), Saulėtekio Ave. 3, 10257, Vilnius, Lithuania",
+          "Department of Zoology, Faculty of Science, Sohag University, PO Box 82524, Sohag, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-44be98be4fff",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lithuania?",
+      "evidence": {
+        "institution_id": "I3019271933",
+        "institution_name": "Nicolaus Copernicus University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Lithuania\"",
+          "author country LT"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Chemistry and Bioanalytics, Faculty of Chemistry, Nicolaus Copernicus University, Gagarina 7, 87-100 Torun, Poland",
+          "Interdisciplinary Centre of Modern Technologies, Nicolaus Copernicus University, Gagarina 7, 87-100 Torun, Poland",
+          "Marine Research Institute of Klaipeda University, Klaipeda, Lithuania"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7e328a8c6939",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lithuania?",
+      "evidence": {
+        "institution_id": "I66862912",
+        "institution_name": "Chalmers University of Technology",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Lithuania\"",
+          "author country LT"
+        ],
+        "affiliation_examples": [
+          "Department of Life Sciences, Chalmers University of Technology, Gothenburg SE-41296, Sweden",
+          "Department of Life Sciences, Chalmers University of Technology, Kemivägen 10, SE-412 96, Gothenburg, Sweden",
+          "Institute of Biotechnology, Life Sciences Centre, Vilnius University, Sauletekio al. 7, LT10257 Vilnius, Lithuania"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d9f600a8ec5a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lithuania?",
+      "evidence": {
+        "institution_id": "I183935753",
+        "institution_name": "King's College London",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Lithuania\"",
+          "author country LT"
+        ],
+        "affiliation_examples": [
+          "Department of Life Sciences, Chalmers University of Technology, Gothenburg SE-41296, Sweden",
+          "Department of Life Sciences, Chalmers University of Technology, Kemivägen 10, SE-412 96, Gothenburg, Sweden",
+          "Institute of Biotechnology, Life Sciences Centre, Vilnius University, Sauletekio al. 7, LT10257 Vilnius, Lithuania"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e878b3ddac3b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lithuania?",
+      "evidence": {
+        "institution_id": "I4210096169",
+        "institution_name": "Research Institute for Analytical Instrumentation",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Lithuania\"",
+          "author country LT"
+        ],
+        "affiliation_examples": [
+          "Environmental Management Research Laboratory, Mykolas Romeris University, Vilnius, Lithuania",
+          "Research Institute for Analytical Instrumentation, INCDO INOE, Cluj-Napoca, Romania"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7edbb316aaaf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lithuania?",
+      "evidence": {
+        "institution_id": "I4210155236",
+        "institution_name": "National Research Council",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Lithuania\"",
+          "author country LT"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8fc09c328578",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lithuania?",
+      "evidence": {
+        "institution_id": "I46597724",
+        "institution_name": "Poznań University of Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Lithuania\"",
+          "author country LT"
+        ],
+        "affiliation_examples": [
+          "Faculty of Health Science, Klaipeda University, H. Manto St. 84, Klaipeda 92294, Lithuania",
+          "Faculty of Health Sciences, Klaipeda University, H. Manto Street 84, 92294, Klaipeda, Lithuania; Prof. Jan Czochralski Kuyavian-Pomeranium Scientific and Techno",
+          "Interdisciplinary Center of Ecotechnology, Poznań University of Technology, Piotrowo St. 3, 60-965 Poznań, Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4ff3f23c067d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lithuania?",
+      "evidence": {
+        "institution_id": "I59433898",
+        "institution_name": "Brunel University of London",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Lithuania\"",
+          "author country LT"
+        ],
+        "affiliation_examples": [
+          "Brunel Law School, Brunel University London, London, UB8 3PH, UK",
+          "Brunel University London, Professor of Law,",
+          "Brunel University London, Professor of Law,; Senior researcher, Vytautas Magnus Univeristy, Lithuania. The author has no conflict of interest to declare"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fc3cbf659fe1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lithuania?",
+      "evidence": {
+        "institution_id": "I107640659",
+        "institution_name": "South Ural State University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Lithuania\"",
+          "author country LT"
+        ],
+        "affiliation_examples": [
+          "Department of Materials Science, South Ural State University, Lenin prospect 76, 454080 Chelyabinsk, Russia",
+          "Department of Production Engineering, Faculty of Mechanical Engineering and Design, Kaunas University of Technology, LT-51424 Kaunas, Lithuania"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e6be47bf2d54",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lithuania?",
+      "evidence": {
+        "institution_id": "I177181097",
+        "institution_name": "Durban University of Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Lithuania\"",
+          "author country LT"
+        ],
+        "affiliation_examples": [
+          "Department of Biotechnology and Food Science, Faculty of Applied Sciences , Durban University of Technology , S9L1, Department of Biotechnology and Food Science",
+          "Department of Polymer Chemistry and Technology , Kaunas University of Technology , Radvilenu Rd. 19 , Kaunas , Lithuania ,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b979cb7b4fb2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lithuania?",
+      "evidence": {
+        "institution_id": "I179225836",
+        "institution_name": "University of Augsburg",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Lithuania\"",
+          "author country LT"
+        ],
+        "affiliation_examples": [
+          "Center for Physical Sciences and Technology (FTMC), Saulėtekio av. 3, Vilnius LT-10257 Lithuania",
+          "Environmental Science Center, University of Augsburg, Augsburg, Germany",
+          "Institute of Epidemiology, Helmholtz Zentrum München - German Research Center for Environmental Health, Neuherberg, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c6c52dbc3b10",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lithuania?",
+      "evidence": {
+        "institution_id": "I188884621",
+        "institution_name": "Lodz University of Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Lithuania\"",
+          "author country LT"
+        ],
+        "affiliation_examples": [
+          "Igor Sikorsky Kyiv Polytechnic Institute",
+          "Institute of Environmental Sciences, Boğaziçi University, Bebek, Istanbul, Turkey2",
+          "Institute of General and Ecological Chemistry Faculty of Chemistry, Lodz University of Technology, Lodz, Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a477280479f4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lithuania?",
+      "evidence": {
+        "institution_id": "I193670377",
+        "institution_name": "University of Karachi",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Lithuania\"",
+          "author country LT"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, University of Karachi, Main University Road, Karachi, Sindh, 75270, Pakistan",
+          "Department of Engineering, Faculty of Marine Technologies and Natural Sciences, Klaipeda University, Bijūnų str. 17, Klaipėda, Klaipėdos m. sav, 91225, Lithuani"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-001eba97fcf4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lithuania?",
+      "evidence": {
+        "institution_id": "I202276237",
+        "institution_name": "Medical University of Graz",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Lithuania\"",
+          "author country LT"
+        ],
+        "affiliation_examples": [
+          "Center for Biomarker Research in Medicine (CBmed), Graz, Austria; Division of Gastroenterology and Hepatology, Medical University of Graz, Graz, Austria; Life S",
+          "Division of Gastroenterology and Hepatology, Medical University of Graz, Graz, Austria; Center for Biomarker Research in Medicine (CBmed), Graz, Austria; Life S"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b3fccaf89373",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lithuania?",
+      "evidence": {
+        "institution_id": "I202483615",
+        "institution_name": "National Technical University of Ukraine “Igor Sikorsky Kyiv Polytechnic Institute”",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Lithuania\"",
+          "author country LT"
+        ],
+        "affiliation_examples": [
+          "Igor Sikorsky Kyiv Polytechnic Institute",
+          "Institute of Environmental Sciences, Boğaziçi University, Bebek, Istanbul, Turkey2",
+          "Institute of General and Ecological Chemistry Faculty of Chemistry, Lodz University of Technology, Lodz, Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b55bc231789c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lithuania?",
+      "evidence": {
+        "institution_id": "I3018134672",
+        "institution_name": "Helmholtz Munich",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Lithuania\"",
+          "author country LT"
+        ],
+        "affiliation_examples": [
+          "Center for Physical Sciences and Technology (FTMC), Saulėtekio av. 3, Vilnius LT-10257 Lithuania",
+          "Environmental Science Center, University of Augsburg, Augsburg, Germany",
+          "Institute of Epidemiology, Helmholtz Zentrum München - German Research Center for Environmental Health, Neuherberg, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c34f940c12d6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lithuania?",
+      "evidence": {
+        "institution_id": "I4210122785",
+        "institution_name": "Canadian International College",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Lithuania\"",
+          "author country LT"
+        ],
+        "affiliation_examples": [
+          "Department of Mechatronics Engineering, Canadian International College, 5th Settlement, New Cairo, Egypt",
+          "Department of Production Engineering, Faculty of Mechanical Engineering and Design, Kaunas University of Technology, LT-51424 Kaunas, Lithuania"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-566f27566bd0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lithuania?",
+      "evidence": {
+        "institution_id": "I4210128031",
+        "institution_name": "Center For Biomarker Research In Medicine",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Lithuania\"",
+          "author country LT"
+        ],
+        "affiliation_examples": [
+          "Center for Biomarker Research in Medicine (CBmed), Graz, Austria; Division of Gastroenterology and Hepatology, Medical University of Graz, Graz, Austria; Life S",
+          "Division of Gastroenterology and Hepatology, Medical University of Graz, Graz, Austria; Center for Biomarker Research in Medicine (CBmed), Graz, Austria; Life S"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cf2c9b881dce",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lithuania?",
+      "evidence": {
+        "institution_id": "I4210133311",
+        "institution_name": "Shoolini University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Lithuania\"",
+          "author country LT"
+        ],
+        "affiliation_examples": [
+          "Institute of Materials Science of Kaunas University of Technology, Barsausko 59, LT-51423, Kaunas, Lithuania",
+          "School of Chemistry, Shoolini University, Solan, 173212, Himachal Pradesh, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f8b0e9b76ad3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lithuania?",
+      "evidence": {
+        "institution_id": "I4210134458",
+        "institution_name": "Institut de Ciència de Materials de Barcelona",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Lithuania\"",
+          "author country LT"
+        ],
+        "affiliation_examples": [
+          "Institute of Materials Science of Barcelona, ICMAB-CSIC, Barcelona, Spain",
+          "Institute of Photonics and Nanotechnology, Vilnius University, Vilnius, Lithuania"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5dd9c1f7ebdd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lithuania?",
+      "evidence": {
+        "institution_id": "I4387154004",
+        "institution_name": "Institute for Marine Biological Resources and Biotechnology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Lithuania\"",
+          "author country LT"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-eeef42da2644",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lithuania?",
+      "evidence": {
+        "institution_id": "I4405392",
+        "institution_name": "Boğaziçi University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Lithuania\"",
+          "author country LT"
+        ],
+        "affiliation_examples": [
+          "Igor Sikorsky Kyiv Polytechnic Institute",
+          "Institute of Environmental Sciences, Boğaziçi University, Bebek, Istanbul, Turkey2",
+          "Institute of General and Ecological Chemistry Faculty of Chemistry, Lodz University of Technology, Lodz, Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f649bfd6ca81",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lithuania?",
+      "evidence": {
+        "institution_id": "I6289922",
+        "institution_name": "Universidade de Vigo",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Lithuania\"",
+          "author country LT"
+        ],
+        "affiliation_examples": [
+          "Departamento de Bioloxía Vexetal e Ciencias do Solo, Área de Edafoloxía e Química Agrícola. Facultade de Ciencias de Ourense, Universidade de Vigo, As Lagoas s/"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b4e71b686268",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lithuania?",
+      "evidence": {
+        "institution_id": "I74656192",
+        "institution_name": "University of Göttingen",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Lithuania\"",
+          "author country LT"
+        ],
+        "affiliation_examples": [
+          "Department of Agricultural Soil Science, Georg-August, University of Göttingen, Göttingen 37077, Germany; Bioeconomy Research Institute, Vytautas Magnus Univers"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-304ccef7eee9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lithuania?",
+      "evidence": {
+        "institution_id": "I90183372",
+        "institution_name": "Université de Lorraine",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Lithuania\"",
+          "author country LT"
+        ],
+        "affiliation_examples": [
+          "Igor Sikorsky Kyiv Polytechnic Institute",
+          "Institute of Environmental Sciences, Boğaziçi University, Bebek, Istanbul, Turkey2",
+          "Institute of General and Ecological Chemistry Faculty of Chemistry, Lodz University of Technology, Lodz, Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-534613482b9c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lithuania?",
+      "evidence": {
+        "institution_id": "I91045830",
+        "institution_name": "Texas A&M University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Lithuania\"",
+          "author country LT"
+        ],
+        "affiliation_examples": [
+          "Marine Research Institute, Klaipeda University, Universiteto ave. 17, LT-92294 Klaipėda, Lithuania",
+          "Texas A&M AgriLife Research, 720 E Blackland Rd, Temple, TX 76502, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8d5be0e1e8ca",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4377081972",
+        "title": "РОЗДІЛ 1. КОМПОЗИЦІЙНІ МАТЕРІАЛИ НА ОСНОВІ ПОЛІМЕРІВ (МАТЕРІАЛИ, ТЕХНОЛОГІЇ, ОБЛАДНАННЯ, ВИРОБИ)",
+        "language": "uk"
+      },
+      "current_value": "language uk",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-70a39a230bca",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4396614000",
+        "title": "Analysis of factors influencing the circularity of plastic packaging waste recycling: a case study in the Baltic States",
+        "language": "uk"
+      },
+      "current_value": "language uk",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

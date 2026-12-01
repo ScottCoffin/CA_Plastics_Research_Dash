@@ -1,0 +1,198 @@
+{
+  "schema": "amb-v1",
+  "generated_at": "2026-12-01T03:44:07Z",
+  "region": "israel",
+  "rule": "An institution is eligible when at least 3 plastics works in this region's corpus have an author at it, and its OpenAlex type is education, government, nonprofit or facility. Domains come from the institution's homepage and ROR website, reduced to the registrable domain (the last two labels, or three under a two-level suffix such as ca.gov); subdomains are accepted. Free-mail and generic domains are never listed. Owner overrides add or remove domains. An institution with no known domain is listed with needs_domain true. An institution an owner or region lead approved as a proposal is listed with its domain, without the works minimum (source approved_proposal).",
+  "min_works": 3,
+  "eligible_types": [
+    "education",
+    "government",
+    "nonprofit",
+    "facility"
+  ],
+  "trusted_email_suffixes": [],
+  "institutions": [
+    {
+      "id": "I174306211",
+      "name": "Technion – Israel Institute of Technology",
+      "type": "education",
+      "works": 54,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03qryx823",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I91203450",
+      "name": "University of Haifa",
+      "type": "education",
+      "works": 44,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02f009v59",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I124227911",
+      "name": "Ben-Gurion University of the Negev",
+      "type": "education",
+      "works": 43,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05tkyf982",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I16391192",
+      "name": "Tel Aviv University",
+      "type": "education",
+      "works": 34,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04mhzgx49",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I197251160",
+      "name": "Hebrew University of Jerusalem",
+      "type": "education",
+      "works": 28,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03qxff017",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I53964585",
+      "name": "Weizmann Institute of Science",
+      "type": "education",
+      "works": 22,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0316ej306",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210154993",
+      "name": "Israel Oceanographic and Limnological Research",
+      "type": "facility",
+      "works": 18,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05rpsf244",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I376102",
+      "name": "Agricultural Research Organization",
+      "type": "government",
+      "works": 16,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05hbrxp80",
+      "acronyms": [
+        "ARO"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I13955877",
+      "name": "Bar-Ilan University",
+      "type": "education",
+      "works": 11,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03kgsv495",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I52170813",
+      "name": "Ariel University",
+      "type": "education",
+      "works": 10,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03nz8qe97",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I2802112877",
+      "name": "Ruppin Academic Center",
+      "type": "education",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0361c8163",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I231622532",
+      "name": "Braude College of Engineering Karmiel",
+      "type": "education",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/004af2v94",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210102368",
+      "name": "Interuniversity Institute for Marine Sciences in Eilat",
+      "type": "education",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00pvs0d78",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I192238737",
+      "name": "Jerusalem College of Technology",
+      "type": "education",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/002kenh51",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210108418",
+      "name": "Ministry of Environmental Protection",
+      "type": "government",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01t70kc94",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    }
+  ]
+}

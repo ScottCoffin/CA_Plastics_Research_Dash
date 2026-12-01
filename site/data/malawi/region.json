@@ -1,0 +1,613 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "malawi",
+  "name": "Malawi",
+  "iso": "MW",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 24,
+    "first_year": 2019,
+    "last_complete_year": 2025,
+    "works_with_pmid": 7
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1971,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1972,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1973,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1974,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1975,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1976,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1977,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1978,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1979,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1980,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1981,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1982,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1983,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1984,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1985,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1986,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1987,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1988,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1989,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1990,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1991,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1992,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1993,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1994,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1995,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1996,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1997,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1998,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1999,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2000,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2001,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2002,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2003,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2004,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2005,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2006,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2007,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2008,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2009,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2010,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2011,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2012,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2013,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2014,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2015,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2016,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2017,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2018,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2019,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2020,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2021,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2022,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2023,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2024,
+      "count": 4,
+      "partial": false
+    },
+    {
+      "year": 2025,
+      "count": 5,
+      "partial": false
+    },
+    {
+      "year": 2026,
+      "count": 8,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 11
+    },
+    {
+      "id": "T11108",
+      "name": "Municipal Solid Waste Management",
+      "count": 3
+    },
+    {
+      "id": "T10088",
+      "name": "Thermochemical Biomass Conversion Processes",
+      "count": 2
+    },
+    {
+      "id": "T14179",
+      "name": "Waste Management and Recycling",
+      "count": 2
+    },
+    {
+      "id": "T10016",
+      "name": "Adsorption and biosorption for pollutant removal",
+      "count": 1
+    },
+    {
+      "id": "T10079",
+      "name": "Nanoparticles: synthesis and applications",
+      "count": 1
+    },
+    {
+      "id": "T10419",
+      "name": "Pharmaceutical and Antibiotic Environmental Impacts",
+      "count": 1
+    },
+    {
+      "id": "T11296",
+      "name": "COVID-19 and healthcare impacts",
+      "count": 1
+    },
+    {
+      "id": "T12160",
+      "name": "African cultural and philosophical studies",
+      "count": 1
+    },
+    {
+      "id": "T13947",
+      "name": "Media Discourse and Social  Analysis",
+      "count": 1
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I2800088668",
+      "name": "Malawi University of Science and Technology",
+      "ror": "https://ror.org/027vmhf17",
+      "type": "education",
+      "works": 7
+    },
+    {
+      "id": "I4210101907",
+      "name": "Lilongwe University of Agriculture and Natural Resources",
+      "ror": "https://ror.org/0188qm081",
+      "type": "education",
+      "works": 5
+    },
+    {
+      "id": "I157591606",
+      "name": "University of Malawi",
+      "ror": "https://ror.org/04vtx5s55",
+      "type": "education",
+      "works": 4
+    },
+    {
+      "id": "I4388482734",
+      "name": "Malawi University of Business and Applied Sciences",
+      "ror": "https://ror.org/05vatjr87",
+      "type": "education",
+      "works": 3
+    },
+    {
+      "id": "I4403928428",
+      "name": "Kamuzu University of Health Sciences",
+      "ror": "https://ror.org/00khnq787",
+      "type": "education",
+      "works": 3
+    },
+    {
+      "id": "I2799451200",
+      "name": "Malawi-Liverpool-Wellcome Trust Clinical Research Programme",
+      "ror": "https://ror.org/03tebt685",
+      "type": "facility",
+      "works": 2
+    },
+    {
+      "id": "I4210115235",
+      "name": "Malawi Government",
+      "ror": "https://ror.org/02b90d314",
+      "type": "government",
+      "works": 2
+    },
+    {
+      "id": "I4210118457",
+      "name": "University of Livingstonia",
+      "ror": "https://ror.org/02fqsc924",
+      "type": "education",
+      "works": 1
+    },
+    {
+      "id": "I4210162858",
+      "name": "The Catholic University of Malawi",
+      "ror": "https://ror.org/05g4bfa05",
+      "type": "education",
+      "works": 1
+    },
+    {
+      "id": "I4405280762",
+      "name": "Unicaf University",
+      "ror": "https://ror.org/03da2mr46",
+      "type": "education",
+      "works": 1
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5063787695",
+      "name": "Mufaro Moyo",
+      "works": 3
+    },
+    {
+      "id": "A5001360751",
+      "name": "Nicholas Feasey",
+      "works": 2
+    },
+    {
+      "id": "A5094261934",
+      "name": "Stanley Chindikani Msiska",
+      "works": 2
+    },
+    {
+      "id": "A5006605201",
+      "name": "Jonathan Kwangulero",
+      "works": 1
+    },
+    {
+      "id": "A5010400903",
+      "name": "James Kamwachale Khomba",
+      "works": 1
+    },
+    {
+      "id": "A5014900420",
+      "name": "Elizabeth Tilley",
+      "works": 1
+    },
+    {
+      "id": "A5028552872",
+      "name": "Winchester Mvula",
+      "works": 1
+    },
+    {
+      "id": "A5030359743",
+      "name": "Madalitso Mphasa",
+      "works": 1
+    },
+    {
+      "id": "A5037447947",
+      "name": "Peter Nambala",
+      "works": 1
+    },
+    {
+      "id": "A5039887744",
+      "name": "Taro Takahashi",
+      "works": 1
+    },
+    {
+      "id": "A5042138962",
+      "name": "Eric S. Borgstein",
+      "works": 1
+    },
+    {
+      "id": "A5043365953",
+      "name": "Taonga Mwapasa",
+      "works": 1
+    },
+    {
+      "id": "A5050919266",
+      "name": "Davies Emmanuel Mweta",
+      "works": 1
+    },
+    {
+      "id": "A5054725249",
+      "name": "Thabo Falayi",
+      "works": 1
+    },
+    {
+      "id": "A5059404313",
+      "name": "Willard Burton Navicha",
+      "works": 1
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "ZA",
+      "name": "South Africa",
+      "works": 9
+    },
+    {
+      "iso": "GB",
+      "name": "United Kingdom",
+      "works": 7
+    },
+    {
+      "iso": "ZW",
+      "name": "Zimbabwe",
+      "works": 7
+    },
+    {
+      "iso": "KE",
+      "name": "Kenya",
+      "works": 5
+    },
+    {
+      "iso": "NG",
+      "name": "Nigeria",
+      "works": 4
+    },
+    {
+      "iso": "PK",
+      "name": "Pakistan",
+      "works": 4
+    },
+    {
+      "iso": "RW",
+      "name": "Rwanda",
+      "works": 4
+    },
+    {
+      "iso": "UG",
+      "name": "Uganda",
+      "works": 4
+    },
+    {
+      "iso": "US",
+      "name": "United States",
+      "works": 4
+    },
+    {
+      "iso": "AU",
+      "name": "Australia",
+      "works": 3
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in Malawi.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Malawi can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in Malawi.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Malawi can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in Malawi.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Malawi can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in Malawi.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Malawi can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from Malawi beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Malawi can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in Malawi.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Malawi can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}

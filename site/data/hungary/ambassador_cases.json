@@ -1,0 +1,1057 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T03:30:11Z",
+  "region": "hungary",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 40,
+    "institution_type": 1,
+    "local_language_relevance": 3,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 40,
+    "institution_type": 1,
+    "local_language_relevance": 3,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-9decf242f978",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hungary?",
+      "evidence": {
+        "institution_id": "I21376657",
+        "institution_name": "Tanta University",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Hungary\"",
+          "author country HU"
+        ],
+        "affiliation_examples": [
+          "Department of Geoinformatics, Physical and Environmental Geography, University of Szeged, 6722 Szeged, Hungary",
+          "Department of Geoinformatics, Physical and Environmental Geography, University of Szeged, 6722, Szeged, Hungary",
+          "Department of Geoinformatics, Physical and Environmental Geography, University of Szeged, Egyetem str. 2-6, 6722 Szeged, Hungary; Department of Irrigation and H"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1f38f5ba8b59",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hungary?",
+      "evidence": {
+        "institution_id": "I134820265",
+        "institution_name": "Consejo Superior de Investigaciones Científicas",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Hungary\"",
+          "author country HU"
+        ],
+        "affiliation_examples": [
+          "IFISC (CSIC-UIB) , Campus Universitat de les Illes Balears , Palma de Mallorca , Spain",
+          "IFISC (CSIC-UIB), Campus Universitat de les Illes Balears, Palma de Mallorca, Spain",
+          "MTA-ELTE Theoretical Physics Research Group , Budapest , Hungary"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9cf2b4fadd02",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hungary?",
+      "evidence": {
+        "institution_id": "I55202024",
+        "institution_name": "Usmanu Danfodiyo University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Hungary\"",
+          "author country HU"
+        ],
+        "affiliation_examples": [
+          "Department of Geoinformatics, Physical and Environmental Geography, University of Szeged, Egyetem Str. 2-6, Szeged, 6722, Hungary",
+          "Department of Geoinformatics, Physical and Environmental Geography, University of Szeged, Hungary",
+          "Department of Geoinformatics, Physical and Environmental Geography, University of Szeged, Szeged, Hungary"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3b5fc05488cc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hungary?",
+      "evidence": {
+        "institution_id": "I76134821",
+        "institution_name": "Medical University of Vienna",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Hungary\"",
+          "author country HU"
+        ],
+        "affiliation_examples": [
+          "Department of Thoracic Surgery, Comprehensive Cancer Center, Medical University of Vienna, Vienna, Austria; Department of Thoracic Surgery, Semmelweis Universit"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-57a52554393c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hungary?",
+      "evidence": {
+        "institution_id": "I4210092129",
+        "institution_name": "Comprehensive Cancer Center Vienna",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Hungary\"",
+          "author country HU"
+        ],
+        "affiliation_examples": [
+          "Department of Thoracic Surgery, Comprehensive Cancer Center, Medical University of Vienna, Vienna, Austria; Department of Thoracic Surgery, Semmelweis Universit"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-76748b6ce7a8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hungary?",
+      "evidence": {
+        "institution_id": "I4210123216",
+        "institution_name": "Ruđer Bošković Institute",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Hungary\"",
+          "author country HU"
+        ],
+        "affiliation_examples": [
+          "Department of Applied and Nonlinear Optics Institute for Solid State Physics and Optics Wigner Research Centre for Physics Konkoly-Thege Miklós út 29–33 Budapes",
+          "Department of Applied and Nonlinear Optics, Institute for Solid State Physics and Optics, HUN-REN Wigner Research Centre for Physics, 1121 Budapest, Hungary",
+          "Department of Applied and Nonlinear Optics, Institute for Solid State Physics and Optics, Wigner Research Centre for Physics, Budapest, Hungary"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5fd105464be7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hungary?",
+      "evidence": {
+        "institution_id": "I131868736",
+        "institution_name": "Prince of Songkla University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Hungary\""
+        ],
+        "affiliation_examples": [
+          "ALÖKI Kft. , Budapest , Hungary",
+          "Coastal Oceanography and Climate Change Research Center, Faculty of Environmental Management, Prince of Songkla University, Songkhla 90110, Thailand",
+          "Faculty of Science and Marine Environment, Universiti Malaysia Terengganu, 21030 Kuala Nerus, Terenganu, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2d214e010322",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hungary?",
+      "evidence": {
+        "institution_id": "I315729180",
+        "institution_name": "Noakhali Science and Technology University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Hungary\"",
+          "author country HU"
+        ],
+        "affiliation_examples": [
+          "Department of Hydrobiology, University of Debrecen, 4032 Debrecen, Hungary",
+          "Department of Hydrobiology, University of Debrecen, 4032, Debrecen, Hungary",
+          "Department of Oceanography, Noakhali Science and Technology University, Noakhali 3814, Bangladesh"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7dcb253effac",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hungary?",
+      "evidence": {
+        "institution_id": "I4210088668",
+        "institution_name": "Institut National de Recherche pour l'Agriculture, l'Alimentation et l'Environnement",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Hungary\"",
+          "author country HU"
+        ],
+        "affiliation_examples": [
+          "National Food Chain Safety Office , Hungary",
+          "UMR IATE - Ingénierie des Agro-polymères et Technologies Émergentes (Campus de la Gaillarde 2, place Pierre Viala 34 060 Montpellier Cédex 02 - FRANCE - France)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7dccd846492f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hungary?",
+      "evidence": {
+        "institution_id": "I4210095952",
+        "institution_name": "Institute for Cross-Disciplinary Physics and Complex Systems",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Hungary\"",
+          "author country HU"
+        ],
+        "affiliation_examples": [
+          "IFISC (CSIC-UIB) , Campus Universitat de les Illes Balears , Palma de Mallorca , Spain",
+          "IFISC (CSIC-UIB), Campus Universitat de les Illes Balears, Palma de Mallorca, Spain",
+          "MTA-ELTE Theoretical Physics Research Group , Budapest , Hungary"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3cbf12709608",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hungary?",
+      "evidence": {
+        "institution_id": "I4210149306",
+        "institution_name": "Ferenc Rakoczi II Transcarpathian Hungarian University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Hungary\"",
+          "author country HU"
+        ],
+        "affiliation_examples": [
+          "Department of Geography and Tourism, Ferenc Rákóczi II Transcarpathian Hungarian College, 90202 Beregovo, Ukraine",
+          "Department of Natural Geography and Geoinformatics, Eszterházy Károly Catholic University, 3300 Eger, Hungary"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-34900a6982d1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hungary?",
+      "evidence": {
+        "institution_id": "I50441567",
+        "institution_name": "Universitat de les Illes Balears",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Hungary\"",
+          "author country HU"
+        ],
+        "affiliation_examples": [
+          "IFISC (CSIC-UIB) , Campus Universitat de les Illes Balears , Palma de Mallorca , Spain",
+          "IFISC (CSIC-UIB), Campus Universitat de les Illes Balears, Palma de Mallorca, Spain",
+          "MTA-ELTE Theoretical Physics Research Group , Budapest , Hungary"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a0e9fb5dbff2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hungary?",
+      "evidence": {
+        "institution_id": "I887968799",
+        "institution_name": "RWTH Aachen University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Hungary\"",
+          "author country HU"
+        ],
+        "affiliation_examples": [
+          "Department of Organic Chemistry and Technology, Budapest University of Technology and Economics, Szent Gellért tér 4., H-1111 Budapest, Hungary",
+          "Institut für Technische und Makromolekulare Chemie, RWTH Aachen University, Worringerweg 2, D-52074 Aachen, Germany",
+          "Institute of Materials and Environmental Chemistry, Hungarian Research Network, Research Centre for Natural Sciences, Magyar tudósok körútja 2., Budapest H-1519"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5b567d8dc12e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hungary?",
+      "evidence": {
+        "institution_id": "I120386524",
+        "institution_name": "Marathwada Agricultural University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Hungary\"",
+          "author country HU"
+        ],
+        "affiliation_examples": [
+          "Department of Food Engineering, College of Food Technology, Vasantrao Naik Marathwada Krishi Vidyapeeth, Parbhani 431402, Maharashtra, India",
+          "Department of Food Engineering, College of Food Technology, Vasantrao Naik Marathwada Krishi Vidyapeeth, Parbhani, Maharashtra, 431402, India",
+          "Doctoral School of Food Sciences, University of Debrecen, Böszörményi út 138, Debrecen, 4032, Hungary"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5fc58552564e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hungary?",
+      "evidence": {
+        "institution_id": "I34250744",
+        "institution_name": "University of Łódź",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Hungary\"",
+          "author country HU"
+        ],
+        "affiliation_examples": [
+          "Department of Physical Chemistry, Faculty of Chemistry, University of Lodz, Pomorska 163/165, 90-236 Lodz, Poland",
+          "Institute of Chemistry, University of Miskolc, Egyetemváros A/2, H-3515 Miskolc, Hungary",
+          "University of Lodz , , Pomorska 163/165, Lodz, Poland, 90-236"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-254eeab56ae2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hungary?",
+      "evidence": {
+        "institution_id": "I37696226",
+        "institution_name": "University of Maribor",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Hungary\"",
+          "author country HU"
+        ],
+        "affiliation_examples": [
+          "Department of Materials Science and Engineering, Széchenyi István University, Győr, H-9026, Hungary",
+          "Faculty of Chemistry and Chemical Engineering, University of Maribor, Smetanova 17, SI-2000 Maribor, Slovenia",
+          "Sustainable Process Integration Laboratory – SPIL, NETME Centre, Faculty of Mechanical Engineering, Brno University of Technology - VUT Brno, Technická 2896/2,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2c95bcdf3e5f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hungary?",
+      "evidence": {
+        "institution_id": "I60587646",
+        "institution_name": "Brno University of Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Hungary\"",
+          "author country HU"
+        ],
+        "affiliation_examples": [
+          "Department of Materials Science and Engineering, Széchenyi István University, Győr, H-9026, Hungary",
+          "Faculty of Chemistry and Chemical Engineering, University of Maribor, Smetanova 17, SI-2000 Maribor, Slovenia",
+          "Sustainable Process Integration Laboratory – SPIL, NETME Centre, Faculty of Mechanical Engineering, Brno University of Technology - VUT Brno, Technická 2896/2,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6d3464d4550c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hungary?",
+      "evidence": {
+        "institution_id": "I84884186",
+        "institution_name": "Newcastle University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Hungary\"",
+          "author country HU"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-920f28709d9b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hungary?",
+      "evidence": {
+        "institution_id": "I11892038",
+        "institution_name": "University of Nigeria",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Hungary\"",
+          "author country HU"
+        ],
+        "affiliation_examples": [
+          "Department of Hydrobiology, University of Debrecen, Debrecen, Hungary; Pál Juhász-Nagy Doctoral School of Biology and Environmental Sciences, University of Debr"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9c910f337731",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hungary?",
+      "evidence": {
+        "institution_id": "I123565023",
+        "institution_name": "Vietnam National University Ho Chi Minh City",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Hungary\""
+        ],
+        "affiliation_examples": [
+          "Hungary",
+          "Pu Hu Nature Reserve, Department of Agriculture&Rural Development, Thanh Hoa, Vietnam",
+          "University of Nature and Science, Vietnam National University, Ho Chi Minh, Vietnam"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f4bb32e83d2d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hungary?",
+      "evidence": {
+        "institution_id": "I142108993",
+        "institution_name": "Southwest University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Hungary\""
+        ],
+        "affiliation_examples": [
+          "China-Hungary Belt and Road Joint Laboratory on Food Science, Integrative Science Center of Germplasm Creation in Western China (CHONGQING) Science City, Colleg",
+          "Chongqing Key Laboratory of Speciality Food Co-Built by Sichuan and Chongqing, Southwest University, Chongqing, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-73bbef3e4a94",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hungary?",
+      "evidence": {
+        "institution_id": "I157386601",
+        "institution_name": "North South University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Hungary\"",
+          "author country HU"
+        ],
+        "affiliation_examples": [
+          "Department of Botany, University of Dhaka, Dhaka 1000, Bangladesh",
+          "Department of Ecology, University of Debrecen, Egyetem tér 1, 4032 Debrecen, Hungary",
+          "Department of Environmental Science and Management, North South University, Dhaka 1229, Bangladesh"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0ef718e4d038",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hungary?",
+      "evidence": {
+        "institution_id": "I157696592",
+        "institution_name": "Universiti Malaysia Terengganu",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Hungary\""
+        ],
+        "affiliation_examples": [
+          "ALÖKI Kft. , Budapest , Hungary",
+          "Coastal Oceanography and Climate Change Research Center, Faculty of Environmental Management, Prince of Songkla University, Songkhla 90110, Thailand",
+          "Faculty of Science and Marine Environment, Universiti Malaysia Terengganu, 21030 Kuala Nerus, Terenganu, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-01b8a171d8a6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hungary?",
+      "evidence": {
+        "institution_id": "I171256487",
+        "institution_name": "University of Technology - Iraq",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Hungary\"",
+          "author country HU"
+        ],
+        "affiliation_examples": [
+          "Department of Fluid and Heat Engineering, University of Miskolc, 3515 Miskolc, Hungary",
+          "Institute of Physics and Electrical Engineering, University of Miskolc, 3515 Miskolc, Hungary",
+          "Mechanical Engineering Department, University of Technology—Iraq, Baghdad 10066, Iraq"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-98e644261667",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hungary?",
+      "evidence": {
+        "institution_id": "I172780181",
+        "institution_name": "University of the Punjab",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Hungary\"",
+          "author country HU"
+        ],
+        "affiliation_examples": [
+          "College of Earth and Environmental Sciences, University of the Punjab, Lahore, Pakistan",
+          "Department of Botany, University of Debrecen, Egyetem tér 1, 4032, Debrecen, Hungary"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dfc9b27cc8e7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hungary?",
+      "evidence": {
+        "institution_id": "I187531555",
+        "institution_name": "Lund University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Hungary\"",
+          "author country HU"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-aad12d7759e4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hungary?",
+      "evidence": {
+        "institution_id": "I205746353",
+        "institution_name": "University of Dhaka",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Hungary\"",
+          "author country HU"
+        ],
+        "affiliation_examples": [
+          "Department of Botany, University of Dhaka, Dhaka 1000, Bangladesh",
+          "Department of Ecology, University of Debrecen, Egyetem tér 1, 4032 Debrecen, Hungary",
+          "Department of Environmental Science and Management, North South University, Dhaka 1229, Bangladesh"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9280cd728fda",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hungary?",
+      "evidence": {
+        "institution_id": "I4210088087",
+        "institution_name": "Ingénierie des Agropolymères et Technologies Emergentes",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Hungary\"",
+          "author country HU"
+        ],
+        "affiliation_examples": [
+          "National Food Chain Safety Office , Hungary",
+          "UMR IATE - Ingénierie des Agro-polymères et Technologies Émergentes (Campus de la Gaillarde 2, place Pierre Viala 34 060 Montpellier Cédex 02 - FRANCE - France)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-87e59b1c2217",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hungary?",
+      "evidence": {
+        "institution_id": "I4210112040",
+        "institution_name": "National Research Institute of Astronomy and Geophysics",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Hungary\"",
+          "author country HU"
+        ],
+        "affiliation_examples": [
+          "Department of Physical and Environmental Geography, University of Szeged, Egyetem str. 2-6, 6722 Szeged, Hungary; National Research Institute of Astronomy and G"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ef2a6fc3a5f7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hungary?",
+      "evidence": {
+        "institution_id": "I4210148209",
+        "institution_name": "University of Bahri",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Hungary\"",
+          "author country HU"
+        ],
+        "affiliation_examples": [
+          "College of Petroleum Geology and Minerals, University of Bahri, Khartoum, Sudan",
+          "Department of Geology, University of Szeged, Szeged, Hungary",
+          "Faculty of Earth and Environmental Sciences and Engineering, University of Miskolc, Miskolc, Hungary"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9265cf573544",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hungary?",
+      "evidence": {
+        "institution_id": "I4387155854",
+        "institution_name": "Universitas Nahdlatul Ulama Surabaya",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Hungary\"",
+          "author country HU"
+        ],
+        "affiliation_examples": [
+          "1. Doctoral School of Management and Organizational Science, Faculty of Economic Science, Hungarian University of Agriculture and Life Science, Kaposvar 7400, H",
+          "2. Department of Public Health, Faculty of Health, Universitas Nahdlatul Ulama Surabaya, Surabaya 60237, Indonesia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7f643e984827",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hungary?",
+      "evidence": {
+        "institution_id": "I4405256587",
+        "institution_name": "Toyama Prefectural Environmental Science Research Center",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Hungary\"",
+          "author country HU"
+        ],
+        "affiliation_examples": [
+          "2Olivia Ltd,6050 Lajosmizse,Mizse 94,Hungary",
+          "Faculty of Animal Science, Kaposvár University, Guba S. str. 40, PO Box 16, H-7401 Kaposvár, Hungary",
+          "Olivia Ltd, 6050 Lajosmizse, Mizse 94, Hungary"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-92e18bec487c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hungary?",
+      "evidence": {
+        "institution_id": "I4405261011",
+        "institution_name": "Universitas Riau Indonesia",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Hungary\"",
+          "author country HU"
+        ],
+        "affiliation_examples": [
+          "Department of Management, Faculty of Business and Economics, Universitas Riau, Indonesia",
+          "Doctoral School of Economic and Regional Sciences, Hungarian University of Agriculture and Life Sciences, Hungary"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0fc6bd6fa06d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hungary?",
+      "evidence": {
+        "institution_id": "I44504214",
+        "institution_name": "Czech Technical University in Prague",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Hungary\"",
+          "author country HU"
+        ],
+        "affiliation_examples": [
+          "Department of Electronics Technology Faculty of Electrical Engineering and Informatics Budapest University of Technology and Economics Egry József u. 18 Budapes",
+          "Department of Electrotechnology Faculty of Electrical Engineering Czech Technical University in Prague Technická 2 Prague 16000 Czech Republic"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d51d440fc7ef",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hungary?",
+      "evidence": {
+        "institution_id": "I51601045",
+        "institution_name": "University of Bath",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Hungary\"",
+          "author country HU"
+        ],
+        "affiliation_examples": [
+          "Department of Applied Biotechnology and Food Science, Budapest University of Technology and Economics, Műegyetem rkp. 3, 1111, Budapest, Hungary",
+          "Department of Chemical Engineering, University of Bath, Claverton Down, Bath, BA2 7AY, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-839d8173e932",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hungary?",
+      "evidence": {
+        "institution_id": "I52357470",
+        "institution_name": "The Ohio State University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Hungary\"",
+          "author country HU"
+        ],
+        "affiliation_examples": [
+          "Department of Biophysics and Radiation Biology, Faculty of Medicine, Semmelweis University, Budapest, Hungary",
+          "Department of Food, Agricultural and Biological Engineering, College of Food, Agricultural, and Environmental Sciences, The Ohio State University, Wooster, OH,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3845d69ef8c5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hungary?",
+      "evidence": {
+        "institution_id": "I861853513",
+        "institution_name": "Sapienza University of Rome",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Hungary\"",
+          "author country HU"
+        ],
+        "affiliation_examples": [
+          "Corvinus Institute for Advanced Studies (CIAS), Corvinus University of Budapest, Hungary",
+          "Department of Economics and Law, Sapienza University of Rome, Italy"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-21500a7cbbb4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hungary?",
+      "evidence": {
+        "institution_id": "I92961808",
+        "institution_name": "Riau University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Hungary\"",
+          "author country HU"
+        ],
+        "affiliation_examples": [
+          "Department of Management, Faculty of Business and Economics, Universitas Riau, Indonesia",
+          "Doctoral School of Economic and Regional Sciences, Hungarian University of Agriculture and Life Sciences, Hungary"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1b9cff8de047",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hungary?",
+      "evidence": {
+        "institution_id": "I95674353",
+        "institution_name": "UCLouvain",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Hungary\"",
+          "author country HU"
+        ],
+        "affiliation_examples": [
+          "Institute of Condensed Matter and Nanosciences - Bio and Soft Matter, Louvain-la-Neuve, Belgium",
+          "MTA-SZTE Momentum Biocolloids Research Group, Department of Physical Chemistry and Materials Science, Interdisciplinary Centre of Excellence, Szeged, Hungary",
+          "University of Szeged, Szeged, Hungary"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b305e8664198",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hungary?",
+      "evidence": {
+        "institution_id": "I4210096155",
+        "institution_name": "Institute of Agricultural and Food Economics",
+        "works": 1,
+        "signals": [
+          "author country HU"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-de744cc5156b",
+      "kind": "institution_type",
+      "question": "Is this institution's type right?",
+      "evidence": {
+        "institution_id": "I4387152226",
+        "institution_name": "Hungarian Research Network",
+        "works": 9
+      },
+      "current_value": "other",
+      "options": [
+        "education",
+        "government",
+        "nonprofit",
+        "facility",
+        "company",
+        "healthcare",
+        "archive",
+        "other",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6965a2c3cb86",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2981859604",
+        "title": "Polimer hulladékok pirolízisével nyert szilárd maradékok további hasznosíthatósága",
+        "language": "hu"
+      },
+      "current_value": "language hu",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1f102cde444f",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3041591483",
+        "title": "A víztudományok szerepe a fenntarthatóságban",
+        "language": "hu"
+      },
+      "current_value": "language hu",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b09717df90f8",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7169504154",
+        "title": "Recenzió Szeberényi András – Bhgah Y. Adam – Er. Harish Sharma – Dhivya A. Plastic Recycling & Waste Management – JSR Publications, 2023 című könyvéhez",
+        "language": "hu"
+      },
+      "current_value": "language hu",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

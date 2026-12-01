@@ -1,0 +1,380 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T04:18:46Z",
+  "region": "macedonia",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 15,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 15,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-c0f1f4a3eb9e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Macedonia?",
+      "evidence": {
+        "institution_id": "I21370196",
+        "institution_name": "Aristotle University of Thessaloniki",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"Macedonia\""
+        ],
+        "affiliation_examples": [
+          "Department of Agriculture, School of Agricultural Sciences, University of Western Macedonia, Florina, Greece",
+          "Department of Harvesting and Technology of Forest Products, Faculty of Forestry and Natural Environment, Aristotle University of Thessaloniki, 54124 Thessalonik",
+          "Laboratory of Chemistry and Technology of Polymers and Dyes, Department of Chemistry, Aristotle University of Thessaloniki, GR-54124 Thessaloniki, Macedonia, Gr"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-723fc8e9d33c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Macedonia?",
+      "evidence": {
+        "institution_id": "I89506807",
+        "institution_name": "University of Western Macedonia",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"Macedonia\""
+        ],
+        "affiliation_examples": [
+          "Department of Agriculture, School of Agricultural Sciences, University of Western Macedonia, Florina, Greece",
+          "Department of Animal Science, Faculty of Agricultural Sciences, University of Western Macedonia, 53100 Florina, Greece",
+          "Department of Chemical Engineering, University of Western Macedonia, GR-50132 Kozani, Greece"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b8d69b805a49",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Macedonia?",
+      "evidence": {
+        "institution_id": "I4405257300",
+        "institution_name": "Hellenic Agricultural Organization - DIMITRA",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Macedonia\""
+        ],
+        "affiliation_examples": [
+          "Soil & Water Resources Institute, Hellenic Agricultural Organization ELGO- DIMITRA, 574 00, Sindos, Central Macedonia, Greece",
+          "Soil & Water Resources Institute, Hellenic Agricultural Organization ELGO-DIMITRA, Sindos, Central Macedonia 574 00, Greece"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b99bdc541438",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Macedonia?",
+      "evidence": {
+        "institution_id": "I149588736",
+        "institution_name": "Technological Educational Institute of Central Macedonia",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Macedonia\""
+        ],
+        "affiliation_examples": [
+          "Civil Engineering Department, Technological Educational Institute of Central Macedonia, Serres, Greece"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-009ff3e962db",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Macedonia?",
+      "evidence": {
+        "institution_id": "I169108374",
+        "institution_name": "University of the Basque Country",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Macedonia\"",
+          "author country MK"
+        ],
+        "affiliation_examples": [
+          "Department of Food Technology and Biotechnology, Faculty of Technology and Metallurgy, Ss Cyril and Methodius University in Skopje, Rugjer Boskovic 16, 1000 Sko",
+          "POLYMAT, Basque Center for Macromolecular Design and Engineering, University of the Basque Country UPV/EHU, Avenida de Tolosa 72, 20018 Donostia-San Sebastian,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1a80950fc8cc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Macedonia?",
+      "evidence": {
+        "institution_id": "I17389662",
+        "institution_name": "University of Nicosia",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Macedonia\""
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, University of Western Macedonia, GR-50132, Kozani, Greece",
+          "Department of Chemical Engineering, University of Western Macedonia, GR-50132, Kozani, Greece; School of Sciences and Engineering, University of Nicosia, 2417,",
+          "School of Sciences and Engineering, University of Nicosia, 2417, Nicosia, Cyprus"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ec693ba05bd2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Macedonia?",
+      "evidence": {
+        "institution_id": "I192756129",
+        "institution_name": "University of Macedonia",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Macedonia\""
+        ],
+        "affiliation_examples": [
+          "Applied Informatics, University of Macedonia, Thessaloniki, Greece"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-211c74b89c54",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Macedonia?",
+      "evidence": {
+        "institution_id": "I197347611",
+        "institution_name": "Korea University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Macedonia\"",
+          "author country MK"
+        ],
+        "affiliation_examples": [
+          "Department of Materials Science and Engineering, Korea University, Seoul, Republic of Korea",
+          "Faculty of Technology and Technical Sciences, University St. Kliment Ohridski-Bitola, Veles, North Macedonia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-17f5c6cd4b35",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Macedonia?",
+      "evidence": {
+        "institution_id": "I19990685",
+        "institution_name": "Academy of Sciences of Albania",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Macedonia\"",
+          "author country MK"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Faculty of Natural Sciences and Mathematics, University of Tetovo, Macedonia",
+          "Department of Chemistry, Faculty of Natural Sciences and Mathematics, University of Tetovo, Macedonia; Department of Materials Science and Engineering Missouri",
+          "Department of Materials Science and Engineering Missouri University of Science and Technology Rolla Missouri USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f435e7c3bbdb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Macedonia?",
+      "evidence": {
+        "institution_id": "I20382870",
+        "institution_name": "Missouri University of Science and Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Macedonia\"",
+          "author country MK"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Faculty of Natural Sciences and Mathematics, University of Tetovo, Macedonia",
+          "Department of Chemistry, Faculty of Natural Sciences and Mathematics, University of Tetovo, Macedonia; Department of Materials Science and Engineering Missouri",
+          "Department of Materials Science and Engineering Missouri University of Science and Technology Rolla Missouri USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a1c981f3a29c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Macedonia?",
+      "evidence": {
+        "institution_id": "I2799787213",
+        "institution_name": "Alma Mater Europaea",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Macedonia\"",
+          "author country MK"
+        ],
+        "affiliation_examples": [
+          "Alma Mater Europaea Campus College \"REZONANCA\", Prishtinë, Republic of Kosovo",
+          "Faculty of Natural and Technical Sciences, Goce Delcev University, Stip, Str. Krste Misirkov, 10A, 2000, Stip, North Macedonia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4067cc60d5ee",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Macedonia?",
+      "evidence": {
+        "institution_id": "I32597200",
+        "institution_name": "Ghent University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Macedonia\"",
+          "author country MK"
+        ],
+        "affiliation_examples": [
+          "Faculty of Economics and Business Administration, Ghent University, Ghent, Belgium",
+          "Faculty of Economics, Prilep, University St. Kliment Ohridski, Bitola, North Macedonia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c77259aa1f21",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Macedonia?",
+      "evidence": {
+        "institution_id": "I4210098496",
+        "institution_name": "Polymat",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Macedonia\"",
+          "author country MK"
+        ],
+        "affiliation_examples": [
+          "Department of Food Technology and Biotechnology, Faculty of Technology and Metallurgy, Ss Cyril and Methodius University in Skopje, Rugjer Boskovic 16, 1000 Sko",
+          "POLYMAT, Basque Center for Macromolecular Design and Engineering, University of the Basque Country UPV/EHU, Avenida de Tolosa 72, 20018 Donostia-San Sebastian,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7a8a812ac2d7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Macedonia?",
+      "evidence": {
+        "institution_id": "I4210131924",
+        "institution_name": "Hellenic Centre for Marine Research",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Macedonia\""
+        ],
+        "affiliation_examples": [
+          "Institute of Oceanography, Hellenic Centre for Marine Research, Heraklion, Greece",
+          "Institute of Oceanography, Hellenic Centre for Marine Research, Heraklion, Greece; University of Western Macedonia, School of Agricultural Sciences, Department",
+          "University of Western Macedonia, School of Agricultural Sciences, Department of Agriculture, Florina, Greece"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-aebc93d19005",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Macedonia?",
+      "evidence": {
+        "institution_id": "I58918642",
+        "institution_name": "Sofia University \"St. Kliment Ohridski\"",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Macedonia\""
+        ],
+        "affiliation_examples": [
+          "Faculty of Economics -Prilep, st. Prilepski Braniteli No.143, Prilep, Republic of North Macedonia,",
+          "Sofia University \"St. Kliment Ohridski\","
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

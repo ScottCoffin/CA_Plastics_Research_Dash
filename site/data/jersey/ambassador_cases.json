@@ -1,0 +1,1400 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T03:51:53Z",
+  "region": "jersey",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 59,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 59,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-ac1582e2d389",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jersey?",
+      "evidence": {
+        "institution_id": "I102322142",
+        "institution_name": "Rutgers, The State University of New Jersey",
+        "works": 178,
+        "signals": [
+          "affiliation mentions \"Jersey\""
+        ],
+        "affiliation_examples": [
+          ". Performing Organization Name and Address Center for Advanced Infrastructure and Transportation Rutgers , The State University of New Jersey , 100 Brett Road ,",
+          "Biochemistry and Microbiology, Rutgers, The State University of New Jersey, Piscataway, New Jersey",
+          "Bioenvironmental Engineering, Rutgers, The State University of New Jersey, Piscataway, New Jersey"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3aa2b97f3db4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jersey?",
+      "evidence": {
+        "institution_id": "I118118575",
+        "institution_name": "New Jersey Institute of Technology",
+        "works": 80,
+        "signals": [
+          "affiliation mentions \"Jersey\""
+        ],
+        "affiliation_examples": [
+          "Assoc. Prof., Dept. of Civ. and Envir. Engrg., New Jersey Inst. of Technol., University Heights, Newark, NJ 07102",
+          "BioSensor Materials for Advanced Research and Technology (BioSMART Center), Chemistry and Environmental Science Department, New Jersey Institute of Technology,",
+          "Center for Membrane Technologies, Otto H. York Department of Chemical and Materials Engineering, New Jersey Institute of Technology, Newark, NJ 07102, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-489bc765523c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jersey?",
+      "evidence": {
+        "institution_id": "I4210109165",
+        "institution_name": "Environmental and Occupational Health Sciences Institute",
+        "works": 30,
+        "signals": [
+          "affiliation mentions \"Jersey\""
+        ],
+        "affiliation_examples": [
+          "Center for Nanotechnology and Nanotoxicology, Department of Environmental Health, Harvard T. H. Chan School of Public Health, Boston, Massachusetts 02115, Unite",
+          "Department of Biochemistry and Microbiology, School of Environmental and Biological Sciences, Rutgers, The State University of New Jersey, New Brunswick, NJ",
+          "Department of Biochemistry and Microbiology, School of Environmental and Biological Sciences, Rutgers, The State University of New Jersey, New Brunswick, NJ, US"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e8541f3f71f0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jersey?",
+      "evidence": {
+        "institution_id": "I20089843",
+        "institution_name": "Princeton University",
+        "works": 22,
+        "signals": [
+          "affiliation mentions \"Jersey\""
+        ],
+        "affiliation_examples": [
+          ". Department of Chemistry and Chemical Biology, Cornell University, Ithaca, New York 14853, United States",
+          ". Department of Chemistry, Princeton University, Princeton, New Jersey 08544, USA",
+          ". Department of Chemistry, Princeton University, Princeton, New Jersey 08544, United States"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-568b8885aaa8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jersey?",
+      "evidence": {
+        "institution_id": "I205783295",
+        "institution_name": "Cornell University",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Jersey\""
+        ],
+        "affiliation_examples": [
+          ". Department of Chemistry and Chemical Biology, Cornell University, Ithaca, New York 14853, United States",
+          ". Department of Chemistry, Princeton University, Princeton, New Jersey 08544, United States",
+          "Department of Chemistry and Chemical Biology, Cornell University, Ithaca, New York 14853, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6cfbb37eaa6f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jersey?",
+      "evidence": {
+        "institution_id": "I25254941",
+        "institution_name": "Beijing Normal University",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Jersey\""
+        ],
+        "affiliation_examples": [
+          "John A. Reif, Jr. Department of Civil and Environmental Engineering, New Jersey Institute of Technology, Newark, NJ, 07102, USA",
+          "State Key Laboratory of Water Environment Simulation, School of Environment, Beijing Normal University, Beijing, 100875, PR China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cd5d3f676679",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jersey?",
+      "evidence": {
+        "institution_id": "I136199984",
+        "institution_name": "Harvard University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Jersey\""
+        ],
+        "affiliation_examples": [
+          "Center for Nanotechnology and Nanotoxicology, Department of Environmental Health, Harvard T. H. Chan School of Public Health, Boston, Massachusetts 02115, Unite",
+          "Department of Mechanical Engineering, Stevens Institute of Technology, Hoboken, New Jersey 07030, United States",
+          "Division of Engineering in Medicine, Department of Medicine, Brigham and Women’s Hospital, Harvard Medical School, Cambridge, Massachusetts 02139, United States"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9c3719348e82",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jersey?",
+      "evidence": {
+        "institution_id": "I108468826",
+        "institution_name": "Stevens Institute of Technology",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Jersey\""
+        ],
+        "affiliation_examples": [
+          "Center for Environmental Systems, Stevens Institute of Technology, Hoboken, New Jersey 07030, United States",
+          "Department of Mechanical Engineering, Stevens Institute of Technology, Hoboken, New Jersey 07030, United States",
+          "Division of Engineering in Medicine, Department of Medicine, Brigham and Women’s Hospital, Harvard Medical School, Cambridge, Massachusetts 02139, United States"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-54b6f0f91249",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jersey?",
+      "evidence": {
+        "institution_id": "I166088655",
+        "institution_name": "Montclair State University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Jersey\""
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry and Biochemistry, Montclair State University, New Jersey, 07043, USA",
+          "Department of Hospitality and Tourism, Feliciano School of Business, Montclair State University, Montclair, New Jersey, United States",
+          "Department of Political Science & Law, Montclair State University, New Jersey, Montclair, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c57862e62496",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jersey?",
+      "evidence": {
+        "institution_id": "I923382979",
+        "institution_name": "ExxonMobil (United States)",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Jersey\""
+        ],
+        "affiliation_examples": [
+          "Corporate Research Laboratory, Exxon Research and Engineering Co., Route 22 East, Clinton Township, Annandale, New Jersey, 08801, USA",
+          "ExxonMobil Biomedical Sciences, Annandale, New Jersey, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1b00caa9e599",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jersey?",
+      "evidence": {
+        "institution_id": "I99065089",
+        "institution_name": "Tsinghua University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Jersey\""
+        ],
+        "affiliation_examples": [
+          "John A. Reif, Jr. Department of Civil and Environmental Engineering, New Jersey Institute of Technology, Newark, NJ 07102, USA",
+          "John A. Reif, Jr. Department of Civil and Environmental Engineering, New Jersey Institute of Technology, Newark, NJ 07102, USA; Shenzhen Environmental Science a",
+          "John A. Reif, Jr. Department of Civil and Environmental Engineering, New Jersey Institute of Technology, Newark, NJ, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-52f02c25b329",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jersey?",
+      "evidence": {
+        "institution_id": "I103635307",
+        "institution_name": "University of California, Riverside",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Jersey\""
+        ],
+        "affiliation_examples": [
+          "Center for Nanotechnology and Nanotoxicology, Department of Environmental Health, Harvard T. H. Chan School of Public Health, Boston, Massachusetts 02115, Unite",
+          "Environmental Toxicology Graduate Program, University of California, Riverside, California 92521, United States",
+          "Nanoscience and Advanced Materials Center, Environmental and Occupational Health Sciences Institute (EOHSI) and School of Public Health, Rutgers University, Pis"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c2592d531b9a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jersey?",
+      "evidence": {
+        "institution_id": "I106745318",
+        "institution_name": "NOAA National Marine Fisheries Service",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Jersey\""
+        ],
+        "affiliation_examples": [
+          "Department of Biochemistry and Microbiology, School of Environmental and Biological Sciences, Rutgers, The State University of New Jersey, New Brunswick, NJ",
+          "Department of Biochemistry and Microbiology, School of Environmental and Biological Sciences, Rutgers, The State University of New Jersey, New Brunswick, NJ, US",
+          "Department of Environmental Sciences, School of Environmental and Biological Sciences, Rutgers, The State University of New Jersey, New Brunswick, NJ"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9444bb7054da",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jersey?",
+      "evidence": {
+        "institution_id": "I1308126019",
+        "institution_name": "National Oceanic and Atmospheric Administration",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Jersey\""
+        ],
+        "affiliation_examples": [
+          "Department of Biochemistry and Microbiology, School of Environmental and Biological Sciences, Rutgers, The State University of New Jersey, New Brunswick, NJ, US",
+          "Department of Environmental Sciences, School of Environmental and Biological Sciences, Rutgers, The State University of New Jersey, New Brunswick, NJ, USA",
+          "Environmental and Occupational Health Sciences Institute, Rutgers, The State University of New Jersey, Piscataway, NJ, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a44303b80d5b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jersey?",
+      "evidence": {
+        "institution_id": "I185261750",
+        "institution_name": "University of Toronto",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Jersey\""
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Sciences, Rutgers University (New Brunswick, New Jersey USA - United States)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-84b76bc411e5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jersey?",
+      "evidence": {
+        "institution_id": "I4402554120",
+        "institution_name": "Rutgers New Jersey Medical School",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Jersey\""
+        ],
+        "affiliation_examples": [
+          "Department of Anatomy, Cell Biology and Injury Sciences, University of Medicine and Dentistry of New Jersey, New Jersey Medical School, Newark 07103",
+          "Department of Anatomy, New Jersey Medical School, Newark, New Jersey 07103, USA",
+          "Department of Biological Sciences, Rutgers University, Newark, New Jersey 07102. USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-229acb5f47b6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jersey?",
+      "evidence": {
+        "institution_id": "I44265643",
+        "institution_name": "Rowan University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Jersey\""
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, Henry M. Rowan College of Engineering, New Jersey, United States",
+          "Department of Civil and Environmental Engineering, Rowan University, 201 Mullica Hill Road, Glassboro, New Jersey 08028, United States",
+          "Rowan University Glassboro, New Jersey, United States"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-aae2b033eaad",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jersey?",
+      "evidence": {
+        "institution_id": "I1302368450",
+        "institution_name": "Environmental Protection Agency",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Jersey\""
+        ],
+        "affiliation_examples": [
+          "Office of Superfund and Emergency Management US Environmental Protection Agency, , Edison, New Jersey, United States"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-34631145ae75",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jersey?",
+      "evidence": {
+        "institution_id": "I157725225",
+        "institution_name": "University of Illinois Urbana-Champaign",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Jersey\""
+        ],
+        "affiliation_examples": [
+          "DOE Center for Advanced Bioenergy and Bioproducts Innovation (CABBI), University of Illinois Urbana-Champaign, 1206 W. Gregory Drive, Urbana, Illinois 61801, Un",
+          "Department of Civil and Environmental Engineering, Rutgers, The State University of New Jersey, 500 Bartholomew Rd, Piscataway, New Jersey 08854, United States"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-467a20a7b9ab",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jersey?",
+      "evidence": {
+        "institution_id": "I2800360820",
+        "institution_name": "Delaware River Basin Commission",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Jersey\""
+        ],
+        "affiliation_examples": [
+          "Delaware River Basin Commission (DRBC), West Trenton, New Jersey, USA",
+          "Delaware River Basin Commission, Trenton, New Jersey 08628, United States",
+          "Delaware River Basin Commission, Trenton, New Jersey, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b2ce08de80b3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jersey?",
+      "evidence": {
+        "institution_id": "I4210090489",
+        "institution_name": "State Key Laboratory of Pollution Control and Resource Reuse",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Jersey\""
+        ],
+        "affiliation_examples": [
+          "John A. Reif, Jr. Department of Civil and Environmental Engineering, New Jersey Institute of Technology, Newark, NJ, USA",
+          "State Key Laboratory of Pollution Control and Resource Reuse, College of Environmental Science and Engineering, Tongji University, Shanghai, China",
+          "State Key Laboratory of Pollution Control and Resource Reuse, College of Environmental Science and Engineering, Tongji University, Shanghai, China; John A. Reif"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4892e8975856",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jersey?",
+      "evidence": {
+        "institution_id": "I102252114",
+        "institution_name": "New Jersey Department of Environmental Protection",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Jersey\""
+        ],
+        "affiliation_examples": [
+          "Division of Science and Research, New Jersey Department of Environmental Protection Trenton New Jersey USA",
+          "New Jersey Department of Environmental Protection, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b40b082cdd65",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jersey?",
+      "evidence": {
+        "institution_id": "I116953780",
+        "institution_name": "Tongji University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Jersey\""
+        ],
+        "affiliation_examples": [
+          "Department of Earth and Environmental Science, Meadowlands Environmental Research Institute, Rutgers University Newark, Lyndhurst 07071, New Jersey United State",
+          "John A. Reif, Jr. Department of Civil and Environmental Engineering, New Jersey Institute of Technology, Newark 07102, New Jersey United States",
+          "John A. Reif, Jr. Department of Civil and Environmental Engineering, New Jersey Institute of Technology, Newark, NJ, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9d5e7d2dbf41",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jersey?",
+      "evidence": {
+        "institution_id": "I127328727",
+        "institution_name": "William Paterson University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Jersey\""
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Science, William Paterson University of New Jersey, 300 Pompton Road, Wayne, NJ 07470"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-09b1d3f2dd42",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jersey?",
+      "evidence": {
+        "institution_id": "I1283103587",
+        "institution_name": "AT&T (United States)",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Jersey\""
+        ],
+        "affiliation_examples": [
+          "Manufacturing Systems Engineering Department at the AT&T Bell Laboratories Engineering Research Center, located in Princeton, New Jersey",
+          "Small Business Systems Hardware Design Department at AT&T Bell Laboratories in Middletown, New Jersey",
+          "Wireless Communications Development Department at AT&T Global Business Communications Systems in Middletown, New Jersey"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-171cd55d0cd7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jersey?",
+      "evidence": {
+        "institution_id": "I1283280774",
+        "institution_name": "Brigham and Women's Hospital",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Jersey\""
+        ],
+        "affiliation_examples": [
+          "Department of Mechanical Engineering, Stevens Institute of Technology, Hoboken, New Jersey 07030, United States",
+          "Division of Engineering in Medicine, Department of Medicine, Brigham and Women’s Hospital, Harvard Medical School, Cambridge, Massachusetts 02139, United States"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-504c05b5afbc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jersey?",
+      "evidence": {
+        "institution_id": "I130769515",
+        "institution_name": "Pennsylvania State University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Jersey\""
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Eberly College of Science, Penn State University, State College, PA, USA",
+          "Department of Chemistry, Rutgers, The State University of New Jersey, Camden, NJ, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-82a6fd211d64",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jersey?",
+      "evidence": {
+        "institution_id": "I193662353",
+        "institution_name": "Utrecht University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Jersey\""
+        ],
+        "affiliation_examples": [
+          "Rutgers, The State University of New Jersey, USA",
+          "Universiteit Utrecht, Netherlands;s"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-66d9558bd7e1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jersey?",
+      "evidence": {
+        "institution_id": "I21193070",
+        "institution_name": "Beijing Jiaotong University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Jersey\""
+        ],
+        "affiliation_examples": [
+          "Department of Municipal and Environmental Engineering, School of Civil Engineering, Beijing Jiaotong University, Beijing 100044, People's Republic of China",
+          "John A. Reif, Jr. Department of Civil and Environmental Engineering, New Jersey Institute of Technology, Newark, NJ 07102, USA",
+          "John A. Reif, Jr. Department of Civil and Environmental Engineering, New Jersey Institute of Technology, Newark, NJ 07102, USA; Department of Municipal and Envi"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a3f2867dbe78",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jersey?",
+      "evidence": {
+        "institution_id": "I4210114105",
+        "institution_name": "Tsinghua–Berkeley Shenzhen Institute",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Jersey\""
+        ],
+        "affiliation_examples": [
+          "John A. Reif, Jr. Department of Civil and Environmental Engineering, New Jersey Institute of Technology, Newark, NJ 07102, USA",
+          "John A. Reif, Jr. Department of Civil and Environmental Engineering, New Jersey Institute of Technology, Newark, NJ 07102, USA; Shenzhen Environmental Science a",
+          "John A. Reif, Jr. Department of Civil and Environmental Engineering, New Jersey Institute of Technology, Newark, NJ, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cf5827515561",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jersey?",
+      "evidence": {
+        "institution_id": "I4210121297",
+        "institution_name": "NOAA National Marine Fisheries Service Northeast Fisheries Science Center",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Jersey\""
+        ],
+        "affiliation_examples": [
+          "NOAA Fisheries, NEFSC, James J. Howard Marine Sciences Laboratory at Sandy Hook, Highlands, New Jersey 07732, United States"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2c81a5a7cd40",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jersey?",
+      "evidence": {
+        "institution_id": "I4390039325",
+        "institution_name": "Rutgers Cancer Institute",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Jersey\""
+        ],
+        "affiliation_examples": [
+          "New Jersey Medical School, Cancer Institute of New Jersey, Rutgers University, Newark, NJ 07103, USA",
+          "Rutgers Cancer Institute of New Jersey , New Brunswick, NJ 08901, USA",
+          "School of Environmental and Biological Sciences, Rutgers the State University of New Jersey , New Brunswick, NJ 08901, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bbd5b3f0c2d3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jersey?",
+      "evidence": {
+        "institution_id": "I4391768061",
+        "institution_name": "State Key Laboratory of Estuarine and Coastal Research",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Jersey\""
+        ],
+        "affiliation_examples": [
+          "College of Mechanical and Electrical Engineering, Shihezi University, Xinjiang 832003, China",
+          "Department of Biochemistry and Microbiology, School of Environmental and Biological Sciences, Rutgers, The State University of New Jersey, 76 Lipman Drive, New",
+          "State Key Laboratory of Estuarine and Coastal Research, East China Normal University, Shanghai 200062, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bb2f769c1bec",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jersey?",
+      "evidence": {
+        "institution_id": "I4405275782",
+        "institution_name": "Polymer Processing Institute",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Jersey\""
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, New Jersey Institute of Technology, Newark, NJ 07102",
+          "Polymer Processing Institute and Multi-lifecycle Engineering Research Center, GITC Building, Suite 3901, New Jersey Institute of Technology, Newark, New Jersey",
+          "Polymer Processing Institute, Castle Point on the Hudson, Hoboken, New Jersey 07030"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f38db5dde5fc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jersey?",
+      "evidence": {
+        "institution_id": "I4405286694",
+        "institution_name": "University of Medicine and Dentistry of New Jersey",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Jersey\""
+        ],
+        "affiliation_examples": [
+          "Department of Anatomy, Cell Biology and Injury Sciences, University of Medicine and Dentistry of New Jersey, New Jersey Medical School, Newark 07103",
+          "Department of Anatomy, University of Medicine and Dentistry of New Jersey, Newark 07103",
+          "Department of Anatomy, University of Medicine and Dentistry of New Jersey, Newark, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-993c9fbbd337",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jersey?",
+      "evidence": {
+        "institution_id": "I59553526",
+        "institution_name": "Stony Brook University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Jersey\""
+        ],
+        "affiliation_examples": [
+          "New York State Center for Clean Water Technology, Stony Brook University, Stony Brook, NY, 11794, USA; Department of Civil & Environmental Engineering, New Jers"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c225065fe62b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jersey?",
+      "evidence": {
+        "institution_id": "I66867065",
+        "institution_name": "East China Normal University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Jersey\""
+        ],
+        "affiliation_examples": [
+          "College of Mechanical and Electrical Engineering, Shihezi University, Xinjiang 832003, China",
+          "Department of Biochemistry and Microbiology, School of Environmental and Biological Sciences, Rutgers, The State University of New Jersey, 76 Lipman Drive, New",
+          "State Key Laboratory of Estuarine and Coastal Research, East China Normal University, Shanghai 200062, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1182a4d0c0f6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jersey?",
+      "evidence": {
+        "institution_id": "I82284825",
+        "institution_name": "Cranfield University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Jersey\""
+        ],
+        "affiliation_examples": [
+          "Cranfield School of Management (Cranfield, UK)",
+          "Institute of Global Entrepreneur at the Jacobs School of Engineering and the Rady School of Management, University of California, San Diego (San Diego, CA)",
+          "Institute of Global Entrepreneur at the Jacobs School of Engineering and the Rady School of Management, University of California, San Diego (San Diego, CA); Cra"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-271f371abf6d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jersey?",
+      "evidence": {
+        "institution_id": "I91216915",
+        "institution_name": "Mauritian Wildlife Foundation",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Jersey\"",
+          "author country JE"
+        ],
+        "affiliation_examples": [
+          "Durrell Wildlife Conservation Trust, Les Augrès Manor, Trinity, Jersey Channel Islands, UK",
+          "Durrell Wildlife Conservation Trust, Les Augrès Manor, Trinity, Jersey Channel Islands, UK; Mauritian Wildlife Foundation, Grannum Road, Vacoas, Mauritius",
+          "Durrell Wildlife Conservation Trust, Trinity, Jersey"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5b57599e6bb6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jersey?",
+      "evidence": {
+        "institution_id": "I96749437",
+        "institution_name": "Texas A&M University – Corpus Christi",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Jersey\""
+        ],
+        "affiliation_examples": [
+          "Delaware River Basin Commission, Trenton, New Jersey 08628, United States",
+          "Delaware River Basin Commission, Trenton, New Jersey, USA",
+          "Delaware River Basin Commission, Trenton, United States"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d09217f8e028",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jersey?",
+      "evidence": {
+        "institution_id": "I102208913",
+        "institution_name": "Shihezi University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Jersey\""
+        ],
+        "affiliation_examples": [
+          "College of Mechanical and Electrical Engineering, Shihezi University, Xinjiang 832003, China",
+          "Department of Biochemistry and Microbiology, School of Environmental and Biological Sciences, Rutgers, The State University of New Jersey, 76 Lipman Drive, New",
+          "State Key Laboratory of Estuarine and Coastal Research, East China Normal University, Shanghai 200062, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ad16b4f59936",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jersey?",
+      "evidence": {
+        "institution_id": "I12524447",
+        "institution_name": "Seton Hall University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Jersey\""
+        ],
+        "affiliation_examples": [
+          "Seton Hall University Department of Communication, Media and the Arts, , South Orange, New Jersey, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8a763bd8334a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jersey?",
+      "evidence": {
+        "institution_id": "I1281614193",
+        "institution_name": "Holy Name Medical Center",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Jersey\""
+        ],
+        "affiliation_examples": [
+          "Department of Medicine , Holy Name Medical Center , New Jersey , USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7082eb549ab4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jersey?",
+      "evidence": {
+        "institution_id": "I1290999821",
+        "institution_name": "New Jersey Department of Transportation",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Jersey\""
+        ],
+        "affiliation_examples": [
+          "Bureau of Construction Services and Materials, New Jersey Department of Transportation, 1 Executive Campus, Cherry Hill, NJ 08002, United States"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c0fc31b1a999",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jersey?",
+      "evidence": {
+        "institution_id": "I129975664",
+        "institution_name": "Albert Einstein College of Medicine",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Jersey\""
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Sciences, School of Environmental and Biological Sciences, Rutgers, the State University of New Jersey, New Brunswick, NJ, USA",
+          "Department of Systems and Computational Biology, Albert Einstein College of Medicine, Bronx, NY, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-645d2b0c7944",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jersey?",
+      "evidence": {
+        "institution_id": "I138216421",
+        "institution_name": "Eastern Michigan University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Jersey\""
+        ],
+        "affiliation_examples": [
+          "Eastern Michigan University, College of Technology, Polymers and Coatings Technology, Ypsilanti, MI, United States",
+          "Rutgers, The State University of New Jersey, Global Food Technology and Innovation, New Brunswick, NJ, United States"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1ccb32b0cf7c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jersey?",
+      "evidence": {
+        "institution_id": "I171851574",
+        "institution_name": "Ramapo College",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Jersey\""
+        ],
+        "affiliation_examples": [
+          "Management Convening Group, Anisfield School of Business, Ramapo College of New Jersey, Mahwah, NJ 07430, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-466c575a88ec",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jersey?",
+      "evidence": {
+        "institution_id": "I201448701",
+        "institution_name": "University of Washington",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Jersey\""
+        ],
+        "affiliation_examples": [
+          "Department of Mechanical Engineering , University of Washington , Seattle , Washington , USA",
+          "Department of Mechanical and Aerospace Engineering , Princeton University , Princeton , New Jersey , USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e3c94f023d3d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jersey?",
+      "evidence": {
+        "institution_id": "I21250087",
+        "institution_name": "Charles University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Jersey\""
+        ],
+        "affiliation_examples": [
+          "Department of Marine and Coastal Sciences, School of Environmental and Biological Sciences, Rutgers, The State University of New Jersey, 71 Dudley Road, New Bru",
+          "Department of Zoology, Faculty of Science, Charles University, Prague 128 00, Czech Republic"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a5b8efc60a07",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jersey?",
+      "evidence": {
+        "institution_id": "I2799617873",
+        "institution_name": "American Society of Civil Engineers",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Jersey\""
+        ],
+        "affiliation_examples": [
+          "Assoc. Prof., Dept. of Civ. and Envir. Engrg., New Jersey Inst. of Technol., University Heights, Newark, NJ 07102",
+          "Grad. Res. Asst., Dept. of Civ. and Envir. Engrg., New Jersey Inst. of Technol., University Heights, Newark, NJ",
+          "P.E., Associate Member, ASCE"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6c02edc7743f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jersey?",
+      "evidence": {
+        "institution_id": "I3019562804",
+        "institution_name": "BASF (United States)",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Jersey\""
+        ],
+        "affiliation_examples": [
+          "BASF, Florham Park, New Jersey"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dcd51a8e08df",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jersey?",
+      "evidence": {
+        "institution_id": "I32907511",
+        "institution_name": "Fairleigh Dickinson University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Jersey\""
+        ],
+        "affiliation_examples": [
+          "The authors are with the Physics Department, Fairleigh Dickinson University, Teaneck, New Jersey 07666"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-632b48bc96af",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jersey?",
+      "evidence": {
+        "institution_id": "I36258959",
+        "institution_name": "University of California San Diego",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Jersey\""
+        ],
+        "affiliation_examples": [
+          "Cranfield School of Management (Cranfield, UK)",
+          "Institute of Global Entrepreneur at the Jacobs School of Engineering and the Rady School of Management, University of California, San Diego (San Diego, CA)",
+          "Institute of Global Entrepreneur at the Jacobs School of Engineering and the Rady School of Management, University of California, San Diego (San Diego, CA); Cra"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-629d611e4538",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jersey?",
+      "evidence": {
+        "institution_id": "I4210105249",
+        "institution_name": "Firmenich (United States)",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Jersey\""
+        ],
+        "affiliation_examples": [
+          "R&D Division, Firmenich Inc., Plainsboro, New Jersey 08536, United States"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-314833fe04e4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jersey?",
+      "evidence": {
+        "institution_id": "I4405266959",
+        "institution_name": "ICON PLC (Ireland)",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Jersey\""
+        ],
+        "affiliation_examples": [
+          "ICON Clinical Research",
+          "Oxford Outcomes, Inc., Morristown, New Jersey, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5f2dab586f2e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jersey?",
+      "evidence": {
+        "institution_id": "I4405269111",
+        "institution_name": "International Seafood Sustainability Foundation",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Jersey\""
+        ],
+        "affiliation_examples": [
+          "International Seafood Sustainability Foundation (ISSF), 601 New Jersey Ave NW, Suite 220, Washington, DC, 20001, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ba3dfe5c2413",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jersey?",
+      "evidence": {
+        "institution_id": "I4405270091",
+        "institution_name": "Center for Advanced Bioenergy and Bioproducts Innovation",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Jersey\""
+        ],
+        "affiliation_examples": [
+          "DOE Center for Advanced Bioenergy and Bioproducts Innovation (CABBI), University of Illinois Urbana-Champaign, 1206 W. Gregory Drive, Urbana, Illinois 61801, Un",
+          "Department of Civil and Environmental Engineering, Rutgers, The State University of New Jersey, 500 Bartholomew Rd, Piscataway, New Jersey 08854, United States"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0be7e2607ad6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jersey?",
+      "evidence": {
+        "institution_id": "I64281891",
+        "institution_name": "The College of New Jersey",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Jersey\""
+        ],
+        "affiliation_examples": [
+          "Chemistry Department, The College of New Jersey, Ewing, NJ 08628, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6053b96be080",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jersey?",
+      "evidence": {
+        "institution_id": "I66514158",
+        "institution_name": "Hacettepe University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Jersey\""
+        ],
+        "affiliation_examples": [
+          "Center for Membrane Technologies, Otto H. York Department of Chemical and Materials Engineering, New Jersey Institute of Technology, Newark, NJ 07102, USA",
+          "Department of Environmental Engineering, Hacettepe University, 06800 Ankara, Turkey",
+          "Graduate School of Science and Engineering, Hacettepe University, 06800 Ankara, Turkey"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

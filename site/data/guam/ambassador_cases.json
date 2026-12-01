@@ -1,0 +1,72 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T03:09:29Z",
+  "region": "guam",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 2,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 2,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-57300bc06e3f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Guam?",
+      "evidence": {
+        "institution_id": "I72951846",
+        "institution_name": "Washington State University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Guam\"",
+          "author country GU"
+        ],
+        "affiliation_examples": [
+          "College of Natural and Applied Sciences, University of Guam, 303 University Dive, UOG Station, Mangilao, GU 96913",
+          "Paul G. Allen School for Global Animal Health Allen Center, Washington State University, P.O. Box 647090, 1155 College Avenue, Pullman, WA 99164"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1d80e514dd4b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Guam?",
+      "evidence": {
+        "institution_id": "I901983671",
+        "institution_name": "The Chicago School",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Guam\"",
+          "author country GU"
+        ],
+        "affiliation_examples": [
+          "Division of Natural Sciences, University of Guam, Mangilao 96923, Guam",
+          "Illinois College of Osteopathic Medicine (IllinoisCOM), The Chicago School, Chicago, IL 60661, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

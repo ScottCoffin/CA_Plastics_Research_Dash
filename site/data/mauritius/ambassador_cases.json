@@ -1,0 +1,259 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T04:35:49Z",
+  "region": "mauritius",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 10,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 10,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-750184f4f1ff",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mauritius?",
+      "evidence": {
+        "institution_id": "I1294671590",
+        "institution_name": "Centre National de la Recherche Scientifique",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Mauritius\""
+        ],
+        "affiliation_examples": [
+          "IOC, Indian Ocean Commission, Blue Tower, Rue de l'Institut, Ebène, Mauritius",
+          "UMR MARBEC, Univ Montpellier, CNRS, Ifremer, IRD, Sète, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-19462f412050",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mauritius?",
+      "evidence": {
+        "institution_id": "I132121772",
+        "institution_name": "Durrell Wildlife Conservation Trust",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Mauritius\"",
+          "author country MU"
+        ],
+        "affiliation_examples": [
+          "Durrell Wildlife Conservation Trust, Les Augrès Manor, Trinity, Jersey Channel Islands, UK",
+          "Durrell Wildlife Conservation Trust, Les Augrès Manor, Trinity, Jersey Channel Islands, UK; Mauritian Wildlife Foundation, Grannum Road, Vacoas, Mauritius",
+          "Durrell Wildlife Conservation Trust, Trinity, Jersey"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-55b888ea5e5c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mauritius?",
+      "evidence": {
+        "institution_id": "I205349734",
+        "institution_name": "Hokkaido University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Mauritius\"",
+          "author country MU"
+        ],
+        "affiliation_examples": [
+          "Department of Agricultural and Food Science, Faculty of Agriculture University of Mauritius Réduit Mauritius",
+          "Department of Agricultural and Food science, Faculty of Agriculture, University of Mauritius, Réduit, 80837, Mauritius",
+          "EcoMode Society Mont‐Ida Mauritius"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b8cc78255108",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mauritius?",
+      "evidence": {
+        "institution_id": "I4210166444",
+        "institution_name": "Institut de Recherche pour le Développement",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Mauritius\""
+        ],
+        "affiliation_examples": [
+          "IOC, Indian Ocean Commission, Blue Tower, Rue de l'Institut, Ebène, Mauritius",
+          "UMR MARBEC, Univ Montpellier, CNRS, Ifremer, IRD, Sète, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d2393e599268",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mauritius?",
+      "evidence": {
+        "institution_id": "I1328775524",
+        "institution_name": "Zhejiang Sci-Tech University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mauritius\""
+        ],
+        "affiliation_examples": [
+          "Institute of Smart Biomaterials, School of Materials Science and Engineering, Zhejiang Sci-Tech University, Hangzhou 310018, Zhejiang, China",
+          "Zhejiang-Mauritius Joint Research Center for Biomaterials and Tissue Engineering, Zhejiang Sci-Tech University, Hangzhou 310018, Zhejiang, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b54b90bc4ee9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mauritius?",
+      "evidence": {
+        "institution_id": "I154202486",
+        "institution_name": "Ifremer",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mauritius\""
+        ],
+        "affiliation_examples": [
+          "IOC, Indian Ocean Commission, Blue Tower, Rue de l'Institut, Ebène, Mauritius",
+          "UMR MARBEC, Univ Montpellier, CNRS, Ifremer, IRD, Sète, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ad213479a26a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mauritius?",
+      "evidence": {
+        "institution_id": "I168879160",
+        "institution_name": "Zhejiang University of Science and Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mauritius\""
+        ],
+        "affiliation_examples": [
+          "Institute of Smart Biomaterials, School of Materials Science and Engineering, Zhejiang Sci-Tech University, Hangzhou 310018, Zhejiang, China",
+          "Zhejiang-Mauritius Joint Research Center for Biomaterials and Tissue Engineering, Zhejiang Sci-Tech University, Hangzhou 310018, Zhejiang, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d7de3b15a9a8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mauritius?",
+      "evidence": {
+        "institution_id": "I193775966",
+        "institution_name": "Yonsei University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mauritius\"",
+          "author country MU"
+        ],
+        "affiliation_examples": [
+          "School of Civil and Environmental Engineering, Yonsei University, Seoul, South Korea",
+          "University of Mauritius Department of Chemical and Environmental Engineering, Reduit, Mauritius"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-30fcee78d98a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mauritius?",
+      "evidence": {
+        "institution_id": "I19894307",
+        "institution_name": "Université de Montpellier",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mauritius\""
+        ],
+        "affiliation_examples": [
+          "IOC, Indian Ocean Commission, Blue Tower, Rue de l'Institut, Ebène, Mauritius",
+          "UMR MARBEC, Univ Montpellier, CNRS, Ifremer, IRD, Sète, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-aba76faf859a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mauritius?",
+      "evidence": {
+        "institution_id": "I4210149887",
+        "institution_name": "Marine Biodiversity Exploitation and Conservation",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mauritius\""
+        ],
+        "affiliation_examples": [
+          "IOC, Indian Ocean Commission, Blue Tower, Rue de l'Institut, Ebène, Mauritius",
+          "UMR MARBEC, Univ Montpellier, CNRS, Ifremer, IRD, Sète, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

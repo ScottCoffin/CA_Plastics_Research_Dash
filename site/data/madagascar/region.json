@@ -1,0 +1,576 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "madagascar",
+  "name": "Madagascar",
+  "iso": "MG",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 14,
+    "first_year": 2017,
+    "last_complete_year": 2025,
+    "works_with_pmid": 6
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1971,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1972,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1973,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1974,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1975,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1976,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1977,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1978,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1979,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1980,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1981,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1982,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1983,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1984,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1985,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1986,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1987,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1988,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1989,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1990,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1991,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1992,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1993,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1994,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1995,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1996,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1997,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1998,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1999,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2000,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2001,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2002,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2003,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2004,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2005,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2006,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2007,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2008,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2009,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2010,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2011,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2012,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2013,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2014,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2015,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2016,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2017,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2018,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2019,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2020,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2021,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2022,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2023,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2024,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2025,
+      "count": 5,
+      "partial": false
+    },
+    {
+      "year": 2026,
+      "count": 3,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 7
+    },
+    {
+      "id": "T10389",
+      "name": "Polymer crystallization and properties",
+      "count": 1
+    },
+    {
+      "id": "T10419",
+      "name": "Pharmaceutical and Antibiotic Environmental Impacts",
+      "count": 1
+    },
+    {
+      "id": "T10435",
+      "name": "Environmental Impact and Sustainability",
+      "count": 1
+    },
+    {
+      "id": "T10539",
+      "name": "Sustainable Supply Chain Management",
+      "count": 1
+    },
+    {
+      "id": "T10661",
+      "name": "biodegradable polymer synthesis and properties",
+      "count": 1
+    },
+    {
+      "id": "T10898",
+      "name": "Pro-Environmental Behavior and Attitudes",
+      "count": 1
+    },
+    {
+      "id": "T11672",
+      "name": "Recycling and utilization of industrial and municipal waste in materials production",
+      "count": 1
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I137724175",
+      "name": "University of Antananarivo",
+      "ror": "https://ror.org/02w4gwv87",
+      "type": "education",
+      "works": 7
+    },
+    {
+      "id": "I3132291312",
+      "name": "University of Toliara",
+      "ror": "https://ror.org/03g407536",
+      "type": "education",
+      "works": 4
+    },
+    {
+      "id": "I4210133373",
+      "name": "Institut Pasteur de Madagascar",
+      "ror": "https://ror.org/03fkjvy27",
+      "type": "nonprofit",
+      "works": 3
+    },
+    {
+      "id": "I4210098410",
+      "name": "Centre National de Recherches sur l'Environnement",
+      "ror": "https://ror.org/00zy1vd16",
+      "type": "government",
+      "works": 2
+    },
+    {
+      "id": "I3130315128",
+      "name": "University of Toamasina",
+      "ror": "https://ror.org/03vr42a56",
+      "type": "education",
+      "works": 1
+    },
+    {
+      "id": "I4210087116",
+      "name": "Institut Supérieur de la Communication, des Affaires et du Management",
+      "ror": "https://ror.org/001v8xr05",
+      "type": "education",
+      "works": 1
+    },
+    {
+      "id": "I4210104797",
+      "name": "Université de Fianarantsoa",
+      "ror": "https://ror.org/01emdt307",
+      "type": "education",
+      "works": 1
+    },
+    {
+      "id": "I4405253376",
+      "name": "Unité de Recherche en Génie des Procédés et en Génie de l’Environnement",
+      "ror": "https://ror.org/00kpjh567",
+      "type": "education",
+      "works": 1
+    },
+    {
+      "id": "I4405261264",
+      "name": "École supérieure polytechnique d'Antananarivo",
+      "ror": "https://ror.org/0513dj221",
+      "type": "education",
+      "works": 1
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5037681392",
+      "name": "Thierry Lavitra",
+      "works": 2
+    },
+    {
+      "id": "A5048284744",
+      "name": "Tania Crucitti",
+      "works": 2
+    },
+    {
+      "id": "A5055980745",
+      "name": "Gildas Todinanahary",
+      "works": 2
+    },
+    {
+      "id": "A5066222157",
+      "name": "Yves Jean Michel Mong",
+      "works": 2
+    },
+    {
+      "id": "A5068609179",
+      "name": "Ranjana Randrianarivo",
+      "works": 2
+    },
+    {
+      "id": "A5070524179",
+      "name": "Lovasoa Rina Raharinaivo",
+      "works": 2
+    },
+    {
+      "id": "A5089629971",
+      "name": "Andry Ny Aina Rabezanahary",
+      "works": 2
+    },
+    {
+      "id": "A5098043816",
+      "name": "Irène Rasoamananto",
+      "works": 2
+    },
+    {
+      "id": "A5104678629",
+      "name": "Tiandrainy Gédice Fernand Maherizo",
+      "works": 2
+    },
+    {
+      "id": "A5001021660",
+      "name": "Tsiorimalala Rabarison",
+      "works": 1
+    },
+    {
+      "id": "A5005957889",
+      "name": "Alexandra Bastaraud",
+      "works": 1
+    },
+    {
+      "id": "A5026954431",
+      "name": "Laby Patrick",
+      "works": 1
+    },
+    {
+      "id": "A5034560628",
+      "name": "Pierre Ravelonandro",
+      "works": 1
+    },
+    {
+      "id": "A5049549626",
+      "name": "Hery Tiana Rakotondramiarana",
+      "works": 1
+    },
+    {
+      "id": "A5060984631",
+      "name": "Julie Tantely Mitantsoa",
+      "works": 1
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "FR",
+      "name": "France",
+      "works": 5
+    },
+    {
+      "iso": "BE",
+      "name": "Belgium",
+      "works": 4
+    },
+    {
+      "iso": "ID",
+      "name": "Indonesia",
+      "works": 2
+    },
+    {
+      "iso": "RE",
+      "name": "Réunion",
+      "works": 2
+    },
+    {
+      "iso": "CI",
+      "name": "Côte d'Ivoire",
+      "works": 1
+    },
+    {
+      "iso": "JP",
+      "name": "Japan",
+      "works": 1
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in Madagascar.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Madagascar can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in Madagascar.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Madagascar can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in Madagascar.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Madagascar can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in Madagascar.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Madagascar can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from Madagascar beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Madagascar can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in Madagascar.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Madagascar can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}

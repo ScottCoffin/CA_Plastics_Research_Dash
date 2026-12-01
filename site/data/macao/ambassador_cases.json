@@ -1,0 +1,1287 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T04:16:49Z",
+  "region": "macao",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 54,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 54,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-b47435a0bc17",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Macao?",
+      "evidence": {
+        "institution_id": "I19820366",
+        "institution_name": "Chinese Academy of Sciences",
+        "works": 36,
+        "signals": [
+          "affiliation mentions \"Macao\"",
+          "author country MO"
+        ],
+        "affiliation_examples": [
+          "CAS Center for Excellence in Deep Earth Science, Guangzhou, 510640, China",
+          "Chinese Academy of Sciences, Guangzhou, China",
+          "College of Environmental Science and Engineering, Donghua University, Shanghai 201620, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-60aab94c3d04",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Macao?",
+      "evidence": {
+        "institution_id": "I101479585",
+        "institution_name": "South China Agricultural University",
+        "works": 24,
+        "signals": [
+          "affiliation mentions \"Macao\""
+        ],
+        "affiliation_examples": [
+          "College of Marine Sciences, South China Agricultural University, Guangzhou 510642, China",
+          "College of Marine Sciences, South China Agricultural University, Guangzhou 510642, China; Guangdong Laboratory for Lingnan Modern Agriculture, Guangzhou 510642,",
+          "College of Marine Sciences, South China Agricultural University, Guangzhou 510642, China; University Joint Laboratory of Guangdong Province, Hong Kong and Macao"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1328851c316f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Macao?",
+      "evidence": {
+        "institution_id": "I139024713",
+        "institution_name": "Guangdong University of Technology",
+        "works": 20,
+        "signals": [
+          "affiliation mentions \"Macao\"",
+          "author country MO"
+        ],
+        "affiliation_examples": [
+          "Advanced Interdisciplinary Institute of Environment and Ecology, Beijing Normal University, Zhuhai 519087, China",
+          "Changyuan Integrated Energy (Shenzhen) Co., LTD, China",
+          "Eastern Institute of Technology, Ningbo 315100, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-57e8778880c0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Macao?",
+      "evidence": {
+        "institution_id": "I3018690959",
+        "institution_name": "Guangzhou Institute of Geochemistry",
+        "works": 18,
+        "signals": [
+          "affiliation mentions \"Macao\""
+        ],
+        "affiliation_examples": [
+          "CAS Center for Excellence in Deep Earth Science, Guangzhou, 510640, China",
+          "Chinese Academy of Sciences, Guangzhou, China",
+          "College of Environmental Science and Engineering, Donghua University, Shanghai 201620, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-db2d6ca16403",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Macao?",
+      "evidence": {
+        "institution_id": "I168719708",
+        "institution_name": "City University of Hong Kong",
+        "works": 17,
+        "signals": [
+          "affiliation mentions \"Macao\"",
+          "author country MO"
+        ],
+        "affiliation_examples": [
+          "Center for Ocean Research in Hong Kong and Macau (CORE), The Hong Kong University of Science and Technology, Hong Kong SAR, China",
+          "National Observation and Research Station of Coastal Ecological Environments in Macao, Macao Environmental Research Institute, Faculty of Innovation Engineering",
+          "National Observation and Research Station of Coastal Ecological Environments in Macao, Macao Environmental Research Institute, Macau University of Science and T"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2eaec3b23728",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Macao?",
+      "evidence": {
+        "institution_id": "I205237279",
+        "institution_name": "Nankai University",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"Macao\"",
+          "author country MO"
+        ],
+        "affiliation_examples": [
+          "College of Environmental Science and Engineering, MOE Key Laboratory of Pollution Processes and Environmental Criteria, and Academy for Advanced Interdisciplina",
+          "College of Environmental Science and Engineering, Tianjin Key Laboratory of Environmental Remediation and Pollution Control, Nankai University, 38 Tongyan Rd.,",
+          "Department of Civil and Environmental Engineering, Faculty of Science and Technology, University of Macau, Taipa, Macao Special Administrative Region of China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3cc1a4ede983",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Macao?",
+      "evidence": {
+        "institution_id": "I200769079",
+        "institution_name": "Hong Kong University of Science and Technology",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"Macao\"",
+          "author country MO"
+        ],
+        "affiliation_examples": [
+          "Center for Ocean Research in Hong Kong and Macau (CORE), The Hong Kong University of Science and Technology, Hong Kong SAR 999077, China",
+          "Center for Ocean Research in Hong Kong and Macau (CORE), The Hong Kong University of Science and Technology, Hong Kong SAR, China",
+          "Center for Ocean Research in Hong Kong and Macau (CORE), The Hong Kong University of Science and Technology, Hong Kong, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0784d41a0a3f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Macao?",
+      "evidence": {
+        "institution_id": "I4391012567",
+        "institution_name": "Southern Marine Science and Engineering Guangdong Laboratory (Zhuhai)",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Macao\"",
+          "author country MO"
+        ],
+        "affiliation_examples": [
+          "Center for Ocean Research in Hong Kong and Macau (CORE), The Hong Kong University of Science and Technology, Hong Kong SAR 999077, China",
+          "Center for Ocean Research in Hong Kong and Macau (CORE), The Hong Kong University of Science and Technology, Hong Kong SAR, China",
+          "Center for Ocean Research in Hong Kong and Macau (CORE), The Hong Kong University of Science and Technology, Hong Kong, Hong Kong SAR, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ff36a7314809",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Macao?",
+      "evidence": {
+        "institution_id": "I4210165038",
+        "institution_name": "University of Chinese Academy of Sciences",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Macao\""
+        ],
+        "affiliation_examples": [
+          "Guangdong-Hong Kong-Macao Joint Laboratory for Environmental Pollution and Control, Guangzhou, China, 510640",
+          "Guangzhou Institute of Geochemistry, Chinese Academy of Sciences, Guangzhou, China, 510640",
+          "State Key Laboratory of Organic Geochemistry and Guangdong-Hong Kong-Macao Joint Laboratory for Environmental Pollution and Control, Guangzhou Institute of Geoc"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d993d811d0fc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Macao?",
+      "evidence": {
+        "institution_id": "I4391768037",
+        "institution_name": "State Key Laboratory of Marine Pollution",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Macao\"",
+          "author country MO"
+        ],
+        "affiliation_examples": [
+          "Center for Ocean Research in Hong Kong and Macau (CORE), The Hong Kong University of Science and Technology, Hong Kong SAR, China",
+          "National Observation and Research Station of Coastal Ecological Environments in Macao, Macao Environmental Research Institute, Faculty of Innovation Engineering",
+          "National Observation and Research Station of Coastal Ecological Environments in Macao, Macao Environmental Research Institute, Macau University of Science and T"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ff191127788d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Macao?",
+      "evidence": {
+        "institution_id": "I4210165264",
+        "institution_name": "Guangxi Academy of Sciences",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Macao\""
+        ],
+        "affiliation_examples": [
+          "Institute of Eco-Environmental Research, Guangxi Academy of Sciences, Nanning, 530007, China; State Key Laboratory of Advanced Environmental Technology and Guan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-acfdc517abee",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Macao?",
+      "evidence": {
+        "institution_id": "I141568987",
+        "institution_name": "Hong Kong Baptist University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Macao\""
+        ],
+        "affiliation_examples": [
+          "Guangdong Key Laboratory of Environmental Catalysis and Health Risk Control, Guangdong-Hong Kong-Macao Joint Laboratory for Contaminants Exposure and Health, Sc",
+          "State Key Laboratory of Environmental and Biological Analysis, Department of Chemistry, Hong Kong Baptist University, Hong Kong 999077, China",
+          "State Key Laboratory of Environmental and Biological Analysis, Guangdong-Hong Kong-Macao Joint Laboratory for Contaminants Exposure and Health, Department of Bi"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-837ca87b76f7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Macao?",
+      "evidence": {
+        "institution_id": "I4210103524",
+        "institution_name": "Guangdong Academy of Sciences",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Macao\""
+        ],
+        "affiliation_examples": [
+          "Chinese Academy of Sciences, Guangzhou, China",
+          "College of Environmental Science and Engineering, Donghua University, Shanghai 201620, China",
+          "College of Environmental Science and Engineering, Hunan University, Changsha, 410082, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-07f7b6f2b94d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Macao?",
+      "evidence": {
+        "institution_id": "I4391768186",
+        "institution_name": "State Key Laboratory of Organic Geochemistry",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Macao\""
+        ],
+        "affiliation_examples": [
+          "CAS Center for Excellence in Deep Earth Science, Guangzhou, 510640, China",
+          "Guangdong - Hong Kong – Macao Joint Laboratory for Environmental Pollution and Control, Guangzhou, 510640, China",
+          "Guangdong Provincial Key Laboratory of Environmental Protection and Resources Utilization, Guangzhou, 510640, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a60d48ff5b0c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Macao?",
+      "evidence": {
+        "institution_id": "I99065089",
+        "institution_name": "Tsinghua University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Macao\"",
+          "author country MO"
+        ],
+        "affiliation_examples": [
+          "Macao Environmental Research Institute, Faculty of Innovation Engineering, Macau University of Science and Technology, Macao, SAR, 999078, China",
+          "National Observation and Research Station of Coastal Ecological Environments in Macao",
+          "National Observation and Research Station of Coastal Ecological Environments in Macao ; Macao Environmental Research Institute ,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e9a34d697277",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Macao?",
+      "evidence": {
+        "institution_id": "I4405271094",
+        "institution_name": "State Key Laboratory of Environmental and Biological Analysis",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Macao\""
+        ],
+        "affiliation_examples": [
+          "Guangdong Key Laboratory of Environmental Catalysis and Health Risk Control, Guangdong-Hong Kong-Macao Joint Laboratory for Contaminants Exposure and Health, Sc",
+          "State Key Laboratory of Environmental and Biological Analysis, Department of Chemistry, Hong Kong Baptist University, Hong Kong 999077, China",
+          "State Key Laboratory of Environmental and Biological Analysis, Guangdong-Hong Kong-Macao Joint Laboratory for Contaminants Exposure and Health, Department of Bi"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e953b24dcf03",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Macao?",
+      "evidence": {
+        "institution_id": "I4405277275",
+        "institution_name": "Institute of Eco-environmental and Soil Sciences, Guangdong Academy of Sciences",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Macao\""
+        ],
+        "affiliation_examples": [
+          "Chinese Academy of Sciences, Guangzhou, China",
+          "College of Environmental Science and Engineering, Donghua University, Shanghai 201620, China",
+          "College of Environmental Science and Engineering, Hunan University, Changsha, 410082, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-02d06bae40a1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Macao?",
+      "evidence": {
+        "institution_id": "I159948400",
+        "institution_name": "Jinan University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Macao\"",
+          "author country MO"
+        ],
+        "affiliation_examples": [
+          "College of Environment and Climate, Jinan University, Guangzhou, 511443, China",
+          "Guangdong Engineering Research Center of Chinese Medicine & Disease Susceptibility/Guangzhou Key Laboratory of Traditional Chinese Medicine & Disease Susceptibi",
+          "Guangdong Provincial Observation and Research Station for Atmospheric Environment and Carbon Neutrality in Nanling Forests, Guangzhou, 512000, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a5a0727813b4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Macao?",
+      "evidence": {
+        "institution_id": "I25254941",
+        "institution_name": "Beijing Normal University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Macao\""
+        ],
+        "affiliation_examples": [
+          "Advanced Interdisciplinary Institute of Environment and Ecology, Beijing Normal University, Zhuhai 519087, China",
+          "Advanced Interdisciplinary Institute of Environment and Ecology, Guangdong Provincial Key Laboratory of Wastewater Information Analysis and Early Warning, Beiji",
+          "Guangdong Key Laboratory of Environmental Catalysis and Health Risk Control, Key Laboratory for City Cluster Environmental Safety and Green Development of the M"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a08603293a19",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Macao?",
+      "evidence": {
+        "institution_id": "I4210105229",
+        "institution_name": "City University of Hong Kong, Shenzhen Research Institute",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Macao\"",
+          "author country MO"
+        ],
+        "affiliation_examples": [
+          "National Observation and Research Station of Coastal Ecological Environments in Macao, Macao Environmental Research Institute, Macau University of Science and T",
+          "Research Centre for the Oceans and Human Health, The City University of Hong Kong Shenzhen Research Institute, Shenzhen 518057, China",
+          "Research Centre for the Oceans and Human Health, the City University of Hong Kong Shenzhen Research Institute, Shenzhen, 518057, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7ec9c0b90d97",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Macao?",
+      "evidence": {
+        "institution_id": "I4405280756",
+        "institution_name": "Beijing Normal University, Zhuhai",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Macao\""
+        ],
+        "affiliation_examples": [
+          "Advanced Interdisciplinary Institute of Environment and Ecology, Beijing Normal University, Zhuhai 519087, China",
+          "Advanced Interdisciplinary Institute of Environment and Ecology, Guangdong Provincial Key Laboratory of Wastewater Information Analysis and Early Warning, Beiji",
+          "Guangdong Key Laboratory of Environmental Catalysis and Health Risk Control, Key Laboratory for City Cluster Environmental Safety and Green Development of the M"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-487eef092baa",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Macao?",
+      "evidence": {
+        "institution_id": "I148099405",
+        "institution_name": "Xi'an University of Architecture and Technology",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Macao\""
+        ],
+        "affiliation_examples": [
+          "Guangdong-Hong Kong-Macao Joint Laboratory for Environmental Pollution and Control, Guangzhou Institute of Geochemistry, Chinese Academy of Sciences, Guangzhou,",
+          "National-Regional Joint Engineering Research Center for Soil Pollution Control and Remediation in South China, Guangdong Key Laboratory of Integrated Agro-envir",
+          "National-Regional Joint Engineering Research Center for Soil Pollution Control and Remediation in South China, Guangdong Key Laboratory of Integrated Garo-envir"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d75dbee845dd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Macao?",
+      "evidence": {
+        "institution_id": "I75955062",
+        "institution_name": "Henan Normal University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Macao\""
+        ],
+        "affiliation_examples": [
+          "Guangdong-Hong Kong-Macao Joint Laboratory for Environmental Pollution and Control, Guangzhou Institute of Geochemistry, Chinese Academy of Sciences, Guangzhou",
+          "Guangdong-Hong Kong-Macao Joint Laboratory for Environmental Pollution and Control, Guangzhou Institute of Geochemistry, Chinese Academy of Sciences, Guangzhou,",
+          "National-Regional Joint Engineering Research Center for Soil Pollution Control and Remediation in South China, Guangdong Key Laboratory of Integrated Agro-envir"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9861ecfc41c9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Macao?",
+      "evidence": {
+        "institution_id": "I92039509",
+        "institution_name": "Guangzhou Medical University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Macao\""
+        ],
+        "affiliation_examples": [
+          "Cancer Hospital of Dalian University of Technology, Cancer Hospital of China Medical University, Liaoning Cancer Hospital & Institute, Shenyang, China",
+          "Department of Obstetrics and Gynecology, Center for Reproductive Medicine; Guangdong Provincial Key Laboratory of Major Obstetric Diseases; Guangdong Provincial",
+          "Department of Obstetrics and Gynecology, Department of Gynecologic Oncology Research Office, Guangzhou Key Laboratory of Targeted Therapy for Gynecologic Oncolo"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-52075fa22aea",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Macao?",
+      "evidence": {
+        "institution_id": "I3923682",
+        "institution_name": "Soochow University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Macao\"",
+          "author country MO"
+        ],
+        "affiliation_examples": [
+          "Faculty of Innovation Engineering, Macao Institute of Materials Science and Engineering (MIMSE), Macau University of Science and Technology, Taipa, 999078, Maca",
+          "Institute of Functional Nano & Soft Materials (FUNSOM), Joint International Research Laboratory of Carbon-Based Functional Materials and Devices, Soochow Univer",
+          "Institute of Functional Nano and Soft Materials (FUNSOM), Jiangsu Key Laboratory of Advanced Negative Carbon Technologies, Soochow University, 199 Ren’ai Road,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-099ace549d80",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Macao?",
+      "evidence": {
+        "institution_id": "I4210108537",
+        "institution_name": "University of Saint Joseph",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Macao\"",
+          "author country MO"
+        ],
+        "affiliation_examples": [
+          "Institute of Science and Environment, University of Saint Joseph, Macao, China",
+          "University of Saint Joseph, Macao SAR, People’s Republic of China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-95366a374ed4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Macao?",
+      "evidence": {
+        "institution_id": "I116953780",
+        "institution_name": "Tongji University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Macao\"",
+          "author country MO"
+        ],
+        "affiliation_examples": [
+          "Key Laboratory of Yangtze River Water Environment, Ministry of Education, College of Environmental Science and Engineering, Tongji University, Shanghai, China",
+          "National Observation and Research Station of Coastal Ecological Environments in Macao, Macao Environmental Research Institute, Faculty of Innovation Engineering"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d214a953c393",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Macao?",
+      "evidence": {
+        "institution_id": "I16609230",
+        "institution_name": "Hunan University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Macao\""
+        ],
+        "affiliation_examples": [
+          "College of Environmental Science and Engineering, Hunan University, Changsha, 410082, China",
+          "Guangdong-Hong Kong-Macao Joint Laboratory for Environmental Pollution and Control, Guangzhou Institute of Geochemistry, Chinese Academy of Sciences, Guangzhou,",
+          "Key Laboratory of Environmental Biology and Pollution Control (Hunan University), Ministry of Education, Changsha, 410082, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7437feb3f136",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Macao?",
+      "evidence": {
+        "institution_id": "I181326427",
+        "institution_name": "Donghua University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Macao\""
+        ],
+        "affiliation_examples": [
+          "College of Environmental Science and Engineering, Donghua University, Shanghai 201620, China",
+          "Guangdong-Hong Kong-Macao Joint Laboratory for Environmental Pollution and Control, Guangzhou Institute of Geochemistry, Chinese Academy of Sciences, Guangzhou",
+          "National-Regional Joint Engineering Research Center for Soil Pollution Control and Remediation in South China, Guangdong Key Laboratory of Integrated Agro-envir"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2ea6959e7ad5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Macao?",
+      "evidence": {
+        "institution_id": "I4210089584",
+        "institution_name": "Institute of Hydrobiology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Macao\"",
+          "author country MO"
+        ],
+        "affiliation_examples": [
+          "National Observation and Research Station of Coastal Ecological Environments in Macao, Macao Environmental Research Institute, Macau University of Science and T",
+          "State Key Laboratory of Freshwater Ecology and Biotechnology, Institute of Hydrobiology, Chinese Academy of Sciences, Wuhan, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3de6722f5c9b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Macao?",
+      "evidence": {
+        "institution_id": "I4210092091",
+        "institution_name": "Third Affiliated Hospital of Guangzhou Medical University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Macao\""
+        ],
+        "affiliation_examples": [
+          "Cancer Hospital of Dalian University of Technology, Cancer Hospital of China Medical University, Liaoning Cancer Hospital & Institute, Shenyang, China",
+          "Department of Obstetrics and Gynecology, Center for Reproductive Medicine; Guangdong Provincial Key Laboratory of Major Obstetric Diseases; Guangdong Provincial",
+          "Department of Obstetrics and Gynecology, Department of Gynecologic Oncology Research Office, Guangzhou Key Laboratory of Targeted Therapy for Gynecologic Oncolo"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-664d589327f4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Macao?",
+      "evidence": {
+        "institution_id": "I4210107815",
+        "institution_name": "Guangdong-Hongkong-Macau Joint Laboratory of Collaborative Innovation for Environmental Quality",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Macao\"",
+          "author country MO"
+        ],
+        "affiliation_examples": [
+          "Guangdong-Hongkong-Macao Joint Laboratory of Collaborative Innovation for Environmental Quality, Macao Environmental Research Institute, Macau University of Sci"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-97737faa9160",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Macao?",
+      "evidence": {
+        "institution_id": "I4210145761",
+        "institution_name": "Shenzhen Institutes of Advanced Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Macao\"",
+          "author country MO"
+        ],
+        "affiliation_examples": [
+          "Shenzhen Key Laboratory of Synthetic Genomics, Guangdong Provincial Key Laboratory of Synthetic Genomics, State Key Laboratory of Quantitative Synthetic Biology"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2733e279e19d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Macao?",
+      "evidence": {
+        "institution_id": "I4387152754",
+        "institution_name": "State Key Laboratory of Freshwater Ecology and Biotechnology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Macao\"",
+          "author country MO"
+        ],
+        "affiliation_examples": [
+          "National Observation and Research Station of Coastal Ecological Environments in Macao, Macao Environmental Research Institute, Macau University of Science and T",
+          "State Key Laboratory of Freshwater Ecology and Biotechnology, Institute of Hydrobiology, Chinese Academy of Sciences, Wuhan, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a5e1e4bff4ca",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Macao?",
+      "evidence": {
+        "institution_id": "I4405270562",
+        "institution_name": "Shenzhen Key Laboratory of Synthetic Genomics",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Macao\"",
+          "author country MO"
+        ],
+        "affiliation_examples": [
+          "Shenzhen Key Laboratory of Synthetic Genomics, Guangdong Provincial Key Laboratory of Synthetic Genomics, State Key Laboratory of Quantitative Synthetic Biology"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0c1378dd1308",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Macao?",
+      "evidence": {
+        "institution_id": "I4405273091",
+        "institution_name": "Shenzhen Institute of Synthetic Biology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Macao\"",
+          "author country MO"
+        ],
+        "affiliation_examples": [
+          "Shenzhen Key Laboratory of Synthetic Genomics, Guangdong Provincial Key Laboratory of Synthetic Genomics, State Key Laboratory of Quantitative Synthetic Biology"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5fbe46104c95",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Macao?",
+      "evidence": {
+        "institution_id": "I120825670",
+        "institution_name": "Yunnan Normal University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Macao\""
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a9759da95481",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Macao?",
+      "evidence": {
+        "institution_id": "I124055696",
+        "institution_name": "University of Copenhagen",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Macao\""
+        ],
+        "affiliation_examples": [
+          "College of Environmental Science and Engineering, MOE Key Laboratory of Pollution Processes and Environmental Criteria, and Academy for Advanced Interdisciplina",
+          "Department of Plant and Environmental Sciences (PLEN), University of Copenhagen, Thorvaldsensvej 40, DK-1871, Frederiksberg, Denmark",
+          "Guangdong-Hong Kong-Macao Greater Bay Area Environmental Technology Research Center, Shenzhen Research Institute of Nankai University, Shenzhen 518063, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6929a99bbe54",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Macao?",
+      "evidence": {
+        "institution_id": "I124227911",
+        "institution_name": "Ben-Gurion University of the Negev",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Macao\""
+        ],
+        "affiliation_examples": [
+          "French Associates Institute for Agriculture and Biotechnology of Drylands, Ben-Gurion University of the Negev, Beer Sheva 849900, Israel",
+          "Guangdong-Hong Kong-Macao Joint Laboratory for Environmental Pollution and Control, Guangzhou Institute of Geochemistry, Chinese Academy of Sciences, Guangzhou",
+          "National-Regional Joint Engineering Research Center for Soil Pollution Control and Remediation in South China, Guangdong Key Laboratory of Integrated Agro-envir"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-aaeca545ddb3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Macao?",
+      "evidence": {
+        "institution_id": "I12615008",
+        "institution_name": "Beijing Normal-Hong Kong Baptist University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Macao\"",
+          "author country MO"
+        ],
+        "affiliation_examples": [
+          "Environmental Science Program, Department of Life Science, Faculty of Science and Technology, Beijing Normal University-Hong Kong Baptist University United Inte",
+          "Environmental Science Program, Department of Life Science, Faculty of Science and Technology, Beijing Normal University–Hong Kong Baptist University United Inte",
+          "National Observation and Research Station of Coastal Ecological Environments in Macao, Macao Environmental Research Institute, Macau University of Science and T"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c9525af5a4fe",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Macao?",
+      "evidence": {
+        "institution_id": "I25112270",
+        "institution_name": "Universidade Federal de Pernambuco",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Macao\"",
+          "author country MO"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Science and Engineering, Macau University of Science and Technology, Macao, Macao SAR, China",
+          "Department of Oceanography, Federal University of Pernambuco, Recife, Pernambuco, Brazil"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d664b8e78b71",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Macao?",
+      "evidence": {
+        "institution_id": "I4210126897",
+        "institution_name": "Guangxi Academy of Fishery Sciences",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Macao\""
+        ],
+        "affiliation_examples": [
+          "Guangxi Key Laboratory of Aquatic Genetic Breeding and Healthy Aquaculture, Guangxi Academy of Fishery Sciences, Nanning, 530021, China",
+          "University Joint Laboratory of Guangdong Province, Hong Kong and Macao Region on Marine Bioresource Conservation and Exploitation, College of Marine Sciences, S"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4d57f701603f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Macao?",
+      "evidence": {
+        "institution_id": "I4210161255",
+        "institution_name": "Liaoning Cancer Hospital & Institute",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Macao\""
+        ],
+        "affiliation_examples": [
+          "Cancer Hospital of Dalian University of Technology, Cancer Hospital of China Medical University, Liaoning Cancer Hospital & Institute, Shenyang, China",
+          "Department of Obstetrics and Gynecology, Department of Gynecologic Oncology Research Office, Guangzhou Key Laboratory of Targeted Therapy for Gynecologic Oncolo"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9b9165ed038d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Macao?",
+      "evidence": {
+        "institution_id": "I4394709157",
+        "institution_name": "Eastern Institute of Technology, Ningbo",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Macao\""
+        ],
+        "affiliation_examples": [
+          "Eastern Institute of Technology, Ningbo 315100, China",
+          "Guangdong-Hong Kong-Macao Joint Laboratory for Contaminants Exposure and Health, School of Environmental Science and Engineering, Guangdong University of Techno"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3cd3580c3f2e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Macao?",
+      "evidence": {
+        "institution_id": "I4405273513",
+        "institution_name": "Guangzhou Key Laboratory of Environmental Exposure and Health",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Macao\""
+        ],
+        "affiliation_examples": [
+          "Advanced Interdisciplinary Institute of Environment and Ecology, Beijing Normal University, Zhuhai 519087, China",
+          "Guangdong Key Laboratory of Environmental Catalysis and Health Risk Control, Key Laboratory for City Cluster Environmental Safety and Green Development of the M",
+          "Guangdong-Hong Kong-Macao Joint Laboratory for Contaminants Exposure and Health, Guangzhou Key Laboratory Environmental Catalysis and Pollution Control, Institu"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-08ed673bbb01",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Macao?",
+      "evidence": {
+        "institution_id": "I52180223",
+        "institution_name": "Hunan Agricultural University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Macao\""
+        ],
+        "affiliation_examples": [
+          "College of Food Science and Technology, Hunan Agricultural University, Changsha, 410128, China",
+          "Guangdong-Hong Kong-Macao Joint Laboratory for Environmental Pollution and Control, Guangzhou Institute of Geochemistry, Chinese Academy of Sciences, Guangzhou,",
+          "National-Regional Joint Engineering Research Center for Soil Pollution Control and Remediation in South China, Guangdong Key Laboratory of Integrated Garo-envir"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7d2cd72eb909",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Macao?",
+      "evidence": {
+        "institution_id": "I354108",
+        "institution_name": "Minjiang University",
+        "works": 2,
+        "signals": [
+          "author country MO"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-97ca64692e22",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Macao?",
+      "evidence": {
+        "institution_id": "I889458895",
+        "institution_name": "University of Hong Kong",
+        "works": 2,
+        "signals": [
+          "author country MO"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-20394177581a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Macao?",
+      "evidence": {
+        "institution_id": "I125839683",
+        "institution_name": "Beijing Institute of Technology",
+        "works": 1,
+        "signals": [
+          "author country MO"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-924a565b6f75",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Macao?",
+      "evidence": {
+        "institution_id": "I158842170",
+        "institution_name": "Chongqing University",
+        "works": 1,
+        "signals": [
+          "author country MO"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6985161529ec",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Macao?",
+      "evidence": {
+        "institution_id": "I4210088225",
+        "institution_name": "China National Space Administration",
+        "works": 1,
+        "signals": [
+          "author country MO"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5ae5e1a6ea58",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Macao?",
+      "evidence": {
+        "institution_id": "I4210105182",
+        "institution_name": "Zhuhai People's Hospital",
+        "works": 1,
+        "signals": [
+          "author country MO"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a81536fad2b2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Macao?",
+      "evidence": {
+        "institution_id": "I4391767958",
+        "institution_name": "State Key Laboratory of Coal Mine Disaster Dynamics and Control",
+        "works": 1,
+        "signals": [
+          "author country MO"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c33d43efe840",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Macao?",
+      "evidence": {
+        "institution_id": "I4405282514",
+        "institution_name": "Wuhan International Trade University",
+        "works": 1,
+        "signals": [
+          "author country MO"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,316 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T04:11:06Z",
+  "region": "libya",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 9,
+    "institution_type": 0,
+    "local_language_relevance": 5,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 9,
+    "institution_type": 0,
+    "local_language_relevance": 5,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-f1842e7820c7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Libya?",
+      "evidence": {
+        "institution_id": "I179097149",
+        "institution_name": "University of Carthage",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Libya\"",
+          "author country LY"
+        ],
+        "affiliation_examples": [
+          "Faculty of Science, Zoology Department, University of Ajdabia , Ajdabiya, Libya",
+          "Faculty of Sciences of Bizerte, LR01ES14 Laboratory of Environment Biomonitoring, Coastal Ecology and Ecotoxicology Unit, University of Carthage, 7021, Zarzouna",
+          "Faculté des Sciences de Bizerte [Université de Carthage] (7021 jarzouna - bizerte - Tunisia)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-58f9a40cbafd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Libya?",
+      "evidence": {
+        "institution_id": "I114794399",
+        "institution_name": "Suez Canal University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Libya\"",
+          "author country LY"
+        ],
+        "affiliation_examples": [
+          "Department of Marine Sciences, Faculty of Science, Suez Canal University, Ismailia, Egypt AND Marine Resources Department, Natural Resources Faculty, Omar Al-Mu"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a2fb70ef7411",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Libya?",
+      "evidence": {
+        "institution_id": "I139322472",
+        "institution_name": "Universiti Sains Malaysia",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Libya\""
+        ],
+        "affiliation_examples": [
+          "Chemical Engineering Department, Higher Institute of Science & Technology, Souq Khamis, 99002, Tripoli, Libya",
+          "Division of Environmental Technology, School of Industrial Technology, Universiti Sains, Gelugor, 11800, Pulau Pinang , Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3725675689f6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Libya?",
+      "evidence": {
+        "institution_id": "I145487455",
+        "institution_name": "Cairo University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Libya\"",
+          "author country LY"
+        ],
+        "affiliation_examples": [
+          "Department of Physiology, Faculty of Medicine, Tobruk University, Tobruk, Libya",
+          "Department of Zoology, Faculty of Science, Cairo University, Giza, Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4995278c358c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Libya?",
+      "evidence": {
+        "institution_id": "I108754898",
+        "institution_name": "Badji Mokhtar-Annaba University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Libya\"",
+          "author country LY"
+        ],
+        "affiliation_examples": [
+          "Faculty of Sciences of Bizerte, LR01ES14 Laboratory of Environment Biomonitoring, Coastal Ecology and Ecotoxicology Unit, University of Carthage, 7021, Zarzouna",
+          "Faculté des Sciences de Bizerte [Université de Carthage] (7021 jarzouna - bizerte - Tunisia)",
+          "UBMA - Université Badji Mokhtar [Annaba] = Badji Mokhtar University [Annaba] = (عنابة) جامعة باجي مختار–عنابة (17 hassen chaouche, Annaba 23000, Algérie - Alger"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0dc5089ba6e3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Libya?",
+      "evidence": {
+        "institution_id": "I33849332",
+        "institution_name": "University of Malaya",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Libya\""
+        ],
+        "affiliation_examples": [
+          "Centre for Transportation Research , Universiti Malaya , , Malaysia",
+          "Department of Civil Engineering, Faculty of Engineering Universiti Malaya , , Malaysia",
+          "Higher Institute of Engineering Professions Almajora , Benghazi , Libya"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-142278534c98",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Libya?",
+      "evidence": {
+        "institution_id": "I4405261831",
+        "institution_name": "Collège MacDonald",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Libya\"",
+          "author country LY"
+        ],
+        "affiliation_examples": [
+          "Department of Bioresource Engineering, Macdonald Campus, McGill University, Sainte-Anne-de-Bellevue, QC H9X 3V9, Canada",
+          "Department of Plant Production, Faculty of Agriculture Al-Kufra, Benghazi University, Benghazi 16063, Libya"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-22313f8fffd0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Libya?",
+      "evidence": {
+        "institution_id": "I5023651",
+        "institution_name": "McGill University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Libya\"",
+          "author country LY"
+        ],
+        "affiliation_examples": [
+          "Department of Bioresource Engineering, Macdonald Campus, McGill University, Sainte-Anne-de-Bellevue, QC H9X 3V9, Canada",
+          "Department of Plant Production, Faculty of Agriculture Al-Kufra, Benghazi University, Benghazi 16063, Libya"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b6bba6293d0f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Libya?",
+      "evidence": {
+        "institution_id": "I885383172",
+        "institution_name": "National University of Malaysia",
+        "works": 1,
+        "signals": [
+          "author country LY"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cb38ad9648fa",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7214610670",
+        "title": "A Preliminary Study of Microplastics Ingestion by Some Fish Species Collected from the Coast of Benghazi, Libya, Southern Mediterranean",
+        "language": "ar"
+      },
+      "current_value": "language ar",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-32dc8acdb2c6",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7221153846",
+        "title": "Plastic Waste Management in the Cities of Tripoli and Bani Walid: A Comparative Study of Waste Reduction and Recycling Policies and Their Impact on the Environment and Public Health",
+        "language": "ar"
+      },
+      "current_value": "language ar",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8054d7528575",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7221245757",
+        "title": "Microbial Degradation of Microplastics and Its Environmental Implications",
+        "language": "ar"
+      },
+      "current_value": "language ar",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-aaff3dc380fb",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7221254039",
+        "title": "Investigation of Microplastic Pollution in Sediments from the Port of Tripoli, Libya",
+        "language": "ar"
+      },
+      "current_value": "language ar",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ac8c7b538e25",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7221291839",
+        "title": "Synergistic Immobilization and Degradation of Microplastics in Sandy Calcareous Soils Using Fe-Biochar Compost Amendment",
+        "language": "ar"
+      },
+      "current_value": "language ar",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

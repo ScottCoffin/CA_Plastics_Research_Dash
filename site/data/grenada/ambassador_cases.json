@@ -1,0 +1,48 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T03:04:12Z",
+  "region": "grenada",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 1,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 1,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-733ee645c409",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Grenada?",
+      "evidence": {
+        "institution_id": "I139559945",
+        "institution_name": "World Maritime University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Grenada\"",
+          "author country GD"
+        ],
+        "affiliation_examples": [
+          "Department of Biology, Ecology and Conservation, St. George’s University, St. George, Grenada",
+          "World Maritime University-Sasakawa Global Ocean Institute, Malmö, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

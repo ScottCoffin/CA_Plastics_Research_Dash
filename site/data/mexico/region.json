@@ -1,0 +1,648 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "mexico",
+  "name": "Mexico",
+  "iso": "MX",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 1099,
+    "first_year": 1988,
+    "last_complete_year": 2025,
+    "works_with_pmid": 389
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1971,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1972,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1973,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1974,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1975,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1976,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1977,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1978,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1979,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1980,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1981,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1982,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1983,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1984,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1985,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1986,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1987,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1988,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1989,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1990,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1991,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1992,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1993,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1994,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1995,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1996,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1997,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1998,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1999,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2000,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2001,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2002,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2003,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2004,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2005,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2006,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2007,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2008,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2009,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2010,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2011,
+      "count": 4,
+      "partial": false
+    },
+    {
+      "year": 2012,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2013,
+      "count": 4,
+      "partial": false
+    },
+    {
+      "year": 2014,
+      "count": 6,
+      "partial": false
+    },
+    {
+      "year": 2015,
+      "count": 9,
+      "partial": false
+    },
+    {
+      "year": 2016,
+      "count": 18,
+      "partial": false
+    },
+    {
+      "year": 2017,
+      "count": 9,
+      "partial": false
+    },
+    {
+      "year": 2018,
+      "count": 16,
+      "partial": false
+    },
+    {
+      "year": 2019,
+      "count": 38,
+      "partial": false
+    },
+    {
+      "year": 2020,
+      "count": 50,
+      "partial": false
+    },
+    {
+      "year": 2021,
+      "count": 81,
+      "partial": false
+    },
+    {
+      "year": 2022,
+      "count": 101,
+      "partial": false
+    },
+    {
+      "year": 2023,
+      "count": 120,
+      "partial": false
+    },
+    {
+      "year": 2024,
+      "count": 176,
+      "partial": false
+    },
+    {
+      "year": 2025,
+      "count": 217,
+      "partial": false
+    },
+    {
+      "year": 2026,
+      "count": 239,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 577
+    },
+    {
+      "id": "T10661",
+      "name": "biodegradable polymer synthesis and properties",
+      "count": 71
+    },
+    {
+      "id": "T10488",
+      "name": "Nanocomposite Films for Food Packaging",
+      "count": 46
+    },
+    {
+      "id": "T10513",
+      "name": "Natural Fiber Reinforced Composites",
+      "count": 19
+    },
+    {
+      "id": "T10389",
+      "name": "Polymer crystallization and properties",
+      "count": 17
+    },
+    {
+      "id": "T10435",
+      "name": "Environmental Impact and Sustainability",
+      "count": 14
+    },
+    {
+      "id": "T14179",
+      "name": "Waste Management and Recycling",
+      "count": 13
+    },
+    {
+      "id": "T10179",
+      "name": "Supercapacitor Materials and Fabrication",
+      "count": 12
+    },
+    {
+      "id": "T10447",
+      "name": "Environmental Toxicology and Ecotoxicology",
+      "count": 11
+    },
+    {
+      "id": "T10078",
+      "name": "Advanced Photocatalysis Techniques",
+      "count": 9
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I8961855",
+      "name": "Universidad Nacional Autónoma de México",
+      "ror": "https://ror.org/01tmp8f25",
+      "type": "education",
+      "works": 267
+    },
+    {
+      "id": "I59361560",
+      "name": "Instituto Politécnico Nacional",
+      "ror": "https://ror.org/059sp8j34",
+      "type": "education",
+      "works": 183
+    },
+    {
+      "id": "I98461037",
+      "name": "Tecnológico de Monterrey",
+      "ror": "https://ror.org/03ayjn504",
+      "type": "education",
+      "works": 101
+    },
+    {
+      "id": "I68368234",
+      "name": "Centro de Investigación y de Estudios Avanzados del Instituto Politécnico Nacional",
+      "ror": "https://ror.org/009eqmr18",
+      "type": "facility",
+      "works": 98
+    },
+    {
+      "id": "I4210090124",
+      "name": "Tecnológico Nacional de México",
+      "ror": "https://ror.org/00davry38",
+      "type": "government",
+      "works": 97
+    },
+    {
+      "id": "I4405269384",
+      "name": "Instituto de Ciencias del Mar y Limnología",
+      "ror": "https://ror.org/040wdye98",
+      "type": "facility",
+      "works": 76
+    },
+    {
+      "id": "I200362191",
+      "name": "Universidad Autónoma Metropolitana",
+      "ror": "https://ror.org/02kta5139",
+      "type": "education",
+      "works": 61
+    },
+    {
+      "id": "I4210165284",
+      "name": "El Colegio de la Frontera Sur",
+      "ror": "https://ror.org/05bpb0y22",
+      "type": "facility",
+      "works": 55
+    },
+    {
+      "id": "I193181351",
+      "name": "Universidad de Guadalajara",
+      "ror": "https://ror.org/043xj7k26",
+      "type": "education",
+      "works": 54
+    },
+    {
+      "id": "I4210163111",
+      "name": "Secretaría de Ciencia, Humanidades, Tecnología e Innovación",
+      "ror": "https://ror.org/059ex5q34",
+      "type": "government",
+      "works": 54
+    },
+    {
+      "id": "I173664879",
+      "name": "Universidad Autónoma de Baja California",
+      "ror": "https://ror.org/05xwcq167",
+      "type": "education",
+      "works": 51
+    },
+    {
+      "id": "I129858807",
+      "name": "Universidad de Guanajuato",
+      "ror": "https://ror.org/058cjye32",
+      "type": "education",
+      "works": 40
+    },
+    {
+      "id": "I169046204",
+      "name": "Universidad Autónoma de Nuevo León",
+      "ror": "https://ror.org/01fh86n78",
+      "type": "education",
+      "works": 40
+    },
+    {
+      "id": "I196375840",
+      "name": "Universidad Autónoma de Sinaloa",
+      "ror": "https://ror.org/05g1mh260",
+      "type": "education",
+      "works": 38
+    },
+    {
+      "id": "I196664497",
+      "name": "Autonomous University of San Luis Potosí",
+      "ror": "https://ror.org/000917t60",
+      "type": "education",
+      "works": 32
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5114219774",
+      "name": "V.C. Shruti",
+      "works": 57
+    },
+    {
+      "id": "A5030240930",
+      "name": "Gurusamy Kutralam-Muniasamy",
+      "works": 55
+    },
+    {
+      "id": "A5071913656",
+      "name": "Fermín Pérez‐Guevara",
+      "works": 42
+    },
+    {
+      "id": "A5051886578",
+      "name": "Esperanza Huerta Lwanga",
+      "works": 36
+    },
+    {
+      "id": "A5037643486",
+      "name": "Mariana V. Capparelli",
+      "works": 29
+    },
+    {
+      "id": "A5079149819",
+      "name": "Juan Carlos Álvarez‐Zeferino",
+      "works": 23
+    },
+    {
+      "id": "A5033688749",
+      "name": "Alethia Vázquez‐Morillas",
+      "works": 22
+    },
+    {
+      "id": "A5076385686",
+      "name": "Arely Areanely Cruz‐Salas",
+      "works": 22
+    },
+    {
+      "id": "A5017448900",
+      "name": "Jaime Rendón–von Osten",
+      "works": 21
+    },
+    {
+      "id": "A5002709740",
+      "name": "Priyadarsi Debajyoti Roy",
+      "works": 20
+    },
+    {
+      "id": "A5020213833",
+      "name": "Jorge OLIVA UC",
+      "works": 19
+    },
+    {
+      "id": "A5003225227",
+      "name": "Merle M. Borges-Ramírez",
+      "works": 17
+    },
+    {
+      "id": "A5011467571",
+      "name": "Ignacio Elizalde",
+      "works": 15
+    },
+    {
+      "id": "A5000965589",
+      "name": "José R. Rivera-Hernández",
+      "works": 14
+    },
+    {
+      "id": "A5004720639",
+      "name": "Francisco Rodríguez‐González",
+      "works": 14
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "US",
+      "name": "United States",
+      "works": 111
+    },
+    {
+      "iso": "ES",
+      "name": "Spain",
+      "works": 90
+    },
+    {
+      "iso": "IN",
+      "name": "India",
+      "works": 63
+    },
+    {
+      "iso": "IT",
+      "name": "Italy",
+      "works": 45
+    },
+    {
+      "iso": "NL",
+      "name": "Netherlands",
+      "works": 45
+    },
+    {
+      "iso": "CN",
+      "name": "China",
+      "works": 40
+    },
+    {
+      "iso": "BR",
+      "name": "Brazil",
+      "works": 38
+    },
+    {
+      "iso": "GB",
+      "name": "United Kingdom",
+      "works": 35
+    },
+    {
+      "iso": "CO",
+      "name": "Colombia",
+      "works": 34
+    },
+    {
+      "iso": "CA",
+      "name": "Canada",
+      "works": 29
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in Mexico.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Mexico can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in Mexico.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Mexico can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in Mexico.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Mexico can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in Mexico.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Mexico can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from Mexico beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Mexico can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in Mexico.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Mexico can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}

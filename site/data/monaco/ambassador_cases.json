@@ -1,0 +1,941 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T04:45:30Z",
+  "region": "monaco",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 38,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 38,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-d3017b06f5c8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Monaco?",
+      "evidence": {
+        "institution_id": "I1281029379",
+        "institution_name": "International Atomic Energy Agency",
+        "works": 52,
+        "signals": [
+          "affiliation mentions \"Monaco\""
+        ],
+        "affiliation_examples": [
+          "Australian Rivers Institute, Griffith University, Gold Coast Campus, QLD 4215, Australia",
+          "Australian Rivers Institute, Griffith University, Southport, Australia",
+          "Australian Rivers Institute, Griffith University, Southport, QLD 4215, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e17439e75c49",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Monaco?",
+      "evidence": {
+        "institution_id": "I1294671590",
+        "institution_name": "Centre National de la Recherche Scientifique",
+        "works": 27,
+        "signals": [
+          "affiliation mentions \"Monaco\"",
+          "author country MC"
+        ],
+        "affiliation_examples": [
+          "CSM - Centre Scientifique de Monaco (Avenue Saint-Martin, MC 98000, Monaco - Monaco)",
+          "Centre National de la Recherche Scientifique, Université de Strasbourg, IPHC UMR, 7178 Strasbourg, France",
+          "Centre National de la Recherche Scientifique, Université de Strasbourg, IPHC UMR, 7178 Strasbourg, France; Centre Scientifique de Monaco, Département de Biologi"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-05a31d7be979",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Monaco?",
+      "evidence": {
+        "institution_id": "I4210099501",
+        "institution_name": "International Atomic Energy Agency",
+        "works": 27,
+        "signals": [
+          "affiliation mentions \"Monaco\""
+        ],
+        "affiliation_examples": [
+          "Australian Rivers Institute, Griffith University, Gold Coast Campus, QLD 4215, Australia",
+          "Australian Rivers Institute, Griffith University, Southport, QLD, 4215, Australia",
+          "Cátedra de Biotecnología, Departamento de Microbiología, Inmunología y Biotecnología, Facultad de Farmacia y Bioquímica, Universidad de Buenos Aires, Junín 956,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ece6f18d6560",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Monaco?",
+      "evidence": {
+        "institution_id": "I103531236",
+        "institution_name": "Boston College",
+        "works": 17,
+        "signals": [
+          "affiliation mentions \"Monaco\"",
+          "author country MC"
+        ],
+        "affiliation_examples": [
+          "8Program for Global Public Health and the Common Good, Boston College, Chestnut Hill, Massachusetts, USA",
+          "9Centre Scientifique de Monaco, Monaco",
+          "Biomedical Department, Centre Scientifique de Monaco"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-146863ad5e08",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Monaco?",
+      "evidence": {
+        "institution_id": "I154202486",
+        "institution_name": "Ifremer",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Monaco\""
+        ],
+        "affiliation_examples": [
+          "Environment Laboratories, International Atomic Energy Agency, 4a Quai Antoine 1er, 98000, Monaco",
+          "IFREMER, Laboratory of Biogeochemistry of Organic Contaminants, Rue de l'Ile d'Yeu, BP 21105, 44311 Nantes Cedex 3, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-09b4c8191cb7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Monaco?",
+      "evidence": {
+        "institution_id": "I4210166444",
+        "institution_name": "Institut de Recherche pour le Développement",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Monaco\"",
+          "author country MC"
+        ],
+        "affiliation_examples": [
+          "CSM - Centre Scientifique de Monaco (Avenue Saint-Martin, MC 98000, Monaco - Monaco)",
+          "IPHC - Institut Pluridisciplinaire Hubert Curien (23 rue Loess - BP 28 67037 Strasbourg Cedex - France)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-20ccf1c734e0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Monaco?",
+      "evidence": {
+        "institution_id": "I2746051580",
+        "institution_name": "Université Paris Sciences et Lettres",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Monaco\""
+        ],
+        "affiliation_examples": [
+          "EPHE, PSL Research University, USR3278 UPVD-CNRS, CRIOBE, Moorea, French Polynesia",
+          "Environment Laboratories, International Atomic Energy Agency, 4a Quai Antoine 1er, MC-98000 Monaco",
+          "International Atomic Energy Agency - Environment Laboratories, 4a Quai Antoine Ier, 98000, Principality of Monaco, Monaco"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5bed8211a5e6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Monaco?",
+      "evidence": {
+        "institution_id": "I881427289",
+        "institution_name": "University of Gothenburg",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Monaco\""
+        ],
+        "affiliation_examples": [
+          "Department of Biological and Environmental Sciences, University of Gothenburg, 405 30 Gothenburg, Sweden",
+          "Department of Marine Science, University of Gothenburg, Sweden",
+          "Department of Marine Sciences, University of Gothenburg, Kristineberg Marine Research Station, 451 78, Fiskebäckskil, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8d803ec79526",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Monaco?",
+      "evidence": {
+        "institution_id": "I4210124574",
+        "institution_name": "Centre de Recherches Insulaires et Observatoire de l'Environnement",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Monaco\""
+        ],
+        "affiliation_examples": [
+          "EPHE, PSL Research University, USR3278 UPVD-CNRS, CRIOBE, Moorea, French Polynesia",
+          "Environment Laboratories, International Atomic Energy Agency, 4a Quai Antoine 1er, MC-98000 Monaco",
+          "International Atomic Energy Agency - Environment Laboratories, 4a Quai Antoine Ier, 98000, Principality of Monaco, Monaco"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-36d0caafa676",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Monaco?",
+      "evidence": {
+        "institution_id": "I11701301",
+        "institution_name": "Griffith University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Monaco\""
+        ],
+        "affiliation_examples": [
+          "Australian Rivers Institute, Griffith University, Gold Coast Campus, QLD 4215, Australia",
+          "Australian Rivers Institute, Griffith University, Southport, Australia",
+          "Australian Rivers Institute, Griffith University, Southport, QLD 4215, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a53272a14ddb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Monaco?",
+      "evidence": {
+        "institution_id": "I132053463",
+        "institution_name": "Université Libre de Bruxelles",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Monaco\""
+        ],
+        "affiliation_examples": [
+          "International Atomic Energy Agency, Environment Laboratories, 4a, Quai Antoine 1er, MC-98000, Monaco, Principality of Monaco",
+          "International Atomic Energy Agency, Marine Environment Laboratories, Radioecology Laboratory, 4a, Quai Antoine 1er, MC-98000 Monaco, Principality of Monaco",
+          "Laboratoire de Biologie marine (CP 160/15), Université Libre de Bruxelles, Av. F.D. Roosevelt 50, B-1050 Brussels, Belgium"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9d34ebb7b628",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Monaco?",
+      "evidence": {
+        "institution_id": "I159885104",
+        "institution_name": "École Pratique des Hautes Études",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Monaco\"",
+          "author country MC"
+        ],
+        "affiliation_examples": [
+          "CSM - Centre Scientifique de Monaco (Avenue Saint-Martin, MC 98000, Monaco - Monaco)",
+          "IPHC - Institut Pluridisciplinaire Hubert Curien (23 rue Loess - BP 28 67037 Strasbourg Cedex - France)",
+          "International Atomic Energy Agency, Environment Laboratories, 4a, Quai Antoine 1er, Principality of Monaco, Monaco"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3341c407c449",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Monaco?",
+      "evidence": {
+        "institution_id": "I4405288260",
+        "institution_name": "Australian Rivers Institute",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Monaco\""
+        ],
+        "affiliation_examples": [
+          "Australian Rivers Institute, Griffith University, Gold Coast Campus, QLD 4215, Australia",
+          "Australian Rivers Institute, Griffith University, Southport, Australia",
+          "Australian Rivers Institute, Griffith University, Southport, QLD 4215, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-372cf8c4bc88",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Monaco?",
+      "evidence": {
+        "institution_id": "I151201029",
+        "institution_name": "Consejo Nacional de Investigaciones Científicas y Técnicas",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Monaco\""
+        ],
+        "affiliation_examples": [
+          "Cátedra de Biotecnología, Departamento de Microbiología, Inmunología y Biotecnología, Facultad de Farmacia y Bioquímica, Universidad de Buenos Aires, Junín 956,",
+          "IAEA Marine Environment Laboratories, Department of Nuclear Sciences and Applications, International Atomic Energy Agency, 98000 Monaco, Monaco",
+          "Instituto de Nanobiotecnología (NANOBIOTEC), Consejo Nacional de Investigaciones Científicas y Técnicas (CONICET), Universidad de Buenos Aires (UBA), Junín 956,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7409e4a59ca3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Monaco?",
+      "evidence": {
+        "institution_id": "I200418177",
+        "institution_name": "Tethys Research Institute",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Monaco\""
+        ],
+        "affiliation_examples": [
+          "ACCOBAMS Secretariat (Jardin de l’UNESCO, MC 98000, Monaco - Monaco)",
+          "ACCOBAMS, Monaco, Monaco",
+          "Tethys Research Institute [ITALIE] (Acquario Civico, Viale G.B. Gadio 2, 20121, Milano, Italy - Italy)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-296d65d81133",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Monaco?",
+      "evidence": {
+        "institution_id": "I201841394",
+        "institution_name": "Université Côte d'Azur",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Monaco\"",
+          "author country MC"
+        ],
+        "affiliation_examples": [
+          "Centre Scientifique de Monaco, Biologie Marine",
+          "LIA ROPSE, Laboratoire International Associé, Centre Scientifique de Monaco, Université Côte d'Azur, Nice, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e827fbd02509",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Monaco?",
+      "evidence": {
+        "institution_id": "I2135383",
+        "institution_name": "Escuela Superior Politecnica del Litoral",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Monaco\""
+        ],
+        "affiliation_examples": [
+          "ESPOL Polytechnic University, Escuela Superior Politécnica del Litoral ESPOL, Facultad de Ingeniería Marítima y Ciencias del Mar. Campus Gustavo Galindo, Guayaq",
+          "Facultad de Ingeniería Marítima y Ciencias del Mar, Escuela Superior Politécnica del Litoral ESPOL, Campus Gustavo Galindo, Guayaquil, Ecuador",
+          "Galapagos Marine Research and Exploration, GMaRE, Joint ESPOL-CDF program, Charles Darwin Research Station, Galapagos Islands, Ecuador"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-976c7a16269a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Monaco?",
+      "evidence": {
+        "institution_id": "I4392021110",
+        "institution_name": "Pacific Coastal and Marine Science Center",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Monaco\""
+        ],
+        "affiliation_examples": [
+          "International Atomic Energy Agency, Marine Environment Laboratories, Monaco, Principality of Monaco; Pacific Coastal and Marine Science Center, U.S. Geological",
+          "International Atomic Energy Agency, Marine Environment Laboratories, Principality of Monaco, Monaco",
+          "International Atomic Energy Agency, Principality of Monaco, Monaco"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8b3f436a844d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Monaco?",
+      "evidence": {
+        "institution_id": "I1286329397",
+        "institution_name": "United States Geological Survey",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Monaco\""
+        ],
+        "affiliation_examples": [
+          "International Atomic Energy Agency, Marine Environment Laboratories, Principality of Monaco, Monaco",
+          "Pacific Coastal and Marine Science Center, U.S. Geological Survey, Santa Cruz, CA, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-55aedb67baa6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Monaco?",
+      "evidence": {
+        "institution_id": "I24354313",
+        "institution_name": "Universidad de Buenos Aires",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Monaco\""
+        ],
+        "affiliation_examples": [
+          "Cátedra de Biotecnología, Departamento de Microbiología, Inmunología y Biotecnología, Facultad de Farmacia y Bioquímica, Universidad de Buenos Aires, Junín 956,",
+          "IAEA Marine Environment Laboratories, Department of Nuclear Sciences and Applications, International Atomic Energy Agency, 98000 Monaco, Monaco",
+          "Instituto de Nanobiotecnología (NANOBIOTEC), Consejo Nacional de Investigaciones Científicas y Técnicas (CONICET), Universidad de Buenos Aires (UBA), Junín 956,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-63834ff1372e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Monaco?",
+      "evidence": {
+        "institution_id": "I34403800",
+        "institution_name": "GEOMAR Helmholtz Centre for Ocean Research Kiel",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Monaco\""
+        ],
+        "affiliation_examples": [
+          "GEOMAR Helmholtz Centre for Ocean Research Kiel, Wischhofstr. 1-3, 24148, Kiel, Germany",
+          "GEOMAR, Helmholtz Centre for Ocean Research Kiel, Kiel, Germany",
+          "IAEA Environment Laboratories, 4a Quai Antoine 1er, 98000, Monaco, Principality of, Monaco"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-97e33c610702",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Monaco?",
+      "evidence": {
+        "institution_id": "I12079687",
+        "institution_name": "Edith Cowan University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Monaco\""
+        ],
+        "affiliation_examples": [
+          "Department of Physics, Institute of Environmental Science and Technology, Universitat Autònoma de Barcelona, Bellaterra, Spain",
+          "International Atomic Energy Agency, Marine Environment Laboratories, Monaco, Principality of Monaco",
+          "School of Science, Centre for Marine Ecosystems Research, Edith Cowan University, Joondalup, WA, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d5d356be3e76",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Monaco?",
+      "evidence": {
+        "institution_id": "I121820613",
+        "institution_name": "Louisiana State University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Monaco\""
+        ],
+        "affiliation_examples": [
+          "Department of Oceanography and Coastal Sciences, Louisiana State University, Baton Rouge, LA, USA",
+          "Department of Oceanography and Coastal Sciences, Louisiana State University, Baton Rouge, LA, United States",
+          "International Atomic Energy Agency- Environment Laboratories, Principality of Monaco, Monaco"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a4ceec1390cf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Monaco?",
+      "evidence": {
+        "institution_id": "I126860399",
+        "institution_name": "Charles Darwin Foundation",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Monaco\""
+        ],
+        "affiliation_examples": [
+          "ESPOL Polytechnic University, Escuela Superior Politécnica del Litoral ESPOL, Facultad de Ingeniería Marítima y Ciencias del Mar. Campus Gustavo Galindo, Guayaq",
+          "Facultad de Ingeniería Marítima y Ciencias del Mar, Escuela Superior Politécnica del Litoral ESPOL, Campus Gustavo Galindo, Guayaquil, Ecuador",
+          "Galapagos Marine Research and Exploration, GMaRE, Joint ESPOL-CDF program, Charles Darwin Research Station, Galapagos Islands, Ecuador"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-62eabe73324f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Monaco?",
+      "evidence": {
+        "institution_id": "I19894307",
+        "institution_name": "Université de Montpellier",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Monaco\"",
+          "author country MC"
+        ],
+        "affiliation_examples": [
+          "CSM - Centre Scientifique de Monaco (Avenue Saint-Martin, MC 98000, Monaco - Monaco)",
+          "IPHC - Institut Pluridisciplinaire Hubert Curien (23 rue Loess - BP 28 67037 Strasbourg Cedex - France)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-de6e786034c1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Monaco?",
+      "evidence": {
+        "institution_id": "I2899451211",
+        "institution_name": "Institut Pluridisciplinaire Hubert Curien",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Monaco\"",
+          "author country MC"
+        ],
+        "affiliation_examples": [
+          "CSM - Centre Scientifique de Monaco (Avenue Saint-Martin, MC 98000, Monaco - Monaco)",
+          "Centre National de la Recherche Scientifique, Université de Strasbourg, IPHC UMR, 7178 Strasbourg, France",
+          "Centre National de la Recherche Scientifique, Université de Strasbourg, IPHC UMR, 7178 Strasbourg, France; Centre Scientifique de Monaco, Département de Biologi"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9f18d93a2532",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Monaco?",
+      "evidence": {
+        "institution_id": "I4210089824",
+        "institution_name": "Centre d'Écologie Fonctionnelle et Évolutive",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Monaco\"",
+          "author country MC"
+        ],
+        "affiliation_examples": [
+          "CSM - Centre Scientifique de Monaco (Avenue Saint-Martin, MC 98000, Monaco - Monaco)",
+          "IPHC - Institut Pluridisciplinaire Hubert Curien (23 rue Loess - BP 28 67037 Strasbourg Cedex - France)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5a896b57dc7f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Monaco?",
+      "evidence": {
+        "institution_id": "I4387155229",
+        "institution_name": "Centro de Estudos do Ambiente e do Mar",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Monaco\"",
+          "author country MC"
+        ],
+        "affiliation_examples": [
+          "Centre Scientifique de Monaco , Coral Ecophysiology Team , Monaco , Monaco Department of Biology ,",
+          "Centre Scientifique de Monaco, Coral Ecophysiology Team, Monaco, Monaco",
+          "Department of Biology, Laboratory for Innovation and Sustainability of Marine Biological Resources (ECOMARE), Centre for Environmental and Marine Studies, Unive"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f38ebf885339",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Monaco?",
+      "evidence": {
+        "institution_id": "I68947357",
+        "institution_name": "Université de Strasbourg",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Monaco\"",
+          "author country MC"
+        ],
+        "affiliation_examples": [
+          "CSM - Centre Scientifique de Monaco (Avenue Saint-Martin, MC 98000, Monaco - Monaco)",
+          "Centre National de la Recherche Scientifique, Université de Strasbourg, IPHC UMR, 7178 Strasbourg, France",
+          "Centre National de la Recherche Scientifique, Université de Strasbourg, IPHC UMR, 7178 Strasbourg, France; Centre Scientifique de Monaco, Département de Biologi"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b298e0acfb31",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Monaco?",
+      "evidence": {
+        "institution_id": "I103187081",
+        "institution_name": "Smithsonian Institution",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Monaco\"",
+          "author country MC"
+        ],
+        "affiliation_examples": [
+          "Centre Scientifique de Monaco, Coral Ecophysiology Team, 8 Quai Antoine 1er, MC-98000, Monaco",
+          "Smithsonian Tropical Research Institute, Smithsonian Institution, Ciudad de Panamá, 0843-03092, Panama"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7a0712c4d57f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Monaco?",
+      "evidence": {
+        "institution_id": "I123044942",
+        "institution_name": "Universitat Autònoma de Barcelona",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Monaco\""
+        ],
+        "affiliation_examples": [
+          "Department of Physics, Institute of Environmental Science and Technology, Universitat Autònoma de Barcelona, Bellaterra, Spain",
+          "International Atomic Energy Agency, Marine Environment Laboratories, Monaco, Principality of Monaco",
+          "School of Science, Centre for Marine Ecosystems Research, Edith Cowan University, Joondalup, WA, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b5c886cdc4f6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Monaco?",
+      "evidence": {
+        "institution_id": "I126158947",
+        "institution_name": "Universidade Federal da Bahia",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Monaco\""
+        ],
+        "affiliation_examples": [
+          "Centro Interdisciplinar de Energia e Ambiente (CIEnAm), Universidade Federal da Bahia, Salvador, Brazil",
+          "Instituto de Química, Universidade Federal da Bahia, Salvador, Brazil",
+          "Marine Environment Laboratories, International Atomic Energy Agency (IAEA), Monaco, Principality of Monaco"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b885a9058cf2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Monaco?",
+      "evidence": {
+        "institution_id": "I128212801",
+        "institution_name": "Smithsonian Tropical Research Institute",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Monaco\"",
+          "author country MC"
+        ],
+        "affiliation_examples": [
+          "Centre Scientifique de Monaco, Coral Ecophysiology Team, 8 Quai Antoine 1er, MC-98000, Monaco",
+          "Smithsonian Tropical Research Institute, Smithsonian Institution, Ciudad de Panamá, 0843-03092, Panama"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f083c82660ee",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Monaco?",
+      "evidence": {
+        "institution_id": "I4210090124",
+        "institution_name": "Tecnológico Nacional de México",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Monaco\""
+        ],
+        "affiliation_examples": [
+          "IAEA Environment Laboratoires, 4 Quai Antoine 1er B.P. 800, MC-98000, Monaco",
+          "Instituto Tecnológico de Toluca. Av. Tecnológico s/n. Colonia Agrícola Bellavista Metepec, México C. P. 52149",
+          "TECNM/Instituto Tecnológico de Toluca-DEPI. Av. Tecnológico s/n. Colonia Agrícola Bellavista Metepec, C. P. 52149, Mexico"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2b5043678351",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Monaco?",
+      "evidence": {
+        "institution_id": "I4210165487",
+        "institution_name": "Instituto Tecnológico de Toluca",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Monaco\""
+        ],
+        "affiliation_examples": [
+          "IAEA Environment Laboratoires, 4 Quai Antoine 1er B.P. 800, MC-98000, Monaco",
+          "Instituto Tecnológico de Toluca. Av. Tecnológico s/n. Colonia Agrícola Bellavista Metepec, México C. P. 52149",
+          "TECNM/Instituto Tecnológico de Toluca-DEPI. Av. Tecnológico s/n. Colonia Agrícola Bellavista Metepec, C. P. 52149, Mexico"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5b0b4746de5d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Monaco?",
+      "evidence": {
+        "institution_id": "I4210166017",
+        "institution_name": "Institut de Mathématiques de Bordeaux",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Monaco\"",
+          "author country MC"
+        ],
+        "affiliation_examples": [
+          "CSM - Centre Scientifique de Monaco (Avenue Saint-Martin, MC 98000, Monaco - Monaco)",
+          "IMB - Institut de Mathématiques de Bordeaux (351 cours de la Libération 33405 TALENCE CEDEX - France)",
+          "IPHC - Institut Pluridisciplinaire Hubert Curien (23 rue Loess - BP 28 67037 Strasbourg Cedex - France)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-97d78a19c9a5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Monaco?",
+      "evidence": {
+        "institution_id": "I60858718",
+        "institution_name": "University of Aveiro",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Monaco\"",
+          "author country MC"
+        ],
+        "affiliation_examples": [
+          "Centre Scientifique de Monaco , Coral Ecophysiology Team , Monaco , Monaco Department of Biology ,",
+          "Centre Scientifique de Monaco, Coral Ecophysiology Team, Monaco, Monaco",
+          "Department of Biology, Laboratory for Innovation and Sustainability of Marine Biological Resources (ECOMARE), Centre for Environmental and Marine Studies, Unive"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-73de2fecfbe2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Monaco?",
+      "evidence": {
+        "institution_id": "I88170914",
+        "institution_name": "Scottish Association For Marine Science",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Monaco\""
+        ],
+        "affiliation_examples": [
+          "International Atomic Energy Agency, Marine Environment Laboratories, Principality of Monaco, Monaco",
+          "Scottish Association for Marine Science, Oban, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

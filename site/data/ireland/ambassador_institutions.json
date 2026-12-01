@@ -1,0 +1,440 @@
+{
+  "schema": "amb-v1",
+  "generated_at": "2026-12-01T03:41:56Z",
+  "region": "ireland",
+  "rule": "An institution is eligible when at least 3 plastics works in this region's corpus have an author at it, and its OpenAlex type is education, government, nonprofit or facility. Domains come from the institution's homepage and ROR website, reduced to the registrable domain (the last two labels, or three under a two-level suffix such as ca.gov); subdomains are accepted. Free-mail and generic domains are never listed. Owner overrides add or remove domains. An institution with no known domain is listed with needs_domain true. An institution an owner or region lead approved as a proposal is listed with its domain, without the works minimum (source approved_proposal).",
+  "min_works": 3,
+  "eligible_types": [
+    "education",
+    "government",
+    "nonprofit",
+    "facility"
+  ],
+  "trusted_email_suffixes": [],
+  "institutions": [
+    {
+      "id": "I100930933",
+      "name": "University College Dublin",
+      "type": "education",
+      "works": 153,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05m7pjf47",
+      "acronyms": [
+        "UCD"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I205274468",
+      "name": "Trinity College Dublin",
+      "type": "education",
+      "works": 109,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02tyrky19",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I27577105",
+      "name": "University College Cork",
+      "type": "education",
+      "works": 94,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03265fv13",
+      "acronyms": [
+        "UCC"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I188760350",
+      "name": "Ollscoil na Gaillimhe – University of Galway",
+      "type": "education",
+      "works": 75,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03bea9k73",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I63871047",
+      "name": "Galway-Mayo Institute of Technology",
+      "type": "education",
+      "works": 53,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/024j9sx72",
+      "acronyms": [
+        "GMIT"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I42934936",
+      "name": "Dublin City University",
+      "type": "education",
+      "works": 38,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04a1a1e81",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210112033",
+      "name": "Advanced Materials and BioEngineering Research",
+      "type": "facility",
+      "works": 36,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01c4rxk68",
+      "acronyms": [
+        "AMBER"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4387152698",
+      "name": "Atlantic Technological University",
+      "type": "education",
+      "works": 36,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0458dap48",
+      "acronyms": [
+        "ATU"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4387152804",
+      "name": "Technological University of the Shannon: Midlands Midwest",
+      "type": "education",
+      "works": 32,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04efm0253",
+      "acronyms": [
+        "TUS"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210144925",
+      "name": "Technological University Dublin",
+      "type": "education",
+      "works": 31,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04t0qbt32",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I230495080",
+      "name": "University of Limerick",
+      "type": "education",
+      "works": 30,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00a0n9e72",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210155205",
+      "name": "Marine Institute",
+      "type": "government",
+      "works": 19,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05581wm82",
+      "acronyms": [
+        "MI"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I151939572",
+      "name": "Athlone Institute of Technology",
+      "type": "education",
+      "works": 15,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02dyxwz31",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405272103",
+      "name": "SFI Research Centre for Energy, Climate and Marine",
+      "type": "facility",
+      "works": 14,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03jjxf446",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I181231927",
+      "name": "National University of Ireland",
+      "type": "education",
+      "works": 12,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00shsf120",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I141766778",
+      "name": "Teagasc - The Irish Agriculture and Food Development Authority",
+      "type": "facility",
+      "works": 12,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03sx84n71",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405290992",
+      "name": "Ashtown Food Research Centre",
+      "type": "facility",
+      "works": 8,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03e3wdx72",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405287929",
+      "name": "Moorepark Food Research Centre",
+      "type": "facility",
+      "works": 8,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/007p5a069",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4387156359",
+      "name": "South East Technological University",
+      "type": "education",
+      "works": 8,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03fgx6868",
+      "acronyms": [
+        "SETU"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210100923",
+      "name": "Munster Technological University",
+      "type": "facility",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/013xpqh61",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I94876832",
+      "name": "Dundalk Institute of Technology",
+      "type": "education",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01800zd49",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I142762351",
+      "name": "Royal College of Surgeons in Ireland",
+      "type": "education",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01hxy9878",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210123295",
+      "name": "I-Form Advanced Manufacturing Research Centre",
+      "type": "facility",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/022715v20",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I70277191",
+      "name": "Institute of Technology Carlow",
+      "type": "government",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02frwys47",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I168346926",
+      "name": "Science Foundation Ireland",
+      "type": "nonprofit",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0271asj38",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405269133",
+      "name": "Synthesis and Solid State Pharmaceutical Centre",
+      "type": "facility",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/036q2ga39",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I55513165",
+      "name": "Tyndall National Institute",
+      "type": "facility",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/007ecwd34",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4387154713",
+      "name": "Cork Institute of Technology",
+      "type": "facility",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/012qxnm65",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210120019",
+      "name": "Department of Housing, Local Government and Heritage",
+      "type": "government",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02g0awj19",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4387153685",
+      "name": "Dublin Institute of Technology",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/029nmgq20",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I82288201",
+      "name": "Institute of Technology Sligo",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/032fvf508",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I157286207",
+      "name": "National University of Ireland, Maynooth",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/048nfjm95",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4396570649",
+      "name": "Research Ireland Centre for Applied Geosciences",
+      "type": "facility",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02010jg37",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210095504",
+      "name": "Shannon Applied Biotechnology Centre",
+      "type": "facility",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00rve9x39",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    }
+  ]
+}

@@ -14,6 +14,7 @@ Usage (repo root)::
 
     py -3.14 scripts/add_registry_countries.py --dry-run
     py -3.14 scripts/add_registry_countries.py --limit 20
+    py -3.14 scripts/add_registry_countries.py --limit 50 --skip germany --skip india
     py -3.14 scripts/add_registry_countries.py --check   # exit 1 while entries are missing
 
 Exit codes: 0 ok; 1 ``--check`` found missing entries; 2 refused (duplicate or colliding slug,
@@ -214,8 +215,11 @@ def append_entries(text: str, entries: list[NewEntry]) -> str:
     return prefix + render_block(entries, newline)
 
 
-def _select(entries: list[NewEntry], limit: int | None) -> list[NewEntry]:
-    return entries if limit is None else entries[:limit]
+def _select(
+    entries: list[NewEntry], limit: int | None, skip: frozenset[str] = frozenset()
+) -> list[NewEntry]:
+    kept = [entry for entry in entries if entry.slug not in skip]
+    return kept if limit is None else kept[:limit]
 
 
 def run(args: argparse.Namespace) -> int:
@@ -231,7 +235,12 @@ def run(args: argparse.Namespace) -> int:
         print(f"registry covers all {len(countries)} countries.")
         return 0
 
-    chosen = _select(missing, args.limit)
+    skip = frozenset(args.skip or ())
+    unknown = sorted(skip - {entry.slug for entry in missing})
+    if unknown:
+        print(f"--skip names no missing country: {', '.join(unknown)}", file=sys.stderr)
+        return 2
+    chosen = _select(missing, args.limit, skip)
     if args.dry_run:
         print(f"would add {len(chosen)} of {len(missing)} missing countries:")
         for entry in chosen:
@@ -259,6 +268,12 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--framework-src", default=str(DEFAULT_FRAMEWORK_SRC))
     parser.add_argument(
         "--limit", type=int, default=None, help="add only the first N new countries"
+    )
+    parser.add_argument(
+        "--skip",
+        action="append",
+        metavar="SLUG",
+        help="hold this missing country back (repeatable; e.g. the largest countries)",
     )
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--dry-run", action="store_true", help="print what would be added")

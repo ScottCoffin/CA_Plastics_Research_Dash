@@ -1,0 +1,507 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "guyana",
+  "name": "Guyana",
+  "iso": "GY",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 14,
+    "first_year": 2019,
+    "last_complete_year": 2025,
+    "works_with_pmid": 2
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1971,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1972,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1973,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1974,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1975,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1976,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1977,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1978,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1979,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1980,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1981,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1982,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1983,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1984,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1985,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1986,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1987,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1988,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1989,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1990,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1991,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1992,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1993,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1994,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1995,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1996,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1997,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1998,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1999,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2000,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2001,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2002,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2003,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2004,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2005,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2006,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2007,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2008,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2009,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2010,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2011,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2012,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2013,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2014,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2015,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2016,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2017,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2018,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2019,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2020,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2021,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2022,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2023,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2024,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2025,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2026,
+      "count": 6,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 11
+    },
+    {
+      "id": "T10488",
+      "name": "Nanocomposite Films for Food Packaging",
+      "count": 1
+    },
+    {
+      "id": "T10610",
+      "name": "Advanced Cellulose Research Studies",
+      "count": 1
+    },
+    {
+      "id": "T14179",
+      "name": "Waste Management and Recycling",
+      "count": 1
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I93364004",
+      "name": "University of Guyana",
+      "ror": "https://ror.org/05d8pm274",
+      "type": "education",
+      "works": 12
+    },
+    {
+      "id": "I2802650199",
+      "name": "Texila American University",
+      "ror": "https://ror.org/051qp9k68",
+      "type": "education",
+      "works": 2
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5030594161",
+      "name": "Temitope D. Timothy Oyedotun",
+      "works": 3
+    },
+    {
+      "id": "A5063433641",
+      "name": "Gyanpriya Maharaj",
+      "works": 3
+    },
+    {
+      "id": "A5020514572",
+      "name": "Seon Hamer",
+      "works": 2
+    },
+    {
+      "id": "A5022635246",
+      "name": "Mark Ram",
+      "works": 2
+    },
+    {
+      "id": "A5074734026",
+      "name": "Oche Joseph Otorkpa",
+      "works": 2
+    },
+    {
+      "id": "A5124279742",
+      "name": "Mohammad Ayaz Ahmad",
+      "works": 2
+    },
+    {
+      "id": "A5000563522",
+      "name": "Stephan Moonsammy",
+      "works": 1
+    },
+    {
+      "id": "A5025599697",
+      "name": "Ruth Daniel",
+      "works": 1
+    },
+    {
+      "id": "A5035533014",
+      "name": "Rovindra Lakenarine",
+      "works": 1
+    },
+    {
+      "id": "A5049738807",
+      "name": "Lakhnarayan Kumar Bhagarathi",
+      "works": 1
+    },
+    {
+      "id": "A5052025938",
+      "name": "Linda Johnson-Bhola",
+      "works": 1
+    },
+    {
+      "id": "A5054105828",
+      "name": "Vishal Mahabir",
+      "works": 1
+    },
+    {
+      "id": "A5055713383",
+      "name": "M. Ayaz Ahmad",
+      "works": 1
+    },
+    {
+      "id": "A5069575354",
+      "name": "Phillip N. B. DaSilva",
+      "works": 1
+    },
+    {
+      "id": "A5075682428",
+      "name": "Patrick Ketwaru",
+      "works": 1
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "SA",
+      "name": "Saudi Arabia",
+      "works": 3
+    },
+    {
+      "iso": "CA",
+      "name": "Canada",
+      "works": 2
+    },
+    {
+      "iso": "NG",
+      "name": "Nigeria",
+      "works": 2
+    },
+    {
+      "iso": "JP",
+      "name": "Japan",
+      "works": 1
+    },
+    {
+      "iso": "PE",
+      "name": "Peru",
+      "works": 1
+    },
+    {
+      "iso": "US",
+      "name": "United States",
+      "works": 1
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in Guyana.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Guyana can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in Guyana.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Guyana can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in Guyana.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Guyana can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in Guyana.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Guyana can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from Guyana beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Guyana can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in Guyana.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Guyana can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}

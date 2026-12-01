@@ -1,0 +1,1061 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T03:39:26Z",
+  "region": "iraq",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 42,
+    "institution_type": 0,
+    "local_language_relevance": 1,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 42,
+    "institution_type": 0,
+    "local_language_relevance": 1,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-5013aa4a9519",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iraq?",
+      "evidence": {
+        "institution_id": "I74319210",
+        "institution_name": "Chitkara University",
+        "works": 15,
+        "signals": [
+          "affiliation mentions \"Iraq\"",
+          "author country IQ"
+        ],
+        "affiliation_examples": [
+          "Centre for Research Impact and Outcome, Chitkara University, Rajpura, 140417, Punjab, India",
+          "Centre of Research Impact and Outcome, Chitkara University, Rajpura, 140417, Punjab, India",
+          "Department of Computers Techniques Engineering, College of Technical Engineering, The Islamic University, Najaf, Iraq"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-05e6bf751479",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iraq?",
+      "evidence": {
+        "institution_id": "I85461943",
+        "institution_name": "Saveetha University",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Iraq\"",
+          "author country IQ"
+        ],
+        "affiliation_examples": [
+          "Centre for Research Impact and Outcome, Chitkara University, Rajpura, 140417, Punjab, India",
+          "Department of Electronics and Communication Engineering, Saveetha School of Engineering, Saveetha Institute of Medical and Technical Sciences, Saveetha Universi",
+          "Department of VLSI Microelectronics, Saveetha School of Engineering, Saveetha Institute of Medical and Technical Sciences (SIMATS), Saveetha University, Chennai"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3502a8936371",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iraq?",
+      "evidence": {
+        "institution_id": "I9694494",
+        "institution_name": "Parul University",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Iraq\"",
+          "author country IQ"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Science, Parul Institute of Applied Sciences, Parul University Vadodara, Gujrat, 391760, India",
+          "Department of Environmental Science, Parul Institute of Applied Sciences, Parul University, Vadodara, Gujarat 391760, India",
+          "Department of Environmental Science, Parul Institute of Applied Sciences, Parul University, Vadodara, Gujarat, 391760, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c71a57c8f29e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iraq?",
+      "evidence": {
+        "institution_id": "I885383172",
+        "institution_name": "National University of Malaysia",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Iraq\"",
+          "author country IQ"
+        ],
+        "affiliation_examples": [
+          "Faculty of Engineering and Built Environment, Research Centre for Sustainable Process Technology (CESPRO), Universiti Kebangsaan Malaysia, Bangi, Malaysia",
+          "Faculty of Engineering and Technology, School of Civil Engineering and Built Environment, Liverpool John Moores University (LJMU), Liverpool, UK",
+          "University of Babylon, Babylon, Iraq"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8c696cde2f45",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iraq?",
+      "evidence": {
+        "institution_id": "I4405254558",
+        "institution_name": "Southern Delta University, Ozoro",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Iraq\"",
+          "author country IQ"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, College of Sciences, Al-Nahrain University, Baghdad, Iraq",
+          "Department of Chemistry, Faculty of Science, Delta State University of Science and Technology, Ozoro, Delta State, Nigeria",
+          "Department of Chemistry, Faculty of Science, Delta State University of Science and Technology, Ozoro, Nigeria"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0472f76e0cac",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iraq?",
+      "evidence": {
+        "institution_id": "I79156528",
+        "institution_name": "Universiti Tenaga Nasional",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Iraq\"",
+          "author country IQ"
+        ],
+        "affiliation_examples": [
+          "Al-Qalam University College, Kirkuk 36001, Iraq",
+          "Institute of Energy Infrastructure, Universiti Tenaga Nasional, Jalan IKRAM-UNITEN, 43000 Kajang, Selangor, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-35ed52acb856",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iraq?",
+      "evidence": {
+        "institution_id": "I190632392",
+        "institution_name": "Luleå University of Technology",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Iraq\"",
+          "author country IQ"
+        ],
+        "affiliation_examples": [
+          "Dept. of Building and Construction Engineering, Univ. of Technology, 19006, Baghdad, Iraq",
+          "Dept. of Civil, Environmental, and Natural Resources Engineering, Luleå Univ. of Technology, 97187 Luleå, Sweden; Dept. of Building and Construction Engineering",
+          "Dept. of Civil, Environmental, and Natural Resources Engineering, Luleå Univ. of Technology, 97187, Luleå, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-578745ad99cd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iraq?",
+      "evidence": {
+        "institution_id": "I82724352",
+        "institution_name": "Universiti Teknologi MARA",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Iraq\"",
+          "author country IQ"
+        ],
+        "affiliation_examples": [
+          "Faculty of Chemical Engineering, University Technology MARA, Malaysia and Northern Technical University, Hawija Technical Institute, Renewable Energy Research U"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d7581d2a0e70",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iraq?",
+      "evidence": {
+        "institution_id": "I107720978",
+        "institution_name": "Ain Shams University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Iraq\"",
+          "author country IQ"
+        ],
+        "affiliation_examples": [
+          "Biology Department, College of Education, University of Al-Qadisiyah, Iraq",
+          "Department of Ecology , College of Science , University of Basrah , Iraq",
+          "Egyptian Journal of Aquatic Biology & Fisheries Zoology Department , Faculty of Science , Ain Shams University , Cairo , Egypt"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9930ab1ab6c3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iraq?",
+      "evidence": {
+        "institution_id": "I34628043",
+        "institution_name": "AMET University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Iraq\"",
+          "author country IQ"
+        ],
+        "affiliation_examples": [
+          "- Department of Computers Techniques Engineering , College of Technical Engineering , Islamic University of Najaf , Najaf , Iraq;",
+          "- Department of Marine Engineering , AMET University , Kanathur , Tamil Nadu , India",
+          "- Department of Marine Engineering , AMET University , Tamil Nadu , India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-504152b4ee64",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iraq?",
+      "evidence": {
+        "institution_id": "I4576418",
+        "institution_name": "University of Technology Malaysia",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Iraq\"",
+          "author country IQ"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, College of Engineering, University of Kufa, Kufa, Iraq",
+          "School of Civil Engineering, Faculty of Engineering, Universiti Teknologi Malaysia, Skudai, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d6bcb6141fa6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iraq?",
+      "evidence": {
+        "institution_id": "I63098007",
+        "institution_name": "Liverpool John Moores University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Iraq\"",
+          "author country IQ"
+        ],
+        "affiliation_examples": [
+          "Faculty of Engineering and Built Environment, Research Centre for Sustainable Process Technology (CESPRO), Universiti Kebangsaan Malaysia, Bangi, Malaysia",
+          "Faculty of Engineering and Technology, School of Civil Engineering and Built Environment, Liverpool John Moores University (LJMU), Liverpool, UK",
+          "University of Babylon, Babylon, Iraq"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-81a793fdde2c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iraq?",
+      "evidence": {
+        "institution_id": "I80538482",
+        "institution_name": "Harran University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Iraq\"",
+          "author country IQ"
+        ],
+        "affiliation_examples": [
+          "Civil Engineering Department, University of Garmian, Kalar, Kurdistan Region, Iraq",
+          "Department of Civil Engineering, Harran University, Sanlıurfa, Turkey",
+          "Department of Civil Engineering, Harran University, Şanlıurfa, Turkey"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2448dd0e7edf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iraq?",
+      "evidence": {
+        "institution_id": "I126527374",
+        "institution_name": "Peoples' Friendship University of Russia",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Iraq\"",
+          "author country IQ"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, Peoples’ Friendship University of Russia Named After Patrice Lumumba (RUDN), Moscow, Russian Federation",
+          "Roads and Transport Engineering Department, University of Al-Qadisiyah, Ad Diwaniyah, Iraq"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-49223218fcc8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iraq?",
+      "evidence": {
+        "institution_id": "I130823665",
+        "institution_name": "Ural Federal University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Iraq\"",
+          "author country IQ"
+        ],
+        "affiliation_examples": [
+          "Department of Nuclear and Renewable Energy, Ural Federal University Named after the First President of Russia Boris Yeltsin, Ekaterinburg, 620002, Russia",
+          "Department of Technical Sciences, Western Caspian University, Baku, AZ1033, Azerbaijan",
+          "Refrigeration &Air-condition Department, Technical Engineering College, The Islamic University, Najaf, Iraq"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7af1c65176e9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iraq?",
+      "evidence": {
+        "institution_id": "I131249849",
+        "institution_name": "Oregon State University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Iraq\"",
+          "author country IQ"
+        ],
+        "affiliation_examples": [
+          "College of Agriculture, Al-Qasim Green University, Babylon, Iraq",
+          "Department of Biological and Ecological Engineering, Oregon State University, Corvallis, OR 97331, United States",
+          "Department of Biological and Ecological Engineering, Oregon State University, Corvallis, Oregon 97331, United States"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-28e3fe90397b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iraq?",
+      "evidence": {
+        "institution_id": "I139322472",
+        "institution_name": "Universiti Sains Malaysia",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Iraq\"",
+          "author country IQ"
+        ],
+        "affiliation_examples": [
+          "Al-Ayen Iraqi University, Nasiriyah, Thi-Qar, Iraq, 64001",
+          "Universiti Sains Malaysia, Gelugor, Penang, Malaysia, 11800"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4f78a0696497",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iraq?",
+      "evidence": {
+        "institution_id": "I185571130",
+        "institution_name": "Al-Farabi Kazakh National University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Iraq\"",
+          "author country IQ"
+        ],
+        "affiliation_examples": [
+          "Al-Faraby Kazakh National University, Almaty, Kazakhstan",
+          "College of Engineering, Al-Naji University, Baghdad, Iraq",
+          "Department of Biochemistry, School of General Medicine-1, KazNMU named S.D.Asfendiyarov, 480012, Tole bi, 88, Almaty, Kazakhstan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d614bdacabdb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iraq?",
+      "evidence": {
+        "institution_id": "I20382870",
+        "institution_name": "Missouri University of Science and Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Iraq\"",
+          "author country IQ"
+        ],
+        "affiliation_examples": [
+          "Civil Engineering Department, Komar University of Science and Technology, Kurdistan Region, Iraq",
+          "Department of Civil, Architectural & Environmental Engineering, Missouri University of Science and Technology, Rolla, MO, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6d01d582d7e0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iraq?",
+      "evidence": {
+        "institution_id": "I29891158",
+        "institution_name": "University of Sharjah",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Iraq\"",
+          "author country IQ"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, College of Sciences, Mosul University, Mosul, 41002, Iraq",
+          "Integrated Water Processing Research Group, Water and Environment Research Center, Research Institute of Sciences and Engineering, University of Sharjah, Sharja"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e4969279bcbb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iraq?",
+      "evidence": {
+        "institution_id": "I4210099968",
+        "institution_name": "National Institute for Research and Development in Environmental Protection",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Iraq\"",
+          "author country IQ"
+        ],
+        "affiliation_examples": [
+          "Department of Anatomy, Animal Physiology and Biophysics, Faculty of Biology, University of Bucharest, 91–95 Splaiul Independenței Str., 050095 Bucharest, Romani",
+          "Department of Animal Production Techniques, Almussib Technical Instated, Al-Furat Al-Awsat Technical University, Babylon-Najaf Street, Najaf 54003, Iraq",
+          "Department of Animal Production Techniques, Almussib Technical Instated, Al-Furat Al-Awsat Technical University, Najaf Str., Najaf 54003, Iraq"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-130647f07396",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iraq?",
+      "evidence": {
+        "institution_id": "I4210138650",
+        "institution_name": "Universiti Teknologi MARA System",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Iraq\"",
+          "author country IQ"
+        ],
+        "affiliation_examples": [
+          "Faculty of Chemical Engineering, University Technology MARA, Malaysia and Northern Technical University, Hawija Technical Institute, Renewable Energy Research U"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9dcbc025ae6b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iraq?",
+      "evidence": {
+        "institution_id": "I928334797",
+        "institution_name": "Semnan University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Iraq\"",
+          "author country IQ"
+        ],
+        "affiliation_examples": [
+          "Centre of Research Impact and Outcome, Chitkara University, Rajpura, 140417, Punjab, India",
+          "Faculty of Chemistry, Semnan University, Semnan, Iran",
+          "Scientific Research Center, Al-Ayen Iraqi University (AUIQ), Nasiriyah, 64001, Thi-Qar, Iraq"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b7238307f234",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iraq?",
+      "evidence": {
+        "institution_id": "I12079687",
+        "institution_name": "Edith Cowan University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Iraq\"",
+          "author country IQ"
+        ],
+        "affiliation_examples": [
+          "Centre for Sustainable Energy and Resources, Edith Cowan University, 270 Joondalup Drive, Joondalup 6027, Western Australia, Australia",
+          "Environmental Health Department, Applied Medical Science college, University of Karbala, Karbala 56001, Iraq",
+          "School of Engineering, Edith Cowan University, 270 Joondalup Dr, Joondalup 6027, WA, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0838a39ffd7d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iraq?",
+      "evidence": {
+        "institution_id": "I126231945",
+        "institution_name": "Queen's University Belfast",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Iraq\"",
+          "author country IQ"
+        ],
+        "affiliation_examples": [
+          "Department of Physics, College of Science, University of Halabja, Halabja, Kurdistan Region, Iraq",
+          "School of Mechanical and Aerospace Engineering, Queen’s University Belfast, Belfast, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cf6db143a666",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iraq?",
+      "evidence": {
+        "institution_id": "I130438778",
+        "institution_name": "Memorial University of Newfoundland",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Iraq\"",
+          "author country IQ"
+        ],
+        "affiliation_examples": [
+          "Department of Petroleum Refining and Gas Technology Engineering, College of Chemical Engineering, University of Technology - Iraq, Baghdad 10066, Iraq",
+          "Faculty of Engineering and Applied Science, Memorial University of Newfoundland, St. John’s, NL A1B 3X5, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bfe3d16b1b24",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iraq?",
+      "evidence": {
+        "institution_id": "I141595442",
+        "institution_name": "University of Bucharest",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Iraq\"",
+          "author country IQ"
+        ],
+        "affiliation_examples": [
+          "Department of Anatomy, Animal Physiology and Biophysics, Faculty of Biology, University of Bucharest, 91–95 Splaiul Independenței Str., 050095 Bucharest, Romani",
+          "Department of Animal Production Techniques, Almussib Technical Instated, Al-Furat Al-Awsat Technical University, Babylon-Najaf Street, Najaf 54003, Iraq",
+          "National Institute for Research and Development in Environmental Protection, 294 Splaiul Independenței Str., 060031 Bucharest, Romania"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e90fcafce169",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iraq?",
+      "evidence": {
+        "institution_id": "I165143802",
+        "institution_name": "The University of Queensland",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Iraq\"",
+          "author country IQ"
+        ],
+        "affiliation_examples": [
+          "Department of Mechanical Engineering, University of al-Qadisiyah, Al-Diwaniyah, 58001, Iraq",
+          "School of Engineering, University of Southern Queensland, Toowoomba, QLD, 4350, Australia",
+          "School of Mechanical and Mining Engineering, The University of Queensland, Brisbane, QLD, 4072, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-99a9e29d75fb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iraq?",
+      "evidence": {
+        "institution_id": "I185523456",
+        "institution_name": "University of Southern Queensland",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Iraq\"",
+          "author country IQ"
+        ],
+        "affiliation_examples": [
+          "Department of Mechanical Engineering, University of al-Qadisiyah, Al-Diwaniyah, 58001, Iraq",
+          "School of Engineering, University of Southern Queensland, Toowoomba, QLD, 4350, Australia",
+          "School of Mechanical and Mining Engineering, The University of Queensland, Brisbane, QLD, 4072, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ed90e242e2a2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iraq?",
+      "evidence": {
+        "institution_id": "I191378831",
+        "institution_name": "Kazakh National Medical University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Iraq\"",
+          "author country IQ"
+        ],
+        "affiliation_examples": [
+          "Department of Biochemistry, School of General Medicine-1, KazNMU named S.D.Asfendiyarov, 480012, Tole bi, 88, Almaty, Kazakhstan",
+          "Department of Chemistry & Technology of Organic Materials, Polymers and Natural Compounds, Al-Faraby Kazakh National University, al-Farabi av., 050040, Almaty,",
+          "Department of Chemistry, College of Education for Bure Science, Ibn_ Alhaitham, University of Baghdad, Baghdad, Iraq"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-94538b8703a8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iraq?",
+      "evidence": {
+        "institution_id": "I20230540",
+        "institution_name": "University of Miskolc",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Iraq\"",
+          "author country IQ"
+        ],
+        "affiliation_examples": [
+          "Department of Fluid and Heat Engineering, University of Miskolc, 3515 Miskolc, Hungary",
+          "Institute of Physics and Electrical Engineering, University of Miskolc, 3515 Miskolc, Hungary",
+          "Mechanical Engineering Department, University of Technology—Iraq, Baghdad 10066, Iraq"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-58332525cbb9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iraq?",
+      "evidence": {
+        "institution_id": "I205051169",
+        "institution_name": "Kingston University London",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Iraq\"",
+          "author country IQ"
+        ],
+        "affiliation_examples": [
+          "Department of Pharmacy , Mazaya University College , Al Nasiriyah , Iraq",
+          "Department of Pharmacy, School of Life Sciences and Pharmacy and Chemistry, Kingston University London, London, United Kingdom"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f52e66549f58",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iraq?",
+      "evidence": {
+        "institution_id": "I3018710136",
+        "institution_name": "Kütahya Dumlupınar Üniversitesi",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Iraq\"",
+          "author country IQ"
+        ],
+        "affiliation_examples": [
+          "Department of Pharmacy. Al Safwa yUniversity College, Karbala, 56001, Iraq",
+          "Sen Research Group, Department of Biochemistry, Dumlupinar University, Kutahya 43000, Turkey"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2fe2a9de2272",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iraq?",
+      "evidence": {
+        "institution_id": "I3130874397",
+        "institution_name": "Western Caspian University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Iraq\"",
+          "author country IQ"
+        ],
+        "affiliation_examples": [
+          "Department of Nuclear and Renewable Energy, Ural Federal University Named after the First President of Russia Boris Yeltsin, Ekaterinburg, 620002, Russia",
+          "Department of Technical Sciences, Western Caspian University, Baku, AZ1033, Azerbaijan",
+          "Refrigeration &Air-condition Department, Technical Engineering College, The Islamic University, Najaf, Iraq"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-36ebd9894f26",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iraq?",
+      "evidence": {
+        "institution_id": "I36197038",
+        "institution_name": "Taiz University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Iraq\"",
+          "author country IQ"
+        ],
+        "affiliation_examples": [
+          "Soran University, Faculty of Engineering, Chemical Engineering Department, Kurdistan Region, Iraq",
+          "Soran University,Chemical Engineering Department, Faculty of Engineering, Kurdistan Region, Iraq,",
+          "Taiz University, Engineering & IT College, Industrial and Manufacturing Systems Engineering, Yemen"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-26b9b6621913",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iraq?",
+      "evidence": {
+        "institution_id": "I4164984",
+        "institution_name": "International Islamic University Malaysia",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Iraq\"",
+          "author country IQ"
+        ],
+        "affiliation_examples": [
+          "Department of Manufacturing and Materials Engineering, Faculty of Engineering, International Islamic University of Malaysia, Gombak 53100, Malaysia",
+          "Hameed Majid Advanced Polymeric Materials Research Lab., Department of Physics, College of Science, University of Sulaimani, Sulaimani 46001, Kurdistan Regional"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c1352cdf2f25",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iraq?",
+      "evidence": {
+        "institution_id": "I4210131959",
+        "institution_name": "National Research Centre",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Iraq\"",
+          "author country IQ"
+        ],
+        "affiliation_examples": [
+          "Al-Faraby Kazakh National University, Almaty, Kazakhstan",
+          "Department of Biochemistry, School of General Medicine-1, KazNMU named S.D.Asfendiyarov, 480012, Tole bi, 88, Almaty, Kazakhstan",
+          "Department of Chemistry & Technology of Organic Materials, Polymers and Natural Compounds, Al-Faraby Kazakh National University, al-Farabi av., 050040, Almaty,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7312b51e0c6e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iraq?",
+      "evidence": {
+        "institution_id": "I45204951",
+        "institution_name": "University of Calabria",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Iraq\"",
+          "author country IQ"
+        ],
+        "affiliation_examples": [
+          "Civil Engineering Department, University of Raparin, Rania, Kurdistan Region, Iraq",
+          "Department of Computer Science, Modeling, Electronics and Systems Engineering, University of Calabria, Rende, Cosenza 87030, Italy"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-19c20d432446",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iraq?",
+      "evidence": {
+        "institution_id": "I74897591",
+        "institution_name": "Marmara University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Iraq\"",
+          "author country IQ"
+        ],
+        "affiliation_examples": [
+          "Physics Department, College of Education for Pure Science, Kirkuk University, Kirkuk 36001, Iraq",
+          "Physics Department, Faculty of Arts and Sciences, Marmara University, Kadikoy, Istanbul 34722, Turkey"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ba1ccd819275",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iraq?",
+      "evidence": {
+        "institution_id": "I903614036",
+        "institution_name": "Ministry of Higher Education and Scientific Research",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Iraq\"",
+          "author country IQ"
+        ],
+        "affiliation_examples": [
+          "Scientific Research Commission, Ministry of Higher Education and Scientific Research, Iraq"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4849bdcfb898",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iraq?",
+      "evidence": {
+        "institution_id": "I4210107052",
+        "institution_name": "Instituto Nacional de Tecnologia",
+        "works": 1,
+        "signals": [
+          "author country IQ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-caf370050e91",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iraq?",
+      "evidence": {
+        "institution_id": "I4210120810",
+        "institution_name": "National Institute of Technology",
+        "works": 1,
+        "signals": [
+          "author country IQ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-685cb9fac357",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7160076814",
+        "title": "Microplastics as Environmental Pollutants: Biological and Health Consequences – A Comprehensive Review",
+        "language": "ar"
+      },
+      "current_value": "language ar",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

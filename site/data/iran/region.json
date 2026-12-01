@@ -1,0 +1,648 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "iran",
+  "name": "Iran",
+  "iso": "IR",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 1452,
+    "first_year": 1999,
+    "last_complete_year": 2025,
+    "works_with_pmid": 608
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1971,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1972,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1973,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1974,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1975,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1976,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1977,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1978,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1979,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1980,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1981,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1982,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1983,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1984,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1985,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1986,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1987,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1988,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1989,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1990,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1991,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1992,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1993,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1994,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1995,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1996,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1997,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1998,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1999,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2000,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2001,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2002,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2003,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2004,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2005,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2006,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2007,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2008,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2009,
+      "count": 4,
+      "partial": false
+    },
+    {
+      "year": 2010,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2011,
+      "count": 4,
+      "partial": false
+    },
+    {
+      "year": 2012,
+      "count": 4,
+      "partial": false
+    },
+    {
+      "year": 2013,
+      "count": 4,
+      "partial": false
+    },
+    {
+      "year": 2014,
+      "count": 8,
+      "partial": false
+    },
+    {
+      "year": 2015,
+      "count": 6,
+      "partial": false
+    },
+    {
+      "year": 2016,
+      "count": 17,
+      "partial": false
+    },
+    {
+      "year": 2017,
+      "count": 21,
+      "partial": false
+    },
+    {
+      "year": 2018,
+      "count": 21,
+      "partial": false
+    },
+    {
+      "year": 2019,
+      "count": 41,
+      "partial": false
+    },
+    {
+      "year": 2020,
+      "count": 67,
+      "partial": false
+    },
+    {
+      "year": 2021,
+      "count": 114,
+      "partial": false
+    },
+    {
+      "year": 2022,
+      "count": 143,
+      "partial": false
+    },
+    {
+      "year": 2023,
+      "count": 178,
+      "partial": false
+    },
+    {
+      "year": 2024,
+      "count": 222,
+      "partial": false
+    },
+    {
+      "year": 2025,
+      "count": 290,
+      "partial": false
+    },
+    {
+      "year": 2026,
+      "count": 301,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 857
+    },
+    {
+      "id": "T10488",
+      "name": "Nanocomposite Films for Food Packaging",
+      "count": 70
+    },
+    {
+      "id": "T10661",
+      "name": "biodegradable polymer synthesis and properties",
+      "count": 54
+    },
+    {
+      "id": "T10389",
+      "name": "Polymer crystallization and properties",
+      "count": 25
+    },
+    {
+      "id": "T10447",
+      "name": "Environmental Toxicology and Ecotoxicology",
+      "count": 22
+    },
+    {
+      "id": "T10435",
+      "name": "Environmental Impact and Sustainability",
+      "count": 19
+    },
+    {
+      "id": "T10016",
+      "name": "Adsorption and biosorption for pollutant removal",
+      "count": 16
+    },
+    {
+      "id": "T10264",
+      "name": "Asphalt Pavement Performance Evaluation",
+      "count": 16
+    },
+    {
+      "id": "T10513",
+      "name": "Natural Fiber Reinforced Composites",
+      "count": 16
+    },
+    {
+      "id": "T10210",
+      "name": "Advanced oxidation water treatment",
+      "count": 15
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I23946033",
+      "name": "University of Tehran",
+      "ror": "https://ror.org/05vf56z40",
+      "type": "education",
+      "works": 181
+    },
+    {
+      "id": "I166459259",
+      "name": "Shiraz University",
+      "ror": "https://ror.org/028qtbk54",
+      "type": "education",
+      "works": 150
+    },
+    {
+      "id": "I52623189",
+      "name": "Bushehr University of Medical Sciences",
+      "ror": "https://ror.org/02y18ts25",
+      "type": "education",
+      "works": 80
+    },
+    {
+      "id": "I70640408",
+      "name": "Tehran University of Medical Sciences",
+      "ror": "https://ror.org/01c4pz451",
+      "type": "education",
+      "works": 76
+    },
+    {
+      "id": "I119939603",
+      "name": "Ahvaz Jundishapur University of Medical Sciences",
+      "ror": "https://ror.org/01rws6r75",
+      "type": "education",
+      "works": 71
+    },
+    {
+      "id": "I110525433",
+      "name": "Islamic Azad University",
+      "ror": "https://ror.org/01kzn7k21",
+      "type": "education",
+      "works": 70
+    },
+    {
+      "id": "I48379061",
+      "name": "Shahid Beheshti University",
+      "ror": "https://ror.org/0091vmj44",
+      "type": "education",
+      "works": 61
+    },
+    {
+      "id": "I1516879",
+      "name": "Tarbiat Modares University",
+      "ror": "https://ror.org/03mwgfy56",
+      "type": "education",
+      "works": 60
+    },
+    {
+      "id": "I4210141426",
+      "name": "Agricultural Research & Education Organization",
+      "ror": "https://ror.org/032hv6w38",
+      "type": "nonprofit",
+      "works": 53
+    },
+    {
+      "id": "I58048189",
+      "name": "Shahid Beheshti University of Medical Sciences",
+      "ror": "https://ror.org/034m2b326",
+      "type": "education",
+      "works": 48
+    },
+    {
+      "id": "I39642139",
+      "name": "Kermanshah University of Medical Sciences",
+      "ror": "https://ror.org/05vspf741",
+      "type": "education",
+      "works": 46
+    },
+    {
+      "id": "I4405268996",
+      "name": "Iranian Fisheries Research Organization",
+      "ror": "https://ror.org/02re7wt26",
+      "type": "government",
+      "works": 44
+    },
+    {
+      "id": "I114982161",
+      "name": "Isfahan University of Medical Sciences",
+      "ror": "https://ror.org/04waqzz56",
+      "type": "education",
+      "works": 43
+    },
+    {
+      "id": "I67009956",
+      "name": "Iran University of Science and Technology",
+      "ror": "https://ror.org/01jw2p796",
+      "type": "education",
+      "works": 43
+    },
+    {
+      "id": "I158248296",
+      "name": "Amirkabir University of Technology",
+      "ror": "https://ror.org/04gzbav43",
+      "type": "education",
+      "works": 42
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5086875121",
+      "name": "Sajjad Abbasi",
+      "works": 73
+    },
+    {
+      "id": "A5102868454",
+      "name": "Sina Dobaradaran",
+      "works": 40
+    },
+    {
+      "id": "A5006793684",
+      "name": "Behnam Keshavarzi",
+      "works": 29
+    },
+    {
+      "id": "A5062177511",
+      "name": "Amir Hossein Hamidian",
+      "works": 29
+    },
+    {
+      "id": "A5056425151",
+      "name": "Ziaeddin Bonyadi",
+      "works": 26
+    },
+    {
+      "id": "A5008000810",
+      "name": "Farid Moore",
+      "works": 25
+    },
+    {
+      "id": "A5071592035",
+      "name": "Hooshyar Hossini",
+      "works": 24
+    },
+    {
+      "id": "A5088605388",
+      "name": "Mahdi Banaee",
+      "works": 23
+    },
+    {
+      "id": "A5015366900",
+      "name": "Faezeh Jahedi",
+      "works": 22
+    },
+    {
+      "id": "A5073020206",
+      "name": "Bahman Ramavandi",
+      "works": 21
+    },
+    {
+      "id": "A5076522182",
+      "name": "Reza Dehbandi",
+      "works": 20
+    },
+    {
+      "id": "A5061236581",
+      "name": "Meghdad Pirsaheb",
+      "works": 19
+    },
+    {
+      "id": "A5073430653",
+      "name": "Hamid Moghimi",
+      "works": 19
+    },
+    {
+      "id": "A5041998983",
+      "name": "Mohammad Gholizadeh",
+      "works": 18
+    },
+    {
+      "id": "A5064795356",
+      "name": "Ali Mehdinia",
+      "works": 16
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "CN",
+      "name": "China",
+      "works": 100
+    },
+    {
+      "iso": "GB",
+      "name": "United Kingdom",
+      "works": 99
+    },
+    {
+      "iso": "US",
+      "name": "United States",
+      "works": 96
+    },
+    {
+      "iso": "DE",
+      "name": "Germany",
+      "works": 82
+    },
+    {
+      "iso": "IN",
+      "name": "India",
+      "works": 67
+    },
+    {
+      "iso": "CA",
+      "name": "Canada",
+      "works": 62
+    },
+    {
+      "iso": "AU",
+      "name": "Australia",
+      "works": 54
+    },
+    {
+      "iso": "IT",
+      "name": "Italy",
+      "works": 49
+    },
+    {
+      "iso": "PE",
+      "name": "Peru",
+      "works": 41
+    },
+    {
+      "iso": "PL",
+      "name": "Poland",
+      "works": 41
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in Iran.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Iran can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in Iran.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Iran can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in Iran.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Iran can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in Iran.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Iran can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from Iran beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Iran can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in Iran.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Iran can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}

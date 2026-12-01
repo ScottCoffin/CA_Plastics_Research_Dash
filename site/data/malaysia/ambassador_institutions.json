@@ -1,0 +1,872 @@
+{
+  "schema": "amb-v1",
+  "generated_at": "2026-12-01T04:25:43Z",
+  "region": "malaysia",
+  "rule": "An institution is eligible when at least 3 plastics works in this region's corpus have an author at it, and its OpenAlex type is education, government, nonprofit or facility. Domains come from the institution's homepage and ROR website, reduced to the registrable domain (the last two labels, or three under a two-level suffix such as ca.gov); subdomains are accepted. Free-mail and generic domains are never listed. Owner overrides add or remove domains. An institution with no known domain is listed with needs_domain true. An institution an owner or region lead approved as a proposal is listed with its domain, without the works minimum (source approved_proposal).",
+  "min_works": 3,
+  "eligible_types": [
+    "education",
+    "government",
+    "nonprofit",
+    "facility"
+  ],
+  "trusted_email_suffixes": [],
+  "institutions": [
+    {
+      "id": "I139322472",
+      "name": "Universiti Sains Malaysia",
+      "type": "education",
+      "works": 366,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02rgb2k63",
+      "acronyms": [
+        "USM"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I130343225",
+      "name": "Universiti Putra Malaysia",
+      "type": "education",
+      "works": 284,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02e91jd64",
+      "acronyms": [
+        "UPM"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I82724352",
+      "name": "Universiti Teknologi MARA",
+      "type": "education",
+      "works": 268,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05n8tts92",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4576418",
+      "name": "University of Technology Malaysia",
+      "type": "education",
+      "works": 261,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/026w31v75",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I157696592",
+      "name": "Universiti Malaysia Terengganu",
+      "type": "education",
+      "works": 226,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02474f074",
+      "acronyms": [
+        "UMT"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I885383172",
+      "name": "National University of Malaysia",
+      "type": "education",
+      "works": 214,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00bw8d226",
+      "acronyms": [
+        "UKM"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210138650",
+      "name": "Universiti Teknologi MARA System",
+      "type": "education",
+      "works": 201,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/030847t23",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I33849332",
+      "name": "University of Malaya",
+      "type": "education",
+      "works": 190,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00rzspn62",
+      "acronyms": [
+        "UM"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I102913810",
+      "name": "Universiti Malaysia Pahang Al-Sultan Abdullah",
+      "type": "education",
+      "works": 130,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01704wp68",
+      "acronyms": [
+        "UMPSA"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I161371597",
+      "name": "Universiti of Malaysia Sabah",
+      "type": "education",
+      "works": 112,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/040v70252",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I65079550",
+      "name": "Universiti Malaysia Perlis",
+      "type": "education",
+      "works": 111,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00xmkb790",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I930072361",
+      "name": "Tun Hussein Onn University of Malaysia",
+      "type": "education",
+      "works": 107,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01c5wha71",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4164984",
+      "name": "International Islamic University Malaysia",
+      "type": "education",
+      "works": 74,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03s9hs139",
+      "acronyms": [
+        "IIUM"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I203899302",
+      "name": "Universiti Teknologi Petronas",
+      "type": "education",
+      "works": 71,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/048g2sh07",
+      "acronyms": [
+        "UTP"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I84339108",
+      "name": "Sunway University",
+      "type": "education",
+      "works": 68,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04mjt7f73",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I41461413",
+      "name": "Universiti Malaysia Sarawak",
+      "type": "education",
+      "works": 58,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05b307002",
+      "acronyms": [
+        "UNIMAS"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I931681460",
+      "name": "Universiti Tunku Abdul Rahman",
+      "type": "education",
+      "works": 57,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/050pq4m56",
+      "acronyms": [
+        "UTAR"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I55285296",
+      "name": "UCSI University",
+      "type": "education",
+      "works": 53,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/019787q29",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I158949172",
+      "name": "Curtin University Sarawak",
+      "type": "education",
+      "works": 51,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/024fm2y42",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I11662577",
+      "name": "Monash University Malaysia",
+      "type": "education",
+      "works": 48,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00yncr324",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I155043079",
+      "name": "University of Nottingham Malaysia Campus",
+      "type": "education",
+      "works": 46,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04mz9mt17",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I12649496",
+      "name": "INTI International University",
+      "type": "education",
+      "works": 43,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03fj82m46",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I51569856",
+      "name": "Sultan Zainal Abidin University",
+      "type": "education",
+      "works": 42,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00bnk2e50",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I226432",
+      "name": "Universiti Malaysia Kelantan",
+      "type": "education",
+      "works": 41,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0463y2v87",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210134189",
+      "name": "Xiamen University Malaysia",
+      "type": "education",
+      "works": 36,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0331wa828",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I32589535",
+      "name": "Universiti Teknikal Malaysia Melaka",
+      "type": "education",
+      "works": 32,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01xb6rs26",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I1336834208",
+      "name": "Management and Science University",
+      "type": "education",
+      "works": 31,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/027zr9y17",
+      "acronyms": [
+        "MSU"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405280465",
+      "name": "Institut Oseanografi dan Sekitaran",
+      "type": "education",
+      "works": 30,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02zcavx72",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I79156528",
+      "name": "Universiti Tenaga Nasional",
+      "type": "education",
+      "works": 30,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03kxdn807",
+      "acronyms": [
+        "UNITEN"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405256456",
+      "name": "Universiti Tunku Abdul Rahman Sungai Long Campus",
+      "type": "education",
+      "works": 30,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/046b54093",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I96413208",
+      "name": "Swinburne University of Technology Sarawak Campus",
+      "type": "education",
+      "works": 25,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/014cjmc76",
+      "acronyms": [
+        "SUTS"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I55141112",
+      "name": "National Defence University of Malaysia",
+      "type": "education",
+      "works": 24,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00t53pv34",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4528857",
+      "name": "University of Kuala Lumpur",
+      "type": "education",
+      "works": 24,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/026wwrx19",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405276962",
+      "name": "Centre for Biofuel and Biochemical Research",
+      "type": "facility",
+      "works": 22,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0106bqt46",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405276964",
+      "name": "Institut Marin Borneo",
+      "type": "facility",
+      "works": 22,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/010eg3y24",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I112982808",
+      "name": "Universiti Sains Islam Malaysia",
+      "type": "education",
+      "works": 21,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/020ast312",
+      "acronyms": [
+        "USIM"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I927443849",
+      "name": "Tunku Abdul Rahman University of Management and Technology",
+      "type": "education",
+      "works": 20,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03b3zvp63",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210143550",
+      "name": "Taylor's University",
+      "type": "education",
+      "works": 18,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0498pcx51",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210114742",
+      "name": "National Institutes of Biotechnology Malaysia",
+      "type": "government",
+      "works": 15,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/029dygd35",
+      "acronyms": [
+        "NIBM"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I2801844716",
+      "name": "Malaysian Nuclear Agency",
+      "type": "facility",
+      "works": 13,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02p9mk956",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I94625822",
+      "name": "Universiti Utara Malaysia",
+      "type": "education",
+      "works": 12,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01ss10648",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405261512",
+      "name": "Fisheries Research Institute",
+      "type": "facility",
+      "works": 10,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05dk86115",
+      "acronyms": [
+        "FRI"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I1322209998",
+      "name": "Malaysian Palm Oil Board",
+      "type": "government",
+      "works": 10,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/008gwdp12",
+      "acronyms": [
+        "MPOB"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I173029219",
+      "name": "Multimedia University",
+      "type": "education",
+      "works": 10,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04zrbnc33",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I143923087",
+      "name": "Sultan Idris Education University",
+      "type": "education",
+      "works": 10,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/005bjd415",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I62370553",
+      "name": "IMU University",
+      "type": "education",
+      "works": 9,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04d4wjw61",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210148521",
+      "name": "Quest International University Perak",
+      "type": "education",
+      "works": 9,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04w8dt298",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I188524465",
+      "name": "University of Selangor",
+      "type": "education",
+      "works": 7,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03j4n8s31",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I181397559",
+      "name": "Asia Pacific University of Technology & Innovation",
+      "type": "education",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03c52a632",
+      "acronyms": [
+        "APU"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I1292896151",
+      "name": "Forest Research Institute Malaysia",
+      "type": "government",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01mfdfm52",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210102358",
+      "name": "Mahsa University",
+      "type": "education",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/00p43ne90",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I75881417",
+      "name": "WorldFish",
+      "type": "nonprofit",
+      "works": 6,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04bd4pk40",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210125267",
+      "name": "Kuala Lumpur University of Science & Technology",
+      "type": "education",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/038aqt498",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I72600253",
+      "name": "Malaysian Agricultural Research and Development Institute",
+      "type": "government",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04sky4s35",
+      "acronyms": [
+        "MARDI"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405269076",
+      "name": "National Water Research Institute of Malaysia",
+      "type": "government",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/030p76467",
+      "acronyms": [
+        "NAHRIM"
+      ],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I902764099",
+      "name": "SEGi University",
+      "type": "education",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05crr5s63",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I2802910988",
+      "name": "University of Cyberjaya",
+      "type": "education",
+      "works": 5,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/04f1eek20",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210127799",
+      "name": "Biofuel Research Team",
+      "type": "facility",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03a6s3x06",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I105292261",
+      "name": "Ministry of Health",
+      "type": "government",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05ddxe180",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I128643598",
+      "name": "TATI University College",
+      "type": "education",
+      "works": 4,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/02d6w7230",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210085930",
+      "name": "Heriot-Watt University Malaysia",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/0059w0420",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4405277905",
+      "name": "Kolej Kemahiran Tinggi MARA Balik Pulau",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/048y89m57",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I134138859",
+      "name": "Ministry of Science, Technology and Innovation",
+      "type": "government",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/012s3r374",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210143074",
+      "name": "National Space Agency",
+      "type": "government",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/05cdbex20",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I40798026",
+      "name": "Nilai University",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/037zqsm37",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I2800519366",
+      "name": "Ungku Omar Polytechnic",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/001chpb97",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I4210105034",
+      "name": "Universiti Islam Melaka",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/01b7ggh82",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    },
+    {
+      "id": "I37445192",
+      "name": "University of Wollongong Malaysia",
+      "type": "education",
+      "works": 3,
+      "domains": [],
+      "needs_domain": true,
+      "ror": "https://ror.org/03pvs5g92",
+      "acronyms": [],
+      "aliases": [],
+      "source": "openalex"
+    }
+  ]
+}

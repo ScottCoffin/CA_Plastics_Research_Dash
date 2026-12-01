@@ -1,0 +1,135 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T03:57:51Z",
+  "region": "kosovo",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 4,
+    "institution_type": 0,
+    "local_language_relevance": 1,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 4,
+    "institution_type": 0,
+    "local_language_relevance": 1,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-d6eda7316a91",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kosovo?",
+      "evidence": {
+        "institution_id": "I2799787213",
+        "institution_name": "Alma Mater Europaea",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Kosovo\""
+        ],
+        "affiliation_examples": [
+          "Alma Mater Europaea Campus College \"REZONANCA\", Prishtinë, Republic of Kosovo",
+          "Faculty of Natural and Technical Sciences, Goce Delcev University, Stip, Str. Krste Misirkov, 10A, 2000, Stip, North Macedonia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9031c2d62405",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kosovo?",
+      "evidence": {
+        "institution_id": "I37696226",
+        "institution_name": "University of Maribor",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Kosovo\"",
+          "author country XK"
+        ],
+        "affiliation_examples": [
+          "Department of Manufacturing Machinery, Faculty of Mechanical and Computer Engineering, University of Mitrovica, 40000 Mitrovica, Kosovo",
+          "Faculty of Mechanical Engineering , University of Maribor , 2000 Maribor , Slovenia; P. M. -",
+          "Faculty of Mechanical Engineering, University of Maribor, 2000 Maribor, Slovenia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c16c31ef9b1b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kosovo?",
+      "evidence": {
+        "institution_id": "I4210161475",
+        "institution_name": "Goce Delcev University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Kosovo\""
+        ],
+        "affiliation_examples": [
+          "Alma Mater Europaea Campus College \"REZONANCA\", Prishtinë, Republic of Kosovo",
+          "Faculty of Natural and Technical Sciences, Goce Delcev University, Stip, Str. Krste Misirkov, 10A, 2000, Stip, North Macedonia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-807621a90ac2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kosovo?",
+      "evidence": {
+        "institution_id": "I4405254234",
+        "institution_name": "Institut za ispitivanje materijala IMS a.d. Beograd",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Kosovo\""
+        ],
+        "affiliation_examples": [
+          "Corresponding author, Faculty of Geosciences, University \"Isa Boletini\" Mitrovica, Mitrovica, Republic of Kosovo",
+          "Faculty of Economics, University \"Isa Boletini\" Mitrovica, Mitrovica, Republic of Kosovo",
+          "Universiteti “Isa Boletini”- Mitrovicë (UIBM)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4069d23682e3",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7122509114",
+        "title": "On encrusted soil and mud: a preliminary phylogenetic analysis of the mud spider family Paratropididae Simon, 1889 (Araneae: Mygalomorphae) brings to light new species and genera",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

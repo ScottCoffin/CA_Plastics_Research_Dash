@@ -1,0 +1,168 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T03:12:08Z",
+  "region": "guatemala",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 4,
+    "institution_type": 0,
+    "local_language_relevance": 3,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 4,
+    "institution_type": 0,
+    "local_language_relevance": 3,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-697e5dee06e8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Guatemala?",
+      "evidence": {
+        "institution_id": "I52218309",
+        "institution_name": "Smithsonian Environmental Research Center",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Guatemala\"",
+          "author country GT"
+        ],
+        "affiliation_examples": [
+          "Centro de Estudios Atitlán, Universidad del Valle de Guatemala, Ciudad de Guatemala, Guatemala",
+          "Departamento de Biología Marina, Facultad Ciencias del Mar, Universidad Católica del Norte, Larrondo 1281, Coquimbo, Chile",
+          "Departamento de Biología Marina, Facultad de Ciencias del Mar, Universidad Católica del Norte, Coquimbo, Chile; Smithsonian Environmental Research Center, Edgew"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d77cb5c08fab",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Guatemala?",
+      "evidence": {
+        "institution_id": "I2801380234",
+        "institution_name": "University of South-Eastern Norway",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Guatemala\"",
+          "author country GT"
+        ],
+        "affiliation_examples": [
+          "Department of Natural Sciences and Environmental Health, Faculty of Technology, Natural Sciences and Maritime Sciences, University of South-Eastern Norway, 3800"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1a3fd9e44c64",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Guatemala?",
+      "evidence": {
+        "institution_id": "I2802166871",
+        "institution_name": "Universidad Católica del Norte",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Guatemala\"",
+          "author country GT"
+        ],
+        "affiliation_examples": [
+          "Centro de Estudios Atitlán, Universidad del Valle de Guatemala, Ciudad de Guatemala, Guatemala",
+          "Departamento de Biología Marina, Facultad Ciencias del Mar, Universidad Católica del Norte, Larrondo 1281, Coquimbo, Chile",
+          "Departamento de Biología Marina, Facultad de Ciencias del Mar, Universidad Católica del Norte, Coquimbo, Chile; Smithsonian Environmental Research Center, Edgew"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-10fbff872174",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Guatemala?",
+      "evidence": {
+        "institution_id": "I150229711",
+        "institution_name": "University of Electronic Science and Technology of China",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Guatemala\""
+        ],
+        "affiliation_examples": [
+          "China-Guatemala Laboratory on Neurotechnology and Brain Interface under the Belt and Road Initiative, Chengdu 610054, China",
+          "School of Life Science and Technology, University of Electronic Science and Technology of China, Chengdu 610054, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-09472f88602e",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3194493013",
+        "title": "Occurrence of microplastics in the digestive tract of fishes from Reserva Natural de Usos Múltiples Monterrico, Guatemala",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5fb54b37009f",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4392586059",
+        "title": "Identificação de polímeros de microplásticos encontrados no trato digestivo de peixes do Lago de Amatitlán, Guatemala",
+        "language": "pt"
+      },
+      "current_value": "language pt",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-30c1b3ce7973",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4409959238",
+        "title": "EPIBIONTES ASOCIADOS A LA BASURA MARINA EN PLAYAS DE URUGUAY, POSIBLES INDICADORES DE SU ORIGEN",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

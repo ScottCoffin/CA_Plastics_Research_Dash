@@ -1,0 +1,1310 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T04:05:30Z",
+  "region": "lebanon",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 52,
+    "institution_type": 0,
+    "local_language_relevance": 1,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 52,
+    "institution_type": 0,
+    "local_language_relevance": 1,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-8be3acb3ce68",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lebanon?",
+      "evidence": {
+        "institution_id": "I1294671590",
+        "institution_name": "Centre National de la Recherche Scientifique",
+        "works": 20,
+        "signals": [
+          "affiliation mentions \"Lebanon\"",
+          "author country LB"
+        ],
+        "affiliation_examples": [
+          "CNRS, National Centre for Marine Sciences, PO Box 534, Batroun, Lebanon",
+          "CNRS-L - National Council for Scientific Research = Conseil national de la recherche scientifique du Liban [Lebanon] (59, Zahia Salmane street, Jnah - Lebanon)",
+          "Department of Chemical Engineering, University of Balamand, El Koura, Tripoli P.O. Box 100, Lebanon"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bc350b6a7bb7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lebanon?",
+      "evidence": {
+        "institution_id": "I2279609970",
+        "institution_name": "Université de Lille",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Lebanon\"",
+          "author country LB"
+        ],
+        "affiliation_examples": [
+          "CNRS, National Centre for Marine Sciences, PO Box 534, Batroun, Lebanon",
+          "CNRS-L - National Council for Scientific Research = Conseil national de la recherche scientifique du Liban [Lebanon] (59, Zahia Salmane street, Jnah - Lebanon)",
+          "LOG - Laboratoire d’Océanologie et de Géosciences (LOG) - UMR 8187 (28 avenue Foch - 62930 Wimereux - France)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f4d137ec0fda",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lebanon?",
+      "evidence": {
+        "institution_id": "I4210161208",
+        "institution_name": "Laboratoire d’Océanologie et de Géosciences",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"Lebanon\"",
+          "author country LB"
+        ],
+        "affiliation_examples": [
+          "CNRS, National Centre for Marine Sciences, PO Box 534, Batroun, Lebanon",
+          "CNRS-L - National Council for Scientific Research = Conseil national de la recherche scientifique du Liban [Lebanon] (59, Zahia Salmane street, Jnah - Lebanon)",
+          "LOG - Laboratoire d’Océanologie et de Géosciences (LOG) - UMR 8187 (28 avenue Foch - 62930 Wimereux - France)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-40fe69b7ed10",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lebanon?",
+      "evidence": {
+        "institution_id": "I101407740",
+        "institution_name": "Chandigarh University",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Lebanon\"",
+          "author country LB"
+        ],
+        "affiliation_examples": [
+          "Adnan Kassar School of Business, Lebanese American University, Beirut, Lebanon",
+          "Centre of Excellence in Water Research (CEWAR), Sri Sivasubramaniya Nadar College of Engineering, Chennai 603 110, India",
+          "Centre of Research Impact and Outcome, Chitkara University Institute of Engineering and Technology, Chitkara University, Rajpura, 140401, Punjab, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3211910a5976",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lebanon?",
+      "evidence": {
+        "institution_id": "I85461943",
+        "institution_name": "Saveetha University",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Lebanon\"",
+          "author country LB"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Soongsil University, Seoul, 06978, South Korea",
+          "Department of Sustainable Engineering, Institute of Biotechnology, Saveetha School of Engineering, SIMATS, Chennai 602105, India",
+          "Department of Sustainable Engineering, Institute of Biotechnology, Saveetha School of Engineering, SIMATS, Chennai, 602105, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d84d8ae47a5b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lebanon?",
+      "evidence": {
+        "institution_id": "I4210166444",
+        "institution_name": "Institut de Recherche pour le Développement",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Lebanon\"",
+          "author country LB"
+        ],
+        "affiliation_examples": [
+          "LOG - Laboratoire d’Océanologie et de Géosciences (LOG) - UMR 8187 (28 avenue Foch - BP 80 - 62930 Wimereux - France)",
+          "National Center for Marine Sciences [Lebanon] (P.O.Box 189, Jounieh - Lebanon)",
+          "National Center for Marine Sciences, CNRS-L, Beirut, Lebanon"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a1ba9e336f79",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lebanon?",
+      "evidence": {
+        "institution_id": "I68522396",
+        "institution_name": "Flemish Institute for Technological Research",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Lebanon\"",
+          "author country LB"
+        ],
+        "affiliation_examples": [
+          "Chemical Engineering Program Notre Dame University-Louaize Zouk Mosbeh 1211 Lebanon",
+          "Chemical Engineering Program, Notre Dame University-Louaize, Zouk Mosbeh 1211, Lebanon",
+          "Flemish Institute for Technological Research (VITO N.V.) Boeretang 200 2400 Mol Belgium"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1d5b1099d4a8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lebanon?",
+      "evidence": {
+        "institution_id": "I916357946",
+        "institution_name": "Sri Sivasubramaniya Nadar College of Engineering",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Lebanon\"",
+          "author country LB"
+        ],
+        "affiliation_examples": [
+          "Centre of Excellence in Water Research (CEWAR), Sri Sivasubramaniya Nadar College of Engineering, Chennai 603 110, India",
+          "Centre of Excellence in Water Research (CEWAR), Sri Sivasubramaniya Nadar College of Engineering, Kalavakkam 603 110, Tamil Nadu, India",
+          "Department of Biotechnology Engineering and Food Technology, Chandigarh University, Mohali 140413, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-83a66dbb09c0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lebanon?",
+      "evidence": {
+        "institution_id": "I2802487185",
+        "institution_name": "Université du littoral côte d'opale",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Lebanon\"",
+          "author country LB"
+        ],
+        "affiliation_examples": [
+          "LOG - Laboratoire d’Océanologie et de Géosciences (LOG) - UMR 8187 (28 avenue Foch - BP 80 - 62930 Wimereux - France)",
+          "ULCO - Université du Littoral Côte d'Opale (1, place de l'Yser - BP 71022 59375 Dunkerque Cedex - France)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ca0b33fadd53",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lebanon?",
+      "evidence": {
+        "institution_id": "I84524832",
+        "institution_name": "Alexandria University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Lebanon\"",
+          "author country LB"
+        ],
+        "affiliation_examples": [
+          "Botany and Microbiology Department, Faculty of Science, Alexandria University, Alexandria 21568, Egypt",
+          "Department of Biological Sciences, Faculty of Science, Beirut Arab University, Beirut P.O. Box 11-5020, Lebanon",
+          "Department of Biological Sciences, Faculty of Science, Beirut Arab University, Lebanon"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6fbd0a67df27",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lebanon?",
+      "evidence": {
+        "institution_id": "I110360157",
+        "institution_name": "Lovely Professional University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Lebanon\"",
+          "author country LB"
+        ],
+        "affiliation_examples": [
+          "Adnan Kassar School of Business, Lebanese American University, Beirut, Lebanon",
+          "Centre of Research Impact and Outcome, Chitkara University Institute of Engineering and Technology, Chitkara University, Rajpura, Punjab, 140401, India",
+          "Department of Chemical Engineering, School of Mining, Metallurgy and Chemical Engineering, University of Johannesburg, P. O. Box 17011, Doornfontein, 2028, Sout"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9304b93f3e0a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lebanon?",
+      "evidence": {
+        "institution_id": "I74319210",
+        "institution_name": "Chitkara University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Lebanon\"",
+          "author country LB"
+        ],
+        "affiliation_examples": [
+          "Adnan Kassar School of Business, Lebanese American University, Beirut, Lebanon",
+          "Centre for Research Impact and Outcome, Chitkara University Institute of Engineering and Technology, Chitkara University , Rajpura , 140401, Punjab , India",
+          "Centre of Research Impact and Outcome, Chitkara University Institute of Engineering and Technology, Chitkara University, Rajpura, 140401, Punjab, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-354ff22bb10c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lebanon?",
+      "evidence": {
+        "institution_id": "I16496490",
+        "institution_name": "McKendree University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Lebanon\""
+        ],
+        "affiliation_examples": [
+          "Department of Biology McKendree University Lebanon Illinois USA",
+          "Department of Natural Resources and Environmental Sciences, University of Illinois at Urbana-Champaign, Urbana, IL, U.S.A",
+          "Department of Natural Resources and Environmental Sciences, University of Illinois at Urbana-Champaign, Urbana, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bf28b754f734",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lebanon?",
+      "evidence": {
+        "institution_id": "I179311214",
+        "institution_name": "Gulf University for Science & Technology",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Lebanon\"",
+          "author country LB"
+        ],
+        "affiliation_examples": [
+          "Adnan Kassar School of Business, Lebanese American University, Beirut, Lebanon",
+          "Center for Sustainable Energy & Economic Development (SEED), Gulf University for Science & Technology, Hawally P.O. Box 7207, Kuwait",
+          "Centre of Research Impact and Outcome, Chitkara University Institute of Engineering and Technology, Chitkara University, Rajpura, Punjab, 140401, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-395be47dd927",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lebanon?",
+      "evidence": {
+        "institution_id": "I4210136475",
+        "institution_name": "National Great Rivers Research and Education Center",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Lebanon\""
+        ],
+        "affiliation_examples": [
+          "Department of Biology McKendree University Lebanon Illinois USA",
+          "Department of Natural Resources and Environmental Sciences, University of Illinois at Urbana-Champaign, Urbana, IL, U.S.A",
+          "Department of Natural Resources and Environmental Sciences, University of Illinois at Urbana-Champaign, Urbana, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b0ce1a541ebc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lebanon?",
+      "evidence": {
+        "institution_id": "I44468530",
+        "institution_name": "Qingdao University of Technology",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Lebanon\"",
+          "author country LB"
+        ],
+        "affiliation_examples": [
+          "Centre of Research Impact and Outcome, Chitkara University Institute of Engineering and Technology, Chitkara University, Rajpura, 140401, Punjab, India",
+          "Department of Mechanical Engineering, Lebanese American University, Beirut, Lebanon",
+          "Department of Mechanical Engineering, Lebanese American University, Kraytem, 1102-2801, Beirut, Lebanon"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2cb971e6d385",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lebanon?",
+      "evidence": {
+        "institution_id": "I45683168",
+        "institution_name": "Polytechnique Montréal",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Lebanon\"",
+          "author country LB"
+        ],
+        "affiliation_examples": [
+          "Baha and Walid Bassatne Department of Chemical Engineering and Advanced Energy, American University of Beirut, Beirut, Lebanon",
+          "Baha and Walid Bassatne Department of Chemical Engineering and Advanced Energy, Maroun Semaan Faculty of Engineering and Architecture, American University of Be",
+          "CIRAIG, Department of Chemical Engineering, Polytechnique Montreal, Montreal, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-67824529b024",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lebanon?",
+      "evidence": {
+        "institution_id": "I59725666",
+        "institution_name": "University of Reggio Calabria",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Lebanon\"",
+          "author country LB"
+        ],
+        "affiliation_examples": [
+          "Decisions Lab, Mediterranea University of Reggio Calabria, Italy",
+          "Department of Computer Science and Mathematics, Lebanese American University, Beirut, Lebanon",
+          "Department of Mathematics, Near East University, Nicosia, Turkey"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0ba55342d7ce",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lebanon?",
+      "evidence": {
+        "institution_id": "I69050122",
+        "institution_name": "Near East University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Lebanon\"",
+          "author country LB"
+        ],
+        "affiliation_examples": [
+          "College of Engineering and Aviation, School of Engineering and Technology, Central Queensland University, Rockhampton, Australia",
+          "Decisions Lab, Mediterranea University of Reggio Calabria, Italy",
+          "Department of Computer Science and Mathematics, Lebanese American University, Beirut, Lebanon"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-44dc31624005",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lebanon?",
+      "evidence": {
+        "institution_id": "I119664326",
+        "institution_name": "University of Wolverhampton",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Lebanon\"",
+          "author country LB"
+        ],
+        "affiliation_examples": [
+          "Faculty of Engineering, Beirut Arab University, Beirut P.O. Box 11-5020, Lebanon",
+          "Faculty of Science and Engineering, University of Wolverhampton, Wolverhampton WV1 1LY, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f6816da83cd9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lebanon?",
+      "evidence": {
+        "institution_id": "I136199984",
+        "institution_name": "Harvard University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Lebanon\"",
+          "author country LB"
+        ],
+        "affiliation_examples": [
+          "Department of Civil and Environmental Engineering, Maroun Semaan Faculty of Engineering and Architecture (MSFEA), American University of Beirut, Beirut, Lebanon",
+          "Department of Civil and Environmental Engineering, Maroun Semaan Faculty of Engineering and Architecture, American University of Beirut, Beirut, Lebanon",
+          "Harvard John A. Paulson School of Engineering and Applied Sciences, Harvard University, MA, Cambridge, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dfcd0289ca1c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lebanon?",
+      "evidence": {
+        "institution_id": "I157725225",
+        "institution_name": "University of Illinois Urbana-Champaign",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Lebanon\""
+        ],
+        "affiliation_examples": [
+          "Department of Natural Resources and Environmental Sciences, University of Illinois at Urbana-Champaign, Urbana, IL, U.S.A",
+          "Department of Natural Resources and Environmental Sciences, University of Illinois at Urbana-Champaign, Urbana, USA",
+          "Division of Science and Mathematics, McKendree University, Lebanon"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1995cff0f61a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lebanon?",
+      "evidence": {
+        "institution_id": "I16076960",
+        "institution_name": "COMSATS University Islamabad",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Lebanon\"",
+          "author country LB"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, COMSATS University Islamabad (CUI), Lahore Campus, 54000, Punjab, Lahore, Pakistan",
+          "School of Engineering, Lebanese American University, Byblos, Lebanon",
+          "Sustainable Process Integration Laboratory, SPIL, NETME Centre, Faculty of Mechanical Engineering, Brno University of Technology, VUT Brno, Technická 2896/2, 61"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-faec2e5c677f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lebanon?",
+      "evidence": {
+        "institution_id": "I22248866",
+        "institution_name": "AgroParisTech",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Lebanon\"",
+          "author country LB"
+        ],
+        "affiliation_examples": [
+          "AgroParisTech, UMR1145 Ingénierie Procédés Aliments, 16 rue Claude Bernard, 75005 Paris, France",
+          "AgroParisTech, UMR1145 Ingénierie Procédés Aliments, 16 rue Claude Bernard, Paris 75005, France",
+          "ER004 “Lebanese Food Packaging”, Faculty of Sciences II, Lebanese University, 90656 Jdeideth El Matn, Fanar, Lebanon"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e61bf64e4955",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lebanon?",
+      "evidence": {
+        "institution_id": "I24027795",
+        "institution_name": "University of Johannesburg",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Lebanon\"",
+          "author country LB"
+        ],
+        "affiliation_examples": [
+          "Adnan Kassar School of Business, Lebanese American University, Beirut, Lebanon",
+          "Centre of Research Impact and Outcome, Chitkara University Institute of Engineering and Technology, Chitkara University, Rajpura, Punjab, 140401, India",
+          "Department of Chemical Engineering, School of Mining, Metallurgy and Chemical Engineering, University of Johannesburg, P. O. Box 17011, Doornfontein, 2028, Sout"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-507920b99e0b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lebanon?",
+      "evidence": {
+        "institution_id": "I4210092779",
+        "institution_name": "Laboratoire Ingénierie, Procédés, Aliments",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Lebanon\"",
+          "author country LB"
+        ],
+        "affiliation_examples": [
+          "AgroParisTech, UMR1145 Ingénierie Procédés Aliments, 16 rue Claude Bernard, 75005 Paris, France",
+          "AgroParisTech, UMR1145 Ingénierie Procédés Aliments, 16 rue Claude Bernard, Paris 75005, France",
+          "ER004 “Lebanese Food Packaging”, Faculty of Sciences II, Lebanese University, 90656 Jdeideth El Matn, Fanar, Lebanon"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fcabb625f0af",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lebanon?",
+      "evidence": {
+        "institution_id": "I4387154544",
+        "institution_name": "Institut National de la Recherche Agronomique",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Lebanon\"",
+          "author country LB"
+        ],
+        "affiliation_examples": [
+          "AgroParisTech, UMR1145 Ingénierie Procédés Aliments, 16 rue Claude Bernard, 75005 Paris, France",
+          "AgroParisTech, UMR1145 Ingénierie Procédés Aliments, 16 rue Claude Bernard, Paris 75005, France",
+          "ER004 “Lebanese Food Packaging”, Faculty of Sciences II, Lebanese University, 90656 Jdeideth El Matn, Fanar, Lebanon"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a746de4f2922",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lebanon?",
+      "evidence": {
+        "institution_id": "I4387154592",
+        "institution_name": "St. Joseph’s College of Engineering",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Lebanon\"",
+          "author country LB"
+        ],
+        "affiliation_examples": [
+          "Department of Biotechnology, St. Joseph’s College of Engineering, Chennai 600119, Tamil Nadu, India",
+          "School of Engineering, Lebanese American University, Byblos 1102 2801, Lebanon"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3f95f31670f2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lebanon?",
+      "evidence": {
+        "institution_id": "I4405260432",
+        "institution_name": "CIRAIG",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Lebanon\"",
+          "author country LB"
+        ],
+        "affiliation_examples": [
+          "Baha and Walid Bassatne Department of Chemical Engineering and Advanced Energy, American University of Beirut, Beirut, Lebanon",
+          "Baha and Walid Bassatne Department of Chemical Engineering and Advanced Energy, Maroun Semaan Faculty of Engineering and Architecture, American University of Be",
+          "CIRAIG, Department of Chemical Engineering, Polytechnique Montreal, Montreal, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b724bde1c686",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lebanon?",
+      "evidence": {
+        "institution_id": "I5847235",
+        "institution_name": "University of Petroleum and Energy Studies",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Lebanon\"",
+          "author country LB"
+        ],
+        "affiliation_examples": [
+          "Adnan Kassar School of Business, Lebanese American University, Beirut, Lebanon",
+          "Centre of Research Impact and Outcome, Chitkara University Institute of Engineering and Technology, Chitkara University, Rajpura, Punjab, 140401, India",
+          "Department of Chemical Engineering, School of Mining, Metallurgy and Chemical Engineering, University of Johannesburg, P. O. Box 17011, Doornfontein, 2028, Sout"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-014b40766463",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lebanon?",
+      "evidence": {
+        "institution_id": "I74899385",
+        "institution_name": "Central Queensland University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Lebanon\"",
+          "author country LB"
+        ],
+        "affiliation_examples": [
+          "College of Engineering and Aviation, School of Engineering and Technology, Central Queensland University, Rockhampton, Australia",
+          "Department of Computer Science and Mathematics, Lebanese American University, Beirut, Lebanon",
+          "Department of Mathematics, Near East University, Nicosia, TRNC, Mersin 10, Turkey"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4992721acc51",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lebanon?",
+      "evidence": {
+        "institution_id": "I103163165",
+        "institution_name": "Florida State University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Lebanon\"",
+          "author country LB"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry and Biochemistry, Florida State University, Tallahassee, Florida 32306, United States",
+          "Department of Chemistry and Biochemistry, Lebanese University, Faculty of Sciences, Hadath-Beirut, Lebanon"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-721d6224e8b3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lebanon?",
+      "evidence": {
+        "institution_id": "I107672454",
+        "institution_name": "Dartmouth College",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Lebanon\""
+        ],
+        "affiliation_examples": [
+          "1Physiology and Neurobiology Geisel School of Medicine at Dartmouth Lebanon NH United States",
+          "PediatricsGeisel School of Medicine at DartmouthLebanonNHUnited States",
+          "Physiology and NeurobiologyGeisel School of Medicine at DartmouthLebanonNHUnited States"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e750ec68b7e8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lebanon?",
+      "evidence": {
+        "institution_id": "I1289422878",
+        "institution_name": "Dartmouth–Hitchcock Medical Center",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Lebanon\""
+        ],
+        "affiliation_examples": [
+          "Dartmouth Hitchcock Medical Center, Lebanon, NH, United States of America",
+          "VA Medical Center, White River Junction, VT, United States of America"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1305a5c899ca",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lebanon?",
+      "evidence": {
+        "institution_id": "I141371507",
+        "institution_name": "Soongsil University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Lebanon\"",
+          "author country LB"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Soongsil University, Seoul, 06978, South Korea",
+          "Department of Sustainable Engineering, Saveetha School of Engineering, SIMATS, Chennai, 602105, India",
+          "School of Engineering, Lebanese American University, Byblos, Lebanon"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d82ed88291f2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lebanon?",
+      "evidence": {
+        "institution_id": "I15766328",
+        "institution_name": "Universitat de Lleida",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Lebanon\"",
+          "author country LB"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, University of Balamand, El Koura, North Lebanon, Tripoli, 100, Lebanon",
+          "Department of Industrial and Building Engineering, Universitat de Lleida (UdL), Pla de la Massa, 8, Igualada, 08700, Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-79c7d2941e56",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lebanon?",
+      "evidence": {
+        "institution_id": "I181063083",
+        "institution_name": "Abdul Wali Khan University Mardan",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Lebanon\"",
+          "author country LB"
+        ],
+        "affiliation_examples": [
+          "Department of Agronomy, Abdul Wali Khan University Mardan, Mardan 23200, Pakistan",
+          "Department of Natural Sciences, Lebanese American University, Byblos P.O. Box 13-5053, Lebanon"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-aedcf9a1d793",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lebanon?",
+      "evidence": {
+        "institution_id": "I195024194",
+        "institution_name": "Riphah International University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Lebanon\"",
+          "author country LB"
+        ],
+        "affiliation_examples": [
+          "Department of Mathematics and Statistics, Riphah International University, I-14, Islamabad, 44000, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-73c65d583e49",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lebanon?",
+      "evidence": {
+        "institution_id": "I20231570",
+        "institution_name": "Peking University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Lebanon\"",
+          "author country LB"
+        ],
+        "affiliation_examples": [
+          "Department of Mechanical Engineering, Lebanese American University, Beirut, Lebanon",
+          "Department of Mechanics and Engineering Science, Peking University, Beijing, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4571879171bc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lebanon?",
+      "evidence": {
+        "institution_id": "I220840466",
+        "institution_name": "Chettinad Academy of Research and Education",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Lebanon\"",
+          "author country LB"
+        ],
+        "affiliation_examples": [
+          "Centre for Herbal Pharmacology and Environmental Sustainability, Chettinad Hospital and Research Institute, Chettinad Academy of Research and Education, Kelamba",
+          "School of Engineering, Lebanese American University, Byblos, Lebanon"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0f1289b1aff1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lebanon?",
+      "evidence": {
+        "institution_id": "I34403800",
+        "institution_name": "GEOMAR Helmholtz Centre for Ocean Research Kiel",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Lebanon\"",
+          "author country LB"
+        ],
+        "affiliation_examples": [
+          "GEOMAR Helmholtz Centre for Ocean Research Kiel, Marine Biogeochemistry, Kiel, Germany",
+          "National Council for Scientific Research, CNRS-L, National Centre for Marine Sciences, Beirut, Lebanon",
+          "National Council for Scientific Research, CNRS-L, National Centre for Marine Sciences, Beirut, Lebanon; GEOMAR Helmholtz Centre for Ocean Research Kiel, Marine"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c2d25426f68b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lebanon?",
+      "evidence": {
+        "institution_id": "I4068193",
+        "institution_name": "University of Belgrade",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Lebanon\"",
+          "author country LB"
+        ],
+        "affiliation_examples": [
+          "College of Engineering, Yuan Ze University, Taoyuan City, Taiwan",
+          "Department of Computer Science and Mathematics, Lebanese American University, Beirut, Lebanon",
+          "Department of Operations Research and Statistics, Faculty of Organizational Sciences, University of Belgrade, Belgrade, Serbia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1ade41629333",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lebanon?",
+      "evidence": {
+        "institution_id": "I4210092492",
+        "institution_name": "Institut des Sciences Analytiques et de Physico-Chimie pour l'Environnement et les Matériaux",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Lebanon\"",
+          "author country LB"
+        ],
+        "affiliation_examples": [
+          "National Centre for Marine Sciences-CNRS-L, P.O. Box 189, Jounieh, Lebanon",
+          "Universite de Pau, CNRS, Institut des Sciences Analytiques et de Physico-chimie pour l'Environnement et les Matériaux (IPREM-UMR5254), Hélioparc, 64053 Pau, Fra"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cd4f4be20ca1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lebanon?",
+      "evidence": {
+        "institution_id": "I4210103659",
+        "institution_name": "Laboratoire des Sciences de l'Ingénieur pour l'Environnement",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Lebanon\"",
+          "author country LB"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, University of Balamand, El Koura, Tripoli P.O. Box 100, Lebanon",
+          "LaSIE, UMR-7356 CNRS, La Rochelle University, Avenue Michel Crépeau, 17042 La Rochelle Cedex 1, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5da237b535cb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lebanon?",
+      "evidence": {
+        "institution_id": "I4210118357",
+        "institution_name": "White River Junction VA Medical Center",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Lebanon\""
+        ],
+        "affiliation_examples": [
+          "Dartmouth Hitchcock Medical Center, Lebanon, NH, United States of America",
+          "VA Medical Center, White River Junction, VT, United States of America"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-32bc09f2f863",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lebanon?",
+      "evidence": {
+        "institution_id": "I4405286083",
+        "institution_name": "COMSATS University Islamabad, Lahore Campus",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Lebanon\"",
+          "author country LB"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, COMSATS University Islamabad (CUI), Lahore Campus, 54000, Punjab, Lahore, Pakistan",
+          "School of Engineering, Lebanese American University, Byblos, Lebanon",
+          "Sustainable Process Integration Laboratory, SPIL, NETME Centre, Faculty of Mechanical Engineering, Brno University of Technology, VUT Brno, Technická 2896/2, 61"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-48aa86b274ee",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lebanon?",
+      "evidence": {
+        "institution_id": "I57206974",
+        "institution_name": "New York University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Lebanon\"",
+          "author country LB"
+        ],
+        "affiliation_examples": [
+          "Baha and Walid Bassatne Department of Chemical Engineering and Advanced Energy, Maroun Semaan Faculty of Engineering and Architecture, American University of Be"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-222707e4cc4c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lebanon?",
+      "evidence": {
+        "institution_id": "I60587646",
+        "institution_name": "Brno University of Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Lebanon\"",
+          "author country LB"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, COMSATS University Islamabad (CUI), Lahore Campus, 54000, Punjab, Lahore, Pakistan",
+          "School of Engineering, Lebanese American University, Byblos, Lebanon",
+          "Sustainable Process Integration Laboratory, SPIL, NETME Centre, Faculty of Mechanical Engineering, Brno University of Technology, VUT Brno, Technická 2896/2, 61"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5ce3d3f5a4a6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lebanon?",
+      "evidence": {
+        "institution_id": "I78744979",
+        "institution_name": "La Rochelle Université",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Lebanon\"",
+          "author country LB"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, University of Balamand, El Koura, Tripoli P.O. Box 100, Lebanon",
+          "LaSIE, UMR-7356 CNRS, La Rochelle University, Avenue Michel Crépeau, 17042 La Rochelle Cedex 1, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-add504dc3566",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lebanon?",
+      "evidence": {
+        "institution_id": "I98251732",
+        "institution_name": "McMaster University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Lebanon\"",
+          "author country LB"
+        ],
+        "affiliation_examples": [
+          "Department of Internal Medicine, American University of Beirut, Beirut, Lebanon, and Department of Health Research Methods, Evidence, and Impact, McMaster Unive"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a2e4037b1e1e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lebanon?",
+      "evidence": {
+        "institution_id": "I99908691",
+        "institution_name": "Yuan Ze University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Lebanon\"",
+          "author country LB"
+        ],
+        "affiliation_examples": [
+          "College of Engineering, Yuan Ze University, Taoyuan City, Taiwan",
+          "Department of Computer Science and Mathematics, Lebanese American University, Beirut, Lebanon",
+          "Department of Operations Research and Statistics, Faculty of Organizational Sciences, University of Belgrade, Belgrade, Serbia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-392dc43c7f1a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Lebanon?",
+      "evidence": {
+        "institution_id": "I530967",
+        "institution_name": "Toronto Metropolitan University",
+        "works": 1,
+        "signals": [
+          "author country LB"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ed0a60a3d875",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7151363042",
+        "title": "Valorization of non-recycled plastic waste by catalytic reforming to produce synthesis gas",
+        "language": "fr"
+      },
+      "current_value": "language fr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

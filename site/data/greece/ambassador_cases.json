@@ -1,0 +1,2669 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T02:58:56Z",
+  "region": "greece",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 103,
+    "institution_type": 0,
+    "local_language_relevance": 13,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 103,
+    "institution_type": 0,
+    "local_language_relevance": 13,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-8756161d7c07",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I4210155236",
+        "institution_name": "National Research Council",
+        "works": 38,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "Danish Meteorological Institute, Copenhagen, Denmark",
+          "Industrial Biotechnology & Biocatalysis Group, Biotechnology Laboratory, School of Chemical Engineering, 9 Iroon Polytechniou str., Zografou campus, 15772, Athe",
+          "Institute for the Study of Anthropic Impacts and Sustainability in the Marine Environment , National Research Council of Italy , Rome , Italy"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-be0b4e484794",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I1294671590",
+        "institution_name": "Centre National de la Recherche Scientifique",
+        "works": 23,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, School of Science, University of Ioannina, 451110 Ioannina, Greece",
+          "Institute of Chemistry of Clermont Ferrand, Sigma Clermont, UCA Campus Des Cezeaux, Université Clermont Auvergne, Clermont Auvergne INP, CNRS, ICCF, F-63000 Cle",
+          "Mineralogy-Geology Laboratory, Department of Natural Resources and Agricultural Engineering, Agricultural University of Athens, 11855 Athens, Greece"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7c63289e9e12",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I204337017",
+        "institution_name": "Aarhus University",
+        "works": 20,
+        "signals": [
+          "affiliation mentions \"Greece\""
+        ],
+        "affiliation_examples": [
+          "Pelagos Cetacean Research Institute, Athens, Greece",
+          "Pelagos Cetacean Research Institute, Vouliagmeni, Greece",
+          "Wildlife Ecology Section, Department of Ecoscience, Aarhus University, Aarhus, Denmark"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cf48e83b0732",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I71999127",
+        "institution_name": "Universitat de Barcelona",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "Faculty of Chemistry, University of Barcelona, 08028 Barcelona, Spain",
+          "Soil Science Laboratory, School of Agriculture, Faculty of Agriculture, Forestry and Natural Environment, Aristotle University of Thessaloniki, University Campu"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7a8059ff318c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I76903346",
+        "institution_name": "University of Coimbra",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-98e41bfc3b73",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I32597200",
+        "institution_name": "Ghent University",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "Laboratory for Chemical Technology (LCT), Department of Materials, Textiles and Chemical Engineering, Faculty of Engineering & Architecture, Ghent University, B",
+          "Laboratory for Chemical Technology (LCT), Department of Materials, Textiles and Chemical Engineering, Faculty of Engineering & Architecture, Ghent University, T",
+          "Laboratory for Chemical Technology (LCT), Ghent University, Technologiepark 125, Ghent B-9052, Belgium; School of Chemical Engineering, National Technical Unive"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5bf4da0f26b0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I881427289",
+        "institution_name": "University of Gothenburg",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "Department of Geology and Geoenvironment, University of Athens, Athens, Greece",
+          "Department of Marine Science, University of Gothenburg, Kristineberg, Sweden",
+          "Department of Marine Sciences, Kristineberg Marine Research Station, University of Gothenburg, Fiskebäckskil, Sweden"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-935aec86af0a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I2802779139",
+        "institution_name": "Stazione Zoologica Anton Dohrn",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Greece\""
+        ],
+        "affiliation_examples": [
+          "Archipelagos Institute of Marine Conservation, P.O. Box 42, 83103 Pythagorio, Samos, Greece",
+          "Department of Integrative Marine Ecology, Stazione Zoologica Anton Dohrn (SZN), Contrada Torre Spaccata, Località Torre Spaccata, 87071 Amendolara, Italy"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-92a4d02a2b22",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I96673099",
+        "institution_name": "Technical University of Denmark",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "Academy of Europe, London, United Kingdom",
+          "Department of Technology, Management and Economics, Technical University of Denmark, Copenhagen, Denmark",
+          "Department of Technology, Management and Economics, Technical University of Denmark, Kongens Lyngby, Denmark"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-aa48e1c44b98",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I163151358",
+        "institution_name": "Cyprus University of Technology",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "Cyprus Univ. of Technology (Cyprus)",
+          "SciDrones & Cyprus University of Technology, Greece",
+          "SciDrones PC, Mytilene, Greece & Cyprus University of Technology, Limassol, Cyprus"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8a7832dcc67c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I165143802",
+        "institution_name": "The University of Queensland",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "Laboratory of Analytical Chemistry, Department of Chemistry, National and Kapodistrian University of Athens, Athens, Greece",
+          "Queensland Alliance for Environmental Health Sciences (QAEHS), The University of Queensland, Woolloongabba, QLD, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fde76de96856",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I4387153651",
+        "institution_name": "Institute for the Study of Anthropic Impact and Sustainability in the Marine Environment",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "Danish Meteorological Institute, Copenhagen, Denmark",
+          "Institute for the Study of Anthropic Impacts and Sustainability in the Marine Environment , National Research Council of Italy , Rome , Italy",
+          "Institute for the Study of Anthropic Impacts and Sustainability in the Marine Environment, National Research Council of Italy, Rome, Italy. Urmas Lips,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fd68a4b277aa",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I100930933",
+        "institution_name": "University College Dublin",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "Department of Respiratory Medicine, University Hospital of Larissa, Faculty of Medicine, School of Health Sciences, University of Thessaly, 41110 Larissa, Greec",
+          "School of Medicine, University College Dublin, D04V1W8 Dublin, Ireland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fee88147a984",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I193662353",
+        "institution_name": "Utrecht University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Greece\""
+        ],
+        "affiliation_examples": [
+          "Faculty of Geosciences, University of Utrecht, the Netherlands Archipelagos Institute of Marine Conservation, P.O. Box 42 Pythagorio 83103 Samos, Greece"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4404c812f75c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I202262619",
+        "institution_name": "United Nations Environment Programme",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Greece\""
+        ],
+        "affiliation_examples": [
+          "Coordinating Unit for the Mediterranean Action Plan, United Nations Environment Programme, Vas. Konstantinou, 48, 11635 Athens, Greece",
+          "UN Environment Programme/Mediterranean Action Plan (UNEP/MAP), Athens, Greece",
+          "UN Environment Programme/Mediterranean Action Plan (UNEP/MAP), Vas. Konstantinou 48, Athens 11635, Greece"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bb3b10b6f68e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I99542240",
+        "institution_name": "Polish Academy of Sciences",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Aristotle University of Thessaloniki, Thessaloniki, Greece",
+          "Institute of Physical Chemistry, Polish Academy of Sciences, Warsaw, Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c1e17fa5ca90",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I176601375",
+        "institution_name": "Khalifa University of Science and Technology",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "Center for Catalysis and Separations (CeCaS), Khalifa University, PO Box 127788, Abu Dhabi, United Arab Emirates",
+          "Center for Membranes and Advanced Water Technology (CMAT), Khalifa University, PO Box 127788, Abu Dhabi, United Arab Emirates",
+          "Center for Membranes and Advanced Water Technology, Khalifa University of Science and Technology, Abu Dhabi, UAE"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e5103b1b455f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I4210086468",
+        "institution_name": "The Ocean Cleanup",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "GERi Lab (Geomorphology, Edaphology and Riparian Area Laboratory), Democritus University of Thrace, Drama, Greece",
+          "The Ocean Cleanup, Coolsingel 6, 3011 AD Rotterdam, the Netherlands"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-90ff839deeff",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I60858718",
+        "institution_name": "University of Aveiro",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Greece\""
+        ],
+        "affiliation_examples": [
+          "Archipelagos Institute of Marine Conservation, P.O. Box 42 Pythagorio 83103 Samos, Greece Department of Biology & CESAM, University of Aveiro, Campus Universitá"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f69ae5c979cc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I71503853",
+        "institution_name": "University of Algarve",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "Centre for Marine and Environmental Research (CIMA), Aquatic Research Network (ARNET), University of Algarve, Campus of Gambelas, 8005-139 Faro, Portugal",
+          "Centre for Marine and Environmental Research (CIMA)/Aquatic Research Network (ARNET) , University of Algarve , Campus of Gambelas , Faro , Portugal",
+          "Laboratory of Maritime Engineering and Maritime Works , School of Civil Engineering , Aristotle University of Thessaloniki , Greece"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-52fd18c80520",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I102322142",
+        "institution_name": "Rutgers, The State University of New Jersey",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Sciences, Institute of Marine and Coastal Sciences, Rutgers University, New Brunswick, NJ, United States",
+          "Hellenic Centre for Marine Research, Institute of Oceanography, Anavyssos, Greece",
+          "NanoScience and Advanced Materials Center (NAMC), Environmental and Occupational Health Sciences Institute, Rutgers University, Piscataway, NJ 08854, USA; Insti"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-663d710b9bb1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I136199984",
+        "institution_name": "Harvard University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "Department of Oral Health Policy and Epidemiology, Harvard School of Dental Medicine, Harvard University, Boston, United States",
+          "European Network of Smoking and Tobacco Prevention, Brussels, Belgium",
+          "Laboratory of Toxicology, School of Medicine, University of Crete, Heraklion, 70013, Crete, Greece"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6f721e2401ab",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I172675005",
+        "institution_name": "Nanyang Technological University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "Residues and Resource Reclamation Centre (R3C), Nanyang Environment and Water Research Institute, Nanyang Technological University, 1 Cleantech Loop, Clean Tech",
+          "Residues and Resource Reclamation Centre, Nanyang Environment and Water Research Institute, Nanyang Technological University, 1 Cleantech Loop, CleanTech One, 6",
+          "School of Environmental Engineering, Technical University of Crete, University Campus, 73100 Chania, Greece"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0afce5e79774",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I174183983",
+        "institution_name": "Maria Curie-Skłodowska University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Aristotle University of Thessaloniki, Thessaloniki, 54124, Greece",
+          "Department of Chemistry, Aristotle University of Thessaloniki, University Campus, Thessaloniki, Greece",
+          "Faculty of Chemistry, Institute of Chemical Sciences, Maria Curie-Sklodowska University, Maria Curie-Sklodowska Sq. 3, 20031, Lublin, Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0d6af2e2736c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I47508984",
+        "institution_name": "Imperial College London",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "Department of Hygiene, Epidemiology and Medical Statistics, School of Medicine, National and Kapodistrian University of Athens, 115 28 Athens, Greece",
+          "Environmental Research Group, School of Public Health, Imperial College London, London W12 0BZ, UK",
+          "MRC Centre for Environment and Health, Imperial College London, London W12 0BZ, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6fc38d15176d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I100532134",
+        "institution_name": "Lyon 1 Université",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "Laboratory of Polymer Technology, School of Chemical Engineering, National Technical University of Athens, Zografou Campus, 15780 Athens, Greece",
+          "Mineralogy-Geology Laboratory, Department of Natural Resources and Agricultural Engineering, Agricultural University of Athens, 11855 Athens, Greece",
+          "Université Claude Bernard Lyon 1, LEHNA UMR 5023, CNRS, ENTPE, F-69622 Villeurbanne, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8befb4d79315",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I1286959531",
+        "institution_name": "United Nations",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "Academy of Europe, London, United Kingdom",
+          "Department of Economics, National and Kapodistrian University of Athens, Athens, Greece",
+          "Department of Technology, Management and Economics, Technical University of Denmark, Copenhagen, Denmark"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-42445bbe7627",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I17389662",
+        "institution_name": "University of Nicosia",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "Business School, University of Nicosia, 46 Makedonitissas Avenue, Nicosia 2417, Cyprus",
+          "Department of Chemical Engineering, University of Western Macedonia, GR-50132, Kozani, Greece",
+          "Department of Chemical Engineering, University of Western Macedonia, GR-50132, Kozani, Greece; School of Sciences and Engineering, University of Nicosia, 2417,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d1922970753f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I2279609970",
+        "institution_name": "Université de Lille",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "Univ. Lille, Institut Mines-Télécom, Univ. Artois, Junia, ULR 4515 - LGCgE, Laboratoire de Génie Civil et géo-Environnement, F-59000 Lille, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4816b6f279b3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I28407311",
+        "institution_name": "University of Manchester",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "Department of Food Science and Technology, Agricultural University of Athens, Iera Odos 75, 118 55 Athens, Greece",
+          "Satake Centre for Grain Process Engineering, School of Chemical Engineering and Analytical Science, The University of Manchester, PO Box 88, Manchester M60 1QD,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9cf2b36c0cc6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I34352273",
+        "institution_name": "Maastricht University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "Lab of Polymer and Colours Chemistry and Technology , Department of Chemistry , Aristotle University of Thessaloniki , 54124 Thessaloniki , Greece;",
+          "Maastricht University , Faculty of Science and Engineering , Aachen Maastricht Institute for Biobased Materials , Brightlands Chemelot Campus , Urmonderbaan 22"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0ad4dd035556",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I38552033",
+        "institution_name": "Frederick University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Greece\""
+        ],
+        "affiliation_examples": [
+          "Department of ChemoInformatics, NovaMechanics MIKE., Piraeus GR-185 45, Greece",
+          "Department of Pharmacy, Frederick University, Nicosia 1036, Cyprus",
+          "Entelos Institute, Nicosia 2102, Cyprus"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1cf83a4ba4ed",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I4210125590",
+        "institution_name": "Institute for Systems Engineering and Computers",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1b15cfdb3949",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I4387155229",
+        "institution_name": "Centro de Estudos do Ambiente e do Mar",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Greece\""
+        ],
+        "affiliation_examples": [
+          "Archipelagos Institute of Marine Conservation, P.O. Box 42 Pythagorio 83103 Samos, Greece Department of Biology & CESAM, University of Aveiro, Campus Universitá"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6b9428fb6c1d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I5124864",
+        "institution_name": "École Polytechnique Fédérale de Lausanne",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1b73653d0b5b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I7882870",
+        "institution_name": "University of Glasgow",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, Aristotle University of Thessaloniki, Thessaloniki, 54124, Greece",
+          "Department of Civil Engineering, Aristotle University of Thessaloniki, Thessaloniki, Greece",
+          "School of Engineering, University of Glasgow, Glasgow, G128QQ, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e2147accfaa1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I203339264",
+        "institution_name": "Université de Lyon",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "Laboratory of Polymer Technology, School of Chemical Engineering, National Technical University of Athens, Zografou Campus, 15780 Athens, Greece",
+          "Université de Lyon, Université Lyon 1-ISARA Lyon, Laboratoire de Bioingénierie et Dynamique Microbienne aux Interfaces Alimentaires (BioDyMIA, EA n°3733), IUT L"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-617c2e1d2f65",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I2800920820",
+        "institution_name": "Istituto Universitario di Studi Superiori di Pavia",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "Aristotle University of Thessaloniki, Department of Chemical Engineering, Environmental Engineering Laboratory, University Campus, Bldg. D, Rm 201, Thessaloniki",
+          "Environmental Engineering Laboratory, Department of Chemical Engineering, Aristotle University of Thessaloniki, Thessaloniki 54124, Greece",
+          "HERACLES Research Center on the Exposome and Health, Center for Interdisciplinary Research and Innovation, Balkan Center, Bldg. B, 10th km Thessaloniki-Thermi R"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-25d8041f3ef5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I40120149",
+        "institution_name": "University of Oxford",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Greece\""
+        ],
+        "affiliation_examples": [
+          "Oxford Sustainable Finance Group, Smith School of Enterprise and the Environment, School of Geography and the Environment, University of Oxford, Oxford, UK",
+          "Research Department, D-Waste, Athens, Greece",
+          "Smith School of Enterprise and the Environment, School of Geography and the Environment, University of Oxford, Oxford, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0eb801eebd29",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I4210139688",
+        "institution_name": "NovaMechanics (Cyprus)",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "Department of ChemInformatics, NovaMechanics Ltd., Nicosia 1070, Cyprus",
+          "Department of ChemInformatics, NovaMechanics MIKE, 18545 Piraeus, Greece",
+          "Department of ChemoInformatics, NovaMechanics Ltd., Nicosia CY-1070, Cyprus"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-59ae9e20a2ad",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I4210144525",
+        "institution_name": "Bioingénierie et Dynamique Microbienne aux Interfaces Alimentaires",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "BIODYMIA - Bioingénierie et Dynamique Microbienne aux Interfaces Alimentaires (Technopôle Alimentec 155, Rue Henri de Boissieu 01000 Bourg en Bresse - France)",
+          "Laboratory of Polymer Technology, School of Chemical Engineering, National Technical University of Athens, Zografou Campus, 15780 Athens, Greece",
+          "NTUA - National Technical University of Athens [Athens] (Patission Complex, 42, Patission str, 10682 Athens Zografou Campus - 9, Iroon Polytechniou str - 15780"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f541ed4c688f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I4210161588",
+        "institution_name": "Institute of Polymers, Composites and Biomaterials",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "Industrial Biotechnology & Biocatalysis Group, Biotechnology Laboratory, School of Chemical Engineering, 9 Iroon Polytechniou str., Zografou campus, 15772, Athe",
+          "National Research Council (CNR) of Italy, Institute of Chemical Sciences and Technologies “Giulio Natta” (SCITEC), Via De Marini 6, 16149 Genova, Italy",
+          "National Research Council (CNR) of Italy, Institute of Polymers, Composites and Biomaterials (IPCB), Via Campi Flegrei 34, 80078 Napoli, Italy"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-12917b28a3e0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I98358874",
+        "institution_name": "Delft University of Technology",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "Department of Multi-Actor Systems, Faculty of Technology, Policy and Management, Delft University of Technology, Delft, the Netherlands",
+          "Institute of Urban Environment & Human Resources, Department of Economic and Regional Development, Panteion University, Kallithea, Athens, Greece"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ae857edcc4d7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I111112146",
+        "institution_name": "Tallinn University of Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "Danish Meteorological Institute, Copenhagen, Denmark",
+          "Institute for the Study of Anthropic Impacts and Sustainability in the Marine Environment , National Research Council of Italy , Rome , Italy",
+          "Institute for the Study of Anthropic Impacts and Sustainability in the Marine Environment, National Research Council of Italy, Rome, Italy. Urmas Lips,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a0bc15eb6dfc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I11957088",
+        "institution_name": "Michigan Technological University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "Center for Mechanics of Material Instabilities and Manufacturing Processes, College of Engineering, Michigan Technological University, Houghton, MI 49931, USA",
+          "Laboratory of Mechanics and Materials, Polytechnic School, Aristotle University of Thessaloniki, Thessaloniki GR-54124, Greece"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f68946fde128",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I126231945",
+        "institution_name": "Queen's University Belfast",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "iSea, Environmental Organisation for the Preservation of the Aquatic Ecosystems, Thessaloniki, Greece; Queen's University, Belfast, United Kingdom of Great Brit"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-12534cbd34a2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I1293226324",
+        "institution_name": "UNESCO",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "Geomorphology, Edaphology and Riparian Areas Laboratory (GERi Lab), Department of Forestry and Natural Environment Science, International Hellenic University, U",
+          "Unesco Chair Con-Ε-Ect, 66100 Drama, Greece"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-080e1390e20e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I138689650",
+        "institution_name": "University of Padua",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Greece\""
+        ],
+        "affiliation_examples": [
+          "Archipelagos Institute of Marine Conservation, P.O. Box 42, 83103 Pythagorio, Samos, Greece",
+          "Department of Comparative Biomedicine and Food Science, University of Padova, Viale dell’Università 16, 35020 Legnaro, Italy"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b02bac5e4b1c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I166928557",
+        "institution_name": "University of Monastir",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "Laboratoire des Interfaces et Matériaux Avancés, Université de Monastir, 5000 Monastir, Tunisia",
+          "Laboratory of Polymer Chemistry and Technology, Department of Chemistry, Aristotle University of Thessaloniki, Thessaloniki GR-541 24, Greece"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7a617b0c9d39",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I167360494",
+        "institution_name": "University of Wuppertal",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "Department of Agriculture, Crop Production and Rural Environment, University of Thessaly, Fytokou Street, 38446, Volos, Greece",
+          "Department of Agriculture, Crop Production and Rural Environment, University of Thessaly, Fytokou Street, Volos, 38446 Greece",
+          "University of Wuppertal, School of Architecture and Civil Engineering, Institute of Foundation Engineering, Water, and Waste-Management, Laboratory of Soil, and"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9c2ddbd72af1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I16835326",
+        "institution_name": "University of St Andrews",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Greece\""
+        ],
+        "affiliation_examples": [
+          "Pelagos Cetacean Research Institute, Vouliagmeni, Greece",
+          "Sea Mammal Research Unit, University of St Andrews, St Andrews, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f92135093f08",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I181391015",
+        "institution_name": "Universidade Estadual de Campinas (UNICAMP)",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "Department of Geography, Institute of Geosciences, University of Campinas (UNICAMP, Campinas, Brazil",
+          "Department of Geology, University of Patras, University Campus, Rio-Patras, GR-26504, Greece"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4ffe0110c09f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I25217355",
+        "institution_name": "University of Pavia",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "Department of Earth and Environmental Sciences, University of Pavia, Pavia, Italy; Institute of Earth Sciences, University of Applied Sciences and Arts of South",
+          "GERi Lab (Geomorphology, Edaphology and Riparian Area Laboratory), Democritus University of Thrace, Drama, Greece"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-03781df7dfde",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I298625061",
+        "institution_name": "Swedish University of Agricultural Sciences",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "Department of Biology, University of Crete, N. Plastira 100, GR-70013 Heraklion, Greece",
+          "Department of Plant Biology, Uppsala BioCenter, Linnean Center for Plant Biology, Swedish University of Agricultural Sciences, P.O. Box 7080, S-75007 Uppsala, S",
+          "Institute of Molecular Biology and Biotechnology, Foundation for Research and Technology–Hellas, N. Plastira 100, GR-70013 Heraklion, Greece"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c13ac7151718",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I32686375",
+        "institution_name": "Danish Meteorological Institute",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "Danish Meteorological Institute, Copenhagen, Denmark",
+          "Institute for the Study of Anthropic Impacts and Sustainability in the Marine Environment , National Research Council of Italy , Rome , Italy",
+          "Institute for the Study of Anthropic Impacts and Sustainability in the Marine Environment, National Research Council of Italy, Rome, Italy. Urmas Lips,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-32a58b3f3caf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I4210109165",
+        "institution_name": "Environmental and Occupational Health Sciences Institute",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "NanoScience and Advanced Materials Center (NAMC), Environmental and Occupational Health Sciences Institute, Rutgers University, Piscataway, NJ 08854, USA; Insti"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c7f13d4733e4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I4210133183",
+        "institution_name": "Institut de Chimie de Clermont-Ferrand",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, School of Science, University of Ioannina, 451110 Ioannina, Greece",
+          "Institute of Chemistry of Clermont Ferrand, Sigma Clermont, UCA Campus Des Cezeaux, Université Clermont Auvergne, Clermont Auvergne INP, CNRS, ICCF, F-63000 Cle"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0b0ee5701d7d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I4210147398",
+        "institution_name": "Institut Supérieur d'Agriculture Rhône-Alpes",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "Laboratory of Polymer Technology, School of Chemical Engineering, National Technical University of Athens, Zografou Campus, 15780 Athens, Greece",
+          "Université de Lyon, Université Lyon 1-ISARA Lyon, Laboratoire de Bioingénierie et Dynamique Microbienne aux Interfaces Alimentaires (BioDyMIA, EA n°3733), IUT L"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a0b045022842",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I4387153130",
+        "institution_name": "Laboratoire de Génie Civil et Géo-Environnement",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "Univ. Lille, Institut Mines-Télécom, Univ. Artois, Junia, ULR 4515 - LGCgE, Laboratoire de Génie Civil et géo-Environnement, F-59000 Lille, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9f16afab1873",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I4387154282",
+        "institution_name": "Laboratoire d'Ecologie des Hydrosystèmes Naturels et Anthropisés",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "Mineralogy-Geology Laboratory, Department of Natural Resources and Agricultural Engineering, Agricultural University of Athens, 11855 Athens, Greece",
+          "Université Claude Bernard Lyon 1, LEHNA UMR 5023, CNRS, ENTPE, F-69622 Villeurbanne, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ed08af5f1f86",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I4392738229",
+        "institution_name": "MRC Centre for Environment and Health",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "Department of Hygiene, Epidemiology and Medical Statistics, School of Medicine, National and Kapodistrian University of Athens, 115 28 Athens, Greece",
+          "Environmental Research Group, School of Public Health, Imperial College London, London W12 0BZ, UK",
+          "MRC Centre for Environment and Health, Imperial College London, London W12 0BZ, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1bd2c0aaf602",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I43980791",
+        "institution_name": "Clausthal University of Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "Clausthal Centre for Materials Technology (CZM), Clausthal University of Technology, Leibnizstr. 9, 38678, Clausthal-Zellerfeld, Germany",
+          "School of Chemical Engineering, National Technical University of Athens, 9 Heroon Polytechneiou St., Zografou Campus, 15773, Athens, Greece"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-583b8696b8d4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I63634437",
+        "institution_name": "Universidad Autónoma de Madrid",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a8032e472b1b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I70451448",
+        "institution_name": "HAW Hamburg",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "Department of Public & Community Health, School of Public Health, Research Unit of Environmental Education & Communication, Laboratory of Hygiene and Epidemiolo",
+          "Faculty of Life Sciences, Research + Transfer Centre “Sustainable Development & Climate Change Management” (FTZ-NK), Hamburg University of Applied Sciences, Ulm"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-85a4c95efaf8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I83816512",
+        "institution_name": "University of Genoa",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "Dipartimento di Chimica e Chimica Industriale, Università Degli Studi di Genova, Via Dodecaneso 31, 16146, Genova, Italy",
+          "Laboratory of Aquatic Chemistry, School of Environmental Engineering, Technical University of Crete, 73100, Chania, Crete, Greece",
+          "Laboratory of Aquatic Chemistry, School of Environmental Engineering, Technical University of Crete, 73100, Chania, Crete, Greece; Dipartimento di Chimica e Chi"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-caebddf713aa",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I130769515",
+        "institution_name": "Pennsylvania State University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Greece\""
+        ],
+        "affiliation_examples": [
+          "College Year in Athens, Athens, Greece",
+          "Pennsylvania State University, Pennsylvania, United States"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-81125fa8d551",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I145872427",
+        "institution_name": "Radboud University Nijmegen",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "Institute for Molecules and Materials, Analytical Chemistry, Radboud University, P.O. Box 9010, 6500GL, Nijmegen, the Netherlands; Biomedical Engineering Labora"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dc5f1cedda48",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I15196421",
+        "institution_name": "University of Applied Sciences and Arts of Southern Switzerland",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "Department of Earth and Environmental Sciences, University of Pavia, Pavia, Italy; Institute of Earth Sciences, University of Applied Sciences and Arts of South",
+          "GERi Lab (Geomorphology, Edaphology and Riparian Area Laboratory), Democritus University of Thrace, Drama, Greece"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bee402309d73",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I17877952",
+        "institution_name": "Sechenov University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "Biomedical Science and Technology Park, Sechenov I.M., First State Medical University, 119991 Moscow, Russia",
+          "Biomedical Science and Technology Park, Universidad ECOTEC, Km 13.5 Samborondón, Samborondon 092302, Ecuador",
+          "Center of Toxicology & Science Applications, Medical School, University of Crete, 71003 Heraklion, Greece"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8284fb004447",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I195460627",
+        "institution_name": "University of Aberdeen",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-32296ad85378",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I198244214",
+        "institution_name": "Université Clermont Auvergne",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, School of Science, University of Ioannina, 451110 Ioannina, Greece",
+          "Institute of Chemistry of Clermont Ferrand, Sigma Clermont, UCA Campus Des Cezeaux, Université Clermont Auvergne, Clermont Auvergne INP, CNRS, ICCF, F-63000 Cle"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3470c15f13d6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I205703379",
+        "institution_name": "Institut Mines-Télécom",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "Univ. Lille, Institut Mines-Télécom, Univ. Artois, Junia, ULR 4515 - LGCgE, Laboratoire de Génie Civil et géo-Environnement, F-59000 Lille, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1312a2ad18ed",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I21360634",
+        "institution_name": "Council for Scientific and Industrial Research",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "Council for Scientific and Industrial Research (CSIR), Built Environment (BE), Hydraulic Infrastructure Engineering (HIE), P.O Box 395, Pretoria, 0001, South Af",
+          "Public Power Corporation (PPC) Renewables S.A., Kapodistriou 3, Ag. Paraskevi, 153 43, Attica, Greece"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cf7699ed74ae",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I25757504",
+        "institution_name": "China University of Mining and Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "Laboratory of Alternative Energy Conversion Systems, Department of Mechanical Engineering, School of Engineering, University of Thessaly, 1 Sekeri Str., Pedion",
+          "School of Information and Control Engineering, China University of Mining and Technology, Xuzhou, 221008 China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a0fbcf8a641f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I2802229908",
+        "institution_name": "Paul Scherrer Institute",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "ENRACT, Agia Paraskevi, Greece",
+          "ENRACT, Institute of Nuclear & Radiological Sciences and Technology, Energy & Safety, N.C.S.R. \"Demokritos\", Agia Paraskevi 15310, Greece",
+          "Institute of Nuclear & Radiological Sciences and Technology, Energy & Safety, N.C.S.R. “Demokritos”, Agia Paraskevi, Greece"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d7c4443d2b3e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I2802439138",
+        "institution_name": "American Hellenic Educational Progressive Association",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "Department of Radiology, General Hospital American Hellenic Educational Progressive Association, 54124 Thessaloniki, Greece",
+          "“Histologistas” Research Group, Interinstitutional Postgraduate Program “Health and Environmental Factors”, Medical School, Faculty of Health Sciences, Aristotl"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cadf545d49f9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I32725510",
+        "institution_name": "Universidade Federal de Mato Grosso",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "Botany and Ecology Department, Federal University of Mato Grosso (UFMT), Cuiabá, Brazil"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-88d6ddf51815",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I4210097969",
+        "institution_name": "Universidad Autónoma de Baja California Sur",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Greece\""
+        ],
+        "affiliation_examples": [
+          "Archipelagos Institute of Marine Conservation, P.O. Box 42, 83103 Pythagorio, Samos, Greece",
+          "Departamento de Ciencias Marinas y Costeras, Universidad Autónoma de Baja California Sur, Sur KM 5.5, La Paz 23080, Mexico"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-15ec1d5c64ba",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I4210108930",
+        "institution_name": "CIMA Research Foundation",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "Aristotle University of Thessaloniki, 54124, Greece",
+          "CIMA Research Foundation, 17100, Savona, Italy",
+          "CIMA Research Foundation, 17100, Savona, Italy; Aristotle University of Thessaloniki, 54124, Greece"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-98caa039ef50",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I4210111743",
+        "institution_name": "European Network for Smoking and Tobacco Prevention",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "Department of Oral Health Policy and Epidemiology, Harvard School of Dental Medicine, Harvard University, Boston, United States",
+          "European Network of Smoking and Tobacco Prevention, Brussels, Belgium",
+          "Laboratory of Toxicology, School of Medicine, University of Crete, Heraklion, 70013, Crete, Greece"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8a1d541e9171",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I4210116330",
+        "institution_name": "JUNIA",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "Univ. Lille, Institut Mines-Télécom, Univ. Artois, Junia, ULR 4515 - LGCgE, Laboratoire de Génie Civil et géo-Environnement, F-59000 Lille, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-335448daec4e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I4210119058",
+        "institution_name": "National Institute for Research and Development in Microtechnologies",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "Department of Electrical and Computer Engineering, Hellenic Mediterranean University, Estavromenos, 710 04 Heraklion, Greece",
+          "Institute of Electronic Structure and Laser, Foundation for Research and Technology–Hellas, N. Plastira 100, 700 13 Heraklion, Greece",
+          "National Institute for R&D in Microtechnologies-IMT Bucharest, 077190 Bucharest, Romania"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4e900f25fee9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I4210123221",
+        "institution_name": "Sigma Clermont",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, School of Science, University of Ioannina, 451110 Ioannina, Greece",
+          "Institute of Chemistry of Clermont Ferrand, Sigma Clermont, UCA Campus Des Cezeaux, Université Clermont Auvergne, Clermont Auvergne INP, CNRS, ICCF, F-63000 Cle"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4f4b09624674",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I4210141827",
+        "institution_name": "Universidad Ecotec",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "Biomedical Science and Technology Park, Sechenov I.M., First State Medical University, 119991 Moscow, Russia",
+          "Biomedical Science and Technology Park, Universidad ECOTEC, Km 13.5 Samborondón, Samborondon 092302, Ecuador",
+          "Center of Toxicology & Science Applications, Medical School, University of Crete, 71003 Heraklion, Greece"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-076adecf82b4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I4210157029",
+        "institution_name": "Institute of Physical Chemistry",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Aristotle University of Thessaloniki, Thessaloniki, Greece",
+          "Institute of Physical Chemistry, Polish Academy of Sciences, Warsaw, Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-020c17b810a2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I4210166914",
+        "institution_name": "École Nationale des Travaux Publics de l'État",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "Mineralogy-Geology Laboratory, Department of Natural Resources and Agricultural Engineering, Agricultural University of Athens, 11855 Athens, Greece",
+          "Université Claude Bernard Lyon 1, LEHNA UMR 5023, CNRS, ENTPE, F-69622 Villeurbanne, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fab3836d703f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I4387154249",
+        "institution_name": "Clermont Auvergne INP",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, School of Science, University of Ioannina, 451110 Ioannina, Greece",
+          "Institute of Chemistry of Clermont Ferrand, Sigma Clermont, UCA Campus Des Cezeaux, Université Clermont Auvergne, Clermont Auvergne INP, CNRS, ICCF, F-63000 Cle"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a3e761a52954",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I4387156434",
+        "institution_name": "European Multidisciplinary Seafloor and water column Observatory",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "European Multidisciplinary Seafloor and Water-Column Observatory (EMSO ERIC), Rome, Italy",
+          "Institute of Oceanography, Hellenic Centre for Marine Research (HCMR), Attiki, Greece"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-aad6a0de2a9a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I4403928382",
+        "institution_name": "Istituto di Scienze e Tecnologie Chimiche \"Giulio Natta\"",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "Industrial Biotechnology & Biocatalysis Group, Biotechnology Laboratory, School of Chemical Engineering, 9 Iroon Polytechniou str., Zografou campus, 15772, Athe",
+          "National Research Council (CNR) of Italy, Institute of Chemical Sciences and Technologies “Giulio Natta” (SCITEC), Via De Marini 6, 16149 Genova, Italy",
+          "National Research Council (CNR) of Italy, Institute of Polymers, Composites and Biomaterials (IPCB), Via Campi Flegrei 34, 80078 Napoli, Italy"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-94b39196c65c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I4405282283",
+        "institution_name": "Climate KIC",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Greece\""
+        ],
+        "affiliation_examples": [
+          "ATHENA Research & Innovation Center, Climate-KIC Hub Greece, Greece"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-199140eb79b6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I4405292316",
+        "institution_name": "Queensland Alliance for Environmental Health Sciences",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "Laboratory of Analytical Chemistry, Department of Chemistry, National and Kapodistrian University of Athens, Athens, Greece",
+          "Queensland Alliance for Environmental Health Sciences (QAEHS), The University of Queensland, Woolloongabba, QLD, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-227bdd772ade",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I49451733",
+        "institution_name": "Université d'Angers",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "iSea, Environmental Organisation for the Preservation of the Aquatic Ecosystems, Thessaloniki, Greece; University of Angers, Angers, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d1e316e3a9af",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I91136226",
+        "institution_name": "University of Sheffield",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Greece\""
+        ],
+        "affiliation_examples": [
+          "Business School, City College – International Faculty of the University of Sheffield, Thessaloniki, Greece"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-22cf533e079c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I915211651",
+        "institution_name": "University of Limassol",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "Business School, University of Nicosia, 46 Makedonitissas Avenue, Nicosia 2417, Cyprus",
+          "Department of Information Technologies, University of Limassol, 46 Makedonitissas Avenue, Limassol 3020, Cyprus",
+          "Mathematics, Computer Science and Artificial Intelligence Laboratory, University of Thessaly, V. Griva 13, 43131 Karditsa, Greece"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-247312a7d2e5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I98461037",
+        "institution_name": "Tecnológico de Monterrey",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Greece\"",
+          "author country GR"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, International Hellenic University, Kavala, Greece",
+          "Tecnologico de Monterrey, Escuela de Ingeniería y Ciencias, Puebla, Mexico"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0b50faf602c2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I32971472",
+        "institution_name": "Yale University",
+        "works": 3,
+        "signals": [
+          "author country GR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-53defffe9958",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I122534668",
+        "institution_name": "Marche Polytechnic University",
+        "works": 2,
+        "signals": [
+          "author country GR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6bb030353ac4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I149581226",
+        "institution_name": "Hawaii Pacific University",
+        "works": 1,
+        "signals": [
+          "author country GR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0f9458b3908d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I2799349826",
+        "institution_name": "Paphos General Hospital",
+        "works": 1,
+        "signals": [
+          "author country GR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f9eb057be8dc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I29365675",
+        "institution_name": "National Taiwan University of Arts",
+        "works": 1,
+        "signals": [
+          "author country GR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-034e85dfe5b7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I4210095801",
+        "institution_name": "Kōkua Kalihi Valley",
+        "works": 1,
+        "signals": [
+          "author country GR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cb3b7a32513a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I4405252933",
+        "institution_name": "Kofu Municipal Hospital",
+        "works": 1,
+        "signals": [
+          "author country GR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-701fefe8f176",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Greece?",
+      "evidence": {
+        "institution_id": "I86501945",
+        "institution_name": "University of Delaware",
+        "works": 1,
+        "signals": [
+          "author country GR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5b9a8d57e8db",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4300054283",
+        "title": "JoVE Video Dataset",
+        "language": "pt"
+      },
+      "current_value": "language pt",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9bface5c74e9",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7111519211",
+        "title": "The impact of the climate crisis and anthropogenic activities on urban and agricultural soils",
+        "language": "el"
+      },
+      "current_value": "language el",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-03630511e8fd",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7111554638",
+        "title": "Isolation of microorganisms with the ability to break down microplastics from polluted environments",
+        "language": "el"
+      },
+      "current_value": "language el",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-21078951fb15",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7113362849",
+        "title": "The effect of microplastics on soil nitrifying microorganisms",
+        "language": "el"
+      },
+      "current_value": "language el",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ba14cd77f5c5",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7117370521",
+        "title": "Μέθοδοι ανίχνευσης και τεχνικές ταυτοποίησης μικροπλαστικών σε επιφανειακά ύδατα",
+        "language": "el"
+      },
+      "current_value": "language el",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c8c45ed406c1",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7143584723",
+        "title": "Adsorption of Albendazole (ABZ) in the presence of different types of microplastics in different agricultural soils",
+        "language": "el"
+      },
+      "current_value": "language el",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1db3c054ced0",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7172373753",
+        "title": "Τα μικροπλαστικά ως φορείς μικροβίων",
+        "language": "el"
+      },
+      "current_value": "language el",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-70b94f1c23ca",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7212213377",
+        "title": "Assessing the impacts of single-use plastics and exploring sustainable alternatives",
+        "language": "el"
+      },
+      "current_value": "language el",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-52660ae6c2a1",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7223515560",
+        "title": "Assessment of the effects of microplastics and albendazole to arbuscular mycorrhizal fungi and on soil nitrifying microorganisms",
+        "language": "el"
+      },
+      "current_value": "language el",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-981e8c8f98ca",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7223525035",
+        "title": "Study of the effects of LDPE and PBAT microplastics and their additives on the abundance of soil nitrifying microorganisms",
+        "language": "el"
+      },
+      "current_value": "language el",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0a0c257ca72d",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7223536214",
+        "title": "Bio-electrochemical degradation of microplastics",
+        "language": "el"
+      },
+      "current_value": "language el",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a92012e2f474",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7225442494",
+        "title": "Effect of microplastics on sorption and desorption of cadmium and zinc in different soil types",
+        "language": "el"
+      },
+      "current_value": "language el",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8a571a20a5fb",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7225954328",
+        "title": "Development of a computational code for the simulation of microplastic transport in open channels",
+        "language": "el"
+      },
+      "current_value": "language el",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

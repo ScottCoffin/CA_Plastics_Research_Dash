@@ -1,0 +1,592 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "macao",
+  "name": "Macao",
+  "iso": "MO",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 104,
+    "first_year": 2018,
+    "last_complete_year": 2025,
+    "works_with_pmid": 62
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1971,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1972,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1973,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1974,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1975,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1976,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1977,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1978,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1979,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1980,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1981,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1982,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1983,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1984,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1985,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1986,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1987,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1988,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1989,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1990,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1991,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1992,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1993,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1994,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1995,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1996,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1997,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1998,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1999,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2000,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2001,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2002,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2003,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2004,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2005,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2006,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2007,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2008,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2009,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2010,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2011,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2012,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2013,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2014,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2015,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2016,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2017,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2018,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2019,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2020,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2021,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2022,
+      "count": 12,
+      "partial": false
+    },
+    {
+      "year": 2023,
+      "count": 14,
+      "partial": false
+    },
+    {
+      "year": 2024,
+      "count": 19,
+      "partial": false
+    },
+    {
+      "year": 2025,
+      "count": 26,
+      "partial": false
+    },
+    {
+      "year": 2026,
+      "count": 31,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 58
+    },
+    {
+      "id": "T10078",
+      "name": "Advanced Photocatalysis Techniques",
+      "count": 4
+    },
+    {
+      "id": "T10014",
+      "name": "Plant Stress Responses and Tolerance",
+      "count": 3
+    },
+    {
+      "id": "T10488",
+      "name": "Nanocomposite Films for Food Packaging",
+      "count": 3
+    },
+    {
+      "id": "T10661",
+      "name": "biodegradable polymer synthesis and properties",
+      "count": 3
+    },
+    {
+      "id": "T10898",
+      "name": "Pro-Environmental Behavior and Attitudes",
+      "count": 3
+    },
+    {
+      "id": "T10036",
+      "name": "Advanced Neural Network Applications",
+      "count": 2
+    },
+    {
+      "id": "T10131",
+      "name": "Gold and Silver Nanoparticles Synthesis and Applications",
+      "count": 2
+    },
+    {
+      "id": "T11108",
+      "name": "Municipal Solid Waste Management",
+      "count": 2
+    },
+    {
+      "id": "T11493",
+      "name": "Water Treatment and Disinfection",
+      "count": 2
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I111950717",
+      "name": "Macau University of Science and Technology",
+      "ror": "https://ror.org/03jqs2n27",
+      "type": "education",
+      "works": 54
+    },
+    {
+      "id": "I204512498",
+      "name": "University of Macau",
+      "ror": "https://ror.org/01r4q9n85",
+      "type": "education",
+      "works": 46
+    },
+    {
+      "id": "I4405263143",
+      "name": "National Observation and Research Station of Coastal Ecological Environments in Macao",
+      "ror": "https://ror.org/036b3b709",
+      "type": "facility",
+      "works": 27
+    },
+    {
+      "id": "I4405271953",
+      "name": "State Key Laboratory of Lunar and Planetary Sciences",
+      "ror": "https://ror.org/03atnxh50",
+      "type": "facility",
+      "works": 4
+    },
+    {
+      "id": "I49835588",
+      "name": "Macao Polytechnic University",
+      "ror": "https://ror.org/02sf5td35",
+      "type": "education",
+      "works": 2
+    },
+    {
+      "id": "I6469544",
+      "name": "City University of Macau",
+      "ror": "https://ror.org/04gpd4q15",
+      "type": "education",
+      "works": 2
+    },
+    {
+      "id": "I4405271316",
+      "name": "Institute for the Development and Quality, Macau",
+      "ror": "https://ror.org/027wyvv74",
+      "type": "nonprofit",
+      "works": 1
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5100323916",
+      "name": "Kai Zhang",
+      "works": 20
+    },
+    {
+      "id": "A5048563761",
+      "name": "Tianwei Hao",
+      "works": 7
+    },
+    {
+      "id": "A5041513523",
+      "name": "Ye Qiu",
+      "works": 5
+    },
+    {
+      "id": "A5100405840",
+      "name": "Ping Zhang",
+      "works": 5
+    },
+    {
+      "id": "A5019160651",
+      "name": "Yibing Ma",
+      "works": 4
+    },
+    {
+      "id": "A5033757981",
+      "name": "Racliffe Weng Seng Lai",
+      "works": 4
+    },
+    {
+      "id": "A5138623579",
+      "name": "Yan Pan",
+      "works": 4
+    },
+    {
+      "id": "A5064207396",
+      "name": "Qiying Jian",
+      "works": 3
+    },
+    {
+      "id": "A5122204177",
+      "name": "Qingbin Song",
+      "works": 3
+    },
+    {
+      "id": "A5006272338",
+      "name": "Bingpu Zhou",
+      "works": 2
+    },
+    {
+      "id": "A5007705465",
+      "name": "Qingbin Song",
+      "works": 2
+    },
+    {
+      "id": "A5011297565",
+      "name": "Wei Ge",
+      "works": 2
+    },
+    {
+      "id": "A5042098746",
+      "name": "Guoxing Sun",
+      "works": 2
+    },
+    {
+      "id": "A5058082958",
+      "name": "Sabrina Yanan Jiang",
+      "works": 2
+    },
+    {
+      "id": "A5066736325",
+      "name": "Peixiu Chen",
+      "works": 2
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "CN",
+      "name": "China",
+      "works": 92
+    },
+    {
+      "iso": "HK",
+      "name": "Hong Kong",
+      "works": 23
+    },
+    {
+      "iso": "AU",
+      "name": "Australia",
+      "works": 4
+    },
+    {
+      "iso": "MY",
+      "name": "Malaysia",
+      "works": 4
+    },
+    {
+      "iso": "SG",
+      "name": "Singapore",
+      "works": 4
+    },
+    {
+      "iso": "US",
+      "name": "United States",
+      "works": 4
+    },
+    {
+      "iso": "BR",
+      "name": "Brazil",
+      "works": 3
+    },
+    {
+      "iso": "GB",
+      "name": "United Kingdom",
+      "works": 3
+    },
+    {
+      "iso": "NL",
+      "name": "Netherlands",
+      "works": 3
+    },
+    {
+      "iso": "PT",
+      "name": "Portugal",
+      "works": 3
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in Macao.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Macao can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in Macao.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Macao can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in Macao.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Macao can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in Macao.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Macao can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from Macao beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Macao can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in Macao.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Macao can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}

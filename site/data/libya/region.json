@@ -1,0 +1,648 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "libya",
+  "name": "Libya",
+  "iso": "LY",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 43,
+    "first_year": 2014,
+    "last_complete_year": 2025,
+    "works_with_pmid": 5
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1971,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1972,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1973,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1974,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1975,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1976,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1977,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1978,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1979,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1980,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1981,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1982,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1983,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1984,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1985,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1986,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1987,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1988,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1989,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1990,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1991,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1992,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1993,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1994,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1995,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1996,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1997,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1998,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1999,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2000,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2001,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2002,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2003,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2004,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2005,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2006,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2007,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2008,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2009,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2010,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2011,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2012,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2013,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2014,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2015,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2016,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2017,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2018,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2019,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2020,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2021,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2022,
+      "count": 4,
+      "partial": false
+    },
+    {
+      "year": 2023,
+      "count": 5,
+      "partial": false
+    },
+    {
+      "year": 2024,
+      "count": 9,
+      "partial": false
+    },
+    {
+      "year": 2025,
+      "count": 11,
+      "partial": false
+    },
+    {
+      "year": 2026,
+      "count": 9,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 18
+    },
+    {
+      "id": "T10661",
+      "name": "biodegradable polymer synthesis and properties",
+      "count": 4
+    },
+    {
+      "id": "T11375",
+      "name": "Geotechnical Engineering and Soil Stabilization",
+      "count": 3
+    },
+    {
+      "id": "T11847",
+      "name": "Recycled Aggregate Concrete Performance",
+      "count": 3
+    },
+    {
+      "id": "T11108",
+      "name": "Municipal Solid Waste Management",
+      "count": 2
+    },
+    {
+      "id": "T10389",
+      "name": "Polymer crystallization and properties",
+      "count": 1
+    },
+    {
+      "id": "T10447",
+      "name": "Environmental Toxicology and Ecotoxicology",
+      "count": 1
+    },
+    {
+      "id": "T10471",
+      "name": "Climate Change Policy and Economics",
+      "count": 1
+    },
+    {
+      "id": "T10488",
+      "name": "Nanocomposite Films for Food Packaging",
+      "count": 1
+    },
+    {
+      "id": "T10686",
+      "name": "Effects and risks of endocrine disrupting chemicals",
+      "count": 1
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I3130915990",
+      "name": "University of Zawia",
+      "ror": "https://ror.org/01vnv1744",
+      "type": "education",
+      "works": 9
+    },
+    {
+      "id": "I299799659",
+      "name": "Omar Al-Mukhtar University",
+      "ror": "https://ror.org/01wykm490",
+      "type": "education",
+      "works": 4
+    },
+    {
+      "id": "I31439502",
+      "name": "University of Benghazi",
+      "ror": "https://ror.org/03fh7t044",
+      "type": "education",
+      "works": 4
+    },
+    {
+      "id": "I4405253411",
+      "name": "University of Ajdabiya",
+      "ror": "https://ror.org/00mv6h241",
+      "type": "education",
+      "works": 4
+    },
+    {
+      "id": "I4401200284",
+      "name": "Tobruk University",
+      "ror": "https://ror.org/017mqhz69",
+      "type": "education",
+      "works": 3
+    },
+    {
+      "id": "I4405253782",
+      "name": "Bani-Waleed University",
+      "ror": "https://ror.org/01304n587",
+      "type": "education",
+      "works": 3
+    },
+    {
+      "id": "I4405286248",
+      "name": "Libyan Authority for Scientific Research",
+      "ror": "https://ror.org/01kp25r74",
+      "type": "government",
+      "works": 3
+    },
+    {
+      "id": "I23906160",
+      "name": "University of Tripoli",
+      "ror": "https://ror.org/00taa2s29",
+      "type": "education",
+      "works": 2
+    },
+    {
+      "id": "I3132692309",
+      "name": "Alasmarya Islamic University",
+      "ror": "https://ror.org/01gr30f96",
+      "type": "education",
+      "works": 2
+    },
+    {
+      "id": "I4405256829",
+      "name": "Wadi Alshatti University",
+      "ror": "https://ror.org/04jybm820",
+      "type": "education",
+      "works": 2
+    },
+    {
+      "id": "I4405289431",
+      "name": "High Institute of Science and Technology - Tripoli",
+      "ror": "https://ror.org/01rgvt359",
+      "type": "education",
+      "works": 2
+    },
+    {
+      "id": "I99296679",
+      "name": "Sirte University",
+      "ror": "https://ror.org/02ytxkh27",
+      "type": "education",
+      "works": 2
+    },
+    {
+      "id": "I152195623",
+      "name": "Misurata University",
+      "ror": "https://ror.org/014fcf271",
+      "type": "education",
+      "works": 1
+    },
+    {
+      "id": "I4210148074",
+      "name": "University Elmergib",
+      "ror": "https://ror.org/056mwwj30",
+      "type": "education",
+      "works": 1
+    },
+    {
+      "id": "I4387152903",
+      "name": "Zintan University",
+      "ror": "https://ror.org/01t21ag29",
+      "type": "education",
+      "works": 1
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5004848413",
+      "name": "Atika Alhanish",
+      "works": 4
+    },
+    {
+      "id": "A5099642420",
+      "name": "Fouzi Bouleefah",
+      "works": 4
+    },
+    {
+      "id": "A5099642891",
+      "name": "Ibrahem Bokharem",
+      "works": 2
+    },
+    {
+      "id": "A5005627611",
+      "name": "Tariq A. M. tyeb",
+      "works": 1
+    },
+    {
+      "id": "A5008068244",
+      "name": "Mona M. Said",
+      "works": 1
+    },
+    {
+      "id": "A5008412460",
+      "name": "Amani Fitori",
+      "works": 1
+    },
+    {
+      "id": "A5009257737",
+      "name": "Mostafa Imhmed Ighwerb",
+      "works": 1
+    },
+    {
+      "id": "A5012121988",
+      "name": "Maryam Gaber",
+      "works": 1
+    },
+    {
+      "id": "A5016218224",
+      "name": "Jamal M.A. Alsharef",
+      "works": 1
+    },
+    {
+      "id": "A5019909963",
+      "name": "Ramadan Mohamed Aishah",
+      "works": 1
+    },
+    {
+      "id": "A5020362007",
+      "name": "Walid Abotbina",
+      "works": 1
+    },
+    {
+      "id": "A5031408598",
+      "name": "Amr Adel Abdel-Khalek",
+      "works": 1
+    },
+    {
+      "id": "A5031983769",
+      "name": "Salah A. Elsheikhi",
+      "works": 1
+    },
+    {
+      "id": "A5034391283",
+      "name": "Mahmud Ibrahim Elusta",
+      "works": 1
+    },
+    {
+      "id": "A5040945002",
+      "name": "Abdulbaset S Alkrbash",
+      "works": 1
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "EG",
+      "name": "Egypt",
+      "works": 8
+    },
+    {
+      "iso": "ID",
+      "name": "Indonesia",
+      "works": 5
+    },
+    {
+      "iso": "MY",
+      "name": "Malaysia",
+      "works": 4
+    },
+    {
+      "iso": "TN",
+      "name": "Tunisia",
+      "works": 4
+    },
+    {
+      "iso": "CA",
+      "name": "Canada",
+      "works": 3
+    },
+    {
+      "iso": "FR",
+      "name": "France",
+      "works": 3
+    },
+    {
+      "iso": "SA",
+      "name": "Saudi Arabia",
+      "works": 3
+    },
+    {
+      "iso": "IN",
+      "name": "India",
+      "works": 2
+    },
+    {
+      "iso": "CN",
+      "name": "China",
+      "works": 1
+    },
+    {
+      "iso": "DZ",
+      "name": "Algeria",
+      "works": 1
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in Libya.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Libya can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in Libya.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Libya can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in Libya.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Libya can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in Libya.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Libya can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from Libya beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Libya can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in Libya.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Libya can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}

@@ -212,6 +212,15 @@ def test_limit_adds_only_the_first_new_countries(workdir):
     ]
 
 
+def test_skip_holds_countries_back_and_rejects_unknown_slugs(workdir):
+    assert script.main(_args(workdir, "--limit", "2", "--skip", "kenya")) == 0
+    slugs = [r.slug for r in load_registry(workdir / "regions" / "_registry.yml").regions]
+    assert slugs[-2:] == ["cote-d-ivoire", "turkiye"]
+    before = _registry_text(workdir)
+    assert script.main(_args(workdir, "--skip", "atlantis")) == 2
+    assert _registry_text(workdir) == before
+
+
 def test_limit_zero_adds_nothing_and_negative_is_refused(workdir):
     before = _registry_text(workdir)
     assert script.main(_args(workdir, "--limit", "0")) == 0

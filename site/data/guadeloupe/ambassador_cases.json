@@ -1,0 +1,543 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T03:06:41Z",
+  "region": "guadeloupe",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 22,
+    "institution_type": 0,
+    "local_language_relevance": 2,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 22,
+    "institution_type": 0,
+    "local_language_relevance": 2,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-733b532a4a56",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Guadeloupe?",
+      "evidence": {
+        "institution_id": "I1294671590",
+        "institution_name": "Centre National de la Recherche Scientifique",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"Guadeloupe\"",
+          "author country GP"
+        ],
+        "affiliation_examples": [
+          "Géosciences Montpellier, Université des Antilles, Université de Montpellier, Centre National de la Recherche Scientifique (CNRS), Pointe à Pitre, Guadeloupe, Fr",
+          "Laboratoire d’Excellence “CORAIL”, Paris, France",
+          "UA - Université des Antilles (Université des Antilles | Fouillole - BP 250 - 97157 Pointe-à-Pitre - France)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a0b90975c4a0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Guadeloupe?",
+      "evidence": {
+        "institution_id": "I4210110009",
+        "institution_name": "Biologie des Organismes et Écosystèmes Aquatiques",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Guadeloupe\"",
+          "author country GP"
+        ],
+        "affiliation_examples": [
+          "CINVESTAV IPN Unidad Mérida. km. 6 Antigua Carretera a Progreso Cordemex, CP 97310 Mérida, Yucatán, Mexico",
+          "CINVESTAV IPN Unidad Mérida. km. 6 Antigua Carretera a Progreso Cordemex, CP 97310 Mérida, Yucatán, Mexico; Université des Antilles, UMR BOREA, Laboratoire d'Ex",
+          "Laboratoire d’Excellence “CORAIL”, Paris, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-243f3f477e34",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Guadeloupe?",
+      "evidence": {
+        "institution_id": "I4210166444",
+        "institution_name": "Institut de Recherche pour le Développement",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Guadeloupe\"",
+          "author country GP"
+        ],
+        "affiliation_examples": [
+          "Laboratoire d’Excellence “CORAIL”, Paris, France",
+          "UA - Université des Antilles (Université des Antilles | Fouillole - BP 250 - 97157 Pointe-à-Pitre - France)",
+          "UMR BOREA, CNRS 7208, MNHN, UPMC, UCBN, IRD 207, University of Antilles, Campus de Fouillole, Pointe-à-Pitre, Guadeloupe, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1ac97e70dce2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Guadeloupe?",
+      "evidence": {
+        "institution_id": "I19894307",
+        "institution_name": "Université de Montpellier",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Guadeloupe\"",
+          "author country GP"
+        ],
+        "affiliation_examples": [
+          "Géosciences Montpellier, Université des Antilles, Université de Montpellier, Centre National de la Recherche Scientifique (CNRS), Pointe à Pitre, Guadeloupe, Fr"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6b0696ac9d75",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Guadeloupe?",
+      "evidence": {
+        "institution_id": "I4210103322",
+        "institution_name": "Institut de Systématique, Évolution, Biodiversité",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Guadeloupe\"",
+          "author country GP"
+        ],
+        "affiliation_examples": [
+          "Institut de Systématique, Évolution, Biodiversité, UMR 7205, Université des Antilles et de la Guyane Française, Guadeloupe"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8c3bc979b626",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Guadeloupe?",
+      "evidence": {
+        "institution_id": "I68368234",
+        "institution_name": "Centro de Investigación y de Estudios Avanzados del Instituto Politécnico Nacional",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Guadeloupe\"",
+          "author country GP"
+        ],
+        "affiliation_examples": [
+          "CINVESTAV IPN Unidad Mérida. km. 6 Antigua Carretera a Progreso Cordemex, CP 97310 Mérida, Yucatán, Mexico",
+          "CINVESTAV IPN Unidad Mérida. km. 6 Antigua Carretera a Progreso Cordemex, CP 97310 Mérida, Yucatán, Mexico; Université des Antilles, UMR BOREA, Laboratoire d'Ex",
+          "Recursos del Mar, Cinvestav IPN Mérida, Antigua Carretera a Progreso Km. 6, 97310 Mérida, Yucatan, Mexico"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-24c03fc1743f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Guadeloupe?",
+      "evidence": {
+        "institution_id": "I4405264447",
+        "institution_name": "Université Pierre-et-Marie-Curie",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Guadeloupe\"",
+          "author country GP"
+        ],
+        "affiliation_examples": [
+          "Laboratoire d’Excellence “CORAIL”, Paris, France",
+          "UA - Université des Antilles (Université des Antilles | Fouillole - BP 250 - 97157 Pointe-à-Pitre - France)",
+          "UMR BOREA, CNRS 7208, MNHN, UPMC, UCBN, IRD 207, University of Antilles, Campus de Fouillole, Pointe-à-Pitre, Guadeloupe, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-406949660db0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Guadeloupe?",
+      "evidence": {
+        "institution_id": "I4210109151",
+        "institution_name": "Labex Corail",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Guadeloupe\"",
+          "author country GP"
+        ],
+        "affiliation_examples": [
+          "Laboratoire d’Excellence “CORAIL”, Paris, France",
+          "UA - Université des Antilles (Université des Antilles | Fouillole - BP 250 - 97157 Pointe-à-Pitre - France)",
+          "UMR BOREA, CNRS 7208, MNHN, UPMC, UCBN, IRD 207, University of Antilles, Campus de Fouillole, Pointe-à-Pitre, Guadeloupe, France"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-107f49a9e213",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Guadeloupe?",
+      "evidence": {
+        "institution_id": "I4210123794",
+        "institution_name": "Géosciences Montpellier",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Guadeloupe\"",
+          "author country GP"
+        ],
+        "affiliation_examples": [
+          "Géosciences Montpellier, Université des Antilles, Université de Montpellier, Centre National de la Recherche Scientifique (CNRS), Pointe à Pitre, Guadeloupe, Fr"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b6682d2d4125",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Guadeloupe?",
+      "evidence": {
+        "institution_id": "I4210158893",
+        "institution_name": "Bureau de Recherches Géologiques et Minières",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Guadeloupe\"",
+          "author country GP"
+        ],
+        "affiliation_examples": [
+          ". BRGM Guadeloupe , Parc d'activités Colin -La Lézarde , 97170 Petit Bourg"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ac719eb63cbc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Guadeloupe?",
+      "evidence": {
+        "institution_id": "I59361560",
+        "institution_name": "Instituto Politécnico Nacional",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Guadeloupe\"",
+          "author country GP"
+        ],
+        "affiliation_examples": [
+          "Recursos del Mar, Cinvestav IPN Mérida, Antigua Carretera a Progreso Km. 6, 97310 Mérida, Yucatan, Mexico",
+          "Recursos del Mar, Cinvestav IPN Mérida, Antigua Carretera a Progreso Km. 6, 97310 Mérida, Yucatan, Mexico; Université des Antilles, Campus Fouillole, BP 250, 97",
+          "Université des Antilles, Campus Fouillole, BP 250, 97157 Pointe-á-Pitre, Guadeloupe"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-006ec84b5d61",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Guadeloupe?",
+      "evidence": {
+        "institution_id": "I4210099840",
+        "institution_name": "Environnements et Paléoenvironnements Océaniques et Continentaux",
+        "works": 8,
+        "signals": [
+          "author country GP"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-05bb70a8772b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Guadeloupe?",
+      "evidence": {
+        "institution_id": "I15057530",
+        "institution_name": "Université de Bordeaux",
+        "works": 7,
+        "signals": [
+          "author country GP"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5fff8ed9e3f8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Guadeloupe?",
+      "evidence": {
+        "institution_id": "I4210123595",
+        "institution_name": "Muséum national d'Histoire naturelle",
+        "works": 4,
+        "signals": [
+          "author country GP"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d77ae5701099",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Guadeloupe?",
+      "evidence": {
+        "institution_id": "I159885104",
+        "institution_name": "École Pratique des Hautes Études",
+        "works": 2,
+        "signals": [
+          "author country GP"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-168a55d75aa5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Guadeloupe?",
+      "evidence": {
+        "institution_id": "I39804081",
+        "institution_name": "Sorbonne Université",
+        "works": 2,
+        "signals": [
+          "author country GP"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bb414db0c385",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Guadeloupe?",
+      "evidence": {
+        "institution_id": "I4210138667",
+        "institution_name": "Évolution Paris Seine",
+        "works": 2,
+        "signals": [
+          "author country GP"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f3f0faf594fc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Guadeloupe?",
+      "evidence": {
+        "institution_id": "I143002897",
+        "institution_name": "Université de Toulon",
+        "works": 1,
+        "signals": [
+          "author country GP"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-75fe1064f155",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Guadeloupe?",
+      "evidence": {
+        "institution_id": "I21491767",
+        "institution_name": "Aix-Marseille Université",
+        "works": 1,
+        "signals": [
+          "author country GP"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-655df052a96f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Guadeloupe?",
+      "evidence": {
+        "institution_id": "I4210143275",
+        "institution_name": "Evolution des Régulations Endocriniennes",
+        "works": 1,
+        "signals": [
+          "author country GP"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3c102d5ec125",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Guadeloupe?",
+      "evidence": {
+        "institution_id": "I4210155331",
+        "institution_name": "Institut Méditerranéen d’Océanologie",
+        "works": 1,
+        "signals": [
+          "author country GP"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1c15bf069889",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Guadeloupe?",
+      "evidence": {
+        "institution_id": "I4392021182",
+        "institution_name": "Laboratoire Universitaire des Sciences Appliquées de Cherbourg",
+        "works": 1,
+        "signals": [
+          "author country GP"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e38f58c3b93b",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3021668122",
+        "title": "Scientific Cooperation in the Caribbean",
+        "language": "fr"
+      },
+      "current_value": "language fr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3ab32621b2c5",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3084418180",
+        "title": "Video monitoring of Posidonia oceanica banquettes on pocket beaches, Northern Corsica",
+        "language": "fr"
+      },
+      "current_value": "language fr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,852 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T03:53:52Z",
+  "region": "jordan",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 35,
+    "institution_type": 0,
+    "local_language_relevance": 1,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 35,
+    "institution_type": 0,
+    "local_language_relevance": 1,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-f4492cd2ba18",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jordan?",
+      "evidence": {
+        "institution_id": "I74899385",
+        "institution_name": "Central Queensland University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Jordan\""
+        ],
+        "affiliation_examples": [
+          "Central Queensland University, School of Medical and Applied Science, Bryan Jordan Drive, Gladstone, QLD 4680, Australia",
+          "Coastal Marine Ecosystems Research Centre, Central Queensland University, Gladstone Marina Campus, Bryan Jordan Drive, Gladstone, QLD 4680, Australia",
+          "College of Science and Sustainability, School of Health, Medical and Applied Sciences, Central Queensland University, Rockhampton North, QLD 4702, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-066194a95f10",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jordan?",
+      "evidence": {
+        "institution_id": "I85461943",
+        "institution_name": "Saveetha University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Jordan\"",
+          "author country JO"
+        ],
+        "affiliation_examples": [
+          "Applied Science Research Center, Applied Science Private University, Amman, Jordan",
+          "Department of Mathematics, Saveetha School of Engineering, Saveetha Institute of Medical and Technical Sciences, Saveetha University, Chennai 602105 Tamil Nadu,",
+          "Department of Medical Research, China Medical University Hospital, China Medical University, Taichung, Taiwan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-68a3db68280a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jordan?",
+      "evidence": {
+        "institution_id": "I107566223",
+        "institution_name": "Université Sainte-Anne",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Jordan\""
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-21c1139c9b94",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jordan?",
+      "evidence": {
+        "institution_id": "I207547235",
+        "institution_name": "Benha University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Jordan\"",
+          "author country JO"
+        ],
+        "affiliation_examples": [
+          "Department of Anatomy, Physiology and Biochemistry, Faculty of Medicine, The Hashemite University, P.O. Box 330127, Zarqa 13133, Jordan",
+          "Department of Anatomy, Physiology and Biochemistry, Faculty of Medicine, The Hashemite University, Zarqa 13133, Jordan",
+          "Department of Anatomy, Physiology and Biochemistry, Faculty of Medicine, The Hashemite University, Zarqa 13133, Jordan; Department of Medical Biochemistry and M"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8e80cfdb3205",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jordan?",
+      "evidence": {
+        "institution_id": "I4210165529",
+        "institution_name": "University of Business and Technology",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Jordan\"",
+          "author country JO"
+        ],
+        "affiliation_examples": [
+          "College of Business Administration, University of Business and Technology, Jeddah, Saudi Arabia",
+          "Department of English Language and Literature, Zarqa University, Zarqa, Jordan",
+          "Faculty of Information Technology, Zarqa University, Zarqa, Jordan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2fd7f55f6c60",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jordan?",
+      "evidence": {
+        "institution_id": "I63966007",
+        "institution_name": "Massachusetts Institute of Technology",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"jordan\""
+        ],
+        "affiliation_examples": [
+          "Biology Department, Woods Hole Oceanographic Institution, Woods Hole, MA 02543, USA",
+          "Massachusetts Institute of Technology (MIT), Woods Hole Oceanographic Institution (WHOI), Joint Graduate Program in Oceanography and Oceanographic Engineering,",
+          "Woods Hole Center for Oceans and Human Health, Woods Hole, MA 02543 10, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cecbeabc20a7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jordan?",
+      "evidence": {
+        "institution_id": "I66958751",
+        "institution_name": "Woods Hole Oceanographic Institution",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"jordan\""
+        ],
+        "affiliation_examples": [
+          "Biology Department, Woods Hole Oceanographic Institution, Woods Hole, MA 02543, USA",
+          "Massachusetts Institute of Technology (MIT), Woods Hole Oceanographic Institution (WHOI), Joint Graduate Program in Oceanography and Oceanographic Engineering,",
+          "Woods Hole Center for Oceans and Human Health, Woods Hole, MA 02543 10, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ddcc375323f9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jordan?",
+      "evidence": {
+        "institution_id": "I94876832",
+        "institution_name": "Dundalk Institute of Technology",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Jordan\""
+        ],
+        "affiliation_examples": [
+          "Centre for Freshwater and Environmental Studies, Dundalk Institute of Technology, Dundalk, Co. Louth, Ireland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-858047cb9f30",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jordan?",
+      "evidence": {
+        "institution_id": "I23923803",
+        "institution_name": "University of Exeter",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Jordan\"",
+          "author country JO"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, University of Jordan, Amman 11942, Jordan",
+          "Department of Engineering, University of Exeter, Exeter EX4 4PY, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6fb162f81238",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jordan?",
+      "evidence": {
+        "institution_id": "I885383172",
+        "institution_name": "National University of Malaysia",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Jordan\"",
+          "author country JO"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-554df7efe9f9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jordan?",
+      "evidence": {
+        "institution_id": "I129801699",
+        "institution_name": "University of Tasmania",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Jordan\""
+        ],
+        "affiliation_examples": [
+          "National Centre for Marine Conservation and Resource Sustainability, University of Tasmania, Locked Bag 1370, Newnham, Tasmania 7250, Australia",
+          "School of Applied and Medical Science, Central Queensland University, Bryan Jordan Drive, Gladstone, Queensland 4680, Australia",
+          "School of Law/Australian National Centre for Ocean Resources & Security, University of Wollongong, Wollongong, New South Wales 2522, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-77d9fd9bab1c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jordan?",
+      "evidence": {
+        "institution_id": "I17533244",
+        "institution_name": "An-Najah National University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Jordan\""
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, An-Najah University, PO Box 7, 707 Nablus, Palestine, Jordan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0dade92715cc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jordan?",
+      "evidence": {
+        "institution_id": "I202697423",
+        "institution_name": "University of Zurich",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"jordan\""
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7d9bf90d4f5c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jordan?",
+      "evidence": {
+        "institution_id": "I215315750",
+        "institution_name": "Roseman University of Health Sciences",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Jordan\""
+        ],
+        "affiliation_examples": [
+          "College of Dental Medicine, Roseman University of Health Sciences, 10894 S. River Front Parkway, South Jordan, UT, 84095, USA",
+          "College of Dental Medicine, Roseman University of Health Sciences, South Jordan, Utah, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b1cf48631c81",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jordan?",
+      "evidence": {
+        "institution_id": "I1289762815",
+        "institution_name": "Royal Society",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Jordan\"",
+          "author country JO"
+        ],
+        "affiliation_examples": [
+          "Emerging Pollutants Research Unit, Royal Scientific Society, Jordan",
+          "Emerging Pollutants Research Unit, Royal Scientific Society, United States of America"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8241b898ac11",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jordan?",
+      "evidence": {
+        "institution_id": "I138564716",
+        "institution_name": "Prince Mohammad bin Fahd University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Jordan\"",
+          "author country JO"
+        ],
+        "affiliation_examples": [
+          "Civil Engineering Department, Prince Mohammad Bin Fahd University, Al Khobar, Kingdom of Saudi Arabia (On leave from Jordan University of Science and Technology"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4509b6315e5a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jordan?",
+      "evidence": {
+        "institution_id": "I142204992",
+        "institution_name": "University of Lahore",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Jordan\"",
+          "author country JO"
+        ],
+        "affiliation_examples": [
+          "School of Agriculture, The University of Jordan, Amman, Jordan",
+          "University of Lahore, Lahore, Pakistan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-719eb00ad1c1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jordan?",
+      "evidence": {
+        "institution_id": "I153648349",
+        "institution_name": "University of Leicester",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"jordan\""
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dcd7e5fd2869",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jordan?",
+      "evidence": {
+        "institution_id": "I170535673",
+        "institution_name": "Sana'a University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Jordan\"",
+          "author country JO"
+        ],
+        "affiliation_examples": [
+          "Civil Engineering Department, Faculty of Engineering, Sana’a University, Sana’a, Yemen",
+          "Department of Civil Engineering, Faculty of Engineering, Al-Ahliyya Amman University, Amman, Jordan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-be08bc2500db",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jordan?",
+      "evidence": {
+        "institution_id": "I184693016",
+        "institution_name": "China Medical University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Jordan\"",
+          "author country JO"
+        ],
+        "affiliation_examples": [
+          "Applied Science Research Center, Applied Science Private University, Amman, Jordan",
+          "Department of Mathematics, Saveetha School of Engineering, Saveetha Institute of Medical and Technical Sciences, Saveetha University, Chennai 602105 Tamil Nadu,",
+          "Department of Medical Research, China Medical University Hospital, China Medical University, Taichung, Taiwan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-55d816c4f0ec",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jordan?",
+      "evidence": {
+        "institution_id": "I185523456",
+        "institution_name": "University of Southern Queensland",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Jordan\"",
+          "author country JO"
+        ],
+        "affiliation_examples": [
+          "Centre for Future Materials (CFM), University of Southern Queensland, Toowoomba, QLD 4350, Australia",
+          "Department of Civil Engineering, Tafila Technical University, Tafila 66110, Jordan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c4eac0dfbb1b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jordan?",
+      "evidence": {
+        "institution_id": "I197347611",
+        "institution_name": "Korea University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Jordan\"",
+          "author country JO"
+        ],
+        "affiliation_examples": [
+          "Applied Science Research Center, Applied Science Private University, Amman, Jordan",
+          "Department of Mathematics, Saveetha School of Engineering, Saveetha Institute of Medical and Technical Sciences, Saveetha University, Chennai 602105 Tamil Nadu,",
+          "Department of Medical Research, China Medical University Hospital, China Medical University, Taichung, Taiwan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9d2190a0356b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jordan?",
+      "evidence": {
+        "institution_id": "I201726411",
+        "institution_name": "United Arab Emirates University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Jordan\"",
+          "author country JO"
+        ],
+        "affiliation_examples": [
+          "Electrical and Communication Engineering Department, College of Engineering, United Arab Emirates University, Al Ain P.O. Box 15551, United Arab Emirates",
+          "Telecommunications Engineering Department, Hijjawi Faculty for Engineering Technology, Yarmouk University, Irbid 21163, Jordan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3198b6d7c97a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jordan?",
+      "evidence": {
+        "institution_id": "I204824540",
+        "institution_name": "University of Wollongong",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Jordan\""
+        ],
+        "affiliation_examples": [
+          "National Centre for Marine Conservation and Resource Sustainability, University of Tasmania, Locked Bag 1370, Newnham, Tasmania 7250, Australia",
+          "School of Law/Australian National Centre for Ocean Resources & Security, University of Wollongong, Wollongong, New South Wales 2522, Australia",
+          "School of Medical and Applied Science, Central Queensland University, Bryan Jordan Drive, Gladstone, Queensland 4680, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-28c509a17562",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jordan?",
+      "evidence": {
+        "institution_id": "I2799886695",
+        "institution_name": "Veterans Health Administration",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"jordan\""
+        ],
+        "affiliation_examples": [
+          "Department of Microbiology and Immunology, University of Oklahoma Health Sciences Center, Oklahoma City, OK, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4e1ff64dbf7c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jordan?",
+      "evidence": {
+        "institution_id": "I2800795503",
+        "institution_name": "Helmholtz-Zentrum Berlin für Materialien und Energie",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Jordan\"",
+          "author country JO"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Faculty of Science, Al-Balqa Applied University, P.O. Box 206, Al-Salt 19117, Jordan",
+          "Macromolecular Crystallography, Helmholtz-Zentrum Berlin, Albert-Einstein-Str. 15, D-12489 Berlin, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6f32127ca653",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jordan?",
+      "evidence": {
+        "institution_id": "I4210099251",
+        "institution_name": "Oklahoma City VA Medical Center",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"jordan\""
+        ],
+        "affiliation_examples": [
+          "Department of Microbiology and Immunology, University of Oklahoma Health Sciences Center, Oklahoma City, OK, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3c1f60db673d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jordan?",
+      "evidence": {
+        "institution_id": "I4210126829",
+        "institution_name": "China Medical University Hospital",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Jordan\"",
+          "author country JO"
+        ],
+        "affiliation_examples": [
+          "Applied Science Research Center, Applied Science Private University, Amman, Jordan",
+          "Department of Mathematics, Saveetha School of Engineering, Saveetha Institute of Medical and Technical Sciences, Saveetha University, Chennai 602105 Tamil Nadu,",
+          "Department of Medical Research, China Medical University Hospital, China Medical University, Taichung, Taiwan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3efaa6d3ec94",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jordan?",
+      "evidence": {
+        "institution_id": "I4405256182",
+        "institution_name": "Japan Marine Science Foundation",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Jordan\""
+        ],
+        "affiliation_examples": [
+          "Marine Science Station, Aqaba 77110, Jordan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-421400e51dae",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jordan?",
+      "evidence": {
+        "institution_id": "I4405263264",
+        "institution_name": "Ministry of Education",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Jordan\"",
+          "author country JO"
+        ],
+        "affiliation_examples": [
+          "Department of Land, Water and Environment , the University of Jordan , Amman , Jordan,",
+          "Teacher Training Institute, Ministry of Education, Dubai, 3962, United Arab Emirates"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-503626e392d0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jordan?",
+      "evidence": {
+        "institution_id": "I4405273697",
+        "institution_name": "Marine Works Japan Ltd. (Japan)",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Jordan\""
+        ],
+        "affiliation_examples": [
+          "Marine Science Station, Aqaba 77110, Jordan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0100c7865d14",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jordan?",
+      "evidence": {
+        "institution_id": "I4405289120",
+        "institution_name": "Centre for Future Materials",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Jordan\"",
+          "author country JO"
+        ],
+        "affiliation_examples": [
+          "Centre for Future Materials (CFM), University of Southern Queensland, Toowoomba, QLD 4350, Australia",
+          "Department of Civil Engineering, Tafila Technical University, Tafila 66110, Jordan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d022aafda869",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jordan?",
+      "evidence": {
+        "institution_id": "I45998257",
+        "institution_name": "Sohar University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Jordan\"",
+          "author country JO"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ffc08a8d0e6d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jordan?",
+      "evidence": {
+        "institution_id": "I49332381",
+        "institution_name": "University of Oklahoma Health Sciences Center",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"jordan\""
+        ],
+        "affiliation_examples": [
+          "Department of Microbiology and Immunology, University of Oklahoma Health Sciences Center, Oklahoma City, OK, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b8732643e323",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Jordan?",
+      "evidence": {
+        "institution_id": "I52179390",
+        "institution_name": "University of Waikato",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Jordan\""
+        ],
+        "affiliation_examples": [
+          "National Centre for Marine Conservation and Resource Sustainability, University of Tasmania, Locked Bag 1370, Newnham, Tasmania 7250, Australia",
+          "School of Medical and Applied Science, Central Queensland University, Bryan Jordan Drive, Gladstone, Queensland 4680, Australia",
+          "The Environmental Research Institute, University of Waikato, Private Bag 3105, Hamilton 3240, New Zealand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d66839840aae",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7220270885",
+        "title": "Civil protection of the environment from plastic pollution “A comparative study between Jordanian and Omani laws”",
+        "language": "ar"
+      },
+      "current_value": "language ar",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,648 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "jordan",
+  "name": "Jordan",
+  "iso": "JO",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 106,
+    "first_year": 1994,
+    "last_complete_year": 2025,
+    "works_with_pmid": 22
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1971,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1972,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1973,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1974,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1975,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1976,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1977,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1978,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1979,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1980,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1981,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1982,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1983,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1984,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1985,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1986,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1987,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1988,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1989,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1990,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1991,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1992,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1993,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1994,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1995,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1996,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1997,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1998,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1999,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2000,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2001,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2002,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2003,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2004,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2005,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2006,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2007,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2008,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2009,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2010,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2011,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2012,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2013,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2014,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2015,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2016,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2017,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2018,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2019,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2020,
+      "count": 6,
+      "partial": false
+    },
+    {
+      "year": 2021,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2022,
+      "count": 4,
+      "partial": false
+    },
+    {
+      "year": 2023,
+      "count": 9,
+      "partial": false
+    },
+    {
+      "year": 2024,
+      "count": 22,
+      "partial": false
+    },
+    {
+      "year": 2025,
+      "count": 23,
+      "partial": false
+    },
+    {
+      "year": 2026,
+      "count": 25,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 38
+    },
+    {
+      "id": "T10661",
+      "name": "biodegradable polymer synthesis and properties",
+      "count": 10
+    },
+    {
+      "id": "T10264",
+      "name": "Asphalt Pavement Performance Evaluation",
+      "count": 3
+    },
+    {
+      "id": "T10513",
+      "name": "Natural Fiber Reinforced Composites",
+      "count": 3
+    },
+    {
+      "id": "T11188",
+      "name": "Coagulation and Flocculation Studies",
+      "count": 3
+    },
+    {
+      "id": "T10197",
+      "name": "Membrane Separation Technologies",
+      "count": 2
+    },
+    {
+      "id": "T10488",
+      "name": "Nanocomposite Films for Food Packaging",
+      "count": 2
+    },
+    {
+      "id": "T10507",
+      "name": "Biodiesel Production and Applications",
+      "count": 2
+    },
+    {
+      "id": "T10898",
+      "name": "Pro-Environmental Behavior and Attitudes",
+      "count": 2
+    },
+    {
+      "id": "T11375",
+      "name": "Geotechnical Engineering and Soil Stabilization",
+      "count": 2
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I114972647",
+      "name": "University of Jordan",
+      "ror": "https://ror.org/05k89ew48",
+      "type": "education",
+      "works": 28
+    },
+    {
+      "id": "I156983542",
+      "name": "Jordan University of Science and Technology",
+      "ror": "https://ror.org/03y8mtb59",
+      "type": "education",
+      "works": 20
+    },
+    {
+      "id": "I104941359",
+      "name": "Al-Ahliyya Amman University",
+      "ror": "https://ror.org/00xddhq60",
+      "type": "education",
+      "works": 16
+    },
+    {
+      "id": "I157392197",
+      "name": "Hashemite University",
+      "ror": "https://ror.org/04a1r5z94",
+      "type": "education",
+      "works": 13
+    },
+    {
+      "id": "I33926330",
+      "name": "Al-Balqa Applied University",
+      "ror": "https://ror.org/00qedmt22",
+      "type": "education",
+      "works": 9
+    },
+    {
+      "id": "I85507684",
+      "name": "Yarmouk University",
+      "ror": "https://ror.org/004mbaj56",
+      "type": "education",
+      "works": 8
+    },
+    {
+      "id": "I164218144",
+      "name": "Royal Scientific Society",
+      "ror": "https://ror.org/029nath19",
+      "type": "nonprofit",
+      "works": 7
+    },
+    {
+      "id": "I146367977",
+      "name": "Applied Science Private University",
+      "ror": "https://ror.org/01ah6nb52",
+      "type": "education",
+      "works": 4
+    },
+    {
+      "id": "I153687341",
+      "name": "Zarqa University",
+      "ror": "https://ror.org/01wf1es90",
+      "type": "education",
+      "works": 4
+    },
+    {
+      "id": "I91633459",
+      "name": "Middle East University",
+      "ror": "https://ror.org/059bgad73",
+      "type": "education",
+      "works": 4
+    },
+    {
+      "id": "I114432678",
+      "name": "Tafila Technical University",
+      "ror": "https://ror.org/04jzmk773",
+      "type": "education",
+      "works": 3
+    },
+    {
+      "id": "I21173400",
+      "name": "Mutah University",
+      "ror": "https://ror.org/008g9ns82",
+      "type": "education",
+      "works": 3
+    },
+    {
+      "id": "I27570832",
+      "name": "Jadara University",
+      "ror": "https://ror.org/001drnv35",
+      "type": "education",
+      "works": 3
+    },
+    {
+      "id": "I48714440",
+      "name": "Jerash University",
+      "ror": "https://ror.org/047mw5m74",
+      "type": "education",
+      "works": 3
+    },
+    {
+      "id": "I100086675",
+      "name": "Al-Hussein Bin Talal University",
+      "ror": "https://ror.org/019dkd780",
+      "type": "education",
+      "works": 2
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5063055701",
+      "name": "Diya Alsafadi",
+      "works": 5
+    },
+    {
+      "id": "A5013444802",
+      "name": "Hasan A. Mousa",
+      "works": 4
+    },
+    {
+      "id": "A5025853139",
+      "name": "Ali F. Al‐Shawabkeh",
+      "works": 3
+    },
+    {
+      "id": "A5033127389",
+      "name": "Tariq H. Al-Najjar",
+      "works": 3
+    },
+    {
+      "id": "A5050600871",
+      "name": "Walaa Bayoumie El Gazzar",
+      "works": 3
+    },
+    {
+      "id": "A5056991578",
+      "name": "Faris Mohammed AL-Oqla",
+      "works": 3
+    },
+    {
+      "id": "A5061955386",
+      "name": "Othman Al‐Mashaqbeh",
+      "works": 3
+    },
+    {
+      "id": "A5076862068",
+      "name": "Aya Mansour",
+      "works": 3
+    },
+    {
+      "id": "A5002827307",
+      "name": "Anwar Jiries",
+      "works": 2
+    },
+    {
+      "id": "A5018391760",
+      "name": "Safwan Mohammad Fraihat",
+      "works": 2
+    },
+    {
+      "id": "A5024743819",
+      "name": "Ramia Z. Al Bakain",
+      "works": 2
+    },
+    {
+      "id": "A5030413541",
+      "name": "Rund A. Abu-Zurayk",
+      "works": 2
+    },
+    {
+      "id": "A5030448083",
+      "name": "Duaa Abu-Dalo",
+      "works": 2
+    },
+    {
+      "id": "A5037558647",
+      "name": "Mohammad Ahmad Wahsha",
+      "works": 2
+    },
+    {
+      "id": "A5040408319",
+      "name": "Ibrahim I. Ikhries",
+      "works": 2
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "SA",
+      "name": "Saudi Arabia",
+      "works": 18
+    },
+    {
+      "iso": "IN",
+      "name": "India",
+      "works": 15
+    },
+    {
+      "iso": "AE",
+      "name": "United Arab Emirates",
+      "works": 7
+    },
+    {
+      "iso": "EG",
+      "name": "Egypt",
+      "works": 7
+    },
+    {
+      "iso": "IQ",
+      "name": "Iraq",
+      "works": 7
+    },
+    {
+      "iso": "MY",
+      "name": "Malaysia",
+      "works": 7
+    },
+    {
+      "iso": "CN",
+      "name": "China",
+      "works": 6
+    },
+    {
+      "iso": "ID",
+      "name": "Indonesia",
+      "works": 6
+    },
+    {
+      "iso": "US",
+      "name": "United States",
+      "works": 6
+    },
+    {
+      "iso": "PK",
+      "name": "Pakistan",
+      "works": 5
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in Jordan.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Jordan can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in Jordan.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Jordan can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in Jordan.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Jordan can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in Jordan.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Jordan can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from Jordan beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Jordan can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in Jordan.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Jordan can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}

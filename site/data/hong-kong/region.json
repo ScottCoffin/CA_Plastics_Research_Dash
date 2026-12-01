@@ -1,0 +1,648 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "hong-kong",
+  "name": "Hong Kong",
+  "iso": "HK",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 1073,
+    "first_year": 1993,
+    "last_complete_year": 2025,
+    "works_with_pmid": 571
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1971,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1972,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1973,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1974,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1975,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1976,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1977,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1978,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1979,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1980,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1981,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1982,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1983,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1984,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1985,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1986,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1987,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1988,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1989,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1990,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1991,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1992,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1993,
+      "count": 7,
+      "partial": false
+    },
+    {
+      "year": 1994,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1995,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1996,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1997,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 1998,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 1999,
+      "count": 7,
+      "partial": false
+    },
+    {
+      "year": 2000,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2001,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2002,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2003,
+      "count": 4,
+      "partial": false
+    },
+    {
+      "year": 2004,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2005,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2006,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2007,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2008,
+      "count": 5,
+      "partial": false
+    },
+    {
+      "year": 2009,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2010,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2011,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2012,
+      "count": 4,
+      "partial": false
+    },
+    {
+      "year": 2013,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2014,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2015,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2016,
+      "count": 10,
+      "partial": false
+    },
+    {
+      "year": 2017,
+      "count": 10,
+      "partial": false
+    },
+    {
+      "year": 2018,
+      "count": 30,
+      "partial": false
+    },
+    {
+      "year": 2019,
+      "count": 21,
+      "partial": false
+    },
+    {
+      "year": 2020,
+      "count": 55,
+      "partial": false
+    },
+    {
+      "year": 2021,
+      "count": 63,
+      "partial": false
+    },
+    {
+      "year": 2022,
+      "count": 107,
+      "partial": false
+    },
+    {
+      "year": 2023,
+      "count": 129,
+      "partial": false
+    },
+    {
+      "year": 2024,
+      "count": 166,
+      "partial": false
+    },
+    {
+      "year": 2025,
+      "count": 218,
+      "partial": false
+    },
+    {
+      "year": 2026,
+      "count": 208,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 617
+    },
+    {
+      "id": "T10661",
+      "name": "biodegradable polymer synthesis and properties",
+      "count": 45
+    },
+    {
+      "id": "T10088",
+      "name": "Thermochemical Biomass Conversion Processes",
+      "count": 27
+    },
+    {
+      "id": "T10078",
+      "name": "Advanced Photocatalysis Techniques",
+      "count": 23
+    },
+    {
+      "id": "T10030",
+      "name": "Electrocatalysts for Energy Conversion",
+      "count": 22
+    },
+    {
+      "id": "T11897",
+      "name": "Digital Holography and Microscopy",
+      "count": 19
+    },
+    {
+      "id": "T10389",
+      "name": "Polymer crystallization and properties",
+      "count": 13
+    },
+    {
+      "id": "T10435",
+      "name": "Environmental Impact and Sustainability",
+      "count": 13
+    },
+    {
+      "id": "T10264",
+      "name": "Asphalt Pavement Performance Evaluation",
+      "count": 11
+    },
+    {
+      "id": "T10447",
+      "name": "Environmental Toxicology and Ecotoxicology",
+      "count": 11
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I168719708",
+      "name": "City University of Hong Kong",
+      "ror": "https://ror.org/03q8dnn23",
+      "type": "education",
+      "works": 323
+    },
+    {
+      "id": "I14243506",
+      "name": "Hong Kong Polytechnic University",
+      "ror": "https://ror.org/0030zas98",
+      "type": "education",
+      "works": 294
+    },
+    {
+      "id": "I889458895",
+      "name": "University of Hong Kong",
+      "ror": "https://ror.org/02zhqgq86",
+      "type": "education",
+      "works": 168
+    },
+    {
+      "id": "I4391768037",
+      "name": "State Key Laboratory of Marine Pollution",
+      "ror": "https://ror.org/03w60rc21",
+      "type": "facility",
+      "works": 167
+    },
+    {
+      "id": "I200769079",
+      "name": "Hong Kong University of Science and Technology",
+      "ror": "https://ror.org/00q4vv597",
+      "type": "education",
+      "works": 121
+    },
+    {
+      "id": "I4210086892",
+      "name": "Education University of Hong Kong",
+      "ror": "https://ror.org/000t0f062",
+      "type": "education",
+      "works": 119
+    },
+    {
+      "id": "I141568987",
+      "name": "Hong Kong Baptist University",
+      "ror": "https://ror.org/0145fw131",
+      "type": "education",
+      "works": 105
+    },
+    {
+      "id": "I177725633",
+      "name": "Chinese University of Hong Kong",
+      "ror": "https://ror.org/00t33hh48",
+      "type": "education",
+      "works": 81
+    },
+    {
+      "id": "I4405271094",
+      "name": "State Key Laboratory of Environmental and Biological Analysis",
+      "ror": "https://ror.org/01vjmeb47",
+      "type": "facility",
+      "works": 45
+    },
+    {
+      "id": "I8679417",
+      "name": "Hong Kong Metropolitan University",
+      "ror": "https://ror.org/0349bsm71",
+      "type": "education",
+      "works": 44
+    },
+    {
+      "id": "I4400573269",
+      "name": "Technological and Higher Education Institute of Hong Kong",
+      "ror": "https://ror.org/0209mnq24",
+      "type": "education",
+      "works": 5
+    },
+    {
+      "id": "I2800550174",
+      "name": "Government of Hong Kong",
+      "ror": "https://ror.org/034179816",
+      "type": "government",
+      "works": 4
+    },
+    {
+      "id": "I4210153806",
+      "name": "Innovation and Technology Commission",
+      "ror": "https://ror.org/04vf9tr09",
+      "type": "government",
+      "works": 3
+    },
+    {
+      "id": "I2799667844",
+      "name": "Ocean Park Conservation Foundation",
+      "ror": "https://ror.org/052hvz838",
+      "type": "other",
+      "works": 2
+    },
+    {
+      "id": "I144743875",
+      "name": "Vocational Training Council",
+      "ror": "https://ror.org/02pvbz391",
+      "type": "government",
+      "works": 1
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5050381865",
+      "name": "James Kar‐Hei Fang",
+      "works": 73
+    },
+    {
+      "id": "A5066308891",
+      "name": "Wen‐Xiong Wang",
+      "works": 52
+    },
+    {
+      "id": "A5038766133",
+      "name": "Zongwei Cai",
+      "works": 35
+    },
+    {
+      "id": "A5008832723",
+      "name": "Edmund Y. M. Lam",
+      "works": 33
+    },
+    {
+      "id": "A5020749087",
+      "name": "Yiu Fai Tsang",
+      "works": 30
+    },
+    {
+      "id": "A5063153063",
+      "name": "Changchao Li",
+      "works": 28
+    },
+    {
+      "id": "A5019740749",
+      "name": "Siu Gin Cheung",
+      "works": 27
+    },
+    {
+      "id": "A5050947822",
+      "name": "Kmy Leung",
+      "works": 25
+    },
+    {
+      "id": "A5074484929",
+      "name": "Yanmin Zhu",
+      "works": 25
+    },
+    {
+      "id": "A5039763339",
+      "name": "Christelle Not",
+      "works": 24
+    },
+    {
+      "id": "A5100323916",
+      "name": "Kai Zhang",
+      "works": 23
+    },
+    {
+      "id": "A5050603850",
+      "name": "Lincoln Fok",
+      "works": 21
+    },
+    {
+      "id": "A5043272943",
+      "name": "N.F.Y. Tam",
+      "works": 18
+    },
+    {
+      "id": "A5033517239",
+      "name": "Wing Bun Lee",
+      "works": 16
+    },
+    {
+      "id": "A5042422394",
+      "name": "Yuen‐Wa Ho",
+      "works": 16
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "CN",
+      "name": "China",
+      "works": 688
+    },
+    {
+      "iso": "US",
+      "name": "United States",
+      "works": 94
+    },
+    {
+      "iso": "KR",
+      "name": "South Korea",
+      "works": 57
+    },
+    {
+      "iso": "AU",
+      "name": "Australia",
+      "works": 50
+    },
+    {
+      "iso": "GB",
+      "name": "United Kingdom",
+      "works": 47
+    },
+    {
+      "iso": "CA",
+      "name": "Canada",
+      "works": 42
+    },
+    {
+      "iso": "DE",
+      "name": "Germany",
+      "works": 35
+    },
+    {
+      "iso": "IT",
+      "name": "Italy",
+      "works": 29
+    },
+    {
+      "iso": "SG",
+      "name": "Singapore",
+      "works": 28
+    },
+    {
+      "iso": "TW",
+      "name": "Taiwan",
+      "works": 25
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in Hong Kong.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Hong Kong can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in Hong Kong.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Hong Kong can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in Hong Kong.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Hong Kong can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in Hong Kong.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Hong Kong can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from Hong Kong beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Hong Kong can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in Hong Kong.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Hong Kong can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}

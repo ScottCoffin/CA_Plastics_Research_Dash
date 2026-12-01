@@ -1,0 +1,384 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T04:20:37Z",
+  "region": "madagascar",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 15,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 15,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-5d7bb3555d0c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Madagascar?",
+      "evidence": {
+        "institution_id": "I1294671590",
+        "institution_name": "Centre National de la Recherche Scientifique",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Madagascar\"",
+          "author country MG"
+        ],
+        "affiliation_examples": [
+          "IH.SM Toliara, Route du Port, BP 141, 601 Toliara, Madagascar; UMR MARBEC, Université Montpellier, IRD, CNRS, Ifremer, Montpellier, France",
+          "TBI, Université de Toulouse, CNRS, INRAE, INSA, Toulouse, France",
+          "UMR MARBEC, Univ. Montpellier, CNRS, Ifremer, IRD, Sète, France; Institut Halieutique et des Sciences Marines (IH.SM), Univ. Toliara, Toliara, Madagascar"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fc38ebd3415b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Madagascar?",
+      "evidence": {
+        "institution_id": "I154202486",
+        "institution_name": "Ifremer",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Madagascar\""
+        ],
+        "affiliation_examples": [
+          "IH.SM Toliara, Route du Port, BP 141, 601 Toliara, Madagascar; UMR MARBEC, Université Montpellier, IRD, CNRS, Ifremer, Montpellier, France",
+          "UMR MARBEC, Univ. Montpellier, CNRS, Ifremer, IRD, Sète, France; Institut Halieutique et des Sciences Marines (IH.SM), Univ. Toliara, Toliara, Madagascar",
+          "UMR MARBEC, Université Montpellier, CNRS, IRD, IFREMER, INRAE, Montpellier, France; IH.SM Toliara, Route du Port, BP 141, 601, Toliara, Madagascar"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d9ff45b09f7a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Madagascar?",
+      "evidence": {
+        "institution_id": "I4210166444",
+        "institution_name": "Institut de Recherche pour le Développement",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Madagascar\""
+        ],
+        "affiliation_examples": [
+          "IH.SM Toliara, Route du Port, BP 141, 601 Toliara, Madagascar; UMR MARBEC, Université Montpellier, IRD, CNRS, Ifremer, Montpellier, France",
+          "UMR MARBEC, Univ. Montpellier, CNRS, Ifremer, IRD, Sète, France; Institut Halieutique et des Sciences Marines (IH.SM), Univ. Toliara, Toliara, Madagascar",
+          "UMR MARBEC, Université Montpellier, CNRS, IRD, IFREMER, INRAE, Montpellier, France; IH.SM Toliara, Route du Port, BP 141, 601, Toliara, Madagascar"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-03d0d2ddb523",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Madagascar?",
+      "evidence": {
+        "institution_id": "I19894307",
+        "institution_name": "Université de Montpellier",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Madagascar\""
+        ],
+        "affiliation_examples": [
+          "IH.SM Toliara, Route du Port, BP 141, 601 Toliara, Madagascar; UMR MARBEC, Université Montpellier, IRD, CNRS, Ifremer, Montpellier, France",
+          "UMR MARBEC, Univ. Montpellier, CNRS, Ifremer, IRD, Sète, France; Institut Halieutique et des Sciences Marines (IH.SM), Univ. Toliara, Toliara, Madagascar",
+          "UMR MARBEC, Université Montpellier, CNRS, IRD, IFREMER, INRAE, Montpellier, France; IH.SM Toliara, Route du Port, BP 141, 601, Toliara, Madagascar"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-571fea4fb942",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Madagascar?",
+      "evidence": {
+        "institution_id": "I4210149887",
+        "institution_name": "Marine Biodiversity Exploitation and Conservation",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Madagascar\""
+        ],
+        "affiliation_examples": [
+          "IH.SM Toliara, Route du Port, BP 141, 601 Toliara, Madagascar; UMR MARBEC, Université Montpellier, IRD, CNRS, Ifremer, Montpellier, France",
+          "UMR MARBEC, Univ. Montpellier, CNRS, Ifremer, IRD, Sète, France; Institut Halieutique et des Sciences Marines (IH.SM), Univ. Toliara, Toliara, Madagascar",
+          "UMR MARBEC, Université Montpellier, CNRS, IRD, IFREMER, INRAE, Montpellier, France; IH.SM Toliara, Route du Port, BP 141, 601, Toliara, Madagascar"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b9167aca4089",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Madagascar?",
+      "evidence": {
+        "institution_id": "I4210088668",
+        "institution_name": "Institut National de Recherche pour l'Agriculture, l'Alimentation et l'Environnement",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Madagascar\"",
+          "author country MG"
+        ],
+        "affiliation_examples": [
+          "TBI, Université de Toulouse, CNRS, INRAE, INSA, Toulouse, France",
+          "UMR MARBEC, Université Montpellier, CNRS, IRD, IFREMER, INRAE, Montpellier, France; IH.SM Toliara, Route du Port, BP 141, 601, Toliara, Madagascar",
+          "Unité de Recherche en Génie des Procédés et Génie de l’Environnement (URGPGE), Université d’Antananarivo, Madagascar"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-94139f676fee",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Madagascar?",
+      "evidence": {
+        "institution_id": "I130929987",
+        "institution_name": "University of Mons",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Madagascar\"",
+          "author country MG"
+        ],
+        "affiliation_examples": [
+          "University of Mons (UMONS) - Research Institute for Biosciences, Biology of Marine Organisms and Biomimetics Unit, 23 Place du Parc, B-7000 Mons, Belgium; Marin",
+          "University of Mons (UMONS), Research Institute for Biosciences, Biology of Marine Organisms and Biomimetics Unit, 23 Place du Parc, B-7000 Mons, Belgium; Marine"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6e56ab36c4cc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Madagascar?",
+      "evidence": {
+        "institution_id": "I157674565",
+        "institution_name": "University of Liège",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Madagascar\"",
+          "author country MG"
+        ],
+        "affiliation_examples": [
+          "Marine Station of Belaza (UToliara-UMons-ULiège) at Institut Halieutique et des Sciences Marines (IH.SM), Saint Augustin's road, 602 Toliara, Madagascar",
+          "University of Mons (UMONS) - Research Institute for Biosciences, Biology of Marine Organisms and Biomimetics Unit, 23 Place du Parc, B-7000 Mons, Belgium; Marin",
+          "University of Mons (UMONS), Research Institute for Biosciences, Biology of Marine Organisms and Biomimetics Unit, 23 Place du Parc, B-7000 Mons, Belgium; Marine"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b07fd1234c63",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Madagascar?",
+      "evidence": {
+        "institution_id": "I149768937",
+        "institution_name": "University of Namur",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Madagascar\"",
+          "author country MG"
+        ],
+        "affiliation_examples": [
+          "Centre National de Recherches Sur L'Environnement (CNRE), Antananarivo, Madagascar",
+          "Centre National de Recherches sur L’Environnement (CNRE), Rue Rasamimanana Fiadanana, BP 1739 Antananarivo 101, Madagascar",
+          "Department of Fundamental and Applied Biochemistry, Faculty of Science, University of Antananarivo, Antananarivo, Madagascar"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b4edaba10243",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Madagascar?",
+      "evidence": {
+        "institution_id": "I4391768017",
+        "institution_name": "Institute of Life, Earth and Environment",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Madagascar\"",
+          "author country MG"
+        ],
+        "affiliation_examples": [
+          "Centre National de Recherches Sur L'Environnement (CNRE), Antananarivo, Madagascar",
+          "Centre National de Recherches sur L’Environnement (CNRE), Rue Rasamimanana Fiadanana, BP 1739 Antananarivo 101, Madagascar",
+          "Department of Fundamental and Applied Biochemistry, Faculty of Science, University of Antananarivo, Antananarivo, Madagascar"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-31e858b2a8c5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Madagascar?",
+      "evidence": {
+        "institution_id": "I196454796",
+        "institution_name": "Institut National des Sciences Appliquées de Toulouse",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Madagascar\"",
+          "author country MG"
+        ],
+        "affiliation_examples": [
+          "TBI, Université de Toulouse, CNRS, INRAE, INSA, Toulouse, France",
+          "Unité de Recherche en Génie des Procédés et Génie de l’Environnement (URGPGE), Université d’Antananarivo, Madagascar"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0c22509712b2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Madagascar?",
+      "evidence": {
+        "institution_id": "I29617571",
+        "institution_name": "University of Indonesia",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Madagascar\""
+        ],
+        "affiliation_examples": [
+          "ASTA Research Center, Antananarivo, Madagascar; Faculty of Law, Universitas Indonesia, Depok, Indonesia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0f96e9a82734",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Madagascar?",
+      "evidence": {
+        "institution_id": "I4405258862",
+        "institution_name": "Université de Toulouse",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Madagascar\"",
+          "author country MG"
+        ],
+        "affiliation_examples": [
+          "TBI, Université de Toulouse, CNRS, INRAE, INSA, Toulouse, France",
+          "Unité de Recherche en Génie des Procédés et Génie de l’Environnement (URGPGE), Université d’Antananarivo, Madagascar"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1b2c321e9e01",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Madagascar?",
+      "evidence": {
+        "institution_id": "I4576418",
+        "institution_name": "University of Technology Malaysia",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Madagascar\""
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-db79c149a8e4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Madagascar?",
+      "evidence": {
+        "institution_id": "I98702875",
+        "institution_name": "Université de Caen Normandie",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Madagascar\"",
+          "author country MG"
+        ],
+        "affiliation_examples": [
+          "Centre National de Recherches sur L’Environnement (CNRE), Rue Rasamimanana Fiadanana, BP 1739 Antananarivo 101, Madagascar",
+          "Plateforme Proteogen, Université de Caen Normandie, Esplanade de la paix, 14032 Caen, France",
+          "University of Namur, Research Unit in Environmental and Evolutionary Biology (URBE), Institute of Life, Earth & Environment, Rue de Bruxelles, 61 - 5000 Namur,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

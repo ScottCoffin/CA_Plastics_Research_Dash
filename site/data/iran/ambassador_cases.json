@@ -1,0 +1,2380 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T03:37:13Z",
+  "region": "iran",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 83,
+    "institution_type": 1,
+    "local_language_relevance": 19,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 83,
+    "institution_type": 1,
+    "local_language_relevance": 19,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-1eaf7ea9375a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I62318514",
+        "institution_name": "University of Duisburg-Essen",
+        "works": 52,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "Bushehr University of Medical Sciences, Bushehr, Iran",
+          "Centre for Water and Environmental Research, University of Duisburg-Essen, Universitatsstr. 5, Essen 45141, Germany",
+          "Centre for Water and Environmental Research, University of Duisburg-Essen, Universitätsstr. 5, Essen 45141, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2f5596ce194b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I1294671590",
+        "institution_name": "Centre National de la Recherche Scientifique",
+        "works": 28,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "Centre for Environmental Studies and Emerging Pollutants (ZISTANO), Shiraz University, Shiraz, Iran",
+          "Department of Earth Sciences, College of Science, Shiraz University, Shiraz 71454, Iran",
+          "Department of Earth Sciences, College of Science, Shiraz University, Shiraz, 71454, Iran"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-af2e6eac5a15",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I19820366",
+        "institution_name": "Chinese Academy of Sciences",
+        "works": 24,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Science and Engineering, Faculty of Natural Resources, University College of Agriculture & Natural Resources, University of Tehran,",
+          "Department of Environmental Science and Engineering, Faculty of Natural Resources, University of Tehran, P.O. Box 4314, 31587-77878, Karaj, Iran",
+          "Department of Environmental Science and Engineering, Faculty of Natural Resources, University of Tehran, P.O. Box 4314, Karaj 31587-77878, Iran"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f6831394023b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I174183983",
+        "institution_name": "Maria Curie-Skłodowska University",
+        "works": 23,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "Department of Earth Sciences, College of Science, Shiraz University, Shiraz 71454, Iran",
+          "Department of Earth Sciences, College of Science, Shiraz University, Shiraz 71454, Iran; Department of Radiochemistry and Environmental Chemistry, Faculty of Ch",
+          "Department of Earth Sciences, College of Science, Shiraz University, Shiraz, 71454, Iran"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-336b9b09aff7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I112862951",
+        "institution_name": "University of Messina",
+        "works": 21,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "CNR-IPCF, Istituto per i Processi Chimico-Fisici, Messina 98158, Italy",
+          "Department of Physics, Faculty of Science, University of Kurdistan, Sanandaj 416/6613566176, Iran",
+          "Dipartimento di Scienze Matematiche e Informatiche, Scienze Fisiche e Scienze della Terra, Università di Messina, Messina 98166, Italy"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2c1c44aafb09",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I337868014",
+        "institution_name": "Klaipėda University",
+        "works": 20,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "Centre for Environmental Studies and Emerging Pollutants (ZISTANO), Shiraz University, Shiraz, Iran",
+          "Department of Earth Sciences, College of Science, Shiraz University, Shiraz 71454, Iran",
+          "Department of Earth Sciences, College of Science, Shiraz University, Shiraz, Iran"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4cae9dfbd59e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I4210164289",
+        "institution_name": "Géosciences Environnement Toulouse",
+        "works": 18,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "Centre for Environmental Studies and Emerging Pollutants (ZISTANO), Shiraz University, Shiraz, Iran",
+          "Department of Earth Sciences, College of Science, Shiraz University, Shiraz 71454, Iran",
+          "Department of Earth Sciences, College of Science, Shiraz University, Shiraz, 71454, Iran"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2cd0853fd637",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I4405258862",
+        "institution_name": "Université de Toulouse",
+        "works": 18,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "Centre for Environmental Studies and Emerging Pollutants (ZISTANO), Shiraz University, Shiraz, Iran",
+          "Department of Earth Sciences, College of Science, Shiraz University, Shiraz 71454, Iran",
+          "Department of Earth Sciences, College of Science, Shiraz University, Shiraz, 71454, Iran"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-08e9a87d23af",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I79619799",
+        "institution_name": "University of Birmingham",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, University of Science and Technology of Mazandaran, Behshahr, Iran",
+          "Department of Chemical Engineering, University of Science and Technology of Mazandaran, Behshahr, Iran; School of Geography, Earth and Environmental Sciences, U",
+          "Department of Chemical Engineering, University of Sciences and Technology of Mazandaran, Behshahr, Iran"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0d9779a51ec0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I165932596",
+        "institution_name": "National University of Singapore",
+        "works": 13,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "Center for Nanofibers and Nanotechnology, Department of Mechanical Engineering, National University of Singapore, Singapore, 119260, Singapore",
+          "Department of Polymer Engineering and Color Technology, Amirkabir University of Technology, Tehran, Iran"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-61a9bd20dc3c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I4210166444",
+        "institution_name": "Institut de Recherche pour le Développement",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "Department of Earth Sciences, College of Science, Shiraz University, Shiraz 71454, Iran",
+          "Department of Earth Sciences, College of Science, Shiraz University, Shiraz, Iran",
+          "Department of Earth Sciences, School of Science, Shiraz University, Shiraz 71454, Iran"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e8812e5375d3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I157696592",
+        "institution_name": "Universiti Malaysia Terengganu",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "Biofuel Research Team (BRTeam), Terengganu, Malaysia",
+          "Henan Province Engineering Research Center for Forest Biomass Value-added Products, School of Forestry, Henan Agricultural University, Zhengzhou, 450002, China",
+          "Henan Province Forest Resources Sustainable Development and High-value Utilization Engineering Research Center, School of Forestry, Henan Agricultural Universit"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8ecd35770564",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I4210165038",
+        "institution_name": "University of Chinese Academy of Sciences",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Science and Engineering, Faculty of Natural Resources, University College of Agriculture & Natural Resources, University of Tehran,",
+          "Department of Environmental Science and Engineering, Faculty of Natural Resources, University of Tehran, P.O. Box 4314, 31587-77878, Karaj, Iran",
+          "Department of Environmental Science and Engineering, Faculty of Natural Resources, University of Tehran, P.O. Box 4314, Karaj 31587-77878, Iran"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-210dc58d4ec8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I85461943",
+        "institution_name": "Saveetha University",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "Applied Biomedical Research Center, Mashhad University of Medical Sciences, Mashhad, Iran",
+          "Biotechnology Research Center, Pharmaceutical Technology Institute, Mashhad University of Medical Sciences, Mashhad, Iran",
+          "Center for Global Health Research, Saveetha Medical College and Hospitals, Saveetha Institute of Medical and Technical Sciences, Saveetha University, Chennai, I"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8034d1b511ce",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I4210144289",
+        "institution_name": "Research Center for Eco-Environmental Sciences",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Science and Engineering, Faculty of Natural Resources, University College of Agriculture & Natural Resources, University of Tehran,",
+          "Department of Environmental Science and Engineering, Faculty of Natural Resources, University of Tehran, P.O. Box 4314, 31587-77878, Karaj, Iran",
+          "Department of Environmental Science and Engineering, Faculty of Natural Resources, University of Tehran, P.O. Box 4314, Karaj 31587-77878, Iran"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b0b90387ad54",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I913481162",
+        "institution_name": "Wageningen University & Research",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "Department of Soil Science, School of Agriculture, Shiraz University, Shiraz, Iran",
+          "Meteorology and Air Quality Group, Wageningen University & Research, P.O. Box 47, 6700, AA, Wageningen, the Netherlands",
+          "Meteorology and Air Quality Group, Wageningen University & Research, P.O. Box 47, 6700, AA, Wageningen, the Netherlands; Department of Soil Science, School of A"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d10079cc3ce7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I130343225",
+        "institution_name": "Universiti Putra Malaysia",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Iran\""
+        ],
+        "affiliation_examples": [
+          "Universiti Putra Malaysia, 43400 UPM Serdang, Selangor Malaysia ; Iran Pistachio Research Institute, PO Box 77175-435, Rafsanjan, Kerman Iran",
+          "Universiti Putra Malaysia, 43400 UPM, Serdang, Selangor, Malaysia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-33cf3495b73c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I4210155236",
+        "institution_name": "National Research Council",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "CNR-IPCF, Istituto per i Processi Chimico-Fisici, Messina 98158, Italy",
+          "Department of Physics, Faculty of Science, University of Kurdistan, Sanandaj 416/6613566176, Iran",
+          "Dipartimento di Scienze Matematiche e Informatiche, Scienze Fisiche e Scienze della Terra, Università di Messina, Messina 98166, Italy"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cea6a21c33b4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I12079687",
+        "institution_name": "Edith Cowan University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Health Engineering, School of Health, Isfahan University of Medical Sciences, Isfahan, Iran; School of Engineering, Edith Cowan Univ"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d7bf6b02dcd1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I24027795",
+        "institution_name": "University of Johannesburg",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Iran\""
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, Quchan University of Technology, Quchan 9477177870, Iran",
+          "Department of Chemical Engineering, Quchan University of Technology, Quchan, Iran",
+          "Department of Chemical Sciences, University of Johannesburg, Doornfontein Campus, 2028, Johannesburg 17011, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-72a677046269",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I4210130920",
+        "institution_name": "West Kazakhstan Marat Ospanov State Medical University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, Jami Institute of Technology, Isfahan, Iran; Plant Design Department, Pars Abnoos Sanat Consulting Engineering Company, Shiraz,",
+          "Department of Natural Sciences, West Kazakhstan Marat Ospanov Medical University, Aktobe 030012, Kazakhstan; Department of Reproductive Biology, School of Advan",
+          "Department of Natural Sciences, West Kazakhstan Marat Ospanov Medical University, Aktobe, Kazakhstan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1930034c793b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I4387154453",
+        "institution_name": "Al-Ayen Iraqi University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "Centre of Research Impact and Outcome, Chitkara University, Rajpura, 140417, Punjab, India",
+          "Faculty of Chemistry, Semnan University, Semnan, Iran",
+          "Scientific Research Center, Al-Ayen Iraqi University (AUIQ), Nasiriyah, 64001, Thi-Qar, Iraq"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ae1f3e383a23",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I47508984",
+        "institution_name": "Imperial College London",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, Imperial College London, London SW7 2AZ, UK",
+          "Renewable Energy and Micro/Nano Sciences Lab, Department of Mechanical Engineering, Faculty of Engineering, Ferdowsi University of Mashhad, Mashhad, Iran",
+          "School of Chemical Engineering and Technology, Xi'an Jiaotong University, Xi'an, Shaanxi, 710049, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-edbbb63ee492",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I6289922",
+        "institution_name": "Universidade de Vigo",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "College of Food Science and Technology, Hebei Agricultural University, Baoding, 071001, China",
+          "Department of Food Materials and Process Design Engineering, Gorgan University of Agricultural Sciences and Natural Resources, Gorgan, Iran",
+          "Faculty of Food Science & Technology, Gorgan University of Agricultural Sciences and Natural Resources, Gorgan, Iran"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e5bb0b8b1441",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I74319210",
+        "institution_name": "Chitkara University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "Applied Biomedical Research Center Basic Sciences Research Institute Mashhad University of Medical Sciences Mashhad Iran",
+          "Biotechnology Research Center Pharmaceutical Technology Institute School of Pharmacy Mashhad University of Medical Sciences Mashhad Iran",
+          "Centre for Research Impact & Outcome Chitkara College of Pharmacy Chitkara University Rajpura Punjab India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-08231afa5cd0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I96673099",
+        "institution_name": "Technical University of Denmark",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "Department of Biotechnology, Faculty of Chemical Engineering, Tarbiat Modares University, Tehran, Iran",
+          "Microbial Biotechnology and Bioprocess Engineering (MBBE) Group, Department of Microbiology, Faculty of Science, University of Maragheh, Maragheh, 55181-83111,",
+          "Protein Biophysics, Department of Biotechnology and Biomedicine, Technical University of Denmark, 2800, Kgs. Lyngby, Denmark"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a7dce3ede141",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I4210127799",
+        "institution_name": "Biofuel Research Team",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "Biofuel Research Team (BRTeam), Terengganu, Malaysia",
+          "Henan Province Engineering Research Center for Forest Biomass Value-added Products, School of Forestry, Henan Agricultural University, Zhengzhou, 450002, China",
+          "Henan Province Forest Resources Sustainable Development and High-value Utilization Engineering Research Center, School of Forestry, Henan Agricultural Universit"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a1bb73c594e3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I4210155898",
+        "institution_name": "National Interuniversity Consortium of Materials Science and Technology",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "CATMAT Lab, Department of Molecular Sciences and Nanosystems Ca' Foscari University Venice and INSTM Consortium, RU of Venice, Via Torino 155, 30172 Venezia Mes",
+          "Department of Chemistry, Faculty of Science, University of Maragheh, P.O. Box 55181-83111, Maragheh, Iran",
+          "Guangdong Engineering and Technology Research Center for Environmental Purification and Functional Materials, Guangzhou 511400, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bfd80828dd19",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I4750791",
+        "institution_name": "Henan Agricultural University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "Biofuel Research Team (BRTeam), Terengganu, Malaysia",
+          "Department of Agricultural Machinery Engineering, Faculty of Agricultural Engineering and Technology, College of Agriculture & Natural Resources, University of",
+          "Department of Mechanical Engineering of Agricultural Machinery, Faculty of Agricultural Engineering and Technology, College of Agriculture and Natural Resources"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9ad31d421e5e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I87445476",
+        "institution_name": "Xi'an Jiaotong University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, Imperial College London, London SW7 2AZ, UK",
+          "Renewable Energy and Micro/Nano Sciences Lab, Department of Mechanical Engineering, Faculty of Engineering, Ferdowsi University of Mashhad, Mashhad, Iran",
+          "School of Chemical Engineering and Technology, Xi'an Jiaotong University, Xi'an, Shaanxi, 710049, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e827823554c4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I125749732",
+        "institution_name": "Western University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "Department of Biology, Western University, London, ON, Canada",
+          "Department of Earth Sciences, College of Science, Shiraz University, 71454 Shiraz, Iran"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e1d18272992d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I192455969",
+        "institution_name": "York University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "Department of Computer Engineering, Khatam University, Tehran, Iran",
+          "Emergency and Rapid Response Simulation (ADERSIM) Artificial Intelligence Group, Faculty of Liberal Arts & Professional Studies, York University, Toronto, Canad"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-54e1e84df580",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I197323543",
+        "institution_name": "Johannes Gutenberg University Mainz",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Johannes Gutenberg University Mainz, Duesbergweg 10-14, 55128 Mainz, Germany",
+          "Department of Polymer Engineering and Color Technology, Amirkabir University of Technology, 1591634311 Tehran, Iran",
+          "Department of Polymer Engineering and Color Technology, Amirkabir University of Technology, Hafez st. 424, 1591634311 Tehran, Iran"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c13eda1378cb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I2799883060",
+        "institution_name": "Leibniz Centre for Tropical Marine Research",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "Department of Fisheries, Faculty of Marine Science and Technology, University of Hormozgan, Bandar Abbas, Iran",
+          "Leibniz Center for Tropical Marine Research, Bremen, Germany",
+          "Leibniz Centre for Tropical Marine Research (ZMT), Bremen, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f5a1a854fbd4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I32597200",
+        "institution_name": "Ghent University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "Department of Biology , Faculty of Science , Urmia University , Urmia , Iran;",
+          "Faculty of Bioscience , Gent University , Belgium",
+          "Ghent University, Evolutionary Morphology of Vertebrates, K.L. Ledeganckstraat 35, B-9000, Gent, Belgium"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-31b6267f9031",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I4210121333",
+        "institution_name": "Istinye University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "Quantum Technologies Research Center (QTRC), Science and Research Branch, Islamic Azad University, Tehran, Iran",
+          "Research Centre of Performance and Productivity Analysis, Istinye University, Istanbul, Türkiye"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a8b7e38b3447",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I4210138650",
+        "institution_name": "Universiti Teknologi MARA System",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "Biofuel Research Team (BRTeam), Karaj, Iran",
+          "Faculty of Plantation and Agrotechnology, University Technology MARA (UiTM), 40450, Shah Alam, Selangor, Malaysia",
+          "Microbial Biotechnology Department, Agricultural Biotechnology Research Institute of Iran (ABRII), Agricultural Research, Extension, and Education Organization"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-91d217d09f4b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I48912391",
+        "institution_name": "Istanbul Technical University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "Faculty of Chemical‐Metallurgical Engineering, Chemical Engineering Department Istanbul Technical University Istanbul Turkey",
+          "Faculty of Chemistry, Applied Chemistry Department, Research Laboratory of Advanced Water and Wastewater Treatment Processes University of Tabriz Tabriz Iran"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-296d9f5b01c7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I78757542",
+        "institution_name": "University of Newcastle Australia",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "Department of Fisheries, Faculty of Marine Natural Resources, Khorramshahr University of Marine Science and Technology, Khorramshahr, Iran",
+          "School of Environmental and Life Sciences, The University of Newcastle, Callaghan, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-869298031eeb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I82724352",
+        "institution_name": "Universiti Teknologi MARA",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "Biofuel Research Team (BRTeam), Karaj, Iran",
+          "Faculty of Plantation and Agrotechnology, University Technology MARA (UiTM), 40450, Shah Alam, Selangor, Malaysia",
+          "Microbial Biotechnology Department, Agricultural Biotechnology Research Institute of Iran (ABRII), Agricultural Research, Extension, and Education Organization"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a5878ff26761",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I82951845",
+        "institution_name": "RMIT University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Iran\""
+        ],
+        "affiliation_examples": [
+          "Canada Argentina Brazil Chile Colombia Peru Atlantic Ocean USA South Africa Japan Italy Australia Spain Portugal Croatia Slovenia",
+          "Global Artificial Mussel Pollution Watch Program, Australia",
+          "Nigeria Moorea Hawaii Rapa Nui Ecuador Galapagos Ethiopia Tanzania Tunisia Iran Antarctic Ocean France Belgium Poland Saudi Arabia Sweden Thailand Fiji Vanuatu"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f8d73337bec7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I98461037",
+        "institution_name": "Tecnológico de Monterrey",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, University of Science and Technology of Mazandaran, P.O. Box 48518-78195, Behshahr, Iran",
+          "Tecnologico de Monterrey, Escuela de Ingenieríay Ciencias, Puebla, Mexico"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-edcdc91ca401",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I992397",
+        "institution_name": "University of Borås",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "Department of Biotechnology, University of Isfahan, Isfahan, Iran",
+          "Department of Textile Engineering, Isfahan University of Technology, Isfahan 84156-83111, Iran",
+          "Swedish Centre for Resource Recovery , Department of Resource Recovery and Building Technology ,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-40d3810f3ec5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I108160477",
+        "institution_name": "Hebei Agricultural University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "College of Food Science and Technology, Hebei Agricultural University, Baoding, 071001, China",
+          "Department of Food Materials and Process Design Engineering, Gorgan University of Agricultural Sciences and Natural Resources, Gorgan, Iran",
+          "Universidade de Vigo, Nutrition and Bromatology Group, Department of Analytical Chemistry and Food Science, Faculty of Science, E-32004 Ourense, Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fb5647be71ac",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I109297418",
+        "institution_name": "Gebze Technical University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "Department of Mechanical Engineering, Gebze Technical University, Kocaeli 41400, Turkiye",
+          "Welding and Joining Research Center, School of Industrial Engineering, Iran University of Science and Technology (IUST), Narmak,16846 -13114, Tehran, Iran"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-713a14b30cc3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I113330528",
+        "institution_name": "Khazar University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "Food and Drug Safety Research Center, Tabriz University of Medical Sciences, Tabriz, Iran",
+          "Pharmaceutical Analysis Research Center, Tabriz University of Medical Sciences, Tabriz, Iran",
+          "Research Center of New Material and Green Chemistry, Khazar University, 41 Mehseti Street, Baku AZ1096, Azerbaijan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a0b18146cf7c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I114794399",
+        "institution_name": "Suez Canal University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "Department of Agricultural Engineering, Faculty of Agriculture, Suez Canal University, Ismailia, Egypt",
+          "Department of Energy, Materials and Energy Research Center, Karaj, Iran"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7170ac37165a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I119004910",
+        "institution_name": "Silesian University of Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "Biotechnology Centre Silesian University of Technology Krzywoustego 8 Gliwice 44–100 Poland",
+          "Department of Polymer Engineering Hakim Sabzevari University Sabzevar 9617976487 Iran"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-78d64ae14bfc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I13469542",
+        "institution_name": "Vrije Universiteit Brussel",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, Isfahan University of Technology, Isfahan, 84156-83111, Iran",
+          "Department of Chemical Engineering, Isfahan University of Technology, Isfahan, Iran",
+          "Department of Chemical Engineering, Vrije Universiteit Brussel, 1050, Brussels, Belgium"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b26e9a2c2f1c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I150229711",
+        "institution_name": "University of Electronic Science and Technology of China",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Iran\""
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, Quchan University of Technology, Quchan 9477177870, Iran",
+          "Department of Chemical Engineering, Quchan University of Technology, Quchan, Iran",
+          "Department of Chemical Sciences, University of Johannesburg, Doornfontein Campus, 2028, Johannesburg 17011, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-161cd73786c4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I167383011",
+        "institution_name": "Henan University of Science and Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "College of Animal Science and Technology, Henan University of Science and Technology, Luoyang, Henan 471003, China; Pharmaceutical Sciences Research Center, Shi"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d812aedc1ba6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I176790772",
+        "institution_name": "Murdoch University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "Centre for Water, Energy and Waste, Harry Butler Institute, Murdoch University, Murdoch 6150, Australia",
+          "Department of Biotechnology and Plant Breeding, Faculty of Agriculture, Ferdowsi University of Mashhad, Mashhad 91779-48978, Iran"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-da3a9409c416",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I177055848",
+        "institution_name": "University of Brawijaya",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "Department of Food Science and Technology, Da.C., Islamic Azad University, Damghan, Iran",
+          "Postgraduate School, Universitas Brawijaya, Malang, East Java, Indonesia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6d36d2dfbe2c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I184942183",
+        "institution_name": "University of Oslo",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "Centre for Biogeochemistry in the Anthropocene, University of Oslo, 0315, Oslo, Norway",
+          "Department of Chemistry, Faculty of Mathematics and Natural Sciences, University of Oslo (UiO), 0315, Oslo, Norway",
+          "Department of Earth Sciences, College of Sciences, Shiraz University, 71454, Shiraz, Iran"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-766bfbd4c140",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I205984670",
+        "institution_name": "Czech University of Life Sciences Prague",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "Department of Agricultural Machinery, Faculty of Agricultural Engineering and Technology, University of Tehran, P.O. Box 4111, Karaj, Iran",
+          "Department of Bioeconomy and Systems Analysis, Institute of Soil Science and Plant Cultivation, State Research Institute, Pulawy, Poland",
+          "Department of Economics, Faculty of Economics and Management, Czech University of Life Science, Prague, Czech Republic"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-938fc8ae7541",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I33459947",
+        "institution_name": "Charotar University of Science and Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "Catalysts and Organic Synthesis Research Laboratory, Department of Chemistry, Iran University of Science and Technology, 16846 Tehran, Iran",
+          "Dr. K. C. Patel R & D Centre, Charotar University of Science and Technology (CHARUSAT), 388 421 Anand, Gujrat, India",
+          "Dr. K. C. Patel R & D Centre, Charotar University of Science and Technology (CHARUSAT), 388 421 Anand, Gujrat, India; P D Patel Institute of Applied Sciences, C"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-84cd104074bd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I4403928320",
+        "institution_name": "Harry Butler Institute",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "Centre for Water, Energy and Waste, Harry Butler Institute, Murdoch University, Murdoch 6150, Australia",
+          "Department of Biotechnology and Plant Breeding, Faculty of Agriculture, Ferdowsi University of Mashhad, Mashhad 91779-48978, Iran"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7de590262b1a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I4405270141",
+        "institution_name": "Research Center for High Performance Polymer and Composite Systems",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "Center for Applied Research on Polymers and Composites, CREPEC, Department of Chemical Engineering, Ecole Polytechnique de Montreal, Montréal, Canada",
+          "Center for Applied Research on Polymers and Composites, CREPEC, Department of Chemical Engineering, Ecole Polytechnique de Montreal, Montréal, QC H3T 1J4, Canad",
+          "Faculty of Process, Rubber Department, Iran Polymer and Petrochemical Institute, Tehran, 14977-13115, Iran"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-49a57f0fe1b6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I45683168",
+        "institution_name": "Polytechnique Montréal",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "Center for Applied Research on Polymers and Composites, CREPEC, Department of Chemical Engineering, Ecole Polytechnique de Montreal, Montréal, Canada",
+          "Center for Applied Research on Polymers and Composites, CREPEC, Department of Chemical Engineering, Ecole Polytechnique de Montreal, Montréal, QC H3T 1J4, Canad",
+          "Faculty of Process, Rubber Department, Iran Polymer and Petrochemical Institute, Tehran, 14977-13115, Iran"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9a680e3c0c10",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I51622183",
+        "institution_name": "Shaanxi University of Science and Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Faculty of Science, University of Maragheh, Maragheh, Iran",
+          "School of Environmental Science and Engineering, Shaanxi University of Science and Technology, Xi’an, 710021, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-48f9b7e39fb2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I53110688",
+        "institution_name": "University of Córdoba",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "Departamento de Química Organica, Campus de Rabanales, Universidad de Cordoba, Edificio Marie Curie (C-3), Ctra. N-IV Km. 396, Cordoba, 14014, Spain",
+          "Department of Chemistry, Faculty of Science, University of Mohaghegh Ardabili, Ardabil, Iran",
+          "Department of Chemistry, Faculty of Science, University of Mohaghegh Ardabili, Ardabil, Iran; Departamento de Química Organica, Campus de Rabanales, Universidad"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f8488ab0b0ea",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I54009628",
+        "institution_name": "University of Bayreuth",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "Department of Polymer Engineering, University of Bayreuth, 95447 Bayreuth, Germany",
+          "Department of Polymer Processing, Iran Polymer and Petrochemical Institute, Tehran 14965-115, Iran"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-70c67819ce65",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I67328108",
+        "institution_name": "California State University, Fresno",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Iran\""
+        ],
+        "affiliation_examples": [
+          "Behbahan Faculty of Medical Sciences, Behbahan, Iran",
+          "Research Assistant, Department of Plant Science, Fresno State University, Fresno, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b6930697a1cd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I891191580",
+        "institution_name": "Aalborg University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "Department of Biotechnology, Bu-Ali Sina University, 6517838695, Hamedan, Iran",
+          "Department of Biotechnology, Bu-Ali Sina University, 6517838695, Hamedan, Iran; Department of Chemistry and Bioscience, Aalborg University, Fredrik Bajers Vej 7",
+          "Department of Chemistry and Bioscience, Aalborg University, Fredrik Bajers Vej 7H, DK-9220, Aalborg East, Denmark"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-99077277c199",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I89864525",
+        "institution_name": "Universität Trier",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "Biodiversity Genomics Group, Ecology and Genetics Unit, University of Oulu, Oulu, Finland",
+          "Department of Biogeography, Trier University, Trier, Rhineland-Palatinate 54296, Germany",
+          "Department of Plant and Animal Biology, University of Isfahan, Isfahan, Iran"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6959254a68ed",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I142108993",
+        "institution_name": "Southwest University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "College of Pharmaceutical Science, Southwest University, Chongqing, 400716, China",
+          "Department of Environmental Science and Engineering, Faculty of Natural Resources, University of Tehran, Karaj, Iran"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ab4bd81b3abc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I149461666",
+        "institution_name": "Ca' Foscari University of Venice",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "CATMAT Lab, Department of Molecular Sciences and Nanosystems Ca' Foscari University Venice and INSTM Consortium, RU of Venice, Via Torino 155, 30172 Venezia Mes",
+          "Department of Chemistry, Faculty of Science, University of Maragheh, P.O. Box 55181-83111, Maragheh, Iran",
+          "Guangdong Engineering and Technology Research Center for Environmental Purification and Functional Materials, Guangzhou 511400, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3c3aff188d59",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I153718931",
+        "institution_name": "University of Ottawa",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, University of Ottawa, Ottawa, ON K1N 6N5, Canada",
+          "School of Civil Engineering, College of Engineering, University of Tehran, Tehran 16844, Iran"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0f77fbf99d9d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I170239107",
+        "institution_name": "University of South Australia",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "Centre for Water Management and Reuse, University of South Australia, Adelaide, Australia",
+          "Department of Horticulture, Faculty of Agriculture, Ferdowsi University, Mashhad, Iran",
+          "School of Natural and Built Environments, University of South Australia, Adelaide, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b5a4e4dfcb71",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I192209268",
+        "institution_name": "Shaoxing University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "Centre for Environmental Studies and Emerging Pollutants (ZISTANO), Shiraz University, Shiraz, Iran",
+          "Department of Biology, College of Science, Shiraz University, Shiraz, Iran",
+          "School of Life and Environmental Sciences, Shaoxing University, Shaoxing, 312000, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-83c7337556a3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I20126385",
+        "institution_name": "Inonu University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "Department of Food Engineering, Engineering Faculty, Inonu University, Malatya, Turkey",
+          "Department of Food Science and Technology, Food Biopolymer Research Group, Damghan Branch, Islamic Azad University, Damghan, Semnan, Iran"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7e5039951fe7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I21376657",
+        "institution_name": "Tanta University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "Chemistry Department, Faculty of Science, Tanta University, Tanta 31512, Egypt",
+          "Faculty of Chemistry, Semnan University, Semnan, Iran"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-81c0bf1280c0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I2799483237",
+        "institution_name": "Staatliches Museum für Naturkunde Stuttgart",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "Biodiversity Genomics Group, Ecology and Genetics Unit, University of Oulu, Oulu, Finland",
+          "Department of Biogeography, Trier University, Trier, Rhineland-Palatinate 54296, Germany",
+          "Department of Plant and Animal Biology, University of Isfahan, Isfahan, Iran"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f093bc8a3b0b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I2801134892",
+        "institution_name": "Novo Nordisk Foundation",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "Microbial Biotechnology and Bioprocess Engineering (MBBE) Group, Department of Microbiology, Faculty of Science, University of Maragheh, Maragheh, 55181-83111,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0ec7a3229f86",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I2801240201",
+        "institution_name": "Rayat Bahra University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "Faculty of Chemistry, Semnan University, Semnan, Iran; Department of Sustainable Engineering, Saveetha School of Engineering, SIMATS, Chennai 602105, Tamil Nadu",
+          "Faculty of Chemistry, Semnan University, Semnan, Iran; Department of Sustainable Engineering, Saveetha School of Engineering, SIMATS, Chennai, 602105, Tamil Nad"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5456d7309e26",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I4210101684",
+        "institution_name": "Institute of Soil Science and Plant Cultivation",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "Department of Agricultural Machinery, Faculty of Agricultural Engineering and Technology, University of Tehran, P.O. Box 4111, Karaj, Iran",
+          "Department of Bioeconomy and Systems Analysis, Institute of Soil Science and Plant Cultivation, State Research Institute, Pulawy, Poland",
+          "Department of Economics, Faculty of Economics and Management, Czech University of Life Science, Prague, Czech Republic"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d2c554ca1e20",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I4210139777",
+        "institution_name": "Berlin Institute of Health at Charité - Universitätsmedizin Berlin",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "Health in Emergency and Disaster Research Center, University of Social Welfare and Rehabilitation Sciences, Tehran, Iran",
+          "QUEST Center for Responsible Research, BIH, Charité, Berlin, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-362fa0749ac4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I4210141476",
+        "institution_name": "Institute of Tibetan Plateau Research",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-885e4006ef3c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I4210154694",
+        "institution_name": "Institute for Chemical and Physical Processes",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "CNR-IPCF, Istituto per i Processi Chimico-Fisici, Messina 98158, Italy",
+          "Department of Physics, Faculty of Science, University of Kurdistan, Sanandaj 416/6613566176, Iran",
+          "Dipartimento di Scienze Matematiche e Informatiche, Scienze Fisiche e Scienze della Terra, Università di Messina, Messina 98166, Italy"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-61cd00c30ed7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I69050122",
+        "institution_name": "Near East University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "Department of Water Resources Engineering, Faculty of Civil Engineering, University of Tabriz, Tabriz, Iran",
+          "Faculty of Civil and Environmental Engineering, Near East University, via Mersin 10, Turkey"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-16002e457f73",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I7877124",
+        "institution_name": "Charité – Universitätsmedizin Berlin",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "Health in Emergency and Disaster Research Center, University of Social Welfare and Rehabilitation Sciences, Tehran, Iran",
+          "QUEST Center for Responsible Research, BIH, Charité, Berlin, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-be036b2bca70",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I98381234",
+        "institution_name": "University of Oulu",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Iran\"",
+          "author country IR"
+        ],
+        "affiliation_examples": [
+          "Biodiversity Genomics Group, Ecology and Genetics Unit, University of Oulu, Oulu, Finland",
+          "Department of Biogeography, Trier University, Trier, Rhineland-Palatinate 54296, Germany",
+          "Department of Plant and Animal Biology, University of Isfahan, Isfahan, Iran"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-aabd7d628438",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Iran?",
+      "evidence": {
+        "institution_id": "I168635309",
+        "institution_name": "University of Calgary",
+        "works": 3,
+        "signals": [
+          "author country IR"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8b0ca077b2da",
+      "kind": "institution_type",
+      "question": "Is this institution's type right?",
+      "evidence": {
+        "institution_id": "I4210107800",
+        "institution_name": "National Nutrition and Food Technology Research Institute",
+        "works": 10
+      },
+      "current_value": "other",
+      "options": [
+        "education",
+        "government",
+        "nonprofit",
+        "facility",
+        "company",
+        "healthcare",
+        "archive",
+        "other",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-01825d024708",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W1797810899",
+        "title": "Effect of temperature, plastic type and virginity on the water uptake of sawdust/plastic composites",
+        "language": "de"
+      },
+      "current_value": "language de",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3e3e29fe8516",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2807106547",
+        "title": "تأثیرات سوء میکروپلاستیکها در محیطهای دریایی(مطالعه مروری)",
+        "language": "fa"
+      },
+      "current_value": "language fa",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dfe3ab8e171b",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2913614187",
+        "title": "اثر اصلاحکننده نانوخاکرس و سازگارکننده بر توسعه شکلشناسی و سینتیک بلوریشدن سرد نانوکامپوزیتهای پلیلاکتید-پلیاتیلن-مونتموریلونیت",
+        "language": "fa"
+      },
+      "current_value": "language fa",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e3071a09d6aa",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2947183476",
+        "title": "تحلیل رفتار حرارتی و شیمیایی قیر اصلاح شده با استفاده از مواد ضایعاتی",
+        "language": "fa"
+      },
+      "current_value": "language fa",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-092d6082cf14",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3083099767",
+        "title": "مطالعه فراوانی و خصوصیات ذرات میکروپلاستیک به عنوان آلاینده های نوظهور در رسوبات سد طالقان و رودخانه بالادست در استان البرز",
+        "language": "fa"
+      },
+      "current_value": "language fa",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-caa0e6f8d1b9",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3200579476",
+        "title": "افزایش عمر ماندگاری فیله مرغ با پوشش زیست تخریب پذیر کیتوزان حاوی اسانس آویشن شیرازی (Zataria multiflora Boiss) طی نگهداری در یخچال",
+        "language": "fa"
+      },
+      "current_value": "language fa",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-40f7b8aeddce",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4312261113",
+        "title": "Experimental Study and Visualization of the Particle-Bubble Collision Process",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0bd6907ed123",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7117238336",
+        "title": "Geotechnical Implications of Microplastics: A Review of Their Effects on Soil Mechanical Parameters",
+        "language": "fa"
+      },
+      "current_value": "language fa",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0390ac1346a4",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7125971654",
+        "title": "Ranking Food Waste Upcycling Strategies Using an Intuitionistic Fuzzy Multi-Criteria Decision-Making Approach",
+        "language": "fa"
+      },
+      "current_value": "language fa",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b8ff26907423",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7160932260",
+        "title": "Development of Active PCL/β-Glucan Films Enriched with Natural Extracts and Gold Nanoparticles for Packaging of Cold Plasma-Treated Fish Paste",
+        "language": "fa"
+      },
+      "current_value": "language fa",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-40fbd170177d",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7164526939",
+        "title": "Production of Active Biodegradable Antioxidant and Antibacterial Films Based on Salep Powder, Turmeric Powder, and Selenium Powder: A Novel Approach to Sustainable Packaging",
+        "language": "fa"
+      },
+      "current_value": "language fa",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2be85b013909",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7171469579",
+        "title": "Assessment of the Abundance and Characteristics of Microplastics in the Effluent of the Urban Wastewater Treatment Plant in Zabol",
+        "language": "fa"
+      },
+      "current_value": "language fa",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-32cc0cc871f3",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7211986728",
+        "title": "Effects of Curcumin on Polystyrene Nanoplastic-Induced Histomorphometric Changes and Oxidative Stress in the Hippocampus and Cerebellum of Male Rats",
+        "language": "fa"
+      },
+      "current_value": "language fa",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7982eb4e79db",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7214077260",
+        "title": "Optimizing Atmospheric Cold Plasma-Based Advanced Oxidation for the Degradation of Polypropylene Microplastics Using Response Surface Methodology",
+        "language": "fa"
+      },
+      "current_value": "language fa",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-42545a79876c",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7214120064",
+        "title": "Isolation and identification of microplastic-degrading bacteria from polluted areas around the petrochemical complex (case study: Lorestan Petrochemical)",
+        "language": "fa"
+      },
+      "current_value": "language fa",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-865555aade60",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7215074194",
+        "title": "شناسایی و سهم‌یابی منابع انتشار فلزات سنگین در میکروپلاستیک‌های هوابرد در زمین‌های کشاورزی با کشت زیرپلاستیکی با استفاده از مدل ماتریس عامل مثبت‌ساز: انتشار فلزات سنگین",
+        "language": "fa"
+      },
+      "current_value": "language fa",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-659c1f6d3324",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7215075790",
+        "title": "آلودگی پنهان خاک به میکروپلاستیک ها: پیشنهاد اصلاح فوری استانداردها برای حفاظت از محیط زیست و امنیت غذایی",
+        "language": "fa"
+      },
+      "current_value": "language fa",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-23020005db38",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7215109185",
+        "title": "Analysing the Effect of Using Plastic Waste HDPE on the Fracture Mechanism and Durability of Recycled Hot Mix Asphalt",
+        "language": "fa"
+      },
+      "current_value": "language fa",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1825b6ee17ec",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7225625874",
+        "title": "The Role of Microbial Biofilms and Hydrolytic–Oxidative Enzymes in the Biodegradation of Soil Microplastics: Recent Advances, Emerging Strategies, and Future Challenges",
+        "language": "fa"
+      },
+      "current_value": "language fa",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,718 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T03:59:51Z",
+  "region": "kuwait",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 29,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 29,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-826d1f0c8555",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kuwait?",
+      "evidence": {
+        "institution_id": "I45129253",
+        "institution_name": "University College London",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Kuwait\"",
+          "author country KW"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, University College London (UCL), London WC1E 7JE, UK",
+          "Petrochemical Processes Program Element, Petroleum Research and Studies Centre, Kuwait Institute for Scientific Research, P.O.Box: 24885, Safat 13109, State of"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7063d8461638",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kuwait?",
+      "evidence": {
+        "institution_id": "I101407740",
+        "institution_name": "Chandigarh University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Kuwait\"",
+          "author country KW"
+        ],
+        "affiliation_examples": [
+          "Adnan Kassar School of Business, Lebanese American University, Beirut, Lebanon",
+          "Centre of Research Impact and Outcome, Chitkara University Institute of Engineering and Technology, Chitkara University, Rajpura, Punjab, 140401, India",
+          "Centre of Research Impact and Outcome, Institute of Engineering and Technology, Chitkara University, Rajpura, Punjab, 140401, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-90cbf7c196f6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kuwait?",
+      "evidence": {
+        "institution_id": "I74319210",
+        "institution_name": "Chitkara University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Kuwait\"",
+          "author country KW"
+        ],
+        "affiliation_examples": [
+          "Adnan Kassar School of Business, Lebanese American University, Beirut, Lebanon",
+          "Centre of Research Impact and Outcome, Chitkara University Institute of Engineering and Technology, Chitkara University, Rajpura, Punjab, 140401, India",
+          "Centre of Research Impact and Outcome, Chitkara University Institute of Engineering and Technology, Chitkara University, Rajpura-140401, Punjab, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2d4f1ddce9f4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kuwait?",
+      "evidence": {
+        "institution_id": "I5847235",
+        "institution_name": "University of Petroleum and Energy Studies",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Kuwait\"",
+          "author country KW"
+        ],
+        "affiliation_examples": [
+          "Adnan Kassar School of Business, Lebanese American University, Beirut, Lebanon",
+          "Centre of Research Impact and Outcome, Chitkara University Institute of Engineering and Technology, Chitkara University, Rajpura, Punjab, 140401, India",
+          "Centre of Research Impact and Outcome, Institute of Engineering and Technology, Chitkara University, Rajpura, Punjab, 140401, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-47691e8ddeac",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kuwait?",
+      "evidence": {
+        "institution_id": "I110360157",
+        "institution_name": "Lovely Professional University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Kuwait\"",
+          "author country KW"
+        ],
+        "affiliation_examples": [
+          "Adnan Kassar School of Business, Lebanese American University, Beirut, Lebanon",
+          "Centre of Research Impact and Outcome, Chitkara University Institute of Engineering and Technology, Chitkara University, Rajpura, Punjab, 140401, India",
+          "Centre of Research Impact and Outcome, Chitkara University Institute of Engineering and Technology, Chitkara University, Rajpura-140401, Punjab, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-eaf48d6a4cc0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kuwait?",
+      "evidence": {
+        "institution_id": "I24027795",
+        "institution_name": "University of Johannesburg",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Kuwait\"",
+          "author country KW"
+        ],
+        "affiliation_examples": [
+          "Adnan Kassar School of Business, Lebanese American University, Beirut, Lebanon",
+          "Centre of Research Impact and Outcome, Chitkara University Institute of Engineering and Technology, Chitkara University, Rajpura, Punjab, 140401, India",
+          "Centre of Research Impact and Outcome, Chitkara University Institute of Engineering and Technology, Chitkara University, Rajpura-140401, Punjab, India"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2f82841f7ae6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kuwait?",
+      "evidence": {
+        "institution_id": "I56306041",
+        "institution_name": "Lebanese American University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Kuwait\"",
+          "author country KW"
+        ],
+        "affiliation_examples": [
+          "Adnan Kassar School of Business, Lebanese American University, Beirut, Lebanon",
+          "Centre of Research Impact and Outcome, Chitkara University Institute of Engineering and Technology, Chitkara University, Rajpura, Punjab, 140401, India",
+          "Department of Chemical Engineering, School of Mining, Metallurgy and Chemical Engineering, University of Johannesburg, P. O. Box 17011, Doornfontein, 2028, Sout"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1b6b3df0045a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kuwait?",
+      "evidence": {
+        "institution_id": "I85461943",
+        "institution_name": "Saveetha University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Kuwait\"",
+          "author country KW"
+        ],
+        "affiliation_examples": [
+          "Centre of Research Impact and Outcome, Institute of Engineering and Technology, Chitkara University, Rajpura, Punjab, 140401, India",
+          "Department of Civil Engineering, University Centre for Research & Development, Chandigarh University, Gharuan, Mohali, Punjab, India",
+          "Functional Materials Group, Gulf University for Science and Technology, Mubarak Al-Abdullah, 32093, Kuwait, Kuwait"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3d1d77b1f9ca",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kuwait?",
+      "evidence": {
+        "institution_id": "I201726411",
+        "institution_name": "United Arab Emirates University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Kuwait\""
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, University of Kuwait, Kuwait City, Kuwait; Faculty of Engineering, Lahore University of Management Sciences, Lahore, Pakistan;"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-26f3d88dc713",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kuwait?",
+      "evidence": {
+        "institution_id": "I207789805",
+        "institution_name": "Lahore University of Management Sciences",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Kuwait\""
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, University of Kuwait, Kuwait City, Kuwait; Faculty of Engineering, Lahore University of Management Sciences, Lahore, Pakistan;"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-35336366c6a9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kuwait?",
+      "evidence": {
+        "institution_id": "I23923803",
+        "institution_name": "University of Exeter",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Kuwait\"",
+          "author country KW"
+        ],
+        "affiliation_examples": [
+          "Dr. Rutter is associate professor in the College of Business, Australian University, Kuwait. Dr. Barnes is a professor at the Newcastle University Business Scho"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1847a5418f03",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kuwait?",
+      "evidence": {
+        "institution_id": "I2802565870",
+        "institution_name": "Senckenberg Research Institute and Natural History Museum Frankfurt/M",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Kuwait\"",
+          "author country KW"
+        ],
+        "affiliation_examples": [
+          "CAMB, Center for Applied Mathematics and Bioinformatics Gulf University for Science and Technology Mubarak Al‐Abdullah Kuwait",
+          "Department of River Ecology and Conservation Senckenberg Research Institute and Natural History Museum Frankfurt Gelnhausen Germany",
+          "Department of River Ecology and Conservation, Senckenberg Research Institute and Natural History Museum Frankfurt, 63571 Gelnhausen, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d245b627367b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kuwait?",
+      "evidence": {
+        "institution_id": "I29891158",
+        "institution_name": "University of Sharjah",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Kuwait\"",
+          "author country KW"
+        ],
+        "affiliation_examples": [
+          "Research Institute of Sciences and Engineering (RISE) University of Sharjah Sharjah United Arab Emirates",
+          "Scientific Research Center Australian University Safat Kuwait"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4215fb762e74",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kuwait?",
+      "evidence": {
+        "institution_id": "I3124161356",
+        "institution_name": "University of South Bohemia in České Budějovice",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Kuwait\"",
+          "author country KW"
+        ],
+        "affiliation_examples": [
+          "CAMB, Center for Applied Mathematics and Bioinformatics Gulf University for Science and Technology Mubarak Al‐Abdullah Kuwait",
+          "Department of River Ecology and Conservation Senckenberg Research Institute and Natural History Museum Frankfurt Gelnhausen Germany",
+          "Department of River Ecology and Conservation, Senckenberg Research Institute and Natural History Museum Frankfurt, 63571 Gelnhausen, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9788dbb7f564",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kuwait?",
+      "evidence": {
+        "institution_id": "I4210152558",
+        "institution_name": "South Bohemia research center of aquaculture and biodiversity of hydrocenoses",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Kuwait\"",
+          "author country KW"
+        ],
+        "affiliation_examples": [
+          "CAMB, Center for Applied Mathematics and Bioinformatics Gulf University for Science and Technology Mubarak Al‐Abdullah Kuwait",
+          "Department of River Ecology and Conservation Senckenberg Research Institute and Natural History Museum Frankfurt Gelnhausen Germany",
+          "Department of River Ecology and Conservation, Senckenberg Research Institute and Natural History Museum Frankfurt, 63571 Gelnhausen, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-081aee2fc3b5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kuwait?",
+      "evidence": {
+        "institution_id": "I47904161",
+        "institution_name": "Sindh Agriculture University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Kuwait\""
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, University of Kuwait, Kuwait City, Kuwait; Faculty of Engineering, Lahore University of Management Sciences, Lahore, Pakistan;"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-76f7abb23f17",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kuwait?",
+      "evidence": {
+        "institution_id": "I79817857",
+        "institution_name": "University of Guelph",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Kuwait\"",
+          "author country KW"
+        ],
+        "affiliation_examples": [
+          "Advanced Manufacturing Lab (AML) School of Engineering, University of Guelph, Guelph, Ontario, Canada",
+          "Department of Mechanical Engineering, Australian College of Kuwait, Kuwait City, Kuwait"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fadc77b68741",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kuwait?",
+      "evidence": {
+        "institution_id": "I91041137",
+        "institution_name": "Assiut University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Kuwait\"",
+          "author country KW"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-de4f4246905e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kuwait?",
+      "evidence": {
+        "institution_id": "I1332124652",
+        "institution_name": "Centre for Environment, Fisheries and Aquaculture Science",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Kuwait\""
+        ],
+        "affiliation_examples": [
+          "British Embassy at the State of Kuwait, P.O. Box 2, Safat 13001, Kuwait",
+          "Centre for Environment, Fisheries and Aquaculture Science (Cefas), Barrack Road, Weymouth, Dorset DT4 8UB, UK",
+          "Centre for Environment, Fisheries and Aquaculture Science (Cefas), Barrack Road, Weymouth, Dorset DT4 8UB, UK; British Embassy at the State of Kuwait, P.O. Box"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-83fcb341c170",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kuwait?",
+      "evidence": {
+        "institution_id": "I1337315214",
+        "institution_name": "Dr. Ram Manohar Lohia Avadh University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Kuwait\"",
+          "author country KW"
+        ],
+        "affiliation_examples": [
+          "Department of Biochemistry , Dr. Ram Manohar Lohia Avadh University Ayodhya , Faizabad , India",
+          "Desert Agriculture and Ecosystem Program , Environment and Life Sciences Research Center , Kuwait Institute for Scientific Research , Safat , Kuwait"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-141d911138f1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kuwait?",
+      "evidence": {
+        "institution_id": "I177537411",
+        "institution_name": "Bauman Moscow State Technical University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Kuwait\"",
+          "author country KW"
+        ],
+        "affiliation_examples": [
+          "Department of Ecological and Industrial Safety Bauman Moscow State Technical University Moscow Russia",
+          "Department of Mathematics and Natural Sciences Gulf University for Science and Technology (Mishref Campus) Mubarak Al-Abdullah Kuwait"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-42d11f4fc4d0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kuwait?",
+      "evidence": {
+        "institution_id": "I184693016",
+        "institution_name": "China Medical University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Kuwait\"",
+          "author country KW"
+        ],
+        "affiliation_examples": [
+          "Department of Medical Research, China Medical University Hospital, China Medical University, Taichung Taiwan",
+          "GUST Engineering and Applied Innovation Research Center (GEAR), Gulf University for Science and Technology, Mishref, Kuwait"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-af6a340852a6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kuwait?",
+      "evidence": {
+        "institution_id": "I20382870",
+        "institution_name": "Missouri University of Science and Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Kuwait\"",
+          "author country KW"
+        ],
+        "affiliation_examples": [
+          "Center for Sustainable Energy and Economic Development, Gulf University for Science and Technology, Hawally, Kuwait",
+          "Linda and Bipin Doshi Department of Chemical and Biochemical Engineering, Missouri University of Science and Technology, Rolla, MO, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a00370ca0cd3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kuwait?",
+      "evidence": {
+        "institution_id": "I4210126829",
+        "institution_name": "China Medical University Hospital",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Kuwait\"",
+          "author country KW"
+        ],
+        "affiliation_examples": [
+          "Department of Medical Research, China Medical University Hospital, China Medical University, Taichung Taiwan",
+          "GUST Engineering and Applied Innovation Research Center (GEAR), Gulf University for Science and Technology, Mishref, Kuwait"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-11d917aad4e4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kuwait?",
+      "evidence": {
+        "institution_id": "I78757542",
+        "institution_name": "University of Newcastle Australia",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Kuwait\"",
+          "author country KW"
+        ],
+        "affiliation_examples": [
+          "Dr. Rutter is associate professor in the College of Business, Australian University, Kuwait. Dr. Barnes is a professor at the Newcastle University Business Scho"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a8dadfc4aed2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kuwait?",
+      "evidence": {
+        "institution_id": "I84884186",
+        "institution_name": "Newcastle University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Kuwait\"",
+          "author country KW"
+        ],
+        "affiliation_examples": [
+          "Dr. Rutter is associate professor in the College of Business, Australian University, Kuwait. Dr. Barnes is a professor at the Newcastle University Business Scho"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b834109d4e34",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kuwait?",
+      "evidence": {
+        "institution_id": "I86467917",
+        "institution_name": "James Cook University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Kuwait\""
+        ],
+        "affiliation_examples": [
+          "College of Marine & Environmental Sciences, James Cook University, 1 James Cook Drive, Townsville, Australia",
+          "College of Marine & Environmental Sciences, James Cook University, 1 James Cook Drive, Townsville, Australia; Environment Public Authority Kuwait, P. O. Box 243",
+          "Environment Public Authority Kuwait, P. O. Box 24395, Safat 13104, Kuwait"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d862412c6021",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kuwait?",
+      "evidence": {
+        "institution_id": "I911468752",
+        "institution_name": "Lebanese International University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Kuwait\"",
+          "author country KW"
+        ],
+        "affiliation_examples": [
+          "Center for Sustainable Energy & Economic Development (SEED), Gulf University for Science & Technology, Hawally P.O. Box 7207, Kuwait",
+          "Energy and Thermo-Fluid Group, Lebanese International University, LIU, Bekaa P.O. Box 146404, Lebanon"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-98ea5d76044e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kuwait?",
+      "evidence": {
+        "institution_id": "I92039331",
+        "institution_name": "Theodor Bilharz Research Institute",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Kuwait\"",
+          "author country KW"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Research, Theodor Bilharz Research Institute (TBRI), Giza P.O. Box 30 −12411, Egypt",
+          "Department of Environmental Sciences, College of Life Sciences, Kuwait University, P.O. Box 5969, Safat 13060, Kuwait"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T03:24:55Z",
+  "region": "honduras",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 1,
+    "institution_type": 0,
+    "local_language_relevance": 1,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 1,
+    "institution_type": 0,
+    "local_language_relevance": 1,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-66fcab52d110",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Honduras?",
+      "evidence": {
+        "institution_id": "I67031392",
+        "institution_name": "Carleton University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Honduras\""
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f81feed9d80c",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4402151148",
+        "title": "Innovación para construcción sostenible: estudio piloto de concreto modificado con plástico reciclado",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

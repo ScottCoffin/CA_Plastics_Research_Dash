@@ -1,0 +1,689 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T03:55:52Z",
+  "region": "kazakhstan",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 21,
+    "institution_type": 0,
+    "local_language_relevance": 10,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 21,
+    "institution_type": 0,
+    "local_language_relevance": 10,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-7d5a6db1707e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kazakhstan?",
+      "evidence": {
+        "institution_id": "I194604659",
+        "institution_name": "Shiraz University of Medical Sciences",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Kazakhstan\"",
+          "author country KZ"
+        ],
+        "affiliation_examples": [
+          "Department of Natural Sciences, West Kazakhstan Marat Ospanov Medical University, Aktobe 030012, Kazakhstan; Department of Reproductive Biology, School of Advan",
+          "Department of Natural Sciences, West Kazakhstan Marat Ospanov Medical University, Aktobe, Kazakhstan",
+          "R&D Department, PerciaVista Co., Shiraz, Iran"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2e0033e993df",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kazakhstan?",
+      "evidence": {
+        "institution_id": "I75027704",
+        "institution_name": "University of Tennessee at Knoxville",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Kazakhstan\"",
+          "author country KZ"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical and Biochemical Engineering, Geology and Oil-Gas Business Institute Named After K. Turyssov, Satbayev University, Almaty 050043, Kazakhst",
+          "Department of Chemistry, University of Tennessee, Knoxville, TN 37996, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f6ace07404c8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kazakhstan?",
+      "evidence": {
+        "institution_id": "I7882870",
+        "institution_name": "University of Glasgow",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Kazakhstan\"",
+          "author country KZ"
+        ],
+        "affiliation_examples": [
+          "Bilim Barine Public Foundation, Aktau, Kazakhstan, 130000",
+          "James Watt School of Engineering, University of Glasgow, Glasgow G12 8QQ, United Kingdom",
+          "James Watt School of Engineering, University of Glasgow, Glasgow, G12 8QQ, United Kingdom"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b0fd4ac407bf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kazakhstan?",
+      "evidence": {
+        "institution_id": "I135120706",
+        "institution_name": "University of Baghdad",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Kazakhstan\"",
+          "author country KZ"
+        ],
+        "affiliation_examples": [
+          "Al-Faraby Kazakh National University, Almaty, Kazakhstan",
+          "College of Engineering, Al-Naji University, Baghdad, Iraq",
+          "Department of Biochemistry, School of General Medicine-1, KazNMU named S.D.Asfendiyarov, 480012, Tole bi, 88, Almaty, Kazakhstan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-164ce630472e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kazakhstan?",
+      "evidence": {
+        "institution_id": "I4405281795",
+        "institution_name": "Shandong Huayu University of Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Kazakhstan\"",
+          "author country KZ"
+        ],
+        "affiliation_examples": [
+          "Laboratory of Engineering Profile, Satbayev University, Almaty 050013, Kazakhstan",
+          "School of Energy and Constructional Engineering, Shandong Huayu University of Technology, Dezhou 253000, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c9647c251bfb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kazakhstan?",
+      "evidence": {
+        "institution_id": "I160606119",
+        "institution_name": "University of Tennessee Health Science Center",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Kazakhstan\"",
+          "author country KZ"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical and Biochemical Engineering, Geology and Oil-Gas Business Institute Named After K. Turyssov, Satbayev University, Almaty 050043, Kazakhst",
+          "Department of Pharmaceutical Sciences, College of Pharmacy, The University of Tennessee, Health Science Center, Memphis, TN 38103, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-834c320771c0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kazakhstan?",
+      "evidence": {
+        "institution_id": "I16076960",
+        "institution_name": "COMSATS University Islamabad",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Kazakhstan\"",
+          "author country KZ"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, COMSATS University Islamabad, Abbottabad Campus, Abbottabad 22060, Pakistan",
+          "Department of Civil and Environmental Engineering, School of Engineering and Digital Sciences, Nazarbayev University, Nur-Sultan 010000, Kazakhstan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d373c536698c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kazakhstan?",
+      "evidence": {
+        "institution_id": "I3133055985",
+        "institution_name": "Westlake University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Kazakhstan\"",
+          "author country KZ"
+        ],
+        "affiliation_examples": [
+          "Department of Biotechnology, Faculty of Biology and Biotechnology, Al-Farabi Kazakh National University, Almaty 050040, Kazakhstan",
+          "Department of Electronic and Information Engineering, School of Engineering, Westlake University, Hangzhou, Zhejiang 310030, China",
+          "Zhejiang Engineering Research Center of Micro/Nano-Photonic/Electronic System Integration, Hangzhou, Zhejiang 310030, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0fa96dab048b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kazakhstan?",
+      "evidence": {
+        "institution_id": "I4210088668",
+        "institution_name": "Institut National de Recherche pour l'Agriculture, l'Alimentation et l'Environnement",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Kazakhstan\"",
+          "author country KZ"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical and Biochemical Engineering, Geology and Oil-Gas Business Institute Named After K. Turyssov, Satbayev University, Almaty 050043, Kazakhst",
+          "L2A, INRAE-USC 0340, ENSAIA Department, Faculty of Science and Technology, University of Lorraine, F-54000 Nancy, France",
+          "Research Institute of Advanced Materials, Almaty 040000, Kazakhstan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-40ff0dfa9142",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kazakhstan?",
+      "evidence": {
+        "institution_id": "I4210089966",
+        "institution_name": "London School of Hygiene & Tropical Medicine",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Kazakhstan\"",
+          "author country KZ"
+        ],
+        "affiliation_examples": [
+          "Department of Global Health and Development, London School of Hygiene and Tropical Medicine, London, UK",
+          "Faculty of Management and Development Studies, University of the Philippines Open University, Los Baños, Laguna, Philippines",
+          "School of Public Health, Asfendiyarov Kazakh National Medical University, Almaty, Kazakhstan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fc2b8c378619",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kazakhstan?",
+      "evidence": {
+        "institution_id": "I4210097110",
+        "institution_name": "Shiraz University of Arts",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Kazakhstan\"",
+          "author country KZ"
+        ],
+        "affiliation_examples": [
+          "Department of Natural Sciences, West Kazakhstan Marat Ospanov Medical University, Aktobe, Kazakhstan",
+          "R&D Department, PerciaVista Co., Shiraz, Iran",
+          "Stem Cells Technology Research Center, Shiraz University of Medical Sciences, Shiraz, Iran"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-78530bbc2032",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kazakhstan?",
+      "evidence": {
+        "institution_id": "I4210120802",
+        "institution_name": "Hafez Hospital",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Kazakhstan\"",
+          "author country KZ"
+        ],
+        "affiliation_examples": [
+          "Department of Natural Sciences, West Kazakhstan Marat Ospanov Medical University, Aktobe, Kazakhstan",
+          "R&D Department, PerciaVista Co., Shiraz, Iran",
+          "Stem Cells Technology Research Center, Shiraz University of Medical Sciences, Shiraz, Iran"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a9e45b14cef3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kazakhstan?",
+      "evidence": {
+        "institution_id": "I4210124901",
+        "institution_name": "Laboratoire Animal et Agroécosystèmes",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Kazakhstan\"",
+          "author country KZ"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical and Biochemical Engineering, Geology and Oil-Gas Business Institute Named After K. Turyssov, Satbayev University, Almaty 050043, Kazakhst",
+          "L2A, INRAE-USC 0340, ENSAIA Department, Faculty of Science and Technology, University of Lorraine, F-54000 Nancy, France",
+          "Research Institute of Advanced Materials, Almaty 040000, Kazakhstan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5fc59e854112",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kazakhstan?",
+      "evidence": {
+        "institution_id": "I4210131959",
+        "institution_name": "National Research Centre",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Kazakhstan\"",
+          "author country KZ"
+        ],
+        "affiliation_examples": [
+          "Al-Faraby Kazakh National University, Almaty, Kazakhstan",
+          "Department of Biochemistry, School of General Medicine-1, KazNMU named S.D.Asfendiyarov, 480012, Tole bi, 88, Almaty, Kazakhstan",
+          "Department of Chemistry & Technology of Organic Materials, Polymers and Natural Compounds, Al-Faraby Kazakh National University, al-Farabi av., 050040, Almaty,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2772e0fd9faf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kazakhstan?",
+      "evidence": {
+        "institution_id": "I4405254665",
+        "institution_name": "Al-Naji University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Kazakhstan\"",
+          "author country KZ"
+        ],
+        "affiliation_examples": [
+          "College of Engineering, Al-Naji University, Baghdad, Iraq",
+          "Department of Mechanics, Al-Farabi Kazakh National University, Almaty, 050040, Kazakhstan",
+          "Energy Engineering Department, College of Engineering, University of Baghdad, Baghdad, Iraq"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2b9c0f2e9925",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kazakhstan?",
+      "evidence": {
+        "institution_id": "I90183372",
+        "institution_name": "Université de Lorraine",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Kazakhstan\"",
+          "author country KZ"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical and Biochemical Engineering, Geology and Oil-Gas Business Institute Named After K. Turyssov, Satbayev University, Almaty 050043, Kazakhst",
+          "L2A, INRAE-USC 0340, ENSAIA Department, Faculty of Science and Technology, University of Lorraine, F-54000 Nancy, France",
+          "Research Institute of Advanced Materials, Almaty 040000, Kazakhstan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-86dede34b1bd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kazakhstan?",
+      "evidence": {
+        "institution_id": "I97002122",
+        "institution_name": "University of the Philippines Open University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Kazakhstan\"",
+          "author country KZ"
+        ],
+        "affiliation_examples": [
+          "Department of Global Health and Development, London School of Hygiene and Tropical Medicine, London, UK",
+          "Faculty of Management and Development Studies, University of the Philippines Open University, Los Baños, Laguna, Philippines",
+          "School of Public Health, Asfendiyarov Kazakh National Medical University, Almaty, Kazakhstan"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4a496ce7587c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kazakhstan?",
+      "evidence": {
+        "institution_id": "I98642627",
+        "institution_name": "St. Petersburg State Technological Institute",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Kazakhstan\"",
+          "author country KZ"
+        ],
+        "affiliation_examples": [
+          "Serikbaev East Kazakhstan Technical University, Ust-Kamenogorsk, Kazakhstan",
+          "St. Petersburg State Institute of Technology (Technical University), 198216, St. Petersburg, Russia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b4d999b74e79",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kazakhstan?",
+      "evidence": {
+        "institution_id": "I39147953",
+        "institution_name": "Universidad de Cádiz",
+        "works": 2,
+        "signals": [
+          "author country KZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-30aa317c6dc2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kazakhstan?",
+      "evidence": {
+        "institution_id": "I4394709172",
+        "institution_name": "Sheki Regional Scientific Center",
+        "works": 1,
+        "signals": [
+          "author country KZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-77a79d7e8480",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kazakhstan?",
+      "evidence": {
+        "institution_id": "I55633929",
+        "institution_name": "World Bank Group",
+        "works": 1,
+        "signals": [
+          "author country KZ"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ab0d992019e1",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4403685996",
+        "title": "ОЦЕНКА ИНФОРМИРОВАННОСТИ СТУДЕНТОВ О ВРЕДЕ МИКРОПЛАСТИКА НА ОРГАНИЗМ ЧЕЛОВЕКА",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-646d6bc18e71",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4406405047",
+        "title": "Переработка пластиковых бутылок в твердый углерод для литий-ионных аккумуляторов",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-709e41e94436",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4406921681",
+        "title": "КРАТКИЙ ОБЗОР ПРОБЛЕМЫ ЗАГРЯЗНЕНИЯ МИКРО-НАНОПЛАСТИКОМ СТОЧНЫХ И ПОВЕРХНОСТНЫХ ВОД КАЗАХСТАНА",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-17b625338f52",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4414213434",
+        "title": "ИСПОЛЬЗОВАНИЕ ПЛАСТИКОВЫХ ОТХОДОВ В ДОРОЖНОМ СТРОИТЕЛЬСТВЕ",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cba51714b773",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7216381461",
+        "title": "OPPORTUNITIES FOR HEMP CULTIVATION IN KAZAKHSTAN AND DIRECTIONS OF SCIENTIFIC RESEARCH",
+        "language": "kk"
+      },
+      "current_value": "language kk",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d66eff7474e5",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7216465092",
+        "title": "INVESTIGATION OF THE PHYSICO-CHEMICAL PROPERTIES OF BIOCHAR OBTAINED FROM LOCAL WASTE FOR THE REMOVAL OF POLLUTANTS, INCLUDING MICROPLASTICS, FROM WASTEWATER TREATMENT PLANTS",
+        "language": "kk"
+      },
+      "current_value": "language kk",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-aa12a20fa73e",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7217727928",
+        "title": "Перспективы использования биопластика в борьбе с пластиковым загрязнением: химические аспекты и инновационные решения",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6f3edf72e7dc",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7217963864",
+        "title": "Использование биополимеров для создания биоразлагаемых материалов",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0f1097067edb",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7224256196",
+        "title": "ПЕРСПЕКТИВЫ ИСПОЛЬЗОВАНИЯ ПИРОЛИЗНОГО МАСЛА ИЗ ОТХОДОВ ПОЛИЭТИЛЕНА КАК КОМПОНЕНТА ТОПЛИВА",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3220d489d62f",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7224553566",
+        "title": "ПЭТ МИКРОПЛАСТИГІНІҢ СҮЗІЛГЕН СУЛЫ СЫҒЫНДЫЛАРЫНЫҢ АРПА (HORDEUM VULGARE L.) ӨСІМДІГІНІҢ ЕРТЕ ӨНУ КЕЗЕҢДЕРІНЕ ФИТОТОКСИКАЛЫҚ ӘСЕРІ",
+        "language": "kk"
+      },
+      "current_value": "language kk",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

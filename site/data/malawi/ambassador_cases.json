@@ -1,0 +1,262 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T04:22:42Z",
+  "region": "malawi",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 10,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 10,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-4377174228f0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malawi?",
+      "evidence": {
+        "institution_id": "I312958679",
+        "institution_name": "National University of Science and Technology",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Malawi\"",
+          "author country MW"
+        ],
+        "affiliation_examples": [
+          "Department of Engineering, Malawi University of Science and Technology, Limbe, Malawi",
+          "Department of Fibre and Polymer Materials Engineering, National University of Science and Technology, Bulawayo, Zimbabwe",
+          "Malawi University of Science and Technology, Engineering Department, Limbe, Malawi"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4aaf2ef010ad",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malawi?",
+      "evidence": {
+        "institution_id": "I194839184",
+        "institution_name": "Liverpool School of Tropical Medicine",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Malawi\"",
+          "author country MW"
+        ],
+        "affiliation_examples": [
+          "Department of Clinical Sciences, Liverpool School of Tropical Medicine, Liverpool, UK",
+          "Kamuzu University of Health Sciences, Blantyre, Malawi",
+          "Malawi-Liverpool Wellcome Research Programme, Blantyre, Malawi"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2507e6436236",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malawi?",
+      "evidence": {
+        "institution_id": "I126231945",
+        "institution_name": "Queen's University Belfast",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Malawi\"",
+          "author country MW"
+        ],
+        "affiliation_examples": [
+          "Animal Science Department, Lilongwe University of Agriculture and Natural Resources (LUANAR), Lilongwe P.O. Box 219, Malawi",
+          "Queen's University Belfast"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0b196dde613e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malawi?",
+      "evidence": {
+        "institution_id": "I16835326",
+        "institution_name": "University of St Andrews",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Malawi\"",
+          "author country MW"
+        ],
+        "affiliation_examples": [
+          "Malawi-Liverpool-Wellcome Trust Clinical Research Programme, Kamuzu University of Health Sciences, Blantyre, Malawi; The School of Medicine, University of St. A"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9ec72f2e81aa",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malawi?",
+      "evidence": {
+        "institution_id": "I2799553609",
+        "institution_name": "Rothamsted Research",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Malawi\"",
+          "author country MW"
+        ],
+        "affiliation_examples": [
+          "Animal Science Department, Lilongwe University of Agriculture and Natural Resources (LUANAR), Lilongwe P.O. Box 219, Malawi",
+          "Rothamsted Research"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e37e5828f20e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malawi?",
+      "evidence": {
+        "institution_id": "I32619867",
+        "institution_name": "Egypt-Japan University of Science and Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Malawi\"",
+          "author country MW"
+        ],
+        "affiliation_examples": [
+          "Chemical and Petrochemicals Engineering Department, Egypt-Japan University of Science and Technology, New Borg El-Arab City, Alexandria, Egypt",
+          "Department of Engineering- Chemical Engineering Section, Malawi University of Science and Technology, P.O. Box 5196, Limbe, Blantyre, Malawi"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-20f196ed5d74",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malawi?",
+      "evidence": {
+        "institution_id": "I35440088",
+        "institution_name": "ETH Zurich",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Malawi\"",
+          "author country MW"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Health, The Polytechnic, University of Malawi, Blantyre, Malawi",
+          "Department of Mechanical and Process Engineering (MAVT), ETH Zürich, Zürich, Switzerland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-876fe9a1cc6d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malawi?",
+      "evidence": {
+        "institution_id": "I4210147662",
+        "institution_name": "Ethiopian Defence University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Malawi\"",
+          "author country MW"
+        ],
+        "affiliation_examples": [
+          "Department of Production Engineering, College of Engineering, Defence University, Bishoftu, Ethiopia",
+          "Department of Production Engineering, College of Engineering, Defence University, Bishoftu, Ethiopia; Engineering Department, Malawi Institute of Technology, Ma",
+          "Engineering Department, Malawi Institute of Technology, Malawi University of Science & Technology, Limbe, Malawi"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6edc792de5cd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malawi?",
+      "evidence": {
+        "institution_id": "I54108979",
+        "institution_name": "Norwegian University of Life Sciences",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Malawi\"",
+          "author country MW"
+        ],
+        "affiliation_examples": [
+          "Department of Paraclinical Sciences, Faculty of Veterinary Medicine, Norwegian University of Life Sciences, 1433 Ås, Norway",
+          "Department of Veterinary Public Health and Epidemiology, Lilongwe University of Agriculture and Natural Resources, Lilongwe, Malawi"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b6ddf96c808b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Malawi?",
+      "evidence": {
+        "institution_id": "I69552723",
+        "institution_name": "University of Pretoria",
+        "works": 4,
+        "signals": [
+          "author country MW"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

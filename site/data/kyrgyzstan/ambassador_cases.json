@@ -1,0 +1,88 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T04:01:44Z",
+  "region": "kyrgyzstan",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 2,
+    "institution_type": 0,
+    "local_language_relevance": 1,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 2,
+    "institution_type": 0,
+    "local_language_relevance": 1,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-92dcac9d3539",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kyrgyzstan?",
+      "evidence": {
+        "institution_id": "I64134780",
+        "institution_name": "Atatürk University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Kyrgyzstan\"",
+          "author country KG"
+        ],
+        "affiliation_examples": [
+          "Department of Pathology, Faculty of Veterinary, Atatürk University, Erzurum, Türkiye; Department of Pathology, Faculty of Veterinary Medicine, Kyrgyz-Turkish Ma",
+          "Department of Pathology, Veterinary Faculty, Ataturk University, Erzurum, Turkiye; Department of Pathology, Veterinary Faculty,Kyrgyzstan-Türkiye Manas Universi"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5b735448e691",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Kyrgyzstan?",
+      "evidence": {
+        "institution_id": "I250383648",
+        "institution_name": "Izmir Kâtip Çelebi University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Kyrgyzstan\"",
+          "author country KG"
+        ],
+        "affiliation_examples": [
+          "Department of Gastronomy and Culinary Arts, Tourism Faculty, Kyrgyz-Turkish Manas University, Bishkek, Kyrgyzstan",
+          "Department of Gastronomy and Culinary Arts, Tourism Faculty, İzmir Katip Çelebi University, İzmir, Türkiye"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3f745afb0df5",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7213343667",
+        "title": "Wastewater Treatment Using Sorbent from Waste Plastics",
+        "language": "ru"
+      },
+      "current_value": "language ru",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

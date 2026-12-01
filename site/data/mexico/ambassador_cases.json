@@ -1,0 +1,3325 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T04:39:54Z",
+  "region": "mexico",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 106,
+    "institution_type": 1,
+    "local_language_relevance": 51,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 106,
+    "institution_type": 1,
+    "local_language_relevance": 51,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-2824a2fcd40a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I169521973",
+        "institution_name": "University of New Mexico",
+        "works": 69,
+        "signals": [
+          "affiliation mentions \"MEXICO\"",
+          "affiliation mentions \"Mexico\""
+        ],
+        "affiliation_examples": [
+          "1Univ. of New Mexico Sch. of Med",
+          "Autophagy Inflammation and Metabolism Center of Biomedical Research Excellence, University of New Mexico Health Sciences, Albuquerque, NM, USA",
+          "Autophagy Inflammation and Metabolism Center of Biomedical Research Excellence, University of New Mexico Health Sciences, Albuquerque, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e2f510f4603b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I913481162",
+        "institution_name": "Wageningen University & Research",
+        "works": 40,
+        "signals": [
+          "affiliation mentions \"Mexico\"",
+          "author country MX"
+        ],
+        "affiliation_examples": [
+          "Agroecologia, El Colegio de la Frontera Sur, Unidad Campeche Av Polígono s/n, Cd. Industrial, Lerma, Campeche, Mexico",
+          "Agroecologia, El Colegio de la Frontera Sur, Unidad Campeche, Mexico",
+          "Agroecologia, El Colegio de la Frontera Sur. Unidad Campeche. Av Poligono s/n Cd.Industrial, Lerma, Campeche, Mexico"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-daaec3e58304",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I5847235",
+        "institution_name": "University of Petroleum and Energy Studies",
+        "works": 23,
+        "signals": [
+          "affiliation mentions \"Mexico\"",
+          "author country MX"
+        ],
+        "affiliation_examples": [
+          "Department of Sustainable Technology and Civil Engineering, School of Engineering and Sciences, Monterrey, Nuevo León, Mexico",
+          "Escuela de Ingenieria y Ciencias, Tecnologico de Monterrey, Campus Monterrey, Eugenio Garza Sada 2501 Sur, Monterrey, 64849, Mexico",
+          "Escuela de Ingenieria y Ciencias, Tecnologico de Monterrey, Campus Monterrey, Monterrey 64849, Nuevo Leon, Mexico"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6ca3d7b8c216",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I4405255059",
+        "institution_name": "University of New Mexico Health Sciences Center",
+        "works": 20,
+        "signals": [
+          "affiliation mentions \"Mexico\""
+        ],
+        "affiliation_examples": [
+          "Autophagy Inflammation and Metabolism Center of Biomedical Research Excellence, University of New Mexico Health Sciences, Albuquerque, NM, USA",
+          "Autophagy Inflammation and Metabolism Center of Biomedical Research Excellence, University of New Mexico Health Sciences, Albuquerque, USA",
+          "Clinical and Translational Science Center, University of New Mexico Health Sciences Center, Albuquerque, NM, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cb5f8f624d00",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I1294671590",
+        "institution_name": "Centre National de la Recherche Scientifique",
+        "works": 19,
+        "signals": [
+          "affiliation mentions \"Mexico\"",
+          "author country MX"
+        ],
+        "affiliation_examples": [
+          "Univ. Bordeaux, CNRS, Bordeaux INP, EPOC, UMR 5805, 33600 Pessac, France",
+          "Universidad Autonoma de Sinaloa, Culiacan, Mexico",
+          "University of Sinaloa, Culiacan, Mexico"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-109d0134fe9c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I19820366",
+        "institution_name": "Chinese Academy of Sciences",
+        "works": 15,
+        "signals": [
+          "affiliation mentions \"Mexico\"",
+          "author country MX"
+        ],
+        "affiliation_examples": [
+          "Center of Materials Science and Optoelectronics Engineering, University of Chinese Academy of Sciences, Beijing, 100049, China",
+          "Laboratory of Environmental Science and Technology, The Xinjiang Technical Institute of Physics and Chemistry, Key Laboratory of Functional Materials and Device",
+          "Tecnologico de Monterrey, Escuela de Ingeniería y Ciencias, Puebla, Mexico"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fe6dba83ed9c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I115475287",
+        "institution_name": "Oklahoma State University",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"Mexico\"",
+          "author country MX"
+        ],
+        "affiliation_examples": [
+          "College of Engineering, Oklahoma State University , Stillwater, Oklahoma, USA",
+          "Department of Civil and Environmental Engineering, Universidad de las Américas Puebla, Cholula, Puebla, 72810, Mexico",
+          "Department of Pharmaceutical Sciences, College of Pharmacy, The University of New Mexico , Albuquerque, New Mexico, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5cdc5ac16725",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I122346577",
+        "institution_name": "University of Modena and Reggio Emilia",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"Mexico\"",
+          "author country MX"
+        ],
+        "affiliation_examples": [
+          "Department Interface Design, Helmholtz-Zentrum Berlin Fur Materialien und Energie GmbH (HZB), Berlin 12489, Germany",
+          "Department of Engineering \"Enzo Ferrari\", University of Modena and Reggio Emilia, Via P. Vivarelli 10/1, 41125 Modena, Italy;",
+          "Department of Engineering “Enzo Ferrari”, University of Modena and Reggio Emilia, Modena, Italy"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-96d41dfdb3bb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I91045830",
+        "institution_name": "Texas A&M University",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"Mexico\""
+        ],
+        "affiliation_examples": [
+          "Gulf of Mexico Coastal Ocean Observing System, Texas A&M University, College Station, TX, United States"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c3f974081bd7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I4210091775",
+        "institution_name": "Instituto Español de Oceanografía",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Mexico\"",
+          "author country MX"
+        ],
+        "affiliation_examples": [
+          "Marine Contamination and Biological Effects, Instituto Español de Oceanografía (IEO), Varadero 1, San Pedro del Pinatar (Murcia), Spain",
+          "Spanish Institute of Oceanography (IEO), C/Varadero, 1, 30740 San Pedro del Pinatar, Murcia, Spain",
+          "U.A. Ingeniería en Tecnología Ambiental, Universidad Politécnica de Sinaloa, Mazatlán, Mexico"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7573864360e1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I138006243",
+        "institution_name": "University of Arizona",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Mexico\"",
+          "author country MX"
+        ],
+        "affiliation_examples": [
+          "Facultad de Ciencias, Universidad Nacional Autónoma de México, Ciudad Universitaria, Ciudad de México, Mexico; Department of Ecology and Evolutionary Biology, U",
+          "Red de Biología Evolutiva, Instituto de Ecología, A.C., Xalapa, Veracruz, Mexico; Department of Ecology and Evolutionary Biology, University of Arizona, Tucson,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e38a32adf74e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I10052268",
+        "institution_name": "New Mexico State University",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Mexico\""
+        ],
+        "affiliation_examples": [
+          "Assistant Professor, Civil and Geological Engineering Dept., New Mexico State Univ., Las Cruces, NM 88003",
+          "Civil and Geological Engineering, New Mexico State University, MSC-3CE, Box 30001, Las Cruces, NM 88003",
+          "Department of Chemistry and Biochemistry, New Mexico State University, Las Cruces, NM 88003, United States"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-92263b6a25ab",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I4210161473",
+        "institution_name": "Universidad Regional Amazónica IKIAM",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Mexico\"",
+          "author country MX"
+        ],
+        "affiliation_examples": [
+          "Facultad de Ciencias de la Tierra y Agua, Universidad Regional Amazónica Ikiam, Tena 150150, Ecuador",
+          "Facultad de Ciencias de la Tierra y Agua, Universidad Regional Amazónica Ikiam, Tena, Napo, Ecuador",
+          "Facultad de Ciencias de la Tierra y Agua, Universidad Regional Amazónica Ikiam, Tena, Napo, Ecuador; Instituto de Ecología A.C, Xalapa, Mexico"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-45c80baa0880",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I3020668385",
+        "institution_name": "Instituto Federal Goiano",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Mexico\"",
+          "author country MX"
+        ],
+        "affiliation_examples": [
+          "Laboratory of Toxicology Applied to the Environment, Goiano Federal Institute, Urutaí, GO, Brazil",
+          "Post-Graduation Program in Biotechnology and Biodiversity, Federal University of Goiás, Goiânia, GO, Brazil",
+          "Post-Graduation Program in Conservation of Cerrado Natural Resources, Goiano Federal Institute, Urutaí, GO, Brazil"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ad6293b8c637",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I1281029379",
+        "institution_name": "International Atomic Energy Agency",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Mexico\"",
+          "author country MX"
+        ],
+        "affiliation_examples": [
+          "IAEA Environment Laboratoires, 4 Quai Antoine 1er B.P. 800, MC-98000, Monaco",
+          "Instituto Tecnológico de Toluca. Av. Tecnológico s/n. Colonia Agrícola Bellavista Metepec, México C. P. 52149",
+          "TECNM/Instituto Tecnológico de Toluca-DEPI. Av. Tecnológico s/n. Colonia Agrícola Bellavista Metepec, C. P. 52149, Mexico"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b6a856170804",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I4210104735",
+        "institution_name": "Sandia National Laboratories",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Mexico\""
+        ],
+        "affiliation_examples": [
+          "Advanced Materials Laboratory, Sandia National Laboratories, Albuquerque, New Mexico 87185, United States",
+          "Department of Environmental Systems Biology, Sandia National Laboratories, Albuqurque, New Mexico 87123, USA",
+          "Department of Materials Reliability, Sandia National Laboratories, Albuqurque, New Mexico 87123, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b763f0065e2b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I4210155898",
+        "institution_name": "National Interuniversity Consortium of Materials Science and Technology",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Mexico\"",
+          "author country MX"
+        ],
+        "affiliation_examples": [
+          "Department of Engineering \"Enzo Ferrari\", University of Modena and Reggio Emilia, Via P. Vivarelli 10/1, 41125 Modena, Italy;",
+          "National Interuniversity Consortium of Materials Science and Technology (INSTM), Via G. Giusti 9, Flor-ence 50121, Italy",
+          "Universidad Autónoma de Nuevo León, Facultad de Ciencias Químicas, Av. Universidad S/N Ciudad Uni-versitaria, San Nicolás de los Garza, Nuevo León, 66455, Mexic"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dd01cf46b57a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I4210165038",
+        "institution_name": "University of Chinese Academy of Sciences",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Mexico\"",
+          "author country MX"
+        ],
+        "affiliation_examples": [
+          "Center of Materials Science and Optoelectronics Engineering, University of Chinese Academy of Sciences, Beijing, 100049, China",
+          "Laboratory of Environmental Science and Technology, The Xinjiang Technical Institute of Physics and Chemistry, Key Laboratory of Functional Materials and Device",
+          "Tecnologico de Monterrey, Escuela de Ingeniería y Ciencias, Puebla, Mexico"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7fc143caedb9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I84218800",
+        "institution_name": "University of California, Davis",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Mexico\"",
+          "author country MX"
+        ],
+        "affiliation_examples": [
+          "Department of Civil & Environmental Engineering, University of California - Davis, Davis, CA, United States of America; Escuela de Ingeniería y Ciencias, Tecnol",
+          "Department of Civil & Environmental Engineering, University of California – Davis, Davis, CA, United States of America",
+          "Escuela de Ingeniería y Ciencias, Tecnologico de Monterrey, Campus Monterrey, Monterrey 64849, Nuevo León, Mexico"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8173dac30027",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I1343871089",
+        "institution_name": "Los Alamos National Laboratory",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Mexico\""
+        ],
+        "affiliation_examples": [
+          "Bioscience Division, Los Alamos National Laboratory, Los Alamos, New Mexico 87545, United States",
+          "Center for Biomolecular and Tissue Engineering, Duke University, Durham, North Carolina 27708, United States",
+          "Center for Integrated Nanotechnologies, Los Alamos National Laboratory, Los Alamos, NM, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-758a88520c79",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I163113649",
+        "institution_name": "Eastern New Mexico University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Mexico\""
+        ],
+        "affiliation_examples": [
+          "College of Environmental Science and Engineering, Central South University of Forestry and Technology, Changsha 410004, China",
+          "College of Environmental Science and Engineering, Central South University of Forestry and Technology, Changsha 410004, China; Department of Biology, Eastern Ne",
+          "Department of Biology, Eastern New Mexico University, NM 88130, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-be4d77900cb3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I207123951",
+        "institution_name": "New Mexico Institute of Mining and Technology",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Mexico\""
+        ],
+        "affiliation_examples": [
+          "Department of Biology, New Mexico Institute of Mining and Technology, Socorro, NM, 87801, USA",
+          "Department of Chemistry, New Mexico Institute of Mining and Technology, Socorro, NM 87801, USA",
+          "Department of Chemistry, New Mexico Institute of Mining and Technology, Socorro, NM 87801, United States"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2babb77f795c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I4210139941",
+        "institution_name": "IMDEA Water",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Mexico\"",
+          "author country MX"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f835a1e3fbe5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I80850581",
+        "institution_name": "Universidade Federal de Uberlândia",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Mexico\"",
+          "author country MX"
+        ],
+        "affiliation_examples": [
+          "Laboratory of Toxicology Applied to the Environment, Goiano Federal Institute, Urutaí, GO, Brazil",
+          "Post-Graduation Program in Biotechnology and Biodiversity, Federal University of Goiás, Goiânia, GO, Brazil",
+          "Post-Graduation Program in Conservation of Cerrado Natural Resources, Goiano Federal Institute, Urutaí, GO, Brazil"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4413fe4df5c3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I170897317",
+        "institution_name": "Duke University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Mexico\""
+        ],
+        "affiliation_examples": [
+          "Bioscience Division, Los Alamos National Laboratory, Los Alamos, New Mexico 87545, United States",
+          "Center for Biomolecular and Tissue Engineering, Duke University, Durham, North Carolina 27708, United States"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-556f432a2d0a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I204337017",
+        "institution_name": "Aarhus University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Mexico\"",
+          "author country MX"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-19c02c1c6ca3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I4210099840",
+        "institution_name": "Environnements et Paléoenvironnements Océaniques et Continentaux",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Mexico\"",
+          "author country MX"
+        ],
+        "affiliation_examples": [
+          "Facultad de Biologia, Universidad Autonoma de Sinaloa, Culiacan, Mexico",
+          "Univ. Bordeaux, CNRS, Bordeaux INP, EPOC, UMR 5805, 33600 Pessac, France",
+          "Universidad Autonoma de Sinaloa, Culiacan, Mexico"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0e62931acde3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I4210100463",
+        "institution_name": "SRM University, Andhra Pradesh",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Mexico\"",
+          "author country MX"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, School of Engineering and Sciences, SRM University AP, Amaravati, Guntur, Andhra Pradesh, India",
+          "Escuela de Ingeniería y Ciencias, Tecnologico de Monterrey, Campus Monterey, Monterrey, Nuevo Leon, Mexico"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ce8cc49fc761",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I63634437",
+        "institution_name": "Universidad Autónoma de Madrid",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Mexico\"",
+          "author country MX"
+        ],
+        "affiliation_examples": [
+          "Department of Applied Physical Chemistry , Faculty of Sciences , Autonomous University of Madrid , Francisco Tomás y Valiente 7 , C.P. 28049 , Madrid , Spain;",
+          "Department of Applied Physical Chemistry, Faculty of Sciences, Autonomous University of Madrid, Francisco Tomás y Valiente 7, 28049 Madrid, Spain",
+          "Department of Chemistry , University Center of Exact Sciences and Engineering (CUCEI) , University of Guadalajara . Marcelino García Barragán 1421 , Col. Olímpi"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-acca62c2d59c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I68106152",
+        "institution_name": "Universidade Federal de Goiás",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Mexico\"",
+          "author country MX"
+        ],
+        "affiliation_examples": [
+          "Laboratory of Toxicology Applied to the Environment, Goiano Federal Institute, Urutaí, GO, Brazil",
+          "Post-Graduation Program in Biotechnology and Biodiversity, Federal University of Goiás, Goiânia, GO, Brazil",
+          "Post-Graduation Program in Conservation of Cerrado Natural Resources, Goiano Federal Institute, Urutaí, GO, Brazil"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f1d69f5fdc7a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I99542240",
+        "institution_name": "Polish Academy of Sciences",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Mexico\"",
+          "author country MX"
+        ],
+        "affiliation_examples": [
+          "Departamento de Ingeniería Genética, Centro de Investigación y de Estudios Avanzados del Instituto Politécnico Nacional, Unidad Irapuato, Irapuato, Mexico",
+          "Institute of Biochemistry and Biophysics, Polish Academy of Sciences, Pawinskiego 5A, Warsaw, 02-106, Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-30595548709c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I119273862",
+        "institution_name": "Central South University of Forestry and Technology",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Mexico\""
+        ],
+        "affiliation_examples": [
+          "College of Environmental Science and Engineering, Central South University of Forestry and Technology, Changsha 410004, China",
+          "College of Environmental Science and Engineering, Central South University of Forestry and Technology, Changsha 410004, China; Department of Biology, Eastern Ne",
+          "Department of Biology, Eastern New Mexico University, NM 88130, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8a2ca71a60a1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I121748325",
+        "institution_name": "Universidad Complutense de Madrid",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Mexico\"",
+          "author country MX"
+        ],
+        "affiliation_examples": [
+          "Catalysis and Separation Processes Group, Chemical Engineering and Materials Department, Faculty of Chemistry, Complutense University, Avda. Complutense, s/n, 2",
+          "Tecnologico de Monterrey, Escuela de Ingeniería y Ciencias, Puebla, Mexico"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6e2c810b7acf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I124104796",
+        "institution_name": "Marine Mammal Center",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Mexico\""
+        ],
+        "affiliation_examples": [
+          "Cientinela del Mar A.C., Las Americas 137, La Paz, Baja California Sur, 23090 Mexico",
+          "The Marine Mammal Center, 2000 Bunker Road, Sausalito, California, 94965 U.S.A"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b8971b70e667",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I218553996",
+        "institution_name": "Universidad de Sucre",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Mexico\"",
+          "author country MX"
+        ],
+        "affiliation_examples": [
+          "Facultad de Ingeniería, Universidad de Sucre, Sincelejo, 700001, Colombia; Wetlands and Environmental Sustainability Laboratory, Division of Graduate Studies an",
+          "Faculty of Engineering, Universidad de Sucre, Carrera 28 No. 5-267, Sincelejo 700001, Sucre, Colombia",
+          "Faculty of Engineering, Universidad de Sucre, Sincelejo 700001, Colombia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fb50729ba3c5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I4076070",
+        "institution_name": "Bharathidasan University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Mexico\"",
+          "author country MX"
+        ],
+        "affiliation_examples": [
+          "Department of Marine Sciences, Bharathidasan University, Tiruchirapalli, 620024, Tamil Nadu, India",
+          "Unidad de Procesos Oceánicos y Costeros, Instituto de Ciencias del Mar y Limnología, Universidad Nacional Autónoma de México, Ciudad Universitaria, Ciudad de Mé"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-520195776cab",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I4210160189",
+        "institution_name": "Institut Polytechnique de Bordeaux",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Mexico\"",
+          "author country MX"
+        ],
+        "affiliation_examples": [
+          "Univ. Bordeaux, CNRS, Bordeaux INP, EPOC, UMR 5805, 33600 Pessac, France",
+          "Universidad Autonoma de Sinaloa, Culiacan, Mexico",
+          "University of Sinaloa, Culiacan, Mexico"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-91b4cf705495",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I4390039284",
+        "institution_name": "UNM Comprehensive Cancer Center",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Mexico\""
+        ],
+        "affiliation_examples": [
+          "Comprehensive Cancer Center, University of New Mexico Health Sciences, Albuquerque, NM 87131, USA",
+          "Department of Internal Medicine, Biostatistics Shared Resource of UNM Comprehensive Cancer Center, University of New Mexico , Albuquerque, NM 87106, United Stat",
+          "Department of Internal Medicine, Biostatistics Shared Resource of UNM Comprehensive Cancer Center, University of New Mexico , Albuquerque, New Mexico 87106, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a3bda7696f1d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I59270414",
+        "institution_name": "Indian Institute of Science Bangalore",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Mexico\"",
+          "author country MX"
+        ],
+        "affiliation_examples": [
+          "Interdisciplinary Centre for Water Research (ICWaR), Indian Institute of Science, Bangalore, 560012, India",
+          "Tecnologico de Monterrey, Escuela de Ingeniería y Ciencias, Puebla, Mexico"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-71c8efeee177",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I69094615",
+        "institution_name": "Universidad San Francisco de Quito",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Mexico\"",
+          "author country MX"
+        ],
+        "affiliation_examples": [
+          "Instituto Politécnico Nacional, Centro Interdisciplinario de Ciencias Marinas, La Paz, Baja California Sur, Mexico; Universidad San Francisco de Quito, Galapago"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-aa1c9e677c45",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I82952536",
+        "institution_name": "King Khalid University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Mexico\"",
+          "author country MX"
+        ],
+        "affiliation_examples": [
+          "Civil EngineeringDepartment, College of Engineering, King Khalid University, Abha 61421, Saudi Arabia",
+          "Tecnologico de Monterrey, Escuela de Ingeniería y Ciencias, Puebla, Mexico"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3fa8e37b4179",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I95457486",
+        "institution_name": "University of California, Berkeley",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Mexico\""
+        ],
+        "affiliation_examples": [
+          "Department of Materials Science and Engineering, University of California, Berkeley, California 94720",
+          "Sandia Laboratories, Albuquerque, New Mexico 87185"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3bc7c4f15e97",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I110166357",
+        "institution_name": "University of Delhi",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Mexico\""
+        ],
+        "affiliation_examples": [
+          "Associate Professor, Department of Botany, Kirori Mal College, University of Delhi, Delhi-110007, India",
+          "North America represent Canada USA Mexico"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d2340fc98227",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I123044942",
+        "institution_name": "Universitat Autònoma de Barcelona",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Mexico\"",
+          "author country MX"
+        ],
+        "affiliation_examples": [
+          "Insitut de Ciència i Tecnologia Ambientals, Universitat Autònoma de Barcelona, 08193 Bellaterra, Spain",
+          "Instituto de Ciencias del Mar y Limnología, Universidad Nacional Autónoma de México, Ciudad Universitaria, 04510 México City, Mexico"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-144e6950a3f9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I15057530",
+        "institution_name": "Université de Bordeaux",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Mexico\"",
+          "author country MX"
+        ],
+        "affiliation_examples": [
+          "Facultad de Biologia, Universidad Autonoma de Sinaloa, Culiacan, Mexico",
+          "Univ. Bordeaux, CNRS, Bordeaux INP, EPOC, UMR 5805, 33600 Pessac, France",
+          "Universidad Autonoma de Sinaloa, Culiacan, Mexico"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1cd8218eee54",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I173304897",
+        "institution_name": "Universidad de Granada",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Mexico\"",
+          "author country MX"
+        ],
+        "affiliation_examples": [
+          "Centro de Investigacion y Estudios de Posgrado, Facultad de Ciencias Quimicas, Universidad Autonoma de San Luis Potosi, Av. Dr. M. Nava No. 6, San Luis Potosi,",
+          "Inorganic Chemistry Department, Science Faculty, Granada University, 18071-Granada, Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8e56a66ed1ad",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I219193219",
+        "institution_name": "Purdue University West Lafayette",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Mexico\"",
+          "author country MX"
+        ],
+        "affiliation_examples": [
+          "Centro de Ingeniería y Desarrollo Industrial , Av. Playa Pie de la Cuesta 702, Santiago de Querétaro, Querétaro, Mexico, 76125",
+          "Centro de Ingeniería y Desarrollo Industrial, Av. Playa Pie de la Cuesta 702, 76125 Santiago de Querétaro, Querétaro, Mexico",
+          "Davidson School of Chemical Engineering, Purdue University, 480 W Stadium Avenue, 47907 West Lafayette, Indiana, United States"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-813446044d61",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I4210086410",
+        "institution_name": "Universidad Bernardo O'Higgins",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Mexico\"",
+          "author country MX"
+        ],
+        "affiliation_examples": [
+          "Centro de Investigación en Recursos Naturales y Sustentabilidad, Universidad Bernardo O’ Higgins, Fabrica 1990, Segundo Piso, Santiago, Chile",
+          "Facultad de Ciencias Químicas, Universidad de Colima, Coquimatlán, Colima, 28400, Mexico"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-280c13175a41",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I4210110009",
+        "institution_name": "Biologie des Organismes et Écosystèmes Aquatiques",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Mexico\"",
+          "author country MX"
+        ],
+        "affiliation_examples": [
+          "CINVESTAV IPN Unidad Mérida. km. 6 Antigua Carretera a Progreso Cordemex, CP 97310 Mérida, Yucatán, Mexico",
+          "CINVESTAV IPN Unidad Mérida. km. 6 Antigua Carretera a Progreso Cordemex, CP 97310 Mérida, Yucatán, Mexico; Université des Antilles, UMR BOREA, Laboratoire d'Ex",
+          "Université des Antilles, UMR BOREA, Laboratoire d'Excellence \"CORAIL\", BP 592, 97159 Pointe-à-Pitre, Guadeloupe"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4fee24d74b0e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I4405269405",
+        "institution_name": "Galapagos Science Center",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Mexico\"",
+          "author country MX"
+        ],
+        "affiliation_examples": [
+          "Instituto Politécnico Nacional, Centro Interdisciplinario de Ciencias Marinas, La Paz, Baja California Sur, Mexico; Universidad San Francisco de Quito, Galapago"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-21b6acdb0321",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I52585520",
+        "institution_name": "Université des Antilles",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Mexico\"",
+          "author country MX"
+        ],
+        "affiliation_examples": [
+          "CINVESTAV IPN Unidad Mérida. km. 6 Antigua Carretera a Progreso Cordemex, CP 97310 Mérida, Yucatán, Mexico",
+          "CINVESTAV IPN Unidad Mérida. km. 6 Antigua Carretera a Progreso Cordemex, CP 97310 Mérida, Yucatán, Mexico; Université des Antilles, UMR BOREA, Laboratoire d'Ex",
+          "Recursos del Mar, Cinvestav IPN Mérida, Antigua Carretera a Progreso Km. 6, 97310 Mérida, Yucatan, Mexico"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6e028d523d5d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I60587646",
+        "institution_name": "Brno University of Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Mexico\"",
+          "author country MX"
+        ],
+        "affiliation_examples": [
+          "Sustainable Process Integration Laboratory, SPIL, NETME Centre, Faculty of Mechanical Engineering, Brno University of Technology, VUT Brno, Technická 2896/2, 61",
+          "Tecnologico de Monterrey, Escuela de Ingeniería y Ciencias, Puebla, Mexico"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f1da6aabb552",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I6750721",
+        "institution_name": "University of Montana",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Mexico\"",
+          "author country MX"
+        ],
+        "affiliation_examples": [
+          "College of Health, The University of Montana, Missoula, MT, United States",
+          "Universidad del Valle de México, Mexico City, Mexico"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-940cd167c486",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I76198965",
+        "institution_name": "Friedrich Schiller University Jena",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Mexico\"",
+          "author country MX"
+        ],
+        "affiliation_examples": [
+          "Centro de Investigación en Química Aplicada (CIQA), Department of Macromolecular Chemistry and Nanomaterials, Enrique Reyna H. 140, 25100 Saltillo, Mexico",
+          "Laboratory of Organic and Macromolecular Chemistry (IOMC), Friedrich Schiller University Jena, Humboldtstrasse 10, 07743 Jena, Germany"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5cebf0981848",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I82284825",
+        "institution_name": "Cranfield University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Mexico\"",
+          "author country MX"
+        ],
+        "affiliation_examples": [
+          "Cranfield University, Magan Centre of Applied Mycology, Cranfield MK43 0AL, UK",
+          "Tecnologico de Monterrey, Institute of Advanced Materials for Sustainable Manufacturing, Monterrey, 64849, Mexico",
+          "Tecnologico de Monterrey, School of Engineering and Sciences, Monterrey, 64849, Mexico"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e04e0d82dd98",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I82951845",
+        "institution_name": "RMIT University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Mexico\"",
+          "author country MX"
+        ],
+        "affiliation_examples": [
+          "Canada Argentina Brazil Chile Colombia Peru Atlantic Ocean USA South Africa Japan Italy Australia Spain Portugal Croatia Slovenia",
+          "Global Artificial Mussel Pollution Watch Program, Australia",
+          "Nigeria Moorea Hawaii Rapa Nui Ecuador Galapagos Ethiopia Tanzania Tunisia Iran Antarctic Ocean France Belgium Poland Saudi Arabia Sweden Thailand Fiji Vanuatu"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f78b06a382c3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I84884186",
+        "institution_name": "Newcastle University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Mexico\"",
+          "author country MX"
+        ],
+        "affiliation_examples": [
+          "Departamento de Física Aplicada, Merida, Mexico",
+          "Instituto Politécnico Nacional, Merida, Mexico",
+          "Newcastle University, Newcastle upon Tyne, U.K"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f737948ac9a4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I95013407",
+        "institution_name": "Universidad Pablo de Olavide",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Mexico\"",
+          "author country MX"
+        ],
+        "affiliation_examples": [
+          "Center for Nanoscience and Sustainable Technologies (CNATS), Departamento de Sistemas Físicos, Químicos y Naturales, Sevilla, Spain",
+          "Departamento de Física Aplicada, Merida, Mexico",
+          "Instituto Politécnico Nacional, Merida, Mexico"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8f4db10cebe9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I115253235",
+        "institution_name": "Federico Villarreal National University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mexico\"",
+          "author country MX"
+        ],
+        "affiliation_examples": [
+          "Consejo Nacional de Ciencia y Tecnología (CONACYT), Mexico",
+          "Grupo de Investigación en Sostenibilidad Ambiental (GISA), Escuela Universitaria de Posgrado, Universidad Nacional Federico Villarreal, Lima, Peru",
+          "Grupo de investigación One Health-Una Salud, Universidad Ricardo Palma, Lima, Peru"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a3c5c381f5bf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I130828816",
+        "institution_name": "University of Leeds",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mexico\"",
+          "author country MX"
+        ],
+        "affiliation_examples": [
+          "Universidad Anáhuac, Mexico, México",
+          "University of Leeds, Leeds, UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-862a9ecb98a4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I1313416372",
+        "institution_name": "US Forest Service",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mexico\""
+        ],
+        "affiliation_examples": [
+          "USDA Forest Service, Rocky Mountain Research Station, Albuquerque, NM; Biology Department, University of New Mexico, Albuquerque, NM (GMJ);"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e5fff4938304",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I134085113",
+        "institution_name": "King Fahd University of Petroleum and Minerals",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mexico\"",
+          "author country MX"
+        ],
+        "affiliation_examples": [
+          "Interdisciplinary Research Center for Membranes and Water Security (IRC-MWS), King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia",
+          "Tecnologico de Monterrey, Escuela de Ingeniería y Ciencias, Puebla, Mexico"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-268f63e239aa",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I152031979",
+        "institution_name": "Nanjing Normal University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mexico\"",
+          "author country MX"
+        ],
+        "affiliation_examples": [
+          "Faculty of Chemical Sciences and Engineering, Autonomous University of Baja California, 22424, Tijuana, BC, Mexico",
+          "School of Chemistry and Materials Science, Nanjing Normal University, Nanjing 210023, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5f1bc7558250",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I166337079",
+        "institution_name": "Queen Mary University of London",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mexico\"",
+          "author country MX"
+        ],
+        "affiliation_examples": [
+          "Centro de Investigación en Materiales Avanzados (CIMAV), Laboratorio Nacional de Nanotecnología , Chihuahua, Chih. , Mexico",
+          "Queen Mary University of London, School of Engineering and Material Science , London, England , UK"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9978018f560e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I170201317",
+        "institution_name": "University of Pittsburgh",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mexico\""
+        ],
+        "affiliation_examples": [
+          "Department of Pharmaceutical Sciences, College of Pharmacy, University of New Mexico Health Sciences, Albuquerque, NM, USA",
+          "Department of Pharmaceutical Sciences, College of Pharmacy, University of New Mexico Health Sciences, Albuquerque, New Mexico, USA",
+          "University of Pittsburgh, Pittsburgh, PA, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-97561a9bcf19",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I183898223",
+        "institution_name": "International Hellenic University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mexico\"",
+          "author country MX"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, International Hellenic University, Kavala, Greece",
+          "Tecnologico de Monterrey, Escuela de Ingeniería y Ciencias, Puebla, Mexico"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fbd1ffabdfa7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I197347611",
+        "institution_name": "Korea University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mexico\"",
+          "author country MX"
+        ],
+        "affiliation_examples": [
+          "Department of Medicine, College of Medicine, Korea University, Seoul 02841, Republic of Korea; Centro de Estudios Tecnológicos y Universitarios del Golfo, Centr"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-45f7254bd925",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I25217355",
+        "institution_name": "University of Pavia",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mexico\"",
+          "author country MX"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Physical Chemistry Section, University of Pavia and C.S.G.I. (Consorzio Interuniversitario per Lo Sviluppo dei Sistemi a Grande Interfa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8c07f9c15b58",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I2799360972",
+        "institution_name": "Hitit Üniversitesi",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mexico\"",
+          "author country MX"
+        ],
+        "affiliation_examples": [
+          "Department of Food Engineering, Faculty of Engineering, Hitit University, Corum 19030, Turkey",
+          "Tecnologico de Monterrey, Escuela de Ingeniería y Ciencias, Puebla, Mexico"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7d82bef7105e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I2800795503",
+        "institution_name": "Helmholtz-Zentrum Berlin für Materialien und Energie",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mexico\"",
+          "author country MX"
+        ],
+        "affiliation_examples": [
+          "Department Interface Design, Helmholtz-Zentrum Berlin Fur Materialien und Energie GmbH (HZB), Berlin 12489, Germany",
+          "Department of Engineering “Enzo Ferrari”, University of Modena and Reggio Emilia, Via Vivarelli 10, Modena, 41125, Italy",
+          "Universidad Autónoma de Nuevo León (UANL) Facultad de Ciencias Químicas, Ave. Universidad S/N, Cd. Universitaria, San Nicolás de los Garza N.L. C.P. 66455, Mexi"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bfb450d64746",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I4210089892",
+        "institution_name": "National Institute of Ecology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mexico\""
+        ],
+        "affiliation_examples": [
+          "National Institute of Ecology, Periferico Sur 5000-tercer piso, Mexico City, 04530, Mexico"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d7d79857663c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I4210098328",
+        "institution_name": "Consorzio Interuniversitario per lo Sviluppo dei Sistemi a Grande Interfase",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mexico\"",
+          "author country MX"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Physical Chemistry Section, University of Pavia and C.S.G.I. (Consorzio Interuniversitario per Lo Sviluppo dei Sistemi a Grande Interfa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dce236ab7e5d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I4210106108",
+        "institution_name": "Xinjiang Technical Institute of Physics & Chemistry",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mexico\"",
+          "author country MX"
+        ],
+        "affiliation_examples": [
+          "Center of Materials Science and Optoelectronics Engineering, University of Chinese Academy of Sciences, Beijing, 100049, China",
+          "Laboratory of Environmental Science and Technology, The Xinjiang Technical Institute of Physics and Chemistry, Key Laboratory of Functional Materials and Device",
+          "Tecnologico de Monterrey, Escuela de Ingeniería y Ciencias, Puebla, Mexico"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8eb304ce2886",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I4210106404",
+        "institution_name": "Universidad Laica Eloy Alfaro de Manabí",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mexico\"",
+          "author country MX"
+        ],
+        "affiliation_examples": [
+          "Departamento Central de Investigación, ULEAM, Circunvalación and Calle 12, Vía San Mateo, Manta 130212, Manabí, Ecuador",
+          "Instituto de Ciencias Marinas y Pesquerías, Universidad Veracruzana, Hidalgo 617, Río Jamapa, Boca del Río 94290, Veracruz, Mexico"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-db662f7c1320",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I4210120426",
+        "institution_name": "Universidad Ricardo Palma",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mexico\"",
+          "author country MX"
+        ],
+        "affiliation_examples": [
+          "Consejo Nacional de Ciencia y Tecnología (CONACYT), Mexico",
+          "Grupo de Investigación en Sostenibilidad Ambiental (GISA), Escuela Universitaria de Posgrado, Universidad Nacional Federico Villarreal, Lima, Peru",
+          "Grupo de investigación One Health-Una Salud, Universidad Ricardo Palma, Lima, Peru"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d07d6c3a16dd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I4210127218",
+        "institution_name": "Center for Integrated Nanotechnologies",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mexico\""
+        ],
+        "affiliation_examples": [
+          "Center for Integrated Nanotechnologies, Los Alamos National Laboratory, Los Alamos, NM, USA",
+          "Center for Integrated Nanotechnologies, Los Alamos National Laboratory, Los Alamos, New Mexico, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a9526a5bd7e8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I4210128244",
+        "institution_name": "Institute of Biochemistry and Biophysics, Polish Academy of Sciences",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mexico\"",
+          "author country MX"
+        ],
+        "affiliation_examples": [
+          "Departamento de Ingeniería Genética, Centro de Investigación y de Estudios Avanzados del Instituto Politécnico Nacional, Unidad Irapuato, Irapuato, Mexico",
+          "Institute of Biochemistry and Biophysics, Polish Academy of Sciences, Pawinskiego 5A, Warsaw, 02-106, Poland"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5360c67e6171",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I4210139126",
+        "institution_name": "University of Science and Technology of Mazandaran",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mexico\"",
+          "author country MX"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, University of Science and Technology of Mazandaran, P.O. Box 48518-78195, Behshahr, Iran",
+          "Tecnologico de Monterrey, Escuela de Ingenieríay Ciencias, Puebla, Mexico"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0600d492cbde",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I4210140135",
+        "institution_name": "Rocky Mountain Research Station",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mexico\""
+        ],
+        "affiliation_examples": [
+          "USDA Forest Service, Rocky Mountain Research Station, Albuquerque, NM; Biology Department, University of New Mexico, Albuquerque, NM (GMJ);"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-feba947abe31",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I4387155612",
+        "institution_name": "Centro Nacional de Alta Tecnología",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mexico\"",
+          "author country MX"
+        ],
+        "affiliation_examples": [
+          "National Laboratory of Nanotechnology, National Center of High Technology, San Jose, Costa Rica",
+          "Tecnologico de Monterrey, Escuela de Ingeniería y Ciencias, Puebla, Mexico"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ec8b4346b954",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I4403928401",
+        "institution_name": "Gulf of America Coastal Ocean Observing System",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mexico\""
+        ],
+        "affiliation_examples": [
+          "Gulf of Mexico Coastal Ocean Observing System, Texas A&M University, College Station, TX, United States"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cb7fcfa9f0fb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I4405269270",
+        "institution_name": "Aarhus Institute of Advanced Studies",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mexico\"",
+          "author country MX"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-120f3a5cb22b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I74994324",
+        "institution_name": "Archer Daniels Midland (United States)",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mexico\"",
+          "author country MX"
+        ],
+        "affiliation_examples": [
+          "Research Division, James R. Randall Research Center, Archer Daniels Midland (ADM) Company, Decatur, IL, 62521, USA",
+          "Tecnologico de Monterrey, Escuela de Ingeniería y Ciencias, Puebla, Mexico"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f3ddf3d85ea3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I865572129",
+        "institution_name": "Adama Science and Technology University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mexico\"",
+          "author country MX"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical Engineering, School of Mechanical, Chemical and Materials Engineering, Adama Science and Technology University, Adama - 1888, Ethiopia",
+          "Tecnologico de Monterrey, Escuela de Ingeniería y Ciencias, Puebla, Mexico"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e976ca844d62",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I88155538",
+        "institution_name": "Universidad de Navarra",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Mexico\"",
+          "author country MX"
+        ],
+        "affiliation_examples": [
+          "School of Chemistry, National Autonomous University of México, 04510, Mexico City, Mexico",
+          "University of Navarra, BIOMA Institute for Biodiversity and the Environment, Irunlarrea 1, 31008, Pamplona, Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f60803131707",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I134820265",
+        "institution_name": "Consejo Superior de Investigaciones Científicas",
+        "works": 17,
+        "signals": [
+          "author country MX"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-707b0fc0a85b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I136199984",
+        "institution_name": "Harvard University",
+        "works": 7,
+        "signals": [
+          "author country MX"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-75190f652eec",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I168635309",
+        "institution_name": "University of Calgary",
+        "works": 5,
+        "signals": [
+          "author country MX"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a55cef362fe5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I4210112678",
+        "institution_name": "Universidad de la Costa",
+        "works": 4,
+        "signals": [
+          "author country MX"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f6be5f34449b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I8833935",
+        "institution_name": "Universidad de León",
+        "works": 4,
+        "signals": [
+          "author country MX"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4364f0c6bad0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I1283280774",
+        "institution_name": "Brigham and Women's Hospital",
+        "works": 3,
+        "signals": [
+          "author country MX"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-061d860f0b0f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I129902397",
+        "institution_name": "Dalhousie University",
+        "works": 3,
+        "signals": [
+          "author country MX"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8fceabee04ed",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I222202552",
+        "institution_name": "Universidad Pedagógica y Tecnológica de Colombia",
+        "works": 3,
+        "signals": [
+          "author country MX"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ffd3a4b45ac3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I274899335",
+        "institution_name": "Universidad del Atlántico",
+        "works": 3,
+        "signals": [
+          "author country MX"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0814c533255c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I155381812",
+        "institution_name": "University of Trás-os-Montes and Alto Douro",
+        "works": 2,
+        "signals": [
+          "author country MX"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bd2dd8673826",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I205783295",
+        "institution_name": "Cornell University",
+        "works": 2,
+        "signals": [
+          "author country MX"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a60624bd60a4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I4387153357",
+        "institution_name": "Cornell Lab of Ornithology",
+        "works": 2,
+        "signals": [
+          "author country MX"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-df27c6864a23",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I47726972",
+        "institution_name": "Universidad Autónoma de Occidente",
+        "works": 2,
+        "signals": [
+          "author country MX"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ed5d4afda23f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I63966007",
+        "institution_name": "Massachusetts Institute of Technology",
+        "works": 2,
+        "signals": [
+          "author country MX"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-41d802c7d216",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I157536573",
+        "institution_name": "Institut Pasteur",
+        "works": 1,
+        "signals": [
+          "author country MX"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c5f1e08aca7c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I32725510",
+        "institution_name": "Universidade Federal de Mato Grosso",
+        "works": 1,
+        "signals": [
+          "author country MX"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-446864451ee3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I4210109820",
+        "institution_name": "Instituto de Ciencias Agrarias",
+        "works": 1,
+        "signals": [
+          "author country MX"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dd6897512a17",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I4210121509",
+        "institution_name": "Institute of Mechanical Engineering and Industrial Mangement",
+        "works": 1,
+        "signals": [
+          "author country MX"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4c70340c6441",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I4210165745",
+        "institution_name": "Universidad Nacional de Moquegua",
+        "works": 1,
+        "signals": [
+          "author country MX"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5547e1511b3e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I4405288333",
+        "institution_name": "Snyder Institute for Chronic Diseases",
+        "works": 1,
+        "signals": [
+          "author country MX"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8b15c601bba9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Mexico?",
+      "evidence": {
+        "institution_id": "I54939947",
+        "institution_name": "Manomet Conservation Sciences",
+        "works": 1,
+        "signals": [
+          "author country MX"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4d9bca77df0e",
+      "kind": "institution_type",
+      "question": "Is this institution's type right?",
+      "evidence": {
+        "institution_id": "I147482076",
+        "institution_name": "Institute for Scientific and Technological Research",
+        "works": 30
+      },
+      "current_value": "other",
+      "options": [
+        "education",
+        "government",
+        "nonprofit",
+        "facility",
+        "company",
+        "healthcare",
+        "archive",
+        "other",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5e895da2f0a7",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W1489009810",
+        "title": "Mejoramiento del proceso de fabricación de envases para productos médicos en una empresa de la ciudad de Cali",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b399edf30217",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W1603719533",
+        "title": "HIDRODYNAMICS AND OPERATIONAL PARAMETERS OF A CONTINUOUS MULTISTAGE VERTICAL FLUIDIZED BED SYSTEM",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c1a262ef64b3",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2604206563",
+        "title": "EVALUATION OF POLYHYDROXYALKANOATES PRODUCING BACTERIA ISOLATED FROM SOILS WITH WASTES OF Cocos nucifera",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-054f3f5d0f30",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2772436168",
+        "title": "MONITOREO DE UNA ESTACIÓN DE TRATAMIENTO DE EFLUENTES PROVENIENTE DE UNA EMPRESA DE RECICLAJE DE PLÁSTICO DEL MUNICIPIO DE CAÇADOR, SANTA CATARINA, BRASIL",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-836c32893f6f",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W2967610507",
+        "title": "DESCRIPCIÓN DEL DESARROLLO MORFOGÉNICO DE LOS PRÓTALOS Y ESPORÓFITOS JOVENES DE Pteris quadriaurita RETZ. (PTERIDACEAE-POLYPODIIDAE) EN TRES SOPORTES NATURALES",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c5fe8aeb4a23",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3003817176",
+        "title": "METHOD FOR QUANTIFYING AND CHARACTERIZATION OF MICROPLASTICS IN SAND BEACHES",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0ed43aed54f4",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3021668122",
+        "title": "Scientific Cooperation in the Caribbean",
+        "language": "fr"
+      },
+      "current_value": "language fr",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-94e8419342dd",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3046078937",
+        "title": "Extrusion parameters to produce a PLA-starch derived thermoplastic polymer",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ca4ab43b47ae",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3183195640",
+        "title": "La tributación de los envases de plástico no reutilizables. La relación entre la protección ambiental en la Constitución española de 1978, la economía circular y la fiscalidad = The taxation of non-reusable plastic packaging. The relationship between environmental protection in the 1978 Spanish Constitution, the circular economy and taxation",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a345825c570d",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3187568687",
+        "title": "Reconversión y reutilización de cajas de alojamiento de polisulfonato para establecer un programa de enriquecimiento ambiental de ratones",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-721cbf776a08",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3199347561",
+        "title": "TRANSFERECIA DE CALOR EN EL CONCRETO REFORZADO CON FIBRAS RECICLADAS PLÁSTICAS (HEAT TRANSFER IN CONCRETE REINFORCED WITH RECYCLED PLASTIC FIBERS)",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-eb092a30c6da",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3208308879",
+        "title": "La intrusión de Gaia: claves modestas para pensar la catástrofe",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b5d9737c795c",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4283264055",
+        "title": "Revisión de métodos de muestreo, detección, caracterización de microplásticos y control de calidad en columna de agua y sedimentos",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c5f3a2126111",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4293188093",
+        "title": "Propuesta metodológica para la evaluación de la toxicidad de microplásticos en ambientes acuáticos",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2b38fd838725",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4315695423",
+        "title": "EFECTOS CELULARES DE LA EXPOSICIÓN A MICROPARTÍCULAS PLÁSTICAS EN ORGANISMOS ACUÁTICOS",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-20acf4418148",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4362445661",
+        "title": "Fuentes de carbono económicas para la producción de bioplásticos bacterianos",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-74d4548e1f85",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4383163376",
+        "title": "Descripción e ilustración del desarrollo morfogénico de los gametófitos y esporófitos jóvenes de Asplenium blepharophorum bertol. (Aspleniaceae-Polypodiidae) en tres sustratos naturales",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c9bbfae2fdc3",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4391799468",
+        "title": "MICROPLÁSTICOS EN LA MESA: EL IMPACTO DE LA CONTAMINACIÓN EN NUESTROS ALIMENTOS",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4b6cd5e4893a",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4394965842",
+        "title": "Contaminación por microplásticos en peces marinos de importancia comercial del Norte de Sinaloa, México",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-16e58e891b64",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4400729519",
+        "title": "¿Conoces las secuelas ambientales de la COVID-19?: microplásticos y su repercusión en el medio marino y la salud",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4846e478c7cf",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4402558467",
+        "title": "Sustitución Sostenible del Tablero de MDF-Melamina en Mesas Binarias Desechadas en Instituciones de Educación Superior",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d323738fb245",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4405294147",
+        "title": "Red de investigación en Iberoamérica para el tratamiento de los residuos plásticos y descontaminación de ríos y mares",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bcf0dd26c5ac",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4405820943",
+        "title": "EFICACIA DE TRES DISEÑOS DE OVITRAMPAS PARA EL CONTROL VECTORIAL DE Aedes aegypti (DÍPTERA-CULICIDAE)",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6ab06770f0b8",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4405821020",
+        "title": "Estrategias para la difusión del Camino Real de Tierra Adentro en Zacatecas",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d71186812d5a",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4408758807",
+        "title": "Aplicación de película comestible a base de proteína-pectina para prolongar la vida en anaquel en arándanos",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9e0637c45b87",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4414831463",
+        "title": "El Macroplásticos como vectores de elementos potencialmente tóxicos en suelos",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-700e5cc62d9d",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4414870075",
+        "title": "Nanocelulosa de agaves: redescubriendo el valor de las plantas ancestrales mexicanas, más allá del tequila y mezcal",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1e0d67041b1f",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4416955218",
+        "title": "Microplásticos en el aire y el mar: Evidencia desde los puertos de México",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3ca2565f1d1f",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4417206979",
+        "title": "Desarrollo de un proceso metodológico para la sostenibilidad en carreteras: Incorporación de residuos plásticos en pavimentos",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9fb0e0689075",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7103902944",
+        "title": "Microplásticos y su potencial efecto en la salud pública",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3560a213db3e",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7106333209",
+        "title": "La espiral tóxica de la contaminación plástica",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b0ff1a37392e",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7114927229",
+        "title": "Percepción de pescadores sobre el riesgo de contaminación plástica en el lago de Chapala, México",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-aa54d006dc20",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7134062368",
+        "title": "Plasticultura en México: Impactos Ambientales y Desafíos para la Sostenibilidad",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-90ddfc1c739d",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7147205194",
+        "title": "La acción frente a los impactos de la contaminación por plásticos: desafíos y contradicciones de la economía circular y otras estrategias",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7adaa58785b4",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7164833307",
+        "title": "Gobernanza y responsabilidad compartida sobre la contaminación plástica en México: análisis de tres sectores sociales",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dc943c4c712b",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7165119762",
+        "title": "Economía Social y el Progreso Invisible",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d10f7214f818",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7166871322",
+        "title": "Plásticos invisibles, riesgos reales: una amenaza para la salud humana",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-09da2cce12fe",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7167416641",
+        "title": "Eliminación de microplásticos provenientes de aguas grises por método de electrocoagulación",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-15851497df8a",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7167423432",
+        "title": "Microplásticos: La amenaza invisible que nos rodea",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6050f5ac57d5",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7169652541",
+        "title": "Regulación Textil y Biología Sintética: Impulsores del Desarrollo Económico y Conservación de la Biodiversidad en México",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-17a318727b02",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7204110066",
+        "title": "Detección y cuantificación de microplásticos en la planta de tratamiento de agua residual “Alseseca-sur” en la ciudad de Puebla-México",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-56419507de1a",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7204771455",
+        "title": "DESARROLLO DE UNA PASTILLA EFERVESCENTE BIODEGRADABLE PARA LIMPIEZA DOMÉSTICA SOSTENIBLE",
+        "language": "pt"
+      },
+      "current_value": "language pt",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b425a8a519ef",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7213547430",
+        "title": "Microplásticos derivados de bioplásticos: implicaciones ambientales y desafíos para su gestión sostenible. Una revisión narrativa",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c65f7c4a82a4",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7215275049",
+        "title": "Contaminación ambiental por el desgaste de neumáticos: un problema químico invisible",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-dbe8f1ee479b",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7216707123",
+        "title": "A manera de editorial No. 25",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b9120801e0a9",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7219998732",
+        "title": "Una breve revisión sobre los microplásticos en los ecosistemas acuáticos.",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8ede6b471570",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7220285483",
+        "title": "Desarrollo y optimización de películas comestibles de almidón de maíz incorporando aceite esencial de citronela y nanopartículas de calcioalmidón de maíz incorporando aceite esencial de citronela y nanopartículas de calcio",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bb85face5bab",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7220288361",
+        "title": "Efectos de la presencia de plásticos en el medio marino.",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-37542e20c367",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7220765890",
+        "title": "¿Qué nos dicen los moluscos bivalvos sobre la contaminación marina?",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2573fbf81388",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7225704532",
+        "title": "Contaminación plástica en la hidroponía: un desafío emergente para la producción agrícola sostenible",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1561a4f5000e",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7237305676",
+        "title": "Microplastics in the environment: a review of their identification using artificial intelligence",
+        "language": "es"
+      },
+      "current_value": "language es",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

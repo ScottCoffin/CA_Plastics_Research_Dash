@@ -1,0 +1,185 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T03:14:54Z",
+  "region": "guinea",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 7,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 7,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-32ad73634479",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Guinea?",
+      "evidence": {
+        "institution_id": "I48615539",
+        "institution_name": "Université Félix Houphouët-Boigny",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Guinea\""
+        ],
+        "affiliation_examples": [
+          "Université Félix Houphouët-Boigny, Guinea"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0bfe899febcb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Guinea?",
+      "evidence": {
+        "institution_id": "I11855966",
+        "institution_name": "Diponegoro University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Guinea\""
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Engineering, Faculty of Engineering, Universitas Diponegoro, 50275 Semarang, Indonesia",
+          "Gulf of Guinea Marine Sediment"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-69b1f8b4d19b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Guinea?",
+      "evidence": {
+        "institution_id": "I119444370",
+        "institution_name": "Papua New Guinea University of Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Guinea\""
+        ],
+        "affiliation_examples": [
+          "Department of Mechanical Engineering, PNG University of Technology, Lae, Morobe, Papua New Guinea"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2a7f1982edb5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Guinea?",
+      "evidence": {
+        "institution_id": "I4210119417",
+        "institution_name": "Université d'Abomey-Calavi",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Guinea\""
+        ],
+        "affiliation_examples": [
+          "Institut Supérieur des Mines et Géologie de Boké, B.P. 84, Boké, Guinée, Republic of Guinea",
+          "Laboratoire Kaba de Recherche en Chimie et Applications (LaKReKa), Université Nationale des Sciences Technologies, Ingénierie et Mathématiques (UNSTIM), Natitin",
+          "Laboratoire de Chimie-Physique, Matériaux et Modélisation Moléculaire (LCP3M), Université d’Abomey-Calavi, 01 BP 526, Cotonou, Benin"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2a43d4c8eaf1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Guinea?",
+      "evidence": {
+        "institution_id": "I4210134560",
+        "institution_name": "National University of Sciences, Technologies, Engineering and Mathematics",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Guinea\""
+        ],
+        "affiliation_examples": [
+          "Institut Supérieur des Mines et Géologie de Boké, B.P. 84, Boké, Guinée, Republic of Guinea",
+          "Laboratoire Kaba de Recherche en Chimie et Applications (LaKReKa), Université Nationale des Sciences Technologies, Ingénierie et Mathématiques (UNSTIM), Natitin",
+          "Laboratoire de Chimie-Physique, Matériaux et Modélisation Moléculaire (LCP3M), Université d’Abomey-Calavi, 01 BP 526, Cotonou, Benin"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f6f244537657",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Guinea?",
+      "evidence": {
+        "institution_id": "I4210152282",
+        "institution_name": "National University of Equatorial Guinea",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Guinea\""
+        ],
+        "affiliation_examples": [
+          "Departamento de Educación y Divulgación Ambiental, Facultad de MedioAmbiente, Universidad Nacional de Guinea Ecuatorial (UNGE), Malabo 661, Equatorial Guinea",
+          "Instituto de Agroecoloxía e Alimentación (IAA), Universidade de Vigo, Campus Auga, 32004 Ourense, Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cf34b96f1971",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Guinea?",
+      "evidence": {
+        "institution_id": "I6289922",
+        "institution_name": "Universidade de Vigo",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Guinea\""
+        ],
+        "affiliation_examples": [
+          "Departamento de Educación y Divulgación Ambiental, Facultad de MedioAmbiente, Universidad Nacional de Guinea Ecuatorial (UNGE), Malabo 661, Equatorial Guinea",
+          "Instituto de Agroecoloxía e Alimentación (IAA), Universidade de Vigo, Campus Auga, 32004 Ourense, Spain"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,566 @@
+{
+  "schema_version": "region-v1",
+  "generated_at": "2026-11-26T01:15:33Z",
+  "slug": "maldives",
+  "name": "Maldives",
+  "iso": "MV",
+  "status": "in_preparation",
+  "screening_status": "unscreened_query_hit",
+  "what_this_is_and_is_not": {
+    "is": "A regional page built from the global set of published plastics research. Each count is an unscreened query hit: an OpenAlex work that matched the plastics search, grouped by the country of its authors' institutions. Nothing has been checked for relevance to this country.",
+    "is_not": "Not a verified list of local funders, monitoring programmes, policies or institutes: every local item is a placeholder until a local collaborator confirms it. Not a share of world research, and not a ranking of people or organisations."
+  },
+  "stats": {
+    "works_total": 24,
+    "first_year": 2018,
+    "last_complete_year": 2025,
+    "works_with_pmid": 12
+  },
+  "works_by_year": [
+    {
+      "year": 1970,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1971,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1972,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1973,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1974,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1975,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1976,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1977,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1978,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1979,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1980,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1981,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1982,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1983,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1984,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1985,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1986,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1987,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1988,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1989,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1990,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1991,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1992,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1993,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1994,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1995,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1996,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1997,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1998,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 1999,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2000,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2001,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2002,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2003,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2004,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2005,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2006,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2007,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2008,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2009,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2010,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2011,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2012,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2013,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2014,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2015,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2016,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2017,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2018,
+      "count": 1,
+      "partial": false
+    },
+    {
+      "year": 2019,
+      "count": 2,
+      "partial": false
+    },
+    {
+      "year": 2020,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2021,
+      "count": 4,
+      "partial": false
+    },
+    {
+      "year": 2022,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2023,
+      "count": 0,
+      "partial": false
+    },
+    {
+      "year": 2024,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2025,
+      "count": 3,
+      "partial": false
+    },
+    {
+      "year": 2026,
+      "count": 5,
+      "partial": true
+    }
+  ],
+  "top_topics": [
+    {
+      "id": "T10753",
+      "name": "Microplastics and Plastic Pollution",
+      "count": 13
+    },
+    {
+      "id": "T11108",
+      "name": "Municipal Solid Waste Management",
+      "count": 3
+    },
+    {
+      "id": "T12071",
+      "name": "Marine Biology and Environmental Chemistry",
+      "count": 2
+    },
+    {
+      "id": "T10180",
+      "name": "Analytical chemistry methods development",
+      "count": 1
+    },
+    {
+      "id": "T10520",
+      "name": "Mycotoxins in Agriculture and Food",
+      "count": 1
+    },
+    {
+      "id": "T10898",
+      "name": "Pro-Environmental Behavior and Attitudes",
+      "count": 1
+    },
+    {
+      "id": "T11915",
+      "name": "Pickering emulsions and particle stabilization",
+      "count": 1
+    },
+    {
+      "id": "T12017",
+      "name": "Recycling and Waste Management Techniques",
+      "count": 1
+    },
+    {
+      "id": "T14179",
+      "name": "Waste Management and Recycling",
+      "count": 1
+    }
+  ],
+  "top_institutions": [
+    {
+      "id": "I4210120379",
+      "name": "Marine Research Centre",
+      "ror": "https://ror.org/02r785h72",
+      "type": "government",
+      "works": 15
+    },
+    {
+      "id": "I4210091240",
+      "name": "Maldives National University",
+      "ror": "https://ror.org/00dbrh564",
+      "type": "education",
+      "works": 6
+    },
+    {
+      "id": "I4387155067",
+      "name": "Villa College",
+      "ror": "https://ror.org/005azck40",
+      "type": "education",
+      "works": 2
+    },
+    {
+      "id": "I4210155266",
+      "name": "International Pole and Line Foundation",
+      "ror": "https://ror.org/056yxsn08",
+      "type": "nonprofit",
+      "works": 1
+    }
+  ],
+  "top_researchers": [
+    {
+      "id": "A5067397220",
+      "name": "Paolo Galli",
+      "works": 11
+    },
+    {
+      "id": "A5086127197",
+      "name": "Simone Montano",
+      "works": 7
+    },
+    {
+      "id": "A5002916768",
+      "name": "Davide Seveso",
+      "works": 5
+    },
+    {
+      "id": "A5089137536",
+      "name": "Davide Maggioni",
+      "works": 3
+    },
+    {
+      "id": "A5049544976",
+      "name": "Valerio Isa",
+      "works": 2
+    },
+    {
+      "id": "A5001014419",
+      "name": "Zaccari Edwards",
+      "works": 1
+    },
+    {
+      "id": "A5001860375",
+      "name": "Aishath Naila",
+      "works": 1
+    },
+    {
+      "id": "A5003639528",
+      "name": "Rifaath Hassan",
+      "works": 1
+    },
+    {
+      "id": "A5004289280",
+      "name": "Teawook Kang",
+      "works": 1
+    },
+    {
+      "id": "A5007727835",
+      "name": "Sara Vencato",
+      "works": 1
+    },
+    {
+      "id": "A5009386616",
+      "name": "Ibrahim Saneeh",
+      "works": 1
+    },
+    {
+      "id": "A5015771419",
+      "name": "Luca Saponari",
+      "works": 1
+    },
+    {
+      "id": "A5017136928",
+      "name": "Tosca Ballerini",
+      "works": 1
+    },
+    {
+      "id": "A5019353883",
+      "name": "Hana Amir",
+      "works": 1
+    },
+    {
+      "id": "A5022049131",
+      "name": "Anand Gaurav",
+      "works": 1
+    }
+  ],
+  "partner_countries": [
+    {
+      "iso": "IT",
+      "name": "Italy",
+      "works": 13
+    },
+    {
+      "iso": "ID",
+      "name": "Indonesia",
+      "works": 5
+    },
+    {
+      "iso": "MY",
+      "name": "Malaysia",
+      "works": 5
+    },
+    {
+      "iso": "GB",
+      "name": "United Kingdom",
+      "works": 4
+    },
+    {
+      "iso": "IN",
+      "name": "India",
+      "works": 4
+    },
+    {
+      "iso": "LK",
+      "name": "Sri Lanka",
+      "works": 4
+    },
+    {
+      "iso": "US",
+      "name": "United States",
+      "works": 4
+    },
+    {
+      "iso": "ZA",
+      "name": "South Africa",
+      "works": 4
+    },
+    {
+      "iso": "AU",
+      "name": "Australia",
+      "works": 3
+    },
+    {
+      "iso": "BJ",
+      "name": "Benin",
+      "works": 3
+    }
+  ],
+  "sections": [
+    {
+      "id": "funding",
+      "title": "Funding",
+      "status": "placeholder",
+      "summary": "Who pays for plastics research and monitoring in Maldives.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Maldives can name the items for this section."
+    },
+    {
+      "id": "monitoring",
+      "title": "Monitoring",
+      "status": "placeholder",
+      "summary": "Programmes that measure litter and microplastics in Maldives.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Maldives can name the items for this section."
+    },
+    {
+      "id": "policy",
+      "title": "Policy",
+      "status": "placeholder",
+      "summary": "National and international rules that shape plastics work in Maldives.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Maldives can name the items for this section."
+    },
+    {
+      "id": "research_networks",
+      "title": "Research networks",
+      "status": "placeholder",
+      "summary": "Institutes and networks that work on plastics in Maldives.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Maldives can name the items for this section."
+    },
+    {
+      "id": "local_terms",
+      "title": "Local search terms",
+      "status": "placeholder",
+      "summary": "Local-language words that could find plastics research from Maldives beyond the English query.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Maldives can name the items for this section."
+    },
+    {
+      "id": "geography",
+      "title": "Geography",
+      "status": "placeholder",
+      "summary": "The places this page covers in Maldives.",
+      "items": [],
+      "needs": "Nothing is listed yet. A local collaborator who knows Maldives can name the items for this section."
+    }
+  ],
+  "ambassadors": {
+    "status": "recruiting",
+    "url": "/ambassadors"
+  }
+}

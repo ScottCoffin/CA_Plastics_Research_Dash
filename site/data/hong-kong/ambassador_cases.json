@@ -1,0 +1,4982 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T03:27:52Z",
+  "region": "hong-kong",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 262,
+    "institution_type": 0,
+    "local_language_relevance": 5,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 200,
+    "institution_type": 0,
+    "local_language_relevance": 5,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-c04c1db936a8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I19820366",
+        "institution_name": "Chinese Academy of Sciences",
+        "works": 129,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "CAS Center for Excellence in Deep Earth Science, Guangzhou, 510640, China",
+          "CAS Center for Excellence in Deep Earth Science, Guangzhou510640, China",
+          "CAS Key Laboratory for Biomedical Effects of Nanomaterials and Nanosafety, Beijing Metallomics Facility, Institute of High Energy Physics, Chinese Academy of Sc"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bd199abfc4b0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I101479585",
+        "institution_name": "South China Agricultural University",
+        "works": 91,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Canadian Food Inspection Agency Charlottetown PEI Canada",
+          "Canadian Food Inspection Agency, 93 Mount Edward Road, Charlottetown, PEI C1A 5T1, Canada",
+          "Canadian Food Inspection Agency, 93 Mount Edward Road, Charlottetown, PEI C1A5T1, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6bc84e9c54df",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I4210105229",
+        "institution_name": "City University of Hong Kong, Shenzhen Research Institute",
+        "works": 72,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "City University of Hong Kong , , Hong Kong, Kowloon, China, 999077",
+          "City University of Hong Kong Shenzhen Research Institute, Shenzhen 518057, China",
+          "City University of Hong Kong Shenzhen Research Institute, Shenzhen 518057, PR China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0a009732b85a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I4210165038",
+        "institution_name": "University of Chinese Academy of Sciences",
+        "works": 45,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "CAS Center for Excellence in Deep Earth Science, Guangzhou510640, China",
+          "Chinese Academy of Sciences , Guangzhou Institute of Geochemistry, , Guangzhou 510640,",
+          "Chinese Academy of Sciences , Guangzhou Institute of Geochemistry, , No. 511, Kehua Street, Tianhe District, Guangzhou 510640, P. R., China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-86033c12c3e3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I44675526",
+        "institution_name": "Shanghai Ocean University",
+        "works": 35,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "College of Fisheries and Life Science, Shanghai Ocean University, Shanghai 201306, China",
+          "School of Energy and Environment, City University of Hong Kong, Tat Chee Avenue, Kowloon, Hong Kong",
+          "Shanghai Ocean University, Shanghai, China, 201306"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b6a2bc8fd546",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I99065089",
+        "institution_name": "Tsinghua University",
+        "works": 33,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Tsinghua University, Beijing, 100084, China",
+          "Department of Civil Engineering, The University of Hong Kong, Hong Kong, 999077, China",
+          "School of Energy and Environment, City University of Hong Kong, Hong Kong, Hong Kong SAR, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0809d07aff3a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I180726961",
+        "institution_name": "Shenzhen University",
+        "works": 29,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "College of Life Sciences and Oceanography, Shenzhen University, Shenzhen 518000, China",
+          "College of Life Sciences and Oceanography, Shenzhen University, Shenzhen 518060, China",
+          "College of Life Sciences and Oceanography, Shenzhen University, Shenzhen, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a89841d3bbc6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I25254941",
+        "institution_name": "Beijing Normal University",
+        "works": 29,
+        "signals": [
+          "affiliation mentions \"Hong Kong\""
+        ],
+        "affiliation_examples": [
+          "Advanced Interdisciplinary Institute of Environment and Ecology, Beijing Normal University, Zhuhai 519087, China",
+          "Advanced Interdisciplinary Institute of Environment and Ecology, Guangdong Provincial Key Laboratory of Wastewater Information Analysis and Early Warning, Beiji",
+          "Center for Water Research, Advanced Institute of Natural Sciences, Beijing Normal University at Zhuhai, Zhuhai, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6dd9e31b2815",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I157773358",
+        "institution_name": "Sun Yat-sen University",
+        "works": 28,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Anhui Medical University",
+          "Anhui University",
+          "Beijing University of Chinese Medicine"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-22124e07380f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I159948400",
+        "institution_name": "Jinan University",
+        "works": 28,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Advanced Medical Research Institute, Shandong University, Jinan, China",
+          "College of Environment and Climate, Jinan University, Guangzhou, 511443, China",
+          "Consortium on Health, Environment, Education and Research (CHEER), The Education University of Hong Kong, Tai Po, Hong Kong, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3a7cac0cfdf3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I139024713",
+        "institution_name": "Guangdong University of Technology",
+        "works": 27,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Advanced Interdisciplinary Institute of Environment and Ecology, Beijing Normal University, Zhuhai 519087, China",
+          "Changyuan Integrated Energy (Shenzhen) Co., LTD, China",
+          "Eastern Institute of Technology, Ningbo 315100, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4a74ce9a7417",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I20231570",
+        "institution_name": "Peking University",
+        "works": 27,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "College of Environmental Science and Engineering, Peking University, Beijing 100871, PR China",
+          "Consortium on Health, Environment, Education and Research (CHEER), The Education University of Hong Kong, Tai Po, Hong Kong, China",
+          "Joint Laboratory of Guangdong Province and Hong Kong Region on Marine Bioresource Conservation and Exploitation, College of Marine Sciences, South, China Agricu"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6ebc626e2e7b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I3045169105",
+        "institution_name": "Southern University of Science and Technology",
+        "works": 27,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Consortium on Health, Environment, Education and Research (CHEER), Department of Science and Environmental Studies, The Education University of Hong Kong, Hong",
+          "Consortium on Health, Environment, Education and Research (CHEER), and Department of Science and Environmental Studies, The Education University of Hong Kong, T",
+          "Department of Civil Engineering, The University of Hong Kong, Pokfulam Road, Hong Kong, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f3eada39098d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I211433327",
+        "institution_name": "Ministry of Natural Resources",
+        "works": 26,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Department of Applied Biology and Chemical Technology, Faculty of Science, The Hong Kong Polytechnic University, Hong Kong SAR, China",
+          "Department of Ocean Science and Center for Ocean Research in Hong Kong and Macau, The Hong Kong University of Science and Technology, Clear Water Bay, New Terri",
+          "School of Automation, Chongqing University of Posts and Telecommunications, Chongqing, 400065, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7580bfe4b14d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I3018690959",
+        "institution_name": "Guangzhou Institute of Geochemistry",
+        "works": 24,
+        "signals": [
+          "affiliation mentions \"Hong Kong\""
+        ],
+        "affiliation_examples": [
+          "CAS Center for Excellence in Deep Earth Science, Guangzhou, 510640, China",
+          "CAS Center for Excellence in Deep Earth Science, Guangzhou510640, China",
+          "Chinese Academy of Sciences , Guangzhou Institute of Geochemistry, , Guangzhou 510640,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2ef07ed45395",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I4405261251",
+        "institution_name": "The Hong Kong University of Science and Technology (Guangzhou)",
+        "works": 24,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "AI for Chemistry Center , Shanghai Artificial Intelligence Laboratory , Shanghai 200232 , China",
+          "Advanced Materials Thrust (AMAT), Function Hub, The Hong Kong University of Science and Technology Guangzhou, China",
+          "Advanced Materials Thrust, The Hong Kong University of Science and Technology (Guangzhou), 511400 Guangzhou, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-29aabd83e82f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I66867065",
+        "institution_name": "East China Normal University",
+        "works": 24,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Environmental Science Programs, the Hong Kong University of Science and Technology, Hong Kong, China",
+          "Hong Kong Branch of Southern Marine Science and Engineering Guangdong Lab (Guangzhou) & Department of Ocean Science, School of Science, The Hong Kong University",
+          "Hong Kong Branch of Southern Marine Science and Engineering Guangdong Laboratory (Guangzhou) and Department of Ocean Science, School of Science, The Hong Kong U"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f935c675fa4b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I154099455",
+        "institution_name": "Shandong University",
+        "works": 23,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Advanced Medical Research Institute, Shandong University, Jinan, China",
+          "Department of Civil and Environmental Engineering, The Hong Kong Polytechnic University, Kowloon 999077, Hong Kong",
+          "Department of Civil and Environmental Engineering, The Hong Kong Polytechnic University, Kowloon, Hong Kong; Environment Research Institute, Shandong University"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7f5794612024",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I4391012567",
+        "institution_name": "Southern Marine Science and Engineering Guangdong Laboratory (Zhuhai)",
+        "works": 22,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Bioscience and Biomedical Engineering Thrust, Systems Hub, The Hong Kong University of Science and Technology (Guangzhou), Guangzhou, Guangdong, China",
+          "Center for Ocean Research in Hong Kong and Macau (CORE), The Hong Kong University of Science and Technology, Hong Kong SAR 999077, China",
+          "Center for Ocean Research in Hong Kong and Macau (CORE), The Hong Kong University of Science and Technology, Hong Kong SAR, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-be4b14099fdf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I76130692",
+        "institution_name": "Zhejiang University",
+        "works": 22,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Anhui Medical University",
+          "Anhui University",
+          "Beijing University of Chinese Medicine"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-83a16aa874f9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I183067930",
+        "institution_name": "Shanghai Jiao Tong University",
+        "works": 21,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Anhui Medical University",
+          "Anhui University",
+          "Beijing University of Chinese Medicine"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-494247bca4ae",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I4210103524",
+        "institution_name": "Guangdong Academy of Sciences",
+        "works": 21,
+        "signals": [
+          "affiliation mentions \"Hong Kong\""
+        ],
+        "affiliation_examples": [
+          "Chinese Academy of Sciences, Guangzhou, China",
+          "College of Environmental Science and Engineering, Donghua University, Shanghai 201620, China",
+          "College of Environmental Science and Engineering, Hunan University, Changsha, 410082, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a7a1d05b7152",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I111950717",
+        "institution_name": "Macau University of Science and Technology",
+        "works": 19,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Center for Ocean Research in Hong Kong and Macau (CORE), The Hong Kong University of Science and Technology, Hong Kong SAR 999077, China",
+          "Center for Ocean Research in Hong Kong and Macau (CORE), The Hong Kong University of Science and Technology, Hong Kong SAR, China",
+          "Center for Ocean Research in Hong Kong and Macau (CORE), The Hong Kong University of Science and Technology, Hong Kong, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fcdccc63da3b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I165932596",
+        "institution_name": "National University of Singapore",
+        "works": 19,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Biomedical Engineering Programme, City University of Hong Kong (Dongguan), Dongguan, 523808, China",
+          "City University of Hong Kong, Hong Kong, China",
+          "Department of Civil & Environmental Engineering, National University of Singapore, 1 Engineering Drive 2, Singapore 117576, Singapore"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-425403f5538c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I4210144839",
+        "institution_name": "Hamad bin Khalifa University",
+        "works": 19,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical and Biomolecular Engineering, Hong Kong University of Science and Technology, Kowloon, Hong Kong",
+          "Division of Sustainable Development, College of Science, Engineering and Technology, Hamad Bin Khalifa University, Qatar Foundation, Doha, Qatar"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-95c740a44fcd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I4391768061",
+        "institution_name": "State Key Laboratory of Estuarine and Coastal Research",
+        "works": 18,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Environmental Science Programs, the Hong Kong University of Science and Technology, Hong Kong, China",
+          "Hong Kong Branch of Southern Marine Science and Engineering Guangdong Lab (Guangzhou) & Department of Ocean Science, School of Science, The Hong Kong University",
+          "Hong Kong Branch of Southern Marine Science and Engineering Guangdong Laboratory (Guangzhou) and Department of Ocean Science, School of Science, The Hong Kong U"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9347a6d5b862",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I12615008",
+        "institution_name": "Beijing Normal-Hong Kong Baptist University",
+        "works": 17,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Beijing Normal University-Hong Kong Baptist University United International College",
+          "Beijing Normal University-Hong Kong Baptist University United International College, 28 Jinfeng Road, Tangjiawan, United States",
+          "Beijing Normal University-Hong Kong Baptist University United International College, Zhuhai, Guangdong 519087,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-81e3eb92e4cf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I191208505",
+        "institution_name": "Xiamen University",
+        "works": 17,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "College of Ocean and Earth Science, Xiamen University, Xiamen 361102, China; State Key Laboratory of Marine Environmental Science, Xiamen University, Xiamen 361",
+          "College of Ocean and Earth Sciences, Xiamen University, Xiamen, 361102, China",
+          "Department of Electrical and Electronic Engineering, The University of Hong Kong 1 , Pokfulam, Hong Kong SAR, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fb2a2d2e17ae",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I205237279",
+        "institution_name": "Nankai University",
+        "works": 17,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "College of Environmental Science and Engineering, MOE Key Laboratory of Pollution Processes and Environmental Criteria, and Academy for Advanced Interdisciplina",
+          "Department of Biology and RCEES-HKBU Joint Laboratory of Environmental Sciences, Hong Kong Baptist University, Hong Kong 999077, China",
+          "Department of Plant and Environmental Sciences (PLEN), University of Copenhagen, Thorvaldsensvej 40, DK-1871, Frederiksberg, Denmark"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c14fc3ab1992",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I4210106122",
+        "institution_name": "Southern Marine Science and Engineering Guangdong Laboratory (Guangzhou)",
+        "works": 17,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Bioscience and Biomedical Engineering Thrust, Systems Hub, The Hong Kong University of Science and Technology (Guangzhou), Guangzhou, Guangdong, China",
+          "Department of Ocean Science and Hong Kong Branch of the Southern Marine Science and Engineering Guangdong Laboratory (Guangzhou), Hong Kong University of Scienc",
+          "Department of Ocean Science and Hong Kong Branch of the Southern Marine Science and Engineering Guangdong Laboratory (Guangzhou), The Hong Kong University of Sc"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-265774697398",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I4210165264",
+        "institution_name": "Guangxi Academy of Sciences",
+        "works": 17,
+        "signals": [
+          "affiliation mentions \"Hong Kong\""
+        ],
+        "affiliation_examples": [
+          "Guangdong Laboratory for Lingnan Modern Agriculture South China Agricultural University Guangzhou China",
+          "Guangdong Laboratory for Lingnan Modern Agriculture, South China Agricultural University, Guangzhou 510642, China",
+          "Guangdong Laboratory for Lingnan Modern Agriculture, South China Agricultural University, Guangzhou, 510642, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0a22f717e732",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I92528248",
+        "institution_name": "Qatar Foundation",
+        "works": 17,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Department of Chemical and Biomolecular Engineering, Hong Kong University of Science and Technology, Kowloon, Hong Kong",
+          "Division of Sustainable Development, College of Science, Engineering and Technology, Hamad Bin Khalifa University, Qatar Foundation, Doha, Qatar"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9ec1562a147d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I4210116924",
+        "institution_name": "Chinese University of Hong Kong, Shenzhen",
+        "works": 16,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Chinese University of Hong Kong (Shenzhen),SSE, FNii-Shenzhen, and Guangdong Provincial Key Laboratory of Future Networks of Intelligence,Guangdong,China,518172",
+          "Chinese University of Hong Kong (Shenzhen),The Shenzhen Future Network of Intelligence Institute (FNii-Shenzhen), School of Science and Engineering (SSE), and G",
+          "Chinese University of Hong Kong (Shenzhen, Longgang, Shenzhen, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4efdc9d87e41",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I162868743",
+        "institution_name": "Tianjin University",
+        "works": 15,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "School of Environmental Science and Engineering, Tianjin University, Tianjin 300072, China; Department of Civil and Environmental Engineering, The Hong Kong Pol"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f73c5339c171",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I4405280756",
+        "institution_name": "Beijing Normal University, Zhuhai",
+        "works": 15,
+        "signals": [
+          "affiliation mentions \"Hong Kong\""
+        ],
+        "affiliation_examples": [
+          "Advanced Interdisciplinary Institute of Environment and Ecology, Beijing Normal University, Zhuhai 519087, China",
+          "Advanced Interdisciplinary Institute of Environment and Ecology, Guangdong Provincial Key Laboratory of Wastewater Information Analysis and Early Warning, Beiji",
+          "Center for Water Research, Advanced Institute of Natural Sciences, Beijing Normal University at Zhuhai, Zhuhai, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2698397b3a56",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I9224756",
+        "institution_name": "Northeastern University",
+        "works": 15,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Department of Applied Biology and Chemical Technology and Research Institute for Smart Energy, The Hong Kong Polytechnic University, Hung Hom, Kowloon, Hong Kon",
+          "Key Laboratory for Ecological Metallurgy of Multimetallic Mineral of Ministry of Education, School of Metallurgy, Northeastern University, Shenyang, PR China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-77e0facab015",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I161593684",
+        "institution_name": "Stockholm University",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Science, Stockholm University, SE-106 91 Stockholm, Sweden",
+          "Department of Environmental Science, Stockholm University, SE-106 91, Stockholm, Sweden",
+          "Department of Science, School of Science and Technology, Hong Kong Metropolitan University, Ho Man Tin 999077, Hong Kong Special Administrative Region, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-206a0bb52ceb",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I172675005",
+        "institution_name": "Nanyang Technological University",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Asian School of the Environment, Nanyang Technological University, Singapore, Singapore",
+          "State Key Laboratory of Marine Pollution and Department of Chemistry, City University of Hong Kong, Hong Kong SAR, China",
+          "State Key Laboratory of Marine Pollution and Department of Chemistry, City University of Hong Kong, Hong Kong SAR, China; Asian School of the Environment, Nanya"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ca35af734278",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I204983213",
+        "institution_name": "Harbin Institute of Technology",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Department of Civil and Environmental Engineering, The Hong Kong Polytechnic University, 11 Yuk Choi Road, Hung Hom, Hong Kong",
+          "Department of Civil and Environmental Engineering, The Hong Kong Polytechnic University, 11 Yuk Choi Road, Hung Hom, Hong Kong; School of Mechanical Engineering",
+          "Department of Civil and Environmental Engineering, The Hong Kong Polytechnic University, Hung Hom, Kowloon, Hong Kong"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-914a27a6f663",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I4210109544",
+        "institution_name": "Second Institute of Oceanography",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Department of Ocean Science and Center for Ocean Research in Hong Kong and Macau, The Hong Kong University of Science and Technology, Clear Water Bay, New Terri",
+          "State Key Laboratory of Satellite Ocean Environment Dynamics, Second Institute of Oceanography, Ministry of Natural Resources, Hangzhou, Zhejiang, 310012, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c0653f014ac3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I4210140689",
+        "institution_name": "Technical Institute of Physics and Chemistry",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "CAS-HKU Joint Laboratory on New Materials & Department of Chemistry The University of Hong Kong Pokfulam Road Hong Kong SAR P. R. China",
+          "Key Laboratory of Photochemical Conversion and Optoelectronic Materials & CAS-HKU Joint Laboratory on New Materials Technical Institute of Physics and Chemistry",
+          "Technical Institute of Physics and Chemistry, Key Laboratory of Photochemical Conversion and Optoelectronic Materials & CAS-HKU Joint Laboratory on New Material"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-227335debf68",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I4405263143",
+        "institution_name": "National Observation and Research Station of Coastal Ecological Environments in Macao",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Center for Ocean Research in Hong Kong and Macau (CORE), The Hong Kong University of Science and Technology, Hong Kong SAR 999077, China",
+          "Center for Ocean Research in Hong Kong and Macau (CORE), The Hong Kong University of Science and Technology, Hong Kong SAR, China",
+          "Center for Ocean Research in Hong Kong and Macau (CORE), The Hong Kong University of Science and Technology, Hong Kong, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2d25a0c00ffa",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I881766915",
+        "institution_name": "Nanjing University",
+        "works": 14,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Department of Civil and Environmental Engineering, The Hong Kong Polytechnic University, Hong Kong, Hong Kong S.A.R, China",
+          "State Key Laboratory of Water Pollution Control and Green Resource Recycling, School of the Environment, Nanjing University, Nanjing, 210023, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ace6fc33f8f5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I116953780",
+        "institution_name": "Tongji University",
+        "works": 13,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Anhui Medical University",
+          "Anhui University",
+          "Beijing University of Chinese Medicine"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-18c3d3eee08b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I185261750",
+        "institution_name": "University of Toronto",
+        "works": 13,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "The Chinese University of Hong Kong, Hong Kong, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-162e6490e943",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I4210145761",
+        "institution_name": "Shenzhen Institutes of Advanced Technology",
+        "works": 13,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "CAS Key Laboratory of Brain Connectome and Manipulation, the Brain Cognition and Brain Disease Institute, Shenzhen Institute of Advanced Technology, Chinese Aca",
+          "Guangdong Provincial Key Laboratory of Brain Connectome and Behavior, CAS Key Laboratory of Brain Connectom aend Manipulation, The Brain Cogntion and Brain Dise",
+          "Guangdong Provincial Key Laboratory of Brain Connectome and Behavior, CAS Key Laboratory of Brain Connectome and Manipulation, Shenzhen, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2780c4774074",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I167027274",
+        "institution_name": "Nanjing Forestry University",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Co-Innovation Center for Sustainable Forestry in Southern China, Nanjing Forestry University, Nanjing, Jiangsu 210037, P.R. China",
+          "State Key Laboratory of Environmental and Biological Analysis, Department of Chemistry, Hong Kong Baptist University, Hong Kong 999077, China",
+          "State Key Laboratory of Environmental and Biological Analysis, Department of Chemistry, Hong Kong Baptist University, Hong Kong 999077, P. R. China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-07a18c98d982",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I24943067",
+        "institution_name": "Fudan University",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Anhui Medical University",
+          "Anhui University",
+          "Beijing University of Chinese Medicine"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cf9112b51b27",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I45084792",
+        "institution_name": "University of Florence",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Area of Ecology and Biodiversity, School of Biological Sciences, The University of Hong Kong, Hong Kong Special Administrative Region",
+          "Department of Biology, University of Florence, 50019 Florence, Italy",
+          "Department of Biology, University of Florence, 50019 Florence, Italy; Swire Institute for Marine Science, The University of Hong Kong, Hong Kong; Mangrove Speci"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-713ba39156ea",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I90610280",
+        "institution_name": "South China University of Technology",
+        "works": 12,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Hong Kong Branch of Chinese National Engineering Research Centre for Tissue Restoration and Reconstruction, Institute for Advanced Stud",
+          "Department of Mechanical Engineering, City University of Hong Kong, Hong Kong, 999077 P.R. China",
+          "Department of Physics and Materials Science, City University of Hong Kong, Tat Chee Avenue, Kowloon, Hong Kong"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-150e47fb6568",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I126520041",
+        "institution_name": "University of Science and Technology of China",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "CAS Key Laboratory of Crust-Mantle Materials and the Environments, School of Earth and Space Sciences, University of Science and Technology of China, Hefei, Chi",
+          "Department of Materials Science and Engineering City University of Hong Kong Kowloon Hong Kong China",
+          "State Key Laboratory of Advanced Environmental Technology, Department of Environmental Science and Engineering, University of Science and Technology of China, 2"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0954a818edd6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I176134282",
+        "institution_name": "Guilin Medical University",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, City University Hong Kong, Hong Kong SAR, China",
+          "Department of Chemistry, City University Hong Kong, Hong Kong Special Administrative Region",
+          "Department of Chemistry, City University of Hong Kong, Hong Kong SAR, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1dfc71d8c785",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I38877650",
+        "institution_name": "Zhengzhou University",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Hong Kong Baptist University, Hong Kong, PR China",
+          "Hong Kong Baptist University, Kowloon, PR China",
+          "School of Ecology and Environment, Zhengzhou University, Zhengzhou 450001, P. R. China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e6338c6c0e44",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I4391768186",
+        "institution_name": "State Key Laboratory of Organic Geochemistry",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"Hong Kong\""
+        ],
+        "affiliation_examples": [
+          "CAS Center for Excellence in Deep Earth Science, Guangzhou, 510640, China",
+          "CAS Center for Excellence in Deep Earth Science, Guangzhou510640, China",
+          "Chinese Academy of Sciences , Guangzhou Institute of Geochemistry, , Guangzhou 510640,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0123972bc230",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I76569877",
+        "institution_name": "Southeast University",
+        "works": 11,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Department of Civil and Environmental Engineering, Hong Kong Polytechnic University",
+          "Intelligent Transport System Research Center, Southeast University"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-494b86810715",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I3124059619",
+        "institution_name": "China University of Geosciences",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Department of Physics and Materials Science, City University of Hong Kong, Kowloon, Hong Kong, People's Republic of China",
+          "State Key Laboratory of Geological Processes and Mineral Resources, National Laboratory of Mineral Materials, School of Materials Science and Technology, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8ae3e21a790e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I4405270701",
+        "institution_name": "Shenzhen-Hong Kong Institute of Brain Science",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Hong Kong\""
+        ],
+        "affiliation_examples": [
+          "CAS Key Laboratory of Brain Connectome and Manipulation, the Brain Cognition and Brain Disease Institute, Shenzhen Institute of Advanced Technology, Chinese Aca",
+          "Guangdong Provincial Key Laboratory of Brain Connectome and Behavior, CAS Key Laboratory of Brain Connectom aend Manipulation, The Brain Cogntion and Brain Dise",
+          "Guangdong Provincial Key Laboratory of Brain Connectome and Behavior, CAS Key Laboratory of Brain Connectome and Manipulation, Shenzhen, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3071983a4a78",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I55712492",
+        "institution_name": "Zhejiang University of Technology",
+        "works": 10,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Key Laboratory of Microbial Technology for Industrial Pollution Control of Zhejiang Province, College of Environment, Zhejiang University of Technology, Hangzho",
+          "State Key Laboratory of Environmental and Biological Analysis, Department of Chemistry, Hong Kong Baptist University, Hong Kong, China",
+          "State Key Laboratory of Environmental and Biological Analysis, Department of Chemistry, Hong Kong Baptist University, Hong Kong, China; Key Laboratory of Microb"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fd61686e712b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I158708052",
+        "institution_name": "Chulalongkorn University",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Department of Architecture and Civil Engineering, City University of Hong Kong, China",
+          "GreenTech Nexus: Research Center for Sustainable Construction Innovation, Faculty of Engineering, Chulalongkorn University, Bangkok, Thailand"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-11f1b08b0839",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I4210089584",
+        "institution_name": "Institute of Hydrobiology",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "State Key Laboratory in Marine Pollution, City University of Hong Kong, Hong Kong SAR, China",
+          "State Key Laboratory in Marine Pollution, City University of Hong Kong, Hong Kong, China",
+          "State Key Laboratory of Freshwater Ecology and Biotechnology, Institute of Hydrobiology, Chinese Academy of Sciences, Wuhan 430072, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a0b5c4e02828",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I4387152754",
+        "institution_name": "State Key Laboratory of Freshwater Ecology and Biotechnology",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "State Key Laboratory in Marine Pollution, City University of Hong Kong, Hong Kong SAR, China",
+          "State Key Laboratory in Marine Pollution, City University of Hong Kong, Hong Kong, China",
+          "State Key Laboratory of Freshwater Ecology and Biotechnology, Institute of Hydrobiology, Chinese Academy of Sciences, Wuhan 430072, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b572e8ddde46",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I58200834",
+        "institution_name": "Southern Medical University",
+        "works": 9,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Anhui Medical University",
+          "Anhui University",
+          "Beijing University of Chinese Medicine"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-aefe4a13b399",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I113940042",
+        "institution_name": "Shanghai University",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "The Department of Mechanical Engineering, The Hong Kong Polytechnic University, Hung Hom, Kowloon, Hong Kong, People’s Republic of China",
+          "The Institute of Materials Science, The University of Shanghai, 200072, Shanghai, People’s Republic of China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3ee810ead3cf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I37461747",
+        "institution_name": "Wuhan University",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "College of Chemistry and Molecular Sciences, Wuhan University, No. 299, Bayi Road, Wuhan 430072, China",
+          "Institute of Textiles and Clothing, The Hong Kong Polytechnic University, Hung Hom, Kowloon, Hong Kong China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-da89a8c5e4e0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I4391767716",
+        "institution_name": "State Key Laboratory of Satellite Ocean Environment Dynamics",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Department of Ocean Science and Center for Ocean Research in Hong Kong and Macau, The Hong Kong University of Science and Technology, Clear Water Bay, New Terri",
+          "State Key Laboratory of Satellite Ocean Environment Dynamics, Second Institute of Oceanography, Ministry of Natural Resources, Hangzhou, Zhejiang, 310012, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c8e452dd28bd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I4405279532",
+        "institution_name": "Shenzhen Virtual University Park",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Hong Kong Baptist University, Kowloon Tong, HKSAR, P.R.China",
+          "Department of Chemistry, Hong Kong Baptist University, Kowloon Tong, Hong Kong SAR, China",
+          "Department of Chemistry, Hong Kong Baptist University, Kowloon Tong, Hong Kong Special Administrative Region"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a538bc5868ab",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I139660479",
+        "institution_name": "Central South University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Anhui Medical University",
+          "Anhui University",
+          "Beijing University of Chinese Medicine"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f961e14c7616",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I141945490",
+        "institution_name": "University of British Columbia",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, City University of Hong Kong, Hong Kong, China",
+          "Department of Chemistry, City University of Hong Kong, Hong Kong, China; Department of Zoology, University of British Columbia, Vancouver, Canada",
+          "Department of Zoology, University of British Columbia, Vancouver, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-82c7af6ebefe",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I143593769",
+        "institution_name": "East China University of Science and Technology",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Department of Science and Environmental Studies, The Education University of Hong Kong, Tai po New Territories, Hong Kong",
+          "Department of Science and Environmental Studies, The Education University of Hong Kong, Tai po New Territories, Hong Kong; State Environmental Protection Key La",
+          "State Environmental Protection Key Laboratory of Environmental Risk Assessment and Control on Chemical Process, East China University of Science and Technology,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6bb0fd6e2a3e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I152033890",
+        "institution_name": "Hainan Normal University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Hong Kong\""
+        ],
+        "affiliation_examples": [
+          "Guangdong Laboratory for Lingnan Modern Agriculture, South China Agricultural University, Guangzhou 510642, China",
+          "Guangdong Laboratory for Lingnan Modern Agriculture, South China Agricultural University, Guangzhou, 510642, China",
+          "Joint Laboratory of Guangdong Province and Hong Kong Region on Marine Bioresource Conservation and Exploitation, College of Marine Sciences, South China Agricul"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-819eeb43873d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I16609230",
+        "institution_name": "Hunan University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Hong Kong\""
+        ],
+        "affiliation_examples": [
+          "College of Environmental Science and Engineering, Hunan University, Changsha, 410082, China",
+          "Guangdong-Hong Kong-Macao Joint Laboratory for Environmental Pollution and Control, Guangzhou Institute of Geochemistry, Chinese Academy of Sciences, Guangzhou,",
+          "Key Laboratory of Environmental Biology and Pollution Control (Hunan University), Ministry of Education, Changsha, 410082, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fe97b5193f8f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I24185976",
+        "institution_name": "Sichuan University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Yibin Institute of Industrial Technology, Sichuan University Yibin Park, Yibin 644000, PR China; Sichuan University-The Hong Kong Polytechnic University Institu"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5361fc327a8f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I32574673",
+        "institution_name": "Shantou University",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Joint Shantou International Eye Center of Shantou University and the Chinese University of Hong Kong, Shantou, Guangdong, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5d23d8176196",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I4405277275",
+        "institution_name": "Institute of Eco-environmental and Soil Sciences, Guangdong Academy of Sciences",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Hong Kong\""
+        ],
+        "affiliation_examples": [
+          "Chinese Academy of Sciences, Guangzhou, China",
+          "College of Environmental Science and Engineering, Donghua University, Shanghai 201620, China",
+          "College of Environmental Science and Engineering, Hunan University, Changsha, 410082, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cd9822194c79",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I47720641",
+        "institution_name": "Huazhong University of Science and Technology",
+        "works": 7,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Department of Physics and Materials Science, City University of Hong Kong, Tat Chee Avenue, Kowloon, Hong Kong",
+          "Key Laboratory for Material Chemistry of Energy Conversion and Storage, School of Chemistry and Chemical Engineering, Huazhong University of Science and Technol"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7d84324b0e53",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I4391767883",
+        "institution_name": "State Key Laboratory of Marine Environmental Science",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "College of Ocean and Earth Sciences, Xiamen University, Xiamen, 361102, China",
+          "State Key Laboratory of Marine Environmental Science and College of Ocean and Earth Sciences, Xiamen University, Xiamen, China; State Key Laboratory of Marine P",
+          "State Key Laboratory of Marine Environmental Science, Xiamen University, Xiamen 361102, China; College of Ocean and Earth Sciences, Xiamen University, Xiamen 36"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6ab786862db0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I4399598474",
+        "institution_name": "China University of Mining and Technology - Beijing",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "College of Geoscience and Surveying Engineering, China University of Mining and Technology (Beijing), Beijing, 100083, China",
+          "Department of Science and Environmental Studies, The Education University of Hong Kong, Tai Po, New Territories, China",
+          "Department of Science and Environmental Studies, The Education University of Hong Kong, Tai Po, New Territories, Hong Kong SAR, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b1585d476522",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I92039509",
+        "institution_name": "Guangzhou Medical University",
+        "works": 6,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Cancer Hospital of Dalian University of Technology, Cancer Hospital of China Medical University, Liaoning Cancer Hospital & Institute, Shenyang, China",
+          "City University of Hong Kong",
+          "Department of Obstetrics and Gynecology, Center for Reproductive Medicine; Guangdong Provincial Key Laboratory of Major Obstetric Diseases; Guangdong Provincial"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ed12e0081287",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I1342547582",
+        "institution_name": "Environment and Climate Change Canada",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Hong Kong\""
+        ],
+        "affiliation_examples": [
+          "Air Quality Research Division, Environment and Climate Change Canada, Toronto, Ontario M3H 5T4, Canada; Institute of Atmospheric Environment, Guangdong Provinci"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2b6dbe22bd2c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I135237710",
+        "institution_name": "Zhejiang Normal University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "College of Geography and Environmental Sciences, Zhejiang Normal University, Jinhua, Zhejiang 321004, China; Division of Environment and Sustainability, The Hon"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d059efd4aa14",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I135598925",
+        "institution_name": "Kyushu University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Hong Kong\""
+        ],
+        "affiliation_examples": [
+          "CAS Key Laboratory of Brain Connectome and Manipulation, the Brain Cognition and Brain Disease Institute, Shenzhen Institute of Advanced Technology, Chinese Aca",
+          "Laboratory of Developmental Disorders and Toxicology, Center for Promotion of International Education and Research, Faculty of Agriculture, Kyushu University, F",
+          "Shenzhen Key Laboratory of Drug Addiction, the Brain Cognition and Brain Disease Institute, Shenzhen Institute of Advanced Technology, Chinese Academy of Scienc"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5bed9ce13f9b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I167274908",
+        "institution_name": "Guangxi Minzu University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Hong Kong\""
+        ],
+        "affiliation_examples": [
+          "College of Marine Sciences, South China Agricultural University, Guangzhou 510642, China",
+          "Joint Laboratory of Guangdong Province and Hong Kong Region on Marine Bioresource Conservation and Exploitation, College of Marine Sciences, South China Agricul",
+          "Joint Laboratory of Guangdong Province and Hong Kong Region on Marine Bioresource Conservation and Exploitation, South China Agricultural University, Guangzhou"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fb3e588c2de9",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I168879160",
+        "institution_name": "Zhejiang University of Science and Technology",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Hong Kong\""
+        ],
+        "affiliation_examples": [
+          "Nano and Advanced Materials Institute, Hong Kong Science Park, Shatin, Hong Kong, China",
+          "School of Civil Engineering and Architecture, Zhejiang Sci-Tech University, Hangzhou 310018, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-258afcd0082c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I169335092",
+        "institution_name": "University of North Carolina at Greensboro",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Department of Biology, University of North Carolina Greensboro, Laboratory of Plant Molecular Biology and Biotechnology, Greensboro, NC 27402, USA",
+          "Department of Earth and Environmental Sciences, The Chinese University of Hong Kong, Shatin, Hong Kong SAR, China",
+          "Earth and Environmental Sciences Program, The Chinese University of Hong Kong, Hong Kong SAR, Shatin, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ec1c39c167b7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I173759888",
+        "institution_name": "Hunan Normal University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Anhui Medical University",
+          "Anhui University",
+          "Beijing University of Chinese Medicine"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-072634e5f35c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I181326427",
+        "institution_name": "Donghua University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Hong Kong\""
+        ],
+        "affiliation_examples": [
+          "College of Environmental Science and Engineering, Donghua University, Shanghai 201620, China",
+          "Guangdong-Hong Kong-Macao Joint Laboratory for Environmental Pollution and Control, Guangzhou Institute of Geochemistry, Chinese Academy of Sciences, Guangzhou",
+          "National-Regional Joint Engineering Research Center for Soil Pollution Control and Remediation in South China, Guangdong Key Laboratory of Integrated Agro-envir"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-389636098231",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I2801769982",
+        "institution_name": "First Affiliated Hospital of Wenzhou Medical University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Anhui Medical University",
+          "Anhui University",
+          "Beijing University of Chinese Medicine"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3949e4cb4dba",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I4210086659",
+        "institution_name": "Jilin Jianzhu University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Department of Biology, Hong Kong Baptist University, Hong Kong Special Administrative Region",
+          "Key Laboratory of Songliao Aquatic Environment, Ministry of Education, School of Municipal & Environmental Engineering, Jilin Jianzhu University, Changchun 1301",
+          "Key Laboratory of Songliao Aquatic Environment, Ministry of Education, School of Municipal & Environmental Engineering, Jilin Jianzhu University, Changchun, 130"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f4537118c12c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I4394709157",
+        "institution_name": "Eastern Institute of Technology, Ningbo",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Eastern Institute of Technology, Ningbo 315100, China",
+          "Eastern Institute of Technology, Ningbo, China",
+          "Guangdong-Hong Kong-Macao Joint Laboratory for Contaminants Exposure and Health, School of Environmental Science and Engineering, Guangdong University of Techno"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-942fd76dd54f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I5847235",
+        "institution_name": "University of Petroleum and Energy Studies",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "School of Energy and Environment, City University of Hong Kong, Tat Chee Avenue, Kowloon, 999077, Hong Kong",
+          "School of Energy and Environment, City University of Hong Kong, Tat Chee Avenue, Kowloon, 999077, Hong Kong; Sustainability Cluster, School of Engineering, Univ",
+          "School of Energy and Environment, City University of Hong Kong, Tat Chee Avenue, Kowloon, Hong Kong"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5d89582dd63a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I63966007",
+        "institution_name": "Massachusetts Institute of Technology",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Department of Electrical and Electronic Engineering, The University of Hong Kong, Hong Kong SAR, China",
+          "Department of Electrical and Electronic Engineering, The University of Hong Kong, Pokfulam, Hong Kong SAR 999077, China",
+          "Department of Mechanical Engineering, Massachusetts Institute of Technology, Cambridge, 02139 MA, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b45baec897a4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I71920554",
+        "institution_name": "King Abdullah University of Science and Technology",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Center for Renewable Energy and Storage Technologies (CREST) Clean Energy Research Platform (CERP) Chemical Engineering Program Physical Science and Engineering",
+          "School of Energy and Environment City University of Hong Kong Hong Kong 999077 P. R. China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-66d56ddb2918",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I80947539",
+        "institution_name": "Fuzhou University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "MOE Key Laboratory for Analytical Science of Food Safety and Biology, Fujian Provincial Key Laboratory of Analysis and Detection Technology for Food Safety, Col",
+          "State Key Laboratory of Environmental and Biological Analysis, Department of Chemistry, Hong Kong Baptist University, 224 Waterloo Road, Kowloon Tong, Hong Kong"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8709743d6031",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I85461943",
+        "institution_name": "Saveetha University",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Department of Orthodontics and Dentofacial Orthopaedics Saveetha Dental College & Hospitals, Chennai, Tamil Nadu, India",
+          "Department of Orthodontics, College of Dentistry, University of Illinois, Chicago, Illinois, USA",
+          "Pediatric Dentistry and Orthodontics, Faculty of Dentistry, University of Hong Kong, Hong Kong, Hong Kong"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b97a1a5ddee2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I98381234",
+        "institution_name": "University of Oulu",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Department of Science, School of Science and Technology, The Open University of Hong Kong, Hong Kong, People's Republic of China",
+          "Fibre and Particle Engineering Research Unit, University of Oulu, Pentti Kaiteran katu 1, Oulu 90014, Finland",
+          "Fibre and Particle Engineering Research Unit, University of Oulu, Pentti Kaiteran katu 1, Oulu 90014, Finland; Department of Science, School of Science and Tech"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bec6635225b5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I111599522",
+        "institution_name": "Jiangnan University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Department of Biomedical Engineering, City University of Hong Kong Kowloon, Hong Kong SAR, 999077 China",
+          "Key Laboratory of Eco-Textile, College of Textile Science and Engineering, Jiangnan University, Jiangsu, 214122 China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e932b0853646",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I115228651",
+        "institution_name": "Agency for Science, Technology and Research",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Department of Food Science and Nutrition, The Hong Kong Polytechnic University, Hung Hom, Kowloon, Hong Kong SAR, 999077, China",
+          "Institute of Materials Research and Engineering (IMRE), Agency for Science, Technology and Research (A*STAR), 2 Fusionopolis Way, Innovis #08-03, Singapore, 138",
+          "Research Institute for Future Food, The Hong Kong Polytechnic University, Hung Hom, Kowloon, Hong Kong SAR, 999077, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-55da812ac043",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I136199984",
+        "institution_name": "Harvard University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Bioengineering Graduate Program, The Hong Kong University of Science & Technology, Kowloon, Hong Kong",
+          "Division of Engineering in Medicine, Department of Medicine, Brigham and Women’s Hospital, Harvard Medical School, Cambridge, Massachusetts 02139, United States"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1da960690a63",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I142108993",
+        "institution_name": "Southwest University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Centre for Education in Environmental Sustainability, The Education University of Hong Kong, 10 Lo Ping Road, Tai Po, Hong Kong SAR, China",
+          "College of Chemistry and Chemical Engineering, Southwest University, Chong Qing, China",
+          "Department of Science and Environmental Studies, The Education University of Hong Kong, 10 Lo Ping Road, Tai Po, Hong Kong SAR, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1f231a322293",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I148099405",
+        "institution_name": "Xi'an University of Architecture and Technology",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Hong Kong\""
+        ],
+        "affiliation_examples": [
+          "Guangdong-Hong Kong-Macao Joint Laboratory for Environmental Pollution and Control, Guangzhou Institute of Geochemistry, Chinese Academy of Sciences, Guangzhou,",
+          "National-Regional Joint Engineering Research Center for Soil Pollution Control and Remediation in South China, Guangdong Key Laboratory of Integrated Agro-envir",
+          "National-Regional Joint Engineering Research Center for Soil Pollution Control and Remediation in South China, Guangdong Key Laboratory of Integrated Garo-envir"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-eb9918ef5d31",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I157614274",
+        "institution_name": "University of Cape Town",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Area of Ecology and Biodiversity, School of Biological Sciences, The University of Hong Kong, Hong Kong Special Administrative Region",
+          "Department of Biological Sciences, University of Cape Town, Cape Town, South Africa",
+          "Department of Biological Sciences, University of Cape Town, South Africa"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1163e63b3e22",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I165143802",
+        "institution_name": "The University of Queensland",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Hong Kong\""
+        ],
+        "affiliation_examples": [
+          "ARC Centre of Excellence for Coral Reef Studies, James Cook University, Townsville, Australia",
+          "Oceans Conservation, WWF-Hong Kong, Hong Kong",
+          "School of Biological Sciences, University of Queensland, Brisbane, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-84bd65ff25a4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I17145004",
+        "institution_name": "Northwestern Polytechnical University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Department of Geography, Hong Kong Baptist University, 999077, Hong Kong",
+          "School of Ecology and Environment, Northwestern Polytechnical University, Xi'an, 710000, Shaanxi, PR China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5fa7d3f796cf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I173899330",
+        "institution_name": "Henan University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Hong Kong\""
+        ],
+        "affiliation_examples": [
+          "College of Geography and Environmental Science, Jinming Campus, Henan University, Kaifeng 475004, China",
+          "Faculty of Geographical Science and Engineering, College of Geographical Sciences, Henan University, Zhengzhou 450046, China",
+          "Guangdong-Hong Kong Joint Laboratory for Carbon Neutrality, Jiangmen Laboratory of Carbon Science and Technology, Jiangmen 529199, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c2fa29616e7c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I204512498",
+        "institution_name": "University of Macau",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Department of Civil and Environmental Engineering, Faculty of Science and Technology, University of Macau, Macau, China",
+          "Department of Civil and Environmental Engineering, The Hong Kong University of Science & Technology, Clear Water Bay, Kowloon, Hong Kong, China",
+          "State Key Laboratory of Marine Pollution and Department of Chemistry, City University of Hong Kong, Hong Kong, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e905c6f89b9f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I27781120",
+        "institution_name": "Wenzhou Medical University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Anhui Medical University",
+          "Anhui University",
+          "Beijing University of Chinese Medicine"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1755397a809e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I3130751423",
+        "institution_name": "Shaoguan University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Hong Kong\""
+        ],
+        "affiliation_examples": [
+          "Guangdong Provincial Key Laboratory of Utilization and Conservation of Food and Medicinal Resources in Northern Region, Shaoguan University, Shaoguan 512005, Ch",
+          "Joint Laboratory of Guangdong Province and Hong Kong Region on Marine Bioresource Conservation and Exploitation, College of Marine Sciences, South China Agricul"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-9f887fba7ed0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I4210097354",
+        "institution_name": "Sun Yat-sen Memorial Hospital",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Anhui Medical University",
+          "Anhui University",
+          "Beijing University of Chinese Medicine"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0b2eb88c20c8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I4210114914",
+        "institution_name": "Prince of Wales Hospital",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Centre for Gut Microbiota Research, The Chinese University of Hong Kong, Prince of Wales Hospital, Sha Tin, Hong Kong 999077, China",
+          "Department of Medicine and Therapeutics, The Chinese University of Hong Kong, Prince of Wales Hospital, Hong Kong, China",
+          "Department of Microbiology, The Chinese University of Hong Kong, Prince of Wales Hospital, Sha Tin, Hong Kong 999077, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6cbb965c0160",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I4210130449",
+        "institution_name": "State Key Laboratory of Synthetic Chemistry",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, and State Key Laboratory of Synthetic Chemistry, The University of Hong Kong, Pokfulam Road, Hong Kong, China",
+          "Department of Chemistry, and State Key Laboratory of Synthetic Chemistry, The University of Hong Kong, Pokfulam Road, Hong Kong, PR China",
+          "Department of Chemistry, the State Key Laboratory of Synthetic Chemistry, The University of Hong Kong, Pokfulam Road, Hong Kong 999077, P. R. China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-299794599318",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I4210137180",
+        "institution_name": "Institute of High Energy Physics",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "CAS Key Laboratory for Biomedical Effects of Nanomaterials and Nanosafety, Beijing Metallomics Facility, Institute of High Energy Physics, Chinese Academy of Sc",
+          "Chinese Academy of Sciences - The University of Hong Kong (CAS-HKU) Joint Laboratory of Metallomics on Health and Environment, Institute of High Energy Physics,",
+          "National Consortium for Excellence in Metallomics, Institute of High Energy Physics, Chinese Academy of Sciences, Beijing, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8a3d9f7e7c3c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I4210155611",
+        "institution_name": "Ministry of Water Resources of the People's Republic of China",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Hong Kong\""
+        ],
+        "affiliation_examples": [
+          "Key Laboratory of Water Security Guarantee in Guangdong-Hong Kong-Marco Greater Bay Area of Ministry of Water Resources, Pearl River Water Resources Commission"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-68c2e6604b3b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I60138030",
+        "institution_name": "Desert Research Institute",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Division of Atmospheric Sciences, Desert Research Institute, NV, 89512, USA",
+          "Division of Atmospheric Sciences, Desert Research Institute, Reno, NV, 89512, United States",
+          "Division of Atmospheric Sciences, Desert Research Institute, Reno, NV, 89512, United States; Hong Kong Premium Research and Services Laboratory, Kowloon, Hong K"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0ad4a3d603be",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I75390827",
+        "institution_name": "Beijing University of Chemical Technology",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Institute of Textiles and Clothing, The Hong Kong Polytechnic University, Hong Kong, China",
+          "State Key Laboratory of Organic-Inorganic Composites, Beijing University of Chemical Technology, Beijing, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c96d99838ca3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I75955062",
+        "institution_name": "Henan Normal University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Hong Kong\""
+        ],
+        "affiliation_examples": [
+          "Guangdong-Hong Kong-Macao Joint Laboratory for Environmental Pollution and Control, Guangzhou Institute of Geochemistry, Chinese Academy of Sciences, Guangzhou",
+          "Guangdong-Hong Kong-Macao Joint Laboratory for Environmental Pollution and Control, Guangzhou Institute of Geochemistry, Chinese Academy of Sciences, Guangzhou,",
+          "National-Regional Joint Engineering Research Center for Soil Pollution Control and Remediation in South China, Guangdong Key Laboratory of Integrated Agro-envir"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a60861554ee6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I78978612",
+        "institution_name": "Yangzhou University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Anhui Medical University",
+          "Anhui University",
+          "Beijing University of Chinese Medicine"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7ca64cef5d4f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I8078737",
+        "institution_name": "Clemson University",
+        "works": 4,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Biogeochemistry & Environmental Quality Research Group, Clemson Univ, Clemson, 29442, SC, USA",
+          "Dep. of Environmental Engineering and Earth Sciences, Clemson Univ, Clemson, 29634, SC, USA",
+          "Earth and Environmental Sciences Program, The Chinese University of Hong Kong, Shatin, Hong Kong SAR, P.R. China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6bb1277f60c3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I124055696",
+        "institution_name": "University of Copenhagen",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Hong Kong\""
+        ],
+        "affiliation_examples": [
+          "College of Environmental Science and Engineering, MOE Key Laboratory of Pollution Processes and Environmental Criteria, and Academy for Advanced Interdisciplina",
+          "Department of Plant and Environmental Sciences (PLEN), University of Copenhagen, Thorvaldsensvej 40, DK-1871, Frederiksberg, Denmark",
+          "Guangdong-Hong Kong-Macao Greater Bay Area Environmental Technology Research Center, Shenzhen Research Institute of Nankai University, Shenzhen 518063, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8bc9504cc06c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I124227911",
+        "institution_name": "Ben-Gurion University of the Negev",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Hong Kong\""
+        ],
+        "affiliation_examples": [
+          "French Associates Institute for Agriculture and Biotechnology of Drylands, Ben-Gurion University of the Negev, Beer Sheva 849900, Israel",
+          "Guangdong-Hong Kong-Macao Joint Laboratory for Environmental Pollution and Control, Guangzhou Institute of Geochemistry, Chinese Academy of Sciences, Guangzhou",
+          "National-Regional Joint Engineering Research Center for Soil Pollution Control and Remediation in South China, Guangdong Key Laboratory of Integrated Agro-envir"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c932f646f50d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I1307613440",
+        "institution_name": "Canadian Food Inspection Agency",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Hong Kong\""
+        ],
+        "affiliation_examples": [
+          "Canadian Food Inspection Agency Charlottetown PEI Canada",
+          "Canadian Food Inspection Agency, 93 Mount Edward Road, Charlottetown, PEI C1A 5T1, Canada",
+          "Canadian Food Inspection Agency, 93 Mount Edward Road, Charlottetown, PEI C1A5T1, Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-33c5d8b8c94b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I1327237609",
+        "institution_name": "Ministry of Education of the People's Republic of China",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Anhui Medical University",
+          "Anhui University",
+          "Beijing University of Chinese Medicine"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0b0c6b6c0705",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I163340411",
+        "institution_name": "Hohai University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Department of Mechanical Engineering , City University of Hong Kong , Hong Kong SAR , 999077 , China",
+          "Key Laboratory of Water Security Guarantee in Guangdong-Hong Kong-Marco Greater Bay Area of Ministry of Water Resources, Pearl River Water Resources Commission",
+          "School of Department of Mechanical Engineering , Hohai University , Changzhou , 213200 , China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-115fa1ab9a48",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I204250578",
+        "institution_name": "University of California, Irvine",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Hong Kong\""
+        ],
+        "affiliation_examples": [
+          "The Hong Kong University of Science and Technology, Guangzhou, China",
+          "University of California, Irvine, United States of America",
+          "University of California, Irvine, United States of America; The Hong Kong University of Science and Technology, Guangzhou, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-939ab04e8fde",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I335365548",
+        "institution_name": "University of Swat",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Center for Plant Science and Biodiversity, University of Swat, Charbagh, Khyber Pakhtunkhwa, Pakistan",
+          "Department of Genetics and Development, Columbia University Irving Medical Center, New York, NY, United States",
+          "School of Life Sciences & Center of Novel Biomaterials, The Chinese University of Hong Kong, Shatin, Hong Kong"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-49004f34845a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I4210089761",
+        "institution_name": "West China Hospital of Sichuan University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Anhui Medical University",
+          "Anhui University",
+          "Beijing University of Chinese Medicine"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6a2dce0cf5bf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I4210140646",
+        "institution_name": "Chinese National Engineering Research Center for Control and Treatment of Heavy Metal Pollution",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Department of Civil & Environmental Engineering and Hong Kong Branch of the Chinese National Engineering Research Center for Control & Treatment of Heavy Metal",
+          "Department of Civil and Environmental Engineering, The Hong Kong University of Science & Technology, Clear Water Bay, Kowloon, Hong Kong, China",
+          "Department of Civil and Environmental Engineering, Water Technology Center, Hong Kong Branch of Chinese National Engineering Research Center for Control & Treat"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a68d1ffd433c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I4210144285",
+        "institution_name": "Guangdong Provincial Academy of Environmental Science",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Hong Kong\""
+        ],
+        "affiliation_examples": [
+          "Air Quality Research Division, Environment and Climate Change Canada, Toronto, Ontario M3H 5T4, Canada; Institute of Atmospheric Environment, Guangdong Provinci",
+          "State Key Laboratory of Advanced Environmental Technology and Guangdong-Hong Kong-Maco Joint Laboratory for Environmental Pollution and Control, Guangzhou Insti"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2abccd1a0c51",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I4210144482",
+        "institution_name": "Shanghai Sixth People's Hospital",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Anhui Medical University",
+          "Anhui University",
+          "Beijing University of Chinese Medicine"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f604d8e409e1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I4210148710",
+        "institution_name": "AECOM (China)",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Hong Kong\""
+        ],
+        "affiliation_examples": [
+          "AECOM Asia Company Limited , Hong Kong",
+          "AECOM Asia Company Limited, Hong Kong SAR, China",
+          "‡AECOM Asia Co. Ltd., Hong Kong, Hong Kong"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1b7a2b0bb4db",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I4210151615",
+        "institution_name": "Wuyi University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Hong Kong\""
+        ],
+        "affiliation_examples": [
+          "Guangdong-Hong Kong Joint Laboratory for New Textile Materials, School of Textile Materials and Engineering, Wuyi University, Jiangmen, 529020 China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4a2025a88438",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I4210153930",
+        "institution_name": "Guangdong Provincial People's Hospital",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Hong Kong\""
+        ],
+        "affiliation_examples": [
+          "Fertility Preservation Lab, Guangdong-Hong Kong Metabolism and Reproduction Joint Laboratory, Reproductive Medicine Center, Guangdong Second Provincial General"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ef02bf5b97a8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I4391767815",
+        "institution_name": "State Key Laboratory of Organometallic Chemistry",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "State Key Laboratory of Natural and Biomimetic Drugs , New Cornerstone Science Laboratory, Chemical Biology Center, School of Pharmaceutical Sciences, Peking Un",
+          "State Key Laboratory of Natural and Biomimetic Drugs, Beijing Key Laboratory of AI-Driven Drug Discovery and Development, New Cornerstone Science Laboratory, Ch",
+          "State Key Laboratory of Natural and Biomimetic Drugs, New Cornerstone Science Laboratory, Chemical Biology Center, School of Pharmaceutical Sciences, Peking Uni"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6abbc1c890c2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I4391767939",
+        "institution_name": "State Key Laboratory of Luminescent Materials and Devices",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Hong Kong Branch of Chinese National Engineering Research Centre for Tissue Restoration and Reconstruction, Institute for Advanced Stud",
+          "MOE Key Laboratory of Macromolecular Synthesis and Functionalization, Department of Polymer Science and Engineer-ing, Zhejiang University, Hangzhou 310027, Chin",
+          "State Key Laboratory of Luminescent Materials and Devices, Guangdong Provincial Key Laboratory of Luminescence from Molecular Aggregates, SCUT-HKUST Joint Resea"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2c02ca0bba84",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I69356397",
+        "institution_name": "Xi’an Jiaotong-Liverpool University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Department of Civil and Environmental Engineering, Hong Kong University of Science and Technology, Hong Kong SAR, China",
+          "Department of Civil and Environmental Engineering, Hong Kong University of Science and Technology, Hong Kong SAR, China; Department of Health and Environmental",
+          "Department of Health and Environmental Sciences, Xi'an Jiaotong-Liverpool University, Suzhou, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-708a5ab1dfae",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I74525822",
+        "institution_name": "Hubei University of Technology",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Hong Kong\""
+        ],
+        "affiliation_examples": [
+          "Joint Laboratory of Guangdong Province and Hong Kong Region on Marine Bioresource Conservation and Exploitation, College of Marine Sciences, South China Agricul",
+          "Ministry of Education Key Laboratory for Ecology of Tropical Islands, College of Life Sciences, Hainan Normal University, Haikou, 571158, China",
+          "School of Civil Engineering, Architecture and Environment, Hubei University of Technology, Wuhan, 430068, PR China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7d81ad1cd33c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I86467917",
+        "institution_name": "James Cook University",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "ARC Centre of Excellence for Coral Reef Studies, James Cook University, Townsville, Australia",
+          "Centre for Sustainable Tropical Fisheries and Aquaculture, James Cook University, Townsville 4811, Queensland, Australia",
+          "College of Science and Engineering, James Cook University, Townsville 4811, Queensland, Australia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ec7475312fff",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I913481162",
+        "institution_name": "Wageningen University & Research",
+        "works": 3,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Anhui Medical University",
+          "Anhui University",
+          "Beijing University of Chinese Medicine"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f68233531be8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I114457229",
+        "institution_name": "University of Geneva",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "POLYU - The Hong Kong Polytechnic University [Hong Kong] (Hung Hom, Kowloon, Hong Kong - China)"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-777edb0d7daf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I121820613",
+        "institution_name": "Louisiana State University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Coastal Studies Institute, Louisiana State University, Howe-Russell Geoscience Complex, Baton Rouge, LA, 70803, USA",
+          "Department of Geography and Resource Management, The Chinese University of Hong Kong, Shatin, New Territories, Hong Kong, China",
+          "Department of Oceanography and Coastal Sciences, College of the Coast and Environment, Louisiana State University, 93 S Quad Dr, Baton Rouge, LA, 70803, USA"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c5c8d8d5e84e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I1283280774",
+        "institution_name": "Brigham and Women's Hospital",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Bioengineering Graduate Program, The Hong Kong University of Science & Technology, Kowloon, Hong Kong",
+          "Division of Engineering in Medicine, Department of Medicine, Brigham and Women’s Hospital, Harvard Medical School, Cambridge, Massachusetts 02139, United States"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d68a4a8d82fd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I130701444",
+        "institution_name": "Georgia Institute of Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Department of Materials Science and Engineering, Georgia Institute of Technology, Atlanta, GA, 30332 USA",
+          "Department of Mechanical and Automation Engineering, The Chinese University of Hong Kong, Shatin, N.T., HongKongSAR, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-42e3bfb6df5e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I1321067030",
+        "institution_name": "Zoological Society of London",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Department of Biology, University of Florence, 50019 Florence, Italy",
+          "Department of Biology, University of Florence, 50019 Florence, Italy; Swire Institute for Marine Science, The University of Hong Kong, Hong Kong; Mangrove Speci",
+          "Mangrove Specialist Group (MSG), Species Survival Commission (SSC), International Union for the Conservation of Nature (IUCN), c/o Zoological Society of London,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b91966007eb1",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I133731052",
+        "institution_name": "University of Helsinki",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Hong Kong\""
+        ],
+        "affiliation_examples": [
+          "University of Helsinki, Helsinki, Hong Kong and Hong Kong University of Science and Technology (Guangzhou), Hong Kong, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e0125b62666d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I133837150",
+        "institution_name": "University of Huddersfield",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "School of Applied Sciences, University of Huddersfield, Huddersfield, HD1 3DH, United Kingdom",
+          "School of Energy and Environment, City University of Hong Kong, Kowloon, Hong Kong"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c043a0141e5d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I137534880",
+        "institution_name": "Southern Federal University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Consortium on Health, Environment, Education, and Research (CHEER), Department of Science and Environmental Studies, The Education University of Hong Kong, Tai",
+          "Department of Civil and Environmental Engineering, the Hong Kong University of Science and Technology, Clear Water Bay, Hong Kong SAR, China",
+          "Southern Federal University, Rostov-on-Don 344006, Russia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6888e1336fb4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I142208455",
+        "institution_name": "VSB - Technical University of Ostrava",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Department of Biology Hong Kong Baptist University Hong Kong, SAR China",
+          "Leibniz‐Institut Für Katalyse e.V. Rostock Germany",
+          "Nanotechnology Centre Centre For Energy and Environmental Technologies VŠB‐Technical University of Ostrava Ostrava‐Poruba the Czech Republic"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-559f411088a0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I143868143",
+        "institution_name": "Anhui University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Anhui Medical University",
+          "Anhui University",
+          "Beijing University of Chinese Medicine"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-60db9d54e4b0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I148128674",
+        "institution_name": "University of Shanghai for Science and Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Hong Kong\""
+        ],
+        "affiliation_examples": [
+          "School of Heath Science and Engineering, University of Shanghai for Science and Technology, China",
+          "School of Heath Science and Engineering, University of Shanghai for Science and Technology, Hong Kong"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-edb767b00f57",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I160354086",
+        "institution_name": "Guangxi Medical University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Anhui Medical University",
+          "Anhui University",
+          "Beijing University of Chinese Medicine"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-238463e4d660",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I183519381",
+        "institution_name": "Capital Medical University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Anhui Medical University",
+          "Anhui University",
+          "Beijing University of Chinese Medicine"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6cb392f02109",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I185523456",
+        "institution_name": "University of Southern Queensland",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Centre of Excellence in Engineered Fibre Composites, Faculty of Engineering and Surveying, University of Southern Queensland, Toowoomba, Queensland, Australia",
+          "Department of Mechanical Engineering, The Hong Kong Polytechnic University, Kowloon, Hong Kong SAR, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-53b68fb81fe2",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I28046988",
+        "institution_name": "Kwame Nkrumah University of Science and Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Department of Industrial Art, Kwame Nkrumah University of Science and Technology, Kumasi, Ghana",
+          "Institute of Textiles and Clothing (ITC), The Hong Kong Polytechnic University, Hong Kong, P. R. China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-18d61daefd41",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I3018263800",
+        "institution_name": "Huzhou Normal University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Department of Environmental Science, Zhejiang University, Hangzhou, China",
+          "Institute of Bioresource and Agriculture, Sino-Forest Applied Research Centre for Pearl River Delta Environment and Department of Biology, Hong Kong Baptist Uni",
+          "Joint Laboratory of Guangdong Province and Hong Kong Region on Marine Bioresource Conservation and Exploitation, College of Marine Sciences, South China Agricul"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a770838b2eca",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I3125743391",
+        "institution_name": "China University of Geosciences (Beijing)",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Department of Physics and Materials Science, City University of Hong Kong, Kowloon, Hong Kong, People's Republic of China",
+          "State Key Laboratory of Geological Processes and Mineral Resources, National Laboratory of Mineral Materials, School of Materials Science and Technology, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8d3359f38d5b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I40689657",
+        "institution_name": "National Formosa University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Centre for Environment and Sustainable Development (CESD), The Education University of Hong Kong, Tai Po, New Territories 999077, Hong Kong",
+          "Department of Biotechnology, National Formosa University, Yunlin 63208, Taiwan",
+          "Department of Biotechnology, National Formosa University, Yunlin 63208, Taiwan; Department of Science and Environment Studies and State Key Laboratory in Marine"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-973f11d6977a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I4210092091",
+        "institution_name": "Third Affiliated Hospital of Guangzhou Medical University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Hong Kong\""
+        ],
+        "affiliation_examples": [
+          "Cancer Hospital of Dalian University of Technology, Cancer Hospital of China Medical University, Liaoning Cancer Hospital & Institute, Shenyang, China",
+          "Department of Obstetrics and Gynecology, Center for Reproductive Medicine; Guangdong Provincial Key Laboratory of Major Obstetric Diseases; Guangdong Provincial",
+          "Department of Obstetrics and Gynecology, Department of Gynecologic Oncology Research Office, Guangzhou Key Laboratory of Targeted Therapy for Gynecologic Oncolo"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-457f0b1bd702",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I4210098357",
+        "institution_name": "International Union for Conservation of Nature (United Kingdom)",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Department of Biology, University of Florence, 50019 Florence, Italy",
+          "Department of Biology, University of Florence, 50019 Florence, Italy; Swire Institute for Marine Science, The University of Hong Kong, Hong Kong; Mangrove Speci",
+          "Mangrove Specialist Group (MSG), Species Survival Commission (SSC), International Union for the Conservation of Nature (IUCN), c/o Zoological Society of London,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b522b0a891dd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I4210102412",
+        "institution_name": "Yan'an University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Anhui Medical University",
+          "Anhui University",
+          "Beijing University of Chinese Medicine"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-35b749cd8199",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I4210107473",
+        "institution_name": "SGS (China)",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Hong Kong\""
+        ],
+        "affiliation_examples": [
+          "Global Sustainability Services, SGS Hong Kong Limited, Hong Kong",
+          "SGS Hong Kong Limited, Eco-design Consultant, Global Sustainability Services, Hong Kong, Hong Kong SAR"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-cfefeb91f8d3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I4210112946",
+        "institution_name": "Shanghai Institute of Organic Chemistry",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "State Key Laboratory of Natural and Biomimetic Drugs , New Cornerstone Science Laboratory, Chemical Biology Center, School of Pharmaceutical Sciences, Peking Un",
+          "State Key Laboratory of Natural and Biomimetic Drugs, New Cornerstone Science Laboratory, Chemical Biology Center, School of Pharmaceutical Sciences, Peking Uni",
+          "State Key Laboratory of Organometallic Chemistry , Shanghai Institute of Organic Chemistry, Chinese Academy of Sciences, Shanghai 200032"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ff6bf2be9a09",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I4210114429",
+        "institution_name": "Leibniz Institute for Catalysis",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Department of Biology Hong Kong Baptist University Hong Kong, SAR China",
+          "Leibniz‐Institut Für Katalyse e.V. Rostock Germany",
+          "Nanotechnology Centre Centre For Energy and Environmental Technologies VŠB‐Technical University of Ostrava Ostrava‐Poruba the Czech Republic"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-74310bafa7e0",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I4210123216",
+        "institution_name": "Ruđer Bošković Institute",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Department of Physics, The University of Hong Kong, Pokfulam, Hong Kong Special Administrative Region of China, People’s Republic of China",
+          "Division of Materials Physics, Ruđer Bošković Institute, Bijenička 54, 10000 Zagreb, Croatia"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-3f44d8be818f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I4210126060",
+        "institution_name": "First Affiliated Hospital of GuangXi Medical University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Anhui Medical University",
+          "Anhui University",
+          "Beijing University of Chinese Medicine"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bf64dd2d9968",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I4210134189",
+        "institution_name": "Xiamen University Malaysia",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Hong Kong\""
+        ],
+        "affiliation_examples": [
+          "Carbon Neutrality and Climate Change Thrust, Society Hub, Guangzhou, China",
+          "School of Energy and Chemical Engineering, Xiamen University Malaysia, Jalan Sunsuria, Bandar Sunsuria, Sepang, Selangor 43900, Malaysia",
+          "The Hong Kong University of Science and Technology (Guangzhou), Guangzhou, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fe1acbd0e82c",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I4210161504",
+        "institution_name": "International Union for Conservation of Nature",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Department of Biology, University of Florence, 50019 Florence, Italy",
+          "Department of Biology, University of Florence, 50019 Florence, Italy; Swire Institute for Marine Science, The University of Hong Kong, Hong Kong; Mangrove Speci",
+          "Mangrove Specialist Group (MSG), Species Survival Commission (SSC), International Union for the Conservation of Nature (IUCN), c/o Zoological Society of London,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-92f39e94b72e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I4387153646",
+        "institution_name": "BGI Research",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "BCI Research, Changzhou, 213299, China",
+          "BGI Research, Beishan Industrial Zone, Yantian, Shenzhen, 518083, China",
+          "BGI Research, Changzhou, 213299 China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f90be9051c1d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I4391768132",
+        "institution_name": "State Key Laboratory of Natural and Biomimetic Drugs",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "State Key Laboratory of Natural and Biomimetic Drugs, Beijing Key Laboratory of AI-Driven Drug Discovery and Development, New Cornerstone Science Laboratory, Ch",
+          "State Key Laboratory of Natural and Biomimetic Drugs, New Cornerstone Science Laboratory, Chemical Biology Center, School of Pharmaceutical Sciences, Peking Uni",
+          "State Key Laboratory of Organometallic Chemistry, Chinese Academy of Sciences, Shanghai 200032"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-04fa541d6bfd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I4405257157",
+        "institution_name": "IUCN Species Survival Commission",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Department of Biology, University of Florence, 50019 Florence, Italy",
+          "Department of Biology, University of Florence, 50019 Florence, Italy; Swire Institute for Marine Science, The University of Hong Kong, Hong Kong; Mangrove Speci",
+          "Mangrove Specialist Group (MSG), Species Survival Commission (SSC), International Union for the Conservation of Nature (IUCN), c/o Zoological Society of London,"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5cc9a87eb592",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I4405270066",
+        "institution_name": "Key Laboratory of Ecological Metallurgy of Multimetallic Mineral of Ministry of Education",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Department of Applied Biology and Chemical Technology and Research Institute for Smart Energy, The Hong Kong Polytechnic University, Hung Hom, Kowloon, Hong Kon",
+          "Key Laboratory for Ecological Metallurgy of Multimetallic Mineral of Ministry of Education, School of Metallurgy, Northeastern University, Shenyang, PR China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1cd8de8e6c41",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I4405270187",
+        "institution_name": "Guangdong Key Laboratory of Solid Waste Pollution Control and Recycling",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Department of Mechanical Engineering, City University of Hong Kong, Hong Kong, 999077 P.R. China",
+          "Guangdong Provincial Key Laboratory of Solid Wastes Pollution Control and Recycling, School of Environment and Energy, South China University of Technology, Gua"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d59a2331bb85",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I4405270942",
+        "institution_name": "Guangdong Provincial Key Laboratory of Environmental Pollution Control and Remediation Technology",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Department of Chemistry, Hong Kong Baptist University, Kowloon Tong, Kowloon, Hong Kong 999077, China",
+          "School of Environmental Science and Engineering, Guangdong Provincial Key Laboratory of Environmental Pollution Control and Remediation Technology, Guangzhou, C",
+          "School of Environmental Science and Engineering, Guangdong Provincial Key Laboratory of Environmental Pollution Control and Remediation Technology, Marine Synth"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-12d2b23d0846",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I4405289120",
+        "institution_name": "Centre for Future Materials",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Centre of Excellence in Engineered Fibre Composites, Faculty of Engineering and Surveying, University of Southern Queensland, Toowoomba, Queensland, Australia",
+          "Department of Mechanical Engineering, The Hong Kong Polytechnic University, Kowloon, Hong Kong SAR, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7e8c927f3881",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I4472751",
+        "institution_name": "Anhui Normal University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Collaborative Innovation Center of Recovery and Reconstruction of Degraded Ecosystem in Wanjiang Basin Co-founded by Anhui Province and Ministry of Education, S",
+          "State Key Laboratory of Marine Pollution and Department of Chemistry, City University of Hong Kong, Tat Chee Avenue, Kowloon 999077, Hong Kong SAR, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a71a98f3eade",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I46529539",
+        "institution_name": "Chinese Academy of Fishery Sciences",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Hong Kong\""
+        ],
+        "affiliation_examples": [
+          "Guangdong Provincial Key Laboratory of Fishery Ecology and Environment, South China Sea Fisheries Research Institute, Chinese Academy of Fishery Sciences, Guang",
+          "Joint Laboratory of Guangdong Province and Hong Kong Region on Marine Bioresource Conservation and Exploitation, College of Marine Sciences, South China Agricul"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-c63d4da855df",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I5023651",
+        "institution_name": "McGill University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Department of Civil Engineering, McGill University, Montreal, Quebec, Canada",
+          "Department of Civil and Environmental Engineering, The Hong Kong Polytechnic University, Hong Kong SAR, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-30de81d49e96",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I60134161",
+        "institution_name": "Nagoya University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Graduate School of Environmental Studies, Nagoya University, Furo-cho, Chikusa-ku, Nagoya, 464-8601, Japan",
+          "School of Fashion and Textiles, The Hong Kong Polytechnic University, Hung Hom, Hong Kong, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-8c8e8140dff4",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I61057504",
+        "institution_name": "Fujian Agriculture and Forestry University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Anhui Medical University",
+          "Anhui University",
+          "Beijing University of Chinese Medicine"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fb0b173700ea",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I63371133",
+        "institution_name": "Chongqing Jiaotong University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Department of Civil and Environmental Engineering, The Hong Kong Polytechnic University, Hong Kong, China",
+          "National & Local Joint Engineering Research Center of Transportation and Civil Engineering Materials, Chongqing Jiaotong University, Chongqing, 400074, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-13ff2c81d388",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I69416788",
+        "institution_name": "South African Institute for Aquatic Biodiversity",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-caa3c953a6b6",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I79731167",
+        "institution_name": "Hainan Medical University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Hainan Medical University—The University of Hong Kong Joint Laboratory of Tropical Infectious Diseases, Key Laboratory of Tropical Translational Medicine of Min"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-07e0a016ed8d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I94357780",
+        "institution_name": "Zhongkai University of Agriculture and Engineering",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "College of Resources and Environment, Zhongkai University of Agriculture and Engineering, Guangzhou 510225, China",
+          "Department of Chemistry, Hong Kong Baptist University, 999077, Hong Kong, China",
+          "Department of Chemistry, Hong Kong Baptist University, 999077, Hong Kong, China; College of Resources and Environment, Zhongkai University of Agriculture and En"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-581f82a83516",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I98834328",
+        "institution_name": "Wuyi University",
+        "works": 2,
+        "signals": [
+          "affiliation mentions \"Hong Kong\""
+        ],
+        "affiliation_examples": [
+          "Guangdong-Hong Kong Joint Laboratory for New Textile Materials, School of Textile Materials and Engineering, Wuyi University, Jiangmen, 529020 China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-fe2dcb8ed611",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I100135526",
+        "institution_name": "BGI Group (China)",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "BCI Research, Changzhou, 213299, China",
+          "BGI Research, Beishan Industrial Zone, Yantian, Shenzhen, 518083, China",
+          "Department of Applied Biology and Chemical Technology and Research Institute for Smart Energy, The Hong Kong Polytechnic University, Hung Hom, Kowloon, Hong Kon"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e941447b43d8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I10535382",
+        "institution_name": "Chongqing University of Posts and Telecommunications",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Department of Applied Biology and Chemical Technology, Faculty of Science, The Hong Kong Polytechnic University, Hong Kong SAR, China",
+          "School of Automation, Chongqing University of Posts and Telecommunications, Chongqing, 400065, China",
+          "Technology Innovation Center of Geohazards Automatic Monitoring, Ministry of Natural Resources (Chongqing Institute of Geology and Mineral Resources), Chongqing"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-12b977c8f895",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I118020396",
+        "institution_name": "Swarthmore College",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Biology Department, Swarthmore College, Swarthmore, PA, USA",
+          "Division of Life Science, The Hong Kong University of Science and Technology, Clear Water Bay, Hong Kong"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-1a1024c8797f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I120250893",
+        "institution_name": "New York University Abu Dhabi",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "NYUAD Water Research Center, New York University Abu Dhabi, P.O. Box 129188, Abu Dhabi, United Arab Emirates",
+          "School of Energy and Environment, City University of Hong Kong, Tat Chee Avenue, Kowloon, Hong Kong Special Administrative Region"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-06eebfb9b7cd",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I120825670",
+        "institution_name": "Yunnan Normal University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Hong Kong\""
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-b56bb66b9a4d",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I130769515",
+        "institution_name": "Pennsylvania State University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Department of Civil and Environmental Engineering, Penn State, University Park, PA, 16802, USA",
+          "Institute of Space and Earth Information Science, The Chinese University of Hong Kong, Fok Ying Tung Remote Sensing Science Building, Hong Kong Special Administ"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-41883bbf3315",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I1328775524",
+        "institution_name": "Zhejiang Sci-Tech University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Hong Kong\""
+        ],
+        "affiliation_examples": [
+          "Nano and Advanced Materials Institute, Hong Kong Science Park, Shatin, Hong Kong, China",
+          "School of Civil Engineering and Architecture, Zhejiang Sci-Tech University, Hangzhou 310018, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-6645c829773a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I139264467",
+        "institution_name": "Seoul National University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Hong Kong\""
+        ],
+        "affiliation_examples": [
+          "Laboratory of Aquatic Biomedicine, College of Veterinary Medicine, Research Institute for Veterinary Science, Seoul National University, Seoul, Republic of Kore",
+          "Radiotherapy and Oncology Centre, Gleneagles Hospital Hong Kong, Wong Chuk Hang, Hong Kong SAR, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-859565c6a3d7",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I140172145",
+        "institution_name": "University of Connecticut",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Anhui Medical University",
+          "Anhui University",
+          "Beijing University of Chinese Medicine"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-ddfbaa2f003e",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I146617529",
+        "institution_name": "Applied Science and Technology Research Institute",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Hong Kong\""
+        ],
+        "affiliation_examples": [
+          "ASTRI, Hong Kong",
+          "Photonics Center, ASTRI, Hong Kong, China"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e9f979f192ee",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I16365422",
+        "institution_name": "Hefei University of Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "City University of Hong Kong",
+          "Guangzhou Medical University",
+          "Hefei University of Technology"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-f720352823c5",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I170347488",
+        "institution_name": "National Environmental Engineering Research Institute",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "CSIR-National Environmental Engineering Research Institute (CSIR-NEERI), Nehru Marg, Nagpur, 440020, Maharashtra, India",
+          "Department of Civil and Environmental Engineering, The Hong Kong Polytechnic University, Hung Hom, Kowloon, Hong Kong, China",
+          "Department of Civil and Environmental Engineering, The Hong Kong Polytechnic University, Hung Hom, Kowloon, Hong Kong, China; CSIR-National Environmental Engine"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-2e4a68ca8586",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I172787465",
+        "institution_name": "Universidad de Concepción",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Departamento de Zoología, Facultad de Ciencias Naturales y Oceanográficas, Universidad de Concepción, Concepción, Chile",
+          "Departamento de Zoología, Facultad de Ciencias Naturales y Oceanográficas, Universidad de Concepción, Concepción, Chile; SWIRE Institute of Marine Sciences & Sc",
+          "SWIRE Institute of Marine Sciences & School of Biological Sciences, The University of Hong Kong, Pokfulam Road, Hong Kong"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a167fe63288a",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I176601375",
+        "institution_name": "Khalifa University of Science and Technology",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Center for Membranes and Advanced Water Technology (CMAT), Department of Chemical and Petroleum Engineering, Khalifa University of Science and Technology, P.O.",
+          "School of Energy and Environment, City University of Hong Kong, Tat Chee Avenue, Kowloon, Hong Kong Special Administrative Region"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-32185f2f167b",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I17747738",
+        "institution_name": "Beijing University of Chinese Medicine",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Anhui Medical University",
+          "Anhui University",
+          "Beijing University of Chinese Medicine"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-0015568488ff",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I18014758",
+        "institution_name": "Simon Fraser University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "School of Arts, the Chinese University of Hong Kong, Central Ave, Hong Kong",
+          "Simon Fraser University, Burnaby, B.C., Canada"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-81f19646cdc3",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I181631907",
+        "institution_name": "University of Ibadan",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Department of Microbiology, University of Ibadan, Ibadan, Oyo State 200243, Nigeria",
+          "School of Life Sciences, Centre for Cell and Development Biology and State Key Laboratory of Agrobiotechnology, The Chinese University of Hong Kong, Shatin, New"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d500be7a3ccc",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Hong Kong?",
+      "evidence": {
+        "institution_id": "I182386381",
+        "institution_name": "Zunyi Medical University",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Hong Kong\"",
+          "author country HK"
+        ],
+        "affiliation_examples": [
+          "Anhui Medical University",
+          "Anhui University",
+          "Beijing University of Chinese Medicine"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-faf8edd40479",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3025282072",
+        "title": "[Distribution and Settlement of Microplastics in the Surface Sediment of Yangtze Estuary].",
+        "language": "zh"
+      },
+      "current_value": "language zh",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-5e448f567c1a",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3148854522",
+        "title": "Global Endangerment of Freshwater Biodiversity",
+        "language": "pt"
+      },
+      "current_value": "language pt",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-e30d05b5d4e3",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W3173644241",
+        "title": "Adsorption mechanism of typical monohydroxyphenanthrene on polyvinyl chloride microplastics",
+        "language": "zh"
+      },
+      "current_value": "language zh",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-d04f913eedc1",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W4416126698",
+        "title": "Electron‐Enriched Pt‐In Synergistic Sites for Highly Selective and Direct Photo‐Reforming of PET Plastic Wastes into Acetic Acid",
+        "language": "de"
+      },
+      "current_value": "language de",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-4ceb9259e113",
+      "kind": "local_language_relevance",
+      "question": "Is this local-language work about plastics?",
+      "evidence": {
+        "work_id": "W7128405703",
+        "title": "[Characterization， Sources and Risk Assessment of Microplastic Pollution in Surface Water and Groundwater of the Hetao Irrigation Area].",
+        "language": "zh"
+      },
+      "current_value": "language zh",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "schema": "amb-cases-v1",
+  "generated_at": "2026-12-01T04:27:39Z",
+  "region": "maldives",
+  "caps": {
+    "institution_in_region": 200,
+    "institution_type": 100,
+    "local_language_relevance": 200
+  },
+  "available": {
+    "institution_in_region": 7,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "counts": {
+    "institution_in_region": 7,
+    "institution_type": 0,
+    "local_language_relevance": 0,
+    "local_terms": 0
+  },
+  "cases": [
+    {
+      "case_id": "amb-56be3142f483",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Maldives?",
+      "evidence": {
+        "institution_id": "I66752286",
+        "institution_name": "University of Milano-Bicocca",
+        "works": 23,
+        "signals": [
+          "affiliation mentions \"Maldives\"",
+          "author country MV"
+        ],
+        "affiliation_examples": [
+          "Costa Edutainment S.p.A., Genoa, Italy",
+          "Costa Edutainment SpA - Acquario di Genova, Area Porto Antico, Ponte Spinola, 16128 Genoa, Italy",
+          "Costa Edutainment SpA - Acquario di Genova, GE, 16128, Italy"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-7271472033bf",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Maldives?",
+      "evidence": {
+        "institution_id": "I4210098558",
+        "institution_name": "Costa Edutainment",
+        "works": 8,
+        "signals": [
+          "affiliation mentions \"Maldives\"",
+          "author country MV"
+        ],
+        "affiliation_examples": [
+          "Costa Edutainment S.p.A., Genoa, Italy",
+          "Costa Edutainment SpA - Acquario di Genova, Area Porto Antico, Ponte Spinola, 16128 Genoa, Italy",
+          "Costa Edutainment SpA - Acquario di Genova, GE, 16128, Italy"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-bab3f0214c10",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Maldives?",
+      "evidence": {
+        "institution_id": "I132806614",
+        "institution_name": "University of Dubai",
+        "works": 5,
+        "signals": [
+          "affiliation mentions \"Maldives\"",
+          "author country MV"
+        ],
+        "affiliation_examples": [
+          "Department of Earth and Environmental Science, University of Milano Bicocca, Piazza della Scienza 1, 20126 Milano, Italy",
+          "Department of Earth and Environmental Science, University of Milano Bicocca, Piazza della Scienza 1, 20126 Milano, Italy; MaRHE Center (Marine Research and High",
+          "Department of Earth and Environmental Sciences University of Milano-Bicocca Piazza della Scienza, 1 20126 Milano Italy"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a9f73ef110e8",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Maldives?",
+      "evidence": {
+        "institution_id": "I189158943",
+        "institution_name": "University of Milan",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Maldives\"",
+          "author country MV"
+        ],
+        "affiliation_examples": [
+          "Department of Earth and Environmental Sciences (DISAT), University of Milan, Bicocca, Milan, 20126 Italy",
+          "MaRHE Center (Marine Research and High Education Center) Magoodhoo Island, Faafu Atoll Malé 12030 Republic of Maldives"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-a48c6a0fd449",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Maldives?",
+      "evidence": {
+        "institution_id": "I5847235",
+        "institution_name": "University of Petroleum and Energy Studies",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Maldives\"",
+          "author country MV"
+        ],
+        "affiliation_examples": [
+          "Department of Pharmaceutical Sciences, School of Health Sciences and Technology, UPES, Bidholi, Prem Nagar, Dehradun, Uttarakhand 248007 India",
+          "Faculty of Health Sciences, Villa College, QI Campus, Rahdhebai Hingun, Male', 20373 Republic of Maldives"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-68e5c531d57f",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Maldives?",
+      "evidence": {
+        "institution_id": "I59270414",
+        "institution_name": "Indian Institute of Science Bangalore",
+        "works": 1,
+        "signals": [
+          "affiliation mentions \"Maldives\""
+        ],
+        "affiliation_examples": [
+          "Divecha Centre for Climate Change, Indian Institute of Science, Bangalore 560012, India",
+          "Maldives Climate Observatory-Hanimaadhoo (MCOH), Maldives Meteorological Services, H. Dh. Hanimaadhoo 02020, Maldives"
+        ]
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    },
+    {
+      "case_id": "amb-36458a838705",
+      "kind": "institution_in_region",
+      "question": "Is this institution in Maldives?",
+      "evidence": {
+        "institution_id": "I4210086941",
+        "institution_name": "Ministry of Marine Affairs and Fisheries",
+        "works": 1,
+        "signals": [
+          "author country MV"
+        ],
+        "affiliation_examples": []
+      },
+      "current_value": "not in region",
+      "options": [
+        "agree",
+        "disagree",
+        "unsure"
+      ]
+    }
+  ]
+}

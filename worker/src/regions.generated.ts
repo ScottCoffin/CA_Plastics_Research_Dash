@@ -78,7 +78,61 @@ import r_french_polynesia from "../../site/data/french-polynesia/ambassador_inst
 import r_gabon from "../../site/data/gabon/ambassador_institutions.json";
 import r_gambia from "../../site/data/gambia/ambassador_institutions.json";
 import r_georgia from "../../site/data/georgia/ambassador_institutions.json";
-export const REGIONS = ["california", "norway", "belgium", "thailand", "kenya", "iceland", "fiji", "laos", "bhutan", "seychelles", "barbados", "palau", "south-sudan", "afghanistan", "albania", "algeria", "angola", "antigua-and-barbuda", "argentina", "armenia", "aruba", "australia", "austria", "azerbaijan", "bahamas", "bahrain", "bangladesh", "belarus", "belize", "benin", "bermuda", "bolivia", "bosnia-and-herzegovina", "botswana", "brazil", "brunei", "bulgaria", "burkina-faso", "burundi", "cabo-verde", "cambodia", "cameroon", "canada", "central-african-republic", "chad", "chile", "china", "colombia", "congo", "costa-rica", "cote-d-ivoire", "croatia", "cuba", "curacao", "cyprus", "czechia", "denmark", "djibouti", "dominica", "dominican-republic", "dr-congo", "ecuador", "egypt", "el-salvador", "equatorial-guinea", "eritrea", "estonia", "eswatini", "ethiopia", "falkland-islands", "faroe-islands", "finland", "france", "french-guiana", "french-polynesia", "gabon", "gambia", "georgia"] as const;
+import r_ghana from "../../site/data/ghana/ambassador_institutions.json";
+import r_gibraltar from "../../site/data/gibraltar/ambassador_institutions.json";
+import r_greece from "../../site/data/greece/ambassador_institutions.json";
+import r_greenland from "../../site/data/greenland/ambassador_institutions.json";
+import r_grenada from "../../site/data/grenada/ambassador_institutions.json";
+import r_guadeloupe from "../../site/data/guadeloupe/ambassador_institutions.json";
+import r_guam from "../../site/data/guam/ambassador_institutions.json";
+import r_guatemala from "../../site/data/guatemala/ambassador_institutions.json";
+import r_guinea from "../../site/data/guinea/ambassador_institutions.json";
+import r_guinea_bissau from "../../site/data/guinea-bissau/ambassador_institutions.json";
+import r_guyana from "../../site/data/guyana/ambassador_institutions.json";
+import r_haiti from "../../site/data/haiti/ambassador_institutions.json";
+import r_honduras from "../../site/data/honduras/ambassador_institutions.json";
+import r_hong_kong from "../../site/data/hong-kong/ambassador_institutions.json";
+import r_hungary from "../../site/data/hungary/ambassador_institutions.json";
+import r_indonesia from "../../site/data/indonesia/ambassador_institutions.json";
+import r_iran from "../../site/data/iran/ambassador_institutions.json";
+import r_iraq from "../../site/data/iraq/ambassador_institutions.json";
+import r_ireland from "../../site/data/ireland/ambassador_institutions.json";
+import r_israel from "../../site/data/israel/ambassador_institutions.json";
+import r_italy from "../../site/data/italy/ambassador_institutions.json";
+import r_jamaica from "../../site/data/jamaica/ambassador_institutions.json";
+import r_jersey from "../../site/data/jersey/ambassador_institutions.json";
+import r_jordan from "../../site/data/jordan/ambassador_institutions.json";
+import r_kazakhstan from "../../site/data/kazakhstan/ambassador_institutions.json";
+import r_kosovo from "../../site/data/kosovo/ambassador_institutions.json";
+import r_kuwait from "../../site/data/kuwait/ambassador_institutions.json";
+import r_kyrgyzstan from "../../site/data/kyrgyzstan/ambassador_institutions.json";
+import r_latvia from "../../site/data/latvia/ambassador_institutions.json";
+import r_lebanon from "../../site/data/lebanon/ambassador_institutions.json";
+import r_lesotho from "../../site/data/lesotho/ambassador_institutions.json";
+import r_liberia from "../../site/data/liberia/ambassador_institutions.json";
+import r_libya from "../../site/data/libya/ambassador_institutions.json";
+import r_lithuania from "../../site/data/lithuania/ambassador_institutions.json";
+import r_luxembourg from "../../site/data/luxembourg/ambassador_institutions.json";
+import r_macao from "../../site/data/macao/ambassador_institutions.json";
+import r_macedonia from "../../site/data/macedonia/ambassador_institutions.json";
+import r_madagascar from "../../site/data/madagascar/ambassador_institutions.json";
+import r_malawi from "../../site/data/malawi/ambassador_institutions.json";
+import r_malaysia from "../../site/data/malaysia/ambassador_institutions.json";
+import r_maldives from "../../site/data/maldives/ambassador_institutions.json";
+import r_mali from "../../site/data/mali/ambassador_institutions.json";
+import r_malta from "../../site/data/malta/ambassador_institutions.json";
+import r_mauritania from "../../site/data/mauritania/ambassador_institutions.json";
+import r_mauritius from "../../site/data/mauritius/ambassador_institutions.json";
+import r_mayotte from "../../site/data/mayotte/ambassador_institutions.json";
+import r_mexico from "../../site/data/mexico/ambassador_institutions.json";
+import r_micronesia from "../../site/data/micronesia/ambassador_institutions.json";
+import r_moldova from "../../site/data/moldova/ambassador_institutions.json";
+import r_monaco from "../../site/data/monaco/ambassador_institutions.json";
+import r_mongolia from "../../site/data/mongolia/ambassador_institutions.json";
+import r_montenegro from "../../site/data/montenegro/ambassador_institutions.json";
+import r_morocco from "../../site/data/morocco/ambassador_institutions.json";
+import r_mozambique from "../../site/data/mozambique/ambassador_institutions.json";
+export const REGIONS = ["california", "norway", "belgium", "thailand", "kenya", "iceland", "fiji", "laos", "bhutan", "seychelles", "barbados", "palau", "south-sudan", "afghanistan", "albania", "algeria", "angola", "antigua-and-barbuda", "argentina", "armenia", "aruba", "australia", "austria", "azerbaijan", "bahamas", "bahrain", "bangladesh", "belarus", "belize", "benin", "bermuda", "bolivia", "bosnia-and-herzegovina", "botswana", "brazil", "brunei", "bulgaria", "burkina-faso", "burundi", "cabo-verde", "cambodia", "cameroon", "canada", "central-african-republic", "chad", "chile", "china", "colombia", "congo", "costa-rica", "cote-d-ivoire", "croatia", "cuba", "curacao", "cyprus", "czechia", "denmark", "djibouti", "dominica", "dominican-republic", "dr-congo", "ecuador", "egypt", "el-salvador", "equatorial-guinea", "eritrea", "estonia", "eswatini", "ethiopia", "falkland-islands", "faroe-islands", "finland", "france", "french-guiana", "french-polynesia", "gabon", "gambia", "georgia", "ghana", "gibraltar", "greece", "greenland", "grenada", "guadeloupe", "guam", "guatemala", "guinea", "guinea-bissau", "guyana", "haiti", "honduras", "hong-kong", "hungary", "indonesia", "iran", "iraq", "ireland", "israel", "italy", "jamaica", "jersey", "jordan", "kazakhstan", "kosovo", "kuwait", "kyrgyzstan", "latvia", "lebanon", "lesotho", "liberia", "libya", "lithuania", "luxembourg", "macao", "macedonia", "madagascar", "malawi", "malaysia", "maldives", "mali", "malta", "mauritania", "mauritius", "mayotte", "mexico", "micronesia", "moldova", "monaco", "mongolia", "montenegro", "morocco", "mozambique"] as const;
 export type Region = (typeof REGIONS)[number];
 export const REGION_FILES: Record<Region, unknown> = {
   "california": r_california,
@@ -159,4 +213,58 @@ export const REGION_FILES: Record<Region, unknown> = {
   "gabon": r_gabon,
   "gambia": r_gambia,
   "georgia": r_georgia,
+  "ghana": r_ghana,
+  "gibraltar": r_gibraltar,
+  "greece": r_greece,
+  "greenland": r_greenland,
+  "grenada": r_grenada,
+  "guadeloupe": r_guadeloupe,
+  "guam": r_guam,
+  "guatemala": r_guatemala,
+  "guinea": r_guinea,
+  "guinea-bissau": r_guinea_bissau,
+  "guyana": r_guyana,
+  "haiti": r_haiti,
+  "honduras": r_honduras,
+  "hong-kong": r_hong_kong,
+  "hungary": r_hungary,
+  "indonesia": r_indonesia,
+  "iran": r_iran,
+  "iraq": r_iraq,
+  "ireland": r_ireland,
+  "israel": r_israel,
+  "italy": r_italy,
+  "jamaica": r_jamaica,
+  "jersey": r_jersey,
+  "jordan": r_jordan,
+  "kazakhstan": r_kazakhstan,
+  "kosovo": r_kosovo,
+  "kuwait": r_kuwait,
+  "kyrgyzstan": r_kyrgyzstan,
+  "latvia": r_latvia,
+  "lebanon": r_lebanon,
+  "lesotho": r_lesotho,
+  "liberia": r_liberia,
+  "libya": r_libya,
+  "lithuania": r_lithuania,
+  "luxembourg": r_luxembourg,
+  "macao": r_macao,
+  "macedonia": r_macedonia,
+  "madagascar": r_madagascar,
+  "malawi": r_malawi,
+  "malaysia": r_malaysia,
+  "maldives": r_maldives,
+  "mali": r_mali,
+  "malta": r_malta,
+  "mauritania": r_mauritania,
+  "mauritius": r_mauritius,
+  "mayotte": r_mayotte,
+  "mexico": r_mexico,
+  "micronesia": r_micronesia,
+  "moldova": r_moldova,
+  "monaco": r_monaco,
+  "mongolia": r_mongolia,
+  "montenegro": r_montenegro,
+  "morocco": r_morocco,
+  "mozambique": r_mozambique,
 };
