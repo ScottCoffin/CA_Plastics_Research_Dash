@@ -672,7 +672,9 @@ def test_fixture_run_builds_the_week_and_reruns_byte_identically(tmp_path):
         "W1000000002",
         "W1000000003",
     ]
-    assert payload["works"][0]["region_ids"] == ["california"]
+    # Since stage 4 every country is a registry region, so a California + German work also
+    # carries the country-wide regions of its affiliation countries.
+    assert payload["works"][0]["region_ids"] == ["california", "germany", "united-states"]
     assert payload["works"][0]["abstract_state"] == "complete"
     assert payload["works"][1]["abstract_state"] == "unavailable"
     assert payload["sources_missing"] == ["S2"]

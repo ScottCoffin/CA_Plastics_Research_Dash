@@ -102,5 +102,5 @@ mountLogoMotion(document.querySelector(".plv-foot"));
 ```js
 import {UPDATES_OPEN, updatesLinkHtml} from "./components/updates_entry.js";
 const weekly = document.querySelector("[data-updates-weekly]");
-if (UPDATES_OPEN && weekly) weekly.innerHTML = `${updatesLinkHtml("Weekly email", {})}, `;
+if (UPDATES_OPEN && weekly) weekly.innerHTML = updatesLinkHtml("Weekly email", {}) + ", ";
 ```

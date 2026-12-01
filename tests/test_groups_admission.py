@@ -174,9 +174,11 @@ def test_norway_and_belgium_map_to_registry_regions(ambassador_map) -> None:
 
 
 def test_us_stays_country_level_and_california_is_not_derived(ambassador_map) -> None:
-    assert "US" not in ambassador_map
+    # Since stage 4 (2026-12-01) the United States has its own country-wide region page; a US group
+    # still never gets California without explicit US-CA place evidence.
+    assert ambassador_map["US"] == "united-states"
     assert "california" not in ambassador_map.values()
-    assert admission.region_for("US", ambassador_map) == (None, "Northern America")
+    assert admission.region_for("US", ambassador_map) == ("united-states", "Northern America")
 
 
 def test_unknown_country_is_region_unknown(ambassador_map) -> None:
@@ -289,7 +291,7 @@ def test_regions_follow_country_for_belgium_and_us(registry) -> None:
     ]
     by_name = {r["name"]: r for r in _admit(entries, registry).records}
     assert by_name["Example Bay Collective"]["ambassador_region"] == "belgium"
-    assert by_name["Example Harbour Trust"]["ambassador_region"] is None
+    assert by_name["Example Harbour Trust"]["ambassador_region"] == "united-states"
     assert by_name["Example Harbour Trust"]["country"] == "US"
 
 
