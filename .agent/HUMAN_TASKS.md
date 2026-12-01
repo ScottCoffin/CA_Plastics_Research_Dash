@@ -24,6 +24,13 @@ Last updated: 2026-11-29.
 
 ### H43 is done (2026-11-25): OpenAlex keys added to this machine's `.env`; `gh auth login` done.
 
+### H76. Create the alerts database and its two secrets (ALERTS-GLOBAL, before slice 3, about 10 minutes)
+The weekly research-updates code (slices 1-2) is merged but closed: without its own database every `/alerts/*` address answers "not open yet". Slice 3 (matching and sending) needs these:
+1. In a terminal in `worker/`: `npx wrangler d1 create plastiverse-alerts --jurisdiction eu` (the design keeps reader addresses in the EU). Paste the printed `database_id` into your reply.
+2. Generate a random key: `py -3.14 -c "import secrets;print(secrets.token_hex(32))"`, then run `npx wrangler secret put ALERTS_HASH_KEY` and paste it (never into chat).
+3. Generate a second random value the same way, run `npx wrangler secret put ALERTS_UPLOAD_SECRET`, and add the same value as a GitHub Actions secret `ALERTS_UPLOAD_SECRET` (repo Settings > Secrets and variables > Actions).
+4. Reply **"H76 done, id <database_id>"**. The lead then adds the binding with its own migrations folder and applies the alerts migration.
+
 ### H64. Decide on the LLM tagging pilot (deferred by the owner 2026-11-26: no budget yet; ask again when a budget exists)
 You asked what it would cost for an inexpensive LLM with web search to fill in the community groups. Findings: `docs/GROUP_LLM_ENRICHMENT.md` (all 2,673 groups about $60-$130; a 100-group pilot about $10-$25). The pilot can only start once ambassadors have tagged about 100 groups, but the decisions can be made now. Reply in one line, for example **"H64: pilot OK, $50 cap, Gemini paid tier, suggestions only, ambassadors check quotes, gold 100"**, or change any part:
 1. Spend cap for the pilot (suggested $50) and the provider to test first (suggested Gemini Flash-Lite on the paid tier, so prompts are not used for Google training).

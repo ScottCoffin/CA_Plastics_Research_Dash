@@ -6,13 +6,21 @@ import { cloudflareTest, readD1Migrations } from "@cloudflare/vitest-pool-worker
 // production defaults: outbox mail instead of Resend, and fake secrets.
 export default defineConfig(async () => {
   const migrations = await readD1Migrations(fileURLToPath(new URL("./migrations", import.meta.url)));
+  // ALERTS_DB is a separate database with its own folder, so `wrangler d1 migrations apply DB`
+  // never touches the alerts tables.
+  const alertsMigrations = await readD1Migrations(
+    fileURLToPath(new URL("./migrations_alerts", import.meta.url)),
+  );
   return {
     plugins: [
       cloudflareTest({
         wrangler: { configPath: "./wrangler.toml" },
         miniflare: {
+          d1Databases: { ALERTS_DB: "alerts-test-db" },
           bindings: {
             TEST_MIGRATIONS: migrations,
+            TEST_ALERTS_MIGRATIONS: alertsMigrations,
+            ALERTS_HASH_KEY: "test-alerts-hash-key-0123456789abcdef",
             MAIL_MODE: "outbox",
             TURNSTILE_SECRET: "test-turnstile-secret",
             SESSION_SIGNING_KEY: "test-session-signing-key-0123456789abcdef",

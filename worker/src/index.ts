@@ -1,3 +1,4 @@
+import { handleAlerts } from "./alerts";
 import { type Ctx, handleMe, handleSignout, handleStart, handleVerify } from "./auth";
 import { runCleanup } from "./cleanup";
 import { handleCoauthors } from "./coauthors";
@@ -61,6 +62,12 @@ export async function handle(
   const ctx: Ctx = { now, fetch: fetchImpl };
   const methodNotAllowed = (): Response => withCors(json({ ok: false, error: "method_not_allowed" }, 405));
   try {
+    if (url.pathname.startsWith("/alerts/")) {
+      // Alerts live in their own database. Without the binding every route is closed and nothing else changes.
+      if (env.ALERTS_DB === undefined) return withCors(json({ ok: false, error: "alerts_not_open" }, 503));
+      const res = await handleAlerts(request, url, env, env.ALERTS_DB, ctx);
+      return withCors(res ?? json({ ok: false, error: "not_found" }, 404));
+    }
     switch (url.pathname) {
       case "/auth/start":
         if (request.method !== "POST") return methodNotAllowed();

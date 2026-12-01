@@ -330,3 +330,5 @@ sessions and $0 incremental paid API/model or external-service spend.
 | 2026-11-29 | EM-SCOPE-2 | Sonnet (atlas3) | Flagged new rows | Accepted; lead fixed ntfy link | 1 run |
 | 2026-11-29 | EM-SCOPE-3 | Sonnet (atlas7) prototype + phase 1 | Scope shell | Accepted; lead regenerated 78 regions, fixed clean-checkout counts | 2 runs |
 | 2026-11-29 | Wording slices 2-6 | Haiku x3 (atlas3/4/5) | Evidence-map wording | Accepted; lead fixed site title and region-name ratchet | 3 runs |
+| 2026-11-30 | ALERTS-GLOBAL slice 1 | Haiku (atlas) | Weekly alert feed | Accepted; lead defaulted the California registry map, tagged planned regions, added a credit print | 1 run |
+| 2026-11-30 | ALERTS-GLOBAL slice 2 | Sonnet (atlas2) | Worker subscriptions/privacy | Accepted; lead moved the migration to its own folder, let manage links unsubscribe | 1 run |

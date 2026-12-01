@@ -1014,3 +1014,13 @@ The optional public name correction uses the stable group ID and goes through th
 Status: accepted (owner H69, 2026-11-30).
 
 The global "Get updates" design in `docs/ALERTS_GLOBAL_DESIGN.md` (prototype `.impeccable/sketches/alerts.html`) is approved, with section 10 decisions 1-7 as recorded there and the recommended defaults for 8 (journal screening off by default; optional minimum OpenAlex two-year mean citedness, suggested 1.0; works with no metric stay eligible unless their journal is excluded; up to 20 excluded journals) and 9 (abstract excerpts up to 80 words and 1,200 UTF-8 bytes with a Read more link). ALERTS-GLOBAL is built in the section 9 slices.
+
+## ADR-ALERTS-S2-PRIVACY-2026-11-30
+
+Status: accepted by the lead (2026-11-30, ALERTS-GLOBAL slice 2).
+
+- The alerts migrations live in `worker/migrations_alerts/`, never in `worker/migrations/`, so the ambassador database cannot receive them. The production `ALERTS_DB` binding gets that folder as its own `migrations_dir` when the owner creates the EU database (H76).
+- Until the binding exists every `/alerts/*` route answers 503 `alerts_not_open`, so ambassador Worker deploys stay safe.
+- Voluntary unsubscribe erases the subscriber and keeps a 90-day keyed-hash record that does not block a fresh double opt-in; hard bounces and complaints block mail. A live settings (manage) link can also unsubscribe.
+- Settings use rotating single-use manage links (1 hour) until a cookie session and CSRF design exist.
+- Region tags in the weekly feed come from every non-retired registry region; California uses the committed institution registry.

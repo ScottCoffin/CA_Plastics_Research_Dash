@@ -21,6 +21,12 @@ export interface Env {
   ORCID_CLIENT_SECRET?: string;
   /** Bearer token for GET /export/approved (the PR job). Unset means the export refuses every request. */
   EXPORT_TOKEN?: string;
+  /** Dedicated alerts database (ALERTS-GLOBAL). Unset means every /alerts/* route answers 503 alerts_not_open. */
+  ALERTS_DB?: D1Database;
+  /** Keys alert address and client lookups (separate from EMAIL_HASH_KEY so either can rotate alone). */
+  ALERTS_HASH_KEY?: string;
+  /** Daily ceiling for alert confirmation and recovery mails (default 90). */
+  ALERTS_MAIL_DAILY_CEILING?: string;
 }
 
 /** Fail closed: a missing secret is a server error, never a silent fallback. */
