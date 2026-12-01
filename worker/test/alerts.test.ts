@@ -452,6 +452,14 @@ describe("alerts: closed without ALERTS_DB", () => {
     expect(other.status).toBe(401);
   });
 
+  it("stays closed with the database bound until ALERTS_OPEN is true", async () => {
+    for (const flag of [undefined, "false", "TRUE"]) {
+      const shut = { ...env, ALERTS_OPEN: flag } as unknown as Env;
+      const res = await handle(new Request(`${SITE}/alerts/subscribe`, { method: "POST" }), shut);
+      expect(res.status, String(flag)).toBe(503);
+    }
+  });
+
   it("answers 404 for an unknown alerts path when open", async () => {
     expect((await SELF.fetch(`${SITE}/alerts/nope`)).status).toBe(404);
   });

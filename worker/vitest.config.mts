@@ -20,6 +20,7 @@ export default defineConfig(async () => {
           bindings: {
             TEST_MIGRATIONS: migrations,
             TEST_ALERTS_MIGRATIONS: alertsMigrations,
+            ALERTS_OPEN: "true",
             ALERTS_HASH_KEY: "test-alerts-hash-key-0123456789abcdef",
             MAIL_MODE: "outbox",
             TURNSTILE_SECRET: "test-turnstile-secret",

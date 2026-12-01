@@ -63,8 +63,8 @@ export async function handle(
   const methodNotAllowed = (): Response => withCors(json({ ok: false, error: "method_not_allowed" }, 405));
   try {
     if (url.pathname.startsWith("/alerts/")) {
-      // Alerts live in their own database. Without the binding every route is closed and nothing else changes.
-      if (env.ALERTS_DB === undefined) return withCors(json({ ok: false, error: "alerts_not_open" }, 503));
+      // Alerts live in their own database. Without the binding, or until ALERTS_OPEN is "true", every route is closed.
+      if (env.ALERTS_DB === undefined || env.ALERTS_OPEN !== "true") return withCors(json({ ok: false, error: "alerts_not_open" }, 503));
       const res = await handleAlerts(request, url, env, env.ALERTS_DB, ctx);
       return withCors(res ?? json({ ok: false, error: "not_found" }, 404));
     }

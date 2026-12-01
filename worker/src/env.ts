@@ -27,6 +27,8 @@ export interface Env {
   ALERTS_HASH_KEY?: string;
   /** Daily ceiling for alert confirmation and recovery mails (default 90). */
   ALERTS_MAIL_DAILY_CEILING?: string;
+  /** "true" opens /alerts/*; anything else (or unset) answers 503 alerts_not_open even with ALERTS_DB bound. */
+  ALERTS_OPEN?: string;
 }
 
 /** Fail closed: a missing secret is a server error, never a silent fallback. */

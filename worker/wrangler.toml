@@ -16,7 +16,17 @@ database_name = "plastiverse-ambassadors"
 database_id = "a7a4c91f-bec0-4c9d-abd2-fff28d6a6296"
 migrations_dir = "migrations"
 
+# Weekly research updates (ALERTS-GLOBAL). Created by the owner 2026-12-01 in the EU jurisdiction (H76).
+# Its own migrations folder keeps the alerts tables out of the ambassador database.
+[[d1_databases]]
+binding = "ALERTS_DB"
+database_name = "plastiverse-alerts"
+database_id = "213c9816-470b-456d-a75d-429bba3ff3c7"
+migrations_dir = "migrations_alerts"
+
 [vars]
+# "true" opens /alerts/* (only after ALERTS-GLOBAL slices 3-4 pass their checks); anything else answers 503.
+ALERTS_OPEN = "false"
 SITE_ORIGIN = "https://plastiverse.live"
 # The only browser origin allowed to call the API with credentials (CORS).
 ALLOWED_ORIGIN = "https://plastiverse.live"
