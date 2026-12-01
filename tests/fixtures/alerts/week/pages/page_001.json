@@ -1,0 +1,61 @@
+{
+  "meta": {"count": 3, "next_cursor": "cursor-2"},
+  "results": [
+    {
+      "id": "https://openalex.org/W1000000001",
+      "doi": "https://doi.org/10.1000/w1",
+      "title": "Microplastic abundance at the beach and wastewater treatment effluent",
+      "publication_date": "2026-11-24",
+      "abstract_inverted_index": {
+        "Microplastic": [0], "abundance": [1], "was": [2], "measured": [3], "at": [4],
+        "the": [5], "beach": [6], "samples": [7], "from": [8], "a": [9],
+        "wastewater": [10], "treatment": [11], "plant": [12]
+      },
+      "topics": [
+        {"id": "https://openalex.org/T1", "display_name": "Beach litter"},
+        {"id": "https://openalex.org/T2", "display_name": "Wastewater treatment"}
+      ],
+      "authorships": [
+        {
+          "author": {"id": "https://openalex.org/A1", "display_name": "A. Author"},
+          "raw_affiliation_strings": ["Example University, California, USA"],
+          "institutions": [
+            {"id": "https://openalex.org/I1", "display_name": "Example University", "country_code": "US"}
+          ]
+        },
+        {
+          "author": {"id": "https://openalex.org/A2", "display_name": "B. Author"},
+          "raw_affiliation_strings": ["Institut Beispiel, Germany"],
+          "institutions": [
+            {"id": "https://openalex.org/I2", "display_name": "Institut Beispiel", "country_code": "DE"}
+          ]
+        }
+      ],
+      "primary_location": {
+        "landing_page_url": "https://example.org/w1",
+        "source": {"id": "https://openalex.org/S1", "type": "journal"}
+      }
+    },
+    {
+      "id": "https://openalex.org/W1000000002",
+      "doi": null,
+      "title": "Plastic pellets in coastal sediment",
+      "publication_date": "2026-11-25",
+      "abstract_inverted_index": null,
+      "topics": [],
+      "authorships": [
+        {
+          "author": {"id": "https://openalex.org/A3", "display_name": "C. Author"},
+          "raw_affiliation_strings": ["Texas State Lab, Austin, TX"],
+          "institutions": [
+            {"id": "https://openalex.org/I3", "display_name": "Texas State Lab", "country_code": "US"}
+          ]
+        }
+      ],
+      "primary_location": {
+        "landing_page_url": "https://example.org/w2",
+        "source": {"id": "https://openalex.org/S1", "type": "journal"}
+      }
+    }
+  ]
+}

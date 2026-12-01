@@ -1,0 +1,12 @@
+{
+  "meta": {"count": 1},
+  "results": [
+    {
+      "id": "https://openalex.org/S1",
+      "display_name": "Journal of Example Studies",
+      "issn_l": "1234-5678",
+      "type": "journal",
+      "summary_stats": {"2yr_mean_citedness": 3.5, "h_index": 40}
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "meta": {"count": 3, "next_cursor": null},
+  "results": [
+    {
+      "id": "https://openalex.org/W1000000003",
+      "doi": null,
+      "title": "Marine litter survey",
+      "publication_date": "2026-11-29",
+      "abstract_inverted_index": {"Marine": [0], "litter": [1], "surveys": [2]},
+      "topics": [],
+      "authorships": [],
+      "primary_location": {
+        "landing_page_url": null,
+        "source": {"id": "https://openalex.org/S2", "type": "repository"}
+      }
+    }
+  ]
+}

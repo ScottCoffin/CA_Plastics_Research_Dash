@@ -1,0 +1,62 @@
+name: Weekly alert feed
+
+on:
+  # Without the OPENALEX_API_KEY secret the scheduled run is a no-op that succeeds.
+  schedule:
+    - cron: "17 13 * * 1"   # Monday 13:17 UTC (outside the regular ingest window)
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: alerts-weekly
+  cancel-in-progress: false
+
+jobs:
+  feed:
+    name: Build the weekly alert feed
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v7
+
+      # Without the secret the feed is skipped and the job still succeeds.
+      - name: Check for the OpenAlex secret
+        id: secret
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+        run: |
+          if [[ -z "$OPENALEX_API_KEY" ]]; then
+            echo "::notice::OPENALEX_API_KEY is not set; the weekly alert feed is skipped."
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Set up Python
+        if: steps.secret.outputs.ready == 'true'
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+
+      - name: Install the package
+        if: steps.secret.outputs.ready == 'true'
+        run: python -m pip install -c requirements/lock.txt -e .
+
+      # Writes the previous Monday..Sunday week (publication date, UTC) with at most 10 page attempts.
+      - name: Build the alert week
+        if: steps.secret.outputs.ready == 'true'
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+        run: python scripts/fetch_alert_week.py --max-pages 10 --out alerts_week.json
+
+      - name: Upload the alert week
+        if: steps.secret.outputs.ready == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: alerts-week
+          path: alerts_week.json
+          if-no-files-found: error
+          retention-days: 30
