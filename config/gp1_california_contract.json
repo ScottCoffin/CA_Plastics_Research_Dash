@@ -31,8 +31,8 @@
       "selector": "main table",
       "recorded_count": 5,
       "min_count": 4,
-      "recorded_main_chars": 36630,
-      "min_main_chars": 18315
+      "recorded_main_chars": 16382,
+      "min_main_chars": 8191
     },
     {
       "route": "/california/funding",

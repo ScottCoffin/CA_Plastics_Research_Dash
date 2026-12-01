@@ -73,6 +73,8 @@ const app = {
   total: 0,
   // VD-34: work_id -> journal name (from works_detail), for the journal filter and its counts.
   journalOf: new Map(),
+  // Facet groups with a "Show all" toggle (buildFilterGroups).
+  longGroups: [],
   // Matrix tags per work_id (facet_tags with the matrix: prefix), for the matrix filter set from the table.
   matrixOf: new Map(),
   table: null,
@@ -120,8 +122,39 @@ function buildFilterGroups(container, index) {
       fieldset.append(row);
       app.rows.push({facet: ui.key, label, row, input, count});
     }
+    // A long list (work type can have a dozen options) shows its largest options and a toggle, so the filter
+    // column does not leave a tall gap beside a short heatmap. Topics always show in full.
+    if (ui.key !== "topic" && labels.length > LONG_GROUP) {
+      fieldset.classList.add("ev-group--long");
+      fieldset.dataset.collapsed = "true";
+      const toggle = document.createElement("button");
+      toggle.type = "button";
+      toggle.className = "ev-more";
+      toggle.dataset.role = "group-toggle";
+      toggle.setAttribute("aria-expanded", "false");
+      toggle.addEventListener("click", () => {
+        fieldset.dataset.collapsed = fieldset.dataset.collapsed === "true" ? "false" : "true";
+        applyLongGroup(fieldset);
+      });
+      fieldset.append(toggle);
+      app.longGroups.push({fieldset, facet: ui.key});
+    }
     container.append(fieldset);
   }
+}
+
+const LONG_GROUP = 8;
+const LONG_GROUP_SHOWN = 6;
+// Collapsed: the options with the most matching works plus any ticked one; expanded: every option.
+function applyLongGroup(fieldset) {
+  const rows = app.rows.filter((r) => r.row.parentElement === fieldset);
+  const collapsed = fieldset.dataset.collapsed === "true";
+  const ranked = [...rows].sort((a, b) => (b.n ?? 0) - (a.n ?? 0) || 0);
+  const shown = new Set(ranked.slice(0, LONG_GROUP_SHOWN));
+  for (const r of rows) r.row.hidden = collapsed && !shown.has(r) && !r.input.checked;
+  const toggle = fieldset.querySelector("[data-role='group-toggle']");
+  toggle.textContent = collapsed ? `Show all ${formatCount(rows.length)}` : "Show fewer";
+  toggle.setAttribute("aria-expanded", collapsed ? "false" : "true");
 }
 
 // VD-34: the journal checklist, most works first, with a search box that only hides options. Each option is an
@@ -159,8 +192,25 @@ function buildJournalGroup(container, options) {
     app.rows.push({facet: JOURNAL_FACET, label, row, input, count: countEl});
   }
   fieldset.append(legend, search, list);
-  container.append(fieldset);
+  // The long journal list is collapsed by default so the filter column does not push the publication table far
+  // below the heatmap; it opens by itself when a journal is ticked (syncControls) and the summary counts ticks.
+  const box = document.createElement("details");
+  box.className = "ev-journal-box";
+  box.dataset.role = "journal-box";
+  const summary = document.createElement("summary");
+  summary.innerHTML = `Journal <span class="ev-journal-picked" data-role="journal-picked"></span>`;
+  box.append(summary, fieldset);
+  container.append(box);
   search.addEventListener("input", filterJournalOptions);
+}
+
+// The collapsed journal box shows how many journals are ticked and stays open while any is.
+function syncJournalBox() {
+  const box = $("evidence-groups").querySelector("[data-role='journal-box']");
+  if (!box) return;
+  const picked = (app.state.facets[JOURNAL_FACET] || []).length;
+  box.querySelector("[data-role='journal-picked']").textContent = picked ? `(${formatCount(picked)} selected)` : "";
+  if (picked) box.open = true;
 }
 
 // Writes the form's controls back into a state object; hidden facets keep their hash values.
@@ -188,6 +238,7 @@ function syncControls() {
   $("evidence-year-to").value = app.state.yearTo ?? "";
   $("evidence-search").value = app.state.q;
   filterJournalOptions();
+  syncJournalBox();
 }
 
 // Works whose journal or matrix tag is set, as a bit-set over the bundle's works (undefined when none is set).
@@ -219,6 +270,7 @@ function filterJournalOptions() {
 function setState(next, {sync = false} = {}) {
   app.state = sanitizeState(next, app.known);
   if (sync) syncControls();
+  else syncJournalBox();
   if (app.table) app.table.setNewOnly(app.state.newOnly === true);
   history.replaceState(null, "", `${location.pathname}${location.search}${formatHash(app.state)}`);
   render();
@@ -241,8 +293,10 @@ function render() {
         ? (journals.get(row.label) ?? 0)
         : (result.counts[`${row.facet}|${row.label}`] ?? 0);
     row.count.textContent = formatCount(count);
+    row.n = count;
     row.row.classList.toggle("ev-zero", count === 0);
   }
+  for (const group of app.longGroups) applyLongGroup(group.fieldset);
   app.current = {sel, impossible, extra};
   app.total = result.total;
   renderHeadline();

@@ -253,3 +253,18 @@ def test_table_disclosures_and_links_have_24px_targets_and_keep_scroll() -> None
     assert "overflow-x: auto" in scroll
     assert "width: 100%" in table
     assert "min-width: 52rem" in table
+
+
+def test_filter_column_stays_short_and_journal_rows_do_not_overlap() -> None:
+    # Owner 2026-12-01 (Mexico evidence page): journal names overlapped and a tall filter column
+    # left a gap between the heatmap and the publication table.
+    css = EVIDENCE_CSS.read_text(encoding="utf-8")
+    assert "flex-shrink: 0" in _rule(css, "#evidence-root .ev-journal-list > .ev-option")
+    source = EVIDENCE_JS.read_text(encoding="utf-8")
+    assert 'box.className = "ev-journal-box"' in source
+    assert 'document.createElement("details")' in source
+    assert "if (picked) box.open = true;" in source
+    assert "const LONG_GROUP = 8;" in source
+    assert "const LONG_GROUP_SHOWN = 6;" in source
+    assert 'ui.key !== "topic" && labels.length > LONG_GROUP' in source
+    assert "r.row.hidden = collapsed && !shown.has(r) && !r.input.checked" in source
