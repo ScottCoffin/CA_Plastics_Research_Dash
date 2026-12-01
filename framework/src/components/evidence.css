@@ -72,7 +72,8 @@
   display: inline-flex; min-height: 1.5rem; align-items: center; vertical-align: middle; color: var(--pv-coral-ink);
 }
 /* These notes have no icon child, so their content should use the full callout width. */
-#evidence-root .ev-dev-callout, .ev-info-callout { grid-template-columns: minmax(0, 1fr); }
+/* The dev callout sits above #evidence-root (a sibling), so it must not be scoped under it. */
+.atlas-callout.ev-dev-callout, .ev-info-callout { grid-template-columns: minmax(0, 1fr); }
 #evidence-root .ev-info-callout { border-color: var(--pv-line); border-radius: 0; background: var(--pv-wash); color: var(--pv-ink); }
 #evidence-root .ev-info-callout::before { background: var(--pv-slate); }
 #evidence-root input[type="search"], #evidence-root input[type="number"] { box-sizing: border-box; width: 100%; min-width: 0; }

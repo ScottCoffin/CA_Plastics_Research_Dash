@@ -692,6 +692,11 @@
   color: var(--pv-ink);
 }
 
+/* A callout without a leading icon must not squeeze its text into the 1.25rem icon column. */
+.atlas-callout:not(:has(> .icon)) {
+  grid-template-columns: minmax(0, 1fr);
+}
+
 .atlas-callout > .icon {
   margin-top: 0.12rem;
   color: var(--pv-ink);

@@ -114,8 +114,14 @@ def test_development_information_and_recent_items_use_callouts() -> None:
     ) in page
 
     css = EVIDENCE_CSS.read_text(encoding="utf-8")
-    no_icon_callouts = _rule(css, "#evidence-root .ev-dev-callout, .ev-info-callout")
+    # The dev callout is a sibling above #evidence-root; scoping it under that id left the
+    # text in the 1.25rem icon column (one word per line on every evidence page).
+    no_icon_callouts = _rule(css, ".atlas-callout.ev-dev-callout, .ev-info-callout")
     assert "grid-template-columns: minmax(0, 1fr)" in no_icon_callouts
+    assert "#evidence-root .ev-dev-callout" not in css
+    components = (PAGE.parents[1] / "design" / "components.css").read_text(encoding="utf-8")
+    any_iconless = _rule(components, ".atlas-callout:not(:has(> .icon))")
+    assert "grid-template-columns: minmax(0, 1fr)" in any_iconless
     info_link = _rule(css, ".ev-info-callout a")
     assert "display: inline-flex" in info_link
     assert "min-height: 1.5rem" in info_link
